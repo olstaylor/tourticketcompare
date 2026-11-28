@@ -331,11 +331,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8294989",
-        "url": "https://www.ticketnetwork.com/en/p/8294989",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8294989",
@@ -348,7 +348,7 @@
     "ticketmaster_discovery_event_id": "1AvbZ_KGklcscxl",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294989",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294989/Black-Stone-Cherry-tickets-Fri-Nov-27-2026-Manchester-Music-Hall",
     "genre": "Rock"
   },
@@ -458,7 +458,7 @@
         "event_id": "8294999",
         "url": "https://www.ticketnetwork.com/en/p/8294999",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -527,7 +527,7 @@
         "event_id": "8295002",
         "url": "https://www.ticketnetwork.com/en/p/8295002",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1127,7 +1127,7 @@
         "event_id": "7779272",
         "url": "https://www.ticketnetwork.com/en/p/7779272",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

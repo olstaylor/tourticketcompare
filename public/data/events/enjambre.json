@@ -152,11 +152,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349646",
+        "url": "https://www.ticketnetwork.com/en/p/8349646",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_4M2kuUP",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349646"
   },
   {
     "id": "tm-enjambre-2027-charlotte-g5evz_4mxnmy7",
@@ -205,11 +213,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349647",
+        "url": "https://www.ticketnetwork.com/en/p/8349647",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_4mxnMy7",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349647"
   },
   {
     "id": "tm-enjambre-2027-washington-z7r9jz1aa7gc9",
@@ -258,11 +274,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349648",
+        "url": "https://www.ticketnetwork.com/en/p/8349648",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7gC9",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349648"
   },
   {
     "id": "tm-enjambre-2027-new-york-k7vgf_4ik88na",
@@ -311,11 +335,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349649",
+        "url": "https://www.ticketnetwork.com/en/p/8349649",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_4iK88Na",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349649"
   },
   {
     "id": "tm-enjambre-2027-toronto-z7r9jz1aa7gkp",
@@ -417,11 +449,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349691",
+        "url": "https://www.ticketnetwork.com/en/p/8349691",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7VQ6",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349691"
   },
   {
     "id": "tm-enjambre-2027-denver-z7r9jz1aaazve",
@@ -470,11 +510,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349692",
+        "url": "https://www.ticketnetwork.com/en/p/8349692",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAZve",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349692"
   },
   {
     "id": "tm-enjambre-2027-seattle-vvg1hz_4mgjyd2",
@@ -523,11 +571,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349650",
+        "url": "https://www.ticketnetwork.com/en/p/8349650",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_4MGjyD2",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349650"
   },
   {
     "id": "tm-enjambre-2027-san-francisco-z7r9jz1aa7gfv",
@@ -576,11 +632,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349693",
+        "url": "https://www.ticketnetwork.com/en/p/8349693",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7gFv",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349693"
   },
   {
     "id": "tm-enjambre-2027-los-angeles-vv170z_4gkwak7c1",
@@ -629,11 +693,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349651",
+        "url": "https://www.ticketnetwork.com/en/p/8349651",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_4Gkwak7C1",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349651"
   },
   {
     "id": "tm-enjambre-2027-san-diego-vvg1iz_4jkc3_t",
@@ -682,11 +754,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349652",
+        "url": "https://www.ticketnetwork.com/en/p/8349652",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4jkc3_t",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349652"
   },
   {
     "id": "tm-enjambre-2027-phoenix-1av0z_4gkmdktcs",
@@ -735,11 +815,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349653",
+        "url": "https://www.ticketnetwork.com/en/p/8349653",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_4GkMDKtcS",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349653"
   },
   {
     "id": "tm-enjambre-2027-el-paso-vvg1yz_4wzbkqb",
@@ -788,11 +876,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349654",
+        "url": "https://www.ticketnetwork.com/en/p/8349654",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_4wzBkqb",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349654"
   },
   {
     "id": "tm-enjambre-2027-dallas-z7r9jz1aa7vqb",
@@ -894,11 +990,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349655",
+        "url": "https://www.ticketnetwork.com/en/p/8349655",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_4UlUI1I",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349655"
   },
   {
     "id": "tm-enjambre-2027-san-antonio-z7r9jz1aa7uq6",
@@ -947,11 +1051,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349746",
+        "url": "https://www.ticketnetwork.com/en/p/8349746",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7UQ6",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349746"
   },
   {
     "id": "tm-enjambre-2027-mcallen-g5diz_4ye4cd7",
@@ -1000,11 +1112,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349656",
+        "url": "https://www.ticketnetwork.com/en/p/8349656",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_4YE4CD7",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349656"
   },
   {
     "id": "tm-enjambre-2027-austin-z7r9jz1aa7mo0",

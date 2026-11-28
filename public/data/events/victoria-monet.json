@@ -1132,11 +1132,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8258113",
-        "url": "https://www.ticketnetwork.com/en/p/8258113",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8258113",
@@ -1156,7 +1156,7 @@
     "ticketmaster_discovery_event_id": "1A4ZkfIGkeU6I0B",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8258113",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8258113/Victoria-Monet-tickets-Fri-Nov-27-2026-The-Anthem-DC",
     "stubhub_international_url": "https://www.stubhub.ie/victoria-monet-washington-tickets-11-27-2026/event/107668328",
     "organizer_names": [
@@ -1217,7 +1217,7 @@
         "event_id": "8258114",
         "url": "https://www.ticketnetwork.com/en/p/8258114",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1298,7 +1298,7 @@
         "event_id": "8258115",
         "url": "https://www.ticketnetwork.com/en/p/8258115",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1362,7 +1362,7 @@
         "event_id": "8258116",
         "url": "https://www.ticketnetwork.com/en/p/8258116",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1448,7 +1448,7 @@
         "event_id": "8258117",
         "url": "https://www.ticketnetwork.com/en/p/8258117",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1537,7 +1537,7 @@
         "event_id": "8258118",
         "url": "https://www.ticketnetwork.com/en/p/8258118",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1626,7 +1626,7 @@
         "event_id": "8258119",
         "url": "https://www.ticketnetwork.com/en/p/8258119",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1715,7 +1715,7 @@
         "event_id": "8258123",
         "url": "https://www.ticketnetwork.com/en/p/8258123",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1898,7 +1898,7 @@
         "event_id": "8258121",
         "url": "https://www.ticketnetwork.com/en/p/8258121",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1987,7 +1987,7 @@
         "event_id": "8259524",
         "url": "https://www.ticketnetwork.com/en/p/8259524",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

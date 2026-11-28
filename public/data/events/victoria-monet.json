@@ -1146,11 +1146,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107668328",
-        "url": "https://www.stubhub.ie/victoria-monet-washington-tickets-11-27-2026/event/107668328",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkfIGkeU6I0B",
@@ -1158,7 +1158,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8258113/Victoria-Monet-tickets-Fri-Nov-27-2026-The-Anthem-DC",
-    "stubhub_international_url": "https://www.stubhub.ie/victoria-monet-washington-tickets-11-27-2026/event/107668328",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1462,7 +1462,7 @@
         "event_id": "107668352",
         "url": "https://www.stubhub.ie/victoria-monet-san-diego-tickets-12-6-2026/event/107668352",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1551,7 +1551,7 @@
         "event_id": "107667948",
         "url": "https://www.stubhub.ie/victoria-monet-inglewood-tickets-12-8-2026/event/107667948",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1640,7 +1640,7 @@
         "event_id": "107667961",
         "url": "https://www.stubhub.ie/victoria-monet-las-vegas-tickets-12-9-2026/event/107667961",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1912,7 +1912,7 @@
         "event_id": "107668337",
         "url": "https://www.stubhub.ie/victoria-monet-sacramento-tickets-12-16-2026/event/107668337",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2001,7 +2001,7 @@
         "event_id": "107667972",
         "url": "https://www.stubhub.ie/victoria-monet-san-francisco-tickets-12-17-2026/event/107667972",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },

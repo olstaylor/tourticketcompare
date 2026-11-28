@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8297417",
+        "url": "https://www.ticketnetwork.com/en/p/8297417",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dVZ_K3FnvKJ",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8297417"
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk",
@@ -152,11 +160,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8360705",
+        "url": "https://www.ticketnetwork.com/en/p/8360705",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_p1AKA02",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8360705"
   },
   {
     "id": "tm-jesse-joy-2027-denver-z7r9jz1aa7ta9",
@@ -205,11 +221,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8344027",
+        "url": "https://www.ticketnetwork.com/en/p/8344027",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7tA9",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344027"
   },
   {
     "id": "tm-jesse-joy-2027-salt-lake-city-g5vzz_4rglxt0",
@@ -258,11 +282,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341828",
+        "url": "https://www.ticketnetwork.com/en/p/8341828",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_4rGlxT0",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341828"
   },
   {
     "id": "tm-jesse-joy-2027-vancouver-1aozk4pgkdpvrxx",
@@ -311,11 +343,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341840",
+        "url": "https://www.ticketnetwork.com/en/p/8341840",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4pGkdpvRxx",
     "timezone": "America/Vancouver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341840"
   },
   {
     "id": "tm-jesse-joy-2027-seattle-vvg1hz_4qh7qx2",
@@ -364,11 +404,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341830",
+        "url": "https://www.ticketnetwork.com/en/p/8341830",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_4QH7qx2",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341830"
   },
   {
     "id": "tm-jesse-joy-2027-portland-z7r9jz1aa7tax",
@@ -417,11 +465,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341824",
+        "url": "https://www.ticketnetwork.com/en/p/8341824",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7tAx",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341824"
   },
   {
     "id": "tm-jesse-joy-2027-san-francisco-g5vyz_49awpki",
@@ -470,11 +526,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341831",
+        "url": "https://www.ticketnetwork.com/en/p/8341831",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_49aWPki",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341831"
   },
   {
     "id": "tm-jesse-joy-2027-inglewood-vvg1iz_4qj-hf6",
@@ -523,11 +587,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341833",
+        "url": "https://www.ticketnetwork.com/en/p/8341833",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4QJ-hF6",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341833"
   },
   {
     "id": "tm-jesse-joy-2027-san-diego-vvg1iz_42__5-z",
@@ -576,11 +648,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341836",
+        "url": "https://www.ticketnetwork.com/en/p/8341836",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_42__5-Z",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341836"
   },
   {
     "id": "tm-jesse-joy-2027-phoenix-1a_zk49gkehwa5y",
@@ -629,11 +709,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341837",
+        "url": "https://www.ticketnetwork.com/en/p/8341837",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk49GkeHwa5Y",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341837"
   },
   {
     "id": "tm-jesse-joy-2027-austin-z7r9jz1aa7ta0",
@@ -682,11 +770,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8344038",
+        "url": "https://www.ticketnetwork.com/en/p/8344038",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7tA0",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344038"
   },
   {
     "id": "tm-jesse-joy-2027-san-antonio-z7r9jz1aa7i0v",
@@ -735,11 +831,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8342260",
+        "url": "https://www.ticketnetwork.com/en/p/8342260",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7I0V",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342260"
   },
   {
     "id": "tm-jesse-joy-2027-irving-vvg1yz_4rwyaaa",
@@ -788,11 +892,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341838",
+        "url": "https://www.ticketnetwork.com/en/p/8341838",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_4rwyaaA",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341838"
   },
   {
     "id": "tm-jesse-joy-2027-hidalgo-g5diz_4hxzbtf",
@@ -841,11 +953,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8341839",
+        "url": "https://www.ticketnetwork.com/en/p/8341839",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_4hxZbtf",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341839"
   },
   {
     "id": "tm-jesse-joy-2027-sugar-land-z7r9jz1aa7tat",
@@ -894,11 +1014,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349736",
+        "url": "https://www.ticketnetwork.com/en/p/8349736",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7tAt",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349736"
   },
   {
     "id": "tm-jesse-joy-2027-rosemont-vv178z_4gkszzb_c",
@@ -947,11 +1075,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8357186",
+        "url": "https://www.ticketnetwork.com/en/p/8357186",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv178Z_4GkSZZB_c",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357186"
   },
   {
     "id": "tm-jesse-joy-2027-charlotte-g5evz_4mvou5r",
@@ -1000,11 +1136,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8354519",
+        "url": "https://www.ticketnetwork.com/en/p/8354519",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_4MvOu5r",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8354519"
   },
   {
     "id": "tm-jesse-joy-2027-miami-vvg1vz_4tlc1eo",
@@ -1053,11 +1197,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8354518",
+        "url": "https://www.ticketnetwork.com/en/p/8354518",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_4TLC1eO",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8354518"
   },
   {
     "id": "tm-jesse-joy-2027-new-york-k7vgf_p2reggh",
@@ -1106,11 +1258,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8356170",
+        "url": "https://www.ticketnetwork.com/en/p/8356170",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_p2reGgH",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356170"
   },
   {
     "id": "tm-jesse-joy-2027-elizabeth-k7vgf_p2orw7r",

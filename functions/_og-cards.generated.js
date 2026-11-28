@@ -380,6 +380,7 @@ export const OG_CARDS = {
   "/artists/jay-z": {"url":"/og/artists-jay-z.png","alt":"Tickets & tour dates: JAY-Z"},
   "/artists/jelly-roll": {"url":"/og/artists-jelly-roll.png","alt":"Tickets & tour dates: Jelly Roll"},
   "/artists/jesse-joy": {"url":"/og/artists-jesse-joy.png","alt":"Tickets & tour dates: Jesse & Joy"},
+  "/artists/jesse-joy/tickets/ciudad-de-m-xico-mexico": {"url":"/og/artists-jesse-joy-tickets-ciudad-de-m-xico-mexico.png","alt":"Tickets: Jesse & Joy in Ciudad de México"},
   "/artists/jhene-aiko": {"url":"/og/artists-jhene-aiko.png","alt":"Tickets & tour dates: Jhene Aiko"},
   "/artists/jhene-aiko/presale": {"url":"/og/artists-jhene-aiko-presale.png","alt":"Presale: Jhene Aiko"},
   "/artists/jhene-aiko/ticket-prices": {"url":"/og/artists-jhene-aiko-ticket-prices.png","alt":"Ticket prices: Jhene Aiko"},

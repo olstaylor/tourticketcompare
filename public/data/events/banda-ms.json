@@ -60,13 +60,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107148354",
+        "url": "https://www.stubhub.ie/banda-ms-rosemont-tickets-5-15-2027/event/107148354",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv118Z_638o0at",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7826027",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826027/Banda-MS-tickets-Sat-May-15-2027-Allstate-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826027/Banda-MS-tickets-Sat-May-15-2027-Allstate-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/banda-ms-rosemont-tickets-5-15-2027/event/107148354"
   },
   {
     "id": "tm-banda-ms-2027-highland-z7r9jz1a7o8ao",
@@ -267,13 +275,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107148353",
+        "url": "https://www.stubhub.ie/banda-ms-newark-tickets-6-25-2027/event/107148353",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkoVGkd6vXHC",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7826031",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826031/Banda-MS-tickets-Fri-Jun-25-2027-Prudential-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826031/Banda-MS-tickets-Fri-Jun-25-2027-Prudential-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/banda-ms-newark-tickets-6-25-2027/event/107148353"
   },
   {
     "id": "tm-banda-ms-2027-hartford-z7r9jz1a7x7pf",
@@ -612,13 +628,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107155438",
+        "url": "https://www.stubhub.ie/banda-ms-phoenix-tickets-9-18-2027/event/107155438",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkosGkderzs4",
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7826175",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826175/Banda-MS-tickets-Sat-Sep-18-2027-Mortgage-Matchup-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7826175/Banda-MS-tickets-Sat-Sep-18-2027-Mortgage-Matchup-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/banda-ms-phoenix-tickets-9-18-2027/event/107155438"
   },
   {
     "id": "tm-banda-ms-2027-duluth-vvg1zz_kwxp_se",

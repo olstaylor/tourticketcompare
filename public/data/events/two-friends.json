@@ -345,6 +345,13 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686377",
+        "url": "https://www.stubhub.ie/two-friends-morrison-tickets-4-30-2027/event/107686377",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA76-A",
@@ -354,7 +361,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319843"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319843",
+    "stubhub_international_url": "https://www.stubhub.ie/two-friends-morrison-tickets-4-30-2027/event/107686377"
   },
   {
     "id": "tm-two-friends-2027-saint-louis-1a-zk4pgkdsvsmy",
@@ -1122,7 +1130,7 @@
         "event_id": "107681904",
         "url": "https://www.stubhub.ie/two-friends-boston-tickets-5-29-2027/event/107681904",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },

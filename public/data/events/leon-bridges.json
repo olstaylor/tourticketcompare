@@ -306,7 +306,7 @@
         "event_id": "107682634",
         "url": "https://www.stubhub.ie/leon-bridges-fort-worth-tickets-4-23-2027/event/107682634",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -449,7 +449,7 @@
         "event_id": "107683577",
         "url": "https://www.stubhub.ie/leon-bridges-new-york-tickets-5-1-2027/event/107683577",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -853,7 +853,7 @@
         "event_id": "107672226",
         "url": "https://www.stubhub.ie/leon-bridges-boston-tickets-7-24-2027/event/107672226",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1080,7 +1080,7 @@
         "event_id": "107672227",
         "url": "https://www.stubhub.ie/leon-bridges-seattle-tickets-8-13-2027/event/107672227",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1884,7 +1884,7 @@
         "event_id": "107672228",
         "url": "https://www.stubhub.ie/leon-bridges-austin-tickets-9-24-2027/event/107672228",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1966,7 +1966,7 @@
         "event_id": "107672229",
         "url": "https://www.stubhub.ie/leon-bridges-houston-tickets-9-25-2027/event/107672229",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -2206,6 +2206,13 @@
         "verified": true,
         "last_verified_at": "2026-11-27",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686399",
+        "url": "https://www.stubhub.ie/leon-bridges-morrison-tickets-8-3-2027/event/107686399",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7dvK",
@@ -2213,7 +2220,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8313527",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8313527/Leon-Bridges-tickets-Tue-Aug-3-2027-Red-Rocks-Amphitheatre",
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-morrison-tickets-8-3-2027/event/107686399"
   },
   {
     "id": "tm-leon-bridges-2027-vancouver-z7r9jz1aa7dr6",
@@ -2477,7 +2485,7 @@
         "event_id": "107680645",
         "url": "https://www.stubhub.ie/leon-bridges-tickets-ciudad-de-mexico-teatro-metropolitan-24-3-2027/event/107680645",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2727,7 +2735,7 @@
         "event_id": "107683829",
         "url": "https://www.stubhub.ie/leon-bridges-tickets-manchester-o2-apollo-manchester-11-6-2027/event/107683829",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2794,7 +2802,7 @@
         "event_id": "107683828",
         "url": "https://www.stubhub.ie/leon-bridges-tickets-bristol-the-prospect-building-15-6-2027/event/107683828",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2861,7 +2869,7 @@
         "event_id": "107682843",
         "url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-17-6-2027/event/107682843",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2923,6 +2931,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107682831",
+        "url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-18-6-2027/event/107682831",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdbZ_pGkgzQsYX",
@@ -2933,7 +2948,8 @@
       "CEREMONY OF ROSES UK LTD ON BEHALF OF LEON BRIDGES"
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-18-6-2027/event/107682831"
   },
   {
     "id": "tm-leon-bridges-2027-birmingham-g5dzz_peyxywx",

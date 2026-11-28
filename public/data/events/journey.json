@@ -1782,11 +1782,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107170293",
-        "url": "https://www.stubhub.ie/journey-las-vegas-tickets-11-27-2026/event/107170293",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
         "event_id": null,
@@ -1800,7 +1800,7 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7956855/Journey-tickets-Fri-Nov-27-2026-MGM-Grand-Garden-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/journey-las-vegas-tickets-11-27-2026/event/107170293",
+    "stubhub_international_url": "",
     "ticketnetwork_url": "",
     "genre": "Rock"
   },
@@ -1863,7 +1863,7 @@
         "event_id": "107169142",
         "url": "https://www.stubhub.ie/journey-san-francisco-tickets-11-28-2026/event/107169142",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {

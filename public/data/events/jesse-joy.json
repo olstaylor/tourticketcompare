@@ -60,13 +60,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107670951",
+        "url": "https://www.stubhub.ie/jesse-and-joy-tickets-mexico-city-auditorio-nacional-6-12-2026/event/107670951",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dVZ_K3FnvKJ",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8297417",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8297417/Jesse-Joy-tickets-Sun-Dec-6-2026-Auditorio-Nacional-Mexico"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8297417/Jesse-Joy-tickets-Sun-Dec-6-2026-Auditorio-Nacional-Mexico",
+    "stubhub_international_url": "https://www.stubhub.ie/jesse-and-joy-tickets-mexico-city-auditorio-nacional-6-12-2026/event/107670951"
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk",
@@ -665,13 +673,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107678906",
+        "url": "https://www.stubhub.ie/jesse-and-joy-inglewood-tickets-4-17-2027/event/107678906",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4QJ-hF6",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8341833",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8341833/Jesse-Joy-tickets-Sat-Apr-17-2027-YouTube-Theater-at-Hollywood-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8341833/Jesse-Joy-tickets-Sat-Apr-17-2027-YouTube-Theater-at-Hollywood-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/jesse-and-joy-inglewood-tickets-4-17-2027/event/107678906"
   },
   {
     "id": "tm-jesse-joy-2027-san-diego-vvg1iz_42__5-z",
@@ -1140,13 +1156,21 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107685755",
+        "url": "https://www.stubhub.ie/jesse-and-joy-sugar-land-tickets-5-2-2027/event/107685755",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7tAt",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349736",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349736/Jesse-Joy-tickets-Sun-May-2-2027-Smart-Financial-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349736/Jesse-Joy-tickets-Sun-May-2-2027-Smart-Financial-Centre",
+    "stubhub_international_url": "https://www.stubhub.ie/jesse-and-joy-sugar-land-tickets-5-2-2027/event/107685755"
   },
   {
     "id": "tm-jesse-joy-2027-rosemont-vv178z_4gkszzb_c",

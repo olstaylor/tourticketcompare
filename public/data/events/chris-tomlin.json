@@ -1037,6 +1037,13 @@
         "verified": true,
         "last_verified_at": "2026-11-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686389",
+        "url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA9vg",
@@ -1047,6 +1054,7 @@
     ],
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8379101",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389"
   }
 ]

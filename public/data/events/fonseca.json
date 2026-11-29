@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324778",
+        "url": "https://www.ticketnetwork.com/en/p/8324778",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fVAQqCC",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324778"
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324779",
+        "url": "https://www.ticketnetwork.com/en/p/8324779",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fUM0Kyp",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324779"
   },
   {
     "id": "tm-fonseca-2027-washington-1avfz_fgkug4bc2",
@@ -152,11 +168,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324780",
+        "url": "https://www.ticketnetwork.com/en/p/8324780",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_fGkUg4bc2",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780"
   },
   {
     "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
@@ -205,11 +229,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324781",
+        "url": "https://www.ticketnetwork.com/en/p/8324781",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_fGkUbVkIc",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324781"
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -258,11 +290,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324782",
+        "url": "https://www.ticketnetwork.com/en/p/8324782",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_fJROefM",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782"
   },
   {
     "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
@@ -311,11 +351,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324783",
+        "url": "https://www.ticketnetwork.com/en/p/8324783",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fwWAlvd",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783"
   },
   {
     "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
@@ -364,11 +412,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8326385",
+        "url": "https://www.ticketnetwork.com/en/p/8326385",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q_",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326385"
   },
   {
     "id": "tm-fonseca-2027-oklahoma-city-z7r9jz1aa7ffa",
@@ -417,11 +473,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8326388",
+        "url": "https://www.ticketnetwork.com/en/p/8326388",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7ffA",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326388"
   },
   {
     "id": "tm-fonseca-2027-saint-louis-1ae7z_fgkzw6yfu",
@@ -470,11 +534,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324784",
+        "url": "https://www.ticketnetwork.com/en/p/8324784",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Ae7Z_fGkzw6yfu",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324784"
   },
   {
     "id": "tm-fonseca-2027-miami-vvg1vz_fse-9ok",
@@ -523,11 +595,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324785",
+        "url": "https://www.ticketnetwork.com/en/p/8324785",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fSe-9oK",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785"
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -576,11 +656,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324786",
+        "url": "https://www.ticketnetwork.com/en/p/8324786",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_fGkUSH0fe",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786"
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -629,11 +717,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324787",
+        "url": "https://www.ticketnetwork.com/en/p/8324787",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_fDN7_n7",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787"
   },
   {
     "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
@@ -735,11 +831,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8326606",
+        "url": "https://www.ticketnetwork.com/en/p/8326606",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q4",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326606"
   },
   {
     "id": "tm-fonseca-2027-el-cajon-vvg1iz_fedgy44",
@@ -788,11 +892,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8324789",
+        "url": "https://www.ticketnetwork.com/en/p/8324789",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fEdgy44",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324789"
   },
   {
     "id": "tm-fonseca-2027-san-jose-g5vyz_fv-6dki",
@@ -841,10 +953,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8325296",
+        "url": "https://www.ticketnetwork.com/en/p/8325296",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fV-6dKI",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296"
   }
 ]

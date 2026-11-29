@@ -1759,11 +1759,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214364",
-        "url": "https://www.ticketnetwork.com/en/p/8214364",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214364",
@@ -1776,7 +1776,7 @@
     "ticketmaster_discovery_event_id": "1Av0Z_8GkMoA_Ep",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214364",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214364/Jonas-Brothers-tickets-Fri-Nov-27-2026-Desert-Diamond-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1815,7 +1815,7 @@
         "event_id": 18503912,
         "url": "https://seatgeek.com/jonas-brothers-tickets/las-vegas-nevada-mgm-grand-garden-arena-2026-11-28-7-30-pm/concert/18503912",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1836,7 +1836,7 @@
         "event_id": "8214365",
         "url": "https://www.ticketnetwork.com/en/p/8214365",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1850,7 +1850,7 @@
         "event_id": "107490080",
         "url": "https://www.stubhub.ie/jonas-brothers-las-vegas-tickets-11-28-2026/event/107490080",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1917,7 +1917,7 @@
         "event_id": "8214367",
         "url": "https://www.ticketnetwork.com/en/p/8214367",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1991,7 +1991,7 @@
         "event_id": "8214371",
         "url": "https://www.ticketnetwork.com/en/p/8214371",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2005,7 +2005,7 @@
         "event_id": "107482385",
         "url": "https://www.stubhub.ie/jonas-brothers-anaheim-tickets-12-2-2026/event/107482385",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2080,7 +2080,7 @@
         "event_id": "8214373",
         "url": "https://www.ticketnetwork.com/en/p/8214373",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2094,7 +2094,7 @@
         "event_id": "107524089",
         "url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2148,7 +2148,7 @@
         "event_id": 18471182,
         "url": "https://seatgeek.com/jonas-brothers-tickets/salt-lake-city-utah-delta-center-1-2026-12-07-7-30-pm/concert/18471182",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2169,7 +2169,7 @@
         "event_id": "8214374",
         "url": "https://www.ticketnetwork.com/en/p/8214374",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2242,7 +2242,7 @@
         "event_id": "8214376",
         "url": "https://www.ticketnetwork.com/en/p/8214376",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2256,7 +2256,7 @@
         "event_id": "107686302",
         "url": "https://www.stubhub.ie/jonas-brothers-denver-tickets-12-9-2026/event/107686302",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2331,7 +2331,7 @@
         "event_id": "8214378",
         "url": "https://www.ticketnetwork.com/en/p/8214378",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2426,7 +2426,7 @@
         "event_id": "8214380",
         "url": "https://www.ticketnetwork.com/en/p/8214380",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2507,7 +2507,7 @@
         "event_id": "8214382",
         "url": "https://www.ticketnetwork.com/en/p/8214382",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2588,7 +2588,7 @@
         "event_id": "8214384",
         "url": "https://www.ticketnetwork.com/en/p/8214384",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2602,7 +2602,7 @@
         "event_id": "107482396",
         "url": "https://www.stubhub.ie/jonas-brothers-elmont-tickets-12-19-2026/event/107482396",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2656,7 +2656,7 @@
         "event_id": 18503932,
         "url": "https://seatgeek.com/jonas-brothers-tickets/newark-new-jersey-prudential-center-2026-12-21-7-30-pm/concert/18503932",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2677,7 +2677,7 @@
         "event_id": "8214386",
         "url": "https://www.ticketnetwork.com/en/p/8214386",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2691,7 +2691,7 @@
         "event_id": "107482397",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-21-2026/event/107482397",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -2745,7 +2745,7 @@
         "event_id": 18532484,
         "url": "https://seatgeek.com/jonas-brothers-tickets/newark-new-jersey-prudential-center-2026-12-22-7-30-pm/concert/18532484",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2766,7 +2766,7 @@
         "event_id": "8235385",
         "url": "https://www.ticketnetwork.com/en/p/8235385",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2780,7 +2780,7 @@
         "event_id": "107625116",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },

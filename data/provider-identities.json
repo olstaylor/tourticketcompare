@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3164,6 +3164,39 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-11-27 (sanctioned path D): SeatGeek performer 607500 and Ticketmaster attraction K8vZ9174UiV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "jesse-joy",
+      "ticketmaster_attraction_id": "K8vZ917G1wV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/jesse-joy-tickets/artist/1208353",
+      "seatgeek_performer_id": 58307,
+      "seatgeek_artist_url": "https://seatgeek.com/jesse-joy-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-28 (sanctioned path D): SeatGeek performer 58307 and Ticketmaster attraction K8vZ917G1wV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "banda-ms",
+      "ticketmaster_attraction_id": "K8vZ917CCl7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/banda-ms-tickets/artist/1571992",
+      "seatgeek_performer_id": 147231,
+      "seatgeek_artist_url": "https://seatgeek.com/banda-ms-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-28 (sanctioned path D): SeatGeek performer 147231 and Ticketmaster attraction K8vZ917CCl7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "enjambre",
+      "ticketmaster_attraction_id": "K8vZ9175RK7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/enjambre-tickets/artist/957148",
+      "seatgeek_performer_id": 53343,
+      "seatgeek_artist_url": "https://seatgeek.com/enjambre-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-28 (sanctioned path D): SeatGeek performer 53343 and Ticketmaster attraction K8vZ9175RK7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

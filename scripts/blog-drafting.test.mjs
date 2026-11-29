@@ -483,7 +483,8 @@ test('mock issue #1538 compiles as hidden draft; human publication regenerates i
     };
     assert.equal((await render(articlePath)).status, 404);
     assert(!(await (await render('/sitemaps/blog.xml')).text()).includes(articlePath));
-    await fs.writeFile(path.join(temporary, `content/blog/${selected.slug}.md`), result.article.markdown.replace('status: draft', 'status: published'));
+    // Dated today so it stays inside the RSS feed's 50 newest items however many posts the real corpus holds.
+    await fs.writeFile(path.join(temporary, `content/blog/${selected.slug}.md`), result.article.markdown.replace('status: draft', 'status: published').replace(/^date: .*$/m, `date: ${new Date().toISOString().slice(0, 10)}`));
     // Human decision simulated ONLY in this disposable fixture.
     await prepareContent(temporary, selected.slug);
     execute('build-blog-content.mjs');

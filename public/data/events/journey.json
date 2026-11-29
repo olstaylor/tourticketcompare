@@ -1867,11 +1867,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "7956787",
-        "url": "https://www.ticketnetwork.com/en/p/7956787",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_aEOcK9c",
@@ -1879,7 +1879,7 @@
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7956787/Journey-tickets-Sat-Nov-28-2026-Chase-Center",
     "stubhub_international_url": "https://www.stubhub.ie/journey-san-francisco-tickets-11-28-2026/event/107169142",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7956787",
+    "ticketnetwork_url": "",
     "organizer_names": [
       "AEG PRESENTS"
     ],
@@ -1937,7 +1937,7 @@
         "event_id": "8365092",
         "url": "https://www.ticketnetwork.com/en/p/8365092",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2011,7 +2011,7 @@
         "event_id": "8365093",
         "url": "https://www.ticketnetwork.com/en/p/8365093",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

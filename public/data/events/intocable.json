@@ -288,11 +288,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "7876470",
-        "url": "https://www.ticketnetwork.com/en/p/7876470",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107686255",
@@ -307,7 +307,7 @@
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7876470/Intocable-tickets-Sat-Nov-28-2026-Payne-Arena",
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7876470",
+    "ticketnetwork_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/intocable-hidalgo-tickets-11-28-2026/event/107686255"
   },
   {
@@ -369,7 +369,7 @@
         "event_id": "8373879",
         "url": "https://www.ticketnetwork.com/en/p/8373879",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -455,7 +455,7 @@
         "event_id": "8373880",
         "url": "https://www.ticketnetwork.com/en/p/8373880",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -532,7 +532,7 @@
         "event_id": "8373881",
         "url": "https://www.ticketnetwork.com/en/p/8373881",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -621,7 +621,7 @@
         "event_id": "8373882",
         "url": "https://www.ticketnetwork.com/en/p/8373882",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -706,7 +706,7 @@
         "event_id": "8373883",
         "url": "https://www.ticketnetwork.com/en/p/8373883",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -792,7 +792,7 @@
         "event_id": "8373885",
         "url": "https://www.ticketnetwork.com/en/p/8373885",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -877,7 +877,7 @@
         "event_id": "8373887",
         "url": "https://www.ticketnetwork.com/en/p/8373887",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -966,7 +966,7 @@
         "event_id": "8381449",
         "url": "https://www.ticketnetwork.com/en/p/8381449",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1036,7 +1036,7 @@
         "event_id": "8381645",
         "url": "https://www.ticketnetwork.com/en/p/8381645",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

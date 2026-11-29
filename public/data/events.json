@@ -466759,5 +466759,1966 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7MO0",
     "timezone": "America/Chicago",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-duluth-vvg1zz_fvaqqcc",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Atlanta Coliseum",
+    "datetime_iso": "2027-03-20T01:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "0E00654D0569D38E",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/duluth-georgia-atlanta-coliseum-2027-03-19-9-pm/concert/18688857",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00654D0569D38E",
+        "discovery_event_id": "vvG1zZ_fVAQqCC",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_fVAQqCC",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca: Antes Que El Tiempo Se Vaya Tour",
+    "city": "Durham",
+    "country": "United States Of America",
+    "venue": "DPAC",
+    "datetime_iso": "2027-03-21T00:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "2D00654DB7913E56",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-durham-north-carolina-03-20-2027/event/2D00654DB7913E56",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/durham-north-carolina-dpac-durham-performing-arts-center-2027-03-20-8-pm/concert/18688855",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-durham-north-carolina-03-20-2027/event/2D00654DB7913E56",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D00654DB7913E56",
+        "discovery_event_id": "G5eVZ_fUM0Kyp",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-durham-north-carolina-03-20-2027/event/2D00654DB7913E56",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_fUM0Kyp",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-washington-1avfz_fgkug4bc2",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca: Antes Que El Tiempo Se Vaya Tour",
+    "city": "Washington",
+    "country": "United States Of America",
+    "venue": "The Anthem",
+    "datetime_iso": "2027-03-21T23:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "1500654DB5558B4F",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/washington-district-of-columbia-the-anthem-dc-2027-03-21-7-pm/concert/18688856",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500654DB5558B4F",
+        "discovery_event_id": "1AvfZ_fGkUg4bc2",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_fGkUg4bc2",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "Reading",
+    "country": "United States Of America",
+    "venue": "The Santander Performing Arts Center",
+    "datetime_iso": "2027-03-25T00:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "0200654D98D06A2D",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/reading-pennsylvania-santander-performing-arts-center-1-2027-03-24-8-pm/concert/18688860",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200654D98D06A2D",
+        "discovery_event_id": "vv17FZ_fGkUbVkIc",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_fGkUbVkIc",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "Radio City Music Hall",
+    "datetime_iso": "2027-03-26T00:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "3C006549AF802537",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/new-york-new-york-radio-city-music-hall-2027-03-25-8-pm/concert/18688859",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3C006549AF802537",
+        "discovery_event_id": "G5dYZ_fJROefM",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dYZ_fJROefM",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Aztec Theatre",
+    "datetime_iso": "2027-04-01T01:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "3A00654CBD16B043",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/san-antonio-texas-aztec-theatre-2027-03-31-8-pm/concert/18688858",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00654CBD16B043",
+        "discovery_event_id": "G5dIZ_fwWAlvd",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_fwWAlvd",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca",
+    "city": "Grand Prairie",
+    "country": "United States Of America",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-04-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA74Q_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q_",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-04-02-8-pm/concert/18692034",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q_",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA74Q_",
+        "discovery_event_id": "Z7r9jZ1AA74Q_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q_",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-oklahoma-city-z7r9jz1aa7ffa",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Criterion Theater - Oklahoma City",
+    "datetime_iso": "2027-04-04T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7ffA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ffA",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-04-03-7-pm/concert/18692036",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ffA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7ffA",
+        "discovery_event_id": "Z7r9jZ1AA7ffA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ffA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7ffA",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-saint-louis-1ae7z_fgkzw6yfu",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca- Antes Que El Tiempo se Vaya Tour",
+    "city": "Saint Louis",
+    "country": "United States Of America",
+    "venue": "The Factory",
+    "datetime_iso": "2027-04-06T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2100654E321F950D",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2100654E321F950D",
+        "discovery_event_id": "1Ae7Z_fGkzw6yfu",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Ae7Z_fGkzw6yfu",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-miami-vvg1vz_fse-9ok",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "Miami",
+    "country": "United States Of America",
+    "venue": "Kaseya Center",
+    "datetime_iso": "2027-04-11T00:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "0D00654CC2857453",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00654CC2857453",
+        "discovery_event_id": "vvG1VZ_fSe-9oK",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_fSe-9oK",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "Orlando",
+    "country": "United States Of America",
+    "venue": "Kia Center",
+    "datetime_iso": "2027-04-11T23:30:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "2200654DB3F24502",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2200654DB3F24502",
+        "discovery_event_id": "1AeFZ_fGkUSH0fe",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AeFZ_fGkUSH0fe",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca: Antes Que El Tiempo Se Vaya Tour",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "YouTube Theater",
+    "datetime_iso": "2027-04-17T03:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "0A00654EE3119A84",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00654EE3119A84",
+        "discovery_event_id": "vvG1IZ_fDN7_n7",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_fDN7_n7",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca Antes Que El Tiempo Se Vaya Tour",
+    "city": "Chandler",
+    "country": "United States Of America",
+    "venue": "The Showroom at Wild Horse Pass",
+    "datetime_iso": "2027-04-18T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1900654E016AAB1E",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-chandler-arizona-04-17-2027/event/1900654E016AAB1E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-chandler-arizona-04-17-2027/event/1900654E016AAB1E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900654E016AAB1E",
+        "discovery_event_id": "1Av0Z_fGkzvQnir",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-chandler-arizona-04-17-2027/event/1900654E016AAB1E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_fGkzvQnir",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-highland-z7r9jz1aa74q4",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour - Ages 21+",
+    "city": "Highland",
+    "country": "United States Of America",
+    "venue": "Yaamava Theater",
+    "datetime_iso": "2027-04-19T03:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour - Ages 21+",
+    "ticketmaster_event_id": "Z7r9jZ1AA74Q4",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA74Q4",
+        "discovery_event_id": "Z7r9jZ1AA74Q4",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q4",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-el-cajon-vvg1iz_fedgy44",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "El Cajon",
+    "country": "United States Of America",
+    "venue": "The Magnolia",
+    "datetime_iso": "2027-04-21T02:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "0B006549C3D79555",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0B006549C3D79555",
+        "discovery_event_id": "vvG1iZ_fEdgy44",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1iZ_fEdgy44",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-san-jose-g5vyz_fv-6dki",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Fonseca - Antes Que El Tiempo Se Vaya Tour",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "San Jose Civic",
+    "datetime_iso": "2027-04-22T03:00:00Z",
+    "tour_name": "Antes Que El Tiempo Se Vaya Tour",
+    "ticketmaster_event_id": "1C00654D211C34E8",
+    "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00654D211C34E8",
+        "discovery_event_id": "G5vYZ_fV-6dKI",
+        "url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_fV-6dKI",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-denver-g5vzz_fhw9mqx",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas: Norteña Us Tour 2027",
+    "city": "Denver",
+    "country": "United States Of America",
+    "venue": "Paramount Theatre",
+    "datetime_iso": "2027-03-12T03:00:00Z",
+    "tour_name": "Norteña Us Tour 2027",
+    "ticketmaster_event_id": "1E006546F25EE6BE",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/denver-colorado-paramount-theatre-co-2027-03-11-8-pm/concert/18673283",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006546F25EE6BE",
+        "discovery_event_id": "G5vzZ_fhw9mQX",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_fhw9mQX",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-albuquerque-z7r9jz1aa7so8",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas: Norte??a US Tour 2027",
+    "city": "Albuquerque",
+    "country": "United States Of America",
+    "venue": "Isleta Casino and Resort",
+    "datetime_iso": "2027-03-13T03:00:00Z",
+    "tour_name": "Norte??a US Tour 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AA7SO8",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7SO8",
+        "discovery_event_id": "Z7r9jZ1AA7SO8",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7SO8",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-maricopa-16v0z_fjog7v4jh",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas - Norteña Us Tour 2027",
+    "city": "Maricopa",
+    "country": "United States Of America",
+    "venue": "Harrah's Ak-Chin Casino",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "tour_name": "Norteña Us Tour 2027",
+    "ticketmaster_event_id": "1900654991D159BC",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900654991D159BC",
+        "discovery_event_id": "16v0Z_fJoG7V4JH",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16v0Z_fJoG7V4JH",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-tucson-1a_zk46gkdo5grh",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas: Norteña Us Tour 2027 @ Rialto Theatre",
+    "city": "Tucson",
+    "country": "United States Of America",
+    "venue": "Rialto Theatre-Tucson",
+    "datetime_iso": "2027-03-17T03:00:00Z",
+    "tour_name": "Norteña Us Tour 2027 @ Rialto Theatre",
+    "ticketmaster_event_id": "19006547E02CC79B",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/tucson-arizona-rialto-theatre-2027-03-16-8-pm/concert/18673359",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006547E02CC79B",
+        "discovery_event_id": "1A_Zk46GkdO5Grh",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk46GkdO5Grh",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-el-paso-vvg1yz_fnpvw9z",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas - Nortena US Tour 2027",
+    "city": "El Paso",
+    "country": "United States Of America",
+    "venue": "The Plaza Theatre Performing Arts Center",
+    "datetime_iso": "2027-03-18T02:00:00Z",
+    "tour_name": "Nortena US Tour 2027",
+    "ticketmaster_event_id": "0C006548E5D3D5C0",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/el-paso-texas-the-plaza-theatre-performing-arts-center-2027-03-17-8-pm/concert/18673319",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006548E5D3D5C0",
+        "discovery_event_id": "vvG1YZ_fNPVW9Z",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_fNPVW9Z",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-san-antonio-g5diz_feynzig",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas - Norteña Us Tour 2027",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Aztec Theatre",
+    "datetime_iso": "2027-03-20T01:00:00Z",
+    "tour_name": "Norteña Us Tour 2027",
+    "ticketmaster_event_id": "3A006549F9AB8B0C",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/san-antonio-texas-aztec-theatre-2027-03-19-8-pm/concert/18674198",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006549F9AB8B0C",
+        "discovery_event_id": "G5dIZ_fEynziG",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_fEynziG",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-houston-g5diz_f6ohj0w",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas - Norteña Us Tour 2027",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "Hobby Center",
+    "datetime_iso": "2027-03-21T01:00:00Z",
+    "tour_name": "Norteña Us Tour 2027",
+    "ticketmaster_event_id": "3A006541D1F26932",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/houston-texas-sarofim-hall-at-the-hobby-center-2027-03-20-8-pm/concert/18672659",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006541D1F26932",
+        "discovery_event_id": "G5dIZ_f6oHJ0w",
+        "url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_f6oHJ0w",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-dallas-z7r9jz1aa7kav",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas",
+    "city": "Dallas",
+    "country": "United States Of America",
+    "venue": "The Bomb Factory",
+    "datetime_iso": "2027-03-22T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7Kav",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/dallas-texas-the-bomb-factory-dallas-2027-03-21-8-pm/concert/18688795",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7Kav",
+        "discovery_event_id": "Z7r9jZ1AA7Kav",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7Kav",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-oklahoma-city-z7r9jz1aa7kfk",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "NORTE??A US TOUR 2027",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Criterion Theater - Oklahoma City",
+    "datetime_iso": "2027-03-24T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7KFk",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFk",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-03-23-8-pm/concert/18688796",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFk",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7KFk",
+        "discovery_event_id": "Z7r9jZ1AA7KFk",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFk",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7KFk",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-austin-z7r9jz1aa7kfe",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Austin City Limits Live at The Moody Theater",
+    "datetime_iso": "2027-03-27T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7KFE",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-03-26-8-pm/concert/18688793",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7KFE",
+        "discovery_event_id": "Z7r9jZ1AA7KFE",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7KFE",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-julieta-venegas-2027-mcallen-g5diz_kslbp81",
+    "artist_slug": "julieta-venegas",
+    "artist_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas",
+    "city": "McAllen",
+    "country": "United States Of America",
+    "venue": "McAllen Performing Arts Center",
+    "datetime_iso": "2027-03-28T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A00653CEB61640A",
+    "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00653CEB61640A",
+        "discovery_event_id": "G5dIZ_KSlbp81",
+        "url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_KSlbp81",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2026-hidalgo-g5diz_23smn63",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Hidalgo",
+    "country": "United States Of America",
+    "venue": "Payne Arena",
+    "datetime_iso": "2026-11-30T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A0064F4B3DEA1D2",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A0064F4B3DEA1D2",
+        "discovery_event_id": "G5dIZ_23SMn63",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_23SMn63",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2026-ciudad-de-mexico-g5dvz_8uhrj5f",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Auditorio Nacional",
+    "datetime_iso": "2026-12-02T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3D00650DBC7A62D4",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3D00650DBC7A62D4",
+        "discovery_event_id": "G5dVZ_8UHrJ5f",
+        "url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dVZ_8UHrJ5f",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-san-jose-g5vyz_8rmvl2x",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-04-16T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C00650BF7D1F3E2",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-jose-california-sap-center-at-san-jose-2027-04-15-8-pm/concert/18507208",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00650BF7D1F3E2",
+        "discovery_event_id": "G5vYZ_8RMVL2x",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_8RMVL2x",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "San Diego",
+    "country": "United States Of America",
+    "venue": "The Rady Shell at Jacobs Park",
+    "datetime_iso": "2027-04-19T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A00650C149FD8CB",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00650C149FD8CB",
+        "discovery_event_id": "vvG1IZ_8YfEWN5",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_8YfEWN5",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900650ED430DA8E",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900650ED430DA8E",
+        "discovery_event_id": "vv170Z_8GkDfGunC",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_8GkDfGunC",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Glendale",
+    "country": "United States Of America",
+    "venue": "Desert Diamond Arena",
+    "datetime_iso": "2027-04-25T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1900650EB92CA8F9",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900650EB92CA8F9",
+        "discovery_event_id": "1Av0Z_8GkBy51Ny",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_8GkBy51Ny",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-el-paso-vvg1yz_8bft9nm",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "El Paso",
+    "country": "United States Of America",
+    "venue": "GECU Arena at the Don Haskins Center",
+    "datetime_iso": "2027-04-26T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C00650E94A57AAE",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C00650E94A57AAE",
+        "discovery_event_id": "vvG1YZ_8Bft9nm",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_8Bft9nm",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-05-02T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006506BA39BA05",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006506BA39BA05",
+        "discovery_event_id": "vv1A7ZkfkGkeBChIA",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7ZkfkGkeBChIA",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Fairfax",
+    "country": "United States Of America",
+    "venue": "EagleBank Arena",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500650CDABCCF86",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500650CDABCCF86",
+        "discovery_event_id": "1AvfZ_8GkSQRGXk",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_8GkSQRGXk",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yuri-2027-newark-vv17fz_8gkbyf1ne",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-05-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0200650EB920AAA7",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200650EB920AAA7",
+        "discovery_event_id": "vv17FZ_8GkByF1nE",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_8GkByF1nE",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

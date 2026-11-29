@@ -1,7 +1,7 @@
 ---
-title: Is Vivid Seats Legit? What the Guarantee Covers
+title: Is Vivid Seats Legit? Is It Safe to Buy From?
 h1: Is Vivid Seats legit, and is it safe to buy from?
-description: Is Vivid Seats legit? What it is, who sets its prices, what its published guarantee covers, cancelled and postponed events, and checks before buying.
+description: Yes, Vivid Seats is a real resale marketplace, but not the box office. Who sets prices, what its protection covers, cancelled shows and how to spot a fake.
 status: published
 date_published: 2026-09-25
 comparison_providers:

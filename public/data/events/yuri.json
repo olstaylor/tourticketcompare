@@ -60,13 +60,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490087",
+        "url": "https://www.stubhub.ie/yuri-hidalgo-tickets-11-29-2026/event/107490087",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_23SMn63",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214682",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214682/Yuri-tickets-Sun-Nov-29-2026-Payne-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214682/Yuri-tickets-Sun-Nov-29-2026-Payne-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-hidalgo-tickets-11-29-2026/event/107490087"
   },
   {
     "id": "tm-yuri-2026-ciudad-de-mexico-g5dvz_8uhrj5f",
@@ -129,13 +137,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482718",
+        "url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dVZ_8UHrJ5f",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8279651",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8279651/Yuri-tickets-Tue-Dec-1-2026-Auditorio-Nacional-Mexico"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8279651/Yuri-tickets-Tue-Dec-1-2026-Auditorio-Nacional-Mexico",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718"
   },
   {
     "id": "tm-yuri-2027-san-jose-g5vyz_8rmvl2x",
@@ -198,13 +214,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490088",
+        "url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8RMVL2x",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214683",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214683/Yuri-tickets-Thu-Apr-15-2027-SAP-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214683/Yuri-tickets-Thu-Apr-15-2027-SAP-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088"
   },
   {
     "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
@@ -267,13 +291,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482425",
+        "url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_8YfEWN5",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214684",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214684/Yuri-tickets-Sun-Apr-18-2027-The-Rady-Shell-at-Jacobs-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214684/Yuri-tickets-Sun-Apr-18-2027-The-Rady-Shell-at-Jacobs-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425"
   },
   {
     "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
@@ -336,13 +368,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490089",
+        "url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_8GkDfGunC",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214686",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214686/Yuri-tickets-Fri-Apr-23-2027-Toyota-Arena-Ontario"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214686/Yuri-tickets-Fri-Apr-23-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089"
   },
   {
     "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
@@ -405,13 +445,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482976",
+        "url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_8GkBy51Ny",
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214687",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214687/Yuri-tickets-Sat-Apr-24-2027-Desert-Diamond-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214687/Yuri-tickets-Sat-Apr-24-2027-Desert-Diamond-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976"
   },
   {
     "id": "tm-yuri-2027-el-paso-vvg1yz_8bft9nm",
@@ -474,13 +522,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482426",
+        "url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_8Bft9nm",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214688",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214688/Yuri-tickets-Sun-Apr-25-2027-Don-Haskins-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214688/Yuri-tickets-Sun-Apr-25-2027-Don-Haskins-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426"
   },
   {
     "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
@@ -543,13 +599,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482427",
+        "url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkfkGkeBChIA",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214689",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214689/Yuri-tickets-Sat-May-1-2027-Rosemont-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214689/Yuri-tickets-Sat-May-1-2027-Rosemont-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427"
   },
   {
     "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",
@@ -681,12 +745,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482862",
+        "url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_8GkByF1nE",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214691",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214691/Yuri-tickets-Sun-May-9-2027-Prudential-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214691/Yuri-tickets-Sun-May-9-2027-Prudential-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862"
   }
 ]

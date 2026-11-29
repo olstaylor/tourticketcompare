@@ -1750,11 +1750,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107482320",
-        "url": "https://www.stubhub.ie/steve-lacy-seattle-tickets-11-28-2026/event/107482320",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_8pK8E2L",
@@ -1762,7 +1762,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/steve-lacy-seattle-tickets-11-28-2026/event/107482320",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1835,7 +1835,7 @@
         "event_id": "107482321",
         "url": "https://www.stubhub.ie/steve-lacy-tickets-vancouver-ubc-doug-mitchell-thunderbird-sports-centre-11-30-2026/event/107482321",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1920,7 +1920,7 @@
         "event_id": "107685096",
         "url": "https://www.stubhub.ie/steve-lacy-tickets-london-the-o2-arena-26-4-2027/event/107685096",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1999,7 +1999,7 @@
         "event_id": "107686415",
         "url": "https://www.stubhub.ie/steve-lacy-tickets-london-the-o2-arena-27-4-2027/event/107686415",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

@@ -198,13 +198,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674953",
+        "url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_fGkUg4bc2",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953"
   },
   {
     "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
@@ -336,13 +344,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674952",
+        "url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_fJROefM",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952"
   },
   {
     "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
@@ -405,13 +421,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674951",
+        "url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fwWAlvd",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951"
   },
   {
     "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
@@ -681,13 +705,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674168",
+        "url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fSe-9oK",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168"
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -750,13 +782,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674852",
+        "url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_fGkUSH0fe",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852"
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -819,13 +859,21 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674857",
+        "url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_fDN7_n7",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857"
   },
   {
     "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
@@ -1079,12 +1127,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674950",
+        "url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fV-6dKI",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic",
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950"
   }
 ]

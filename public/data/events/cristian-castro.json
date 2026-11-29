@@ -290,11 +290,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107138182",
-        "url": "https://www.stubhub.ie/cristian-castro-los-angeles-tickets-11-28-2026/event/107138182",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7-f4V",
@@ -303,7 +303,7 @@
     "ticketnetwork_url": "",
     "genre": "World",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/cristian-castro-los-angeles-tickets-11-28-2026/event/107138182"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-cristian-castro-2027-denver-z7r9jz1a7-boz",
@@ -515,7 +515,7 @@
         "event_id": "107417431",
         "url": "https://www.stubhub.ie/cristian-castro-anaheim-tickets-2-12-2027/event/107417431",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -808,7 +808,7 @@
         "event_id": "107446233",
         "url": "https://www.stubhub.ie/cristian-castro-orlando-tickets-3-12-2027/event/107446233",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -886,7 +886,7 @@
         "event_id": "107417433",
         "url": "https://www.stubhub.ie/cristian-castro-miami-tickets-3-13-2027/event/107417433",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

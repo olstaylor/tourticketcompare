@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324778",
+        "url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fVAQqCC",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324778"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324778",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum"
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -114,12 +122,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324779",
+        "url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fUM0Kyp",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324779"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324779",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center"
   },
   {
     "id": "tm-fonseca-2027-washington-1avfz_fgkug4bc2",
@@ -175,12 +191,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324780",
+        "url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_fGkUg4bc2",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC"
   },
   {
     "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
@@ -236,12 +260,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324781",
+        "url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_fGkUbVkIc",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324781"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324781",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center"
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -297,12 +329,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324782",
+        "url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_fJROefM",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall"
   },
   {
     "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
@@ -358,12 +398,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324783",
+        "url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fwWAlvd",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre"
   },
   {
     "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
@@ -419,12 +467,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8326385",
+        "url": "https://www.ticketliquidator.com/tickets/8326385/Fonseca-tickets-Fri-Apr-2-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q_",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326385"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326385",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8326385/Fonseca-tickets-Fri-Apr-2-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie"
   },
   {
     "id": "tm-fonseca-2027-oklahoma-city-z7r9jz1aa7ffa",
@@ -480,12 +536,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8326388",
+        "url": "https://www.ticketliquidator.com/tickets/8326388/Fonseca-tickets-Sat-Apr-3-2027-The-Criterion-Oklahoma-City",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7ffA",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326388"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326388",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8326388/Fonseca-tickets-Sat-Apr-3-2027-The-Criterion-Oklahoma-City"
   },
   {
     "id": "tm-fonseca-2027-saint-louis-1ae7z_fgkzw6yfu",
@@ -541,12 +605,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324784",
+        "url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Ae7Z_fGkzw6yfu",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324784"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324784",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield"
   },
   {
     "id": "tm-fonseca-2027-miami-vvg1vz_fse-9ok",
@@ -602,12 +674,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324785",
+        "url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fSe-9oK",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center"
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -663,12 +743,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324786",
+        "url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_fGkUSH0fe",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center"
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -724,12 +812,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324787",
+        "url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_fDN7_n7",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park"
   },
   {
     "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
@@ -838,12 +934,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8326606",
+        "url": "https://www.ticketliquidator.com/tickets/8326606/Fonseca-tickets-Sun-Apr-18-2027-Yaamava-Theater-at-Yaamava-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA74Q4",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326606"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326606",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8326606/Fonseca-tickets-Sun-Apr-18-2027-Yaamava-Theater-at-Yaamava-Resort-Casino"
   },
   {
     "id": "tm-fonseca-2027-el-cajon-vvg1iz_fedgy44",
@@ -899,12 +1003,20 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8324789",
+        "url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fEdgy44",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324789"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324789",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center"
   },
   {
     "id": "tm-fonseca-2027-san-jose-g5vyz_fv-6dki",
@@ -960,11 +1072,19 @@
         "verified": true,
         "last_verified_at": "2026-11-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325296",
+        "url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fV-6dKI",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic"
   }
 ]

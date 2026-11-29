@@ -740,7 +740,7 @@
     "ticketmaster_event_id": "0F00650BD3A8B790",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-portland-oregon-11-28-2026/event/0F00650BD3A8B790",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/portland-oregon-moda-center-2026-11-28-3-30-pm/concert/18573385",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-portland-moda-center-11-28-2026/production/7536555",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-portland-oregon-11-28-2026/event/0F00650BD3A8B790",
     "last_verified_at": "2026-11-24",
@@ -762,11 +762,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536555,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-portland-moda-center-11-28-2026/production/7536555",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1448,7 +1448,7 @@
     "ticketmaster_event_id": "3500657ABBC28A30",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-06-2027/event/3500657ABBC28A30",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-8-2027/production/7939391",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-06-2027/event/3500657ABBC28A30",
     "last_verified_at": "2026-11-27",
@@ -1470,11 +1470,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7939391,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-8-2027/production/7939391",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

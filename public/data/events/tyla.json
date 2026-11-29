@@ -1450,7 +1450,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-tampa-yuengling-center-12-5-2026--concerts-pop/production/7347449",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-tampa-florida-12-05-2026/event/0D0064F8A77562E6",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1510,13 +1510,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164840",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164840/Tyla-tickets-Sat-Dec-5-2026-The-Yuengling-Center",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-tampa-tickets-12-5-2026/event/107460130",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T14:00:00Z",
-        "end": "2026-11-29T03:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

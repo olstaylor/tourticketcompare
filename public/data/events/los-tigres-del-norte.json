@@ -1464,7 +1464,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-seattle-wamu-theater---seattle-5-21-2027/production/7794956",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-seattle-washington-05-21-2027/event/0F00655E394938A0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1524,6 +1524,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-05T17:00:00Z",
         "end": "2027-05-21T00:00:00Z"
+      },
+      {
+        "name": "20% off",
+        "start": "2026-11-28T22:30:00Z",
+        "end": "2026-12-01T07:59:00Z"
       }
     ],
     "ticket_limit": 8,

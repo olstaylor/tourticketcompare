@@ -916,7 +916,7 @@
     "ticketmaster_event_id": "1100657397009392",
     "ticketmaster_url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-abbotsford-british-columbia-08-24-2027/event/1100657397009392",
     "seatgeek_url": "https://seatgeek.com/the-doobie-brothers-tickets/abbotsford-canada-rogers-forum-2027-08-24-8-pm/concert/18867609",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/doobie-brothers-tickets-abbotsford-rogers-forum-8-24-2027/production/7921891",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-abbotsford-british-columbia-08-24-2027/event/1100657397009392",
     "last_verified_at": "2026-11-28",
@@ -938,11 +938,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7921891,
+        "url": "https://www.vividseats.com/doobie-brothers-tickets-abbotsford-rogers-forum-8-24-2027/production/7921891",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1886,11 +1886,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107151195",
-        "url": "https://www.stubhub.ie/blue-october-irving-tickets-11-28-2026/event/107151195",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -1904,7 +1904,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/blue-october-irving-tickets-11-28-2026/event/107151195",
+    "stubhub_international_url": "",
     "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -2541,7 +2541,7 @@
         "event_id": "107148358",
         "url": "https://www.stubhub.ie/blue-october-houston-tickets-12-18-2026/event/107148358",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2623,7 +2623,7 @@
         "event_id": "107152094",
         "url": "https://www.stubhub.ie/blue-october-houston-tickets-12-19-2026/event/107152094",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2705,7 +2705,7 @@
         "event_id": "107447944",
         "url": "https://www.stubhub.ie/blue-october-houston-tickets-12-20-2026/event/107447944",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3447,7 +3447,7 @@
         "event_id": "107482707",
         "url": "https://www.stubhub.ie/blue-october-las-vegas-tickets-2-13-2027/event/107482707",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

@@ -975,18 +975,18 @@
         "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7980219",
-        "url": "https://www.ticketliquidator.com/tickets/7980219/Beartooth-tickets-Sat-Nov-28-2026-The-Truth",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_1SJbPcf",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980219/Beartooth-tickets-Sat-Nov-28-2026-The-Truth",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1052,7 +1052,7 @@
         "event_id": "7980221",
         "url": "https://www.ticketliquidator.com/tickets/7980221/Beartooth-tickets-Sun-Nov-29-2026-Coca-Cola-Roxy",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1126,7 +1126,7 @@
         "event_id": "7980223",
         "url": "https://www.ticketliquidator.com/tickets/7980223/Beartooth-tickets-Tue-Dec-1-2026-The-Fillmore-Charlotte",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1200,7 +1200,7 @@
         "event_id": "7980225",
         "url": "https://www.ticketliquidator.com/tickets/7980225/Beartooth-tickets-Fri-Dec-4-2026-St-Augustine-Amphitheatre",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1273,7 +1273,7 @@
         "event_id": "7980227",
         "url": "https://www.ticketliquidator.com/tickets/7980227/Beartooth-tickets-Sat-Dec-5-2026-FTL-War-Memorial-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1420,7 +1420,7 @@
         "event_id": "7980234",
         "url": "https://www.ticketliquidator.com/tickets/7980234/Beartooth-tickets-Thu-Dec-10-2026-South-Side-Ballroom-at-Gilleys",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1501,7 +1501,7 @@
         "event_id": "7980235",
         "url": "https://www.ticketliquidator.com/tickets/7980235/Beartooth-tickets-Sat-Dec-12-2026-Fillmore-Auditorium-Colorado",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1575,7 +1575,7 @@
         "event_id": "7980237",
         "url": "https://www.ticketliquidator.com/tickets/7980237/Beartooth-tickets-Sun-Dec-13-2026-The-Union-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1649,7 +1649,7 @@
         "event_id": "7980239",
         "url": "https://www.ticketliquidator.com/tickets/7980239/Beartooth-tickets-Wed-Dec-16-2026-The-Van-Buren",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1723,7 +1723,7 @@
         "event_id": "7980240",
         "url": "https://www.ticketliquidator.com/tickets/7980240/Beartooth-tickets-Fri-Dec-18-2026-Hollywood-Palladium",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1805,7 +1805,7 @@
         "event_id": "7980241",
         "url": "https://www.ticketliquidator.com/tickets/7980241/Beartooth-tickets-Sat-Dec-19-2026-Hard-Rock-Live-Sacramento",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2171,7 +2171,7 @@
         "event_id": "7980238",
         "url": "https://www.ticketliquidator.com/tickets/7980238/Beartooth-tickets-Tue-Dec-15-2026-Revel-Entertainment-Center",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2244,7 +2244,7 @@
         "event_id": "7980224",
         "url": "https://www.ticketliquidator.com/tickets/7980224/Beartooth-tickets-Wed-Dec-2-2026-The-Refinery-SC",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

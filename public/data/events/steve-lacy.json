@@ -1743,11 +1743,11 @@
         "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8199813",
-        "url": "https://www.ticketliquidator.com/tickets/8199813/Steve-Lacy-tickets-Sat-Nov-28-2026-Wamu-Theater-At-Lumen-Field-Event-Center",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107482320",
@@ -1761,7 +1761,7 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8199813/Steve-Lacy-tickets-Sat-Nov-28-2026-Wamu-Theater-At-Lumen-Field-Event-Center",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/steve-lacy-seattle-tickets-11-28-2026/event/107482320",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1828,7 +1828,7 @@
         "event_id": "8199816",
         "url": "https://www.ticketliquidator.com/tickets/8199816/Steve-Lacy-tickets-Mon-Nov-30-2026-UBC-Doug-Mitchell-Thunderbird-Sports-Centre",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1913,7 +1913,7 @@
         "event_id": "8392541",
         "url": "https://www.ticketliquidator.com/tickets/8392541/Steve-Lacy-tickets-Mon-Apr-26-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1992,7 +1992,7 @@
         "event_id": "8392542",
         "url": "https://www.ticketliquidator.com/tickets/8392542/Steve-Lacy-tickets-Tue-Apr-27-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {

@@ -3963,5 +3963,47 @@
     "last_verified_at": "2026-11-29",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-28"
+  },
+  {
+    "slug": "fonseca",
+    "name": "Fonseca",
+    "short_description": "World act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-11-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-11-29"
+  },
+  {
+    "slug": "julieta-venegas",
+    "name": "Julieta Venegas",
+    "short_description": "World act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-11-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-11-29"
+  },
+  {
+    "slug": "yuri",
+    "name": "Yuri",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-11-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-11-29"
   }
 ]

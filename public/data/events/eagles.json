@@ -219,26 +219,26 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107162529",
-        "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-11-27-2026/event/107162529",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
-        "event_id": "7930157",
-        "url": "https://www.ticketnetwork.com/en/p/7930157",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk37GkdXUsyv",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7930157/The-Eagles-tickets-Fri-Nov-27-2026-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-11-27-2026/event/107162529",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7930157",
+    "stubhub_international_url": "",
+    "ticketnetwork_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -304,14 +304,14 @@
         "event_id": "107162530",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-11-28-2026/event/107162530",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7930158",
         "url": "https://www.ticketnetwork.com/en/p/7930158",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -386,14 +386,14 @@
         "event_id": "107449339",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-12-4-2026/event/107449339",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8113664",
         "url": "https://www.ticketnetwork.com/en/p/8113664",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -468,14 +468,14 @@
         "event_id": "107450172",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-12-5-2026/event/107450172",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8113665",
         "url": "https://www.ticketnetwork.com/en/p/8113665",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -550,14 +550,14 @@
         "event_id": "107450173",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-12-11-2026/event/107450173",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8113666",
         "url": "https://www.ticketnetwork.com/en/p/8113666",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -639,14 +639,14 @@
         "event_id": "107449340",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-12-12-2026/event/107449340",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8113667",
         "url": "https://www.ticketnetwork.com/en/p/8113667",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -700,7 +700,7 @@
         "event_id": 18421044,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-15-8-30-pm/concert/18421044",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -728,14 +728,14 @@
         "event_id": "107469467",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-15-2027/event/107469467",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8180169",
         "url": "https://www.ticketnetwork.com/en/p/8180169",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -789,7 +789,7 @@
         "event_id": 18421045,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-16-8-30-pm/concert/18421045",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -817,14 +817,14 @@
         "event_id": "107472163",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-16-2027/event/107472163",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8180170",
         "url": "https://www.ticketnetwork.com/en/p/8180170",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -878,7 +878,7 @@
         "event_id": 18421047,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-22-8-30-pm/concert/18421047",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -906,14 +906,14 @@
         "event_id": "107469468",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-22-2027/event/107469468",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8180171",
         "url": "https://www.ticketnetwork.com/en/p/8180171",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -967,7 +967,7 @@
         "event_id": 18421046,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-23-8-30-pm/concert/18421046",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -995,14 +995,14 @@
         "event_id": "107472164",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-23-2027/event/107472164",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8180172",
         "url": "https://www.ticketnetwork.com/en/p/8180172",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1056,7 +1056,7 @@
         "event_id": 18701672,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-08-7-pm/concert/18701672",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1084,14 +1084,14 @@
         "event_id": "8332074",
         "url": "https://www.ticketnetwork.com/en/p/8332074",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107675877",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-8-2027/event/107675877",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1145,7 +1145,7 @@
         "event_id": 18701674,
         "url": "https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-01-09-8-30-pm/concert/18701674",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1173,14 +1173,14 @@
         "event_id": "8332075",
         "url": "https://www.ticketnetwork.com/en/p/8332075",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107678064",
         "url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-9-2027/event/107678064",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },

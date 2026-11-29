@@ -429,11 +429,11 @@
         "availability_status": "not_checked"
       },
       "stubhub-international": {
-        "event_id": "107168094",
-        "url": "https://www.stubhub.ie/los-tigres-del-norte-baltimore-tickets-11-27-2026/event/107168094",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7759914",
@@ -443,22 +443,22 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "7759914",
-        "url": "https://www.ticketnetwork.com/en/p/7759914",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "164Zko9e6ZACkudG",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-baltimore-tickets-11-27-2026/event/107168094",
+    "stubhub_international_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7759914/Los-Tigres-del-Norte-tickets-Fri-Nov-27-2026-CFG-Bank-Arena",
     "organizer_names": [
       "ZAMORA LIVE"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7759914",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Latin"
   },
@@ -478,7 +478,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-elmont-ubs-arena-11-28-2026--concerts-latin-music/production/6711198",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-los-tigres-belmont-park-new-york-11-28-2026/event/300064588CC632EB",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -514,7 +514,7 @@
         "event_id": "7759915",
         "url": "https://www.ticketnetwork.com/en/p/7759915",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -528,7 +528,7 @@
         "event_id": "107140384",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-elmont-tickets-11-28-2026/event/107140384",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -537,13 +537,6 @@
     "status": "on-sale",
     "organizer_names": [
       "ZAMORA LIVE"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-02-27T17:00:00Z",
-        "end": "2026-11-27T22:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Latin",
@@ -603,7 +596,7 @@
         "event_id": "107168095",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-nashville-tickets-12-4-2026/event/107168095",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -617,7 +610,7 @@
         "event_id": "7759916",
         "url": "https://www.ticketnetwork.com/en/p/7759916",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -692,7 +685,7 @@
         "event_id": "107162968",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-birmingham-tickets-12-5-2026/event/107162968",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -706,7 +699,7 @@
         "event_id": "7759917",
         "url": "https://www.ticketnetwork.com/en/p/7759917",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -786,7 +779,7 @@
         "event_id": "8286352",
         "url": "https://www.ticketnetwork.com/en/p/8286352",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -800,7 +793,7 @@
         "event_id": "107670439",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-san-jose-tickets-2-20-2027/event/107670439",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -871,7 +864,7 @@
         "event_id": "8309342",
         "url": "https://www.ticketnetwork.com/en/p/8309342",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -917,7 +910,7 @@
         "event_id": 18738645,
         "url": "https://seatgeek.com/los-tigres-del-norte-tickets/oklahoma-city-oklahoma-paycom-center-2027-02-12-8-pm/concert/18738645",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -938,7 +931,7 @@
         "event_id": "8353584",
         "url": "https://www.ticketnetwork.com/en/p/8353584",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1018,7 +1011,7 @@
         "event_id": "8353583",
         "url": "https://www.ticketnetwork.com/en/p/8353583",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1032,7 +1025,7 @@
         "event_id": "107679104",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-fort-worth-tickets-2-13-2027/event/107679104",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1104,7 +1097,7 @@
         "event_id": "8355708",
         "url": "https://www.ticketnetwork.com/en/p/8355708",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1118,7 +1111,7 @@
         "event_id": "107680576",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-rosemont-tickets-3-20-2027/event/107680576",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1198,7 +1191,7 @@
         "event_id": "8353585",
         "url": "https://www.ticketnetwork.com/en/p/8353585",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1275,7 +1268,7 @@
         "event_id": "8353586",
         "url": "https://www.ticketnetwork.com/en/p/8353586",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1349,7 +1342,7 @@
         "event_id": "8353587",
         "url": "https://www.ticketnetwork.com/en/p/8353587",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1427,7 +1420,7 @@
         "event_id": "8353588",
         "url": "https://www.ticketnetwork.com/en/p/8353588",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1486,7 +1479,7 @@
         "event_id": 18738302,
         "url": "https://seatgeek.com/los-tigres-del-norte-tickets/seattle-washington-wamu-theater-2027-05-21-8-pm/concert/18738302",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1507,7 +1500,7 @@
         "event_id": "8353589",
         "url": "https://www.ticketnetwork.com/en/p/8353589",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1567,7 +1560,7 @@
         "event_id": 18738305,
         "url": "https://seatgeek.com/los-tigres-del-norte-tickets/portland-oregon-moda-center-2027-05-22-8-pm/concert/18738305",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1588,7 +1581,7 @@
         "event_id": "8355710",
         "url": "https://www.ticketnetwork.com/en/p/8355710",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1656,7 +1649,7 @@
         "event_id": 7795251,
         "url": "https://www.vividseats.com/los-tigres-del-norte-tickets-denver-bellco-theatre-at-colorado-convention-center-2-27-2027--concerts-latin-music/production/7795251",
         "verified": true,
-        "last_verified_at": "2026-11-26",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1670,7 +1663,7 @@
         "event_id": "8356345",
         "url": "https://www.ticketnetwork.com/en/p/8356345",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1740,7 +1733,7 @@
         "event_id": "8357209",
         "url": "https://www.ticketnetwork.com/en/p/8357209",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1810,7 +1803,7 @@
         "event_id": "8353670",
         "url": "https://www.ticketnetwork.com/en/p/8353670",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1824,7 +1817,7 @@
         "event_id": "107679135",
         "url": "https://www.stubhub.ie/los-tigres-del-norte-los-angeles-tickets-4-10-2027/event/107679135",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -1874,7 +1867,7 @@
         "event_id": 7799310,
         "url": "https://www.vividseats.com/los-tigres-del-norte-tickets-hartford-peoplesbank-arena-4-17-2027/production/7799310",
         "verified": true,
-        "last_verified_at": "2026-11-26",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1888,7 +1881,7 @@
         "event_id": "8356363",
         "url": "https://www.ticketnetwork.com/en/p/8356363",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1944,7 +1937,7 @@
         "event_id": 7845546,
         "url": "https://www.vividseats.com/los-tigres-del-norte-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-2-19-2027/production/7845546",
         "verified": true,
-        "last_verified_at": "2026-11-26",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1958,7 +1951,7 @@
         "event_id": "8365425",
         "url": "https://www.ticketnetwork.com/en/p/8365425",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

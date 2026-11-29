@@ -141,11 +141,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734745,
+        "url": "https://seatgeek.com/enjambre-tickets/atlanta-georgia-the-masquerade-heaven-2027-04-30-7-pm/concert/18734745",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -210,11 +210,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734729,
+        "url": "https://seatgeek.com/enjambre-tickets/charlotte-north-carolina-the-underground-at-the-fillmore-charlotte-2027-05-01-8-pm/concert/18734729",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -279,11 +279,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18736003,
+        "url": "https://seatgeek.com/enjambre-tickets/washington-district-of-columbia-the-howard-theatre-2027-05-02-7-pm/concert/18736003",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -348,11 +348,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734284,
+        "url": "https://seatgeek.com/enjambre-tickets/new-york-new-york-irving-plaza-2027-05-04-7-pm/concert/18734284",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -417,11 +417,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18735145,
+        "url": "https://seatgeek.com/enjambre-tickets/toronto-canada-phoenix-concert-theatre-2027-05-08-8-pm/concert/18735145",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -470,11 +470,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18741151,
+        "url": "https://seatgeek.com/enjambre-tickets/chicago-illinois-vic-theatre-chicago-2027-05-09-8-pm/concert/18741151",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -539,11 +539,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18740452,
+        "url": "https://seatgeek.com/enjambre-tickets/denver-colorado-ogden-theatre-2027-05-12-8-pm/concert/18740452",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -608,11 +608,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734479,
+        "url": "https://seatgeek.com/enjambre-tickets/seattle-washington-neptune-theatre-wa-2027-05-15-8-pm/concert/18734479",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -677,11 +677,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18740460,
+        "url": "https://seatgeek.com/enjambre-tickets/san-francisco-california-the-regency-ballroom-2027-05-18-8-pm/concert/18740460",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1006,7 +1006,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7Vqb",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Vqb",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/dallas-texas-longhorn-ballroom-2027-05-26-8-pm/concert/18826171",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Vqb",
@@ -1022,11 +1022,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18826171,
+        "url": "https://seatgeek.com/enjambre-tickets/dallas-texas-longhorn-ballroom-2027-05-26-8-pm/concert/18826171",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1128,7 +1128,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7UQ6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UQ6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/san-antonio-texas-stable-hall-in-pearl-brewery-san-antonio-2027-05-29-8-pm/concert/18832553",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UQ6",
@@ -1144,11 +1144,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18832553,
+        "url": "https://seatgeek.com/enjambre-tickets/san-antonio-texas-stable-hall-in-pearl-brewery-san-antonio-2027-05-29-8-pm/concert/18832553",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1266,7 +1266,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7MO0",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MO0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/austin-texas-emo-s-austin-2027-06-01-8-pm/concert/18870896",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MO0",
@@ -1282,11 +1282,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18870896,
+        "url": "https://seatgeek.com/enjambre-tickets/austin-texas-emo-s-austin-2027-06-01-8-pm/concert/18870896",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

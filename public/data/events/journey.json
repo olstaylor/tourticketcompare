@@ -1738,7 +1738,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A70_7f",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_7f",
-    "seatgeek_url": "https://seatgeek.com/journey-tickets/las-vegas-nevada-mgm-grand-garden-arena-2026-11-27-7-30-pm/concert/18237195",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/journey---rock-band-tickets-las-vegas-mgm-grand-garden-arena-11-27-2026/production/7023785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_7f",
@@ -1754,11 +1754,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18237195,
-        "url": "https://seatgeek.com/journey-tickets/las-vegas-nevada-mgm-grand-garden-arena-2026-11-27-7-30-pm/concert/18237195",
-        "verified": true,
-        "last_verified_at": "2026-11-25",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7023785,

@@ -1,6 +1,6 @@
 # TicketNetwork event sync log
 
-Generated: 2026-11-25T21:39:58.953Z
+Generated: 2026-11-29T20:28:08.476Z
 
 Written by `scripts/sync-impact-marketplace-events.mjs`. One Impact catalog
 fetch per registry-verified artist; a link is written only for one
@@ -10,23 +10,22 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 ## Run summary
 
 - Mode: apply
-- Events selected: 4438
-- API calls made: 369
+- Events selected: 4537
+- API calls made: 376
 - Verified provenance written: 0
-- Verified dates refreshed (link re-confirmed against the live listing): 3454
-- URLs added: 68
+- Verified dates refreshed (link re-confirmed against the live listing): 3538
+- URLs added: 38
 - URLs corrected: 0
 - URLs cleared: 0
-- Provenance un-verified: 16
+- Provenance un-verified: 18
 - Conflicts (ambiguous, untouched): 0
-- No qualifying listing (complete catalog): 916
+- No qualifying listing (complete catalog): 961
 - Not checked (catalog incomplete): 0
 
 ## Outcomes
 
 | showId | artist | action | TicketNetwork id | url | notes |
 | --- | --- | --- | --- | --- | --- |
-| tm-olivia-rodrigo-2026-nashville-g5viz_avcebgh | Olivia Rodrigo | unverify (applied) | 7921670 | https://www.ticketnetwork.com/en/p/7921670 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-olivia-rodrigo-2026-vancouver-1av7z_agkueipzb | Olivia Rodrigo | refresh (applied) | 7921691 | https://www.ticketnetwork.com/en/p/7921691 | - |
 | tm-olivia-rodrigo-2026-vancouver-1av7z_agkueckzj | Olivia Rodrigo | refresh (applied) | 7921692 | https://www.ticketnetwork.com/en/p/7921692 | - |
 | tm-olivia-rodrigo-2026-seattle-vvg1hz_amovxty | Olivia Rodrigo | refresh (applied) | 7921671 | https://www.ticketnetwork.com/en/p/7921671 | - |
@@ -156,15 +155,9 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-niall-horan-2027-san-francisco-g5vyz_195tivo | Niall Horan | refresh (applied) | 7954234 | https://www.ticketnetwork.com/en/p/7954234 | - |
 | tm-niall-horan-2027-seattle-vvg1hz_1hqc03- | Niall Horan | refresh (applied) | 7954237 | https://www.ticketnetwork.com/en/p/7954237 | - |
 | tm-niall-horan-2027-vancouver-1778v0g61qodyye | Niall Horan | refresh (applied) | 7954249 | https://www.ticketnetwork.com/en/p/7954249 | - |
-| tm-doja-cat-2026-toronto-1k7zvncbgagve_c | Doja Cat | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-doja-cat-2026-montreal-1aszkgygkemvjjt | Doja Cat | refresh (applied) | 7457664 | https://www.ticketnetwork.com/en/p/7457664 | - |
 | tm-doja-cat-2026-philadelphia-1adzzbsgkldzvua | Doja Cat | refresh (applied) | 7457657 | https://www.ticketnetwork.com/en/p/7457657 | - |
 | tm-doja-cat-2026-new-york-g5dizbsintkzt | Doja Cat | refresh (applied) | 7457486 | https://www.ticketnetwork.com/en/p/7457486 | - |
-| tm-sombr-2026-new-york-g5diz_flffpzi | Sombr | unverify (applied) | 7877722 | https://www.ticketnetwork.com/en/p/7877722 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-john-summit-2026-chicago-vvg18z_52-bljx | John Summit | unverify (applied) | 7982944 | https://www.ticketnetwork.com/en/p/7982944 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-john-summit-2026-chicago-vvg18z_52-dlqv | John Summit | refresh (applied) | 7982965 | https://www.ticketnetwork.com/en/p/7982965 | - |
-| tm-john-summit-2026-philadelphia-vvg1fz_5ctejox | John Summit | refresh (applied) | 7982966 | https://www.ticketnetwork.com/en/p/7982966 | - |
-| tm-john-summit-2026-brooklyn-17gzv0g655ozaay | John Summit | refresh (applied) | 7982967 | https://www.ticketnetwork.com/en/p/7982967 | - |
+| tm-john-summit-2026-brooklyn-17gzv0g655ozaay | John Summit | unverify (applied) | 7982967 | https://www.ticketnetwork.com/en/p/7982967 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-john-summit-2026-oakland-g5vyz_5chdjie | John Summit | refresh (applied) | 7982968 | https://www.ticketnetwork.com/en/p/7982968 | - |
 | tm-john-summit-2026-oakland-g5vyz_5925f5n | John Summit | refresh (applied) | 8005513 | https://www.ticketnetwork.com/en/p/8005513 | - |
 | tm-john-summit-2026-los-angeles-vvg1iz_2teslqm | John Summit | refresh (applied) | 8204658 | https://www.ticketnetwork.com/en/p/8204658 | - |
@@ -241,9 +234,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-luke-combs-2027-boise-g5vzz_8lfjx4v | Luke Combs | refresh (applied) | 8203732 | https://www.ticketnetwork.com/en/p/8203732 | - |
 | tm-luke-combs-2027-denver-g5vzz_8l39sxz | Luke Combs | refresh (applied) | 8203733 | https://www.ticketnetwork.com/en/p/8203733 | - |
 | tm-luke-combs-2027-san-diego-vvg1iz_8l9y-6a | Luke Combs | refresh (applied) | 8203734 | https://www.ticketnetwork.com/en/p/8203734 | - |
-| tm-blue-october-2026-nashville-g5viz_kskltsv | Blue October | refresh (applied) | 7808857 | https://www.ticketnetwork.com/en/p/7808857 | - |
-| tm-blue-october-2026-irving-vvg1yz_6kcyhkx | Blue October | refresh (applied) | 7827975 | https://www.ticketnetwork.com/en/p/7827975 | - |
-| tm-blue-october-2026-irving-vvg1yz_68kdxnx | Blue October | refresh (applied) | 7827976 | https://www.ticketnetwork.com/en/p/7827976 | - |
+| tm-blue-october-2026-irving-vvg1yz_68kdxnx | Blue October | unverify (applied) | 7827976 | https://www.ticketnetwork.com/en/p/7827976 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-blue-october-2026-kansas-city-z7r9jz1a7xk4- | Blue October | refresh (applied) | 7828059 | https://www.ticketnetwork.com/en/p/7828059 | - |
 | tm-blue-october-2026-minneapolis-vv1akzkowgkdjzvr0 | Blue October | refresh (applied) | 7827978 | https://www.ticketnetwork.com/en/p/7827978 | - |
 | tm-blue-october-2026-la-vista-1aezz_kgks7afny | Blue October | refresh (applied) | 7827979 | https://www.ticketnetwork.com/en/p/7827979 | - |
@@ -282,7 +273,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-blue-october-2027-chicago-z7r9jz1a70_-s | Blue October | refresh (applied) | 7957500 | https://www.ticketnetwork.com/en/p/7957500 | - |
 | tm-blue-october-2027-des-moines-vvg1bz_1xphcoz | Blue October | refresh (applied) | 7957280 | https://www.ticketnetwork.com/en/p/7957280 | - |
 | tm-blue-october-2027-rockford-17f8v0g61mnfk5g | Blue October | refresh (applied) | 7957282 | https://www.ticketnetwork.com/en/p/7957282 | - |
-| tm-pentatonix-2026-charlottesville-vv1f7z_8uv7ozdc1c | Pentatonix | refresh (applied) | 8184423 | https://www.ticketnetwork.com/en/p/8184423 | - |
+| tm-pentatonix-2026-charlottesville-vv1f7z_8uv7ozdc1c | Pentatonix | unverify (applied) | 8184423 | https://www.ticketnetwork.com/en/p/8184423 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-pentatonix-2026-albany-k7vgf_2br5dvf | Pentatonix | refresh (applied) | 8184424 | https://www.ticketnetwork.com/en/p/8184424 | - |
 | tm-pentatonix-2026-baltimore-17a8v0g62urg9es | Pentatonix | refresh (applied) | 8184425 | https://www.ticketnetwork.com/en/p/8184425 | - |
 | tm-pentatonix-2026-columbia-g5evz_2t_yqom | Pentatonix | refresh (applied) | 8184426 | https://www.ticketnetwork.com/en/p/8184426 | - |
@@ -298,9 +289,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pentatonix-2026-glendale-16_zkfdauzauuafa | Pentatonix | refresh (applied) | 8184445 | https://www.ticketnetwork.com/en/p/8184445 | - |
 | tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb | Pentatonix | refresh (applied) | 8184448 | https://www.ticketnetwork.com/en/p/8184448 | - |
 | tm-pentatonix-2026-inglewood-vv1aazkf7gkdi1gsn | Pentatonix | refresh (applied) | 8184452 | https://www.ticketnetwork.com/en/p/8184452 | - |
-| tm-tyla-2026-boston-vvg17z_2pblciw | Tyla | refresh (applied) | 8164827 | https://www.ticketnetwork.com/en/p/8164827 | - |
-| tm-tyla-2026-toronto-177zv0g6294fsr8 | Tyla | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-tyla-2026-brooklyn-k7vgf_2xiqkw5 | Tyla | refresh (applied) | 8164811 | https://www.ticketnetwork.com/en/p/8164811 | - |
+| tm-tyla-2026-brooklyn-k7vgf_2xiqkw5 | Tyla | unverify (applied) | 8164811 | https://www.ticketnetwork.com/en/p/8164811 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-tyla-2026-brooklyn-k7vgf_2xiquwo | Tyla | refresh (applied) | 8228565 | https://www.ticketnetwork.com/en/p/8228565 | - |
 | tm-tyla-2026-washington-17a8v0g6267w7kc | Tyla | refresh (applied) | 8164835 | https://www.ticketnetwork.com/en/p/8164835 | - |
 | tm-tyla-2026-tampa-vvg1vz_2xeqp5j | Tyla | refresh (applied) | 8164840 | https://www.ticketnetwork.com/en/p/8164840 | - |
@@ -338,9 +327,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-nothing-but-thieves-2027-boston-vvg17z_5qrro-j | Nothing But Thieves | refresh (applied) | 7996251 | https://www.ticketnetwork.com/en/p/7996251 | - |
 | tm-nothing-but-thieves-2027-montreal-17g8v0g65q_kpje | Nothing But Thieves | refresh (applied) | 7996253 | https://www.ticketnetwork.com/en/p/7996253 | - |
 | tm-nothing-but-thieves-2027-toronto-177zv0g65qu93gl | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-trivium-2026-nashville-z7r9jz1aazdbm | Trivium | unverify (applied) | 8151281 | https://www.ticketnetwork.com/en/p/8151281 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-trivium-2026-saint-louis-17f8v0g6cy863b6 | Trivium | refresh (applied) | 8151251 | https://www.ticketnetwork.com/en/p/8151251 | - |
-| tm-trivium-2026-houston-g5diz_cdfyhi_ | Trivium | refresh (applied) | 8151254 | https://www.ticketnetwork.com/en/p/8151254 | - |
+| tm-trivium-2026-houston-g5diz_cdfyhi_ | Trivium | unverify (applied) | 8151254 | https://www.ticketnetwork.com/en/p/8151254 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-trivium-2026-dallas-vvg1yz_cdoxznj | Trivium | refresh (applied) | 8151256 | https://www.ticketnetwork.com/en/p/8151256 | - |
 | tm-trivium-2026-phoenix-17k8v0g62douihb | Trivium | refresh (applied) | 8151257 | https://www.ticketnetwork.com/en/p/8151257 | - |
 | tm-trivium-2026-inglewood-vvg1iz_ceqwhij | Trivium | refresh (applied) | 8151261 | https://www.ticketnetwork.com/en/p/8151261 | - |
@@ -365,7 +352,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-sabaton-2027-glasgow-17uov0g6g3si1v4 | Sabaton | refresh (applied) | 8127263 | https://www.ticketnetwork.com/en/p/8127263 | - |
 | tm-sabaton-2027-birmingham-17fyv0g6gp8gytu | Sabaton | refresh (applied) | 8127262 | https://www.ticketnetwork.com/en/p/8127262 | - |
 | tm-sabaton-2027-rotterdam-z698xzbpz1k_n08z3 | Sabaton | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-beartooth-2026-nashville-g5viz_1sjbpcf | Beartooth | refresh (applied) | 7980219 | https://www.ticketnetwork.com/en/p/7980219 | - |
+| tm-beartooth-2026-nashville-g5viz_1sjbpcf | Beartooth | unverify (applied) | 7980219 | https://www.ticketnetwork.com/en/p/7980219 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-beartooth-2026-atlanta-vvg1zz_1br-um- | Beartooth | refresh (applied) | 7980221 | https://www.ticketnetwork.com/en/p/7980221 | - |
 | tm-beartooth-2026-charlotte-g5evz_1mwgsx1 | Beartooth | refresh (applied) | 7980223 | https://www.ticketnetwork.com/en/p/7980223 | - |
 | tm-beartooth-2026-saint-augustine-z7r9jz1a70igm | Beartooth | refresh (applied) | 7980225 | https://www.ticketnetwork.com/en/p/7980225 | - |
@@ -379,7 +366,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-beartooth-2026-wheatland-g5vyz_1xgdb2f | Beartooth | refresh (applied) | 7980241 | https://www.ticketnetwork.com/en/p/7980241 | - |
 | tm-luke-combs-2027-minneapolis-z7r9jz1aazgx6 | Luke Combs | refresh (applied) | 8203741 | https://www.ticketnetwork.com/en/p/8203741 | - |
 | tm-sombr-2027-hamburg-z698xzc2z1k-yjfqj | Sombr | refresh (applied) | 8245510 | https://www.ticketnetwork.com/en/p/8245510 | - |
-| tm-sombr-2027-merksem-antwerpen-z698xzg2z16v0pps8o | Sombr | add (applied) | 8389780 | https://www.ticketnetwork.com/en/p/8389780 | - |
+| tm-sombr-2027-merksem-antwerpen-z698xzg2z16v0pps8o | Sombr | refresh (applied) | 8389780 | https://www.ticketnetwork.com/en/p/8389780 | - |
 | tm-sombr-2027-berlin-z698xzc2z1akrz8f | Sombr | refresh (applied) | 8245511 | https://www.ticketnetwork.com/en/p/8245511 | - |
 | tm-sombr-2027-munich-z698xzc2z1kosuv4v | Sombr | refresh (applied) | 8245513 | https://www.ticketnetwork.com/en/p/8245513 | - |
 | tm-sombr-2027-amsterdam-z698xzbpz16ee7oboy | Sombr | refresh (applied) | 8245523 | https://www.ticketnetwork.com/en/p/8245523 | - |
@@ -393,7 +380,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-sombr-2027-london-1adfz_ogkwwynfm | Sombr | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-teddy-swims-2027-greenwich-z7r9jz1aav0v4 | Teddy Swims | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-teddy-swims-2027-greenwich-z7r9jz1aav0vp | Teddy Swims | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-polyphia-2026-milano-zg9rmiynyzefaa | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2026-warsaw-z698xzqpz1k-vasek | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2026-berlin-z698xzc2z16vompnuz | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2026-oberhausen-z698xzc2z16vk8v9xd | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
@@ -433,7 +419,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-stella-lefty-2027-amsterdam-z698xzbpz16vj_pxbp | Stella Lefty | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-stella-lefty-2027-manchester-g5dzz_36uppzk | Stella Lefty | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-stella-lefty-2027-birmingham-g5dzz_o1n7vhc | Stella Lefty | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-saint-levant-2026-milano-zg9rmiynyzdda7 | Saint Levant | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-saint-levant-2027-ottawa-1aszkf_gkdi5bcd | Saint Levant | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-saint-levant-2027-london-1avzz_ogktcpwjw | Saint Levant | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-saint-levant-2027-toronto-1a8zkf_gkdyntyg | Saint Levant | none | - | - | no qualifying listing (complete catalog checked) |
@@ -554,7 +539,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pink-martini-2026-red-bank-g5vvz_gnt3jau | Pink Martini | refresh (applied) | 8072011 | https://www.ticketnetwork.com/en/p/8072011 | - |
 | tm-pink-martini-2026-boston-z7r9jz1a7psqp | Pink Martini | refresh (applied) | 8110063 | https://www.ticketnetwork.com/en/p/8110063 | - |
 | tm-pink-martini-2027-fort-worth-z7r9jz1a7p6-z | Pink Martini | refresh (applied) | 7950714 | https://www.ticketnetwork.com/en/p/7950714 | - |
-| tm-pink-martini-2027-jacksonville-z7r9jz1aazepf | Pink Martini | add (applied) | 8372524 | https://www.ticketnetwork.com/en/p/8372524 | - |
+| tm-pink-martini-2027-jacksonville-z7r9jz1aazepf | Pink Martini | refresh (applied) | 8372524 | https://www.ticketnetwork.com/en/p/8372524 | - |
 | tm-pink-martini-2027-ft-lauderdale-vvg1vz_asbh4yx | Pink Martini | refresh (applied) | 7945144 | https://www.ticketnetwork.com/en/p/7945144 | - |
 | tm-pink-martini-2027-athens-z7r9jz1a7pv8_ | Pink Martini | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Pink Martini; text: Pink Martini Pink Martini Hodgson Concert Hall 4157 CONCERTS 230 River Road Athens Georgia Pink Martini Pink Martini /en/p/8330029) |
 | tm-pink-martini-2027-bellingham-z7r9jz1aazp-s | Pink Martini | refresh (applied) | 8043631 | https://www.ticketnetwork.com/en/p/8043631 | - |
@@ -569,8 +554,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pink-martini-2027-toronto-177zv0g65s2z1n6 | Pink Martini | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-pink-martini-2027-quebec-17g8v0g61ihh8sg | Pink Martini | refresh (applied) | 8173902 | https://www.ticketnetwork.com/en/p/8173902 | - |
 | tm-pink-martini-2027-houston-g5diz_8uc2ajn | Pink Martini | refresh (applied) | 8223615 | https://www.ticketnetwork.com/en/p/8223615 | - |
-| tm-harry-styles-2026-docklands-1apzk8ugkd2sm8u | Harry Styles | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-harry-styles-2026-docklands-16efz_dckg7slsc | Harry Styles | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-harry-styles-2026-docklands-1apzk8ugkd2mxoc | Harry Styles | refresh (applied) | 8178121 | https://www.ticketnetwork.com/en/p/8178121 | - |
 | tm-harry-styles-2026-docklands-1apzk8ugkd2broi | Harry Styles | refresh (applied) | 8178122 | https://www.ticketnetwork.com/en/p/8178122 | - |
 | tm-harry-styles-2026-sydney-olympic-park-1ka8v0ukgagf72c | Harry Styles | refresh (applied) | 7695899 | https://www.ticketnetwork.com/en/p/7695899 | - |
@@ -706,12 +689,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tobymac-2027-fargo-vv1akzkf_gkd8vyo- | TobyMac | refresh (applied) | 8239104 | https://www.ticketnetwork.com/en/p/8239104 | - |
 | tm-tobymac-2027-tulsa-1aozkf_gkdn-dht | TobyMac | refresh (applied) | 8239106 | https://www.ticketnetwork.com/en/p/8239106 | - |
 | tm-fkj-2027-new-orleans-z7r9jz1a7pd1a | FKJ | refresh (applied) | 8012974 | https://www.ticketnetwork.com/en/p/8012974 | - |
-| tm-trans-siberian-orchestra-2026-salt-lake-city-z7r9jz1aavpc_ | Trans-Siberian Orchestra | unverify (applied) | 8255044 | https://www.ticketnetwork.com/en/p/8255044 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-trans-siberian-orchestra-2026-wilkes-barre-vv17fz_8gku2vdcc | Trans-Siberian Orchestra | unverify (applied) | 8255046 | https://www.ticketnetwork.com/en/p/8255046 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-trans-siberian-orchestra-2026-manchester-vv1avzkffgkecconl | Trans-Siberian Orchestra | refresh (applied) | 8255047 | https://www.ticketnetwork.com/en/p/8255047 | - |
-| tm-trans-siberian-orchestra-2026-boise-g5vzz_8l3-m4c | Trans-Siberian Orchestra | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Trans-Siberian Orchestra; text: Trans-Siberian Orchestra Trans-Siberian Orchestra SNHU Arena 2407 CONCERTS 555 Elm St. Manchester New Hampshire Trans-Siberian Orchestra Tra) |
-| tm-trans-siberian-orchestra-2026-worcester-vv1avzkf7gkd6__c- | Trans-Siberian Orchestra | refresh (applied) | 8255052 | https://www.ticketnetwork.com/en/p/8255052 | - |
-| tm-trans-siberian-orchestra-2026-portland-vvg1hz_8rkn5r8 | Trans-Siberian Orchestra | refresh (applied) | 8255054 | https://www.ticketnetwork.com/en/p/8255054 | - |
+| tm-trans-siberian-orchestra-2026-portland-vvg1hz_8rkn5r8 | Trans-Siberian Orchestra | unverify (applied) | 8255054 | https://www.ticketnetwork.com/en/p/8255054 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-trans-siberian-orchestra-2026-uncasville-g5vvz_8ebyjdo | Trans-Siberian Orchestra | refresh (applied) | 8255056 | https://www.ticketnetwork.com/en/p/8255056 | - |
 | tm-trans-siberian-orchestra-2026-seattle-vvg1hz_8bxdfpp | Trans-Siberian Orchestra | refresh (applied) | 8255058 | https://www.ticketnetwork.com/en/p/8255058 | - |
 | tm-trans-siberian-orchestra-2026-sacramento-g5vyz_8hivhsq | Trans-Siberian Orchestra | refresh (applied) | 8255061 | https://www.ticketnetwork.com/en/p/8255061 | - |
@@ -1126,7 +1104,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-five-finger-death-punch-2027-glasgow-1adbz_agkuc9oes | Five Finger Death Punch | refresh (applied) | 8090424 | https://www.ticketnetwork.com/en/p/8090424 | - |
 | tm-blue-october-2026-san-antonio-z7r9jz1a7-vz7 | Blue October | refresh (applied) | 7827982 | https://www.ticketnetwork.com/en/p/7827982 | - |
 | tm-blue-october-2027-albuquerque-z7r9jz1a70pgn | Blue October | refresh (applied) | 7957262 | https://www.ticketnetwork.com/en/p/7957262 | - |
-| tm-trivium-2026-san-antonio-z7r9jz1aazdco | Trivium | refresh (applied) | 8151010 | https://www.ticketnetwork.com/en/p/8151010 | - |
 | tm-trivium-2026-las-vegas-z7r9jz1a7j_4j | Trivium | refresh (applied) | 8151259 | https://www.ticketnetwork.com/en/p/8151259 | - |
 | tm-beartooth-2026-austin-z7r9jz1a70i8v | Beartooth | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Beartooth, Don Broco, Magnolia Park & Windwaker; text: Beartooth, Don Broco, Magnolia Park & Windwaker Beartooth ACL Live At The Moody Theater 57621 CONCERTS 310 West Willie Nelson Boulevard Aust) |
 | tm-beartooth-2026-albuquerque-z7r9jz1a70i3o | Beartooth | refresh (applied) | 7980238 | https://www.ticketnetwork.com/en/p/7980238 | - |
@@ -1284,7 +1261,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-valley-2027-new-york-z7r9jz1aavzfm | Valley | refresh (applied) | 8272779 | https://www.ticketnetwork.com/en/p/8272779 | - |
 | tm-valley-2027-boston-vv177z_3gkmvpndn | Valley | refresh (applied) | 8272780 | https://www.ticketnetwork.com/en/p/8272780 | - |
 | tm-valley-2027-toronto-1avzz_3gkdexa9o | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Austin Spurs vs. Valley Suns; text: Austin Spurs vs. Valley Suns Austin Spurs HEB Center at Cedar Park 7392 SPORTS 2100 Avenue Of The Stars Cedar Park Texas Austin Spurs vs. Va) |
-| tm-valley-2027-amsterdam-z698xzbpz1kuzjpzo | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Fox Valley Symphony: Ode To Joy; text: Fox Valley Symphony: Ode To Joy Fox Valley Symphony Thrivent Financial Hall At Fox Cities Performing Arts Center 18585 CONCERTS 400 W. Colle) |
+| tm-valley-2027-amsterdam-z698xzbpz1kuzjpzo | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Hudson Valley Renegades vs. Rome Emperors; text: Hudson Valley Renegades vs. Rome Emperors Hudson Valley Renegades Heritage Financial Park 1246 SPORTS 1500 Route 9d Fishkill New York Hudson) |
 | tm-valley-2027-bristol-g5vhz_3zkbafq | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Syracuse Mets vs. Lehigh Valley IronPigs; text: Syracuse Mets vs. Lehigh Valley IronPigs Syracuse Mets NBT Bank Stadium 46436 SPORTS 101 Tex Simone Drive Syracuse New York Syracuse Mets vs) |
 | tm-valley-2027-birmingham-g5dzz_36osp2q | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Syracuse Mets vs. Lehigh Valley IronPigs; text: Syracuse Mets vs. Lehigh Valley IronPigs Syracuse Mets NBT Bank Stadium 46436 SPORTS 101 Tex Simone Drive Syracuse New York Syracuse Mets vs) |
 | tm-valley-2027-manchester-g5vhz_ohdx77o | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Syracuse Mets vs. Lehigh Valley IronPigs; text: Syracuse Mets vs. Lehigh Valley IronPigs Syracuse Mets NBT Bank Stadium 46436 SPORTS 101 Tex Simone Drive Syracuse New York Syracuse Mets vs) |
@@ -1543,8 +1520,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-greta-van-fleet-2027-laval-1ad7z_kgksakup4 | Greta Van Fleet | refresh (applied) | 8303391 | https://www.ticketnetwork.com/en/p/8303391 | - |
 | tm-greta-van-fleet-2027-toronto-1avzz_kgkswyehx | Greta Van Fleet | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-greta-van-fleet-2027-grand-rapids-vv17oz_kgkwlsfog | Greta Van Fleet | refresh (applied) | 8303382 | https://www.ticketnetwork.com/en/p/8303382 | - |
-| tm-fontaines-d-c-2026-birmingham-1aegz_8gkdxxlc2 | Fontaines D.C. | refresh (applied) | 8243928 | https://www.ticketnetwork.com/en/p/8243928 | - |
-| tm-fontaines-d-c-2026-london-1agzkfogkenxxaj | Fontaines D.C. | refresh (applied) | 8243623 | https://www.ticketnetwork.com/en/p/8243623 | - |
 | tm-fontaines-d-c-2027-boston-vv1avzkfggkedosqi | Fontaines D.C. | refresh (applied) | 8303807 | https://www.ticketnetwork.com/en/p/8303807 | - |
 | tm-fontaines-d-c-2027-philadelphia-vv17fz_kgks-xsxp | Fontaines D.C. | refresh (applied) | 8303808 | https://www.ticketnetwork.com/en/p/8303808 | - |
 | tm-fontaines-d-c-2027-detroit-vv17oz_kgksew9wu | Fontaines D.C. | refresh (applied) | 8303810 | https://www.ticketnetwork.com/en/p/8303810 | - |
@@ -1967,10 +1942,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tyla-2027-pretoria-z698xz05z1kqkoyov | Tyla | refresh (applied) | 8324827 | https://www.ticketnetwork.com/en/p/8324827 | - |
 | tm-nothing-but-thieves-2027-praha-9-z698xzu0z16vba7mjv | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-nothing-but-thieves-2027-san-diego-rz7hnez1afpvcd | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Nothing But Thieves; text: Nothing But Thieves Nothing But Thieves SOMA 74601 CONCERTS 3350 Sports Arena Blvd San Diego California Nothing But Thieves Nothing But Thie) |
-| tm-sabaton-2026-chicago-vv178zbwgkltpkse | Sabaton | unverify (applied) | 7410016 | https://www.ticketnetwork.com/en/p/7410016 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-sabaton-2026-waukee-1a-zkgtgkdjdyyw | Sabaton | refresh (applied) | 7410014 | https://www.ticketnetwork.com/en/p/7410014 | - |
-| tm-sabaton-2026-saint-louis-1ae7zbwgkmsi8la | Sabaton | refresh (applied) | 7410013 | https://www.ticketnetwork.com/en/p/7410013 | - |
-| tm-sabaton-2026-cincinnati-1avbzbwgkn0vsnb | Sabaton | refresh (applied) | 7410017 | https://www.ticketnetwork.com/en/p/7410017 | - |
+| tm-sabaton-2026-cincinnati-1avbzbwgkn0vsnb | Sabaton | unverify (applied) | 7410017 | https://www.ticketnetwork.com/en/p/7410017 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-sabaton-2026-detroit-vv1afzkgpgkdnrjuw | Sabaton | refresh (applied) | 7410018 | https://www.ticketnetwork.com/en/p/7410018 | - |
 | tm-sabaton-2026-boston-vv1a8vnaygac9fy1 | Sabaton | refresh (applied) | 7410021 | https://www.ticketnetwork.com/en/p/7410021 | - |
 | tm-sabaton-2026-philadelphia-vv17fzbwgklacdxp | Sabaton | refresh (applied) | 7410020 | https://www.ticketnetwork.com/en/p/7410020 | - |
@@ -1980,7 +1952,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-sabaton-2027-praha-9-z698xzu0z1kggp0g_ | Sabaton | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-sabaton-2027-helsinki-z698xz8kz16vffuzea | Sabaton | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-beartooth-2026-charleston-rz7hnez1af0fgk | Beartooth | refresh (applied) | 7980224 | https://www.ticketnetwork.com/en/p/7980224 | - |
-| tm-polyphia-2026-praha-7-z698xzu0z16vqdqwjv | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2027-hollywood-vvg10z_glgj36a | Polyphia | refresh (applied) | 8056759 | https://www.ticketnetwork.com/en/p/8056759 | - |
 | tm-polyphia-2027-anaheim-vvg10z_gea9xhx | Polyphia | refresh (applied) | 8056760 | https://www.ticketnetwork.com/en/p/8056760 | - |
 | tm-polyphia-2027-san-francisco-g5vyz_gra3gjr | Polyphia | refresh (applied) | 8056761 | https://www.ticketnetwork.com/en/p/8056761 | - |
@@ -2147,9 +2118,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-mico-2027-praha-1-z698xzu0z16vxkonfi | Mico | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-mico-2027-k-benhavn-v-z698xzc4z16vj9j7ev | Mico | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-mico-2027-cleveland-rz7hnez1afut40 | Mico | refresh (applied) | 8315361 | https://www.ticketnetwork.com/en/p/8315361 | - |
-| tm-steve-lacy-2026-san-francisco-g5vyz_8boyp-m | Steve Lacy | unverify (applied) | 8199812 | https://www.ticketnetwork.com/en/p/8199812 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-steve-lacy-2026-san-francisco-g5vyz_8bk7kme | Steve Lacy | refresh (applied) | 8286236 | https://www.ticketnetwork.com/en/p/8286236 | - |
-| tm-steve-lacy-2026-seattle-vvg1hz_8pk8e2l | Steve Lacy | refresh (applied) | 8199813 | https://www.ticketnetwork.com/en/p/8199813 | - |
+| tm-steve-lacy-2026-seattle-vvg1hz_8pk8e2l | Steve Lacy | unverify (applied) | 8199813 | https://www.ticketnetwork.com/en/p/8199813 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-steve-lacy-2026-vancouver-1aozkf7gkepzmxx | Steve Lacy | refresh (applied) | 8199816 | https://www.ticketnetwork.com/en/p/8199816 | - |
 | tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgacnenx | Fuerza Regida | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-fuerza-regida-2027-ciudad-de-mexico-1afzk4egkdlzcpt | Fuerza Regida | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2203,8 +2172,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-noah-kahan-2027-london-1anzkf3gkd7-b4s | Noah Kahan | refresh (applied) | 8224894 | https://www.ticketnetwork.com/en/p/8224894 | - |
 | tm-noah-kahan-2027-london-1anzkf4gkexwogg | Noah Kahan | refresh (applied) | 8233856 | https://www.ticketnetwork.com/en/p/8233856 | - |
 | tm-noah-kahan-2027-london-1anzkf4gkddlzu_ | Noah Kahan | refresh (applied) | 8244107 | https://www.ticketnetwork.com/en/p/8244107 | - |
-| tm-eagles-2026-las-vegas-1a9zk37gkdxusyv | Eagles | refresh (applied) | 7930157 | https://www.ticketnetwork.com/en/p/7930157 | - |
-| tm-eagles-2026-las-vegas-1a9zk37gkdxzvy5 | Eagles | refresh (applied) | 7930158 | https://www.ticketnetwork.com/en/p/7930158 | - |
+| tm-eagles-2026-las-vegas-1a9zk37gkdxzvy5 | Eagles | unverify (applied) | 7930158 | https://www.ticketnetwork.com/en/p/7930158 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-eagles-2026-las-vegas-1a9zk3dgkdpxlsb | Eagles | refresh (applied) | 8113664 | https://www.ticketnetwork.com/en/p/8113664 | - |
 | tm-eagles-2026-las-vegas-1a9zk3dgkdpxrsr | Eagles | refresh (applied) | 8113665 | https://www.ticketnetwork.com/en/p/8113665 | - |
 | tm-eagles-2026-las-vegas-1a9zk3dgkdpxrso | Eagles | refresh (applied) | 8113666 | https://www.ticketnetwork.com/en/p/8113666 | - |
@@ -2213,9 +2181,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsj | Eagles | refresh (applied) | 8180170 | https://www.ticketnetwork.com/en/p/8180170 | - |
 | tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsi | Eagles | refresh (applied) | 8180171 | https://www.ticketnetwork.com/en/p/8180171 | - |
 | tm-eagles-2027-las-vegas-1a9zk3dgkdpt2sm | Eagles | refresh (applied) | 8180172 | https://www.ticketnetwork.com/en/p/8180172 | - |
-| tm-journey-2026-anaheim-vvg10z_1q4chn3 | Journey | unverify (applied) | 7956786 | https://www.ticketnetwork.com/en/p/7956786 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-journey-2026-las-vegas-z7r9jz1a70_7f | Journey | refresh (applied) | 7956855 | https://www.ticketnetwork.com/en/p/7956855 | - |
-| tm-journey-2026-san-francisco-g5vyz_aeock9c | Journey | refresh (applied) | 7956787 | https://www.ticketnetwork.com/en/p/7956787 | - |
+| tm-journey-2026-san-francisco-g5vyz_aeock9c | Journey | unverify (applied) | 7956787 | https://www.ticketnetwork.com/en/p/7956787 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-john-mayer-2027-las-vegas-11ayvpu8jkxpvc | John Mayer | refresh (applied) | 8294204 | https://www.ticketnetwork.com/en/p/8294204 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7ucku | John Mayer | refresh (applied) | 8294205 | https://www.ticketnetwork.com/en/p/8294205 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7uckz | John Mayer | refresh (applied) | 8294206 | https://www.ticketnetwork.com/en/p/8294206 | - |
@@ -2369,7 +2335,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-thirty-seconds-to-mars-2027-london-1agzk3agkdevn9u | Thirty Seconds to Mars | refresh (applied) | 7877300 | https://www.ticketnetwork.com/en/p/7877300 | - |
 | tm-thirty-seconds-to-mars-2027-manchester-1amzk3agkeyexfs | Thirty Seconds to Mars | refresh (applied) | 7870156 | https://www.ticketnetwork.com/en/p/7870156 | - |
 | tm-thirty-seconds-to-mars-2027-dublin-1abzk36gkeuawhf | Thirty Seconds to Mars | refresh (applied) | 7877303 | https://www.ticketnetwork.com/en/p/7877303 | - |
-| tm-hayley-williams-2026-ciudad-de-mexico-g5dvz_1q0q4bc | Hayley Williams | refresh (applied) | 8072644 | https://www.ticketnetwork.com/en/p/8072644 | - |
 | tm-hayley-williams-2027-ciudad-de-mexico-g5dvz_5u9jpc7 | Hayley Williams | refresh (applied) | 8072651 | https://www.ticketnetwork.com/en/p/8072651 | - |
 | tm-hayley-williams-2027-monterrey-17azv0g65m2hkin | Hayley Williams | refresh (applied) | 8220574 | https://www.ticketnetwork.com/en/p/8220574 | - |
 | tm-hayley-williams-2027-zapopan-17azv0g65ulwtlf | Hayley Williams | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2391,8 +2356,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-weezer-2027-helsinki-z698xz8kz1ku3e4ea | Weezer | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-mana-2026-ciudad-de-mexico-17azv0g6glh8hre | MANA | refresh (applied) | 8178327 | https://www.ticketnetwork.com/en/p/8178327 | - |
 | tm-mana-2026-ciudad-de-mexico-17azv0g6gcz4ax4 | MANA | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-jonas-brothers-2026-glendale-1av0z_8gkmoa_ep | Jonas Brothers | refresh (applied) | 8214364 | https://www.ticketnetwork.com/en/p/8214364 | - |
-| tm-jonas-brothers-2026-las-vegas-z7r9jz1aazwb_ | Jonas Brothers | refresh (applied) | 8214365 | https://www.ticketnetwork.com/en/p/8214365 | - |
+| tm-jonas-brothers-2026-las-vegas-z7r9jz1aazwb_ | Jonas Brothers | unverify (applied) | 8214365 | https://www.ticketnetwork.com/en/p/8214365 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-jonas-brothers-2026-san-diego-vvg1iz_8uk3mob | Jonas Brothers | refresh (applied) | 8214367 | https://www.ticketnetwork.com/en/p/8214367 | - |
 | tm-jonas-brothers-2026-anaheim-vv170z_8gkskkuxl | Jonas Brothers | refresh (applied) | 8214371 | https://www.ticketnetwork.com/en/p/8214371 | - |
 | tm-jonas-brothers-2026-seattle-vvg1hz_8uqqunb | Jonas Brothers | refresh (applied) | 8214373 | https://www.ticketnetwork.com/en/p/8214373 | - |
@@ -2465,13 +2429,8 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kacey-musgraves-2027-manchester-g5vhz_gkaityt | Kacey Musgraves | refresh (applied) | 7964277 | https://www.ticketnetwork.com/en/p/7964277 | - |
 | tm-kacey-musgraves-2027-london-1adjz_agkmwrf6s | Kacey Musgraves | refresh (applied) | 7964279 | https://www.ticketnetwork.com/en/p/7964279 | - |
 | tm-chris-stapleton-2026-nashville-g5viz_kleeols | Chris Stapleton | refresh (applied) | 8362337 | https://www.ticketnetwork.com/en/p/8362337 | - |
-| tm-phoebe-bridgers-2026-manchester-17uyv0g6gcqzprx | Phoebe Bridgers | refresh (applied) | 8028496 | https://www.ticketnetwork.com/en/p/8028496 | - |
-| tm-phoebe-bridgers-2026-glasgow-17uov0g6gor33_x | Phoebe Bridgers | refresh (applied) | 8090638 | https://www.ticketnetwork.com/en/p/8090638 | - |
-| tm-phoebe-bridgers-2026-birmingham-17fyv0g6g2_ps5a | Phoebe Bridgers | refresh (applied) | 8090634 | https://www.ticketnetwork.com/en/p/8090634 | - |
 | tm-phoebe-bridgers-2026-london-17u8v0g6gpqo1c- | Phoebe Bridgers | refresh (applied) | 8047973 | https://www.ticketnetwork.com/en/p/8047973 | - |
 | tm-phoebe-bridgers-2026-london-17u8v0g6gnyjt5y | Phoebe Bridgers | refresh (applied) | 8047974 | https://www.ticketnetwork.com/en/p/8047974 | - |
-| tm-bryson-tiller-2026-dusseldorf-z698xzc2z16vojuk_e | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-bryson-tiller-2026-forest-brussels-z698xzg2z1kq6a0r6 | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-bryson-tiller-2026-dublin-17kzv0g659_puvu | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-bryson-tiller-2026-manchester-17uyv0g65whosmd | Bryson Tiller | refresh (applied) | 8090585 | https://www.ticketnetwork.com/en/p/8090585 | - |
 | tm-bryson-tiller-2026-leeds-g5vhz_5siv57- | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Bryson Tiller; text: Bryson Tiller Bryson Tiller First Direct Arena 74047 CONCERTS 1 Clay Pit Lane Leeds Leeds Bryson Tiller Bryson Tiller /en/p/8090584) |
@@ -2530,16 +2489,12 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-earth-wind-fire-2027-saint-augustine-z7r9jz1aaeb-p | Earth, Wind & Fire | refresh (applied) | 8310351 | https://www.ticketnetwork.com/en/p/8310351 | - |
 | tm-katseye-2026-detroit-vvg1oz_1efshc4 | KATSEYE | refresh (applied) | 7961637 | https://www.ticketnetwork.com/en/p/7961637 | - |
 | tm-katseye-2026-chicago-vvg18z_1mip6i3 | KATSEYE | refresh (applied) | 7961638 | https://www.ticketnetwork.com/en/p/7961638 | - |
-| tm-katseye-2026-minneapolis-vvg1bz_1syoq0j | KATSEYE | add (applied) | 7961641 | https://www.ticketnetwork.com/en/p/7961641 | - |
-| tm-katseye-2026-phoenix-17k8v0g61m4tf9t | KATSEYE | unverify (applied) | 7961848 | https://www.ticketnetwork.com/en/p/7961848 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-katseye-2026-ciudad-de-mexico-17azv0g61mujevj | KATSEYE | refresh (applied) | 7983201 | https://www.ticketnetwork.com/en/p/7983201 | - |
-| tm-katseye-2026-ciudad-de-mexico-17azv0g61m2a3xe | KATSEYE | refresh (applied) | 7990930 | https://www.ticketnetwork.com/en/p/7990930 | - |
-| tm-beabadoobee-2026-oslo-z698xzb_z16v38kfe3 | beabadoobee | refresh (applied) | 8094857 | https://www.ticketnetwork.com/en/p/8094857 | - |
+| tm-katseye-2026-minneapolis-vvg1bz_1syoq0j | KATSEYE | refresh (applied) | 7961641 | https://www.ticketnetwork.com/en/p/7961641 | - |
+| tm-katseye-2026-ciudad-de-mexico-17azv0g61m2a3xe | KATSEYE | unverify (applied) | 7990930 | https://www.ticketnetwork.com/en/p/7990930 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-beabadoobee-2026-forest-brussels-z698xzg2z16vovadfj | beabadoobee | refresh (applied) | 8094858 | https://www.ticketnetwork.com/en/p/8094858 | - |
 | tm-beabadoobee-2026-berlin-z698xzc2z16vpmfp_a | beabadoobee | refresh (applied) | 8094855 | https://www.ticketnetwork.com/en/p/8094855 | - |
 | tm-beabadoobee-2026-dusseldorf-z698xzc2z1k09qy83 | beabadoobee | refresh (applied) | 8094856 | https://www.ticketnetwork.com/en/p/8094856 | - |
-| tm-los-tigres-del-norte-2026-baltimore-164zko9e6zackudg | Los Tigres del Norte | refresh (applied) | 7759914 | https://www.ticketnetwork.com/en/p/7759914 | - |
-| tm-los-tigres-del-norte-2026-belmont-park-1kgzv0pfgagsn5l | Los Tigres del Norte | refresh (applied) | 7759915 | https://www.ticketnetwork.com/en/p/7759915 | - |
+| tm-los-tigres-del-norte-2026-belmont-park-1kgzv0pfgagsn5l | Los Tigres del Norte | unverify (applied) | 7759915 | https://www.ticketnetwork.com/en/p/7759915 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-los-tigres-del-norte-2026-nashville-g5viz_an5hweq | Los Tigres del Norte | refresh (applied) | 7759916 | https://www.ticketnetwork.com/en/p/7759916 | - |
 | tm-los-tigres-del-norte-2026-birmingham-1aozkobgkdkxmhh | Los Tigres del Norte | refresh (applied) | 7759917 | https://www.ticketnetwork.com/en/p/7759917 | - |
 | tm-los-tigres-del-norte-2027-san-jose-g5vyz_k6cidvv | Los Tigres del Norte | refresh (applied) | 8286352 | https://www.ticketnetwork.com/en/p/8286352 | - |
@@ -2611,9 +2566,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-u2-2027-ciudad-de-mexico-1afzk4agkebeind | U2 | refresh (applied) | 8329177 | https://www.ticketnetwork.com/en/p/8329177 | - |
 | tm-u2-2027-ciudad-de-mexico-1afzk4agkebeina | U2 | refresh (applied) | 8337104 | https://www.ticketnetwork.com/en/p/8337104 | - |
 | tm-u2-2027-ciudad-de-mexico-1afzk4agkebign2 | U2 | refresh (applied) | 8344350 | https://www.ticketnetwork.com/en/p/8344350 | - |
-| tm-dermot-kennedy-2026-christchurch-1ae8z_agkm57djw | Dermot Kennedy | unverify (applied) | 8326048 | https://www.ticketnetwork.com/en/p/8326048 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-dermot-kennedy-2026-wellington-1ae8z_agkmdax8r | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Dermot Kennedy; text: Dermot Kennedy Dermot Kennedy Spark Arena 110808 CONCERTS 54-74 Mahuhu Crescent Auckland Auckland Dermot Kennedy Dermot Kennedy /en/p/817327) |
-| tm-dermot-kennedy-2026-auckland-1ae8z_agkranxjl | Dermot Kennedy | refresh (applied) | 8173279 | https://www.ticketnetwork.com/en/p/8173279 | - |
 | tm-dermot-kennedy-2027-tramore-rd-cork-1kkzvpozga5u0fg | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-dermot-kennedy-2027-tramore-rd-cork-1kkzvpozga5mff_ | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-dermot-kennedy-2027-belfast-1azzk4kgkeju-cx | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2653,8 +2605,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-thirty-seconds-to-mars-2027-nurnberg-z698xzc2z16vqofzv8 | Thirty Seconds to Mars | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-thirty-seconds-to-mars-2027-casalecchio-di-reno-bologna-zg9rmiynyzffde | Thirty Seconds to Mars | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-thirty-seconds-to-mars-2027-praha-9-z698xzu0z1k788y-z | Thirty Seconds to Mars | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-cristian-castro-2026-san-diego-z7r9jz1a7-80a | Cristian Castro | refresh (applied) | 7746197 | https://www.ticketnetwork.com/en/p/7746197 | - |
-| tm-cristian-castro-2026-los-angeles-z7r9jz1a7-f4v | Cristian Castro | refresh (applied) | 7743647 | https://www.ticketnetwork.com/en/p/7743647 | - |
+| tm-cristian-castro-2026-los-angeles-z7r9jz1a7-f4v | Cristian Castro | unverify (applied) | 7743647 | https://www.ticketnetwork.com/en/p/7743647 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-cristian-castro-2027-denver-z7r9jz1a7-boz | Cristian Castro | refresh (applied) | 7757487 | https://www.ticketnetwork.com/en/p/7757487 | - |
 | tm-cristian-castro-2027-west-valley-city-g5vzz_aklolqq | Cristian Castro | refresh (applied) | 7757476 | https://www.ticketnetwork.com/en/p/7757476 | - |
 | tm-cristian-castro-2027-anaheim-vv1aazkofgkeidrym | Cristian Castro | refresh (applied) | 7757473 | https://www.ticketnetwork.com/en/p/7757473 | - |
@@ -2663,7 +2614,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-cristian-castro-2027-cedar-park-g5diz_ak4-aew | Cristian Castro | refresh (applied) | 7756939 | https://www.ticketnetwork.com/en/p/7756939 | - |
 | tm-cristian-castro-2027-orlando-1kfov0fzgac5wgd | Cristian Castro | refresh (applied) | 7756941 | https://www.ticketnetwork.com/en/p/7756941 | - |
 | tm-cristian-castro-2027-miami-vvg1vz_aphhc62 | Cristian Castro | refresh (applied) | 7756942 | https://www.ticketnetwork.com/en/p/7756942 | - |
-| tm-boyz-ii-men-2026-waurn-ponds-177yv0g6cqczn9y | Boyz II Men | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Boyz II Men; text: Boyz II Men Boyz II Men Mt Duneed Estate 1442 CONCERTS 65 Pettavel Road Mount Duneed Victoria Boyz II Men Boyz II Men /en/p/8359739) |
 | tm-boyz-ii-men-2026-auckland-17azv0g6c2evn3t | Boyz II Men | refresh (applied) | 8173275 | https://www.ticketnetwork.com/en/p/8173275 | - |
 | tm-boyz-ii-men-2026-pokolbin-177yv0g6cro9xjr | Boyz II Men | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-boyz-ii-men-2026-mount-cotton-177yv0g6chtbuni | Boyz II Men | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2710,8 +2660,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-koe-wetzel-2026-fort-worth-z7r9jz1aa7evf | Koe Wetzel | refresh (applied) | 8310872 | https://www.ticketnetwork.com/en/p/8310872 | - |
 | tm-koe-wetzel-2026-fort-worth-z7r9jz1aa7vfe | Koe Wetzel | refresh (applied) | 8307148 | https://www.ticketnetwork.com/en/p/8307148 | - |
 | tm-koe-wetzel-2026-las-vegas-1ayzkfkgkdtup_a | Koe Wetzel | refresh (applied) | 8194341 | https://www.ticketnetwork.com/en/p/8194341 | - |
-| tm-victoria-monet-2026-new-york-g5diz_3c1vwav | Victoria Monet | unverify (applied) | 8258112 | https://www.ticketnetwork.com/en/p/8258112 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-victoria-monet-2026-washington-1a4zkfigkeu6i0b | Victoria Monet | refresh (applied) | 8258113 | https://www.ticketnetwork.com/en/p/8258113 | - |
 | tm-victoria-monet-2026-nashville-g5viz_3rdnbd2 | Victoria Monet | refresh (applied) | 8258114 | https://www.ticketnetwork.com/en/p/8258114 | - |
 | tm-victoria-monet-2026-austin-z7r9jz1aavpbs | Victoria Monet | refresh (applied) | 8258115 | https://www.ticketnetwork.com/en/p/8258115 | - |
 | tm-victoria-monet-2026-phoenix-1fk8vpadufz7ccuc | Victoria Monet | refresh (applied) | 8258116 | https://www.ticketnetwork.com/en/p/8258116 | - |
@@ -2758,7 +2706,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-mana-2027-highland-z7r9jz1aa7x_a | MANA | refresh (applied) | 8334771 | https://www.ticketnetwork.com/en/p/8334771 | - |
 | tm-turnpike-troubadours-2027-morrison-z7r9jz1aa7_ae | Turnpike Troubadours | refresh (applied) | 8329462 | https://www.ticketnetwork.com/en/p/8329462 | - |
 | tm-turnpike-troubadours-2027-morrison-z7r9jz1aa7_av | Turnpike Troubadours | refresh (applied) | 8329463 | https://www.ticketnetwork.com/en/p/8329463 | - |
-| tm-interpol-2026-brighton-g5dzzbgwdgxyl | Interpol | refresh (applied) | 7542483 | https://www.ticketnetwork.com/en/p/7542483 | - |
 | tm-interpol-2026-dublin-1abzkuogkdez9hd | Interpol | refresh (applied) | 7540070 | https://www.ticketnetwork.com/en/p/7540070 | - |
 | tm-interpol-2026-san-diego-vvg1iz_4dkyacm | Interpol | refresh (applied) | 8330265 | https://www.ticketnetwork.com/en/p/8330265 | - |
 | tm-interpol-2027-hidalgo-g5diz_4kwcels | Interpol | refresh (applied) | 8337023 | https://www.ticketnetwork.com/en/p/8337023 | - |
@@ -2870,7 +2817,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-simple-plan-2027-sesto-san-giovanni-zg9rmiynyzff6k | Simple Plan | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-simply-red-2027-amsterdam-z698xzbpz16vajampp | Simply Red | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-simply-red-2027-amsterdam-z698xzbpz16vceov_9 | Simply Red | refresh (applied) | 8315155 | https://www.ticketnetwork.com/en/p/8315155 | - |
-| tm-simply-red-2027-merksem-antwerpen-z698xzg2z1kbk_apn | Simply Red | add (applied) | 8389781 | https://www.ticketnetwork.com/en/p/8389781 | - |
+| tm-simply-red-2027-merksem-antwerpen-z698xzg2z1kbk_apn | Simply Red | refresh (applied) | 8389781 | https://www.ticketnetwork.com/en/p/8389781 | - |
 | tm-simply-red-2027-nurnberg-z698xzc2z16v0aozkf | Simply Red | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-simply-red-2027-fulda-z698xzc2z16vq7paf0 | Simply Red | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-simply-red-2027-aurich-z698xzc2z16v4ab8-i | Simply Red | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3041,8 +2988,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-cage-the-elephant-2027-birmingham-g5dzz_3k0lkkh | Cage The Elephant | refresh (applied) | 8265885 | https://www.ticketnetwork.com/en/p/8265885 | - |
 | tm-cage-the-elephant-2027-manchester-g5dzz_3374s3o | Cage The Elephant | refresh (applied) | 8254819 | https://www.ticketnetwork.com/en/p/8254819 | - |
 | tm-cage-the-elephant-2027-london-g5vhz_3r6zval | Cage The Elephant | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-two-door-cinema-club-2026-brisbane-1avgz_kgkwwsauv | Two Door Cinema Club | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-two-door-cinema-club-2026-auckland-1a0zkoygkd-_sqy | Two Door Cinema Club | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-two-door-cinema-club-2027-dublin-17kzv0g6gmgxxtc | Two Door Cinema Club | refresh (applied) | 8127281 | https://www.ticketnetwork.com/en/p/8127281 | - |
 | tm-two-door-cinema-club-2027-belfast-17czv0g659j0-z4 | Two Door Cinema Club | refresh (applied) | 8127280 | https://www.ticketnetwork.com/en/p/8127280 | - |
 | tm-two-door-cinema-club-2027-glasgow-17uov0g6ueealfd | Two Door Cinema Club | refresh (applied) | 8127282 | https://www.ticketnetwork.com/en/p/8127282 | - |
@@ -3251,7 +3196,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-theory-of-a-deadman-2027-calgary-1av7z_ogkn_kbte | Theory Of A Deadman | refresh (applied) | 8254022 | https://www.ticketnetwork.com/en/p/8254022 | - |
 | tm-theory-of-a-deadman-2027-dawson-creek-z7r9jz1aavxjp | Theory Of A Deadman | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-theory-of-a-deadman-2027-vancouver-1av7z_ogknc7mrb | Theory Of A Deadman | refresh (applied) | 8254023 | https://www.ticketnetwork.com/en/p/8254023 | - |
-| tm-black-stone-cherry-2026-lexington-1avbz_kgklcscxl | Black Stone Cherry | refresh (applied) | 8294989 | https://www.ticketnetwork.com/en/p/8294989 | - |
 | tm-black-stone-cherry-2026-toronto-16tzkfzkozagevde | Black Stone Cherry | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Black Stone Cherry; text: Black Stone Cherry Black Stone Cherry Webster Underground 21896 CONCERTS 31 Webster Street Hartford Connecticut Black Stone Cherry Black Sto) |
 | tm-black-stone-cherry-2026-hartford-z7r9jz1aaea0z | Black Stone Cherry | refresh (applied) | 8294999 | https://www.ticketnetwork.com/en/p/8294999 | - |
 | tm-black-stone-cherry-2026-columbus-z7r9jz1aae7be | Black Stone Cherry | refresh (applied) | 8295002 | https://www.ticketnetwork.com/en/p/8295002 | - |
@@ -3285,12 +3229,8 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-lady-a-2026-greensboro-g5evz_g5lge4i | Lady A | refresh (applied) | 8034632 | https://www.ticketnetwork.com/en/p/8034632 | - |
 | tm-lady-a-2026-nashville-z7r9jz1a7p0p9 | Lady A | refresh (applied) | 8034649 | https://www.ticketnetwork.com/en/p/8034649 | - |
 | tm-jason-aldean-2027-hollywood-vvg1vz_4r1id24 | Jason Aldean | refresh (applied) | 8341789 | https://www.ticketnetwork.com/en/p/8341789 | - |
-| tm-mariah-carey-2026-birmingham-1anzkfsgkdvieos | Mariah Carey | refresh (applied) | 8284511 | https://www.ticketnetwork.com/en/p/8284511 | - |
 | tm-mariah-carey-2026-london-1agzkfsgkdzymm6 | Mariah Carey | refresh (applied) | 8276937 | https://www.ticketnetwork.com/en/p/8276937 | - |
 | tm-mariah-carey-2026-manchester-1amzkfsgkejdwkf | Mariah Carey | refresh (applied) | 8276812 | https://www.ticketnetwork.com/en/p/8276812 | - |
-| tm-sting-2026-orlando-1aefz_fgklnyeh_ | Sting | unverify (applied) | 7045419 | https://www.ticketnetwork.com/en/p/7045419 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-sting-2026-tampa-vvg1vzbpivbfyz | Sting | unverify (applied) | 8249211 | https://www.ticketnetwork.com/en/p/8249211 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-sting-2026-hollywood-vvg1vz_8wi3ad6 | Sting | refresh (applied) | 8214753 | https://www.ticketnetwork.com/en/p/8214753 | - |
 | tm-sting-2027-las-vegas-1ayzk4agkecv9ix | Sting | refresh (applied) | 8319776 | https://www.ticketnetwork.com/en/p/8319776 | - |
 | tm-sting-2027-las-vegas-1ayzk4agkecemih | Sting | refresh (applied) | 8319777 | https://www.ticketnetwork.com/en/p/8319777 | - |
 | tm-sting-2027-las-vegas-1ayzk4agkec79cl | Sting | refresh (applied) | 8319778 | https://www.ticketnetwork.com/en/p/8319778 | - |
@@ -3354,9 +3294,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-rawayana-2026-miami-vvg1vz_fh4bcfd | Rawayana | refresh (applied) | 8314977 | https://www.ticketnetwork.com/en/p/8314977 | - |
 | tm-rawayana-2026-miami-vvg1vz_kwnj_rj | Rawayana | refresh (applied) | 7808663 | https://www.ticketnetwork.com/en/p/7808663 | - |
 | tm-rawayana-2026-miami-vvg1vz_6kilnkl | Rawayana | refresh (applied) | 7815294 | https://www.ticketnetwork.com/en/p/7815294 | - |
-| tm-jodeci-2026-memphis-g5viz_2h5lx5n | Jodeci | unverify (applied) | 8167876 | https://www.ticketnetwork.com/en/p/8167876 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-jodeci-2026-thackerville-z7r9jz1aaz3ae | Jodeci | refresh (applied) | 8173209 | https://www.ticketnetwork.com/en/p/8173209 | - |
-| tm-jodeci-2026-norman-z7r9jz1aaed_m | Jodeci | refresh (applied) | 8173555 | https://www.ticketnetwork.com/en/p/8173555 | - |
+| tm-jodeci-2026-norman-z7r9jz1aaed_m | Jodeci | unverify (applied) | 8173555 | https://www.ticketnetwork.com/en/p/8173555 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-jodeci-2026-houston-g5diz_2lvp-gm | Jodeci | refresh (applied) | 8167852 | https://www.ticketnetwork.com/en/p/8167852 | - |
 | tm-jodeci-2026-north-little-rock-g5viz_29tplat | Jodeci | refresh (applied) | 8167877 | https://www.ticketnetwork.com/en/p/8167877 | - |
 | tm-jodeci-2026-new-orleans-z7r9jz1aazk_o | Jodeci | refresh (applied) | 8165309 | https://www.ticketnetwork.com/en/p/8165309 | - |
@@ -3510,9 +3448,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-lenny-pearce-2027-auckland-17azv0g6uncrehf | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lenny-pearce-2027-townsville-city-1avgz_ogkn2n3_q | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lenny-pearce-2027-hobart-1k7yvp7_gactwpw | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-los-tucanes-de-tijuana-2026-highland-z7r9jz1a7paao | Los Tucanes de Tijuana | unverify (applied) | 8027310 | https://www.ticketnetwork.com/en/p/8027310 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-los-tucanes-de-tijuana-2026-fairfax-17a8v0g61bgdzeq | Los Tucanes de Tijuana | refresh (applied) | 7977722 | https://www.ticketnetwork.com/en/p/7977722 | - |
-| tm-los-tucanes-de-tijuana-2026-elizabeth-k7vgf_1yuvjm8 | Los Tucanes de Tijuana | refresh (applied) | 8109393 | https://www.ticketnetwork.com/en/p/8109393 | - |
+| tm-los-tucanes-de-tijuana-2026-elizabeth-k7vgf_1yuvjm8 | Los Tucanes de Tijuana | unverify (applied) | 8109393 | https://www.ticketnetwork.com/en/p/8109393 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-los-tucanes-de-tijuana-2026-austin-z7r9jz1aazgav | Los Tucanes de Tijuana | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Los Tucanes de Tijuana; text: Los Tucanes de Tijuana Los Tucanes De Tijuana ACL Live At The Moody Theater 3816 CONCERTS 310 West Willie Nelson Boulevard Austin Texas Los ) |
 | tm-los-tucanes-de-tijuana-2026-thackerville-z7r9jz1aaz9fb | Los Tucanes de Tijuana | refresh (applied) | 8174820 | https://www.ticketnetwork.com/en/p/8174820 | - |
 | tm-los-tucanes-de-tijuana-2026-catoosa-z7r9jz1aaef8- | Los Tucanes de Tijuana | refresh (applied) | 8296977 | https://www.ticketnetwork.com/en/p/8296977 | - |
@@ -3775,7 +3711,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-morgan-wallen-2027-columbus-vv1aazk4tgkdvhpe8 | Morgan Wallen | refresh (applied) | 8367167 | https://www.ticketnetwork.com/en/p/8367167 | - |
 | tm-morgan-wallen-2027-columbus-vv17fz_pgkneyw0- | Morgan Wallen | refresh (applied) | 8367168 | https://www.ticketnetwork.com/en/p/8367168 | - |
 | tm-tame-impala-2027-tulsa-1aozk4jgkexpfxk | Tame Impala | refresh (applied) | 8367606 | https://www.ticketnetwork.com/en/p/8367606 | - |
-| tm-tame-impala-2027-tlajomulco-de-zuniga-g5dvz_pmifp7m | Tame Impala | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-tame-impala-2027-tlajomulco-de-zuniga-g5dvz_pmifp7m | Tame Impala | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Tame Impala; text: Tame Impala Tame Impala Arena VFG 44630 CONCERTS Carretera a Chapala km. 20 Guadalajara Jalisco Tame Impala Tame Impala /en/p/8387050) |
 | tm-tame-impala-2027-ciudad-de-mexico-1av8z_pgknd3rue | Tame Impala | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-tame-impala-2027-ciudad-de-mexico-1av8z_pgklvjvrt | Tame Impala | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-andrea-bocelli-2027-portici-napoli-zg9rmiynyzf176 | Andrea Bocelli | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3991,12 +3927,10 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kacey-musgraves-2027-dublin-1avoz_pgkmocyq- | Kacey Musgraves | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-kacey-musgraves-2027-belfast-1adoz_pgkwxv3eu | Kacey Musgraves | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-knocked-loose-2027-brisbane-1avgz_3gkbtawtj | Knocked Loose | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-phoebe-bridgers-2026-merksem-antwerpen-z698xzg2z16vgjvfk8 | Phoebe Bridgers | add (applied) | 8389776 | https://www.ticketnetwork.com/en/p/8389776 | - |
+| tm-phoebe-bridgers-2026-merksem-antwerpen-z698xzg2z16vgjvfk8 | Phoebe Bridgers | refresh (applied) | 8389776 | https://www.ticketnetwork.com/en/p/8389776 | - |
 | tm-sleeping-with-sirens-2027-warsaw-z698xzqpz1kkkaoxd | Sleeping With Sirens | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-simply-red-2027-dublin-1avoz_pgkcw_dua | Simply Red | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-intocable-2026-san-antonio-g5diz_6xnmhis | Intocable | refresh (applied) | 7875906 | https://www.ticketnetwork.com/en/p/7875906 | - |
-| tm-intocable-2026-fort-worth-vvg1yz_7cpuxpt | Intocable | refresh (applied) | 7875908 | https://www.ticketnetwork.com/en/p/7875908 | - |
-| tm-intocable-2026-hidalgo-g5diz_fw-zu9f | Intocable | refresh (applied) | 7876470 | https://www.ticketnetwork.com/en/p/7876470 | - |
+| tm-intocable-2026-hidalgo-g5diz_fw-zu9f | Intocable | unverify (applied) | 7876470 | https://www.ticketnetwork.com/en/p/7876470 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-intocable-2027-chicago-vv178z_pgkrpyrnn | Intocable | refresh (applied) | 8373879 | https://www.ticketnetwork.com/en/p/8373879 | - |
 | tm-intocable-2027-duluth-vvg1zz_pwe5ag0 | Intocable | refresh (applied) | 8373880 | https://www.ticketnetwork.com/en/p/8373880 | - |
 | tm-intocable-2027-fresno-g5vyz_pmjs49u | Intocable | refresh (applied) | 8373881 | https://www.ticketnetwork.com/en/p/8373881 | - |
@@ -4288,7 +4222,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tori-kelly-2027-detroit-vv17oz_pgkcxk3hy | Tori Kelly | refresh (applied) | 8374510 | https://www.ticketnetwork.com/en/p/8374510 | - |
 | tm-tori-kelly-2027-louisville-1avbz_pgksxzvfu | Tori Kelly | refresh (applied) | 8374512 | https://www.ticketnetwork.com/en/p/8374512 | - |
 | tm-tori-kelly-2027-indianapolis-vv17fz_pgkswj0w7 | Tori Kelly | refresh (applied) | 8374513 | https://www.ticketnetwork.com/en/p/8374513 | - |
-| tm-tori-kelly-2027-milwaukee-z7r9jz1aaa4u3 | Tori Kelly | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-tori-kelly-2027-milwaukee-z7r9jz1aaa4u3 | Tori Kelly | add (applied) | 8393814 | https://www.ticketnetwork.com/en/p/8393814 | - |
 | tm-tori-kelly-2027-chicago-vv178z_pgkrb2cst | Tori Kelly | refresh (applied) | 8374514 | https://www.ticketnetwork.com/en/p/8374514 | - |
 | tm-tori-kelly-2027-minneapolis-z7r9jz1aaa4uk | Tori Kelly | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Tori Kelly; text: Tori Kelly Tori Kelly Fitzgerald Theater 58408 CONCERTS 10 East Exchange St Saint Paul Minnesota Tori Kelly Tori Kelly /en/p/8383128) |
 | tm-tori-kelly-2027-saint-louis-vv17bz_pgkmbgu0t | Tori Kelly | refresh (applied) | 8374515 | https://www.ticketnetwork.com/en/p/8374515 | - |
@@ -4390,77 +4324,242 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-staind-2027-london-g5dzz_9kck9dk | Staind | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-staind-2027-berlin-z698xzc2z1a6oxuf | Staind | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-staind-2027-hannover-z698xzc2z1k0-ep0o | Staind | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-steve-lacy-2027-london-16dfz_98yg7uf9q | Steve Lacy | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-garth-brooks-2027-birmingham-1aozk4mgkenweqi | Garth Brooks | add (applied) | 8387775 | https://www.ticketnetwork.com/en/p/8387775 | - |
-| tm-garth-brooks-2027-birmingham-1aozk4mgke0axh7 | Garth Brooks | add (applied) | 8387947 | https://www.ticketnetwork.com/en/p/8387947 | - |
-| tm-elevation-worship-2027-portland-vvg1hz_3xxsikj | Elevation Worship | add (applied) | 8271495 | https://www.ticketnetwork.com/en/p/8271495 | - |
+| tm-steve-lacy-2027-london-16dfz_98yg7uf9q | Steve Lacy | refresh (applied) | 8392541 | https://www.ticketnetwork.com/en/p/8392541 | - |
+| tm-garth-brooks-2027-birmingham-1aozk4mgkenweqi | Garth Brooks | refresh (applied) | 8387775 | https://www.ticketnetwork.com/en/p/8387775 | - |
+| tm-garth-brooks-2027-birmingham-1aozk4mgke0axh7 | Garth Brooks | refresh (applied) | 8387947 | https://www.ticketnetwork.com/en/p/8387947 | - |
+| tm-elevation-worship-2027-portland-vvg1hz_3xxsikj | Elevation Worship | refresh (applied) | 8271495 | https://www.ticketnetwork.com/en/p/8271495 | - |
 | tm-tom-jones-2027-london-g5vhz_9c-qabn | Tom Jones | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-katseye-2027-edinburgh-1adbz_9rkp3zdc5u | KATSEYE | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-u2-2027-miami-vvg1vz_9anpvtf | U2 | add (applied) | 8387544 | https://www.ticketnetwork.com/en/p/8387544 | - |
-| tm-u2-2027-atlanta-vvg1zz_9oen-vc | U2 | add (applied) | 8387545 | https://www.ticketnetwork.com/en/p/8387545 | - |
-| tm-u2-2027-east-rutherford-k7vgf_9kczqx4 | U2 | add (applied) | 8387548 | https://www.ticketnetwork.com/en/p/8387548 | - |
-| tm-u2-2027-east-rutherford-k7vgf_9lrnhen | U2 | add (applied) | 8387549 | https://www.ticketnetwork.com/en/p/8387549 | - |
-| tm-u2-2027-chicago-vv1a7zk4vgkdpyr0o | U2 | add (applied) | 8387550 | https://www.ticketnetwork.com/en/p/8387550 | - |
+| tm-u2-2027-miami-vvg1vz_9anpvtf | U2 | refresh (applied) | 8387544 | https://www.ticketnetwork.com/en/p/8387544 | - |
+| tm-u2-2027-atlanta-vvg1zz_9oen-vc | U2 | refresh (applied) | 8387545 | https://www.ticketnetwork.com/en/p/8387545 | - |
+| tm-u2-2027-east-rutherford-k7vgf_9kczqx4 | U2 | refresh (applied) | 8387548 | https://www.ticketnetwork.com/en/p/8387548 | - |
+| tm-u2-2027-east-rutherford-k7vgf_9lrnhen | U2 | refresh (applied) | 8387549 | https://www.ticketnetwork.com/en/p/8387549 | - |
+| tm-u2-2027-chicago-vv1a7zk4vgkdpyr0o | U2 | refresh (applied) | 8387550 | https://www.ticketnetwork.com/en/p/8387550 | - |
 | tm-u2-2027-toronto-1a8zk4mgkdfgnhr | U2 | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-u2-2027-toronto-1a8zk4mgkdbl1ra | U2 | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-u2-2027-foxborough-vv1avzk4wgkew2yy8 | U2 | add (applied) | 8387555 | https://www.ticketnetwork.com/en/p/8387555 | - |
-| tm-u2-2027-inglewood-vvg1iz_92xm4u0 | U2 | add (applied) | 8387560 | https://www.ticketnetwork.com/en/p/8387560 | - |
-| tm-u2-2027-inglewood-vvg1iz_9guf1uh | U2 | add (applied) | 8387561 | https://www.ticketnetwork.com/en/p/8387561 | - |
-| tm-u2-2027-las-vegas-1avjz_9omopzd8fe | U2 | add (applied) | 8387562 | https://www.ticketnetwork.com/en/p/8387562 | - |
-| tm-u2-2027-santa-clara-g5vyz_9cslwoq | U2 | add (applied) | 8387563 | https://www.ticketnetwork.com/en/p/8387563 | - |
-| tm-u2-2027-vancouver-1aozk4vgkdpqxj1 | U2 | add (applied) | 8387564 | https://www.ticketnetwork.com/en/p/8387564 | - |
-| tm-dermot-kennedy-2027-tampa-vvg1vz_6l1oil8 | Dermot Kennedy | add (applied) | 7833437 | https://www.ticketnetwork.com/en/p/7833437 | - |
-| tm-dermot-kennedy-2027-nashville-z7r9jz1a7-mus | Dermot Kennedy | add (applied) | 7833439 | https://www.ticketnetwork.com/en/p/7833439 | - |
-| tm-dermot-kennedy-2027-atlanta-vvg1zz_6r-fif6 | Dermot Kennedy | add (applied) | 7833438 | https://www.ticketnetwork.com/en/p/7833438 | - |
+| tm-u2-2027-foxborough-vv1avzk4wgkew2yy8 | U2 | refresh (applied) | 8387555 | https://www.ticketnetwork.com/en/p/8387555 | - |
+| tm-u2-2027-inglewood-vvg1iz_92xm4u0 | U2 | refresh (applied) | 8387560 | https://www.ticketnetwork.com/en/p/8387560 | - |
+| tm-u2-2027-inglewood-vvg1iz_9guf1uh | U2 | refresh (applied) | 8387561 | https://www.ticketnetwork.com/en/p/8387561 | - |
+| tm-u2-2027-las-vegas-1avjz_9omopzd8fe | U2 | refresh (applied) | 8387562 | https://www.ticketnetwork.com/en/p/8387562 | - |
+| tm-u2-2027-santa-clara-g5vyz_9cslwoq | U2 | refresh (applied) | 8387563 | https://www.ticketnetwork.com/en/p/8387563 | - |
+| tm-u2-2027-vancouver-1aozk4vgkdpqxj1 | U2 | refresh (applied) | 8387564 | https://www.ticketnetwork.com/en/p/8387564 | - |
+| tm-dermot-kennedy-2027-tampa-vvg1vz_6l1oil8 | Dermot Kennedy | refresh (applied) | 7833437 | https://www.ticketnetwork.com/en/p/7833437 | - |
+| tm-dermot-kennedy-2027-nashville-z7r9jz1a7-mus | Dermot Kennedy | refresh (applied) | 7833439 | https://www.ticketnetwork.com/en/p/7833439 | - |
+| tm-dermot-kennedy-2027-atlanta-vvg1zz_6r-fif6 | Dermot Kennedy | refresh (applied) | 7833438 | https://www.ticketnetwork.com/en/p/7833438 | - |
 | tm-dermot-kennedy-2027-birmingham-1aozkozgkdjgv_k | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-dermot-kennedy-2027-austin-g5diz_6nescpy | Dermot Kennedy | add (applied) | 7833440 | https://www.ticketnetwork.com/en/p/7833440 | - |
-| tm-dermot-kennedy-2027-irving-vvg1yz_6j3sk_v | Dermot Kennedy | add (applied) | 7833441 | https://www.ticketnetwork.com/en/p/7833441 | - |
+| tm-dermot-kennedy-2027-austin-g5diz_6nescpy | Dermot Kennedy | refresh (applied) | 7833440 | https://www.ticketnetwork.com/en/p/7833440 | - |
+| tm-dermot-kennedy-2027-irving-vvg1yz_6j3sk_v | Dermot Kennedy | refresh (applied) | 7833441 | https://www.ticketnetwork.com/en/p/7833441 | - |
 | tm-dermot-kennedy-2027-bellvue-z7r9jz1a7-mug | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-dermot-kennedy-2027-morrison-z7r9jz1a7-muu | Dermot Kennedy | add (applied) | 7833443 | https://www.ticketnetwork.com/en/p/7833443 | - |
-| tm-dermot-kennedy-2027-los-angeles-vv1ke8v0r6gauznui | Dermot Kennedy | add (applied) | 7833444 | https://www.ticketnetwork.com/en/p/7833444 | - |
-| tm-dermot-kennedy-2027-phoenix-1kk8v0r_gac5gqt | Dermot Kennedy | add (applied) | 7833445 | https://www.ticketnetwork.com/en/p/7833445 | - |
-| tm-dermot-kennedy-2027-san-diego-vvg1iz_63vng7e | Dermot Kennedy | add (applied) | 7833446 | https://www.ticketnetwork.com/en/p/7833446 | - |
-| tm-dermot-kennedy-2027-san-francisco-g5vyz_6xupdzq | Dermot Kennedy | add (applied) | 7833447 | https://www.ticketnetwork.com/en/p/7833447 | - |
-| tm-dermot-kennedy-2027-portland-vvg1hz_61kvuk5 | Dermot Kennedy | add (applied) | 7833449 | https://www.ticketnetwork.com/en/p/7833449 | - |
-| tm-dermot-kennedy-2027-vancouver-1aozkosgkedfaj7 | Dermot Kennedy | add (applied) | 7836902 | https://www.ticketnetwork.com/en/p/7836902 | - |
-| tm-dermot-kennedy-2027-seattle-vvg1hz_6xvw_39 | Dermot Kennedy | add (applied) | 7833448 | https://www.ticketnetwork.com/en/p/7833448 | - |
-| tm-rush-2026-atlanta-vvg1zzbgd3i_ac | Rush | add (applied) | 7503530 | https://www.ticketnetwork.com/en/p/7503530 | - |
-| tm-rush-2026-atlanta-vvg1zzbgq3ik-i | Rush | add (applied) | 7510116 | https://www.ticketnetwork.com/en/p/7510116 | - |
-| tm-rush-2026-glendale-1a_zku3gkdjwfxj | Rush | add (applied) | 7503533 | https://www.ticketnetwork.com/en/p/7503533 | - |
-| tm-rush-2026-glendale-1a_zku3gkdql0tk | Rush | add (applied) | 7510407 | https://www.ticketnetwork.com/en/p/7510407 | - |
-| tm-rush-2026-san-jose-g5vyzbg9ir1-u | Rush | add (applied) | 7510112 | https://www.ticketnetwork.com/en/p/7510112 | - |
-| tm-rush-2026-edmonton-1aozkuogkdiu5gt | Rush | add (applied) | 7503538 | https://www.ticketnetwork.com/en/p/7503538 | - |
-| tm-rush-2026-edmonton-1aozkuogkdichgs | Rush | add (applied) | 7510114 | https://www.ticketnetwork.com/en/p/7510114 | - |
-| tm-rush-2026-vancouver-15v7zbga7vfqk | Rush | add (applied) | 7503539 | https://www.ticketnetwork.com/en/p/7503539 | - |
-| tm-rush-2026-vancouver-1k78vn4_gag8jn9 | Rush | add (applied) | 7510406 | https://www.ticketnetwork.com/en/p/7510406 | - |
-| tm-rush-2027-amsterdam-z698xzbpz1k0w44ux | Rush | add (applied) | 7756385 | https://www.ticketnetwork.com/en/p/7756385 | - |
-| tm-rush-2027-glasgow-16uzkokjoza2eu1c | Rush | add (applied) | 7796479 | https://www.ticketnetwork.com/en/p/7796479 | - |
-| tm-rush-2027-glasgow-1auzko9gkdz3fsq | Rush | add (applied) | 7796480 | https://www.ticketnetwork.com/en/p/7796480 | - |
-| tm-rush-2027-manchester-1amzko3gkd_h5ef | Rush | add (applied) | 7752300 | https://www.ticketnetwork.com/en/p/7752300 | - |
-| tm-rush-2027-manchester-1amzko9gkdv60uv | Rush | add (applied) | 7763826 | https://www.ticketnetwork.com/en/p/7763826 | - |
-| tm-rush-2027-london-1agzkokgkdbtjvd | Rush | add (applied) | 7756291 | https://www.ticketnetwork.com/en/p/7756291 | - |
-| tm-rush-2027-london-1agzkokgkdwubbc | Rush | add (applied) | 7756292 | https://www.ticketnetwork.com/en/p/7756292 | - |
-| tm-rush-2027-london-1agzkokgkdbmisv | Rush | add (applied) | 7785490 | https://www.ticketnetwork.com/en/p/7785490 | - |
-| tm-rush-2027-fornebu-z698xzb_z16v33febz | Rush | add (applied) | 7756388 | https://www.ticketnetwork.com/en/p/7756388 | - |
+| tm-dermot-kennedy-2027-morrison-z7r9jz1a7-muu | Dermot Kennedy | refresh (applied) | 7833443 | https://www.ticketnetwork.com/en/p/7833443 | - |
+| tm-dermot-kennedy-2027-los-angeles-vv1ke8v0r6gauznui | Dermot Kennedy | refresh (applied) | 7833444 | https://www.ticketnetwork.com/en/p/7833444 | - |
+| tm-dermot-kennedy-2027-phoenix-1kk8v0r_gac5gqt | Dermot Kennedy | refresh (applied) | 7833445 | https://www.ticketnetwork.com/en/p/7833445 | - |
+| tm-dermot-kennedy-2027-san-diego-vvg1iz_63vng7e | Dermot Kennedy | refresh (applied) | 7833446 | https://www.ticketnetwork.com/en/p/7833446 | - |
+| tm-dermot-kennedy-2027-san-francisco-g5vyz_6xupdzq | Dermot Kennedy | refresh (applied) | 7833447 | https://www.ticketnetwork.com/en/p/7833447 | - |
+| tm-dermot-kennedy-2027-portland-vvg1hz_61kvuk5 | Dermot Kennedy | refresh (applied) | 7833449 | https://www.ticketnetwork.com/en/p/7833449 | - |
+| tm-dermot-kennedy-2027-vancouver-1aozkosgkedfaj7 | Dermot Kennedy | refresh (applied) | 7836902 | https://www.ticketnetwork.com/en/p/7836902 | - |
+| tm-dermot-kennedy-2027-seattle-vvg1hz_6xvw_39 | Dermot Kennedy | refresh (applied) | 7833448 | https://www.ticketnetwork.com/en/p/7833448 | - |
+| tm-rush-2026-glendale-1a_zku3gkdjwfxj | Rush | refresh (applied) | 7503533 | https://www.ticketnetwork.com/en/p/7503533 | - |
+| tm-rush-2026-glendale-1a_zku3gkdql0tk | Rush | refresh (applied) | 7510407 | https://www.ticketnetwork.com/en/p/7510407 | - |
+| tm-rush-2026-san-jose-g5vyzbg9ir1-u | Rush | refresh (applied) | 7510112 | https://www.ticketnetwork.com/en/p/7510112 | - |
+| tm-rush-2026-edmonton-1aozkuogkdiu5gt | Rush | refresh (applied) | 7503538 | https://www.ticketnetwork.com/en/p/7503538 | - |
+| tm-rush-2026-edmonton-1aozkuogkdichgs | Rush | refresh (applied) | 7510114 | https://www.ticketnetwork.com/en/p/7510114 | - |
+| tm-rush-2026-vancouver-15v7zbga7vfqk | Rush | refresh (applied) | 7503539 | https://www.ticketnetwork.com/en/p/7503539 | - |
+| tm-rush-2026-vancouver-1k78vn4_gag8jn9 | Rush | refresh (applied) | 7510406 | https://www.ticketnetwork.com/en/p/7510406 | - |
+| tm-rush-2027-amsterdam-z698xzbpz1k0w44ux | Rush | refresh (applied) | 7756385 | https://www.ticketnetwork.com/en/p/7756385 | - |
+| tm-rush-2027-glasgow-16uzkokjoza2eu1c | Rush | refresh (applied) | 7796479 | https://www.ticketnetwork.com/en/p/7796479 | - |
+| tm-rush-2027-glasgow-1auzko9gkdz3fsq | Rush | refresh (applied) | 7796480 | https://www.ticketnetwork.com/en/p/7796480 | - |
+| tm-rush-2027-manchester-1amzko3gkd_h5ef | Rush | refresh (applied) | 7752300 | https://www.ticketnetwork.com/en/p/7752300 | - |
+| tm-rush-2027-manchester-1amzko9gkdv60uv | Rush | refresh (applied) | 7763826 | https://www.ticketnetwork.com/en/p/7763826 | - |
+| tm-rush-2027-london-1agzkokgkdbtjvd | Rush | refresh (applied) | 7756291 | https://www.ticketnetwork.com/en/p/7756291 | - |
+| tm-rush-2027-london-1agzkokgkdwubbc | Rush | refresh (applied) | 7756292 | https://www.ticketnetwork.com/en/p/7756292 | - |
+| tm-rush-2027-london-1agzkokgkdbmisv | Rush | refresh (applied) | 7785490 | https://www.ticketnetwork.com/en/p/7785490 | - |
+| tm-rush-2027-fornebu-z698xzb_z16v33febz | Rush | refresh (applied) | 7756388 | https://www.ticketnetwork.com/en/p/7756388 | - |
 | tm-rush-2027-helsinki-z698xz8kz16vu9qkuz | Rush | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: August Rush: A New Musical; text: August Rush: A New Musical August Rush: A New Musical Donald and Darlene Shiley Stage - The Old Globe 296720 THEATRE 1363 Old Globe Way San ) |
-| tm-rush-2027-las-vegas-1a9zk4xgkdgo-1b | Rush | add (applied) | 8357197 | https://www.ticketnetwork.com/en/p/8357197 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdgo-1h | Rush | add (applied) | 8357200 | https://www.ticketnetwork.com/en/p/8357200 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdgos1r | Rush | add (applied) | 8357201 | https://www.ticketnetwork.com/en/p/8357201 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdgos10 | Rush | add (applied) | 8357202 | https://www.ticketnetwork.com/en/p/8357202 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdg-v1t | Rush | add (applied) | 8357203 | https://www.ticketnetwork.com/en/p/8357203 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdg-o1r | Rush | add (applied) | 8366487 | https://www.ticketnetwork.com/en/p/8366487 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdg-o1g | Rush | add (applied) | 8366489 | https://www.ticketnetwork.com/en/p/8366489 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdg--5c | Rush | add (applied) | 8366424 | https://www.ticketnetwork.com/en/p/8366424 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdg-s53 | Rush | add (applied) | 8366490 | https://www.ticketnetwork.com/en/p/8366490 | - |
-| tm-rush-2027-las-vegas-1a9zk4xgkdgxv5p | Rush | add (applied) | 8366491 | https://www.ticketnetwork.com/en/p/8366491 | - |
-| tm-muse-2026-amsterdam-z698xzbpz1kgae78p | Muse | add (applied) | 8090474 | https://www.ticketnetwork.com/en/p/8090474 | - |
-| tm-muse-2026-amsterdam-z698xzbpz16v0z-yvb | Muse | add (applied) | 8090475 | https://www.ticketnetwork.com/en/p/8090475 | - |
-| tm-muse-2026-zurich-z698xzu3z1kaiqded | Muse | add (applied) | 8090469 | https://www.ticketnetwork.com/en/p/8090469 | - |
-| tm-muse-2026-zurich-z698xzu3z16v7p4eja | Muse | add (applied) | 8090470 | https://www.ticketnetwork.com/en/p/8090470 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdgo-1b | Rush | refresh (applied) | 8357197 | https://www.ticketnetwork.com/en/p/8357197 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdgo-1h | Rush | refresh (applied) | 8357200 | https://www.ticketnetwork.com/en/p/8357200 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdgos1r | Rush | refresh (applied) | 8357201 | https://www.ticketnetwork.com/en/p/8357201 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdgos10 | Rush | refresh (applied) | 8357202 | https://www.ticketnetwork.com/en/p/8357202 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdg-v1t | Rush | refresh (applied) | 8357203 | https://www.ticketnetwork.com/en/p/8357203 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdg-o1r | Rush | refresh (applied) | 8366487 | https://www.ticketnetwork.com/en/p/8366487 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdg-o1g | Rush | refresh (applied) | 8366489 | https://www.ticketnetwork.com/en/p/8366489 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdg--5c | Rush | refresh (applied) | 8366424 | https://www.ticketnetwork.com/en/p/8366424 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdg-s53 | Rush | refresh (applied) | 8366490 | https://www.ticketnetwork.com/en/p/8366490 | - |
+| tm-rush-2027-las-vegas-1a9zk4xgkdgxv5p | Rush | refresh (applied) | 8366491 | https://www.ticketnetwork.com/en/p/8366491 | - |
+| tm-muse-2026-amsterdam-z698xzbpz1kgae78p | Muse | refresh (applied) | 8090474 | https://www.ticketnetwork.com/en/p/8090474 | - |
+| tm-muse-2026-amsterdam-z698xzbpz16v0z-yvb | Muse | refresh (applied) | 8090475 | https://www.ticketnetwork.com/en/p/8090475 | - |
+| tm-muse-2026-zurich-z698xzu3z1kaiqded | Muse | refresh (applied) | 8090469 | https://www.ticketnetwork.com/en/p/8090469 | - |
+| tm-muse-2026-zurich-z698xzu3z16v7p4eja | Muse | refresh (applied) | 8090470 | https://www.ticketnetwork.com/en/p/8090470 | - |
 | tm-muse-2027-madrid-z698xz2qz16vjs7s8n | Muse | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-muse-2027-madrid-z698xz2qz1kcb1fbk | Muse | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-muse-2027-valencia-z698xz2qz16vovabug | Muse | add (applied) | 8308629 | https://www.ticketnetwork.com/en/p/8308629 | - |
+| tm-muse-2027-valencia-z698xz2qz16vovabug | Muse | refresh (applied) | 8308629 | https://www.ticketnetwork.com/en/p/8308629 | - |
 | tm-muse-2027-valencia-z698xz2qz1k_kr6f0 | Muse | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-muse-2027-cardiff-g5vhz_klws9kh | Muse | add (applied) | 8365851 | https://www.ticketnetwork.com/en/p/8365851 | - |
-| tm-muse-2027-london-1amzk4pgkebnmny | Muse | add (applied) | 8361447 | https://www.ticketnetwork.com/en/p/8361447 | - |
-| tm-muse-2027-leeds-g5vhz_pplenqg | Muse | add (applied) | 8365852 | https://www.ticketnetwork.com/en/p/8365852 | - |
+| tm-muse-2027-cardiff-g5vhz_klws9kh | Muse | refresh (applied) | 8365851 | https://www.ticketnetwork.com/en/p/8365851 | - |
+| tm-muse-2027-london-1amzk4pgkebnmny | Muse | refresh (applied) | 8361447 | https://www.ticketnetwork.com/en/p/8361447 | - |
+| tm-muse-2027-leeds-g5vhz_pplenqg | Muse | refresh (applied) | 8365852 | https://www.ticketnetwork.com/en/p/8365852 | - |
+| tm-dinosaur-jr-2027-detroit-z7r9jz1aaap_a | Dinosaur Jr. | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-warren-zeiders-2027-catoosa-z7r9jz1aa7fa8 | Warren Zeiders | refresh (applied) | 8307506 | https://www.ticketnetwork.com/en/p/8307506 | - |
+| tm-phoebe-bridgers-2027-edinburgh-1auzk4zgkdye5yf | Phoebe Bridgers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-illenium-2026-vail-z7r9jz1aaapj3 | ILLENIUM | refresh (applied) | 8306709 | https://www.ticketnetwork.com/en/p/8306709 | - |
+| tm-chris-stassy-2027-manchester-g5vhz_plwciwp | Chris Stassy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-mon-laferte-2027-ciudad-de-mexico-1afzk4sgkdyerbz | Mon Laferte | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-mon-laferte-2027-zapopan-g5dvz_pud06_8 | Mon Laferte | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-mat-kearney-2027-ventura-z7r9jz1aaakg7 | Mat Kearney | refresh (applied) | 8344151 | https://www.ticketnetwork.com/en/p/8344151 | - |
+| tm-travis-tritt-2027-fort-worth-z7r9jz1aaaoud | Travis Tritt | refresh (applied) | 8364221 | https://www.ticketnetwork.com/en/p/8364221 | - |
+| tm-10cc-2027-llandudno-g5vhz_ctswfup | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-stoke-on-trent-17uyv0g6ctwydoc | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-harrogate-17u8v0g6ctlxq9y | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-scarborough-17u8v0g62dwld0w | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-leicester-g5vhz_chkdnos | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-torquay-17uov0g62e2ner2 | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-truro-g5vhz_2m-aejk | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-salisbury-g5vhz_ctjq9vl | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-basingstoke-g5vhz_cts0tzr | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-watford-17uyv0g6ctns3km | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-bath-17uyv0g62evevt9 | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-croydon-g5vhz_ctdn_nm | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-eastbourne-g5vhz_2epbsoo | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-aylesbury-17u8v0g6ctc0wu5 | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-coventry-g5vhz_ctmqz4m | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-northampton-g5vhz_ctw2ats | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-scunthorpe-17uov0g62e9zs8y | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-derby-17fyv0g6cx5rowg | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-halifax-g5vhz_2exijk0 | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-perth-17uov0g6ctyjann | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-edinburgh-17uov0g6chf_1iz | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-stockton-on-tees-g5vhz_2zfodiq | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-milton-keynes-16mzk4yx7zaue7ed | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-hull-1ku8vpjfgag2ojo | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-tunbridge-wells-1kuyvpjaga5kwmj | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-folkestone-1kuovpjagagra6l | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-dorset-g5vhz_9erpduu | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-hastings-1auzk4ygkeo5pcx | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-carlisle-g5vhz_9e-fkjn | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-ipswich-g5vhz_9exlk-j | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-rotterdam-z698xzbpz1kfevxad | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-10cc-2027-brussels-z698xzg2z1kkfe3o6 | 10cc | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwjh7q | The Doobie Brothers | refresh (applied) | 8342847 | https://www.ticketnetwork.com/en/p/8342847 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwlg7i | The Doobie Brothers | refresh (applied) | 8342848 | https://www.ticketnetwork.com/en/p/8342848 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdw-j7d | The Doobie Brothers | refresh (applied) | 8342849 | https://www.ticketnetwork.com/en/p/8342849 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwnjac | The Doobie Brothers | refresh (applied) | 8342850 | https://www.ticketnetwork.com/en/p/8342850 | - |
+| tm-the-doobie-brothers-2027-halifax-1aszk4vgkem55xl | The Doobie Brothers | refresh (applied) | 8386489 | https://www.ticketnetwork.com/en/p/8386489 | - |
+| tm-the-doobie-brothers-2027-moncton-1aszk4vgkdperjo | The Doobie Brothers | refresh (applied) | 8386490 | https://www.ticketnetwork.com/en/p/8386490 | - |
+| tm-the-doobie-brothers-2027-laval-1aszk4wgkdkwh-0 | The Doobie Brothers | refresh (applied) | 8386491 | https://www.ticketnetwork.com/en/p/8386491 | - |
+| tm-the-doobie-brothers-2027-kanata-16szk4wjdza2faae | The Doobie Brothers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-the-doobie-brothers-2027-st-catharines-1a8zk4sgkdjlu6e | The Doobie Brothers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-the-doobie-brothers-2027-winnipeg-1aozk4sgkd30xaz | The Doobie Brothers | refresh (applied) | 8386494 | https://www.ticketnetwork.com/en/p/8386494 | - |
+| tm-the-doobie-brothers-2027-edmonton-1aozk4sptc3ze8k | The Doobie Brothers | refresh (applied) | 8386495 | https://www.ticketnetwork.com/en/p/8386495 | - |
+| tm-the-doobie-brothers-2027-abbotsford-15v7z_9c9zac3 | The Doobie Brothers | refresh (applied) | 8386498 | https://www.ticketnetwork.com/en/p/8386498 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwpia9 | The Doobie Brothers | refresh (applied) | 8342851 | https://www.ticketnetwork.com/en/p/8342851 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwejan | The Doobie Brothers | refresh (applied) | 8342852 | https://www.ticketnetwork.com/en/p/8342852 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwtjas | The Doobie Brothers | refresh (applied) | 8342853 | https://www.ticketnetwork.com/en/p/8342853 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwljat | The Doobie Brothers | refresh (applied) | 8342855 | https://www.ticketnetwork.com/en/p/8342855 | - |
+| tm-the-doobie-brothers-2027-las-vegas-1a9zk49gkdwcjkg | The Doobie Brothers | refresh (applied) | 8342856 | https://www.ticketnetwork.com/en/p/8342856 | - |
+| tm-jorja-smith-2027-amsterdam-z698xzbpz16vp07o1a | Jorja Smith | refresh (applied) | 8376028 | https://www.ticketnetwork.com/en/p/8376028 | - |
+| tm-jorja-smith-2027-brussels-z698xzg2z16v-6xajf | Jorja Smith | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jorja-smith-2027-dusseldorf-z698xzc2z16vc4ra7p | Jorja Smith | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jorja-smith-2027-london-1fu8vp7n0az75fd6 | Jorja Smith | refresh (applied) | 8235645 | https://www.ticketnetwork.com/en/p/8235645 | - |
+| tm-jorja-smith-2027-brisbane-1avgz_8gknnf3nj | Jorja Smith | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-teddy-swims-2027-glasgow-17uov0g62nloztk | Teddy Swims | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-steve-lacy-2027-london-1ku8vpqdgagp_zi | Steve Lacy | refresh (applied) | 8392542 | https://www.ticketnetwork.com/en/p/8392542 | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkndyiiy | Backstreet Boys | refresh (applied) | 8392537 | https://www.ticketnetwork.com/en/p/8392537 | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkljcn0r | Backstreet Boys | refresh (applied) | 8392538 | https://www.ticketnetwork.com/en/p/8392538 | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkl9inpq | Backstreet Boys | refresh (applied) | 8392539 | https://www.ticketnetwork.com/en/p/8392539 | - |
+| tm-backstreet-boys-2027-london-1adfz_9gklquqr2 | Backstreet Boys | refresh (applied) | 8392540 | https://www.ticketnetwork.com/en/p/8392540 | - |
+| tm-backstreet-boys-2027-vienna-z698xz5rz1k0efdvi | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-vienna-z698xz5rz16vos_wa7 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-amsterdam-z698xzbpz1ko30moe | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-zurich-z698xzu3z16v4tp3v6 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-hamburg-z698xzc2z16vague4k | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-munich-z698xzc2z16vgs1fje | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-munich-z698xzc2z1kgdpop9 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jesse-joy-2026-ciudad-de-mexico-g5dvz_k3fnvkj | Jesse & Joy | refresh (applied) | 8297417 | https://www.ticketnetwork.com/en/p/8297417 | - |
+| tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk | Jesse & Joy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jesse-joy-2027-stockton-g5vyz_p1aka02 | Jesse & Joy | refresh (applied) | 8360705 | https://www.ticketnetwork.com/en/p/8360705 | - |
+| tm-jesse-joy-2027-denver-z7r9jz1aa7ta9 | Jesse & Joy | refresh (applied) | 8344027 | https://www.ticketnetwork.com/en/p/8344027 | - |
+| tm-jesse-joy-2027-salt-lake-city-g5vzz_4rglxt0 | Jesse & Joy | refresh (applied) | 8341828 | https://www.ticketnetwork.com/en/p/8341828 | - |
+| tm-jesse-joy-2027-vancouver-1aozk4pgkdpvrxx | Jesse & Joy | refresh (applied) | 8341840 | https://www.ticketnetwork.com/en/p/8341840 | - |
+| tm-jesse-joy-2027-seattle-vvg1hz_4qh7qx2 | Jesse & Joy | refresh (applied) | 8341830 | https://www.ticketnetwork.com/en/p/8341830 | - |
+| tm-jesse-joy-2027-portland-z7r9jz1aa7tax | Jesse & Joy | refresh (applied) | 8341824 | https://www.ticketnetwork.com/en/p/8341824 | - |
+| tm-jesse-joy-2027-san-francisco-g5vyz_49awpki | Jesse & Joy | refresh (applied) | 8341831 | https://www.ticketnetwork.com/en/p/8341831 | - |
+| tm-jesse-joy-2027-inglewood-vvg1iz_4qj-hf6 | Jesse & Joy | refresh (applied) | 8341833 | https://www.ticketnetwork.com/en/p/8341833 | - |
+| tm-jesse-joy-2027-san-diego-vvg1iz_42__5-z | Jesse & Joy | refresh (applied) | 8341836 | https://www.ticketnetwork.com/en/p/8341836 | - |
+| tm-jesse-joy-2027-phoenix-1a_zk49gkehwa5y | Jesse & Joy | refresh (applied) | 8341837 | https://www.ticketnetwork.com/en/p/8341837 | - |
+| tm-jesse-joy-2027-austin-z7r9jz1aa7ta0 | Jesse & Joy | refresh (applied) | 8344038 | https://www.ticketnetwork.com/en/p/8344038 | - |
+| tm-jesse-joy-2027-san-antonio-z7r9jz1aa7i0v | Jesse & Joy | refresh (applied) | 8342260 | https://www.ticketnetwork.com/en/p/8342260 | - |
+| tm-jesse-joy-2027-irving-vvg1yz_4rwyaaa | Jesse & Joy | refresh (applied) | 8341838 | https://www.ticketnetwork.com/en/p/8341838 | - |
+| tm-jesse-joy-2027-hidalgo-g5diz_4hxzbtf | Jesse & Joy | refresh (applied) | 8341839 | https://www.ticketnetwork.com/en/p/8341839 | - |
+| tm-jesse-joy-2027-sugar-land-z7r9jz1aa7tat | Jesse & Joy | refresh (applied) | 8349736 | https://www.ticketnetwork.com/en/p/8349736 | - |
+| tm-jesse-joy-2027-rosemont-vv178z_4gkszzb_c | Jesse & Joy | refresh (applied) | 8357186 | https://www.ticketnetwork.com/en/p/8357186 | - |
+| tm-jesse-joy-2027-charlotte-g5evz_4mvou5r | Jesse & Joy | refresh (applied) | 8354519 | https://www.ticketnetwork.com/en/p/8354519 | - |
+| tm-jesse-joy-2027-miami-vvg1vz_4tlc1eo | Jesse & Joy | refresh (applied) | 8354518 | https://www.ticketnetwork.com/en/p/8354518 | - |
+| tm-jesse-joy-2027-new-york-k7vgf_p2reggh | Jesse & Joy | refresh (applied) | 8356170 | https://www.ticketnetwork.com/en/p/8356170 | - |
+| tm-jesse-joy-2027-elizabeth-k7vgf_p2orw7r | Jesse & Joy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jesse-joy-2027-albuquerque-g5vzz_p3wvszt | Jesse & Joy | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Jesse & Joy; text: Jesse & Joy Jesse & Joy Kiva Auditorium 57649 CONCERTS 2nd St & Marquette Northeast Albuquerque New Mexico Jesse & Joy Jesse & Joy /en/p/837) |
+| tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m | Jesse & Joy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-banda-ms-2027-rosemont-vv118z_638o0at | Banda MS | refresh (applied) | 7826027 | https://www.ticketnetwork.com/en/p/7826027 | - |
+| tm-banda-ms-2027-highland-z7r9jz1a7o8ao | Banda MS | refresh (applied) | 7636630 | https://www.ticketnetwork.com/en/p/7636630 | - |
+| tm-banda-ms-2027-indianapolis-vv1aazkojgkd9fows | Banda MS | refresh (applied) | 7826028 | https://www.ticketnetwork.com/en/p/7826028 | - |
+| tm-banda-ms-2027-newark-vv1aezkovgkd6vxhc | Banda MS | refresh (applied) | 7826031 | https://www.ticketnetwork.com/en/p/7826031 | - |
+| tm-banda-ms-2027-hartford-z7r9jz1a7x7pf | Banda MS | refresh (applied) | 7825623 | https://www.ticketnetwork.com/en/p/7825623 | - |
+| tm-banda-ms-2027-san-antonio-g5diz_6cvkgsu | Banda MS | refresh (applied) | 7826165 | https://www.ticketnetwork.com/en/p/7826165 | - |
+| tm-banda-ms-2027-grand-prairie-z7r9jz1a7-zaf | Banda MS | refresh (applied) | 7826263 | https://www.ticketnetwork.com/en/p/7826263 | - |
+| tm-banda-ms-2027-reno-1a9zkoagkdookin | Banda MS | refresh (applied) | 7732766 | https://www.ticketnetwork.com/en/p/7732766 | - |
+| tm-banda-ms-2027-phoenix-1a_zkosgkderzs4 | Banda MS | refresh (applied) | 7826175 | https://www.ticketnetwork.com/en/p/7826175 | - |
+| tm-banda-ms-2027-duluth-vvg1zz_kwxp_se | Banda MS | refresh (applied) | 7826030 | https://www.ticketnetwork.com/en/p/7826030 | - |
+| tm-enjambre-2026-monterrey-17azv0g6uezlyqj | Enjambre | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-enjambre-2026-zapopan-17azv0g6ucraauu | Enjambre | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-enjambre-2027-atlanta-vvg1zz_4m2kuup | Enjambre | refresh (applied) | 8349646 | https://www.ticketnetwork.com/en/p/8349646 | - |
+| tm-enjambre-2027-charlotte-g5evz_4mxnmy7 | Enjambre | refresh (applied) | 8349647 | https://www.ticketnetwork.com/en/p/8349647 | - |
+| tm-enjambre-2027-washington-z7r9jz1aa7gc9 | Enjambre | refresh (applied) | 8349648 | https://www.ticketnetwork.com/en/p/8349648 | - |
+| tm-enjambre-2027-new-york-k7vgf_4ik88na | Enjambre | refresh (applied) | 8349649 | https://www.ticketnetwork.com/en/p/8349649 | - |
+| tm-enjambre-2027-toronto-z7r9jz1aa7gkp | Enjambre | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-enjambre-2027-chicago-z7r9jz1aa7vq6 | Enjambre | refresh (applied) | 8349691 | https://www.ticketnetwork.com/en/p/8349691 | - |
+| tm-enjambre-2027-denver-z7r9jz1aaazve | Enjambre | refresh (applied) | 8349692 | https://www.ticketnetwork.com/en/p/8349692 | - |
+| tm-enjambre-2027-seattle-vvg1hz_4mgjyd2 | Enjambre | refresh (applied) | 8349650 | https://www.ticketnetwork.com/en/p/8349650 | - |
+| tm-enjambre-2027-san-francisco-z7r9jz1aa7gfv | Enjambre | refresh (applied) | 8349693 | https://www.ticketnetwork.com/en/p/8349693 | - |
+| tm-enjambre-2027-los-angeles-vv170z_4gkwak7c1 | Enjambre | refresh (applied) | 8349651 | https://www.ticketnetwork.com/en/p/8349651 | - |
+| tm-enjambre-2027-san-diego-vvg1iz_4jkc3_t | Enjambre | refresh (applied) | 8349652 | https://www.ticketnetwork.com/en/p/8349652 | - |
+| tm-enjambre-2027-phoenix-1av0z_4gkmdktcs | Enjambre | refresh (applied) | 8349653 | https://www.ticketnetwork.com/en/p/8349653 | - |
+| tm-enjambre-2027-el-paso-vvg1yz_4wzbkqb | Enjambre | refresh (applied) | 8349654 | https://www.ticketnetwork.com/en/p/8349654 | - |
+| tm-enjambre-2027-dallas-z7r9jz1aa7vqb | Enjambre | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Enjambre; text: Enjambre Enjambre Longhorn Ballroom 59043 CONCERTS 216 Corinth Street Dallas Texas Enjambre Enjambre /en/p/8349694) |
+| tm-enjambre-2027-houston-g5diz_4ului1i | Enjambre | refresh (applied) | 8349655 | https://www.ticketnetwork.com/en/p/8349655 | - |
+| tm-enjambre-2027-san-antonio-z7r9jz1aa7uq6 | Enjambre | refresh (applied) | 8349746 | https://www.ticketnetwork.com/en/p/8349746 | - |
+| tm-enjambre-2027-mcallen-g5diz_4ye4cd7 | Enjambre | refresh (applied) | 8349656 | https://www.ticketnetwork.com/en/p/8349656 | - |
+| tm-enjambre-2027-austin-z7r9jz1aa7mo0 | Enjambre | add (applied) | 8349695 | https://www.ticketnetwork.com/en/p/8349695 | - |
+| tm-fonseca-2027-duluth-vvg1zz_fvaqqcc | Fonseca | add (applied) | 8324778 | https://www.ticketnetwork.com/en/p/8324778 | - |
+| tm-fonseca-2027-durham-g5evz_fum0kyp | Fonseca | add (applied) | 8324779 | https://www.ticketnetwork.com/en/p/8324779 | - |
+| tm-fonseca-2027-washington-1avfz_fgkug4bc2 | Fonseca | add (applied) | 8324780 | https://www.ticketnetwork.com/en/p/8324780 | - |
+| tm-fonseca-2027-reading-vv17fz_fgkubvkic | Fonseca | add (applied) | 8324781 | https://www.ticketnetwork.com/en/p/8324781 | - |
+| tm-fonseca-2027-new-york-g5dyz_fjroefm | Fonseca | add (applied) | 8324782 | https://www.ticketnetwork.com/en/p/8324782 | - |
+| tm-fonseca-2027-san-antonio-g5diz_fwwalvd | Fonseca | add (applied) | 8324783 | https://www.ticketnetwork.com/en/p/8324783 | - |
+| tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_ | Fonseca | add (applied) | 8326385 | https://www.ticketnetwork.com/en/p/8326385 | - |
+| tm-fonseca-2027-oklahoma-city-z7r9jz1aa7ffa | Fonseca | add (applied) | 8326388 | https://www.ticketnetwork.com/en/p/8326388 | - |
+| tm-fonseca-2027-saint-louis-1ae7z_fgkzw6yfu | Fonseca | add (applied) | 8324784 | https://www.ticketnetwork.com/en/p/8324784 | - |
+| tm-fonseca-2027-miami-vvg1vz_fse-9ok | Fonseca | add (applied) | 8324785 | https://www.ticketnetwork.com/en/p/8324785 | - |
+| tm-fonseca-2027-orlando-1aefz_fgkush0fe | Fonseca | add (applied) | 8324786 | https://www.ticketnetwork.com/en/p/8324786 | - |
+| tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7 | Fonseca | add (applied) | 8324787 | https://www.ticketnetwork.com/en/p/8324787 | - |
+| tm-fonseca-2027-chandler-1av0z_fgkzvqnir | Fonseca | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Fonseca; text: Fonseca Fonseca Gila River Hotels & Casinos - Wild Horse Pass 18978 CONCERTS 5040 Wild Horse Pass Blvd Chandler Arizona Fonseca Fonseca /en/) |
+| tm-fonseca-2027-highland-z7r9jz1aa74q4 | Fonseca | add (applied) | 8326606 | https://www.ticketnetwork.com/en/p/8326606 | - |
+| tm-fonseca-2027-el-cajon-vvg1iz_fedgy44 | Fonseca | add (applied) | 8324789 | https://www.ticketnetwork.com/en/p/8324789 | - |
+| tm-fonseca-2027-san-jose-g5vyz_fv-6dki | Fonseca | add (applied) | 8325296 | https://www.ticketnetwork.com/en/p/8325296 | - |
+| tm-julieta-venegas-2027-denver-g5vzz_fhw9mqx | Julieta Venegas | add (applied) | 8318671 | https://www.ticketnetwork.com/en/p/8318671 | - |
+| tm-julieta-venegas-2027-albuquerque-z7r9jz1aa7so8 | Julieta Venegas | add (applied) | 8318674 | https://www.ticketnetwork.com/en/p/8318674 | - |
+| tm-julieta-venegas-2027-maricopa-16v0z_fjog7v4jh | Julieta Venegas | add (applied) | 8318816 | https://www.ticketnetwork.com/en/p/8318816 | - |
+| tm-julieta-venegas-2027-tucson-1a_zk46gkdo5grh | Julieta Venegas | add (applied) | 8318818 | https://www.ticketnetwork.com/en/p/8318818 | - |
+| tm-julieta-venegas-2027-el-paso-vvg1yz_fnpvw9z | Julieta Venegas | add (applied) | 8318819 | https://www.ticketnetwork.com/en/p/8318819 | - |
+| tm-julieta-venegas-2027-san-antonio-g5diz_feynzig | Julieta Venegas | add (applied) | 8318820 | https://www.ticketnetwork.com/en/p/8318820 | - |
+| tm-julieta-venegas-2027-houston-g5diz_f6ohj0w | Julieta Venegas | add (applied) | 8318883 | https://www.ticketnetwork.com/en/p/8318883 | - |
+| tm-julieta-venegas-2027-dallas-z7r9jz1aa7kav | Julieta Venegas | add (applied) | 8318672 | https://www.ticketnetwork.com/en/p/8318672 | - |
+| tm-julieta-venegas-2027-oklahoma-city-z7r9jz1aa7kfk | Julieta Venegas | add (applied) | 8318822 | https://www.ticketnetwork.com/en/p/8318822 | - |
+| tm-julieta-venegas-2027-austin-z7r9jz1aa7kfe | Julieta Venegas | add (applied) | 8318673 | https://www.ticketnetwork.com/en/p/8318673 | - |
+| tm-julieta-venegas-2027-mcallen-g5diz_kslbp81 | Julieta Venegas | add (applied) | 8318823 | https://www.ticketnetwork.com/en/p/8318823 | - |
+| tm-yuri-2026-hidalgo-g5diz_23smn63 | Yuri | add (applied) | 8214682 | https://www.ticketnetwork.com/en/p/8214682 | - |
+| tm-yuri-2026-ciudad-de-mexico-g5dvz_8uhrj5f | Yuri | add (applied) | 8279651 | https://www.ticketnetwork.com/en/p/8279651 | - |
+| tm-yuri-2027-san-jose-g5vyz_8rmvl2x | Yuri | add (applied) | 8214683 | https://www.ticketnetwork.com/en/p/8214683 | - |
+| tm-yuri-2027-san-diego-vvg1iz_8yfewn5 | Yuri | add (applied) | 8214684 | https://www.ticketnetwork.com/en/p/8214684 | - |
+| tm-yuri-2027-ontario-vv170z_8gkdfgunc | Yuri | add (applied) | 8214686 | https://www.ticketnetwork.com/en/p/8214686 | - |
+| tm-yuri-2027-glendale-1av0z_8gkby51ny | Yuri | add (applied) | 8214687 | https://www.ticketnetwork.com/en/p/8214687 | - |
+| tm-yuri-2027-el-paso-vvg1yz_8bft9nm | Yuri | add (applied) | 8214688 | https://www.ticketnetwork.com/en/p/8214688 | - |
+| tm-yuri-2027-rosemont-vv1a7zkfkgkebchia | Yuri | add (applied) | 8214689 | https://www.ticketnetwork.com/en/p/8214689 | - |
+| tm-yuri-2027-fairfax-1avfz_8gksqrgxk | Yuri | add (applied) | 8214690 | https://www.ticketnetwork.com/en/p/8214690 | - |
+| tm-yuri-2027-newark-vv17fz_8gkbyf1ne | Yuri | add (applied) | 8214691 | https://www.ticketnetwork.com/en/p/8214691 | - |

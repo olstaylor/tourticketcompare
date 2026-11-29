@@ -1,0 +1,354 @@
+[
+  {
+    "id": "tm-jorja-smith-2027-amsterdam-z698xzbpz16vp07o1a",
+    "artist_slug": "jorja-smith",
+    "artist_name": "Jorja Smith",
+    "event_name": "10 Years of Jorja Smith",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "Ziggo Dome",
+    "datetime_iso": "2027-05-26T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1964120289",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/10-years-of-jorja-smith-tickets/1964120289?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/10-years-of-jorja-smith-tickets/1964120289?language=en-us",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1964120289",
+        "discovery_event_id": "Z698xZbpZ16vP07O1a",
+        "url": "https://www.ticketmaster.nl/event/10-years-of-jorja-smith-tickets/1964120289?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8376028",
+        "url": "https://www.ticketnetwork.com/en/p/8376028",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8376028",
+        "url": "https://www.ticketliquidator.com/tickets/8376028/Jorja-Smith-tickets-Wed-May-26-2027-Ziggo-Dome",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107543077",
+        "url": "https://www.stubhub.ie/jorja-smith-tickets-amsterdam-ziggo-dome-26-5-2027/event/107543077",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ16vP07O1a",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Hip-Hop/Rap",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376028",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376028/Jorja-Smith-tickets-Wed-May-26-2027-Ziggo-Dome",
+    "stubhub_international_url": "https://www.stubhub.ie/jorja-smith-tickets-amsterdam-ziggo-dome-26-5-2027/event/107543077"
+  },
+  {
+    "id": "tm-jorja-smith-2027-brussels-z698xzg2z16v-6xajf",
+    "artist_slug": "jorja-smith",
+    "artist_name": "Jorja Smith",
+    "event_name": "Jorja Smith - 10 Years Of Jorja Smith",
+    "city": "Brussels",
+    "country": "Belgium",
+    "venue": "ING ARENA",
+    "datetime_iso": "2027-05-29T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1847885708",
+    "ticketmaster_url": "https://www.ticketmaster.be/event/jorja-smith-10-years-of-jorja-smith-tickets/1847885708",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.be/event/jorja-smith-10-years-of-jorja-smith-tickets/1847885708",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1847885708",
+        "discovery_event_id": "Z698xZG2Z16v-6xAjF",
+        "url": "https://www.ticketmaster.be/event/jorja-smith-10-years-of-jorja-smith-tickets/1847885708",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107544077",
+        "url": "https://www.stubhub.ie/jorja-smith-tickets-brussels-ing-arena-29-5-2027/event/107544077",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZG2Z16v-6xAjF",
+    "timezone": "Europe/Brussels",
+    "status": "on-sale",
+    "organizer_names": [
+      "FKP Scorpio Belgium"
+    ],
+    "genre": "Hip-Hop/Rap",
+    "stubhub_international_url": "https://www.stubhub.ie/jorja-smith-tickets-brussels-ing-arena-29-5-2027/event/107544077"
+  },
+  {
+    "id": "tm-jorja-smith-2027-dusseldorf-z698xzc2z16vc4ra7p",
+    "artist_slug": "jorja-smith",
+    "artist_name": "Jorja Smith",
+    "event_name": "Jorja Smith - 10 Years of Jorja Smith",
+    "city": "Düsseldorf",
+    "country": "Germany",
+    "venue": "Mitsubishi Electric HALLE",
+    "datetime_iso": "2027-06-01T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1395785125",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/jorja-smith-10-years-of-jorja-smith-tickets/1395785125?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/jorja-smith-10-years-of-jorja-smith-tickets/1395785125?language=en-us",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1395785125",
+        "discovery_event_id": "Z698xZC2Z16vC4rA7P",
+        "url": "https://www.ticketmaster.de/event/jorja-smith-10-years-of-jorja-smith-tickets/1395785125?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107510077",
+        "url": "https://www.stubhub.ie/jorja-smith-tickets-dusseldorf-mitsubishi-electric-halle-1-6-2027/event/107510077",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z16vC4rA7P",
+    "timezone": "Europe/Berlin",
+    "status": "on-sale",
+    "organizer_names": [
+      "prime entertainment GmbH"
+    ],
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/jorja-smith-tickets-dusseldorf-mitsubishi-electric-halle-1-6-2027/event/107510077"
+  },
+  {
+    "id": "tm-jorja-smith-2027-london-1fu8vp7n0az75fd6",
+    "artist_slug": "jorja-smith",
+    "artist_name": "Jorja Smith",
+    "event_name": "10 Years of Jorja Smith - All the Hits",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-07-17T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "350065123909A726",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/10-years-of-jorja-smith-all-london-17-07-2027/event/350065123909A726",
+    "seatgeek_url": "",
+    "vividseats_url": "https://www.vividseats.com/jorja-smith-tickets-london-the-o2---london-7-17-2027/production/7475328",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/10-years-of-jorja-smith-all-london-17-07-2027/event/350065123909A726",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "350065123909A726",
+        "discovery_event_id": "1Fu8vP7N0aZ75Fd6",
+        "url": "https://www.ticketmaster.co.uk/10-years-of-jorja-smith-all-london-17-07-2027/event/350065123909A726",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": 7475328,
+        "url": "https://www.vividseats.com/jorja-smith-tickets-london-the-o2---london-7-17-2027/production/7475328",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8235645",
+        "url": "https://www.ticketnetwork.com/en/p/8235645",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8235645",
+        "url": "https://www.ticketliquidator.com/tickets/8235645/Jorja-Smith-tickets-Sat-Jul-17-2027-O2-Arena-London",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107503081",
+        "url": "https://www.stubhub.ie/jorja-smith-tickets-london-the-o2-arena-17-7-2027/event/107503081",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Fu8vP7N0aZ75Fd6",
+    "timezone": "Europe/London",
+    "status": "on-sale",
+    "organizer_names": [
+      "SJM LIMITED (NEW)",
+      "SONY MUSIC UK (ON BEHALF OF JORJA SMITH)"
+    ],
+    "ticket_limit": 6,
+    "genre": "R&B",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8235645",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8235645/Jorja-Smith-tickets-Sat-Jul-17-2027-O2-Arena-London",
+    "stubhub_international_url": "https://www.stubhub.ie/jorja-smith-tickets-london-the-o2-arena-17-7-2027/event/107503081"
+  },
+  {
+    "id": "tm-jorja-smith-2027-brisbane-1avgz_8gknnf3nj",
+    "artist_slug": "jorja-smith",
+    "artist_name": "Jorja Smith",
+    "event_name": "Jorja Smith",
+    "city": "Brisbane",
+    "country": "Australia",
+    "venue": "Riverstage",
+    "datetime_iso": "2027-11-06T08:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1300650AAA512AA6",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/jorja-smith-brisbane-06-11-2027/event/1300650AAA512AA6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/jorja-smith-brisbane-06-11-2027/event/1300650AAA512AA6",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1300650AAA512AA6",
+        "discovery_event_id": "1AvGZ_8Gknnf3nJ",
+        "url": "https://www.ticketmaster.com.au/jorja-smith-brisbane-06-11-2027/event/1300650AAA512AA6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvGZ_8Gknnf3nJ",
+    "timezone": "Australia/Brisbane",
+    "status": "on-sale",
+    "organizer_names": [
+      "HANDSOME TOURS NEW ZEALAND"
+    ],
+    "ticket_limit": 6,
+    "genre": "R&B"
+  }
+]

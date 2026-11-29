@@ -126,7 +126,7 @@
     "ticketmaster_event_id": "0E00655DCF18DDA5",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-atlanta-georgia-04-30-2027/event/0E00655DCF18DDA5",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/atlanta-georgia-the-masquerade-heaven-2027-04-30-7-pm/concert/18734745",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-atlanta-the-masquerade---heaven-4-30-2027/production/7785564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-atlanta-georgia-04-30-2027/event/0E00655DCF18DDA5",
     "last_verified_at": null,
@@ -148,11 +148,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785564,
+        "url": "https://www.vividseats.com/enjambre-tickets-atlanta-the-masquerade---heaven-4-30-2027/production/7785564",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -195,7 +195,7 @@
     "ticketmaster_event_id": "2D00655BA2AB7E44",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-charlotte-north-carolina-05-01-2027/event/2D00655BA2AB7E44",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/charlotte-north-carolina-the-underground-at-the-fillmore-charlotte-2027-05-01-8-pm/concert/18734729",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-charlotte-the-underground-at-the-fillmore-charlotte-5-1-2027/production/7785571",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-charlotte-north-carolina-05-01-2027/event/2D00655BA2AB7E44",
     "last_verified_at": null,
@@ -217,11 +217,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785571,
+        "url": "https://www.vividseats.com/enjambre-tickets-charlotte-the-underground-at-the-fillmore-charlotte-5-1-2027/production/7785571",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -264,7 +264,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7gC9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gC9",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/washington-district-of-columbia-the-howard-theatre-2027-05-02-7-pm/concert/18736003",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-washington-howard-theatre---dc-5-2-2027/production/7785573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gC9",
     "last_verified_at": null,
@@ -286,11 +286,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785573,
+        "url": "https://www.vividseats.com/enjambre-tickets-washington-howard-theatre---dc-5-2-2027/production/7785573",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -455,7 +455,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7VQ6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7VQ6",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/chicago-illinois-vic-theatre-chicago-2027-05-09-8-pm/concert/18741151",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-chicago-vic-theatre-5-9-2027/production/7786246",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7VQ6",
     "last_verified_at": null,
@@ -477,11 +477,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7786246,
+        "url": "https://www.vividseats.com/enjambre-tickets-chicago-vic-theatre-5-9-2027/production/7786246",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -524,7 +524,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAZve",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZve",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/denver-colorado-ogden-theatre-2027-05-12-8-pm/concert/18740452",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-denver-ogden-theatre-5-12-2027/production/7785640",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZve",
     "last_verified_at": null,
@@ -546,11 +546,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785640,
+        "url": "https://www.vividseats.com/enjambre-tickets-denver-ogden-theatre-5-12-2027/production/7785640",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -593,7 +593,7 @@
     "ticketmaster_event_id": "0F00655DCC739ECF",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-uscanada-tour-seattle-washington-05-15-2027/event/0F00655DCC739ECF",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/seattle-washington-neptune-theatre-wa-2027-05-15-8-pm/concert/18734479",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-seattle-the-neptune-theatre-5-15-2027/production/7785577",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-uscanada-tour-seattle-washington-05-15-2027/event/0F00655DCC739ECF",
     "last_verified_at": null,
@@ -615,11 +615,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785577,
+        "url": "https://www.vividseats.com/enjambre-tickets-seattle-the-neptune-theatre-5-15-2027/production/7785577",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -662,7 +662,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7gFv",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gFv",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/san-francisco-california-the-regency-ballroom-2027-05-18-8-pm/concert/18740460",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-san-francisco-the-regency-ballroom-5-18-2027/production/7785647",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gFv",
     "last_verified_at": null,
@@ -684,11 +684,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785647,
+        "url": "https://www.vividseats.com/enjambre-tickets-san-francisco-the-regency-ballroom-5-18-2027/production/7785647",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -731,7 +731,7 @@
     "ticketmaster_event_id": "0900655C8918438A",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-los-angeles-california-05-20-2027/event/0900655C8918438A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-los-angeles-orpheum-theatre---los-angeles-5-20-2027/production/7785589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-los-angeles-california-05-20-2027/event/0900655C8918438A",
     "last_verified_at": null,
@@ -753,11 +753,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785589,
+        "url": "https://www.vividseats.com/enjambre-tickets-los-angeles-orpheum-theatre---los-angeles-5-20-2027/production/7785589",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -800,7 +800,7 @@
     "ticketmaster_event_id": "0A00655706B52669",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-san-diego-california-05-22-2027/event/0A00655706B52669",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-san-diego-soma-5-22-2027/production/7785595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-san-diego-california-05-22-2027/event/0A00655706B52669",
     "last_verified_at": null,
@@ -822,11 +822,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785595,
+        "url": "https://www.vividseats.com/enjambre-tickets-san-diego-soma-5-22-2027/production/7785595",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -869,7 +869,7 @@
     "ticketmaster_event_id": "1900655DFB4E9B73",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-phoenix-arizona-05-23-2027/event/1900655DFB4E9B73",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-phoenix-the-van-buren-5-23-2027/production/7785597",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-phoenix-arizona-05-23-2027/event/1900655DFB4E9B73",
     "last_verified_at": null,
@@ -891,11 +891,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785597,
+        "url": "https://www.vividseats.com/enjambre-tickets-phoenix-the-van-buren-5-23-2027/production/7785597",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -938,7 +938,7 @@
     "ticketmaster_event_id": "0C00655CB8E86758",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-el-paso-texas-05-24-2027/event/0C00655CB8E86758",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-el-paso-the-plaza-theatre-performing-arts-center-5-24-2027/production/7784005",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-el-paso-texas-05-24-2027/event/0C00655CB8E86758",
     "last_verified_at": null,
@@ -960,11 +960,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7784005,
+        "url": "https://www.vividseats.com/enjambre-tickets-el-paso-the-plaza-theatre-performing-arts-center-5-24-2027/production/7784005",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1060,7 +1060,7 @@
     "ticketmaster_event_id": "3A00655DABDA82A8",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-houston-texas-05-27-2027/event/3A00655DABDA82A8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-houston-white-oak-music-hall---downstairs-5-27-2027/production/7785605",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-houston-texas-05-27-2027/event/3A00655DABDA82A8",
     "last_verified_at": null,
@@ -1082,11 +1082,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785605,
+        "url": "https://www.vividseats.com/enjambre-tickets-houston-white-oak-music-hall---downstairs-5-27-2027/production/7785605",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1129,7 +1129,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7UQ6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UQ6",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/san-antonio-texas-stable-hall-in-pearl-brewery-san-antonio-2027-05-29-8-pm/concert/18832553",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-san-antonio-stable-hall-5-29-2027--concerts-pop/production/7792589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UQ6",
     "last_verified_at": null,
@@ -1151,11 +1151,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7792589,
+        "url": "https://www.vividseats.com/enjambre-tickets-san-antonio-stable-hall-5-29-2027--concerts-pop/production/7792589",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1198,7 +1198,7 @@
     "ticketmaster_event_id": "3A00655C2754EEC4",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-mcallen-texas-05-31-2027/event/3A00655C2754EEC4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-mcallen-mcallen-performing-arts-center-5-31-2027/production/7785607",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-mcallen-texas-05-31-2027/event/3A00655C2754EEC4",
     "last_verified_at": null,
@@ -1220,11 +1220,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7785607,
+        "url": "https://www.vividseats.com/enjambre-tickets-mcallen-mcallen-performing-arts-center-5-31-2027/production/7785607",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1267,7 +1267,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7MO0",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MO0",
     "seatgeek_url": "https://seatgeek.com/enjambre-tickets/austin-texas-emo-s-austin-2027-06-01-8-pm/concert/18870896",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/enjambre-tickets-austin-moonline-atx-6-1-2027/production/7786244",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MO0",
     "last_verified_at": null,
@@ -1289,11 +1289,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7786244,
+        "url": "https://www.vividseats.com/enjambre-tickets-austin-moonline-atx-6-1-2027/production/7786244",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

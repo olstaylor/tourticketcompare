@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/enjambre-monterrey-17-12-2026/event/140064D0B8AF975C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -50,7 +50,11 @@
     },
     "ticketmaster_discovery_event_id": "17AZv0G6uezlyqj",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2026-zapopan-17azv0g6ucraauu",
@@ -68,7 +72,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/enjambre-zapopan-19-12-2026/event/140064D39E14534D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -111,7 +115,8 @@
     "ticketmaster_discovery_event_id": "17AZv0G6uCrAAuu",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/enjambre-tickets-guadalajara-auditorio-telmex-19-12-2026/event/107469347"
+    "stubhub_international_url": "https://www.stubhub.ie/enjambre-tickets-guadalajara-auditorio-telmex-19-12-2026/event/107469347",
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-atlanta-vvg1zz_4m2kuup",
@@ -129,7 +134,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-atlanta-the-masquerade---heaven-4-30-2027/production/7785564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-atlanta-georgia-04-30-2027/event/0E00655DCF18DDA5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -180,7 +185,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349646",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349646/Enjambre-tickets-Fri-Apr-30-2027-Heaven-Stage-at-Masquerade-GA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349646/Enjambre-tickets-Fri-Apr-30-2027-Heaven-Stage-at-Masquerade-GA",
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-charlotte-g5evz_4mxnmy7",
@@ -198,7 +204,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-charlotte-the-underground-at-the-fillmore-charlotte-5-1-2027/production/7785571",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-charlotte-north-carolina-05-01-2027/event/2D00655BA2AB7E44",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -249,7 +255,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349647",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349647/Enjambre-tickets-Sat-May-1-2027-The-Underground-Charlotte"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349647/Enjambre-tickets-Sat-May-1-2027-The-Underground-Charlotte",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-washington-z7r9jz1aa7gc9",
@@ -336,7 +347,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-new-york-new-york-05-04-2027/event/0000655B134108C9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -387,7 +398,18 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349649",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349649/Enjambre-tickets-Tue-May-4-2027-Irving-Plaza"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349649/Enjambre-tickets-Tue-May-4-2027-Irving-Plaza",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-11-03T15:00:00Z",
+        "end": "2027-04-07T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-enjambre-2027-toronto-z7r9jz1aa7gkp",
@@ -596,7 +618,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-seattle-the-neptune-theatre-5-15-2027/production/7785577",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-uscanada-tour-seattle-washington-05-15-2027/event/0F00655DCC739ECF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -647,7 +669,9 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349650",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349650/Enjambre-tickets-Sat-May-15-2027-The-Neptune-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349650/Enjambre-tickets-Sat-May-15-2027-The-Neptune-Theatre",
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-san-francisco-z7r9jz1aa7gfv",
@@ -734,7 +758,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-los-angeles-orpheum-theatre---los-angeles-5-20-2027/production/7785589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-los-angeles-california-05-20-2027/event/0900655C8918438A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -785,7 +809,11 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349651",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349651/Enjambre-tickets-Thu-May-20-2027-Orpheum-Theatre-Los-Angeles"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349651/Enjambre-tickets-Thu-May-20-2027-Orpheum-Theatre-Los-Angeles",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-san-diego-vvg1iz_4jkc3_t",
@@ -803,7 +831,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-san-diego-soma-5-22-2027/production/7785595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-san-diego-california-05-22-2027/event/0A00655706B52669",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -854,7 +882,12 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349652",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349652/Enjambre-tickets-Sat-May-22-2027-SOMA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349652/Enjambre-tickets-Sat-May-22-2027-SOMA",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-phoenix-1av0z_4gkmdktcs",
@@ -872,7 +905,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-phoenix-the-van-buren-5-23-2027/production/7785597",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-phoenix-arizona-05-23-2027/event/1900655DFB4E9B73",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -923,7 +956,11 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349653",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349653/Enjambre-tickets-Sun-May-23-2027-The-Van-Buren"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349653/Enjambre-tickets-Sun-May-23-2027-The-Van-Buren",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-el-paso-vvg1yz_4wzbkqb",
@@ -941,7 +978,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-el-paso-the-plaza-theatre-performing-arts-center-5-24-2027/production/7784005",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-el-paso-texas-05-24-2027/event/0C00655CB8E86758",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -992,7 +1029,11 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349654",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349654/Enjambre-tickets-Mon-May-24-2027-The-Plaza-Theatre-El-Paso"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349654/Enjambre-tickets-Mon-May-24-2027-The-Plaza-Theatre-El-Paso",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-dallas-z7r9jz1aa7vqb",
@@ -1063,7 +1104,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-houston-white-oak-music-hall---downstairs-5-27-2027/production/7785605",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-houston-texas-05-27-2027/event/3A00655DABDA82A8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1114,7 +1155,9 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349655",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349655/Enjambre-tickets-Thu-May-27-2027-White-Oak-Music-Hall-Downstairs"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349655/Enjambre-tickets-Thu-May-27-2027-White-Oak-Music-Hall-Downstairs",
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-enjambre-2027-san-antonio-z7r9jz1aa7uq6",
@@ -1201,7 +1244,7 @@
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-mcallen-mcallen-performing-arts-center-5-31-2027/production/7785607",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-mcallen-texas-05-31-2027/event/3A00655C2754EEC4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1252,7 +1295,18 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349656",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349656/Enjambre-tickets-Mon-May-31-2027-McAllen-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349656/Enjambre-tickets-Mon-May-31-2027-McAllen-Performing-Arts-Center",
+    "organizer_names": [
+      "THE TOURING CO"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Platinum Onsale",
+        "start": "2026-11-03T16:00:00Z",
+        "end": "2027-06-01T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-enjambre-2027-austin-z7r9jz1aa7mo0",

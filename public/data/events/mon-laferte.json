@@ -506,7 +506,7 @@
         "event_id": 7250274,
         "url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -520,7 +520,7 @@
         "event_id": "107447688",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-madrid-movistar-arena-palacio-de-los-deportes-13-1-2027/event/107447688",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       }
     },
@@ -589,5 +589,155 @@
       "Gracia Live"
     ],
     "genre": "Latin"
+  },
+  {
+    "id": "tm-mon-laferte-2027-ciudad-de-mexico-1afzk4sgkdyerbz",
+    "artist_slug": "mon-laferte",
+    "artist_name": "Mon Laferte",
+    "event_name": "Mon Laferte",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-05-23T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006573F09EF600",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
+    "last_verified_at": "2026-11-26",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006573F09EF600",
+        "discovery_event_id": "1AfZk4SGkdYERbZ",
+        "url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4SGkdYERbZ",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-01T20:00:00Z",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Preventa Banamex",
+        "start": "2026-11-30T20:00:00Z",
+        "end": "2026-12-01T05:59:00Z"
+      },
+      {
+        "name": "Preventa Banamex Paquetes VIP",
+        "start": "2026-11-30T20:00:00Z",
+        "end": "2026-12-01T05:59:00Z"
+      },
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-01T20:00:00Z",
+        "end": "2027-05-23T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-mon-laferte-2027-zapopan-g5dvz_pud06_8",
+    "artist_slug": "mon-laferte",
+    "artist_name": "Mon Laferte",
+    "event_name": "Mon Laferte",
+    "city": "Zapopan",
+    "country": "Mexico",
+    "venue": "Coliseo GNP Seguros",
+    "datetime_iso": "2027-05-30T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3D00656DBB907650",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/mon-laferte-zapopan-29-05-2027/event/3D00656DBB907650",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/mon-laferte-zapopan-29-05-2027/event/3D00656DBB907650",
+    "last_verified_at": "2026-11-26",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3D00656DBB907650",
+        "discovery_event_id": "G5dVZ_pUD06_8",
+        "url": "https://www.ticketmaster.com.mx/mon-laferte-zapopan-29-05-2027/event/3D00656DBB907650",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dVZ_pUD06_8",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-01T20:00:00Z",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Preventa Banamex",
+        "start": "2026-11-30T20:00:00Z",
+        "end": "2026-12-01T05:59:00Z"
+      },
+      {
+        "name": "Preventa Banamex Paquetes VIP",
+        "start": "2026-11-30T20:00:00Z",
+        "end": "2026-12-01T05:59:00Z"
+      },
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-01T20:00:00Z",
+        "end": "2027-05-30T03:00:00Z"
+      }
+    ]
   }
 ]

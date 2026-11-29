@@ -842,6 +842,19 @@ async function resolveRoute(pathname, env) {
     };
   }
 
+  // My shows: the visitor's saved dates, kept in their own browser and filled
+  // by public/my-shows.js. Noindex; the server holds no per-visitor data.
+  if (path === MY_SHOWS_PATH) {
+    return {
+      type: "my-shows",
+      path,
+      indexable: false,
+      title: "My Saved Shows | TourTicketCompare",
+      description: "Concert dates you saved on this device, with the current lowest listed price next to the price recorded when you saved them.",
+      breadcrumb: [{ name: "My shows", path }]
+    };
+  }
+
   // Price movers: real one-site price falls over the last week, noindex while
   // measured (functions/_price-movers.js).
   if (path === PRICE_MOVERS_PATH) {
@@ -3699,7 +3712,10 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         provider: lane.provider,
         artistSlug: artist.slug,
         showId: row.showId,
-        ctaLocation
+        ctaLocation,
+        // The sentence above names the date; the button repeats it so the tap
+        // target on a multi-date page says which date it opens.
+        dateLabel: date
       });
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.`
@@ -6305,11 +6321,18 @@ export function renderPresalePageBody(route, events = [], env = {}) {
           : ""
       }</section>`
     : "";
+  // With no window left, say so plainly and point to where the dates and
+  // sellers are. Only dates already in the data are named; nothing says the
+  // on-sale has happened, because the data does not say when it did.
+  const endedShows = presales.windowCount || !Array.isArray(events) ? [] : futureShowsForArtist(events, artist.slug);
+  const endedRange = endedShows.length
+    ? ` Tracked dates start ${formatShowDateServer(endedShows[0].dateTimeISO, endedShows[0].timezone)} and run to ${formatShowDateServer(endedShows[endedShows.length - 1].dateTimeISO, endedShows[endedShows.length - 1].timezone)}.`
+    : "";
   const emptyHtml = presales.windowCount
     ? ""
     : `<section class="nested-panel"><p>${
         presales.showCount
-          ? `${escapeHtml(artist.name)} has ${escapeHtml(presalePlural(presales.showCount, "tracked upcoming date", "tracked upcoming dates"))}, and none carries an open or upcoming presale on Ticketmaster's listing.`
+          ? `${escapeHtml(artist.name)} has ${escapeHtml(presalePlural(presales.showCount, "tracked upcoming date", "tracked upcoming dates"))}, and none carries an open or upcoming presale on Ticketmaster's listing. If a presale ran earlier, it has ended or is no longer listed.${escapeHtml(endedRange)}`
           : `No upcoming ${escapeHtml(artist.name)} date is tracked right now.`
       } ${anchor(`See ${artist.name} tickets and dates`, artistHref, "text-link")} or ${anchor("the on-sale calendar", ONSALE_CALENDAR_PATH, "text-link")}.</p></section>`;
   const nextDatesTable = renderPresaleNextDates(route, events, env);
@@ -6498,6 +6521,16 @@ export function renderWorthWaitingBody(route) {
   )}<div class="action-row">${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("When to buy tickets", "/guides/when-is-the-best-time-to-buy-concert-tickets", "button button-secondary")}</div></section></main>`;
 }
 
+const MY_SHOWS_PATH = "/my-shows";
+
+export function renderMyShowsBody(route) {
+  return `<main id="mainContent"><section class="content-page" aria-labelledby="myShowsTitle">${renderBreadcrumbHtml(
+    route
+  )}<h1 id="myShowsTitle">My shows</h1><p class="lead">${escapeHtml(
+    "Dates you saved on this device, with today's lowest listed price next to the one recorded when you saved them."
+  )}</p><div data-my-shows><p data-my-shows-status role="status">Loading your saved shows\u2026</p><div class="card-grid" data-my-shows-list></div><noscript><p>My shows needs JavaScript, because your saved dates are stored in this browser.</p></noscript></div><section class="nested-panel"><h2>How this works</h2><ul class="check-list"><li><strong>Saved on this device only.</strong> There is no account or email. Clearing your browser data, or using another device, starts a new list.</li><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing, and the ticket site confirms the final price.</li><li><strong>Sites are compared with themselves.</strong> A change is only shown when the same ticket site listed the lowest price both times.</li></ul></section><div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}</div></section></main>`;
+}
+
 export function renderPriceMoversBody(route) {
   const movers = route.movers || { movers: [], total: 0 };
   const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -6527,7 +6560,7 @@ export function renderPriceMoversBody(route) {
   )}</p>${body}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell can rise again, and listings can sell out.</li><li><strong>It is the lowest listed price on one site, not a checkout total.</strong> Fees, delivery and seat location differ by listing. The ticket site confirms the final price.</li><li><strong>Sites are not ranked.</strong> A drop on one site says nothing about another site's price.</li><li><strong>Only tracked shows and sites are covered.</strong> A show missing here may simply have had no qualifying fall.</li></ul></section>`
-  )}<div class="action-row">${anchor("Is it worth waiting?", WORTH_WAITING_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+  )}<div class="action-row">${anchor("My shows", MY_SHOWS_PATH, "button button-secondary")}${anchor("Is it worth waiting?", WORTH_WAITING_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
 }
 
 export function renderRumouredToursBody(route) {
@@ -6842,7 +6875,8 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
     : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
-  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(role)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
+  const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
+  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
 }
 
 // Copy for a card whose lanes were checked and none had an eligible snapshot.
@@ -8789,6 +8823,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.type === "rumoured-tours") return renderRumouredToursBody(route);
   if (route.type === "worth-waiting") return renderWorthWaitingBody(route);
   if (route.type === "price-movers") return renderPriceMoversBody(route);
+  if (route.type === "my-shows") return renderMyShowsBody(route);
   if (route.type === "presale") return renderPresalePageBody(route, events, env);
 
   if (route.type === "cities-index") {
@@ -9202,7 +9237,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
     '<script src="/app.js?v=20261123a" defer></script>',
-    '<script src="/shell.js?v=20261124a" defer></script>'
+    '<script src="/shell.js?v=20261124b" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.
@@ -9242,8 +9277,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261124b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261124b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261125a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261125a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261123a" defer></script></body>');
@@ -9530,6 +9565,13 @@ function renderTimer() {
 const PRICE_GUIDE_EDGE_FRESH_SECONDS = 300;
 const PRICE_GUIDE_EDGE_STALE_SECONDS = 3600;
 const PRICE_GUIDE_EDGE_PATH = /^\/artists\/[a-z0-9-]+\/ticket-prices$/;
+// Artist pages (/artists/<artist>) use the same cache with shorter windows: they
+// list the same priced dates under the same validity bound, but a traffic spike
+// only needs the render collapsed, so a copy is fresh for one minute and served
+// stale for at most five more.
+const ARTIST_PAGE_EDGE_PATH = /^\/artists\/[a-z0-9-]+$/;
+const ARTIST_PAGE_EDGE_FRESH_SECONDS = 60;
+const ARTIST_PAGE_EDGE_STALE_SECONDS = 300;
 const EDGE_RENDERED_AT_HEADER = "X-TTC-Rendered-At";
 const EDGE_EXPIRES_AT_HEADER = "X-TTC-Edge-Expires-At";
 const EDGE_VALID_UNTIL_HEADER = "X-TTC-Edge-Valid-Until";
@@ -9586,17 +9628,24 @@ const EDGE_CACHE_CODE_VERSION = "2026-10-05";
 // renders once rather than once per request.
 const EDGE_REFRESHES_IN_FLIGHT = new Map();
 
+function edgeWindowsFor(pathname) {
+  return ARTIST_PAGE_EDGE_PATH.test(pathname)
+    ? { fresh: ARTIST_PAGE_EDGE_FRESH_SECONDS, stale: ARTIST_PAGE_EDGE_STALE_SECONDS }
+    : { fresh: PRICE_GUIDE_EDGE_FRESH_SECONDS, stale: PRICE_GUIDE_EDGE_STALE_SECONDS };
+}
+
 function edgeCacheFor(request, url) {
   if (request.method !== "GET") return null;
-  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname)) return null;
+  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname)) return null;
   const cache = globalThis.caches?.default;
   return cache ? cache : null;
 }
 
 async function storeEdgeCopy(cache, key, response) {
   const now = Date.now();
+  const windows = edgeWindowsFor(new URL(key.url).pathname);
   const validUntil = Number(response.headers.get(EDGE_VALID_UNTIL_HEADER));
-  const expiresAt = Math.min(Number.isNaN(validUntil) ? 0 : validUntil, now + (PRICE_GUIDE_EDGE_FRESH_SECONDS + PRICE_GUIDE_EDGE_STALE_SECONDS) * 1000);
+  const expiresAt = Math.min(Number.isNaN(validUntil) ? 0 : validUntil, now + (windows.fresh + windows.stale) * 1000);
   if (!response.headers.has(EDGE_VALID_UNTIL_HEADER) || !(expiresAt > now)) return;
   const headers = new Headers(response.headers);
   headers.set("Cache-Control", `public, max-age=${Math.ceil((expiresAt - now) / 1000)}`);
@@ -9641,7 +9690,7 @@ export async function onRequest(context) {
   }
   if (cached && Date.now() < Number(cached.headers.get(EDGE_EXPIRES_AT_HEADER) || 0)) {
     const ageSeconds = (Date.now() - Number(cached.headers.get(EDGE_RENDERED_AT_HEADER) || 0)) / 1000;
-    if (ageSeconds >= 0 && ageSeconds < PRICE_GUIDE_EDGE_FRESH_SECONDS) return servedEdgeCopy(cached, "HIT");
+    if (ageSeconds >= 0 && ageSeconds < edgeWindowsFor(url.pathname).fresh) return servedEdgeCopy(cached, "HIT");
     if (ageSeconds >= 0) {
       if (!EDGE_REFRESHES_IN_FLIGHT.has(key.url)) {
         const refresh = renderAndStore(context, cache, key).finally(() => EDGE_REFRESHES_IN_FLIGHT.delete(key.url));
@@ -9819,7 +9868,7 @@ async function renderRequest(context) {
       ? fetchEventPriceRange(env?.DEMAND_DB || env?.DB, String(route.event.id), APPROVED_MARKETPLACE_PRICE_LANES).catch(() => new Map())
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
-    if (route.type === "price-guide") edgeValidUntil = edgeValidUntilFor(pricedShows);
+    if (route.type === "price-guide" || route.type === "artist") edgeValidUntil = edgeValidUntilFor(pricedShows);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
     renderEvents = events.map((event) => {
       const priced = pricedById.get(String(event?.id || ""));

@@ -75,12 +75,12 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/primary-vs-resale-concert-tickets": {
-    title: "Primary vs Resale Concert Tickets | TourTicketCompare",
+    title: "Primary vs Resale Concert Tickets: Which to Buy?",
     h1: "What is the difference between official tickets and resale?",
-    description: "Decide between primary and resale concert tickets by weighing ticket type, seat choice, final total, transfer timing, provider terms, and certainty.",
+    description: "Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-11-29"
   },
   "/guides/how-to-avoid-ticket-scams": {
     title: "How to Avoid Ticket Scams | TourTicketCompare",
@@ -116,12 +116,12 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/concert-ticket-fees-explained": {
-    title: "Concert Ticket Fees Explained | TourTicketCompare",
+    title: "Concert Ticket Fees Explained: What to Check",
     h1: "What concert ticket fees should I check before buying?",
-    description: "Know which concert-ticket charges to compare, how to read the order summary, and when a lower displayed price is not the lower final total.",
+    description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-11-29"
   },
   "/guides/ticket-delivery-and-transfer-timing": {
     title: "Ticket Delivery & Transfer Timing | TourTicketCompare",
@@ -132,12 +132,12 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/how-resale-ticket-pricing-works": {
-    title: "How Resale Ticket Pricing Works | TourTicketCompare",
+    title: "How Resale Ticket Pricing Works and Why It Varies",
     h1: "How does resale ticket pricing work?",
-    description: "Understand resale ticket pricing by reviewing seller-set prices, fees, seat details, delivery timing, and provider terms before checkout.",
+    description: "Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-11-29"
   },
   "/guides/how-to-prepare-for-a-ticket-onsale": {
     title: "How to Prepare for a Concert Onsale | TourTicketCompare",
@@ -189,13 +189,13 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/is-vivid-seats-legit": {
-    title: "Is Vivid Seats Legit? What the Guarantee Covers",
+    title: "Is Vivid Seats Legit? Is It Safe to Buy From?",
     h1: "Is Vivid Seats legit, and is it safe to buy from?",
-    description: "Is Vivid Seats legit? What it is, who sets its prices, what its published guarantee covers, cancelled and postponed events, and checks before buying.",
+    description: "Yes, Vivid Seats is a real resale marketplace, but not the box office. Who sets prices, what its protection covers, cancelled shows and how to spot a fake.",
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-09-25",
-    lastmod: "2026-11-20"
+    lastmod: "2026-11-29"
   },
   "/guides/is-seatgeek-legit": {
     title: "Is SeatGeek Legit? Buyer Protection Explained (2026)",

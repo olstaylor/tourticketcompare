@@ -117,8 +117,8 @@ const guidePages = [
   },
   {
     slug: "primary-vs-resale-concert-tickets",
-    title: "Primary vs Resale Concert Tickets | TourTicketCompare",
-    description: "Decide between primary and resale concert tickets by weighing ticket type, seat choice, final total, transfer timing, provider terms, and certainty.",
+    title: "Primary vs Resale Concert Tickets: Which to Buy?",
+    description: "Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.",
     h1: "What is the difference between official tickets and resale?",
     serverRendered: true
   },
@@ -152,8 +152,8 @@ const guidePages = [
   },
   {
     slug: "concert-ticket-fees-explained",
-    title: "Concert Ticket Fees Explained | TourTicketCompare",
-    description: "Know which concert-ticket charges to compare, how to read the order summary, and when a lower displayed price is not the lower final total.",
+    title: "Concert Ticket Fees Explained: What to Check",
+    description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     h1: "What concert ticket fees should I check before buying?",
     serverRendered: true
   },
@@ -166,8 +166,8 @@ const guidePages = [
   },
   {
     slug: "how-resale-ticket-pricing-works",
-    title: "How Resale Ticket Pricing Works | TourTicketCompare",
-    description: "Understand resale ticket pricing by reviewing seller-set prices, fees, seat details, delivery timing, and provider terms before checkout.",
+    title: "How Resale Ticket Pricing Works and Why It Varies",
+    description: "Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.",
     h1: "How does resale ticket pricing work?",
     serverRendered: true
   },

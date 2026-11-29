@@ -276,11 +276,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7743647",
-        "url": "https://www.ticketnetwork.com/en/p/7743647",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7743647",
@@ -300,7 +300,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7-f4V",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7743647",
+    "ticketnetwork_url": "",
     "genre": "World",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7743647/Cristian-Castro-tickets-Sat-Nov-28-2026-Peacock-Theater-Los-Angeles",
     "stubhub_international_url": "https://www.stubhub.ie/cristian-castro-los-angeles-tickets-11-28-2026/event/107138182"
@@ -357,7 +357,7 @@
         "event_id": "7757487",
         "url": "https://www.ticketnetwork.com/en/p/7757487",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -434,7 +434,7 @@
         "event_id": "7757476",
         "url": "https://www.ticketnetwork.com/en/p/7757476",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -501,7 +501,7 @@
         "event_id": "7757473",
         "url": "https://www.ticketnetwork.com/en/p/7757473",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -590,7 +590,7 @@
         "event_id": "8035175",
         "url": "https://www.ticketnetwork.com/en/p/8035175",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -654,7 +654,7 @@
         "event_id": "7756937",
         "url": "https://www.ticketnetwork.com/en/p/7756937",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -724,7 +724,7 @@
         "event_id": "7756939",
         "url": "https://www.ticketnetwork.com/en/p/7756939",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -794,7 +794,7 @@
         "event_id": "7756941",
         "url": "https://www.ticketnetwork.com/en/p/7756941",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -872,7 +872,7 @@
         "event_id": "7756942",
         "url": "https://www.ticketnetwork.com/en/p/7756942",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -104506,7 +104506,7 @@
     "ticketmaster_event_id": "1D006509FAC26ED1",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-uncasville-connecticut-11-29-2026/event/1D006509FAC26ED1",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/uncasville-connecticut-mohegan-sun-arena-2026-11-29-3-pm/concert/18573390",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-uncasville-mohegan-sun-arena-ct-11-29-2026/production/7536547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-uncasville-connecticut-11-29-2026/event/1D006509FAC26ED1",
     "last_verified_at": "2026-11-07",
@@ -104528,11 +104528,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536547,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-uncasville-mohegan-sun-arena-ct-11-29-2026/production/7536547",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -104576,7 +104576,7 @@
     "ticketmaster_event_id": "0F00650EA2EC8956",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-seattle-washington-11-29-2026/event/0F00650EA2EC8956",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/seattle-washington-climate-pledge-arena-2026-11-29-3-pm/concert/18573391",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-seattle-climate-pledge-arena-11-29-2026/production/7536585",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-seattle-washington-11-29-2026/event/0F00650EA2EC8956",
     "last_verified_at": "2026-11-16",
@@ -104598,11 +104598,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536585,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-seattle-climate-pledge-arena-11-29-2026/production/7536585",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -110904,7 +110904,7 @@
         "event_id": 7558930,
         "url": "https://www.vividseats.com/the-warning-tickets-birmingham-o2-academy---birmingham-3-29-2027/production/7558930",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -189280,7 +189280,7 @@
     "ticketmaster_event_id": "36006545EE447EE6",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/pink-martini-edinburgh-04-07-2027/event/36006545EE447EE6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pink-martini-tickets-edinburgh-usher-hall-7-4-2027/production/7940460",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/pink-martini-edinburgh-04-07-2027/event/36006545EE447EE6",
     "last_verified_at": "2026-11-07",
@@ -189302,11 +189302,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7940460,
+        "url": "https://www.vividseats.com/pink-martini-tickets-edinburgh-usher-hall-7-4-2027/production/7940460",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -242844,7 +242844,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAebpZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebpZ",
     "seatgeek_url": "https://seatgeek.com/mei-semones-tickets/cambridge-massachusetts-the-sinclair-cambridge-2027-02-24-8-pm/concert/18702716",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mei-semones-tickets-cambridge-the-sinclair-2-24-2027/production/7629617",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebpZ",
     "last_verified_at": "2026-11-07",
@@ -242866,11 +242866,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7629617,
+        "url": "https://www.vividseats.com/mei-semones-tickets-cambridge-the-sinclair-2-24-2027/production/7629617",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -327417,7 +327417,7 @@
     "ticketmaster_event_id": "1684589224",
     "ticketmaster_url": "https://www.ticketmaster.de/event/simply-red-summer-funk27-tickets/1684589224?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/simply-red-tickets-fulda-domplatz-fulda-6-30-2027/production/7590767",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/simply-red-summer-funk27-tickets/1684589224?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -327439,11 +327439,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7590767,
-        "url": "https://www.vividseats.com/simply-red-tickets-fulda-domplatz-fulda-6-30-2027/production/7590767",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -353854,7 +353854,7 @@
         "event_id": 7748403,
         "url": "https://www.vividseats.com/two-door-cinema-club-tickets-central-east-austin-united-heritage-hall-5-27-2027--concerts-alternative/production/7748403",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -354941,7 +354941,7 @@
     "ticketmaster_event_id": "1F006537FBED7DA7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-leeds-08-05-2027/event/1F006537FBED7DA7",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/erasure-tickets-leeds-first-direct-arena---leeds-5-8-2027/production/7632443",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-leeds-08-05-2027/event/1F006537FBED7DA7",
     "last_verified_at": "2026-11-07",
@@ -354963,11 +354963,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7632443,
-        "url": "https://www.vividseats.com/erasure-tickets-leeds-first-direct-arena---leeds-5-8-2027/production/7632443",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -417960,7 +417960,7 @@
     "ticketmaster_event_id": "3100656D7E73263F",
     "ticketmaster_url": "https://www.ticketmaster.ca/two-friends-big-bootie-world-ottawa-ontario-05-23-2027/event/3100656D7E73263F",
     "seatgeek_url": "https://seatgeek.com/two-friends-tickets/ottawa-canada-history-ottawa-2027-05-23-6-30-pm/concert/18774332",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-ottawa-history-ottawa-5-23-2027/production/7870592",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/two-friends-big-bootie-world-ottawa-ontario-05-23-2027/event/3100656D7E73263F",
     "last_verified_at": "2026-11-16",
@@ -417982,11 +417982,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7870592,
+        "url": "https://www.vividseats.com/two-friends---djs-tickets-ottawa-history-ottawa-5-23-2027/production/7870592",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -426832,7 +426832,7 @@
     "ticketmaster_event_id": "37006569A6D04998",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "last_verified_at": "2026-11-20",
@@ -426854,11 +426854,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7883846,
-        "url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -438853,7 +438853,7 @@
         "event_id": 7914817,
         "url": "https://www.vividseats.com/two-door-cinema-club-tickets-scarborough-scarborough-open-air-theatre-8-6-2027/production/7914817",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -451552,7 +451552,7 @@
         "event_id": 7932107,
         "url": "https://www.vividseats.com/katseye-tickets-edinburgh-royal-highland-centre-8-24-2027/production/7932107",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -457775,7 +457775,7 @@
         "event_id": 7672540,
         "url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -458080,7 +458080,7 @@
         "event_id": 7765957,
         "url": "https://www.vividseats.com/mat-kearney-tickets-ventura-ventura-music-hall-8-23-2027/production/7765957",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -466837,7 +466837,7 @@
     "ticketmaster_event_id": "0E00654D0569D38E",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/duluth-georgia-atlanta-coliseum-2027-03-19-9-pm/concert/18688857",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
     "last_verified_at": null,
@@ -466859,11 +466859,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7709493,
+        "url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -466975,7 +466975,7 @@
     "ticketmaster_event_id": "1500654DB5558B4F",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/washington-district-of-columbia-the-anthem-dc-2027-03-21-7-pm/concert/18688856",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-washington-dc-the-anthem-3-21-2027/production/7710131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
     "last_verified_at": null,
@@ -466997,11 +466997,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710131,
+        "url": "https://www.vividseats.com/fonseca-tickets-washington-dc-the-anthem-3-21-2027/production/7710131",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467052,7 +467052,7 @@
     "ticketmaster_event_id": "0200654D98D06A2D",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/reading-pennsylvania-santander-performing-arts-center-1-2027-03-24-8-pm/concert/18688860",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
     "last_verified_at": null,
@@ -467074,11 +467074,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710158,
+        "url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467121,7 +467121,7 @@
     "ticketmaster_event_id": "3C006549AF802537",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/new-york-new-york-radio-city-music-hall-2027-03-25-8-pm/concert/18688859",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-new-york-radio-city-music-hall-3-25-2027/production/7710154",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
     "last_verified_at": null,
@@ -467143,11 +467143,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710154,
+        "url": "https://www.vividseats.com/fonseca-tickets-new-york-radio-city-music-hall-3-25-2027/production/7710154",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467198,7 +467198,7 @@
     "ticketmaster_event_id": "3A00654CBD16B043",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/san-antonio-texas-aztec-theatre-2027-03-31-8-pm/concert/18688858",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-antonio-aztec-theatre---san-antonio-3-31-2027/production/7710168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
     "last_verified_at": null,
@@ -467220,11 +467220,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710168,
+        "url": "https://www.vividseats.com/fonseca-tickets-san-antonio-aztec-theatre---san-antonio-3-31-2027/production/7710168",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467275,7 +467275,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA74Q_",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q_",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-04-02-8-pm/concert/18692034",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-4-2-2027--concerts-latin-music/production/7711796",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q_",
     "last_verified_at": null,
@@ -467297,11 +467297,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7711796,
+        "url": "https://www.vividseats.com/fonseca-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-4-2-2027--concerts-latin-music/production/7711796",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467482,7 +467482,7 @@
     "ticketmaster_event_id": "0D00654CC2857453",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/miami-florida-kaseya-center-2027-04-10-8-pm/concert/18688868",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
     "last_verified_at": null,
@@ -467504,11 +467504,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710192,
+        "url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467559,7 +467559,7 @@
     "ticketmaster_event_id": "2200654DB3F24502",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/orlando-florida-kia-center-2027-04-11-8-pm/concert/18688871",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
     "last_verified_at": null,
@@ -467581,11 +467581,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710196,
+        "url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467636,7 +467636,7 @@
     "ticketmaster_event_id": "0A00654EE3119A84",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/inglewood-california-youtube-theater-2027-04-16-8-pm/concert/18688872",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-inglewood-youtube-theater-4-16-2027/production/7710202",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
     "last_verified_at": null,
@@ -467658,11 +467658,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710202,
+        "url": "https://www.vividseats.com/fonseca-tickets-inglewood-youtube-theater-4-16-2027/production/7710202",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467766,7 +467766,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA74Q4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2027-04-18-8-pm/concert/18692038",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-highland-yaamava-resort-and-casino-at-san-manuel---yaamava-theater-4-18-2027/production/7709588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
     "last_verified_at": null,
@@ -467788,11 +467788,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7709588,
+        "url": "https://www.vividseats.com/fonseca-tickets-highland-yaamava-resort-and-casino-at-san-manuel---yaamava-theater-4-18-2027/production/7709588",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467835,7 +467835,7 @@
     "ticketmaster_event_id": "0B006549C3D79555",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-el-cajon-the-magnolia-4-20-2027/production/7710224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
     "last_verified_at": null,
@@ -467857,11 +467857,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710224,
+        "url": "https://www.vividseats.com/fonseca-tickets-el-cajon-the-magnolia-4-20-2027/production/7710224",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467904,7 +467904,7 @@
     "ticketmaster_event_id": "1C00654D211C34E8",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
     "seatgeek_url": "https://seatgeek.com/fonseca-tickets/san-jose-california-san-jose-civic-2027-04-21-8-pm/concert/18688876",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
     "last_verified_at": null,
@@ -467926,11 +467926,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7710333,
+        "url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -467981,7 +467981,7 @@
     "ticketmaster_event_id": "1E006546F25EE6BE",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/denver-colorado-paramount-theatre-co-2027-03-11-8-pm/concert/18673283",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-denver-paramount-theatre-denver-3-11-2027/production/7689539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
     "last_verified_at": null,
@@ -468003,11 +468003,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689539,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-denver-paramount-theatre-denver-3-11-2027/production/7689539",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468050,7 +468050,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7SO8",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/albuquerque-new-mexico-isleta-casino-resort-showroom-2027-03-12-8-pm/concert/18688794",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-albuquerque-isleta-casino-and-resort-3-12-2027/production/7690826",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
     "last_verified_at": null,
@@ -468072,11 +468072,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7690826,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-albuquerque-isleta-casino-and-resort-3-12-2027/production/7690826",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468119,7 +468119,7 @@
     "ticketmaster_event_id": "1900654991D159BC",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
     "last_verified_at": null,
@@ -468141,11 +468141,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7690079,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468188,7 +468188,7 @@
     "ticketmaster_event_id": "19006547E02CC79B",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/tucson-arizona-rialto-theatre-2027-03-16-8-pm/concert/18673359",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-tucson-rialto-theatre-tucson-3-16-2027/production/7690075",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
     "last_verified_at": null,
@@ -468210,11 +468210,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7690075,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-tucson-rialto-theatre-tucson-3-16-2027/production/7690075",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468257,7 +468257,7 @@
     "ticketmaster_event_id": "0C006548E5D3D5C0",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/el-paso-texas-the-plaza-theatre-performing-arts-center-2027-03-17-8-pm/concert/18673319",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-el-paso-the-plaza-theatre-performing-arts-center-3-17-2027/production/7689558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
     "last_verified_at": null,
@@ -468279,11 +468279,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689558,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-el-paso-the-plaza-theatre-performing-arts-center-3-17-2027/production/7689558",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468326,7 +468326,7 @@
     "ticketmaster_event_id": "3A006549F9AB8B0C",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/san-antonio-texas-aztec-theatre-2027-03-19-8-pm/concert/18674198",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-san-antonio-aztec-theatre---san-antonio-3-19-2027/production/7689913",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
     "last_verified_at": null,
@@ -468348,11 +468348,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689913,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-san-antonio-aztec-theatre---san-antonio-3-19-2027/production/7689913",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468395,7 +468395,7 @@
     "ticketmaster_event_id": "3A006541D1F26932",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/houston-texas-sarofim-hall-at-the-hobby-center-2027-03-20-8-pm/concert/18672659",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-houston-sarofim-hall---hobby-center-3-20-2027/production/7689646",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
     "last_verified_at": null,
@@ -468417,11 +468417,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689646,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-houston-sarofim-hall---hobby-center-3-20-2027/production/7689646",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468464,7 +468464,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7Kav",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/dallas-texas-the-bomb-factory-dallas-2027-03-21-8-pm/concert/18688795",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-dallas-the-bomb-factory-3-21-2027/production/7692994",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
     "last_verified_at": null,
@@ -468486,11 +468486,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7692994,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-dallas-the-bomb-factory-3-21-2027/production/7692994",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468602,7 +468602,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7KFE",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
     "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-03-26-8-pm/concert/18688793",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
     "last_verified_at": null,
@@ -468624,11 +468624,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689915,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468663,7 +468663,7 @@
     "ticketmaster_event_id": "3A00653CEB61640A",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
     "last_verified_at": null,
@@ -468685,11 +468685,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7689674,
+        "url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468732,7 +468732,7 @@
     "ticketmaster_event_id": "3A0064F4B3DEA1D2",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
     "last_verified_at": null,
@@ -468754,11 +468754,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7389281,
+        "url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468963,7 +468963,7 @@
     "ticketmaster_event_id": "0A00650C149FD8CB",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
     "last_verified_at": null,
@@ -468985,11 +468985,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7448717,
+        "url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469040,7 +469040,7 @@
     "ticketmaster_event_id": "0900650ED430DA8E",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
     "last_verified_at": null,
@@ -469062,11 +469062,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447781,
+        "url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469117,7 +469117,7 @@
     "ticketmaster_event_id": "1900650EB92CA8F9",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
     "last_verified_at": null,
@@ -469139,11 +469139,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447791,
+        "url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469194,7 +469194,7 @@
     "ticketmaster_event_id": "0C00650E94A57AAE",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
     "last_verified_at": null,
@@ -469216,11 +469216,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447789,
+        "url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469271,7 +469271,7 @@
     "ticketmaster_event_id": "04006506BA39BA05",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
     "last_verified_at": null,
@@ -469293,11 +469293,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447793,
+        "url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469348,7 +469348,7 @@
     "ticketmaster_event_id": "1500650CDABCCF86",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
     "last_verified_at": null,
@@ -469370,11 +469370,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447785,
+        "url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469417,7 +469417,7 @@
     "ticketmaster_event_id": "0200650EB920AAA7",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
     "last_verified_at": null,
@@ -469439,11 +469439,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447787,
+        "url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

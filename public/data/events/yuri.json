@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "3A0064F4B3DEA1D2",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7389281,
+        "url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -243,7 +243,7 @@
     "ticketmaster_event_id": "0A00650C149FD8CB",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
     "last_verified_at": null,
@@ -265,11 +265,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7448717,
+        "url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -320,7 +320,7 @@
     "ticketmaster_event_id": "0900650ED430DA8E",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
     "last_verified_at": null,
@@ -342,11 +342,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447781,
+        "url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -397,7 +397,7 @@
     "ticketmaster_event_id": "1900650EB92CA8F9",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
     "last_verified_at": null,
@@ -419,11 +419,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447791,
+        "url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -474,7 +474,7 @@
     "ticketmaster_event_id": "0C00650E94A57AAE",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
     "last_verified_at": null,
@@ -496,11 +496,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447789,
+        "url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -551,7 +551,7 @@
     "ticketmaster_event_id": "04006506BA39BA05",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
     "last_verified_at": null,
@@ -573,11 +573,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447793,
+        "url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -628,7 +628,7 @@
     "ticketmaster_event_id": "1500650CDABCCF86",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
     "last_verified_at": null,
@@ -650,11 +650,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447785,
+        "url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -697,7 +697,7 @@
     "ticketmaster_event_id": "0200650EB920AAA7",
     "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
     "seatgeek_url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
     "last_verified_at": null,
@@ -719,11 +719,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7447787,
+        "url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

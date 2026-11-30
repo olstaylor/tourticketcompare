@@ -754,7 +754,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0900655C8918438A",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-los-angeles-california-05-20-2027/event/0900655C8918438A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/los-angeles-california-orpheum-theatre-los-angeles-2027-05-20-8-30-pm/concert/18734169",
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-los-angeles-orpheum-theatre---los-angeles-5-20-2027/production/7785589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-los-angeles-california-05-20-2027/event/0900655C8918438A",
@@ -770,11 +770,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734169,
+        "url": "https://seatgeek.com/enjambre-tickets/los-angeles-california-orpheum-theatre-los-angeles-2027-05-20-8-30-pm/concert/18734169",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7785589,
@@ -827,7 +827,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0A00655706B52669",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-san-diego-california-05-22-2027/event/0A00655706B52669",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/san-diego-california-soma-san-diego-2027-05-22-8-pm/concert/18734100",
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-san-diego-soma-5-22-2027/production/7785595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-san-diego-california-05-22-2027/event/0A00655706B52669",
@@ -843,11 +843,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734100,
+        "url": "https://seatgeek.com/enjambre-tickets/san-diego-california-soma-san-diego-2027-05-22-8-pm/concert/18734100",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7785595,
@@ -974,7 +974,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C00655CB8E86758",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-el-paso-texas-05-24-2027/event/0C00655CB8E86758",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/el-paso-texas-the-plaza-theatre-performing-arts-center-2027-05-24-8-pm/concert/18734235",
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-el-paso-the-plaza-theatre-performing-arts-center-5-24-2027/production/7784005",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-el-paso-texas-05-24-2027/event/0C00655CB8E86758",
@@ -990,11 +990,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734235,
+        "url": "https://seatgeek.com/enjambre-tickets/el-paso-texas-the-plaza-theatre-performing-arts-center-2027-05-24-8-pm/concert/18734235",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7784005,
@@ -1100,7 +1100,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00655DABDA82A8",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-houston-texas-05-27-2027/event/3A00655DABDA82A8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/houston-texas-white-oak-music-hall-downstairs-2027-05-27-7-pm/concert/18734719",
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-houston-white-oak-music-hall---downstairs-5-27-2027/production/7785605",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-houston-texas-05-27-2027/event/3A00655DABDA82A8",
@@ -1116,11 +1116,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734719,
+        "url": "https://seatgeek.com/enjambre-tickets/houston-texas-white-oak-music-hall-downstairs-2027-05-27-7-pm/concert/18734719",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7785605,
@@ -1240,7 +1240,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00655C2754EEC4",
     "ticketmaster_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-mcallen-texas-05-31-2027/event/3A00655C2754EEC4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/enjambre-tickets/mcallen-texas-mcallen-performing-arts-center-2027-05-31-8-pm/concert/18734731",
     "vividseats_url": "https://www.vividseats.com/enjambre-tickets-mcallen-mcallen-performing-arts-center-5-31-2027/production/7785607",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-mcallen-texas-05-31-2027/event/3A00655C2754EEC4",
@@ -1256,11 +1256,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18734731,
+        "url": "https://seatgeek.com/enjambre-tickets/mcallen-texas-mcallen-performing-arts-center-2027-05-31-8-pm/concert/18734731",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7785607,

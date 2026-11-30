@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-denver-paramount-theatre-denver-3-11-2027/production/7689539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -66,7 +66,13 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318671",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318671/Julieta-Venegas-tickets-Thu-Mar-11-2027-Paramount-Theatre-Denver"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318671/Julieta-Venegas-tickets-Thu-Mar-11-2027-Paramount-Theatre-Denver",
+    "organizer_names": [
+      "AEG LIVE",
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-albuquerque-z7r9jz1aa7so8",
@@ -84,7 +90,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-albuquerque-isleta-casino-and-resort-3-12-2027/production/7690826",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -135,7 +141,8 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318674",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318674/Julieta-Venegas-tickets-Fri-Mar-12-2027-Isleta-Resort-Casino-Showroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318674/Julieta-Venegas-tickets-Fri-Mar-12-2027-Isleta-Resort-Casino-Showroom",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-maricopa-16v0z_fjog7v4jh",
@@ -153,7 +160,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -204,7 +211,16 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318816",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin",
+    "ticket_limit": 8,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "2 for 1 Ticket Offer",
+        "start": "2026-11-27T17:00:00Z",
+        "end": "2027-01-01T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-julieta-venegas-2027-tucson-1a_zk46gkdo5grh",
@@ -222,7 +238,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-tucson-rialto-theatre-tucson-3-16-2027/production/7690075",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -273,7 +289,9 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318818",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318818/Julieta-Venegas-tickets-Tue-Mar-16-2027-Rialto-Theatre-Tucson"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318818/Julieta-Venegas-tickets-Tue-Mar-16-2027-Rialto-Theatre-Tucson",
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-el-paso-vvg1yz_fnpvw9z",
@@ -291,7 +309,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-el-paso-the-plaza-theatre-performing-arts-center-3-17-2027/production/7689558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -342,7 +360,9 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318819",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318819/Julieta-Venegas-tickets-Wed-Mar-17-2027-The-Plaza-Theatre-El-Paso"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318819/Julieta-Venegas-tickets-Wed-Mar-17-2027-The-Plaza-Theatre-El-Paso",
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-san-antonio-g5diz_feynzig",
@@ -360,7 +380,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-san-antonio-aztec-theatre---san-antonio-3-19-2027/production/7689913",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -411,7 +431,12 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318820",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318820/Julieta-Venegas-tickets-Fri-Mar-19-2027-The-Aztec-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318820/Julieta-Venegas-tickets-Fri-Mar-19-2027-The-Aztec-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-houston-g5diz_f6ohj0w",
@@ -429,7 +454,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-houston-sarofim-hall---hobby-center-3-20-2027/production/7689646",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -480,7 +505,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318883",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318883/Julieta-Venegas-tickets-Sat-Mar-20-2027-Sarofim-Hall-Hobby-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318883/Julieta-Venegas-tickets-Sat-Mar-20-2027-Sarofim-Hall-Hobby-Center",
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-dallas-z7r9jz1aa7kav",
@@ -498,7 +524,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-dallas-the-bomb-factory-3-21-2027/production/7692994",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -549,7 +575,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318672",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318672/Julieta-Venegas-tickets-Sun-Mar-21-2027-The-Bomb-Factory"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318672/Julieta-Venegas-tickets-Sun-Mar-21-2027-The-Bomb-Factory",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-oklahoma-city-z7r9jz1aa7kfk",
@@ -567,7 +594,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFk",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -618,7 +645,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318822",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318822/Julieta-Venegas-tickets-Tue-Mar-23-2027-The-Criterion-Oklahoma-City"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318822/Julieta-Venegas-tickets-Tue-Mar-23-2027-The-Criterion-Oklahoma-City",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-austin-z7r9jz1aa7kfe",
@@ -636,7 +664,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -679,7 +707,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7KFE",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318673"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318673",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-mcallen-g5diz_kslbp81",
@@ -697,7 +726,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -748,6 +777,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318823",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318823/Julieta-Venegas-tickets-Sat-Mar-27-2027-McAllen-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318823/Julieta-Venegas-tickets-Sat-Mar-27-2027-McAllen-Performing-Arts-Center",
+    "genre": "Latin"
   }
 ]

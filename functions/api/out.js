@@ -4187,6 +4187,48 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-enjambre",
     redirectUrl: "https://seatgeek.com/enjambre-tickets",
     verified: true
+  },
+  "fonseca:ticketmaster": {
+    artistSlug: "fonseca",
+    provider: "ticketmaster",
+    linkId: "tm-artist-fonseca",
+    redirectUrl: "https://www.ticketmaster.com/fonseca-tickets/artist/1108359",
+    verified: true
+  },
+  "fonseca:seatgeek": {
+    artistSlug: "fonseca",
+    provider: "seatgeek",
+    linkId: "sg-artist-fonseca",
+    redirectUrl: "https://seatgeek.com/fonseca-tickets",
+    verified: true
+  },
+  "julieta-venegas:ticketmaster": {
+    artistSlug: "julieta-venegas",
+    provider: "ticketmaster",
+    linkId: "tm-artist-julieta-venegas",
+    redirectUrl: "https://www.ticketmaster.com/julieta-venegas-tickets/artist/821476",
+    verified: true
+  },
+  "julieta-venegas:seatgeek": {
+    artistSlug: "julieta-venegas",
+    provider: "seatgeek",
+    linkId: "sg-artist-julieta-venegas",
+    redirectUrl: "https://seatgeek.com/julieta-venegas-tickets",
+    verified: true
+  },
+  "yuri:ticketmaster": {
+    artistSlug: "yuri",
+    provider: "ticketmaster",
+    linkId: "tm-artist-yuri",
+    redirectUrl: "https://www.ticketmaster.com/yuri-tickets/artist/1170956",
+    verified: true
+  },
+  "yuri:seatgeek": {
+    artistSlug: "yuri",
+    provider: "seatgeek",
+    linkId: "sg-artist-yuri",
+    redirectUrl: "https://seatgeek.com/yuri-tickets",
+    verified: true
   }
 };
 

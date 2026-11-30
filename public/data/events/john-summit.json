@@ -1552,33 +1552,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7982967",
-        "url": "https://www.ticketnetwork.com/en/p/7982967",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107189140",
-        "url": "https://www.stubhub.ie/john-summit-brooklyn-tickets-11-28-2026/event/107189140",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7982967",
-        "url": "https://www.ticketliquidator.com/tickets/7982967/John-Summit-tickets-Sat-Nov-28-2026-Barclays-Center",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17GZv0G655ozAAy",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7982967",
-    "stubhub_international_url": "https://www.stubhub.ie/john-summit-brooklyn-tickets-11-28-2026/event/107189140",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7982967/John-Summit-tickets-Sat-Nov-28-2026-Barclays-Center",
+    "ticketnetwork_url": "",
+    "stubhub_international_url": "",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1637,21 +1637,21 @@
         "event_id": "7982968",
         "url": "https://www.ticketnetwork.com/en/p/7982968",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107189141",
         "url": "https://www.stubhub.ie/john-summit-oakland-tickets-12-4-2026/event/107189141",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7982968",
         "url": "https://www.ticketliquidator.com/tickets/7982968/John-Summit-tickets-Fri-Dec-4-2026-Oakland-Arena",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1719,21 +1719,21 @@
         "event_id": "8005513",
         "url": "https://www.ticketnetwork.com/en/p/8005513",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107289083",
         "url": "https://www.stubhub.ie/john-summit-oakland-tickets-12-5-2026/event/107289083",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8005513",
         "url": "https://www.ticketliquidator.com/tickets/8005513/John-Summit-tickets-Sat-Dec-5-2026-Oakland-Arena",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1801,14 +1801,14 @@
         "event_id": "8204658",
         "url": "https://www.ticketnetwork.com/en/p/8204658",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8204658",
         "url": "https://www.ticketliquidator.com/tickets/8204658/John-Summit-tickets-Sat-Dec-12-2026-Los-Angeles-Memorial-Coliseum",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1928,21 +1928,21 @@
         "event_id": "8292934",
         "url": "https://www.ticketnetwork.com/en/p/8292934",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107670646",
         "url": "https://www.stubhub.ie/john-summit-brooklyn-tickets-11-29-2026/event/107670646",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8292934",
         "url": "https://www.ticketliquidator.com/tickets/8292934/John-Summit-tickets-Sun-Nov-29-2026-Barclays-Center",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2010,14 +2010,14 @@
         "event_id": "8310401",
         "url": "https://www.ticketnetwork.com/en/p/8310401",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310401",
         "url": "https://www.ticketliquidator.com/tickets/8310401/John-Summit-tickets-Thu-Feb-11-2027-Arena-COS-Torwar",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2083,14 +2083,14 @@
         "event_id": "8310402",
         "url": "https://www.ticketnetwork.com/en/p/8310402",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310402",
         "url": "https://www.ticketliquidator.com/tickets/8310402/John-Summit-tickets-Fri-Feb-12-2027-Vorst-Nationaal",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2156,21 +2156,21 @@
         "event_id": "107671906",
         "url": "https://www.stubhub.ie/john-summit-tickets-amsterdam-ziggo-dome-13-2-2027/event/107671906",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8310259",
         "url": "https://www.ticketnetwork.com/en/p/8310259",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310259",
         "url": "https://www.ticketliquidator.com/tickets/8310259/John-Summit-tickets-Sat-Feb-13-2027-Ziggo-Dome",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2237,21 +2237,21 @@
         "event_id": "107671913",
         "url": "https://www.stubhub.ie/john-summit-tickets-london-the-o2-arena-27-2-2027/event/107671913",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8310113",
         "url": "https://www.ticketnetwork.com/en/p/8310113",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310113",
         "url": "https://www.ticketliquidator.com/tickets/8310113/John-Summit-tickets-Sat-Feb-27-2027-The-Bubble-Exhibition-Space-at-the-O2",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2316,21 +2316,21 @@
         "event_id": "8310405",
         "url": "https://www.ticketnetwork.com/en/p/8310405",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310405",
         "url": "https://www.ticketliquidator.com/tickets/8310405/John-Summit-tickets-Sat-Feb-20-2027-Halle-622",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672167",
         "url": "https://www.stubhub.ie/john-summit-tickets-zurich-halle-622-zurich-eventhalle-20-2-2027/event/107672167",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -2451,14 +2451,14 @@
         "event_id": "8386725",
         "url": "https://www.ticketnetwork.com/en/p/8386725",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8386725",
         "url": "https://www.ticketliquidator.com/tickets/8386725/John-Summit-tickets-Fri-Dec-11-2026-Los-Angeles-Memorial-Coliseum",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

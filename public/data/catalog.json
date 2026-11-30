@@ -8612,6 +8612,84 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "fonseca",
+      "name": "Fonseca",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Fonseca artist ticket information",
+      "factual_summary": "Fonseca is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Fonseca page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Fonseca Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Fonseca tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Fonseca tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "julieta-venegas",
+      "name": "Julieta Venegas",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Julieta Venegas artist ticket information",
+      "factual_summary": "Julieta Venegas is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Julieta Venegas page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Julieta Venegas Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Julieta Venegas tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Julieta Venegas tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "yuri",
+      "name": "Yuri",
+      "short_description": "Pop act listed on Ticketmaster.",
+      "image_alt": "Yuri artist ticket information",
+      "factual_summary": "Yuri is listed by Ticketmaster under Pop. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Yuri page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Yuri Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Yuri tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Yuri tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -17114,6 +17192,90 @@
       "last_checked_at": "2026-11-28",
       "disclosure_required": true,
       "url": "https://seatgeek.com/enjambre-tickets"
+    },
+    {
+      "link_id": "tm-artist-fonseca",
+      "artist_slug": "fonseca",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/fonseca-tickets/artist/1108359"
+    },
+    {
+      "link_id": "sg-artist-fonseca",
+      "artist_slug": "fonseca",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/fonseca-tickets"
+    },
+    {
+      "link_id": "tm-artist-julieta-venegas",
+      "artist_slug": "julieta-venegas",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/julieta-venegas-tickets/artist/821476"
+    },
+    {
+      "link_id": "sg-artist-julieta-venegas",
+      "artist_slug": "julieta-venegas",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/julieta-venegas-tickets"
+    },
+    {
+      "link_id": "tm-artist-yuri",
+      "artist_slug": "yuri",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/yuri-tickets/artist/1170956"
+    },
+    {
+      "link_id": "sg-artist-yuri",
+      "artist_slug": "yuri",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-11-29",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/yuri-tickets"
     }
   ],
   "safety_rules": [

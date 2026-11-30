@@ -1267,5 +1267,112 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock"
+  },
+  {
+    "id": "tm-tom-jones-2027-abu-dhabi-z698xz52z16vzso4qd",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "Saadiyat Nights - Tom Jones",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "venue": "Saadiyat Island (Open Air Venue)",
+    "datetime_iso": "2027-01-23T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1031815743",
+    "ticketmaster_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1031815743",
+        "discovery_event_id": "Z698xZ52Z16vZsO4qd",
+        "url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ52Z16vZsO4qd",
+    "timezone": "Asia/Dubai",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "TOM JONES",
+    "city": "Pardubice",
+    "country": "Czech Republic",
+    "venue": "enteria arena Pardubice",
+    "datetime_iso": "2027-06-14T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1987826969",
+    "ticketmaster_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1987826969",
+        "discovery_event_id": "Z698xZu0Z16vJ6OJPt",
+        "url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZu0Z16vJ6OJPt",
+    "timezone": "Europe/Prague",
+    "status": "announced",
+    "public_onsale_at": "2026-12-03T09:00:00Z"
   }
 ]

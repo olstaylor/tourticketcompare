@@ -2442,5 +2442,221 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373812",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373812/Air-Supply-tickets-Sat-Apr-3-2027-Murat-Theatre-at-Old-National-Centre"
+  },
+  {
+    "id": "tm-air-supply-2027-southbank-1aefz_9gknxkhhb",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply",
+    "city": "Southbank",
+    "country": "Australia",
+    "venue": "Crown LIVE",
+    "datetime_iso": "2027-03-17T09:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2500657ABE4FCF3A",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/air-supply-southbank-17-03-2027/event/2500657ABE4FCF3A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-17-03-2027/event/2500657ABE4FCF3A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2500657ABE4FCF3A",
+        "discovery_event_id": "1AefZ_9GknXKHHB",
+        "url": "https://www.ticketmaster.com.au/air-supply-southbank-17-03-2027/event/2500657ABE4FCF3A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AefZ_9GknXKHHB",
+    "timezone": "Australia/Melbourne",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc6",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply",
+    "city": "Southbank",
+    "country": "Australia",
+    "venue": "Crown LIVE",
+    "datetime_iso": "2027-03-19T09:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2500657BBB01BB47",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/air-supply-southbank-19-03-2027/event/2500657BBB01BB47",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-19-03-2027/event/2500657BBB01BB47",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2500657BBB01BB47",
+        "discovery_event_id": "1AefZ_9GkmDZhc6",
+        "url": "https://www.ticketmaster.com.au/air-supply-southbank-19-03-2027/event/2500657BBB01BB47",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AefZ_9GkmDZhc6",
+    "timezone": "Australia/Melbourne",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc1",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply",
+    "city": "Southbank",
+    "country": "Australia",
+    "venue": "Crown LIVE",
+    "datetime_iso": "2027-03-20T09:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2500657BBB01BB4A",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/air-supply-southbank-20-03-2027/event/2500657BBB01BB4A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-20-03-2027/event/2500657BBB01BB4A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2500657BBB01BB4A",
+        "discovery_event_id": "1AefZ_9GkmDZhc1",
+        "url": "https://www.ticketmaster.com.au/air-supply-southbank-20-03-2027/event/2500657BBB01BB4A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AefZ_9GkmDZhc1",
+    "timezone": "Australia/Melbourne",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzlc2",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply",
+    "city": "Southbank",
+    "country": "Australia",
+    "venue": "Crown LIVE",
+    "datetime_iso": "2027-03-21T09:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2500657BBB02BB4F",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/air-supply-southbank-21-03-2027/event/2500657BBB02BB4F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-21-03-2027/event/2500657BBB02BB4F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2500657BBB02BB4F",
+        "discovery_event_id": "1AefZ_9GkmDZlc2",
+        "url": "https://www.ticketmaster.com.au/air-supply-southbank-21-03-2027/event/2500657BBB02BB4F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AefZ_9GkmDZlc2",
+    "timezone": "Australia/Melbourne",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T00:00:00Z"
   }
 ]

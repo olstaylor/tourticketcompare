@@ -488,7 +488,7 @@
         "event_id": "107673343",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-belfast-ormeau-park-26-6-2027/event/107673343",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -514,7 +514,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0D006477CA46C7D0",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-tampa-florida-08-24-2027/event/0D006477CA46C7D0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/tampa-florida-yuengling-center-2027-08-24-8-pm/concert/18147758",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-tampa-florida-08-24-2027/event/0D006477CA46C7D0",
@@ -530,11 +530,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147758,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/tampa-florida-yuengling-center-2027-08-24-8-pm/concert/18147758",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -554,14 +554,14 @@
         "event_id": "7833437",
         "url": "https://www.ticketnetwork.com/en/p/7833437",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833437",
         "url": "https://www.ticketliquidator.com/tickets/7833437/Dermot-Kennedy-tickets-Tue-Aug-24-2027-The-Yuengling-Center",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -629,14 +629,14 @@
         "event_id": "7833439",
         "url": "https://www.ticketnetwork.com/en/p/7833439",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833439",
         "url": "https://www.ticketliquidator.com/tickets/7833439/Dermot-Kennedy-tickets-Thu-Aug-26-2027-Ascend-Federal-Credit-Union-Amphitheater",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -662,7 +662,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0E006477A1228207",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-atlanta-georgia-08-27-2027/event/0E006477A1228207",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/atlanta-georgia-synovus-bank-amphitheatre-at-chastain-park-2027-08-27-7-30-pm/concert/18147759",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-atlanta-georgia-08-27-2027/event/0E006477A1228207",
@@ -678,11 +678,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147759,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/atlanta-georgia-synovus-bank-amphitheatre-at-chastain-park-2027-08-27-7-30-pm/concert/18147759",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -702,14 +702,14 @@
         "event_id": "7833438",
         "url": "https://www.ticketnetwork.com/en/p/7833438",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833438",
         "url": "https://www.ticketliquidator.com/tickets/7833438/Dermot-Kennedy-tickets-Fri-Aug-27-2027-Pinnacle-Amphitheater-at-Chastain-Park",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -796,7 +796,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "3A006478E7C4E970",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-austin-texas-08-31-2027/event/3A006478E7C4E970",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/austin-texas-moody-amphitheater-2027-08-31-7-pm/concert/18147764",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-austin-texas-08-31-2027/event/3A006478E7C4E970",
@@ -812,11 +812,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147764,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/austin-texas-moody-amphitheater-2027-08-31-7-pm/concert/18147764",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -836,14 +836,14 @@
         "event_id": "7833440",
         "url": "https://www.ticketnetwork.com/en/p/7833440",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833440",
         "url": "https://www.ticketliquidator.com/tickets/7833440/Dermot-Kennedy-tickets-Tue-Aug-31-2027-Moody-Amphitheater",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -871,7 +871,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0C00647992CC6674",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-irving-texas-09-01-2027/event/0C00647992CC6674",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-09-01-7-30-pm/concert/18147765",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-irving-texas-09-01-2027/event/0C00647992CC6674",
@@ -887,11 +887,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147765,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-09-01-7-30-pm/concert/18147765",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -911,14 +911,14 @@
         "event_id": "7833441",
         "url": "https://www.ticketnetwork.com/en/p/7833441",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833441",
         "url": "https://www.ticketliquidator.com/tickets/7833441/Dermot-Kennedy-tickets-Wed-Sep-1-2027-The-Pavilion-at-Toyota-Music-Factory",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1043,14 +1043,14 @@
         "event_id": "7833443",
         "url": "https://www.ticketnetwork.com/en/p/7833443",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833443",
         "url": "https://www.ticketliquidator.com/tickets/7833443/Dermot-Kennedy-tickets-Sat-Sep-4-2027-Red-Rocks-Amphitheatre",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1076,7 +1076,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "090064787D02336C",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-los-angeles-california-09-07-2027/event/090064787D02336C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/los-angeles-california-the-greek-theatre-los-angeles-2027-09-07-7-30-pm/concert/18147771",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-los-angeles-california-09-07-2027/event/090064787D02336C",
@@ -1092,11 +1092,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147771,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/los-angeles-california-the-greek-theatre-los-angeles-2027-09-07-7-30-pm/concert/18147771",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1116,14 +1116,14 @@
         "event_id": "7833444",
         "url": "https://www.ticketnetwork.com/en/p/7833444",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833444",
         "url": "https://www.ticketliquidator.com/tickets/7833444/Dermot-Kennedy-tickets-Tue-Sep-7-2027-Greek-Theatre-Los-Angeles-CA",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1151,7 +1151,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "190064799E2F56A9",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-phoenix-arizona-09-08-2027/event/190064799E2F56A9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/phoenix-arizona-arizona-financial-theatre-2027-09-08-7-30-pm/concert/18147772",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-phoenix-arizona-09-08-2027/event/190064799E2F56A9",
@@ -1167,11 +1167,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147772,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/phoenix-arizona-arizona-financial-theatre-2027-09-08-7-30-pm/concert/18147772",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1191,14 +1191,14 @@
         "event_id": "7833445",
         "url": "https://www.ticketnetwork.com/en/p/7833445",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833445",
         "url": "https://www.ticketliquidator.com/tickets/7833445/Dermot-Kennedy-tickets-Wed-Sep-8-2027-Arizona-Financial-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1226,7 +1226,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0A006474B48CC127",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-san-diego-california-09-10-2027/event/0A006474B48CC127",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/san-diego-california-cal-coast-credit-union-open-air-theatre-at-sdsu-2027-09-10-8-pm/concert/18147776",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-san-diego-california-09-10-2027/event/0A006474B48CC127",
@@ -1242,11 +1242,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147776,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/san-diego-california-cal-coast-credit-union-open-air-theatre-at-sdsu-2027-09-10-8-pm/concert/18147776",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1266,14 +1266,14 @@
         "event_id": "7833446",
         "url": "https://www.ticketnetwork.com/en/p/7833446",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833446",
         "url": "https://www.ticketliquidator.com/tickets/7833446/Dermot-Kennedy-tickets-Fri-Sep-10-2027-Cal-Coast-Credit-Union-Open-Air-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1301,7 +1301,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "1C006478B697BE1D",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-san-francisco-california-09-12-2027/event/1C006478B697BE1D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/san-francisco-california-bill-graham-civic-auditorium-2027-09-12-7-30-pm/concert/18147777",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-san-francisco-california-09-12-2027/event/1C006478B697BE1D",
@@ -1317,11 +1317,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147777,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/san-francisco-california-bill-graham-civic-auditorium-2027-09-12-7-30-pm/concert/18147777",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1341,14 +1341,14 @@
         "event_id": "7833447",
         "url": "https://www.ticketnetwork.com/en/p/7833447",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833447",
         "url": "https://www.ticketliquidator.com/tickets/7833447/Dermot-Kennedy-tickets-Sun-Sep-12-2027-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1377,7 +1377,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0F00647293D3618B",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-portland-oregon-09-14-2027/event/0F00647293D3618B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/portland-oregon-moda-center-2027-09-14-7-30-pm/concert/18147781",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-portland-oregon-09-14-2027/event/0F00647293D3618B",
@@ -1393,11 +1393,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147781,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/portland-oregon-moda-center-2027-09-14-7-30-pm/concert/18147781",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1417,14 +1417,14 @@
         "event_id": "7833449",
         "url": "https://www.ticketnetwork.com/en/p/7833449",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833449",
         "url": "https://www.ticketliquidator.com/tickets/7833449/Dermot-Kennedy-tickets-Tue-Sep-14-2027-Moda-Center-at-the-Rose-Quarter",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1451,7 +1451,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "11006473BB209704",
     "ticketmaster_url": "https://www.ticketmaster.ca/dermot-kennedy-the-weight-of-the-vancouver-british-columbia-09-16-2027/event/11006473BB209704",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/vancouver-canada-rogers-arena-2027-09-16-7-30-pm/concert/18147783",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/dermot-kennedy-the-weight-of-the-vancouver-british-columbia-09-16-2027/event/11006473BB209704",
@@ -1467,11 +1467,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147783,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/vancouver-canada-rogers-arena-2027-09-16-7-30-pm/concert/18147783",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1491,21 +1491,21 @@
         "event_id": "7836902",
         "url": "https://www.ticketnetwork.com/en/p/7836902",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7836902",
         "url": "https://www.ticketliquidator.com/tickets/7836902/Dermot-Kennedy-tickets-Thu-Sep-16-2027-Rogers-Arena",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107154106",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-vancouver-rogers-arena-9-16-2027/event/107154106",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },
@@ -1535,7 +1535,7 @@
     "tour_name": "The Weight of the Woods Tour",
     "ticketmaster_event_id": "0F006478B4C99497",
     "ticketmaster_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-seattle-washington-09-17-2027/event/0F006478B4C99497",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dermot-kennedy-tickets/seattle-washington-paramount-theatre-wa-2027-09-17-7-30-pm/concert/18147780",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dermot-kennedy-the-weight-of-the-seattle-washington-09-17-2027/event/0F006478B4C99497",
@@ -1551,11 +1551,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18147780,
+        "url": "https://seatgeek.com/dermot-kennedy-tickets/seattle-washington-paramount-theatre-wa-2027-09-17-7-30-pm/concert/18147780",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1575,14 +1575,14 @@
         "event_id": "7833448",
         "url": "https://www.ticketnetwork.com/en/p/7833448",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7833448",
         "url": "https://www.ticketliquidator.com/tickets/7833448/Dermot-Kennedy-tickets-Fri-Sep-17-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-nashville-the-pinnacle-4-6-2027/production/7653376",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebv0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -66,7 +66,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307847",
-    "genre": "R&B",
+    "genre": "Alternative",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307847/Lola-Young-tickets-Tue-Apr-6-2027-The-Pinnacle-At-Nashville-Yards"
   },
   {
@@ -403,7 +403,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebvP",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -439,7 +439,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvP",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-toronto-z7r9jz1aaebvx",
@@ -457,7 +457,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-toronto-massey-hall---allied-music-centre-4-15-2027--concerts-rb/production/7653501",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAebvx",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -493,7 +493,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvx",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-toronto-z7r9jz1aaebvn",
@@ -511,7 +511,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-toronto-massey-hall---allied-music-centre-4-16-2027--concerts-rb/production/7653503",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAebvN",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -547,7 +547,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvN",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-detroit-vv1afzk4vgkdwfh0c",
@@ -807,7 +807,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebvE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -858,7 +858,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307849",
-    "genre": "R&B",
+    "genre": "Alternative",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307849/Lola-Young-tickets-Fri-Apr-23-2027-The-Palace-Theatre-St-Paul"
   },
   {

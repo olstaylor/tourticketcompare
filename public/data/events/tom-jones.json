@@ -1284,8 +1284,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1031815743",
@@ -1319,7 +1319,10 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ52Z16vZsO4qd",
     "timezone": "Asia/Dubai",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Department of Culture and Tourism of Abu Dhabi"
+    ]
   },
   {
     "id": "tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt",
@@ -1337,8 +1340,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1987826969",
@@ -1373,6 +1376,22 @@
     "ticketmaster_discovery_event_id": "Z698xZu0Z16vJ6OJPt",
     "timezone": "Europe/Prague",
     "status": "announced",
-    "public_onsale_at": "2026-12-03T09:00:00Z"
+    "public_onsale_at": "2026-12-03T09:00:00Z",
+    "organizer_names": [
+      "LIVE NATION CZECH REPUBLIC s.r.o."
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "CSOB Mastercard® Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      }
+    ]
   }
 ]

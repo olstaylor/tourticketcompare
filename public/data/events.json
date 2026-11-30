@@ -28434,7 +28434,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-denver-ball-arena-12-3-2026--concerts-alternative/production/7091517",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-03-2026/event/1E0064BAFCFA70CC",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -28494,13 +28494,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002236",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-denver-tickets-12-3-2026/event/107198458",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002236/Gracie-Abrams-tickets-Thu-Dec-3-2026-Ball-Arena",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-05T15:00:00Z",
-        "end": "2026-11-29T19:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -63143,7 +63136,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-greenville-bon-secours-wellness-arena-12-6-2026/production/7393915",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-greenville-south-carolina-12-06-2026/event/2D0064FFC0AA6ED9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63195,13 +63188,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184428",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184428/Pentatonix-tickets-Sun-Dec-6-2026-Bon-Secours-Wellness-Arena",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-08-14T14:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -65688,7 +65674,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-atlanta-coca-cola-roxy-theatre-12-6-2026--concerts-pop/production/7347451",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -65748,13 +65734,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164845",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164845/Tyla-tickets-Sun-Dec-6-2026-Coca-Cola-Roxy",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-atlanta-tickets-12-6-2026/event/107460138",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T14:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -106029,7 +106008,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-dallas-texas-12-13-2026/event/0C00650E8C60591D",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -106079,13 +106058,6 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_8BGbA0q",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "T-Mobile® Concerts Perk Offer",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -107370,7 +107342,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-washington-district-of-columbia-12-27-2026/event/150064F6326AC910",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -107422,16 +107394,6 @@
     "status": "on-sale",
     "presales": [
       {
-        "name": "Citi Preferred Offer",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
-      },
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
-      },
-      {
         "name": "Aisle Seat Offer (Public Sale)",
         "start": "2026-09-18T14:00:00Z",
         "end": "2026-12-27T20:00:00Z"
@@ -107461,7 +107423,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-minneapolis-minnesota-12-27-2026/event/06006518ABE7B1FE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -107512,11 +107474,6 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
-      },
       {
         "name": "T-Mobile Concert Perks",
         "start": "2026-09-18T15:00:00Z",
@@ -167627,7 +167584,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-raleigh-lenovo-center-1-22-2027--concerts-country-and-folk/production/7637000",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-raleigh-north-carolina-01-22-2027/event/2D00653CB7AEBFCA",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167693,11 +167650,6 @@
         "name": "Cyber Monday Offer",
         "start": "2026-11-23T15:00:00Z",
         "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T13:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300893/The-Red-Clay-Strays-tickets-Fri-Jan-22-2027-Lenovo-Center",
@@ -167996,7 +167948,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-omaha-chi-health-center-omaha-1-31-2027/production/7637012",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-omaha-nebraska-01-31-2027/event/0600653CE4D6E031",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168060,11 +168012,6 @@
         "end": "2027-02-01T00:00:00Z"
       },
       {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
-      },
-      {
         "name": "2 for 1 Tickets Offer",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
@@ -168091,7 +168038,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-indianapolis-gainbridge-fieldhouse-2-5-2027/production/7637016",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-indianapolis-indiana-02-05-2027/event/0500653CCBB0AB1E",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168152,11 +168099,6 @@
         "name": "Amex Reserved Tickets",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-02-05T23:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T13:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300898/The-Red-Clay-Strays-tickets-Fri-Feb-5-2027-Gainbridge-Fieldhouse",
@@ -168182,7 +168124,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-charleston-charleston-coliseum-and-convention-center-2-11-2027/production/7637070",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-charleston-west-virginia-02-11-2027/event/1600653E87F13770",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168239,11 +168181,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-02-07T03:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T13:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -168440,7 +168377,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-edmonton-rogers-place-3-12-2027--concerts-country-and-folk/production/7637030",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-red-clay-strays-edmonton-alberta-03-12-2027/event/1100653CDA80BD24",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168496,11 +168433,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-09T16:00:00Z",
         "end": "2027-03-08T04:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
       },
       {
         "name": "Ticketmaster 2026 Holiday Promotion",
@@ -168613,7 +168545,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-uncasville-mohegan-sun-arena-ct-3-18-2027--concerts-country-and-folk/production/7637134",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-uncasville-connecticut-03-18-2027/event/1D00653806FDA988",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168669,11 +168601,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-03-14T03:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T13:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
       },
       {
         "name": "Ticketmaster 2026 Holiday Promo: 2 for 1",
@@ -168786,7 +168713,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-mobile-regions-arena-3-25-2027/production/7601933",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-mobile-alabama-03-25-2027/event/1B00653293DB9B71",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -168842,11 +168769,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-09-25T15:00:00Z",
         "end": "2027-03-22T03:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8285231/The-Red-Clay-Strays-tickets-Thu-Mar-25-2027-Regions-Arena",
@@ -169034,7 +168956,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-bangor-maine-savings-amphitheater-7-23-2027/production/7637060",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-bangor-maine-07-23-2027/event/0100653749823DAA",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -169105,11 +169027,6 @@
         "name": "2 For 1 Tickets Special Offer",
         "start": "2026-11-11T14:00:00Z",
         "end": "2027-01-01T03:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T13:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300903/The-Red-Clay-Strays-tickets-Fri-Jul-23-2027-Maine-Savings-Amphitheater",
@@ -169556,7 +169473,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-boise-extramile-arena-8-22-2027/production/7637020",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-boise-idaho-08-22-2027/event/1E0065399D9C8483",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -169622,11 +169539,6 @@
         "name": "2 for 1 Ticket Offer",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T05:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2026-11-30T05:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300909/The-Red-Clay-Strays-tickets-Sun-Aug-22-2027-ExtraMile-Arena",
@@ -169651,7 +169563,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-rogers-walmart-amp-9-9-2027--concerts-country-and-folk/production/7637068",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-rogers-arkansas-09-09-2027/event/1B00653D91449F76",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -169712,11 +169624,6 @@
         "name": "Amex Reserved Tickets",
         "start": "2026-10-09T15:00:00Z",
         "end": "2027-09-10T02:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
       },
       {
         "name": "Me + 3 4-Pack Offer",
@@ -169832,7 +169739,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-austin-moody-center-atx-9-19-2027/production/7636978",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-austin-texas-09-19-2027/event/3A00653DFA176D0A",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -169900,11 +169807,6 @@
         "name": "Amex Reserved Tickets®",
         "start": "2026-10-09T15:00:00Z",
         "end": "2027-09-19T23:00:00Z"
-      },
-      {
-        "name": "Black Friday BOGO Offer",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-11-30T04:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300912/The-Red-Clay-Strays-tickets-Sun-Sep-19-2027-Moody-Center-ATX",
@@ -211332,7 +211234,7 @@
     "vividseats_url": "https://www.vividseats.com/jay-wheeler-tickets-miami-kaseya-center-3-11-2027/production/7653858",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jay-wheeler-lvf-tour-miami-florida-03-11-2027/event/0D00654119AE11EB",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -211395,14 +211297,7 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T15:00:00Z",
-        "end": "2026-11-30T15:00:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-jay-wheeler-2027-atlanta-vvg1zz_f288dbv",
@@ -313308,7 +313203,7 @@
     "vividseats_url": "https://www.vividseats.com/victoria-monet-tickets-san-diego-cal-coast-credit-union-open-air-theatre-at-sdsu-12-6-2026--concerts-pop/production/7540371",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-san-diego-california-12-06-2026/event/0A006523FC003D7C",
-    "last_verified_at": "2026-11-09",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -313370,13 +313265,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/victoria-monet-san-diego-tickets-12-6-2026/event/107668352",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-09-16T17:00:00Z",
-        "end": "2026-11-30T06:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Pop"
@@ -321255,7 +321143,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-nashville-the-pinnacle-4-6-2027/production/7653376",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebv0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -321306,7 +321194,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307847",
-    "genre": "R&B",
+    "genre": "Alternative",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307847/Lola-Young-tickets-Tue-Apr-6-2027-The-Pinnacle-At-Nashville-Yards"
   },
   {
@@ -321643,7 +321531,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebvP",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -321679,7 +321567,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvP",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-toronto-z7r9jz1aaebvx",
@@ -321697,7 +321585,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-toronto-massey-hall---allied-music-centre-4-15-2027--concerts-rb/production/7653501",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAebvx",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -321733,7 +321621,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvx",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-toronto-z7r9jz1aaebvn",
@@ -321751,7 +321639,7 @@
     "vividseats_url": "https://www.vividseats.com/lola-young-tickets-toronto-massey-hall---allied-music-centre-4-16-2027--concerts-rb/production/7653503",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAebvN",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -321787,7 +321675,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvN",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "R&B"
+    "genre": "Alternative"
   },
   {
     "id": "tm-lola-young-2027-detroit-vv1afzk4vgkdwfh0c",
@@ -322047,7 +321935,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebvE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -322098,7 +321986,7 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307849",
-    "genre": "R&B",
+    "genre": "Alternative",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307849/Lola-Young-tickets-Fri-Apr-23-2027-The-Palace-Theatre-St-Paul"
   },
   {
@@ -345816,7 +345704,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-grand-rapids-glc-live-at-20-monroe-12-6-2026--concerts-country-and-folk/production/7382340",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-grand-rapids-michigan-12-06-2026/event/080064FCD861B592",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345870,13 +345758,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180368/Lord-Huron-tickets-Sun-Dec-6-2026-GLC-Live-at-20-Monroe",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-11-30T03:00:00Z"
-      }
     ],
     "genre": "Rock"
   },
@@ -351131,7 +351012,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-winnipeg-canada-life-centre-2-28-2027--concerts-pop/production/7559672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-a-matter-of-time-winnipeg-manitoba-02-28-2027/event/11006529C87392ED",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -351188,11 +351069,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-18T15:00:00Z",
         "end": "2027-02-22T03:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T15:00:00Z",
-        "end": "2026-11-30T04:59:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -367974,7 +367850,7 @@
     "vividseats_url": "https://www.vividseats.com/rawayana-tickets-orlando-kia-center-12-3-2026/production/6790777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-orlando-florida-12-03-2026/event/2200646D9ABA6409",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -368036,13 +367912,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/rawayana-orlando-tickets-12-3-2026/event/107141314",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-03-19T14:00:00Z",
-        "end": "2026-11-29T17:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Pop"
@@ -369809,7 +369678,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-mobile-saenger-theatre-al-12-6-2026/production/7353330",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-mobile-alabama-12-06-2026/event/1B0064F793068C4E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -369863,13 +369732,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167879/Jodeci-tickets-Sun-Dec-6-2026-Saenger-Theatre-Mobile",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T15:00:00Z",
-        "end": "2026-11-30T05:55:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "R&B"
@@ -452732,7 +452594,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-las-vegas-nevada-10-09-2027/event/1700657477465F71",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452806,17 +452668,22 @@
         "end": "2026-12-02T06:00:00Z"
       },
       {
+        "name": "VIP Package Presale",
+        "start": "2026-12-02T18:00:00Z",
+        "end": "2026-12-03T06:00:00Z"
+      },
+      {
         "name": "Visa Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
       },
       {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T18:00:00Z",
+        "name": "Artist Presale",
+        "start": "2026-12-03T18:00:00Z",
         "end": "2026-12-04T06:00:00Z"
       },
       {
-        "name": "Artist Presale",
+        "name": "VIP Package Presale",
         "start": "2026-12-03T18:00:00Z",
         "end": "2026-12-04T06:00:00Z"
       },
@@ -452828,7 +452695,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387562",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387562/U2-tickets-Sat-Oct-9-2027-Allegiant-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-las-vegas-tickets-10-9-2027/event/107684845"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-las-vegas-tickets-10-9-2027/event/107684845",
+    "ticket_limit": 4
   },
   {
     "id": "tm-u2-2027-santa-clara-g5vyz_9cslwoq",
@@ -452846,7 +452714,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-santa-clara-california-10-15-2027/event/1C006573B3AF245A",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452921,17 +452789,22 @@
         "end": "2026-12-02T06:00:00Z"
       },
       {
+        "name": "VIP Package Presale",
+        "start": "2026-12-02T18:00:00Z",
+        "end": "2026-12-03T06:00:00Z"
+      },
+      {
         "name": "Visa Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
       },
       {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T18:00:00Z",
+        "name": "Artist Presale",
+        "start": "2026-12-03T18:00:00Z",
         "end": "2026-12-04T06:00:00Z"
       },
       {
-        "name": "Artist Presale",
+        "name": "VIP Package Presale",
         "start": "2026-12-03T18:00:00Z",
         "end": "2026-12-04T06:00:00Z"
       },
@@ -461846,7 +461719,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-glasgow-14-04-2027/event/360064F8DF478A46",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461890,11 +461763,6 @@
     "genre": "Pop",
     "presales": [
       {
-        "name": "Artist Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
         "name": "OVO Presale",
         "start": "2026-12-02T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
@@ -461905,18 +461773,23 @@
         "end": "2026-12-04T09:00:00Z"
       },
       {
+        "name": "Gigs in Scotland Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
         "name": "Live Nation Presale",
         "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       },
       {
-        "name": "Promoter Presale",
+        "name": "Metropolis Presale",
         "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       },
       {
-        "name": "Spotify Presale",
-        "start": "2026-12-03T12:00:00Z",
+        "name": "Venue Presale",
+        "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
     ]
@@ -466840,7 +466713,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -466891,7 +466764,18 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324778",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday",
+        "start": "2026-11-24T22:00:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -466909,7 +466793,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-durham-north-carolina-03-20-2027/event/2D00654DB7913E56",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -466960,7 +466844,9 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324779",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-washington-1avfz_fgkug4bc2",
@@ -466978,7 +466864,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-washington-dc-the-anthem-3-21-2027/production/7710131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467037,7 +466923,9 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
@@ -467055,7 +466943,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467106,7 +466994,19 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324781",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday Deal",
+        "start": "2026-11-24T16:15:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -467124,7 +467024,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-new-york-radio-city-music-hall-3-25-2027/production/7710154",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467183,7 +467083,23 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Chase Cardholder Preferred Tickets",
+        "start": "2026-10-19T14:00:00Z",
+        "end": "2027-03-26T01:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-10-19T14:00:00Z",
+        "end": "2027-03-26T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
@@ -467201,7 +467117,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-antonio-aztec-theatre---san-antonio-3-31-2027/production/7710168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467260,7 +467176,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
@@ -467416,7 +467337,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467467,7 +467388,11 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324784",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield",
+    "organizer_names": [
+      "WME AGENCY"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-miami-vvg1vz_fse-9ok",
@@ -467485,7 +467410,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467544,7 +467469,18 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Oferta Black Friday - 30% OFF",
+        "start": "2026-11-24T15:00:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -467562,7 +467498,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467621,7 +467557,19 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Oferta Black Friday - 30% OFF",
+        "start": "2026-11-24T16:30:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -467639,7 +467587,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-inglewood-youtube-theater-4-16-2027/production/7710202",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467698,7 +467646,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
@@ -467716,7 +467669,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-chandler-arizona-04-17-2027/event/1900654E016AAB1E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467751,7 +467704,9 @@
     },
     "ticketmaster_discovery_event_id": "1Av0Z_fGkzvQnir",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-highland-z7r9jz1aa74q4",
@@ -467838,7 +467793,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-el-cajon-the-magnolia-4-20-2027/production/7710224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467889,7 +467844,19 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324789",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-19T17:00:00Z",
+        "end": "2027-03-24T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-san-jose-g5vyz_fv-6dki",
@@ -467907,7 +467874,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467966,7 +467933,18 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday",
+        "start": "2026-11-25T01:00:00Z",
+        "end": "2026-12-01T07:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-julieta-venegas-2027-denver-g5vzz_fhw9mqx",
@@ -467984,7 +467962,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-denver-paramount-theatre-denver-3-11-2027/production/7689539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-denver-colorado-03-11-2027/event/1E006546F25EE6BE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468035,7 +468013,13 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318671",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318671/Julieta-Venegas-tickets-Thu-Mar-11-2027-Paramount-Theatre-Denver"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318671/Julieta-Venegas-tickets-Thu-Mar-11-2027-Paramount-Theatre-Denver",
+    "organizer_names": [
+      "AEG LIVE",
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-albuquerque-z7r9jz1aa7so8",
@@ -468053,7 +468037,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-albuquerque-isleta-casino-and-resort-3-12-2027/production/7690826",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7SO8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -468104,7 +468088,8 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318674",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318674/Julieta-Venegas-tickets-Fri-Mar-12-2027-Isleta-Resort-Casino-Showroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318674/Julieta-Venegas-tickets-Fri-Mar-12-2027-Isleta-Resort-Casino-Showroom",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-maricopa-16v0z_fjog7v4jh",
@@ -468122,7 +468107,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468173,7 +468158,16 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318816",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin",
+    "ticket_limit": 8,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "2 for 1 Ticket Offer",
+        "start": "2026-11-27T17:00:00Z",
+        "end": "2027-01-01T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-julieta-venegas-2027-tucson-1a_zk46gkdo5grh",
@@ -468191,7 +468185,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-tucson-rialto-theatre-tucson-3-16-2027/production/7690075",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-tucson-arizona-03-16-2027/event/19006547E02CC79B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468242,7 +468236,9 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318818",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318818/Julieta-Venegas-tickets-Tue-Mar-16-2027-Rialto-Theatre-Tucson"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318818/Julieta-Venegas-tickets-Tue-Mar-16-2027-Rialto-Theatre-Tucson",
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-el-paso-vvg1yz_fnpvw9z",
@@ -468260,7 +468256,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-el-paso-the-plaza-theatre-performing-arts-center-3-17-2027/production/7689558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-el-paso-texas-03-17-2027/event/0C006548E5D3D5C0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468311,7 +468307,9 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318819",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318819/Julieta-Venegas-tickets-Wed-Mar-17-2027-The-Plaza-Theatre-El-Paso"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318819/Julieta-Venegas-tickets-Wed-Mar-17-2027-The-Plaza-Theatre-El-Paso",
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-san-antonio-g5diz_feynzig",
@@ -468329,7 +468327,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-san-antonio-aztec-theatre---san-antonio-3-19-2027/production/7689913",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-san-antonio-texas-03-19-2027/event/3A006549F9AB8B0C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468380,7 +468378,12 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318820",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318820/Julieta-Venegas-tickets-Fri-Mar-19-2027-The-Aztec-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318820/Julieta-Venegas-tickets-Fri-Mar-19-2027-The-Aztec-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-houston-g5diz_f6ohj0w",
@@ -468398,7 +468401,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-houston-sarofim-hall---hobby-center-3-20-2027/production/7689646",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-houston-texas-03-20-2027/event/3A006541D1F26932",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468449,7 +468452,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318883",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318883/Julieta-Venegas-tickets-Sat-Mar-20-2027-Sarofim-Hall-Hobby-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318883/Julieta-Venegas-tickets-Sat-Mar-20-2027-Sarofim-Hall-Hobby-Center",
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-dallas-z7r9jz1aa7kav",
@@ -468467,7 +468471,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-dallas-the-bomb-factory-3-21-2027/production/7692994",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kav",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -468518,7 +468522,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318672",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318672/Julieta-Venegas-tickets-Sun-Mar-21-2027-The-Bomb-Factory"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318672/Julieta-Venegas-tickets-Sun-Mar-21-2027-The-Bomb-Factory",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-oklahoma-city-z7r9jz1aa7kfk",
@@ -468536,7 +468541,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFk",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -468587,7 +468592,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318822",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318822/Julieta-Venegas-tickets-Tue-Mar-23-2027-The-Criterion-Oklahoma-City"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318822/Julieta-Venegas-tickets-Tue-Mar-23-2027-The-Criterion-Oklahoma-City",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-austin-z7r9jz1aa7kfe",
@@ -468605,7 +468611,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -468648,7 +468654,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7KFE",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318673"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318673",
+    "genre": "World"
   },
   {
     "id": "tm-julieta-venegas-2027-mcallen-g5diz_kslbp81",
@@ -468666,7 +468673,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468717,7 +468724,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318823",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318823/Julieta-Venegas-tickets-Sat-Mar-27-2027-McAllen-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318823/Julieta-Venegas-tickets-Sat-Mar-27-2027-McAllen-Performing-Arts-Center",
+    "genre": "Latin"
   },
   {
     "id": "tm-yuri-2026-hidalgo-g5diz_23smn63",
@@ -468812,7 +468820,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468871,7 +468879,11 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8279651",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8279651/Yuri-tickets-Tue-Dec-1-2026-Auditorio-Nacional-Mexico",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-yuri-2027-san-jose-g5vyz_8rmvl2x",
@@ -468889,7 +468901,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -468948,7 +468960,16 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214683",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214683/Yuri-tickets-Thu-Apr-15-2027-SAP-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
+    "ticket_limit": 12,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-09T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
@@ -468966,7 +468987,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469025,7 +469046,19 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214684",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214684/Yuri-tickets-Sun-Apr-18-2027-The-Rady-Shell-at-Jacobs-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-12T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
@@ -469043,7 +469076,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469102,7 +469135,19 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214686",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214686/Yuri-tickets-Fri-Apr-23-2027-Toyota-Arena-Ontario",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-17T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
@@ -469120,7 +469165,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469179,7 +469224,24 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214687",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214687/Yuri-tickets-Sat-Apr-24-2027-Desert-Diamond-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-18T05:00:00Z"
+      },
+      {
+        "name": "Cyber Weekend Sale",
+        "start": "2026-11-27T17:00:00Z",
+        "end": "2026-12-01T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-el-paso-vvg1yz_8bft9nm",
@@ -469197,7 +469259,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469256,7 +469318,23 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214688",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214688/Yuri-tickets-Sun-Apr-25-2027-Don-Haskins-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
+    "organizer_names": [
+      "UNIV.OF TEXAS EL PASO"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T16:00:00Z",
+        "end": "2027-04-19T04:00:00Z"
+      },
+      {
+        "name": "Cyber Weekend Sale",
+        "start": "2026-11-27T17:00:00Z",
+        "end": "2026-12-01T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
@@ -469274,7 +469352,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469333,7 +469411,20 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214689",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214689/Yuri-tickets-Sat-May-1-2027-Rosemont-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T15:00:00Z",
+        "end": "2027-04-25T03:00:00Z"
+      },
+      {
+        "name": "Cyber Weekend Sale",
+        "start": "2026-11-27T16:00:00Z",
+        "end": "2026-12-01T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",
@@ -469351,7 +469442,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469402,7 +469493,15 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214690",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214690/Yuri-tickets-Sat-May-8-2027-EagleBank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214690/Yuri-tickets-Sat-May-8-2027-EagleBank-Arena",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T14:00:00Z",
+        "end": "2027-05-02T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-yuri-2027-newark-vv17fz_8gkbyf1ne",
@@ -469420,7 +469519,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469479,7 +469578,19 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214691",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214691/Yuri-tickets-Sun-May-9-2027-Prudential-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862"
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T14:00:00Z",
+        "end": "2027-05-03T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-scarborough-1ku8vpq_ga1zw8c",
@@ -469497,7 +469608,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469533,7 +469644,44 @@
     "ticketmaster_discovery_event_id": "1ku8vPQ_GA1Zw8c",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Artist ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-02T12:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-nottingham-1adfz_9gkrqku1h",
@@ -469551,7 +469699,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469587,7 +469735,8 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqKu1H",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
@@ -469605,7 +469754,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469641,7 +469790,8 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqiuGL",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -469659,7 +469809,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469695,7 +469845,29 @@
     "ticketmaster_discovery_event_id": "1AMZk40GkeRx7Zd",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Co-op Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Fan Club Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva",
@@ -469713,7 +469885,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469749,7 +469921,45 @@
     "ticketmaster_discovery_event_id": "G5vHZ_pp_eKvA",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)",
+      "DEPOT MARKETING LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Depot Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu-",
@@ -469767,7 +469977,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469803,7 +470013,40 @@
     "ticketmaster_discovery_event_id": "1AdbZ_9GkmDXQU-",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "DF CONCERTS LIMITED",
+      "SCOTTISH EVENT CAMPUS LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "OVO Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Gigs in Scotland Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr",
@@ -469821,7 +470064,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469857,7 +470100,29 @@
     "ticketmaster_discovery_event_id": "1AzZk4yGkdjyxgr",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "BELSONIC LTD"
+    ],
+    "ticket_limit": 9,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Band VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "ViZ FanClub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-forest-brussels-z698xzg2z16v4nvopk",
@@ -469875,8 +470140,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1563051953",
@@ -469911,7 +470176,11 @@
     "ticketmaster_discovery_event_id": "Z698xZG2Z16v4NvoPK",
     "timezone": "Europe/Brussels",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z"
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Live Nation"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7",
@@ -469929,8 +470198,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "395286804",
@@ -469965,7 +470234,33 @@
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kC41kO7",
     "timezone": "Europe/Amsterdam",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z"
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Alternative",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "Fanclub Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-02T11:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "MOJO Presale",
+        "start": "2026-12-03T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-tom-jones-2027-abu-dhabi-z698xz52z16vzso4qd",
@@ -469983,8 +470278,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1031815743",
@@ -470018,7 +470313,10 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ52Z16vZsO4qd",
     "timezone": "Asia/Dubai",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Department of Culture and Tourism of Abu Dhabi"
+    ]
   },
   {
     "id": "tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt",
@@ -470036,8 +470334,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1987826969",
@@ -470072,7 +470370,23 @@
     "ticketmaster_discovery_event_id": "Z698xZu0Z16vJ6OJPt",
     "timezone": "Europe/Prague",
     "status": "announced",
-    "public_onsale_at": "2026-12-03T09:00:00Z"
+    "public_onsale_at": "2026-12-03T09:00:00Z",
+    "organizer_names": [
+      "LIVE NATION CZECH REPUBLIC s.r.o."
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "CSOB Mastercard® Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gknxkhhb",
@@ -470090,7 +470404,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-17-03-2027/event/2500657ABE4FCF3A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470126,7 +470440,21 @@
     "ticketmaster_discovery_event_id": "1AefZ_9GknXKHHB",
     "timezone": "Australia/Melbourne",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T00:00:00Z"
+    "public_onsale_at": "2026-12-04T00:00:00Z",
+    "ticket_limit": 10,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      },
+      {
+        "name": "Crown LIVE Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc6",
@@ -470144,7 +470472,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-19-03-2027/event/2500657BBB01BB47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470180,7 +470508,21 @@
     "ticketmaster_discovery_event_id": "1AefZ_9GkmDZhc6",
     "timezone": "Australia/Melbourne",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T00:00:00Z"
+    "public_onsale_at": "2026-12-04T00:00:00Z",
+    "ticket_limit": 10,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      },
+      {
+        "name": "Crown LIVE Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc1",
@@ -470198,7 +470540,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-20-03-2027/event/2500657BBB01BB4A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470234,7 +470576,21 @@
     "ticketmaster_discovery_event_id": "1AefZ_9GkmDZhc1",
     "timezone": "Australia/Melbourne",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T00:00:00Z"
+    "public_onsale_at": "2026-12-04T00:00:00Z",
+    "ticket_limit": 10,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      },
+      {
+        "name": "Crown LIVE Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzlc2",
@@ -470252,7 +470608,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/air-supply-southbank-21-03-2027/event/2500657BBB02BB4F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470288,7 +470644,21 @@
     "ticketmaster_discovery_event_id": "1AefZ_9GkmDZlc2",
     "timezone": "Australia/Melbourne",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T00:00:00Z"
+    "public_onsale_at": "2026-12-04T00:00:00Z",
+    "ticket_limit": 10,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      },
+      {
+        "name": "Crown LIVE Presale",
+        "start": "2026-12-01T23:00:00Z",
+        "end": "2026-12-03T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-powderfinger-2027-adelaide-1apzk4mgkeeouhh",
@@ -470306,7 +470676,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/powderfinger-bp-adelaide-grand-final-adelaide-28-11-2027/event/25006577A74766DB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470342,6 +470712,10 @@
     "ticketmaster_discovery_event_id": "1APZk4MGkeEoUhh",
     "timezone": "Australia/Adelaide",
     "status": "announced",
-    "public_onsale_at": "2026-11-30T22:30:00Z"
+    "public_onsale_at": "2026-11-30T22:30:00Z",
+    "organizer_names": [
+      "SOUTH AUSTRALIAN MOTOR SPORT BOARD"
+    ],
+    "genre": "Rock"
   }
 ]

@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688857,
+        "url": "https://seatgeek.com/fonseca-tickets/duluth-georgia-atlanta-coliseum-2027-03-19-9-pm/concert/18688857",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -96,11 +96,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688855,
+        "url": "https://seatgeek.com/fonseca-tickets/durham-north-carolina-dpac-durham-performing-arts-center-2027-03-20-8-pm/concert/18688855",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -165,11 +165,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688856,
+        "url": "https://seatgeek.com/fonseca-tickets/washington-district-of-columbia-the-anthem-dc-2027-03-21-7-pm/concert/18688856",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -242,11 +242,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688860,
+        "url": "https://seatgeek.com/fonseca-tickets/reading-pennsylvania-santander-performing-arts-center-1-2027-03-24-8-pm/concert/18688860",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -311,11 +311,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688859,
+        "url": "https://seatgeek.com/fonseca-tickets/new-york-new-york-radio-city-music-hall-2027-03-25-8-pm/concert/18688859",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -388,11 +388,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688858,
+        "url": "https://seatgeek.com/fonseca-tickets/san-antonio-texas-aztec-theatre-2027-03-31-8-pm/concert/18688858",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -465,11 +465,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18692034,
+        "url": "https://seatgeek.com/fonseca-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-04-02-8-pm/concert/18692034",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -518,7 +518,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7ffA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ffA",
-    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-04-03-7-pm/concert/18692036",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ffA",
@@ -538,7 +538,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -656,7 +656,7 @@
     "tour_name": "Antes Que El Tiempo Se Vaya Tour",
     "ticketmaster_event_id": "0D00654CC2857453",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/miami-florida-kaseya-center-2027-04-10-8-pm/concert/18688868",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
@@ -672,11 +672,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688868,
+        "url": "https://seatgeek.com/fonseca-tickets/miami-florida-kaseya-center-2027-04-10-8-pm/concert/18688868",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -733,7 +733,7 @@
     "tour_name": "Antes Que El Tiempo Se Vaya Tour",
     "ticketmaster_event_id": "2200654DB3F24502",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/orlando-florida-kia-center-2027-04-11-8-pm/concert/18688871",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
@@ -749,11 +749,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688871,
+        "url": "https://seatgeek.com/fonseca-tickets/orlando-florida-kia-center-2027-04-11-8-pm/concert/18688871",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -810,7 +810,7 @@
     "tour_name": "Antes Que El Tiempo Se Vaya Tour",
     "ticketmaster_event_id": "0A00654EE3119A84",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/inglewood-california-youtube-theater-2027-04-16-8-pm/concert/18688872",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
@@ -826,11 +826,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688872,
+        "url": "https://seatgeek.com/fonseca-tickets/inglewood-california-youtube-theater-2027-04-16-8-pm/concert/18688872",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -940,7 +940,7 @@
     "tour_name": "Antes Que El Tiempo Se Vaya Tour - Ages 21+",
     "ticketmaster_event_id": "Z7r9jZ1AA74Q4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2027-04-18-8-pm/concert/18692038",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA74Q4",
@@ -956,11 +956,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18692038,
+        "url": "https://seatgeek.com/fonseca-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2027-04-18-8-pm/concert/18692038",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1078,7 +1078,7 @@
     "tour_name": "Antes Que El Tiempo Se Vaya Tour",
     "ticketmaster_event_id": "1C00654D211C34E8",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/san-jose-california-san-jose-civic-2027-04-21-8-pm/concert/18688876",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
@@ -1094,11 +1094,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688876,
+        "url": "https://seatgeek.com/fonseca-tickets/san-jose-california-san-jose-civic-2027-04-21-8-pm/concert/18688876",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

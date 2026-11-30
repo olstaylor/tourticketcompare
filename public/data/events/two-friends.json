@@ -927,7 +927,7 @@
     "ticketmaster_event_id": "3100656D7E73263F",
     "ticketmaster_url": "https://www.ticketmaster.ca/two-friends-big-bootie-world-ottawa-ontario-05-23-2027/event/3100656D7E73263F",
     "seatgeek_url": "https://seatgeek.com/two-friends-tickets/ottawa-canada-history-ottawa-2027-05-23-6-30-pm/concert/18774332",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-ottawa-history-ottawa-5-23-2027/production/7870592",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/two-friends-big-bootie-world-ottawa-ontario-05-23-2027/event/3100656D7E73263F",
     "last_verified_at": "2026-11-16",
@@ -949,11 +949,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7870592,
+        "url": "https://www.vividseats.com/two-friends---djs-tickets-ottawa-history-ottawa-5-23-2027/production/7870592",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

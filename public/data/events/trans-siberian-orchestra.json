@@ -821,7 +821,7 @@
     "ticketmaster_event_id": "1D006509FAC26ED1",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-uncasville-connecticut-11-29-2026/event/1D006509FAC26ED1",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/uncasville-connecticut-mohegan-sun-arena-2026-11-29-3-pm/concert/18573390",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-uncasville-mohegan-sun-arena-ct-11-29-2026/production/7536547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-uncasville-connecticut-11-29-2026/event/1D006509FAC26ED1",
     "last_verified_at": "2026-11-07",
@@ -843,11 +843,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536547,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-uncasville-mohegan-sun-arena-ct-11-29-2026/production/7536547",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -891,7 +891,7 @@
     "ticketmaster_event_id": "0F00650EA2EC8956",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-seattle-washington-11-29-2026/event/0F00650EA2EC8956",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/seattle-washington-climate-pledge-arena-2026-11-29-3-pm/concert/18573391",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-seattle-climate-pledge-arena-11-29-2026/production/7536585",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-seattle-washington-11-29-2026/event/0F00650EA2EC8956",
     "last_verified_at": "2026-11-16",
@@ -913,11 +913,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536585,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-seattle-climate-pledge-arena-11-29-2026/production/7536585",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

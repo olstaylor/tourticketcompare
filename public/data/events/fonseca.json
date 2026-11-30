@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -66,7 +66,18 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324778",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday",
+        "start": "2026-11-24T22:00:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -84,7 +95,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-durham-north-carolina-03-20-2027/event/2D00654DB7913E56",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -135,7 +146,9 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324779",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-washington-1avfz_fgkug4bc2",
@@ -153,7 +166,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-washington-dc-the-anthem-3-21-2027/production/7710131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-washington-district-of-columbia-03-21-2027/event/1500654DB5558B4F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -212,7 +225,9 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324780",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-reading-vv17fz_fgkubvkic",
@@ -230,7 +245,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -281,7 +296,19 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324781",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday Deal",
+        "start": "2026-11-24T16:15:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -299,7 +326,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-new-york-radio-city-music-hall-3-25-2027/production/7710154",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-new-york-new-york-03-25-2027/event/3C006549AF802537",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -358,7 +385,23 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324782",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Chase Cardholder Preferred Tickets",
+        "start": "2026-10-19T14:00:00Z",
+        "end": "2027-03-26T01:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-10-19T14:00:00Z",
+        "end": "2027-03-26T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-san-antonio-g5diz_fwwalvd",
@@ -376,7 +419,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-antonio-aztec-theatre---san-antonio-3-31-2027/production/7710168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-antonio-texas-03-31-2027/event/3A00654CBD16B043",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -435,7 +478,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324783",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-grand-prairie-z7r9jz1aa74q_",
@@ -591,7 +639,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -642,7 +690,11 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324784",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield",
+    "organizer_names": [
+      "WME AGENCY"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-miami-vvg1vz_fse-9ok",
@@ -660,7 +712,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -719,7 +771,18 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324785",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Oferta Black Friday - 30% OFF",
+        "start": "2026-11-24T15:00:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -737,7 +800,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -796,7 +859,19 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324786",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Oferta Black Friday - 30% OFF",
+        "start": "2026-11-24T16:30:00Z",
+        "end": "2026-12-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -814,7 +889,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-inglewood-youtube-theater-4-16-2027/production/7710202",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-inglewood-california-04-16-2027/event/0A00654EE3119A84",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -873,7 +948,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324787",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-chandler-1av0z_fgkzvqnir",
@@ -891,7 +971,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-chandler-arizona-04-17-2027/event/1900654E016AAB1E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -926,7 +1006,9 @@
     },
     "ticketmaster_discovery_event_id": "1Av0Z_fGkzvQnir",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 6,
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-highland-z7r9jz1aa74q4",
@@ -1013,7 +1095,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-el-cajon-the-magnolia-4-20-2027/production/7710224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-el-cajon-california-04-20-2027/event/0B006549C3D79555",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1064,7 +1146,19 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324789",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-19T17:00:00Z",
+        "end": "2027-03-24T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-san-jose-g5vyz_fv-6dki",
@@ -1082,7 +1176,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1141,6 +1235,17 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325296",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic",
-    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950"
+    "stubhub_international_url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Black Friday",
+        "start": "2026-11-25T01:00:00Z",
+        "end": "2026-12-01T07:59:00Z"
+      }
+    ]
   }
 ]

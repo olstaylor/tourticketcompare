@@ -1249,7 +1249,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1285,7 +1285,44 @@
     "ticketmaster_discovery_event_id": "1ku8vPQ_GA1Zw8c",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Artist ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-02T12:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-nottingham-1adfz_9gkrqku1h",
@@ -1303,7 +1340,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1339,7 +1376,8 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqKu1H",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
@@ -1357,7 +1395,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1393,7 +1431,8 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqiuGL",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -1411,7 +1450,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1447,7 +1486,29 @@
     "ticketmaster_discovery_event_id": "1AMZk40GkeRx7Zd",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Co-op Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Fan Club Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva",
@@ -1465,7 +1526,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1501,7 +1562,45 @@
     "ticketmaster_discovery_event_id": "G5vHZ_pp_eKvA",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)",
+      "DEPOT MARKETING LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Depot Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu-",
@@ -1519,7 +1618,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1555,7 +1654,40 @@
     "ticketmaster_discovery_event_id": "1AdbZ_9GkmDXQU-",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "DF CONCERTS LIMITED",
+      "SCOTTISH EVENT CAMPUS LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "OVO Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Gigs in Scotland Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr",
@@ -1573,7 +1705,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-11-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1609,7 +1741,29 @@
     "ticketmaster_discovery_event_id": "1AzZk4yGkdjyxgr",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z"
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "BELSONIC LTD"
+    ],
+    "ticket_limit": 9,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Band VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "ViZ FanClub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-forest-brussels-z698xzg2z16v4nvopk",
@@ -1627,8 +1781,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1563051953",
@@ -1663,7 +1817,11 @@
     "ticketmaster_discovery_event_id": "Z698xZG2Z16v4NvoPK",
     "timezone": "Europe/Brussels",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z"
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Live Nation"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7",
@@ -1681,8 +1839,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "395286804",
@@ -1717,6 +1875,32 @@
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kC41kO7",
     "timezone": "Europe/Amsterdam",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z"
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Alternative",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "Fanclub Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-02T11:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "MOJO Presale",
+        "start": "2026-12-03T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      }
+    ]
   }
 ]

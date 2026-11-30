@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18426181,
+        "url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -181,11 +181,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507208,
+        "url": "https://seatgeek.com/yuri-tickets/san-jose-california-sap-center-at-san-jose-2027-04-15-8-pm/concert/18507208",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -258,11 +258,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507877,
+        "url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -335,11 +335,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507366,
+        "url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -412,11 +412,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507217,
+        "url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -489,11 +489,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507236,
+        "url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -566,11 +566,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507454,
+        "url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -643,11 +643,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507332,
+        "url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -712,11 +712,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18507223,
+        "url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

@@ -235,8 +235,8 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
               // JSON the proxy would not have produced: name its shape with
               // only key names and short code-like values, never free text.
               const keys = Object.keys(body).filter((key) => /^[A-Za-z_]{1,30}$/.test(key)).slice(0, 8);
-              const codes = ["status", "code", "error"]
-                .map((key) => (typeof body[key] === "string" && /^[A-Za-z0-9_. -]{1,40}$/.test(body[key]) && !body[key].includes(env.IMPACT_CATALOG_PROXY_TOKEN || "\u0000") ? `${key}=${body[key]}` : ""))
+              const codes = ["status", "code", "error", "error_code", "error_name", "error_category"]
+                .map((key) => ((typeof body[key] === "string" || Number.isInteger(body[key])) && /^[A-Za-z0-9_. -]{1,40}$/.test(String(body[key])) && !String(body[key]).includes(env.IMPACT_CATALOG_PROXY_TOKEN || "\u0000") ? `${key}=${body[key]}` : ""))
                 .filter(Boolean);
               detail = ` (unrecognised JSON body: keys ${keys.join("/") || "none"}${codes.length ? `; ${codes.join(", ")}` : ""})`;
             }

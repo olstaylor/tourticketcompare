@@ -129,11 +129,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090475",
-        "url": "https://www.ticketnetwork.com/en/p/8090475",
-        "verified": true,
-        "last_verified_at": "2026-11-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090475",
@@ -143,11 +143,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107417126",
-        "url": "https://www.stubhub.ie/muse-tickets-amsterdam-ziggo-dome-30-11-2026/event/107417126",
-        "verified": true,
-        "last_verified_at": "2026-11-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ16v0Z-Yvb",
@@ -157,9 +157,9 @@
       "Mojo Concerts"
     ],
     "genre": "Alternative",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090475",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090475/Muse-tickets-Mon-Nov-30-2026-Ziggo-Dome",
-    "stubhub_international_url": "https://www.stubhub.ie/muse-tickets-amsterdam-ziggo-dome-30-11-2026/event/107417126"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-muse-2026-zurich-z698xzu3z1kaiqded",
@@ -213,7 +213,7 @@
         "event_id": "8090469",
         "url": "https://www.ticketnetwork.com/en/p/8090469",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -227,7 +227,7 @@
         "event_id": "107431077",
         "url": "https://www.stubhub.ie/muse-tickets-zurich-hallenstadion-zurich-7-12-2026/event/107431077",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -294,7 +294,7 @@
         "event_id": "8090470",
         "url": "https://www.ticketnetwork.com/en/p/8090470",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -308,7 +308,7 @@
         "event_id": "107431078",
         "url": "https://www.stubhub.ie/muse-tickets-zurich-hallenstadion-zurich-8-12-2026/event/107431078",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -382,7 +382,7 @@
         "event_id": "107671560",
         "url": "https://www.stubhub.ie/muse-tickets-madrid-movistar-arena-palacio-de-los-deportes-19-1-2027/event/107671560",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -455,7 +455,7 @@
         "event_id": "107670894",
         "url": "https://www.stubhub.ie/muse-tickets-madrid-movistar-arena-palacio-de-los-deportes-20-1-2027/event/107670894",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -521,7 +521,7 @@
         "event_id": "8308629",
         "url": "https://www.ticketnetwork.com/en/p/8308629",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -535,7 +535,7 @@
         "event_id": "107671561",
         "url": "https://www.stubhub.ie/muse-tickets-valencia-roig-arena-23-1-2027/event/107671561",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -602,7 +602,7 @@
         "event_id": "107671989",
         "url": "https://www.stubhub.ie/muse-tickets-valencia-roig-arena-24-1-2027/event/107671989",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -667,7 +667,7 @@
         "event_id": "8365851",
         "url": "https://www.ticketnetwork.com/en/p/8365851",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -742,7 +742,7 @@
         "event_id": "8361447",
         "url": "https://www.ticketnetwork.com/en/p/8361447",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -756,7 +756,7 @@
         "event_id": "107680652",
         "url": "https://www.stubhub.ie/muse-tickets-london-hyde-park-26-6-2027/event/107680652",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -832,7 +832,7 @@
         "event_id": "8365852",
         "url": "https://www.ticketnetwork.com/en/p/8365852",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -846,7 +846,7 @@
         "event_id": "107680218",
         "url": "https://www.stubhub.ie/muse-tickets-leeds-roundhay-park-27-6-2027/event/107680218",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },

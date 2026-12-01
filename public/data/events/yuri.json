@@ -48,11 +48,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214682",
-        "url": "https://www.ticketnetwork.com/en/p/8214682",
-        "verified": true,
-        "last_verified_at": "2026-11-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214682",
@@ -72,7 +72,7 @@
     "ticketmaster_discovery_event_id": "G5dIZ_23SMn63",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214682",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214682/Yuri-tickets-Sun-Nov-29-2026-Payne-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/yuri-hidalgo-tickets-11-29-2026/event/107490087"
   },
@@ -128,7 +128,7 @@
         "event_id": "8279651",
         "url": "https://www.ticketnetwork.com/en/p/8279651",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -142,7 +142,7 @@
         "event_id": "107482718",
         "url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -209,7 +209,7 @@
         "event_id": "8214683",
         "url": "https://www.ticketnetwork.com/en/p/8214683",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -223,7 +223,7 @@
         "event_id": "107490088",
         "url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -295,7 +295,7 @@
         "event_id": "8214684",
         "url": "https://www.ticketnetwork.com/en/p/8214684",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -309,7 +309,7 @@
         "event_id": "107482425",
         "url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -384,7 +384,7 @@
         "event_id": "8214686",
         "url": "https://www.ticketnetwork.com/en/p/8214686",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -398,7 +398,7 @@
         "event_id": "107490089",
         "url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -473,7 +473,7 @@
         "event_id": "8214687",
         "url": "https://www.ticketnetwork.com/en/p/8214687",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -487,7 +487,7 @@
         "event_id": "107482976",
         "url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -567,7 +567,7 @@
         "event_id": "8214688",
         "url": "https://www.ticketnetwork.com/en/p/8214688",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -581,7 +581,7 @@
         "event_id": "107482426",
         "url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -660,7 +660,7 @@
         "event_id": "8214689",
         "url": "https://www.ticketnetwork.com/en/p/8214689",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -674,7 +674,7 @@
         "event_id": "107482427",
         "url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -750,7 +750,7 @@
         "event_id": "8214690",
         "url": "https://www.ticketnetwork.com/en/p/8214690",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -827,7 +827,7 @@
         "event_id": "8214691",
         "url": "https://www.ticketnetwork.com/en/p/8214691",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -841,7 +841,7 @@
         "event_id": "107482862",
         "url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },

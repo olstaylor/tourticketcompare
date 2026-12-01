@@ -51,14 +51,14 @@
         "event_id": "8270729",
         "url": "https://www.ticketnetwork.com/en/p/8270729",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8270729",
         "url": "https://www.ticketliquidator.com/tickets/8270729/The-Avett-Brothers-tickets-Thu-Dec-31-2026-ExploreAshevillecom-Arena-at-Harrahs-Cherokee-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -128,17 +128,17 @@
         "availability_status": "not_checked"
       },
       "ticket-liquidator": {
-        "event_id": "8367474",
-        "url": "https://www.ticketliquidator.com/tickets/8367474/The-Avett-Brothers-tickets-Fri-Mar-19-2027-House-Of-Blues-Orlando",
+        "event_id": "8394877",
+        "url": "https://www.ticketliquidator.com/tickets/8394877/The-Avett-Brothers-tickets-Fri-Mar-19-2027-House-Of-Blues-Orlando",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8367474",
-        "url": "https://www.ticketnetwork.com/en/p/8367474",
+        "event_id": "8394877",
+        "url": "https://www.ticketnetwork.com/en/p/8394877",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -151,8 +151,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Folk",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367474/The-Avett-Brothers-tickets-Fri-Mar-19-2027-House-Of-Blues-Orlando",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367474"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8394877/The-Avett-Brothers-tickets-Fri-Mar-19-2027-House-Of-Blues-Orlando",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8394877"
   },
   {
     "id": "tm-the-avett-brothers-2027-orlando-1axzk4egkexosiu",
@@ -206,14 +206,14 @@
         "event_id": "8367246",
         "url": "https://www.ticketnetwork.com/en/p/8367246",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8367246",
         "url": "https://www.ticketliquidator.com/tickets/8367246/The-Avett-Brothers-tickets-Sat-Mar-20-2027-House-Of-Blues-Orlando",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },

@@ -713,7 +713,7 @@
         "event_id": 7772985,
         "url": "https://www.vividseats.com/u2-tickets-london-tottenham-hotspur-stadium-6-18-2027--concerts-rock/production/7772985",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -795,7 +795,7 @@
         "event_id": 7772989,
         "url": "https://www.vividseats.com/u2-tickets-london-tottenham-hotspur-stadium-6-19-2027--concerts-rock/production/7772989",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -877,7 +877,7 @@
         "event_id": 7810409,
         "url": "https://www.vividseats.com/u2-tickets-london-tottenham-hotspur-stadium-6-22-2027--concerts-rock/production/7810409",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1040,7 +1040,7 @@
         "event_id": 7817710,
         "url": "https://www.vividseats.com/u2-tickets-barcelona-estadi-olimpic-lluis-companys-5-13-2027--concerts-rock/production/7817710",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1187,7 +1187,7 @@
         "event_id": 7817726,
         "url": "https://www.vividseats.com/u2-tickets-sevilla-estadio-la-cartuja-de-sevilla-5-22-2027--concerts-rock/production/7817726",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1269,7 +1269,7 @@
         "event_id": 7819509,
         "url": "https://www.vividseats.com/u2-tickets-london-tottenham-hotspur-stadium-6-25-2027/production/7819509",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1513,7 +1513,7 @@
         "event_id": 7860412,
         "url": "https://www.vividseats.com/u2-tickets-sevilla-estadio-la-cartuja-de-sevilla-5-24-2027/production/7860412",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1594,7 +1594,7 @@
         "event_id": 7865424,
         "url": "https://www.vividseats.com/u2-tickets-barcelona-estadi-olimpic-lluis-companys-5-17-2027/production/7865424",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3008,7 +3008,7 @@
     "ticketmaster_event_id": "11006574E577E70A",
     "ticketmaster_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-vancouver-british-columbia-10-18-2027/event/11006574E577E70A",
     "seatgeek_url": "https://seatgeek.com/u2-tickets/vancouver-canada-bc-place-stadium-2027-10-18-7-30-pm/concert/18869411",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-vancouver-bc-place-stadium-10-18-2027/production/7926458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-vancouver-british-columbia-10-18-2027/event/11006574E577E70A",
     "last_verified_at": "2026-11-28",
@@ -3030,11 +3030,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7926458,
+        "url": "https://www.vividseats.com/u2-tickets-vancouver-bc-place-stadium-10-18-2027/production/7926458",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

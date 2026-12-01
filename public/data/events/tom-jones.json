@@ -858,7 +858,7 @@
         "event_id": 7886004,
         "url": "https://www.vividseats.com/tom-jones-tickets-lincoln-lincoln-castle-6-23-2027--concerts-pop/production/7886004",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -899,7 +899,7 @@
     "ticketmaster_event_id": "37006569A6D04998",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "last_verified_at": "2026-11-20",
@@ -921,11 +921,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7883846,
+        "url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1100,7 +1100,7 @@
     "ticketmaster_event_id": "1F006569BA724559",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/in-the-park-newcastle-presents-tom-newcastle-11-07-2027/event/1F006569BA724559",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-7-11-2027/production/7886148",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/in-the-park-newcastle-presents-tom-newcastle-11-07-2027/event/1F006569BA724559",
     "last_verified_at": "2026-11-20",
@@ -1122,11 +1122,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7886148,
+        "url": "https://www.vividseats.com/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-7-11-2027/production/7886148",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

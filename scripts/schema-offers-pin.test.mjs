@@ -22,7 +22,7 @@ const PINNED = { SCHEMA_OFFERS_ENABLED: "true", SCHEMA_OFFERS_PILOT_SLUGS: "" };
 // sanctioned `"@type": "Offer"` lives in functions/[[path]].js behind the gate.
 export const FORBIDDEN = [
   { name: "AggregateOffer", re: /AggregateOffer/ },
-  { name: "lowPrice/highPrice/priceSpecification JSON-LD key", re: /["'](?:lowPrice|highPrice|priceSpecification)["']\s*:/ },
+  { name: "lowPrice/highPrice/priceSpecification key (quoted or unquoted)", re: /(?<![\w.?])["']?(?:lowPrice|highPrice|priceSpecification)["']?\s*:(?!:)/ },
   { name: "microdata (itemscope/itemprop/itemtype)", re: /\bitem(?:scope|prop|type)\s*=/ },
   { name: "RDFa offer markup", re: /\b(?:typeof|property)\s*=\s*["'](?:schema:)?(?:Offer|offers|price|availability)["']/ },
 ];
@@ -57,8 +57,10 @@ if (process.argv.includes("--self-test")) {
     ...scan("b", '{"lowPrice": 10}'),
     ...scan("c", '<div itemscope itemtype="https://schema.org/Offer">'),
     ...scan("d", '<span property="price">'),
+    ...scan("f", "JSON.stringify({lowPrice: 10})"),
+    ...scan("g", "const o = { highPrice : 3, priceSpecification: {} };"),
   ];
-  if (problems.length !== 4) throw new Error(`schema-offers-pin self-test: expected 4 detections, got ${problems.length}`);
+  if (problems.length !== 6) throw new Error(`schema-offers-pin self-test: expected 6 detections, got ${problems.length}`);
   if (scan("e", 'const lowPrice = Number(row.low_price);').length) throw new Error("self-test: a plain variable must not match");
   const flags = readFlags('SCHEMA_OFFERS_ENABLED = "false"\n');
   if (flags.SCHEMA_OFFERS_ENABLED !== "false") throw new Error("self-test: flag reader");

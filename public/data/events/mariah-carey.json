@@ -137,11 +137,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8276937",
-        "url": "https://www.ticketnetwork.com/en/p/8276937",
-        "verified": true,
-        "last_verified_at": "2026-11-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8276937",
@@ -160,7 +160,7 @@
     ],
     "ticket_limit": 6,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8276937",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8276937/Mariah-Carey-tickets-Mon-Nov-30-2026-O2-Arena-London"
   },
   {
@@ -215,7 +215,7 @@
         "event_id": "8276812",
         "url": "https://www.ticketnetwork.com/en/p/8276812",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -431,7 +431,7 @@
         "event_id": "8365855",
         "url": "https://www.ticketnetwork.com/en/p/8365855",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

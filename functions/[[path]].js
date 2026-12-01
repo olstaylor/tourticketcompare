@@ -74,7 +74,7 @@ import { isUpcomingShow, showStartMs } from "./_upcoming.js";
 import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
-import { deriveEventPriceRange, fetchEventPriceRange } from "./_event-price-range.js";
+import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg } from "./_event-price-range.js";
 import { venueFactsFor } from "./_venue-facts.js";
 import { EVENT_INDEXED_COHORT_KEYS, deriveEventIndexingPilot, eventPagesIndexingEnabled } from "./_event-indexability.js";
 import { organizerNames, eventEndDate, validTicketLimit } from "./_event-metadata.js";
@@ -8119,10 +8119,21 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
   if (!range) return "";
   const fmt = (amount, currency) => formatServerPrice(amount, currency);
   const items = range.sites
-    .map((site) => `<li>${escapeHtml(`${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`)}</li>`)
+    .map((site) => {
+      const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
+      // One chart per site, in that site's own currency, only from its recorded
+      // days (never interpolated), and only with enough of them.
+      const pts = Array.isArray(site.points) ? site.points : [];
+      const chart = renderPriceChartSvg(pts, `${site.name} lowest listed price by day, ${site.firstDay} to ${site.lastDay}, ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)}`);
+      if (!chart) return `<li>${escapeHtml(text)}</li>`;
+      const first = pts[0];
+      const last = pts[pts.length - 1];
+      const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
+      return `<li>${escapeHtml(text)}<figure class="price-chart-figure">${chart}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure></li>`;
+    })
     .join("");
-  return `<section class="nested-panel" aria-labelledby="eventPriceRangeTitle"><h2 id="eventPriceRangeTitle">Listed price range since tracking began</h2><ul>${items}</ul><p class="disclosure-note">${escapeHtml(
-    "Each site's lowest listed price at its last check of the day, not final totals."
+  return `<section class="nested-panel" aria-labelledby="eventPriceRangeTitle"><h2 id="eventPriceRangeTitle">Listed price range since tracking began</h2><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+    "Each site's lowest listed price at its last check of the day, one point per day we recorded, not final totals. Gaps are days without a check, not price changes. Each site is charted in its own currency."
   )}</p></section>`;
 }
 
@@ -9387,8 +9398,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261127a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261127a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261201a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261201a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

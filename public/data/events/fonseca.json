@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70,14 +70,7 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday",
-        "start": "2026-11-24T22:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -245,7 +238,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -301,14 +294,7 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-24T16:15:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -712,7 +698,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -775,14 +761,7 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Oferta Black Friday - 30% OFF",
-        "start": "2026-11-24T15:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -800,7 +779,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -864,14 +843,7 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Oferta Black Friday - 30% OFF",
-        "start": "2026-11-24T16:30:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -1176,7 +1148,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1239,13 +1211,6 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday",
-        "start": "2026-11-25T01:00:00Z",
-        "end": "2026-12-01T07:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   }
 ]

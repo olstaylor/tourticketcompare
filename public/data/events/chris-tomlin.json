@@ -96,7 +96,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-birmingham-alabama-theatre-birmingham-12-1-2026/production/7490733",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-01-2026/event/2000651AE0A03C06",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -152,14 +152,7 @@
       "TRANSPARENT PRODUCTIONS"
     ],
     "ticket_limit": 8,
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "TICKETSGIVING",
-        "start": "2026-11-20T16:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-chris-tomlin-2026-daytona-beach-z7r9jz1aav44a",
@@ -318,7 +311,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-pensacola-saenger-theatre-fl-12-4-2026/production/7490715",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-12-04-2026/event/1B00651AA485C1C1",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -370,14 +363,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238836",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238836/Chris-Tomlin-tickets-Fri-Dec-4-2026-Saenger-Theatre-FL",
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "Ticketsgiving",
-        "start": "2026-11-20T16:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-chris-tomlin-2026-knoxville-g5viz_ojuxkcz",
@@ -395,7 +381,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-knoxville-civic-auditorium-12-8-2026/production/7491149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-08-2026/event/1B0065198DF86B78",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -450,14 +436,7 @@
     "organizer_names": [
       "TRANSPARENT PRODUCTIONS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "TICKETSGIVING",
-        "start": "2026-11-20T16:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-chris-tomlin-2026-newport-news-z7r9jz1aavoof",
@@ -907,7 +886,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-nashville-bridgestone-arena-3-26-2027/production/6861558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chris-tomlin-good-friday-nashville-2027-nashville-tennessee-03-26-2027/event/1B00647FC4B5BE68",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -962,19 +941,7 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "Gold Friday Offer",
-        "start": "2026-11-06T15:25:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      },
-      {
-        "name": "$25 All In Offer",
-        "start": "2026-11-24T06:01:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-chris-tomlin-2027-morrison-z7r9jz1aaa9vg",

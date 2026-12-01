@@ -1042,7 +1042,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-nashville-bridgestone-arena-12-2-2026/production/7536635",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-nashville-tennessee-12-02-2026/event/1B00651B2A7F1795",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1108,11 +1108,6 @@
         "name": "TSO Red Cross Promotion",
         "start": "2026-10-05T17:00:00Z",
         "end": "2026-12-02T04:00:00Z"
-      },
-      {
-        "name": "Lowe's Discount Ticket Offer",
-        "start": "2026-11-10T15:00:00Z",
-        "end": "2026-12-01T01:30:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255062/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Bridgestone-Arena",

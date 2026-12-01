@@ -2276,7 +2276,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sabaton-legends-on-tour-national-harbor-maryland-12-06-2026/event/15006329F9723920",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2333,14 +2333,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Metal",
-    "presales": [
-      {
-        "name": "BlackFriday & Cyber Monday Offer",
-        "start": "2026-11-26T15:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Metal"
   },
   {
     "id": "tm-sabaton-2026-atlanta-vvg1zzbwjnkk6z",

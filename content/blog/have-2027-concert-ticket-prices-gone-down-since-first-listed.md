@@ -4,7 +4,7 @@ seo_title: "Have 2027 ticket prices gone down?"
 description: "For 1,039 shows in 2027, the lowest resale listing was lower in late November than in its first week at 54% of comparisons and higher at 33%."
 summary: "TourTicketCompare compared the lowest listed resale price for 1,039 shows in 2027, each site against itself, between its first week on record and 18 to 24 November 2026. Prices were lower at 54% of comparisons and higher at 33%. Gracie Abrams and Harry Styles dates fell by about a third; Olivia Rodrigo's rose by nearly half."
 date: 2026-12-01
-status: draft
+status: published
 review: automated
 tags:
   - tour-data

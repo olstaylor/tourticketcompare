@@ -83,14 +83,14 @@ const guidePages = [
   {
     slug: "how-to-compare-concert-ticket-prices",
     title: "How to Compare Concert Ticket Prices | TourTicketCompare",
-    description: "A practical method for comparing the same concert: match the listing, use checked prices to shortlist ticket sites, then verify the final total and terms.",
+    description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     h1: "How to Compare Concert Ticket Prices Safely",
     serverRendered: true
   },
   {
     slug: "ticketmaster-vs-seatgeek-vs-vivid-seats",
-    title: "Ticketmaster vs SeatGeek vs Vivid Seats: The Difference",
-    description: "Which is cheaper: Ticketmaster, SeatGeek or Vivid Seats? Not always the same one. Who sets the price, fees, delivery and protection compared.",
+    title: "Ticketmaster vs SeatGeek vs Vivid Seats: Which to Use",
+    description: "Which is cheaper or more reliable: Ticketmaster, SeatGeek or Vivid Seats? What each sells, how fees show, delivery, buyer protection and how to choose.",
     h1: "Ticketmaster vs SeatGeek vs Vivid Seats: What's the Difference?",
     serverRendered: true
   },
@@ -117,8 +117,8 @@ const guidePages = [
   },
   {
     slug: "primary-vs-resale-concert-tickets",
-    title: "Primary vs Resale Concert Tickets | TourTicketCompare",
-    description: "Decide between primary and resale concert tickets by weighing ticket type, seat choice, final total, transfer timing, provider terms, and certainty.",
+    title: "Primary vs Resale Concert Tickets: Which to Buy?",
+    description: "Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.",
     h1: "What is the difference between official tickets and resale?",
     serverRendered: true
   },
@@ -146,14 +146,14 @@ const guidePages = [
   {
     slug: "seatgeek-promo-code-guide",
     title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
-    description: "Learn how to verify SeatGeek promo-code claims safely by checking eligibility, final checkout totals, fees, and order terms on SeatGeek before purchase.",
+    description: "Does a SeatGeek promo code work? Only checkout can say. How codes usually work, why they fail and how to test one safely before you pay.",
     h1: "How should I verify a SeatGeek promo code safely?",
     serverRendered: true
   },
   {
     slug: "concert-ticket-fees-explained",
-    title: "Concert Ticket Fees Explained | TourTicketCompare",
-    description: "Know which concert-ticket charges to compare, how to read the order summary, and when a lower displayed price is not the lower final total.",
+    title: "Concert Ticket Fees Explained: What to Check",
+    description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     h1: "What concert ticket fees should I check before buying?",
     serverRendered: true
   },
@@ -166,8 +166,8 @@ const guidePages = [
   },
   {
     slug: "how-resale-ticket-pricing-works",
-    title: "How Resale Ticket Pricing Works | TourTicketCompare",
-    description: "Understand resale ticket pricing by reviewing seller-set prices, fees, seat details, delivery timing, and provider terms before checkout.",
+    title: "How Resale Ticket Pricing Works and Why It Varies",
+    description: "Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.",
     h1: "How does resale ticket pricing work?",
     serverRendered: true
   },
@@ -2117,6 +2117,8 @@ const PRICE_DISCLOSURE =
   "Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.";
 const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and your final total is set at checkout on the ticket site.";
 const LOWEST_FEE_NOTE = "fees not confirmed";
+const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+const lowestFeeNote = (providerSlug) => (providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE);
 const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 const PRICE_HISTORY_LABEL = "Show price history";
 const LAST_SEEN_MAX_DAYS = 7;
@@ -2604,7 +2606,7 @@ function renderShowCard(show, options = {}) {
         lowLine.append(lowStrong, ` on ${lowest.name}`);
         const lowNote = document.createElement("span");
         lowNote.className = "provider-cta-lowest-note";
-        lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)} · ${LOWEST_FEE_NOTE}`;
+        lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)} · ${lowestFeeNote(lowest.provider)}`;
         lowLine.append(lowNote);
         body.append(lowLine);
       }

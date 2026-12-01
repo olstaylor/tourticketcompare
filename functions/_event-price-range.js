@@ -31,6 +31,7 @@ export const PRICE_RANGE_MIN_DAYS = 7;
  * @property {number} days
  * @property {string} firstDay YYYY-MM-DD
  * @property {string} lastDay  YYYY-MM-DD
+ * @property {Array<{day: string, price: number}>} [points] one recorded point per tracked day, oldest first
  */
 
 /**
@@ -69,10 +70,86 @@ export async function fetchEventPriceRange(db, eventId, lanes) {
     const days = Number(row?.days);
     if (!provider || !/^[A-Z]{3}$/.test(currency) || !Number.isFinite(low) || !Number.isFinite(high) || !(days > 0)) continue;
     const byCurrency = index.get(provider) || new Map();
-    byCurrency.set(currency, { low, high, days, firstDay: String(row.first_day || ""), lastDay: String(row.last_day || "") });
+    byCurrency.set(currency, { low, high, days, firstDay: String(row.first_day || ""), lastDay: String(row.last_day || ""), points: [] });
     index.set(provider, byCurrency);
   }
+  if (!index.size) return index;
+
+  // The same recorded days, for the chart. Same lanes, same plausibility floor
+  // and isolated-spike rule as the range above, so the chart can never show a
+  // point the range excluded. One row per recorded day; nothing is filled in.
+  const pointsSql = `SELECT provider, currency, observed_date, low_price_last
+               FROM (
+                 SELECT provider, source, currency, observed_date, low_price_last,
+                        LAG(low_price_last) OVER s AS prev_price, LEAD(low_price_last) OVER s AS next_price
+                 FROM provider_pricing_daily
+                 WHERE event_id = ?1 AND low_price_last >= ${MIN_PLAUSIBLE_LISTED_PRICE} AND (${pairs})
+                 WINDOW s AS (PARTITION BY provider, source, currency ORDER BY observed_date)
+               )
+               WHERE ${keepNonSpikeSql("low_price_last", "prev_price", "next_price")}
+               ORDER BY provider, currency, observed_date`;
+  try {
+    const pointResult = await db.prepare(pointsSql).bind(...bindings).all();
+    for (const row of Array.isArray(pointResult?.results) ? pointResult.results : []) {
+      const series = index.get(String(row?.provider || "").trim())?.get(String(row?.currency || "").trim().toUpperCase());
+      const price = Number(row?.low_price_last);
+      const day = String(row?.observed_date || "").trim();
+      if (!series?.points || !Number.isFinite(price) || !/^\d{4}-\d{2}-\d{2}$/.test(day) || series.points.length >= 400) continue;
+      series.points.push({ day, price: Number(price.toFixed(2)) });
+    }
+  } catch {
+    // The range text stands on its own; a failed points read just means no chart.
+  }
   return index;
+}
+
+// A gap longer than this between two recorded days is drawn as a break, never a
+// joined line: a missing day is a collection gap, not a price.
+const CHART_GAP_DAYS = 3;
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * An inline SVG line chart of one site's recorded daily lowest listed price.
+ * No text inside the SVG (the caption states the figures). X is real time, so
+ * uneven spacing shows as uneven spacing; runs separated by more than
+ * CHART_GAP_DAYS recorded-day gaps are separate segments. Returns "" when
+ * there are fewer than PRICE_RANGE_MIN_DAYS recorded days.
+ *
+ * @param {Array<{day: string, price: number}>} points oldest first
+ * @param {string} label accessible description
+ * @returns {string}
+ */
+export function renderPriceChartSvg(points, label) {
+  const series = (Array.isArray(points) ? points : []).filter((p) => p && Number.isFinite(p.price) && Number.isFinite(Date.parse(`${p.day}T00:00:00Z`)));
+  if (series.length < PRICE_RANGE_MIN_DAYS) return "";
+  const times = series.map((p) => Date.parse(`${p.day}T00:00:00Z`));
+  const t0 = times[0];
+  const span = times[times.length - 1] - t0;
+  if (!(span > 0)) return "";
+  const prices = series.map((p) => p.price);
+  const min = Math.min(...prices);
+  const max = Math.max(...prices);
+  const width = 280;
+  const height = 64;
+  const x = (t) => 4 + ((width - 8) * (t - t0)) / span;
+  const y = (price) => (max > min ? 6 + (height - 12) * (1 - (price - min) / (max - min)) : height / 2);
+  const runs = [];
+  let run = [];
+  series.forEach((p, i) => {
+    if (run.length && times[i] - times[i - 1] > CHART_GAP_DAYS * DAY_MS) {
+      runs.push(run);
+      run = [];
+    }
+    run.push([x(times[i]), y(p.price)]);
+  });
+  runs.push(run);
+  const lines = runs
+    .map((r) => (r.length > 1 ? `<polyline class="price-history-spark-line" fill="none" points="${r.map(([px, py]) => `${px.toFixed(1)},${py.toFixed(1)}`).join(" ")}"/>` : ""))
+    .join("");
+  const lastRun = runs[runs.length - 1];
+  const [lx, ly] = lastRun[lastRun.length - 1];
+  const safeLabel = String(label || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  return `<svg class="price-history-spark price-chart" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="${safeLabel}">${lines}<circle class="price-history-spark-dot" cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.5"/></svg>`;
 }
 
 /**
@@ -85,6 +162,7 @@ export async function fetchEventPriceRange(db, eventId, lanes) {
  * @property {number} days
  * @property {string} firstDay
  * @property {string} lastDay
+ * @property {Array<{day: string, price: number}>} [points]
  */
 
 /**
@@ -122,7 +200,8 @@ export function deriveEventPriceRange(lanes, series) {
       high: Math.max(recorded.high, price),
       days: recorded.days,
       firstDay: recorded.firstDay,
-      lastDay: recorded.lastDay
+      lastDay: recorded.lastDay,
+      points: recorded.points || []
     });
   }
   if (!sites.length) return null;

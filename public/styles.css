@@ -1684,6 +1684,23 @@ summary {
   fill: var(--accent);
 }
 
+.price-chart-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.price-chart-figure {
+  margin: 6px 0 0;
+}
+
+.price-chart-figure .price-history-spark {
+  display: block;
+  max-width: 100%;
+  height: 64px;
+}
+
 .price-history-caption {
   margin: 0;
   font-size: 0.78rem;

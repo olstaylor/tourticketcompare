@@ -470717,5 +470717,1330 @@
       "SOUTH AUSTRALIAN MOTOR SPORT BOARD"
     ],
     "genre": "Rock"
+  },
+  {
+    "id": "tm-sin-bandera-2026-highland-z7r9jz1a7j7oo",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera (21 and Over)",
+    "city": "Highland",
+    "country": "United States Of America",
+    "venue": "Yaamava Theater",
+    "datetime_iso": "2026-12-02T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1A7J7OO",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J7OO",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2026-12-01-8-pm/concert/18394160",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J7OO",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1A7J7OO",
+        "discovery_event_id": "Z7r9jZ1A7J7OO",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J7OO",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1A7J7OO",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2026-wheatland-g5vyz_ckielri",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera",
+    "city": "Wheatland",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live Sacramento",
+    "datetime_iso": "2026-12-07T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C0064E1A89EB7AC",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/wheatland-california-hard-rock-live-sacramento-2026-12-06-8-pm/concert/18356453",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C0064E1A89EB7AC",
+        "discovery_event_id": "G5vYZ_CkIElri",
+        "url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_CkIElri",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-indianapolis-vvg1fz_c54ochl",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Old National Centre",
+    "datetime_iso": "2027-01-30T01:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "050064E2D580EF1F",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-01-29-8-pm/concert/18356147",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "050064E2D580EF1F",
+        "discovery_event_id": "vvG1fZ_C54OCHL",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1fZ_C54OCHL",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-rosemont-vvg18z_ckuyio6",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera - Escensa US Tour",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-01-31T02:00:00Z",
+    "tour_name": "Escensa US Tour",
+    "ticketmaster_event_id": "040064E1B6E68807",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/rosemont-illinois-rosemont-theatre-2027-01-30-8-pm/concert/18356036",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "040064E1B6E68807",
+        "discovery_event_id": "vvG18Z_CkUyIO6",
+        "url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG18Z_CkUyIO6",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-ciudad-de-mexico-g5dvz_knqyes6",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Auditorio Nacional",
+    "datetime_iso": "2027-02-08T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3D00646A9DE42C47",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3D00646A9DE42C47",
+        "discovery_event_id": "G5dVZ_knqyes6",
+        "url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dVZ_knqyes6",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-duluth-vvg1zz_cnmll13",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Gas South Arena",
+    "datetime_iso": "2027-04-02T00:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "0E0064EAB7AEB292",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/duluth-georgia-gas-south-arena-2027-04-01-8-pm/concert/18371883",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E0064EAB7AEB292",
+        "discovery_event_id": "vvG1zZ_CnMll13",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_CnMll13",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-charlotte-g5evz_cn-qsgs",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Ovens Auditorium",
+    "datetime_iso": "2027-04-03T00:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "2D0064EAA1771D71",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/charlotte-north-carolina-ovens-auditorium-2027-04-02-8-pm/concert/18372134",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0064EAA1771D71",
+        "discovery_event_id": "G5eVZ_Cn-qsgs",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_Cn-qsgs",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-elizabeth-z7r9jz1aaaxqg",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera - (Time Subject to Change)",
+    "city": "Elizabeth",
+    "country": "United States Of America",
+    "venue": "Ritz Theatre - NJ",
+    "datetime_iso": "2027-04-10T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAxqg",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAxqg",
+        "discovery_event_id": "Z7r9jZ1AAAxqg",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAxqg",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sin-bandera-2027-new-york-k7vgf_kewn7mx",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA  ESCENAS US TOUR",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "United Palace",
+    "datetime_iso": "2027-04-11T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006539F28C4DFE",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/new-york-new-york-united-palace-theatre-2027-04-10-8-pm/concert/18663449",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006539F28C4DFE",
+        "discovery_event_id": "k7vGF_KEwN7MX",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_KEwN7MX",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2026-tulsa-z7r9jz1a7xar3",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza & Grupo Arriesgado - Ages 21+",
+    "city": "Tulsa",
+    "country": "United States Of America",
+    "venue": "The Cove at River Spirit Casino Resort",
+    "datetime_iso": "2026-12-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1A7xar3",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/tulsa-oklahoma-river-spirit-casino-2026-12-05-9-pm/concert/18351965",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1A7xar3",
+        "discovery_event_id": "Z7r9jZ1A7xar3",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1A7xar3",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-ontario-vv1f0z_4g337zdg5u",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-01-23T04:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900655312484BAC",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/ontario-california-toyota-arena-ontario-2027-01-22-8-30-pm/concert/18703420",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900655312484BAC",
+        "discovery_event_id": "vv1F0Z_4G337ZdG5u",
+        "url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1F0Z_4G337ZdG5u",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-glendale-1a_zk4pgkdzzaau",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - 35 Aniversario Tour 2027",
+    "city": "Glendale",
+    "country": "United States Of America",
+    "venue": "Desert Diamond Arena",
+    "datetime_iso": "2027-01-24T03:00:00Z",
+    "tour_name": "35 Aniversario Tour 2027",
+    "ticketmaster_event_id": "19006556F8E0924D",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/glendale-arizona-desert-diamond-arena-2027-01-23-8-pm/concert/18723853",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006556F8E0924D",
+        "discovery_event_id": "1A_Zk4pGkdzzaau",
+        "url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4pGkdzzaau",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-grand-prairie-z7r9jz1aa7v8o",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Grand Prairie",
+    "country": "United States Of America",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-01-30T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7V8O",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-01-29-8-pm/concert/18728095",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7V8O",
+        "discovery_event_id": "Z7r9jZ1AA7V8O",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7V8O",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-houston-g5diz_4bamr6p",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - 35 Aniversario Tour 2027",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "Arena Theatre",
+    "datetime_iso": "2027-01-31T02:00:00Z",
+    "tour_name": "35 Aniversario Tour 2027",
+    "ticketmaster_event_id": "3A00655605DEF1E5",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/houston-texas-arena-theatre-houston-2027-01-30-8-pm/concert/18723932",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00655605DEF1E5",
+        "discovery_event_id": "G5dIZ_4bAMR6P",
+        "url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_4bAMR6P",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-rosemont-vv1a7zk44gkez2bjd",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-02-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006555B83D8703",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/rosemont-illinois-rosemont-theatre-2027-02-06-8-pm/concert/18724064",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006555B83D8703",
+        "discovery_event_id": "vv1A7Zk44Gkez2bjd",
+        "url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7Zk44Gkez2bjd",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-san-jose-g5vyz_pockncf",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-02-15T05:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C0065682D4EAB48",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/san-jose-california-sap-center-at-san-jose-2027-02-14-9-pm/concert/18758907",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C0065682D4EAB48",
+        "discovery_event_id": "G5vYZ_pOcKncF",
+        "url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_pOcKncF",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Fresno",
+    "country": "United States Of America",
+    "venue": "Save Mart Center",
+    "datetime_iso": "2027-03-28T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006562AFFD9A5B",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/fresno-california-save-mart-center-2027-03-27-8-30-pm/concert/18743608",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006562AFFD9A5B",
+        "discovery_event_id": "G5vYZ_p1RT_th",
+        "url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_p1RT_th",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Sacramento",
+    "country": "United States Of America",
+    "venue": "Golden 1 Center",
+    "datetime_iso": "2027-06-27T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006566D5B00F17",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/sacramento-california-golden-1-center-2027-06-26-8-30-pm/concert/18754812",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006566D5B00F17",
+        "discovery_event_id": "G5vYZ_ph4iZH9",
+        "url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_ph4iZH9",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-charlotte-g5evz_2eo69q5",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Ovens Auditorium",
+    "datetime_iso": "2026-12-04T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D0064F9D11D768B",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/charlotte-north-carolina-ovens-auditorium-2026-12-03-8-pm/concert/18555264",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0064F9D11D768B",
+        "discovery_event_id": "G5eVZ_2Eo69Q5",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_2Eo69Q5",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Atlanta Coliseum",
+    "datetime_iso": "2026-12-05T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E00650735A08710",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/duluth-georgia-atlanta-coliseum-2026-12-04-9-pm/concert/18555226",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00650735A08710",
+        "discovery_event_id": "vvG1zZ_8jgIFj8",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_8jgIFj8",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Hollywood",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live",
+    "datetime_iso": "2026-12-06T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006504CC766EF5",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/hollywood-florida-hard-rock-live-hollywood-2026-12-05-8-pm/concert/18555572",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006504CC766EF5",
+        "discovery_event_id": "vvG1VZ_8KGqJDg",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "Yuengling Center",
+    "datetime_iso": "2026-12-07T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006506B9176D10",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/tampa-florida-yuengling-center-2026-12-06-8-pm/concert/18555211",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006506B9176D10",
+        "discovery_event_id": "vvG1VZ_8QyAUV8",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_8QyAUV8",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond",
+    "city": "Sugar Land",
+    "country": "United States Of America",
+    "venue": "Smart Financial Centre at Sugar Land",
+    "datetime_iso": "2026-12-12T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAA41f",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/sugar-land-texas-smart-financial-centre-2026-12-11-8-pm/concert/18557258",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAA41f",
+        "discovery_event_id": "Z7r9jZ1AAA41f",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Los Angeles",
+    "country": "United States Of America",
+    "venue": "Orpheum Theatre",
+    "datetime_iso": "2026-12-13T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "09006504C2599941",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/los-angeles-california-orpheum-theatre-los-angeles-2026-12-12-8-pm/concert/18555204",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006504C2599941",
+        "discovery_event_id": "vv1AaZkf7Gkdep_Pv",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkf7Gkdep_Pv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "San Jose Civic",
+    "datetime_iso": "2026-12-14T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C00650703906F60",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/san-jose-california-san-jose-civic-2026-12-13-8-pm/concert/18555200",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00650703906F60",
+        "discovery_event_id": "G5vYZ_8jd0kWO",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_8jd0kWO",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

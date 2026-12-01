@@ -4229,6 +4229,48 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-yuri",
     redirectUrl: "https://seatgeek.com/yuri-tickets",
     verified: true
+  },
+  "sin-bandera:ticketmaster": {
+    artistSlug: "sin-bandera",
+    provider: "ticketmaster",
+    linkId: "tm-artist-sin-bandera",
+    redirectUrl: "https://www.ticketmaster.com/sin-bandera-tickets/artist/849520",
+    verified: true
+  },
+  "sin-bandera:seatgeek": {
+    artistSlug: "sin-bandera",
+    provider: "seatgeek",
+    linkId: "sg-artist-sin-bandera",
+    redirectUrl: "https://seatgeek.com/sin-bandera-tickets",
+    verified: true
+  },
+  "pancho-barraza:ticketmaster": {
+    artistSlug: "pancho-barraza",
+    provider: "ticketmaster",
+    linkId: "tm-artist-pancho-barraza",
+    redirectUrl: "https://www.ticketmaster.com/pancho-barraza-tickets/artist/784419",
+    verified: true
+  },
+  "pancho-barraza:seatgeek": {
+    artistSlug: "pancho-barraza",
+    provider: "seatgeek",
+    linkId: "sg-artist-pancho-barraza",
+    redirectUrl: "https://seatgeek.com/pancho-barraza-tickets",
+    verified: true
+  },
+  "silvestre-dangond:ticketmaster": {
+    artistSlug: "silvestre-dangond",
+    provider: "ticketmaster",
+    linkId: "tm-artist-silvestre-dangond",
+    redirectUrl: "https://www.ticketmaster.com/silvestre-dangond-tickets/artist/1494861",
+    verified: true
+  },
+  "silvestre-dangond:seatgeek": {
+    artistSlug: "silvestre-dangond",
+    provider: "seatgeek",
+    linkId: "sg-artist-silvestre-dangond",
+    redirectUrl: "https://seatgeek.com/silvestre-dangond-tickets",
+    verified: true
   }
 };
 

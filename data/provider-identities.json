@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3197,6 +3197,39 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-11-28 (sanctioned path D): SeatGeek performer 53343 and Ticketmaster attraction K8vZ9175RK7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "fonseca",
+      "ticketmaster_attraction_id": "K8vZ917fhof",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/fonseca-tickets/artist/1108359",
+      "seatgeek_performer_id": 743,
+      "seatgeek_artist_url": "https://seatgeek.com/fonseca-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-29 (sanctioned path D): SeatGeek performer 743 and Ticketmaster attraction K8vZ917fhof captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "julieta-venegas",
+      "ticketmaster_attraction_id": "K8vZ9171gsf",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/julieta-venegas-tickets/artist/821476",
+      "seatgeek_performer_id": 1013,
+      "seatgeek_artist_url": "https://seatgeek.com/julieta-venegas-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-29 (sanctioned path D): SeatGeek performer 1013 and Ticketmaster attraction K8vZ9171gsf captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "yuri",
+      "ticketmaster_attraction_id": "K8vZ917GFv0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/yuri-tickets/artist/1170956",
+      "seatgeek_performer_id": 19459,
+      "seatgeek_artist_url": "https://seatgeek.com/yuri-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-11-29 (sanctioned path D): SeatGeek performer 19459 and Ticketmaster attraction K8vZ917GFv0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

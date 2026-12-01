@@ -38,6 +38,7 @@ import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComp
 import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, ONSALE_RECENT_DAYS } from "./_onsale-calendar.js";
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
+import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
@@ -374,6 +375,10 @@ function fitMetaDescription(...candidates) {
 function showAnchorId(show) {
   const id = slugify(show?.id);
   return id ? `show-${id}` : "";
+}
+
+function showAnchorId_forId(id) {
+  return showAnchorId({ id });
 }
 
 async function loadCatalog(env) {
@@ -4611,8 +4616,15 @@ export function renderCityPageBody(route, events = [], options = {}) {
     );
   }
 
+  const cityCardIds = new Set((Array.isArray(events) ? events : []).map((event) => String(event?.id || "")));
+  const lastMinuteHtml = renderLastMinuteHtml(
+    deriveLastMinute(city.shows.filter((show) => cityCardIds.has(String(show.id))), Date.now()),
+    { id: "cityLastMinuteTitle" },
+    showAnchorId_forId
+  );
+
   return shell(
-    `${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -6162,7 +6174,10 @@ function renderCityPresaleLinksHtml(city, events, indexableArtistSlugs, now = Da
     if (items.length === CITY_PRESALE_LINK_LIMIT) break;
   }
   if (!items.length) return "";
-  return `<section class="nested-panel city-presales"><h2>${escapeHtml(`Presales for ${city.city} dates`)}</h2><ul class="guide-link-list">${items.join("")}</ul></section>`;
+  // Folded to one row: on a phone the open list pushed the first ticket button
+  // to ~990px. The links stay in the HTML.
+  const count = items.length;
+  return `<details class="nested-panel city-presales page-more"><summary>${escapeHtml(`Presales for ${city.city} dates (${count})`)}</summary><div class="page-more__body"><ul class="guide-link-list">${items.join("")}</ul></div></details>`;
 }
 
 // /on-sale: each artist's windows, the first few shown and the rest folded.
@@ -8592,10 +8607,15 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
           }
         )
       : "";
+    // Dates starting within 72 hours, named by day, time and city, linked to
+    // their own cards (see functions/_last-minute.js). Facts only.
+    const lastMinuteArtistHtml = isIndexableArtist
+      ? renderLastMinuteHtml(deriveLastMinute(shows, Date.now()), { id: "artistLastMinuteTitle", showArtist: false, showCity: true, compact: true }, showAnchorId_forId)
+      : "";
     const nextDatesHtml = `${shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : ""}${nextDatesTableHtml}`;
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -9387,8 +9407,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261127a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261127a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261201a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261201a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

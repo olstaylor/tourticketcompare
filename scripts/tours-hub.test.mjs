@@ -148,7 +148,7 @@ const stripEvents = [
 const stripNow = Date.parse("2026-12-02T09:00:00Z");
 const strip = renderToursHubNextOnSale(stripEvents, sgEnv, stripSlugs, 2027, stripNow);
 assert(strip.includes('id="next-on-sale"') && strip.includes("data-nosnippet") && strip.includes("as of"), "the strip renders, dated and out of snippets");
-assert(strip.includes('data-cta-location="tours_hub"'), "strip seller buttons carry the tours_hub location");
+assert(strip.includes('data-cta-location="event_card"'), "strip seller buttons carry the event_card location");
 assert((strip.match(/View artist page/g) || []).length === 3, "one show per artist (3 qualify), no duplicates");
 assert(strip.indexOf("/artists/s-a") < strip.indexOf("/artists/s-b") && strip.indexOf("/artists/s-b") < strip.indexOf("/artists/s-c"), "soonest first, one per artist");
 assert(!strip.includes("/artists/s-d") && !strip.includes("s-x"), "cancelled shows and artists outside the hub list are left out");

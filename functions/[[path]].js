@@ -5041,7 +5041,7 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
       renderShowCardServerHtml(show, seatGeekAvailable, true, vividSeatsAvailable, show.artist_name, marketplaceAvailability, show.artist_slug, {}, {
         includeCopyLink: false,
         showArtistName: true,
-        ctaLocation: "tours_hub",
+        ctaLocation: "event_card",
         supplementalHtml: anchor("View artist page", `/artists/${show.artist_slug}`, "text-link")
       })
     )

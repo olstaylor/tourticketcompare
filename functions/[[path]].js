@@ -3801,7 +3801,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
       });
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.`
-      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(LOWEST_FEE_NOTE)}</span></p><div class="action-row">${button}</div>`;
+      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(lowestFeeNote(lane.provider))}</span></p><div class="action-row">${button}</div>`;
     })
     .join("");
   if (!items) return "";

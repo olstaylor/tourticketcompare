@@ -434,6 +434,14 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(cheapest.includes(`>Cheapest ${ARTIST.name} tickets in ${RUN_CITY}</h2>`), "the multi-date page names the cheapest under a search-wording heading");
   assert(/Cheapest listed price of 2 priced dates: USD\s182 on Vivid Seats for /.test(text(cheapest)) && !/USD\s240/.test(cheapest) && /<time datetime=/.test(cheapest), "the cheapest names its figure, site, date and check time");
   assert(page.main.indexOf("artistCityCheapestTitle") < page.main.indexOf("artistCityPriceTitle"), "the cheapest sits above the per-date table");
+  const cheapestRole = cheapest.match(/<span class="provider-cta-role">([^<]*)<\/span>/)?.[1] || "";
+  assert(/^Resale marketplace · \w{3}, \w{3} \d{1,2}, \d{4}$/.test(cheapestRole), "the cheapest button repeats its date so the tap target names which date it opens");
+  // 26 Nov 2026: the fee caveat travels with the first price a phone shows, not
+  // only the board disclosure far below it. Same owner-approved wording as the
+  // card's "Lowest listed" line; nothing says or implies fees are included.
+  assert(/<time [^>]*>Checked [^<]+<\/time> · fees not confirmed<\/span>/.test(cheapest), "the cheapest panel says fees are not confirmed beside its check time");
+  assert(/Fees not confirmed; the final total is set at checkout\./.test(text(page.main.match(/<section class="nested-panel artist-city-price-answer"[\s\S]*?<\/section>/)?.[0] || "")), "the priced table says once that fees are not confirmed");
+  assert(!/fees (?:are )?included|all-in|incl\. fees/i.test(cheapest), "no fee-inclusion claim in the cheapest panel");
   assert(
     !body.includes("USD 145"),
     "a price from a different city never reaches this page"
@@ -588,6 +596,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   const body = text(page.main);
   assert(!body.includes("How much are"), "with no eligible lane the question heading is not rendered");
   assert(!body.includes("Sites priced"), "with no eligible lane the table is not rendered");
+  assert(!body.includes("Fees not confirmed") && !body.includes("fees not confirmed"), "with no price on the page no fee caveat is printed for a price that is not there");
   assert(!/price-answer-table/.test(page.main), "with no eligible lane no empty table frame is left behind");
   assert(body.includes("At a glance:"), "the page keeps its at-a-glance summary with no table");
   // The card deck is gone with or without a table (2026-09-25): the summary
@@ -799,7 +808,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a card");
     const lowLine = html.match(/<p class="provider-cta-lowest">([\s\S]*?)<\/p>/);
     if (lowLine) {
-      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+$/.test(lowLine[1]), "the lowest-listed line names an amount and a provider only");
+      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note">Checked [^<]+ · fees not confirmed<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
       assert(!/best|deal|save|cheapest/i.test(lowLine[1]), "the lowest-listed line makes no savings or best-deal claim");
     }
     assert(html.includes("Primary seller · may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");
@@ -916,8 +925,10 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   }
   const pricedPreview = checkOptionsTargets(page, [6, 6, 6]);
   assert(text(pricedPreview).includes("2 sites priced"), "a price comparison count is separate from the six valid ticket links");
+  assert(text(pricedPreview).includes("Fees not confirmed; the final total is set at checkout."), "the artist next-dates table carries the fee caveat next to its first price");
   const unpriced = await render(artistPath, { withDb: false });
   assert(unpriced.main.includes('href="#artistShowBoard"') && !unpriced.main.includes('provider-cta-priced'), "an outage keeps the date selector without inventing prices");
+  assert(!unpriced.main.includes("Fees not confirmed"), "an outage prints no fee caveat for prices it does not show");
   assert(unpriced.robots === page.robots && page.html.includes(`rel="canonical" href="${ORIGIN}${artistPath}"`), "pricing does not change artist SEO policy");
   const empty = await render(artistPath, { events: [] });
   assert(!empty.main.includes('href="#artistShowBoard"') && !empty.main.includes('money-disclosure'), "an empty board has neither a jump nor ranking disclosure");
@@ -1013,6 +1024,48 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(!/Starting from/.test(noPrices.description) && noPrices.description.length > 0, "no priced date at all keeps the price-free artist description");
   const noDb = await render(ARTIST_PATH, { withDb: false });
   assert(!/Starting from/.test(noDb.description) && noDb.description.length > 0, "a cache outage keeps the price-free artist description");
+}
+
+// ─── /concert-tickets-this-week: priced dates in the next 7 days, noindex ───
+{
+  const inDays = (n) => new Date(NOW_MS + n * 86400000).toISOString();
+  const WEEK_A = fixtureEvent({ id: "fixture-week-a", city: "Weekville", venue: VENUE, iso: inDays(2) });
+  const WEEK_FAR = fixtureEvent({ id: "fixture-week-far", city: "Farville", venue: VENUE, iso: inDays(9) });
+  const WEEK_NOPRICE = fixtureEvent({ id: "fixture-week-noprice", city: "Nopriceville", venue: VENUE, iso: inDays(3) });
+  const WEEK_HELD = { ...fixtureEvent({ id: "fixture-week-held", city: "Heldville", venue: VENUE, iso: inDays(3) }), ticketmaster_status_code: "cancelled" };
+  const WEEK_ONE = (() => {
+    const e = fixtureEvent({ id: "fixture-week-one", city: "Oneville", venue: VENUE, iso: inDays(4) });
+    for (const key of ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international"]) e.provider_links[key] = { ...e.provider_links[key], verified: false };
+    return e;
+  })();
+  const weekEvents = [WEEK_A, WEEK_FAR, WEEK_NOPRICE, WEEK_HELD, WEEK_ONE];
+  const row = (id, provider, low, source) => ({ event_id: id, provider, low_price: low, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source });
+  const weekRows = [
+    row(WEEK_A.id, "vivid-seats", 150, "vividseats_impact_marketplace_api"),
+    row(WEEK_A.id, "ticketnetwork", 170, "ticketnetwork_impact_marketplace_api"),
+    row(WEEK_FAR.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
+    row(WEEK_HELD.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
+    row(WEEK_ONE.id, "vivid-seats", 99, "vividseats_impact_marketplace_api")
+  ];
+  const page = await render("/concert-tickets-this-week", { events: weekEvents, priceRows: weekRows });
+  assert(page.status === 200, "the this-week page renders");
+  assert(/noindex/.test(page.robots), "the this-week page launches noindex");
+  const body = text(page.main);
+  assert(body.includes("Weekville") && /150/.test(body), "a priced date in the next 7 days is listed with its price");
+  assert(!body.includes("Farville"), "a date more than 7 days away is not listed");
+  assert(!body.includes("Nopriceville"), "a date with no listed price is left out, not shown blank");
+  assert(!body.includes("Heldville"), "a cancelled date is never listed");
+  assert(!body.includes("Oneville"), "a date with fewer than two verified sellers is not listed");
+  const outHrefs = [...page.main.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
+  assert(outHrefs.length >= 1 && outHrefs.every((href) => href.includes("ctaLocation=this_week_answer")), "buttons report this_week_answer");
+  assert(CTA_LOCATIONS.includes("this_week_answer"), "this_week_answer is in the allowlist, or /api/out discards it");
+  assert(!/cheapest|save |guarantee/i.test(body), "no cheapest, savings or guarantee wording");
+  assert(page.main.split("About prices, seller order").length === 2, "one money disclosure for the page");
+  assert(!page.main.includes("Jump to a day"), "one day of dates needs no day links");
+  const unpriced = await render("/concert-tickets-this-week", { events: weekEvents, withDb: false });
+  assert(unpriced.status === 200 && !unpriced.main.includes("/api/out") && unpriced.main.includes("No dates with a listed price"), "with no price on record the page links to no ticket site");
+  const none = await render("/concert-tickets-this-week", { events: [] });
+  assert(none.status === 200 && none.main.includes("No dates with a listed price"), "no events, honest empty state");
 }
 
 console.log(`artist-city-prices: ${passed} checks passed`);

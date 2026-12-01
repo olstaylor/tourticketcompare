@@ -635,6 +635,24 @@ fixture checks (including fail-closed destinations and default-off tracking),
 and `npm run test:funnel-analytics` for the broader existing click contract.
 Both are in `test:mvp`.
 
+### Weekly scorecard (manual)
+
+`npm run report:scorecard` composes the page-backed redirect definition and the Impact order ledger
+(`impact_action_ledger`) into one page: last full week and trailing 90 days, by provider, with orders by status,
+currency and matched/unmatched kept separate (by action date and by commission lock date), an indicative approved
+commission per page-backed SubId1 redirect (withheld on small samples or while matched orders are only pending),
+illustrative click requirements for 500 and 1,000, and three actions. It reads D1 only (SELECTs), so it needs
+Cloudflare D1 read access but no Impact credentials, writes nothing and is not scheduled. Payment status is not
+stored in the ledger, so it is shown as unavailable.
+Section 4b is the click-date cohort: per lane, page-backed SubId1 redirects and matched orders both dated by click
+date (`clicked_at` in the ledger), approved and pending kept apart, commission per 100 clicks withheld below 30
+clicks or 3 approved orders. Section 4c lists page-backed redirect counts by landing-page type, artist and show;
+no commission is attributed to them. Section 4d joins each page-backed redirect read-side to the same visitor-day's
+`provider_click` (same seller and show) to show seller-order arm and button slot; the redirect receipt and `/api/out`
+are unchanged, unjoined rows stay in their own bucket and nothing is ranked.
+`npm run report:scorecard -- --sample` prints fixture data to show the layout. Search Console clicks, Impact-side
+click counts and payment status are shown as unavailable.
+
 ## Nightly funnel check
 
 `npm run report:funnel-daily` (scheduled as `funnel-daily.yml`, 06:40 UTC) puts
@@ -665,6 +683,55 @@ The workflow passes both current `CAMPAIGN_ID` and legacy `PROGRAM_ID` secrets
 for SeatGeek and Vivid Seats, matching the resolver's current-first precedence.
 These reporting settings must identify the same campaigns as the live redirects;
 a successful redirect alone does not establish that the reporting job is mapped.
+
+## Impact order ledger
+
+`scripts/sync-impact-action-ledger.mjs` (`npm run sync:impact-ledger`) runs as a
+step of the nightly funnel workflow and keeps a durable record of Impact orders,
+because the Actions API is read in 45-day windows and an order's state and dates
+otherwise disappear from every report. It reads Impact (GET Actions only) and
+D1 (the retained click for a valid SubId1) and writes three tables
+(`migrations/0015_impact_action_ledger.sql`, self-applying):
+
+| Table | One row per | Holds |
+|---|---|---|
+| `impact_action_ledger` | Impact action id | seller (`provider`), order date (`event_date`), state, commission and currency, `lock_date`/`cleared_date` only when Impact returns them, when we first saw it and when the state last changed, and the matched click's artist, event, page type, source path and CTA **only when `attribution = 'matched'`** |
+| `impact_action_state_history` | state change | from-state, to-state, payout and when we observed it |
+| `impact_action_import_runs` | nightly import | `ok`, `incomplete` or `failed`, window, counts and flag names |
+
+- **Attribution** is `matched` only under the existing rule (valid SubId1, one
+  retained eligible click, provider agrees). Otherwise `unmatched`, `no_sub_id`
+  or `invalid_sub_id`, with no page, artist or event assigned. `unknown` means the
+  D1 lookup failed that night; a `matched` row is never downgraded.
+- **Repeatable:** keyed on the action id, so re-runs update, never duplicate. A
+  state change is stamped and written to history once. Values Impact stops
+  returning (for example a lock date) are kept, not erased.
+- **Approval and payment:** `lock_date` and `cleared_date` are Impact's own
+  fields, and the date we first saw `APPROVED` is `state_changed_at`. **No
+  payment status or date is stored.** The Actions API gives no order-level
+  payment evidence, and an approved order is not assumed to be paid; payouts
+  remain visible only as aggregate invoices.
+- **Failures are loud:** a missing credential, Impact error or D1 write error
+  records a `failed` run; an unsafe id, unknown state, missing payout or failed
+  attribution lookup records `incomplete`. Either fails the workflow job. The step
+  summary and run log show flag names and counts only.
+- **Minimum data and privacy:** no customer, order-value or email fields, and no
+  raw action or click IDs in any report or step summary (they exist only in the
+  private D1 table). The click ID is kept so a matched order can be re-joined.
+- **Retention:** rows are never deleted, which is the point; each row is a few
+  hundred bytes (orders run at single digits per week). Access is the same
+  Cloudflare API token the nightly jobs already use; the tables are not exposed
+  by any site route.
+- **Rollback:** remove the "Record Impact orders" workflow step. Nothing reads the
+  tables, so nothing else depends on them. `DROP TABLE` the three tables only if
+  the history is no longer wanted.
+- **Cost:** none expected. A few tiny D1 writes and about a minute of existing
+  GitHub Actions time nightly, within the current plans.
+- **Backfill limits:** nightly runs read 45 days. A one-off
+  `npm run sync:impact-ledger -- --since 2025-11-23` (Impact returns about 12
+  months) loads older orders, but orders before SubId1 existed (Oct 2026) stay
+  `no_sub_id`, and lock/clearing dates depend on Impact returning them in the
+  Actions response, which has not yet been confirmed against a live response.
 
 ## What cannot be measured
 

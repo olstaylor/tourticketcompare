@@ -83,14 +83,14 @@ const guidePages = [
   {
     slug: "how-to-compare-concert-ticket-prices",
     title: "How to Compare Concert Ticket Prices | TourTicketCompare",
-    description: "A practical method for comparing the same concert: match the listing, use checked prices to shortlist ticket sites, then verify the final total and terms.",
+    description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     h1: "How to Compare Concert Ticket Prices Safely",
     serverRendered: true
   },
   {
     slug: "ticketmaster-vs-seatgeek-vs-vivid-seats",
-    title: "Ticketmaster vs SeatGeek vs Vivid Seats: The Difference",
-    description: "Which is cheaper: Ticketmaster, SeatGeek or Vivid Seats? Not always the same one. Who sets the price, fees, delivery and protection compared.",
+    title: "Ticketmaster vs SeatGeek vs Vivid Seats: Which to Use",
+    description: "Which is cheaper or more reliable: Ticketmaster, SeatGeek or Vivid Seats? What each sells, how fees show, delivery, buyer protection and how to choose.",
     h1: "Ticketmaster vs SeatGeek vs Vivid Seats: What's the Difference?",
     serverRendered: true
   },
@@ -117,8 +117,8 @@ const guidePages = [
   },
   {
     slug: "primary-vs-resale-concert-tickets",
-    title: "Primary vs Resale Concert Tickets | TourTicketCompare",
-    description: "Decide between primary and resale concert tickets by weighing ticket type, seat choice, final total, transfer timing, provider terms, and certainty.",
+    title: "Primary vs Resale Concert Tickets: Which to Buy?",
+    description: "Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.",
     h1: "What is the difference between official tickets and resale?",
     serverRendered: true
   },
@@ -146,14 +146,14 @@ const guidePages = [
   {
     slug: "seatgeek-promo-code-guide",
     title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
-    description: "Learn how to verify SeatGeek promo-code claims safely by checking eligibility, final checkout totals, fees, and order terms on SeatGeek before purchase.",
+    description: "Does a SeatGeek promo code work? Only checkout can say. How codes usually work, why they fail and how to test one safely before you pay.",
     h1: "How should I verify a SeatGeek promo code safely?",
     serverRendered: true
   },
   {
     slug: "concert-ticket-fees-explained",
-    title: "Concert Ticket Fees Explained | TourTicketCompare",
-    description: "Know which concert-ticket charges to compare, how to read the order summary, and when a lower displayed price is not the lower final total.",
+    title: "Concert Ticket Fees Explained: What to Check",
+    description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     h1: "What concert ticket fees should I check before buying?",
     serverRendered: true
   },
@@ -166,8 +166,8 @@ const guidePages = [
   },
   {
     slug: "how-resale-ticket-pricing-works",
-    title: "How Resale Ticket Pricing Works | TourTicketCompare",
-    description: "Understand resale ticket pricing by reviewing seller-set prices, fees, seat details, delivery timing, and provider terms before checkout.",
+    title: "How Resale Ticket Pricing Works and Why It Varies",
+    description: "Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.",
     h1: "How does resale ticket pricing work?",
     serverRendered: true
   },
@@ -2115,6 +2115,16 @@ function displayCountry(value) {
 const PRICE_DISCLOSURE =
   "Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.";
 const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and your final total is set at checkout on the ticket site.";
+const LOWEST_FEE_NOTE = "fees not confirmed";
+const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+const VIVID_NON_US_NOTE =
+  "Vivid Seats prices for this event are in USD. Fees, ticket quantity and the checkout currency are not confirmed, so do not compare them with other sellers' prices.";
+const VIVID_US_BASIS_COUNTRIES = new Set(["us", "usa", "united states", "united states of america", "ca", "canada"]);
+function vividNonUsBasis(country) {
+  const value = String(country || "").trim().toLowerCase();
+  return Boolean(value) && !VIVID_US_BASIS_COUNTRIES.has(value);
+}
+const lowestFeeNote = (providerSlug) => (providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE);
 const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 const PRICE_HISTORY_LABEL = "Show price history";
 const LAST_SEEN_MAX_DAYS = 7;
@@ -2214,6 +2224,9 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   wrap.append(note);
   if (["GB", "GBR", "United Kingdom"].includes(displayCountry(show?.country)) && priced.some((spec) => spec.lane?.currency !== "GBP")) {
     text(wrap, "p", "This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.", "disclosure-note currency-note");
+  }
+  if (vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")) {
+    text(wrap, "p", VIVID_NON_US_NOTE, "disclosure-note currency-note");
   }
   return wrap;
 }
@@ -2412,8 +2425,9 @@ function renderPriceHistoryContent(panel, wrap, data) {
 // Names the lowest of two or more fresh listed prices on a card (owner-approved
 // 2026-11-16). One currency only; no reordering. Keep in sync with
 // lowestListedSpec in functions/[[path]].js.
-function lowestListedSpec(ctaSpecs) {
-  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0);
+function lowestListedSpec(ctaSpecs, show = null) {
+  const excludeVivid = vividNonUsBasis(show?.country);
+  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
   return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
@@ -2571,13 +2585,17 @@ function renderShowCard(show, options = {}) {
       // line states how many checked ticket sites this date leads to; "compare"
       // is only used for two or more, because one site is not a comparison.
       // Keep in sync with ctaCountLabel in functions/[[path]].js.
-      const lowest = lowestListedSpec(ctaSpecs);
+      const lowest = lowestListedSpec(ctaSpecs, show);
       if (lowest) {
         const lowLine = document.createElement("p");
         lowLine.className = "provider-cta-lowest";
         const lowStrong = document.createElement("strong");
         lowStrong.textContent = `Lowest listed: ${lowest.priceAmount}`;
         lowLine.append(lowStrong, ` on ${lowest.name}`);
+        const lowNote = document.createElement("span");
+        lowNote.className = "provider-cta-lowest-note";
+        lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)} · ${lowestFeeNote(lowest.provider)}`;
+        lowLine.append(lowNote);
         body.append(lowLine);
       }
       const ctaGroup = document.createElement("div");

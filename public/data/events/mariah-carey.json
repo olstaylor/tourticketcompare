@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "23006531F4B02471",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/mariah-carey-birmingham-27-11-2026/event/23006531F4B02471",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/mariah-carey-tickets-birmingham-utilita-arena-birmingham-11-27-2026/production/7587257",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/mariah-carey-birmingham-27-11-2026/event/23006531F4B02471",
     "last_verified_at": "2026-11-07",
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7587257,
-        "url": "https://www.vividseats.com/mariah-carey-tickets-birmingham-utilita-arena-birmingham-11-27-2026/production/7587257",
-        "verified": true,
-        "last_verified_at": "2026-11-22",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -51,30 +51,30 @@
         "event_id": "8284511",
         "url": "https://www.ticketnetwork.com/en/p/8284511",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-11-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "8284511",
-        "url": "https://www.ticketliquidator.com/tickets/8284511/Mariah-Carey-tickets-Fri-Nov-27-2026-Utilita-Arena-Birmingham",
-        "verified": true,
-        "last_verified_at": "2026-11-23",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107669566",
-        "url": "https://www.stubhub.ie/mariah-carey-tickets-birmingham-utilita-arena-birmingham-27-11-2026/event/107669566",
-        "verified": true,
-        "last_verified_at": "2026-11-24",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ANZkfsGkdVieos",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284511",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284511/Mariah-Carey-tickets-Fri-Nov-27-2026-Utilita-Arena-Birmingham",
-    "stubhub_international_url": "https://www.stubhub.ie/mariah-carey-tickets-birmingham-utilita-arena-birmingham-27-11-2026/event/107669566",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LNM - VIP NATION UK"
     ],
@@ -94,7 +94,7 @@
     "ticketmaster_event_id": "35006531F8C37B87",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/mariah-carey-london-30-11-2026/event/35006531F8C37B87",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/mariah-carey-tickets-london-the-o2---london-11-30-2026/production/7587213",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/mariah-carey-london-30-11-2026/event/35006531F8C37B87",
     "last_verified_at": "2026-11-07",
@@ -116,11 +116,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7587213,
-        "url": "https://www.vividseats.com/mariah-carey-tickets-london-the-o2---london-11-30-2026/production/7587213",
-        "verified": true,
-        "last_verified_at": "2026-11-22",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -130,38 +130,38 @@
         "availability_status": "not_checked"
       },
       "stubhub-international": {
-        "event_id": "107669567",
-        "url": "https://www.stubhub.ie/mariah-carey-tickets-london-the-o2-arena-30-11-2026/event/107669567",
-        "verified": true,
-        "last_verified_at": "2026-11-24",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
-        "event_id": "8276937",
-        "url": "https://www.ticketnetwork.com/en/p/8276937",
-        "verified": true,
-        "last_verified_at": "2026-11-23",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8276937",
-        "url": "https://www.ticketliquidator.com/tickets/8276937/Mariah-Carey-tickets-Mon-Nov-30-2026-O2-Arena-London",
-        "verified": true,
-        "last_verified_at": "2026-11-23",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AgZkfsGkdzYMm6",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/mariah-carey-tickets-london-the-o2-arena-30-11-2026/event/107669567",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LNM - VIP NATION UK"
     ],
     "ticket_limit": 6,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8276937",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8276937/Mariah-Carey-tickets-Mon-Nov-30-2026-O2-Arena-London"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-mariah-carey-2026-manchester-1amzkfsgkejdwkf",
@@ -201,7 +201,7 @@
         "event_id": 7587211,
         "url": "https://www.vividseats.com/mariah-carey-tickets-manchester-co-op-live-12-2-2026/production/7587211",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -215,21 +215,21 @@
         "event_id": "8276812",
         "url": "https://www.ticketnetwork.com/en/p/8276812",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8276812",
         "url": "https://www.ticketliquidator.com/tickets/8276812/Mariah-Carey-tickets-Wed-Dec-2-2026-Co-Op-Live",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107669568",
         "url": "https://www.stubhub.ie/mariah-carey-tickets-manchester-co-op-live-2-12-2026/event/107669568",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -284,7 +284,7 @@
         "event_id": 7835392,
         "url": "https://www.vividseats.com/mariah-carey-tickets-exeter-powderham-castle-6-27-2027/production/7835392",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -298,7 +298,7 @@
         "event_id": "107680288",
         "url": "https://www.stubhub.ie/mariah-carey-tickets-exeter-powderham-castle-27-6-2027/event/107680288",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -350,7 +350,7 @@
         "event_id": 7835386,
         "url": "https://www.vividseats.com/mariah-carey-tickets-cardiff-cardiff-castle-6-29-2027/production/7835386",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -364,7 +364,7 @@
         "event_id": "107680285",
         "url": "https://www.stubhub.ie/mariah-carey-tickets-cardiff-cardiff-castle-29-6-2027/event/107680285",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -417,7 +417,7 @@
         "event_id": 7835398,
         "url": "https://www.vividseats.com/mariah-carey-tickets-scarborough-scarborough-open-air-theatre-7-3-2027/production/7835398",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -431,21 +431,21 @@
         "event_id": "8365855",
         "url": "https://www.ticketnetwork.com/en/p/8365855",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8365855",
         "url": "https://www.ticketliquidator.com/tickets/8365855/Mariah-Carey-tickets-Sat-Jul-3-2027-Scarborough-Open-Air-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680279",
         "url": "https://www.stubhub.ie/mariah-carey-tickets-scarborough-scarborough-open-air-theatre-3-7-2027/event/107680279",
         "verified": true,
-        "last_verified_at": "2026-11-24",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },

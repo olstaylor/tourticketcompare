@@ -217,6 +217,12 @@ const text = (html) =>
   assert(!body.includes("Dublin") && !body.includes("Glasgow") && !body.includes("Leeds"), "past, held and other artists' dates are not listed");
   assert(!/ticketmaster\.com|\/api\/out/.test(page.main), "with no price on record the page links to no ticket site (priced tables: artist-city-prices.test.mjs)");
   assert(body.includes("no presale code is shown"), "the page says codes are never shown");
+  const cityLinks = [...page.main.matchAll(/href="(\/artists\/oasis\/tickets\/[a-z0-9-]+)"/g)].map((match) => match[1]);
+  assert(
+    /Compare Oasis ticket prices (by city|in )/.test(body) === cityLinks.length > 0,
+    "the by-city price links appear only when an indexable multi-date artist-city page exists"
+  );
+  assert(!/Compare Oasis ticket prices (?:by city|in )[\s\S]{0,400}(US\$|\$\d)/.test(body), "the by-city links carry no price of their own");
   assert(page.html.includes('"@type":"WebPage"') || page.html.includes('"@type": "WebPage"'), "the page carries a WebPage node");
   assert(!page.html.includes('"MusicEvent"'), "the page carries no MusicEvent");
 }
@@ -225,6 +231,8 @@ const text = (html) =>
   const page = await render("/artists/oasis/presale", EVENTS.filter((event) => !event.presales));
   assert(page.status === 200 && page.robots.startsWith("noindex"), "with nothing listed the page renders noindex");
   assert(text(page.main).includes("There's no upcoming presale"), "with nothing listed the page says so");
+  assert(/has ended or is no longer listed\. Tracked dates start [A-Z][a-z]{2}, [A-Z][a-z]{2} \d{1,2}, \d{4} and run to [A-Z][a-z]{2}, [A-Z][a-z]{2} \d{1,2}, \d{4}\./.test(text(page.main)), "with nothing listed the page names only the tracked date range and does not claim a general sale");
+  assert(!/general sale/i.test(text(page.main)), "the page does not claim a general sale the data cannot show");
   assert(/Next Oasis dates/.test(text(page.main)), "with nothing listed the page still opens its next dates, so a late visitor can reach the sale");
 }
 

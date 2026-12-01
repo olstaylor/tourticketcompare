@@ -58,6 +58,29 @@
       "note": "2026-11-22 owner: put at the front of the daily queue (on-sale in the 20 Nov calendar, no TTC page). Screen still verifies identity and dates on both APIs. 2026-11-27 moved up: Latin act, 1 Ticketmaster US dates seen 27 Nov (sales report: Latin acts = 56% of commission). Screen still verifies identity and dates."
     },
     {
+      "name": "Jorge Celedón",
+      "ticketmaster_attraction_id": "K8vZ917fWN0",
+      "note": "2026-12-01 Latin-gap sweep (Ticketmaster Discovery, Latin genre, US, Dec 2026-Dec 2027): 6 Ticketmaster US dates in 6 cities, 19-27 Feb 2027; SeatGeek lists 6. No TTC page. Screen still verifies identity and dates on both APIs."
+    },
+    {
+      "name": "Dalvin La Melodia",
+      "note": "2026-12-01 Latin-gap sweep (Ticketmaster Discovery, Latin genre, US, Dec 2026-Dec 2027): 6 Ticketmaster US dates in 6 cities, 5 Dec 2026-5 Feb 2027; SeatGeek lists 7. No TTC page. Screen still verifies identity and dates on both APIs."
+    },
+    {
+      "name": "Yendry",
+      "ticketmaster_attraction_id": "K8vZ917QICf",
+      "note": "2026-12-01 Latin-gap sweep (Ticketmaster Discovery, Latin genre, US, Dec 2026-Dec 2027): 6 Ticketmaster US dates in 6 cities, 2-18 May 2027; SeatGeek lists 14. No TTC page. Screen still verifies identity and dates on both APIs."
+    },
+    {
+      "name": "Gipsy Kings featuring Nicolas Reyes",
+      "ticketmaster_attraction_id": "K8vZ9179We7",
+      "note": "2026-12-01 Latin-gap sweep (Ticketmaster Discovery, Latin genre, US, Dec 2026-Dec 2027): 14 Ticketmaster US dates in 12 cities, 9 Dec 2026-13 Feb 2027; SeatGeek lists 11. No TTC page. Screen still verifies identity and dates on both APIs."
+    },
+    {
+      "name": "Los Lobos",
+      "note": "2026-12-01 Latin-gap sweep (Ticketmaster Discovery, Latin genre, US, Dec 2026-Dec 2027): 10 Ticketmaster US dates in 7 cities, 5 Dec 2026-28 Feb 2027; SeatGeek lists 21. Chicano rock rather than a regional-Mexican act, so last in this group. No TTC page. Screen still verifies identity and dates on both APIs."
+    },
+    {
       "name": "Donny Osmond",
       "note": "2026-11-21 Ticketmaster US/CA music sweep (Nov 2026 to Dec 2027): 6+ upcoming cities, no TTC page, not in requests, watchlist or denylist. Screen verifies identity and dates on both APIs."
     },

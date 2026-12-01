@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "artistSlug": "riley-green",
   "artist": "Riley Green",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-11-29T19:15:50.862Z",
-  "capturedTo": "2026-11-29T20:52:31.115Z",
+  "capturedFrom": "2026-11-30T14:26:17.153Z",
+  "capturedTo": "2026-12-01T02:08:14.419Z",
   "tourDates": 34,
   "coverage": {
     "marketCities": 26,
@@ -30,14 +30,14 @@
     ]
   },
   "low": {
-    "city": "Clarkston",
+    "city": "Dallas",
     "country": "United States",
-    "venue": "Pine Knob Music Theatre",
-    "eventId": "tm-riley-green-2027-clarkston-vv1afzkfwgkdw_jcp",
-    "localDate": "2027-06-25",
-    "price": 59.8,
+    "venue": "Dos Equis Pavilion",
+    "eventId": "tm-riley-green-2027-dallas-vvg1yz_k1h0ipi",
+    "localDate": "2027-05-21",
+    "price": 62.1,
     "currency": "USD",
-    "capturedAt": "2026-11-29T19:15:52.264Z"
+    "capturedAt": "2026-11-30T14:26:17.506Z"
   },
   "high": {
     "city": "Brandon",
@@ -47,22 +47,11 @@
     "localDate": "2027-06-03",
     "price": 179.4,
     "currency": "USD",
-    "capturedAt": "2026-11-29T19:15:51.757Z"
+    "capturedAt": "2026-11-30T14:26:17.677Z"
   },
-  "median": 82.8,
-  "ratio": 3,
+  "median": 85.1,
+  "ratio": 2.8,
   "cities": [
-    {
-      "city": "Clarkston",
-      "country": "United States",
-      "venue": "Pine Knob Music Theatre",
-      "eventId": "tm-riley-green-2027-clarkston-vv1afzkfwgkdw_jcp",
-      "localDate": "2027-06-25",
-      "price": 59.8,
-      "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.264Z",
-      "path": "/artists/riley-green/tickets/clarkston-united-states"
-    },
     {
       "city": "Dallas",
       "country": "United States",
@@ -71,7 +60,7 @@
       "localDate": "2027-05-21",
       "price": 62.1,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.757Z",
+      "capturedAt": "2026-11-30T14:26:17.506Z",
       "path": "/artists/riley-green/tickets/dallas-united-states"
     },
     {
@@ -82,7 +71,7 @@
       "localDate": "2027-05-20",
       "price": 64.4,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.757Z",
+      "capturedAt": "2026-11-30T14:26:17.506Z",
       "path": "/artists/riley-green/tickets/tulsa-united-states"
     },
     {
@@ -91,9 +80,9 @@
       "venue": "Ford Center",
       "eventId": "tm-riley-green-2027-evansville-vv16azkfwxpza8acgv",
       "localDate": "2027-07-29",
-      "price": 70.15,
+      "price": 71.3,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.671Z",
+      "capturedAt": "2026-11-30T14:26:18.036Z",
       "path": "/artists/riley-green/tickets/evansville-united-states"
     },
     {
@@ -102,9 +91,9 @@
       "venue": "Xfinity Center",
       "eventId": "tm-riley-green-2027-mansfield-vv1avzkfwgke0hynm",
       "localDate": "2027-07-24",
-      "price": 75.9,
+      "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.671Z",
+      "capturedAt": "2026-11-30T14:26:18.036Z",
       "path": "/artists/riley-green/tickets/mansfield-united-states"
     },
     {
@@ -115,7 +104,7 @@
       "localDate": "2027-07-30",
       "price": 75.9,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.671Z",
+      "capturedAt": "2026-11-30T14:26:18.036Z",
       "path": "/artists/riley-green/tickets/maryland-heights-united-states"
     },
     {
@@ -126,7 +115,7 @@
       "localDate": "2027-05-08",
       "price": 75.9,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.757Z",
+      "capturedAt": "2026-11-30T14:26:17.506Z",
       "path": "/artists/riley-green/tickets/rogers-united-states"
     },
     {
@@ -137,7 +126,7 @@
       "localDate": "2027-06-24",
       "price": 80.5,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:52:31.115Z",
+      "capturedAt": "2026-12-01T02:08:14.419Z",
       "path": "/artists/riley-green/tickets/cincinnati-united-states"
     },
     {
@@ -148,7 +137,7 @@
       "localDate": "2027-07-23",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.671Z",
+      "capturedAt": "2026-11-30T14:26:18.036Z",
       "path": "/artists/riley-green/tickets/bethel-united-states"
     },
     {
@@ -159,7 +148,7 @@
       "localDate": "2027-06-18",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.985Z",
+      "capturedAt": "2026-11-30T14:26:17.860Z",
       "path": "/artists/riley-green/tickets/gilford-united-states"
     },
     {
@@ -170,7 +159,7 @@
       "localDate": "2027-04-02",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.186Z",
+      "capturedAt": "2026-11-30T14:26:17.153Z",
       "path": "/artists/riley-green/tickets/seattle-united-states"
     },
     {
@@ -181,7 +170,7 @@
       "localDate": "2027-05-07",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.519Z",
+      "capturedAt": "2026-11-30T14:26:17.506Z",
       "path": "/artists/riley-green/tickets/wichita-united-states"
     },
     {
@@ -192,19 +181,19 @@
       "localDate": "2027-04-01",
       "price": 82.8,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:50.862Z",
+      "capturedAt": "2026-11-30T14:26:17.153Z",
       "path": "/artists/riley-green/tickets/spokane-united-states"
     },
     {
-      "city": "Raleigh",
+      "city": "Clarkston",
       "country": "United States",
-      "venue": "Coastal Credit Union Music Park at Walnut Creek",
-      "eventId": "tm-riley-green-2027-raleigh-g5evz_ke-2cfw",
-      "localDate": "2027-04-29",
-      "price": 83.95,
+      "venue": "Pine Knob Music Theatre",
+      "eventId": "tm-riley-green-2027-clarkston-vv1afzkfwgkdw_jcp",
+      "localDate": "2027-06-25",
+      "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.519Z",
-      "path": "/artists/riley-green/tickets/raleigh-united-states"
+      "capturedAt": "2026-11-30T14:26:17.860Z",
+      "path": "/artists/riley-green/tickets/clarkston-united-states"
     },
     {
       "city": "Knoxville",
@@ -214,7 +203,7 @@
       "localDate": "2027-04-30",
       "price": 86.25,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.519Z",
+      "capturedAt": "2026-11-30T14:26:17.322Z",
       "path": "/artists/riley-green/tickets/knoxville-united-states"
     },
     {
@@ -225,7 +214,7 @@
       "localDate": "2027-05-22",
       "price": 90.85,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.757Z",
+      "capturedAt": "2026-11-30T14:26:17.677Z",
       "path": "/artists/riley-green/tickets/lafayette-united-states"
     },
     {
@@ -236,8 +225,19 @@
       "localDate": "2027-07-16",
       "price": 93.15,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.264Z",
+      "capturedAt": "2026-11-30T14:26:17.860Z",
       "path": "/artists/riley-green/tickets/allentown-united-states"
+    },
+    {
+      "city": "Mount Pleasant",
+      "country": "United States",
+      "venue": "Soaring Eagle Casino & Resort",
+      "eventId": "tm-riley-green-2027-mount-pleasant-z7r9jz1aaef_z",
+      "localDate": "2027-06-10",
+      "price": 94.3,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:17.677Z",
+      "path": "/artists/riley-green/tickets/mount-pleasant-united-states"
     },
     {
       "city": "Syracuse",
@@ -247,7 +247,7 @@
       "localDate": "2027-07-15",
       "price": 104.65,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.264Z",
+      "capturedAt": "2026-11-30T14:26:17.860Z",
       "path": "/artists/riley-green/tickets/syracuse-united-states"
     },
     {
@@ -258,7 +258,7 @@
       "localDate": "2027-07-22",
       "price": 105.8,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:52.264Z",
+      "capturedAt": "2026-11-30T14:26:18.036Z",
       "path": "/artists/riley-green/tickets/columbia-united-states"
     },
     {
@@ -269,7 +269,7 @@
       "localDate": "2027-05-06",
       "price": 106.95,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.519Z",
+      "capturedAt": "2026-11-30T14:26:17.506Z",
       "path": "/artists/riley-green/tickets/fort-worth-united-states"
     },
     {
@@ -280,7 +280,7 @@
       "localDate": "2027-04-03",
       "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.186Z",
+      "capturedAt": "2026-11-30T14:26:17.153Z",
       "path": "/artists/riley-green/tickets/eugene-united-states"
     },
     {
@@ -291,8 +291,19 @@
       "localDate": "2027-06-04",
       "price": 113.85,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.985Z",
+      "capturedAt": "2026-11-30T14:26:17.677Z",
       "path": "/artists/riley-green/tickets/orange-beach-united-states"
+    },
+    {
+      "city": "Raleigh",
+      "country": "United States",
+      "venue": "Coastal Credit Union Music Park at Walnut Creek",
+      "eventId": "tm-riley-green-2027-raleigh-g5evz_ke-2cfw",
+      "localDate": "2027-04-29",
+      "price": 123.05,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:17.322Z",
+      "path": "/artists/riley-green/tickets/raleigh-united-states"
     },
     {
       "city": "Greenville",
@@ -302,19 +313,8 @@
       "localDate": "2027-05-01",
       "price": 133.4,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.519Z",
+      "capturedAt": "2026-11-30T14:26:17.322Z",
       "path": "/artists/riley-green/tickets/greenville-united-states"
-    },
-    {
-      "city": "Mount Pleasant",
-      "country": "United States",
-      "venue": "Soaring Eagle Casino & Resort",
-      "eventId": "tm-riley-green-2027-mount-pleasant-z7r9jz1aaef_z",
-      "localDate": "2027-06-10",
-      "price": 134.55,
-      "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.985Z",
-      "path": "/artists/riley-green/tickets/mount-pleasant-united-states"
     },
     {
       "city": "Brandon",
@@ -324,7 +324,7 @@
       "localDate": "2027-06-03",
       "price": 179.4,
       "currency": "USD",
-      "capturedAt": "2026-11-29T19:15:51.757Z",
+      "capturedAt": "2026-11-30T14:26:17.677Z",
       "path": "/artists/riley-green/tickets/brandon-united-states"
     }
   ],
@@ -340,7 +340,7 @@
         "localDate": "2027-04-01",
         "price": 83,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/spokane-united-states"
       },
       {
@@ -351,7 +351,7 @@
         "localDate": "2027-04-02",
         "price": 86,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/seattle-united-states"
       },
       {
@@ -362,7 +362,7 @@
         "localDate": "2027-04-03",
         "price": 126,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/eugene-united-states"
       },
       {
@@ -371,9 +371,9 @@
         "venue": "Coastal Credit Union Music Park at Walnut Creek",
         "eventId": "tm-riley-green-2027-raleigh-g5evz_ke-2cfw",
         "localDate": "2027-04-29",
-        "price": 97,
+        "price": 98,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/raleigh-united-states"
       },
       {
@@ -384,7 +384,7 @@
         "localDate": "2027-04-30",
         "price": 61,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/knoxville-united-states"
       },
       {
@@ -395,7 +395,7 @@
         "localDate": "2027-05-01",
         "price": 148,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/greenville-united-states"
       },
       {
@@ -406,7 +406,7 @@
         "localDate": "2027-05-07",
         "price": 73,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/wichita-united-states"
       },
       {
@@ -417,7 +417,7 @@
         "localDate": "2027-05-08",
         "price": 87,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/rogers-united-states"
       },
       {
@@ -428,7 +428,7 @@
         "localDate": "2027-05-20",
         "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/tulsa-united-states"
       },
       {
@@ -439,7 +439,7 @@
         "localDate": "2027-05-21",
         "price": 71,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/dallas-united-states"
       },
       {
@@ -450,7 +450,7 @@
         "localDate": "2027-06-03",
         "price": 143,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/brandon-united-states"
       },
       {
@@ -461,7 +461,7 @@
         "localDate": "2027-06-04",
         "price": 107,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/orange-beach-united-states"
       },
       {
@@ -472,7 +472,7 @@
         "localDate": "2027-06-10",
         "price": 115,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/mount-pleasant-united-states"
       },
       {
@@ -483,7 +483,7 @@
         "localDate": "2027-06-18",
         "price": 94,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/gilford-united-states"
       },
       {
@@ -494,7 +494,7 @@
         "localDate": "2027-06-24",
         "price": 101,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/cincinnati-united-states"
       },
       {
@@ -505,7 +505,7 @@
         "localDate": "2027-06-25",
         "price": 70,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/clarkston-united-states"
       },
       {
@@ -514,9 +514,9 @@
         "venue": "Empower Federal Credit Union Amphitheater at Lakeview",
         "eventId": "tm-riley-green-2027-syracuse-k7vgf_k1rwxjy",
         "localDate": "2027-07-15",
-        "price": 77,
+        "price": 78,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/syracuse-united-states"
       },
       {
@@ -527,7 +527,7 @@
         "localDate": "2027-07-16",
         "price": 105,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/allentown-united-states"
       },
       {
@@ -538,7 +538,7 @@
         "localDate": "2027-07-22",
         "price": 88,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/columbia-united-states"
       },
       {
@@ -547,9 +547,9 @@
         "venue": "Bethel Woods Center for the Arts",
         "eventId": "tm-riley-green-2027-bethel-k7vgf_kkxvsto",
         "localDate": "2027-07-23",
-        "price": 79,
+        "price": 84,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/bethel-united-states"
       },
       {
@@ -560,7 +560,7 @@
         "localDate": "2027-07-24",
         "price": 80,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/mansfield-united-states"
       },
       {
@@ -569,9 +569,9 @@
         "venue": "Ford Center",
         "eventId": "tm-riley-green-2027-evansville-vv16azkfwxpza8acgv",
         "localDate": "2027-07-29",
-        "price": 79,
+        "price": 81,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:57.980Z",
+        "capturedAt": "2026-11-30T14:35:31.426Z",
         "path": "/artists/riley-green/tickets/evansville-united-states"
       }
     ]

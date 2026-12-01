@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { impactMarketplaceRuntimeConfig } from "../_impact-marketplace-config.js";
 
 function json(payload, status = 200) {
@@ -23,7 +24,13 @@ async function loadOperationalSummary(env) {
       if (!response.ok) throw new Error(`asset ${path} returned ${response.status}`);
       return response.json();
     };
-    const [artists, events] = await Promise.all([load("/data/artists.json"), load("/data/events.json")]);
+    const [artists, events] = await Promise.all([
+      load("/data/artists.json"),
+      fetchAllEvents(assets).then((rows) => {
+        if (rows === null) throw new Error("events could not be read from the shards or events.json");
+        return rows;
+      })
+    ]);
     const rows = Array.isArray(events) ? events : [];
     const providerFields = {
       seatgeek: ["seatgeek_url", "seatgeek"],

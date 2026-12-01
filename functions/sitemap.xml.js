@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "./_events-assets.js";
 import { TRUST_ROUTES, GUIDE_ROUTES, canonicalOrigin, isIndexableOrigin } from "./_route-metadata.js";
 import { deriveVenues } from "./_venues.js";
 import { deriveCities, slugify } from "./_cities.js";
@@ -31,6 +32,8 @@ function escapeXml(value) {
 }
 
 async function loadJsonAsset(env, pathname) {
+  // events.json is read from its shards: it is not guaranteed to be deployed.
+  if (pathname === "/data/events.json") return fetchAllEvents(env?.ASSETS);
   const response = await env?.ASSETS?.fetch(new Request(`https://assets.local${pathname}`));
   if (!response?.ok) return null;
   return response.json();

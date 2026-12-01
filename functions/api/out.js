@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { impactMarketplacePublicEnabled } from "../_impact-marketplace-config.js";
 import { browserIntentIdFromRequest } from "../_browser-intent.js";
 import { describeNavigation, isLikelyBot, isSelfReferredRedirect } from "../_bot-detection.js";
@@ -16,7 +17,6 @@ import {
 } from "../_funnel.js";
 
 const PLACEHOLDER_URL_PATTERN = /example\.com|placeholder|your-link|replace-me|localhost|127\.0\.0\.1/i;
-const EVENTS_JSON_PATH = "/data/events.json";
 const EVENTS_INDEX_JSON_PATH = "/data/events-index.json";
 const EVENTS_PARTITION_PATH_PREFIX = "/data/events/";
 const ARTISTS_JSON_PATH = "/data/artists.json";
@@ -4335,17 +4335,7 @@ function validateConfiguredRedirect(provider, value) {
 }
 
 async function loadEventsFromAssets(env) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return null;
-
-  try {
-    const response = await assets.fetch(new Request(`https://assets.local${EVENTS_JSON_PATH}`));
-    if (!response.ok) return null;
-    const data = await response.json();
-    return Array.isArray(data) ? data : null;
-  } catch (error) {
-    return null;
-  }
+  return fetchAllEvents(env?.ASSETS);
 }
 
 // A demoted artist (a `demoted` object on its artists.json record, written by

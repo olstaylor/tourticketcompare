@@ -27,7 +27,7 @@ public/
     guides-content.json      Guide content keyed by route
     events.json              Reviewed event records
     events/                  Generated per-artist partitions
-      _shards/               Generated contiguous slices of events.json (router reads these)
+      _shards/               Generated contiguous slices of events.json (every runtime function reads these, never events.json; it nears Cloudflare's 25 MiB per-file limit)
     events-index.json        Generated partition index
   og/                        Generated per-page Open Graph cards (1200x630 PNG)
   og-image.png               Shared Open Graph card, used where no per-page card exists

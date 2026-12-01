@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { organizerNames, eventEndDate } from "../_event-metadata.js";
 import { implausiblyLowAmongSites } from "../_price-outliers.js";
 import { isUpcomingShow, showStartMs } from "../_upcoming.js";
@@ -9,7 +10,6 @@ import {
   impactMarketplaceRuntimeConfig
 } from "../_impact-marketplace-config.js";
 
-const EVENTS_JSON_PATH = "/data/events.json";
 const ARTISTS_JSON_PATH = "/data/artists.json";
 const IN_FLIGHT_PROVIDER_REQUESTS = new Map();
 const IN_FLIGHT_ARTIST_DISCOVERY_REQUESTS = new Map();
@@ -67,18 +67,7 @@ function isValidDateISO(value) {
 }
 
 export async function loadEventsFromAssets(env) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return [];
-
-  try {
-    const req = new Request(`https://assets.local${EVENTS_JSON_PATH}`, { method: "GET" });
-    const res = await assets.fetch(req);
-    if (!res.ok) return [];
-    const data = await res.json();
-    return Array.isArray(data) ? data : [];
-  } catch (err) {
-    return [];
-  }
+  return (await fetchAllEvents(env?.ASSETS)) || [];
 }
 
 async function loadArtistsFromAssets(env) {

@@ -223,6 +223,7 @@ export const CTA_LOCATIONS = Object.freeze([
   "artist_cheapest",
   "empty_state",
   "comparison_hub",
+  "tours_hub",
   "guide_provider_pair",
   "venue_card",
   "city_card",

@@ -38,6 +38,7 @@ import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComp
 import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, ONSALE_RECENT_DAYS } from "./_onsale-calendar.js";
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
+import { eventLocalDateParts } from "./_event-local-date.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
@@ -796,6 +797,7 @@ async function resolveRoute(pathname, env) {
       .map((artist) => slugify(artist.slug));
     const hub = deriveToursHub(hubEvents, catalog, undefined, undefined, indexableSlugs);
     hub.cityRuns = deriveToursHubCityRuns(hubEvents, indexableSlugs);
+    hub.nextOnSaleHtml = renderToursHubNextOnSale(hubEvents, env, hub.artists.map((artist) => artist.artistSlug));
     return {
       type: "tours-hub",
       path,
@@ -5001,6 +5003,51 @@ function publishableFutureShowsUncached(events, now = Date.now()) {
     .sort((a, b) => showStartMs(a) - showStartMs(b));
 }
 
+// "Next on sale" strip on /tours/2027: the soonest show per artist that already
+// has a live seller button, rendered with the same card and gating the artist
+// pages use. Artists are limited to the hub list; sellers are never reordered
+// and nothing is ranked by commission. Fewer than TOURS_HUB_NEXT_MIN qualifying
+// artists omits the block rather than showing a thin one.
+const TOURS_HUB_NEXT_MAX = 6;
+const TOURS_HUB_NEXT_MIN = 3;
+export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs = [], year = TOURS_HUB_YEAR, now = null) {
+  const allowed = new Set([...hubArtistSlugs].map((slug) => slugify(slug)));
+  if (!allowed.size) return "";
+  const clock = Number.isFinite(now) ? now : Date.now();
+  const seatGeekAvailable = isSeatGeekConfigured(env);
+  const vividSeatsAvailable = isVividSeatsConfigured(env);
+  const marketplaceAvailability = Object.fromEntries(
+    IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)])
+  );
+  const seen = new Set();
+  const shows = [];
+  for (const show of publishableFutureShows(events, 5000, Number.isFinite(now) ? now : null)) {
+    if (shows.length >= TOURS_HUB_NEXT_MAX) break;
+    if (!allowed.has(show.artist_slug) || seen.has(show.artist_slug)) continue;
+    if (eventLifecycleHeld(show) || publicOnsalePending(show, clock)) continue;
+    if (eventLocalDateParts(show)?.year !== year) continue;
+    // A resale or marketplace lane, not just the plain Ticketmaster link every
+    // publishable date carries: the strip is a seller strip.
+    if (!serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }).some((spec) => spec.provider !== "ticketmaster")) continue;
+    seen.add(show.artist_slug);
+    shows.push(show);
+  }
+  if (shows.length < TOURS_HUB_NEXT_MIN) return "";
+  const asOf = formatVerificationDate(new Date(clock).toISOString().slice(0, 10));
+  return `<section id="next-on-sale" class="nested-panel" data-nosnippet><h2>Next on sale${
+    asOf ? `, as of ${escapeHtml(asOf)}` : ""
+  }</h2><p>${escapeHtml(`The soonest ${year} date for each of these artists with a checked ticket link. Open the artist for every date.`)}</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
+    .map((show) =>
+      renderShowCardServerHtml(show, seatGeekAvailable, true, vividSeatsAvailable, show.artist_name, marketplaceAvailability, show.artist_slug, {}, {
+        includeCopyLink: false,
+        showArtistName: true,
+        ctaLocation: "tours_hub",
+        supplementalHtml: anchor("View artist page", `/artists/${show.artist_slug}`, "text-link")
+      })
+    )
+    .join("")}</div></section>`;
+}
+
 function renderComparisonHubArtistCards(catalog, events = []) {
   // One publishable pass shared by every card. Counting per artist re-ran
   // publishableFutureShows over the whole events array once per catalog artist
@@ -6575,7 +6622,7 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${runsHtml}<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
+  )}</p>${hub.nextOnSaleHtml || ""}${runsHtml}<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
     `Artists with ${hub.year} dates`
   )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${collapsedGroupHtml(
     "About this list",

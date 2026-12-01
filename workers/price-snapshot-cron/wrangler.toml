@@ -8,3 +8,10 @@ workers_dev = false
 # .github/workflows/deploy-price-snapshot-cron.yml, never committed.
 [triggers]
 crons = ["25 * * * *"]
+
+# Keep each tick's JSON log line (lanes checked, dispatched or skipped) in the
+# Cloudflare dashboard: Workers > ttc-price-snapshot-cron > Logs. About 24
+# events a day, well inside the included Workers Logs allowance.
+[observability]
+enabled = true
+head_sampling_rate = 1

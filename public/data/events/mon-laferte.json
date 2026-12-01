@@ -520,7 +520,7 @@
         "event_id": "107447688",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-madrid-movistar-arena-palacio-de-los-deportes-13-1-2027/event/107447688",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -637,6 +637,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107685123",
+        "url": "https://www.stubhub.ie/mon-laferte-tickets-mexico-city-estadio-gnp-seguros-22-5-2027/event/107685123",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AfZk4SGkdYERbZ",
@@ -663,7 +670,8 @@
         "start": "2026-12-01T20:00:00Z",
         "end": "2027-05-23T03:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/mon-laferte-tickets-mexico-city-estadio-gnp-seguros-22-5-2027/event/107685123"
   },
   {
     "id": "tm-mon-laferte-2027-zapopan-g5dvz_pud06_8",
@@ -712,6 +720,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107685124",
+        "url": "https://www.stubhub.ie/mon-laferte-tickets-guadalajara-coliseo-gnp-seguros-estadio-3-de-marzo-29-5-2027/event/107685124",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dVZ_pUD06_8",
@@ -738,6 +753,7 @@
         "start": "2026-12-01T20:00:00Z",
         "end": "2027-05-30T03:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/mon-laferte-tickets-guadalajara-coliseo-gnp-seguros-estadio-3-de-marzo-29-5-2027/event/107685124"
   }
 ]

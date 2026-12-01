@@ -870,6 +870,13 @@
         "verified": true,
         "last_verified_at": "2026-12-01",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686391",
+        "url": "https://www.stubhub.ie/flans-san-jose-tickets-6-3-2027/event/107686391",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_K6lHlxQ",
@@ -880,7 +887,8 @@
     "organizer_names": [
       "AMPLIFY ENTERTAINMENT"
     ],
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "stubhub_international_url": "https://www.stubhub.ie/flans-san-jose-tickets-6-3-2027/event/107686391"
   },
   {
     "id": "tm-flans-2027-grand-prairie-z7r9jz1aaeaoe",

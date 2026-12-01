@@ -39,6 +39,7 @@ import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, O
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
 import { eventLocalDateParts } from "./_event-local-date.js";
+import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
@@ -72,10 +73,10 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge } from "./_price-wording.js";
+import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
-import { deriveEventPriceRange, fetchEventPriceRange } from "./_event-price-range.js";
+import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg } from "./_event-price-range.js";
 import { venueFactsFor } from "./_venue-facts.js";
 import { EVENT_INDEXED_COHORT_KEYS, deriveEventIndexingPilot, eventPagesIndexingEnabled } from "./_event-indexability.js";
 import { organizerNames, eventEndDate, validTicketLimit } from "./_event-metadata.js";
@@ -375,6 +376,10 @@ function fitMetaDescription(...candidates) {
 function showAnchorId(show) {
   const id = slugify(show?.id);
   return id ? `show-${id}` : "";
+}
+
+function showAnchorId_forId(id) {
+  return showAnchorId({ id });
 }
 
 async function loadCatalog(env) {
@@ -4613,8 +4618,15 @@ export function renderCityPageBody(route, events = [], options = {}) {
     );
   }
 
+  const cityCardIds = new Set((Array.isArray(events) ? events : []).map((event) => String(event?.id || "")));
+  const lastMinuteHtml = renderLastMinuteHtml(
+    deriveLastMinute(city.shows.filter((show) => cityCardIds.has(String(show.id))), Date.now()),
+    { id: "cityLastMinuteTitle" },
+    showAnchorId_forId
+  );
+
   return shell(
-    `${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -6209,7 +6221,10 @@ function renderCityPresaleLinksHtml(city, events, indexableArtistSlugs, now = Da
     if (items.length === CITY_PRESALE_LINK_LIMIT) break;
   }
   if (!items.length) return "";
-  return `<section class="nested-panel city-presales"><h2>${escapeHtml(`Presales for ${city.city} dates`)}</h2><ul class="guide-link-list">${items.join("")}</ul></section>`;
+  // Folded to one row: on a phone the open list pushed the first ticket button
+  // to ~990px. The links stay in the HTML.
+  const count = items.length;
+  return `<details class="nested-panel city-presales page-more"><summary>${escapeHtml(`Presales for ${city.city} dates (${count})`)}</summary><div class="page-more__body"><ul class="guide-link-list">${items.join("")}</ul></div></details>`;
 }
 
 // /on-sale: each artist's windows, the first few shown and the rest folded.
@@ -7155,7 +7170,9 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   const checkedText = checked.length > 1 ? `${checked.slice(0, -1).join(", ")} and ${checked[checked.length - 1]}` : checked[0];
   const foreignCurrency = ["UK", "GB", "United Kingdom"].includes(show?.country) && priced.some((spec) => spec.lane?.currency !== "GBP");
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}</div>`;
+  const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
+    ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
+  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}</div>`;
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7253,8 +7270,9 @@ export function eventPublishableLaneSlugs(event, env = {}) {
 // same figures the buttons print, compares one currency only, and does not
 // reorder anything: button order stays as it is, never by commission.
 // Keep in sync with lowestListedSpec in public/app.js.
-function lowestListedSpec(ctaSpecs) {
-  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0);
+function lowestListedSpec(ctaSpecs, show = null) {
+  const excludeVivid = vividNonUsBasis(show?.country);
+  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
   return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
@@ -7263,8 +7281,8 @@ function lowestListedSpec(ctaSpecs) {
 // The line naming the cheapest listed price on a card, only when two or more
 // buttons show one. What a price means ("starting prices only, not the final
 // total") is said once per board, in PRICE_SUMMARY, not on every card.
-const ctaCountLineHtml = (ctaSpecs) => {
-  const low = lowestListedSpec(ctaSpecs);
+const ctaCountLineHtml = (ctaSpecs, show = null) => {
+  const low = lowestListedSpec(ctaSpecs, show);
   // Owner-approved 2026-11-24: the line carries the lowest lane's own age and
   // says fees are unconfirmed, because no seller's fee basis is verified.
   return low
@@ -7333,7 +7351,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
         )
         .join("");
       const historyHtml = hasApprovedServerPriceSnapshot(show) ? renderPriceHistoryPanelHtml(artistSlug, show.id) : "";
-      ctaHtml = `${onsaleHtml}${ctaCountLineHtml(ctaSpecs)}<div class="provider-cta-group">${buttonsHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}`;
+      ctaHtml = `${onsaleHtml}${ctaCountLineHtml(ctaSpecs, show)}<div class="provider-cta-group">${buttonsHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}`;
     } else {
       ctaHtml = onsaleHtml;
     }
@@ -7368,7 +7386,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
         .join("");
       // The buttons are the only outbound links on the card — there is no
       // second "compare" link to double-count a click through.
-      const countHtml = ctaCountLineHtml(ctaSpecs);
+      const countHtml = ctaCountLineHtml(ctaSpecs, show);
       const historyHtml = hasApprovedServerPriceSnapshot(show)
         ? renderPriceHistoryPanelHtml(artistSlug, show.id)
         : "";
@@ -8163,10 +8181,21 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
   if (!range) return "";
   const fmt = (amount, currency) => formatServerPrice(amount, currency);
   const items = range.sites
-    .map((site) => `<li>${escapeHtml(`${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`)}</li>`)
+    .map((site) => {
+      const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
+      // One chart per site, in that site's own currency, only from its recorded
+      // days (never interpolated), and only with enough of them.
+      const pts = Array.isArray(site.points) ? site.points : [];
+      const chart = renderPriceChartSvg(pts, `${site.name} lowest listed price by day, ${site.firstDay} to ${site.lastDay}, ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)}`);
+      if (!chart) return `<li>${escapeHtml(text)}</li>`;
+      const first = pts[0];
+      const last = pts[pts.length - 1];
+      const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
+      return `<li>${escapeHtml(text)}<figure class="price-chart-figure">${chart}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure></li>`;
+    })
     .join("");
-  return `<section class="nested-panel" aria-labelledby="eventPriceRangeTitle"><h2 id="eventPriceRangeTitle">Listed price range since tracking began</h2><ul>${items}</ul><p class="disclosure-note">${escapeHtml(
-    "Each site's lowest listed price at its last check of the day, not final totals."
+  return `<section class="nested-panel" aria-labelledby="eventPriceRangeTitle"><h2 id="eventPriceRangeTitle">Listed price range since tracking began</h2><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+    "Each site's lowest listed price at its last check of the day, one point per day we recorded, not final totals. Gaps are days without a check, not price changes. Each site is charted in its own currency."
   )}</p></section>`;
 }
 
@@ -8636,10 +8665,15 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
           }
         )
       : "";
+    // Dates starting within 72 hours, named by day, time and city, linked to
+    // their own cards (see functions/_last-minute.js). Facts only.
+    const lastMinuteArtistHtml = isIndexableArtist
+      ? renderLastMinuteHtml(deriveLastMinute(shows, Date.now()), { id: "artistLastMinuteTitle", showArtist: false, showCity: true, compact: true }, showAnchorId_forId)
+      : "";
     const nextDatesHtml = `${shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : ""}${nextDatesTableHtml}`;
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -9431,8 +9465,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261127a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261127a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261201a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261201a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

@@ -232,7 +232,14 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
             const parts = [status, upstream].filter(Boolean);
             if (parts.length) detail = ` (${parts.join(", ")})`;
           } catch {
-            // An HTML gateway error still reports its actual HTTP status.
+            // The proxy always answers 502 with JSON, so a body that is not
+            // JSON came from a gateway in front of it (Cloudflare edge or
+            // runtime), not from impact.com. Say so, with only bounded,
+            // non-secret header fields, so an outage can be attributed.
+            const type = String(response.headers?.get?.("content-type") || "").split(";")[0].trim().slice(0, 40);
+            const server = String(response.headers?.get?.("server") || "").slice(0, 40);
+            const marks = [type && `content-type ${type}`, server && `server ${server}`].filter(Boolean);
+            detail = ` (non-JSON gateway response${marks.length ? `: ${marks.join(", ")}` : ""})`;
           }
         }
         return { ok: false, reason: `Impact Catalogs returned HTTP ${response.status}${detail}` };
@@ -606,8 +613,9 @@ async function selfTest() {
     assert.doesNotMatch(failure.reason, /secret-token/);
   }
   const gatewayFailure = await fetchArtistCatalog(config, "tl-1", proxyEnv,
-    async () => new Response("<html>gateway failure</html>", { status: 502 }), noSleep);
-  assert.equal(gatewayFailure.reason, "Impact Catalogs returned HTTP 502");
+    async () => new Response("<html>gateway failure</html>", { status: 502, headers: { "content-type": "text/html; charset=UTF-8", server: "cloudflare", "set-cookie": "secret-token" } }), noSleep);
+  assert.equal(gatewayFailure.reason, "Impact Catalogs returned HTTP 502 (non-JSON gateway response: content-type text/html, server cloudflare)");
+  assert.doesNotMatch(gatewayFailure.reason, /secret-token/);
   assert.equal(summary.proposed_rows[0].source, config.priceSource);
   assert.equal(summary.proposed_rows[0].event_date, "2027-07-09T19:00:00Z");
   const sql = buildSql([{ id: "x", artist_slug: "raye", event_id: "e1", provider: config.slug, low_price: 60, avg_price: null, high_price: null, currency: "GBP", inventory_count: 4, verified_at: "2026-07-13T00:00:00.000Z", expires_at: "2026-07-13T06:00:00.000Z", source: config.priceSource, event_date: "2027-07-09T19:00:00Z" }]);

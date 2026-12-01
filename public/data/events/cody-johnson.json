@@ -1137,5 +1137,59 @@
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387948",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387948/Cody-Johnson-tickets-Fri-Apr-30-2027-Ford-Center-IN"
+  },
+  {
+    "id": "tm-cody-johnson-2027-wichita-vv17bz_9gkyhowkl",
+    "artist_slug": "cody-johnson",
+    "artist_name": "Cody Johnson",
+    "event_name": "Cody Johnson",
+    "city": "Wichita",
+    "country": "United States Of America",
+    "venue": "INTRUST Bank Arena",
+    "datetime_iso": "2027-04-17T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600657C3C47D4DF",
+    "ticketmaster_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600657C3C47D4DF",
+        "discovery_event_id": "vv17bZ_9GkYHoWKL",
+        "url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_9GkYHoWKL",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
   }
 ]

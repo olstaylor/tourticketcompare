@@ -2947,5 +2947,58 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315394",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315394/Mico-tickets-Fri-Feb-19-2027-Cats-Cradle",
     "genre": "Rock"
+  },
+  {
+    "id": "tm-mico-2027-fayetteville-z7r9jz1aaaizd",
+    "artist_slug": "mico",
+    "artist_name": "Mico",
+    "event_name": "Mico w/ JOON",
+    "city": "Fayetteville",
+    "country": "United States Of America",
+    "venue": "Ozark Music Hall",
+    "datetime_iso": "2027-03-05T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAIZd",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIZd",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIZd",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAIZd",
+        "discovery_event_id": "Z7r9jZ1AAAIZd",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIZd",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIZd",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

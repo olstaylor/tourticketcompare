@@ -2286,5 +2286,275 @@
         "end": "2026-12-04T11:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkl-o1zv",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-06-13T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657AE180AE34",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-06-2027/event/3500657AE180AE34",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-06-2027/event/3500657AE180AE34",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657AE180AE34",
+        "discovery_event_id": "1AdfZ_9Gkl-O1zV",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-06-2027/event/3500657AE180AE34",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9Gkl-O1zV",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkl03ldz",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-06-15T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657AE44AB0C0",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-06-2027/event/3500657AE44AB0C0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-06-2027/event/3500657AE44AB0C0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657AE44AB0C0",
+        "discovery_event_id": "1AdfZ_9Gkl03ldZ",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-06-2027/event/3500657AE44AB0C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9Gkl03ldZ",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkljmh2s",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-06-16T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657AE6B9B3F1",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-16-06-2027/event/3500657AE6B9B3F1",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-16-06-2027/event/3500657AE6B9B3F1",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657AE6B9B3F1",
+        "discovery_event_id": "1AdfZ_9GklJmh2s",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-16-06-2027/event/3500657AE6B9B3F1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9GklJmh2s",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkltfdjk",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-06-18T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657AE953B706",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-18-06-2027/event/3500657AE953B706",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-18-06-2027/event/3500657AE953B706",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657AE953B706",
+        "discovery_event_id": "1AdfZ_9GkltfDjk",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-18-06-2027/event/3500657AE953B706",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9GkltfDjk",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-zurich-z698xzu3z16vpo08qw",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "venue": "Stadion Letzigrund",
+    "datetime_iso": "2027-07-17T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1591910772",
+    "ticketmaster_url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1591910772?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1591910772?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1591910772",
+        "discovery_event_id": "Z698xZu3Z16vpo08qw",
+        "url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1591910772?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZu3Z16vpo08qw",
+    "timezone": "Europe/Zurich",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T11:00:00Z"
   }
 ]

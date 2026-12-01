@@ -1300,5 +1300,59 @@
     "ticketmaster_discovery_event_id": "rZ7HnEZ1AfuEa0",
     "timezone": "America/New_York",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-josiah-queen-2027-columbus-vv1kfz_9ogg7l_qg",
+    "artist_slug": "josiah-queen",
+    "artist_name": "Josiah Queen",
+    "event_name": "Josiah Queen",
+    "city": "Columbus",
+    "country": "United States Of America",
+    "venue": "Ohio Expo Center & State Fair",
+    "datetime_iso": "2027-08-02T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0500657835AD974C",
+    "ticketmaster_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500657835AD974C",
+        "discovery_event_id": "vv1kfZ_9OgG7l_qG",
+        "url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kfZ_9OgG7l_qG",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T15:00:00Z"
   }
 ]

@@ -255,11 +255,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7540070",
-        "url": "https://www.ticketnetwork.com/en/p/7540070",
-        "verified": true,
-        "last_verified_at": "2026-11-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7540070",
@@ -272,7 +272,7 @@
     "ticketmaster_discovery_event_id": "1AbZkuoGkdeZ9hd",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7540070",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7540070/Bloc-Party-tickets-Mon-Nov-30-2026-3Arena-Dublin",
     "organizer_names": [
       "AMPHITHEATRE IRELAND",
@@ -332,7 +332,7 @@
         "event_id": "8330265",
         "url": "https://www.ticketnetwork.com/en/p/8330265",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -414,7 +414,7 @@
         "event_id": "8337023",
         "url": "https://www.ticketnetwork.com/en/p/8337023",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -502,7 +502,7 @@
         "event_id": "8337024",
         "url": "https://www.ticketnetwork.com/en/p/8337024",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -576,7 +576,7 @@
         "event_id": "8337025",
         "url": "https://www.ticketnetwork.com/en/p/8337025",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -656,7 +656,7 @@
         "event_id": "8337026",
         "url": "https://www.ticketnetwork.com/en/p/8337026",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -735,7 +735,7 @@
         "event_id": "8337027",
         "url": "https://www.ticketnetwork.com/en/p/8337027",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -816,7 +816,7 @@
         "event_id": "8338176",
         "url": "https://www.ticketnetwork.com/en/p/8338176",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -886,7 +886,7 @@
         "event_id": "8338175",
         "url": "https://www.ticketnetwork.com/en/p/8338175",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -956,7 +956,7 @@
         "event_id": "8338177",
         "url": "https://www.ticketnetwork.com/en/p/8338177",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1092,7 +1092,7 @@
         "event_id": "8374089",
         "url": "https://www.ticketnetwork.com/en/p/8374089",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

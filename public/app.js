@@ -2117,6 +2117,13 @@ const PRICE_DISCLOSURE =
 const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and your final total is set at checkout on the ticket site.";
 const LOWEST_FEE_NOTE = "fees not confirmed";
 const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+const VIVID_NON_US_NOTE =
+  "Vivid Seats prices for this event are in USD. Fees, ticket quantity and the checkout currency are not confirmed, so do not compare them with other sellers' prices.";
+const VIVID_US_BASIS_COUNTRIES = new Set(["us", "usa", "united states", "united states of america", "ca", "canada"]);
+function vividNonUsBasis(country) {
+  const value = String(country || "").trim().toLowerCase();
+  return Boolean(value) && !VIVID_US_BASIS_COUNTRIES.has(value);
+}
 const lowestFeeNote = (providerSlug) => (providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE);
 const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 const PRICE_HISTORY_LABEL = "Show price history";
@@ -2217,6 +2224,9 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   wrap.append(note);
   if (["GB", "GBR", "United Kingdom"].includes(displayCountry(show?.country)) && priced.some((spec) => spec.lane?.currency !== "GBP")) {
     text(wrap, "p", "This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.", "disclosure-note currency-note");
+  }
+  if (vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")) {
+    text(wrap, "p", VIVID_NON_US_NOTE, "disclosure-note currency-note");
   }
   return wrap;
 }
@@ -2415,8 +2425,9 @@ function renderPriceHistoryContent(panel, wrap, data) {
 // Names the lowest of two or more fresh listed prices on a card (owner-approved
 // 2026-11-16). One currency only; no reordering. Keep in sync with
 // lowestListedSpec in functions/[[path]].js.
-function lowestListedSpec(ctaSpecs) {
-  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0);
+function lowestListedSpec(ctaSpecs, show = null) {
+  const excludeVivid = vividNonUsBasis(show?.country);
+  const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
   return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
@@ -2574,7 +2585,7 @@ function renderShowCard(show, options = {}) {
       // line states how many checked ticket sites this date leads to; "compare"
       // is only used for two or more, because one site is not a comparison.
       // Keep in sync with ctaCountLabel in functions/[[path]].js.
-      const lowest = lowestListedSpec(ctaSpecs);
+      const lowest = lowestListedSpec(ctaSpecs, show);
       if (lowest) {
         const lowLine = document.createElement("p");
         lowLine.className = "provider-cta-lowest";

@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "artistSlug": "trivium",
   "artist": "Trivium",
   "artistPageIndexable": true,
@@ -11,12 +11,12 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-11-29T20:54:16.388Z",
-  "capturedTo": "2026-11-29T20:54:36.876Z",
-  "tourDates": 14,
+  "capturedFrom": "2026-12-01T02:08:35.291Z",
+  "capturedTo": "2026-12-01T02:09:10.879Z",
+  "tourDates": 13,
   "coverage": {
-    "marketCities": 12,
-    "pricedCities": 12,
+    "marketCities": 11,
+    "pricedCities": 11,
     "share": 1,
     "unpricedCities": [],
     "otherCountries": [
@@ -28,14 +28,14 @@
     ]
   },
   "low": {
-    "city": "Inglewood",
+    "city": "Denver",
     "country": "United States",
-    "venue": "YouTube Theater",
-    "eventId": "tm-trivium-2026-inglewood-vvg1iz_ceqwhij",
-    "localDate": "2026-12-04",
-    "price": 21.85,
+    "venue": "Mission Ballroom",
+    "eventId": "tm-trivium-2026-denver-z7r9jz1aazdby",
+    "localDate": "2026-12-13",
+    "price": 40.25,
     "currency": "USD",
-    "capturedAt": "2026-11-29T20:54:24.174Z"
+    "capturedAt": "2026-12-01T02:08:35.861Z"
   },
   "high": {
     "city": "Charlotte",
@@ -43,23 +43,23 @@
     "venue": "The Fillmore Charlotte",
     "eventId": "tm-trivium-2026-charlotte-g5evz_cufmier",
     "localDate": "2026-12-19",
-    "price": 161,
+    "price": 109.25,
     "currency": "USD",
-    "capturedAt": "2026-11-29T20:54:24.714Z"
+    "capturedAt": "2026-12-01T02:08:36.077Z"
   },
-  "median": 61.525000000000006,
-  "ratio": 7.3,
+  "median": 70.15,
+  "ratio": 2.7,
   "cities": [
     {
-      "city": "Inglewood",
+      "city": "Denver",
       "country": "United States",
-      "venue": "YouTube Theater",
-      "eventId": "tm-trivium-2026-inglewood-vvg1iz_ceqwhij",
-      "localDate": "2026-12-04",
-      "price": 21.85,
+      "venue": "Mission Ballroom",
+      "eventId": "tm-trivium-2026-denver-z7r9jz1aazdby",
+      "localDate": "2026-12-13",
+      "price": 40.25,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.174Z",
-      "path": "/artists/trivium/tickets/inglewood-united-states"
+      "capturedAt": "2026-12-01T02:08:35.861Z",
+      "path": "/artists/trivium/tickets/denver-united-states"
     },
     {
       "city": "Las Vegas",
@@ -67,21 +67,10 @@
       "venue": "Pearl Concert Theater at Palms Casino Resort",
       "eventId": "tm-trivium-2026-las-vegas-z7r9jz1a7j_4j",
       "localDate": "2026-12-03",
-      "price": 47.15,
+      "price": 41.4,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:36.876Z",
+      "capturedAt": "2026-12-01T02:09:10.879Z",
       "path": "/artists/trivium/tickets/las-vegas-united-states"
-    },
-    {
-      "city": "Phoenix",
-      "country": "United States",
-      "venue": "Arizona Financial Theatre",
-      "eventId": "tm-trivium-2026-phoenix-17k8v0g62douihb",
-      "localDate": "2026-12-02",
-      "price": 54.05,
-      "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.174Z",
-      "path": "/artists/trivium/tickets/phoenix-united-states"
     },
     {
       "city": "San Francisco",
@@ -89,43 +78,32 @@
       "venue": "The Masonic",
       "eventId": "tm-trivium-2026-san-francisco-g5vyz_2ejmndl",
       "localDate": "2026-12-05",
-      "price": 54.05,
+      "price": 43.7,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.408Z",
+      "capturedAt": "2026-12-01T02:08:35.494Z",
       "path": "/artists/trivium/tickets/san-francisco-united-states"
     },
     {
-      "city": "Denver",
+      "city": "Phoenix",
       "country": "United States",
-      "venue": "Mission Ballroom",
-      "eventId": "tm-trivium-2026-denver-z7r9jz1aazdby",
-      "localDate": "2026-12-13",
+      "venue": "Arizona Financial Theatre",
+      "eventId": "tm-trivium-2026-phoenix-17k8v0g62douihb",
+      "localDate": "2026-12-02",
       "price": 55.2,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.714Z",
-      "path": "/artists/trivium/tickets/denver-united-states"
+      "capturedAt": "2026-12-01T02:08:35.291Z",
+      "path": "/artists/trivium/tickets/phoenix-united-states"
     },
     {
-      "city": "Dallas",
+      "city": "Inglewood",
       "country": "United States",
-      "venue": "South Side Ballroom",
-      "eventId": "tm-trivium-2026-dallas-vvg1yz_cdoxznj",
-      "localDate": "2026-11-29",
-      "price": 58.65,
+      "venue": "YouTube Theater",
+      "eventId": "tm-trivium-2026-inglewood-vvg1iz_ceqwhij",
+      "localDate": "2026-12-04",
+      "price": 63.25,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:16.388Z",
-      "path": "/artists/trivium/tickets/dallas-united-states"
-    },
-    {
-      "city": "Pittsburgh",
-      "country": "United States",
-      "venue": "Citizens Live at The Wylie",
-      "eventId": "tm-trivium-2026-pittsburgh-17aov0g6cymqerk",
-      "localDate": "2026-12-18",
-      "price": 64.4,
-      "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.714Z",
-      "path": "/artists/trivium/tickets/pittsburgh-united-states"
+      "capturedAt": "2026-12-01T02:08:35.494Z",
+      "path": "/artists/trivium/tickets/inglewood-united-states"
     },
     {
       "city": "Omaha",
@@ -133,9 +111,9 @@
       "venue": "Steelhouse Omaha",
       "eventId": "tm-trivium-2026-omaha-17fzv0g6cxxpndr",
       "localDate": "2026-12-16",
-      "price": 71.3,
+      "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.714Z",
+      "capturedAt": "2026-12-01T02:08:35.861Z",
       "path": "/artists/trivium/tickets/omaha-united-states"
     },
     {
@@ -146,7 +124,7 @@
       "localDate": "2026-12-11",
       "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.408Z",
+      "capturedAt": "2026-12-01T02:08:35.861Z",
       "path": "/artists/trivium/tickets/reno-united-states"
     },
     {
@@ -157,7 +135,7 @@
       "localDate": "2026-12-15",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.714Z",
+      "capturedAt": "2026-12-01T02:08:35.861Z",
       "path": "/artists/trivium/tickets/tulsa-united-states"
     },
     {
@@ -166,10 +144,21 @@
       "venue": "Paramount Theatre",
       "eventId": "tm-trivium-2026-seattle-vvg1hz_2dp1x5t",
       "localDate": "2026-12-09",
-      "price": 87.4,
+      "price": 92,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.408Z",
+      "capturedAt": "2026-12-01T02:08:35.494Z",
       "path": "/artists/trivium/tickets/seattle-united-states"
+    },
+    {
+      "city": "Pittsburgh",
+      "country": "United States",
+      "venue": "Citizens Live at The Wylie",
+      "eventId": "tm-trivium-2026-pittsburgh-17aov0g6cymqerk",
+      "localDate": "2026-12-18",
+      "price": 105.8,
+      "currency": "USD",
+      "capturedAt": "2026-12-01T02:08:35.861Z",
+      "path": "/artists/trivium/tickets/pittsburgh-united-states"
     },
     {
       "city": "Charlotte",
@@ -177,9 +166,9 @@
       "venue": "The Fillmore Charlotte",
       "eventId": "tm-trivium-2026-charlotte-g5evz_cufmier",
       "localDate": "2026-12-19",
-      "price": 161,
+      "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-11-29T20:54:24.714Z",
+      "capturedAt": "2026-12-01T02:08:36.077Z",
       "path": "/artists/trivium/tickets/charlotte-united-states"
     }
   ],
@@ -188,17 +177,6 @@
     "siteLabel": "Vivid Seats",
     "cities": [
       {
-        "city": "Dallas",
-        "country": "United States",
-        "venue": "South Side Ballroom",
-        "eventId": "tm-trivium-2026-dallas-vvg1yz_cdoxznj",
-        "localDate": "2026-11-29",
-        "price": 49,
-        "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
-        "path": "/artists/trivium/tickets/dallas-united-states"
-      },
-      {
         "city": "Phoenix",
         "country": "United States",
         "venue": "Arizona Financial Theatre",
@@ -206,7 +184,7 @@
         "localDate": "2026-12-02",
         "price": 43,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/phoenix-united-states"
       },
       {
@@ -217,7 +195,7 @@
         "localDate": "2026-12-03",
         "price": 38,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.731Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/las-vegas-united-states"
       },
       {
@@ -226,9 +204,9 @@
         "venue": "YouTube Theater",
         "eventId": "tm-trivium-2026-inglewood-vvg1iz_ceqwhij",
         "localDate": "2026-12-04",
-        "price": 25,
+        "price": 35,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/inglewood-united-states"
       },
       {
@@ -237,9 +215,9 @@
         "venue": "Paramount Theatre",
         "eventId": "tm-trivium-2026-seattle-vvg1hz_2dp1x5t",
         "localDate": "2026-12-09",
-        "price": 94,
+        "price": 102,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/seattle-united-states"
       },
       {
@@ -248,9 +226,9 @@
         "venue": "Mission Ballroom",
         "eventId": "tm-trivium-2026-denver-z7r9jz1aazdby",
         "localDate": "2026-12-13",
-        "price": 50,
+        "price": 52,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/denver-united-states"
       },
       {
@@ -261,7 +239,7 @@
         "localDate": "2026-12-15",
         "price": 74,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/tulsa-united-states"
       },
       {
@@ -270,9 +248,9 @@
         "venue": "Citizens Live at The Wylie",
         "eventId": "tm-trivium-2026-pittsburgh-17aov0g6cymqerk",
         "localDate": "2026-12-18",
-        "price": 68,
+        "price": 79,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/pittsburgh-united-states"
       },
       {
@@ -281,9 +259,9 @@
         "venue": "The Fillmore Charlotte",
         "eventId": "tm-trivium-2026-charlotte-g5evz_cufmier",
         "localDate": "2026-12-19",
-        "price": 138,
+        "price": 131,
         "currency": "USD",
-        "capturedAt": "2026-11-29T20:58:04.730Z",
+        "capturedAt": "2026-11-30T14:33:27.817Z",
         "path": "/artists/trivium/tickets/charlotte-united-states"
       }
     ]

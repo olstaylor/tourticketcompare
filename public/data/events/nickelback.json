@@ -786,7 +786,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-knoxville-thompson-boling-arena-at-food-city-center-2-24-2027/production/7678913",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-knoxville-tennessee-02-24-2027/event/1B006545C68A363F",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -848,6 +848,11 @@
         "name": "VIP Packages Public Onsale",
         "start": "2026-10-16T14:00:00Z",
         "end": "2027-02-17T17:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "organizer_names": [

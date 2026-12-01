@@ -85,7 +85,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-tucson-linda-ronstadt-music-hall-2-13-2027--concerts-world-music/production/7593512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-tucson-arizona-02-13-2027/event/1900652E81BD370C",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -140,14 +140,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Thanksgiving/Cyber Monday Sale",
-        "start": "2026-11-26T17:00:00Z",
-        "end": "2026-12-01T06:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-atlanta-vvg1zz_k5zjmuk",
@@ -165,7 +158,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-atlanta-cobb-energy-performing-arts-centre-2-25-2027--concerts-world-music/production/7593526",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-atlanta-georgia-02-25-2027/event/0E006532C09AE346",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -217,14 +210,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8289131",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8289131/Flans-tickets-Thu-Feb-25-2027-Cobb-Energy-Performing-Arts-Centre",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "40 Años",
-        "start": "2026-11-26T15:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-charlotte-g5evz_3xf-_ej",
@@ -598,7 +584,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-los-angeles-orpheum-theatre---los-angeles-3-14-2027--concerts-world-music/production/7593618",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-los-angeles-california-03-14-2027/event/09006533ECB3F002",
-    "last_verified_at": "2026-11-18",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -650,14 +636,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8289136",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8289136/Flans-tickets-Sun-Mar-14-2027-Orpheum-Theatre-Los-Angeles",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Thanksgiving / Cyber Monday Sale",
-        "start": "2026-11-26T18:00:00Z",
-        "end": "2026-12-01T07:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-houston-g5diz_k6-kevr",
@@ -745,7 +724,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-mcallen-mcallen-performing-arts-center-5-30-2027--concerts-world-music/production/7593630",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-mcallen-texas-05-30-2027/event/3A00652F75893EB2",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -800,14 +779,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "40 Anos Offer",
-        "start": "2026-11-26T16:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-san-jose-g5vyz_k6lhlxq",

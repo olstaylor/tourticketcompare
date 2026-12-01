@@ -250,6 +250,14 @@ export const GUIDE_ROUTES = {
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-10-02",
     lastmod: "2026-11-20"
+  },
+  "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
+    title: "Which Ticket Sites Are Listed Here and What They Guarantee",
+    h1: "Which ticket sites are linked here, and what each one promises",
+    description: "The ticket sites linked from TourTicketCompare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.",
+    fullContent: true,
+    datePublished: "2026-12-01",
+    lastmod: "2026-12-01"
   }
 };
 

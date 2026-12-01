@@ -114,6 +114,10 @@
       "content_hash": "12b08ca336e0f4df",
       "content_updated_at": "2026-11-20"
     },
+    "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
+      "content_hash": "9c08a818943da1d8",
+      "content_updated_at": "2026-12-01"
+    },
     "/": {
       "content_hash": "53c843bb11ca2385",
       "content_updated_at": "2026-11-23"
@@ -255,6 +259,9 @@
     },
     "/guides/when-is-the-best-time-to-buy-concert-tickets": {
       "date_published": "2026-06-11"
+    },
+    "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
+      "date_published": "2026-12-01"
     },
     "/guides/why-ticket-prices-change": {
       "date_published": "2026-06-11"

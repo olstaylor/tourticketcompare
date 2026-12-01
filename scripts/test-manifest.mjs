@@ -114,6 +114,7 @@ export const STEPS = [
   { id: "test:tours-hub",                         lane: "quick",  run: "npm run test:tours-hub" },
   { id: "test:rumoured-tours",                    lane: "quick",  run: "npm run test:rumoured-tours" },
   { id: "test:worth-waiting",                     lane: "quick",  run: "npm run test:worth-waiting" },
+  { id: "test:onsale-snapshot",                   lane: "quick",  run: "npm run test:onsale-snapshot" },
   { id: "test:price-movers",                      lane: "quick",  run: "npm run test:price-movers" },
   { id: "test:my-shows",                          lane: "quick",  run: "npm run test:my-shows" },
   { id: "test:edge-cache",                        lane: "quick",  run: "npm run test:edge-cache" },

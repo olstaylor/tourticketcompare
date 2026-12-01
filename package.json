@@ -53,6 +53,7 @@
     "test:my-shows": "node scripts/my-shows.test.mjs",
     "test:edge-cache": "node scripts/edge-cache.test.mjs",
     "test:data-stories": "node scripts/data-stories.test.mjs",
+    "test:onsale-snapshot": "node scripts/onsale-snapshot.test.mjs",
     "test:price-drops": "node scripts/price-drop-posts.test.mjs",
     "report:price-drops": "node scripts/report-price-drops.mjs",
     "test:artist-city-research": "node scripts/artist-city-research.test.mjs",

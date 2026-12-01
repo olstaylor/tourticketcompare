@@ -1,7 +1,7 @@
 ---
-title: "Floor or seats at a stadium concert: how to choose"
-seo_title: "Stadium concert: floor or seats?"
-description: Floor can mean standing, reserved chairs or early entry, and a seat is a different deal. How to choose, and what to check on a listing before you pay.
+title: 'Floor or seats at a stadium concert: how to choose'
+seo_title: 'Stadium concert: floor or seats?'
+description: Are floor tickets worth it? Floor can mean standing, reserved chairs or early entry. What each costs beyond the price and what to check on a listing.
 summary: At a stadium show, the choice between the floor and a seat decides more than the view. It sets when you need to arrive, how long you stand, what an early-entry add-on is worth and how to read a resale listing. Here is how to weigh it before you compare prices.
 date: 2026-09-25
 updated: 2026-10-05

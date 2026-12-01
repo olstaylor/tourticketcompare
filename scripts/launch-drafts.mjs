@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 import { isUpcomingShow } from "../functions/_upcoming.js";
 import { eventLocalDateIso } from "../functions/_event-local-date.js";
 import { artistPageIndexable } from "../functions/_artist-indexability.js";
-import { eventLifecycleHeld, publicOnsalePending } from "../functions/_route-indexability.js";
+import { eventLifecycleHeld, eventPublishable, publicOnsalePending } from "../functions/_route-indexability.js";
 
 const SITE = "https://tourticketcompare.com";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -43,7 +43,7 @@ const link = (slug, campaign) => `${SITE}/artists/${slug}?utm_source=x&utm_mediu
 export function launchFacts({ artist, events, now = Date.now() }) {
   const slug = artist.slug;
   const upcoming = events
-    .filter((e) => e?.artist_slug === slug && !e.ticketmaster_status_code && !eventLifecycleHeld(e) && isUpcomingShow(e, now))
+    .filter((e) => e?.artist_slug === slug && !eventLifecycleHeld(e) && isUpcomingShow(e, now))
     .map((e) => ({ e, date: eventLocalDateIso(e) }))
     .filter((x) => x.date)
     .sort((a, b) => a.date.localeCompare(b.date) || String(a.e.id).localeCompare(String(b.e.id)));
@@ -51,11 +51,11 @@ export function launchFacts({ artist, events, now = Date.now() }) {
   for (const { e } of upcoming) if (e.city && !cities.includes(e.city)) cities.push(e.city);
   const pending = upcoming.filter(({ e }) => publicOnsalePending(e, now));
   const onsale = pending.map(({ e }) => Date.parse(e.public_onsale_at)).sort((a, b) => a - b)[0];
-  const withLink = upcoming.filter(({ e }) => e.ticketmaster_url || e.seatgeek_url || e.vividseats_url || Object.values(e.provider_links || {}).some((l) => l?.verified === true && l?.url)).length;
+  const withLink = upcoming.filter(({ e }) => eventPublishable(e, now)).length; // same gate the page uses for buttons
   const blockers = [];
   if (!upcoming.length) blockers.push("No upcoming dates in the data. Nothing to announce; do not post.");
   if (upcoming.length && !artistPageIndexable(artist, events, slug, now)) blockers.push("Artist page is not indexable yet. Wait until it is.");
-  if (upcoming.length && !withLink) blockers.push("No date carries a seller link yet. Wait for a verified link.");
+  if (upcoming.length && !withLink) blockers.push("No date has a publishable seller button yet (all before public on-sale, or no verified link). Wait.");
   return {
     slug,
     name: artist.name,
@@ -120,6 +120,8 @@ function selfTest() {
   const f = launchFacts({ artist, events, now });
   const noLink = launchFacts({ artist, events: [ev(1, "Los Angeles", { ticketmaster_url: "" })], now });
   const bey = launchFacts({ artist: { ...artist, slug: "beyonce", name: "Beyoncé" }, events: events.map((e) => ({ ...e, artist_slug: "beyonce" })), now });
+  const preOnsale = launchFacts({ artist, events: [ev(1, "Los Angeles", { public_onsale_at: "2027-01-15T15:00:00Z" })], now });
+  const resched = launchFacts({ artist, events: [ev(1, "Los Angeles", { ticketmaster_status_code: "rescheduled" })], now });
   const drafts = announceDrafts(f);
   const beyDrafts = announceDrafts(bey);
   const all = [...drafts, ...beyDrafts].map((d) => d.text).join("\n");
@@ -128,7 +130,9 @@ function selfTest() {
     [f.dateCount === 5 && f.cityCount === 5 && !f.cities.includes("Cancelled"), "counts upcoming dates and cities, skips cancelled"],
     [f.firstCity === "Los Angeles" && f.lastCity === "Rome" && f.firstDate === "2027-05-10", "first and last come from sorted venue-local dates"],
     [f.onsalePendingCount === 1 && f.nextPublicOnsaleUtc === "2027-01-15T15:00:00Z", "reports the pending public on-sale"],
-    [noLink.blockers.some((b) => /seller link/.test(b)), "no seller link blocks the drafts"],
+    [preOnsale.blockers.some((b) => /seller button/.test(b)), "dates all before public on-sale (Ticketmaster link only) block the drafts"],
+    [resched.dateCount === 1 && !resched.blockers.length, "a rescheduled date still counts"],
+    [noLink.blockers.some((b) => /seller button/.test(b)), "no seller link blocks the drafts"],
     [drafts.length === 1 && drafts[0].account === "@tourticketcomp", "a non-Beyoncé artist gets the official draft only"],
     [beyDrafts.length === 4 && beyDrafts.every((d) => d.text.startsWith("#ad ")), "Beyoncé gets four drafts, each opening with #ad"],
     [/Los Angeles, London, Paris, Berlin and more/.test(beyDrafts[2].text), "city list is capped at four then 'and more'"],

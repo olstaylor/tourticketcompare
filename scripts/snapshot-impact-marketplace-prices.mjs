@@ -614,7 +614,7 @@ async function selfTest() {
   for (const [body, expected] of [
     [{ status: "request_rejected", httpStatus: 429, error: "secret-token", message: "secret-token" }, " (request_rejected, upstream HTTP 429)"],
     [{ status: "request_failed", message: "secret-token" }, " (request_failed)"],
-    [{ status: "secret-token", httpStatus: "secret-token", error: "secret-token" }, ""]
+    [{ status: "secret-token", httpStatus: "secret-token", error: "secret-token" }, " (unrecognised JSON body: keys status/httpStatus/error)"]
   ]) {
     const failure = await fetchArtistCatalog(config, "tl-1", proxyEnv,
       async () => new Response(JSON.stringify(body), { status: 502 }), noSleep);

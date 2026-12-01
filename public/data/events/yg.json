@@ -169,7 +169,7 @@
         "event_id": 18327961,
         "url": "https://seatgeek.com/yg-tickets/oakland-california-oakland-arena-2026-12-19-8-pm/concert/18327961",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-11-28",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -190,21 +190,21 @@
         "event_id": "8075219",
         "url": "https://www.ticketnetwork.com/en/p/8075219",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8075219",
         "url": "https://www.ticketliquidator.com/tickets/8075219/YG-tickets-Sat-Dec-19-2026-Oakland-Arena",
         "verified": true,
-        "last_verified_at": "2026-11-27",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107684094",
         "url": "https://www.stubhub.ie/yg-oakland-tickets-12-19-2026/event/107684094",
         "verified": true,
-        "last_verified_at": "2026-11-26",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       }
     },

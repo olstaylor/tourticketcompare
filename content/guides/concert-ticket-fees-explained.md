@@ -1,7 +1,7 @@
 ---
-title: Concert Ticket Fees Explained
+title: 'Concert Ticket Fees Explained: What to Check'
 h1: What concert ticket fees should I check before buying?
-description: Know which concert-ticket charges to compare, how to read the order summary, and when a lower displayed price is not the lower final total.
+description: Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.
 status: published
 date_published: 2026-06-11
 sources:

@@ -1232,5 +1232,675 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock"
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-scarborough-1ku8vpq_ga1zw8c",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins: The Rats in a Cage Tour",
+    "city": "Scarborough",
+    "country": "Great Britain",
+    "venue": "Scarborough Open Air Theatre",
+    "datetime_iso": "2027-05-26T17:00:00Z",
+    "tour_name": "The Rats in a Cage Tour",
+    "ticketmaster_event_id": "350065699A03242D",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "350065699A03242D",
+        "discovery_event_id": "1ku8vPQ_GA1Zw8c",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ku8vPQ_GA1Zw8c",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Artist ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-02T12:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-nottingham-1adfz_9gkrqku1h",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins - The Rats In A Cage Tour",
+    "city": "Nottingham",
+    "country": "Great Britain",
+    "venue": "Motorpoint Arena Nottingham",
+    "datetime_iso": "2027-05-28T17:00:00Z",
+    "tour_name": "The Rats In A Cage Tour",
+    "ticketmaster_event_id": "3500657BDD4CD2BC",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657BDD4CD2BC",
+        "discovery_event_id": "1AdfZ_9GkRqKu1H",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9GkRqKu1H",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins - The Rats In A Cage Tour",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-05-29T17:00:00Z",
+    "tour_name": "The Rats In A Cage Tour",
+    "ticketmaster_event_id": "3500657BDDB0D31F",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657BDDB0D31F",
+        "discovery_event_id": "1AdfZ_9GkRqiuGL",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9GkRqiuGL",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Co-op Live",
+    "datetime_iso": "2027-05-31T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006564AF884003",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006564AF884003",
+        "discovery_event_id": "1AMZk40GkeRx7Zd",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZk40GkeRx7Zd",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Co-op Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Fan Club Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins - The Rats In A Cage Tour",
+    "city": "Cardiff",
+    "country": "Great Britain",
+    "venue": "Cardiff Castle",
+    "datetime_iso": "2027-06-01T17:00:00Z",
+    "tour_name": "The Rats In A Cage Tour",
+    "ticketmaster_event_id": "1F00656599093045",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F00656599093045",
+        "discovery_event_id": "G5vHZ_pp_eKvA",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_pp_eKvA",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)",
+      "DEPOT MARKETING LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Cuffe & Taylor Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Depot Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu-",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "OVO Hydro",
+    "datetime_iso": "2027-06-03T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3600657BBBF9ADA1",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3600657BBBF9ADA1",
+        "discovery_event_id": "1AdbZ_9GkmDXQU-",
+        "url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdbZ_9GkmDXQU-",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "DF CONCERTS LIMITED",
+      "SCOTTISH EVENT CAMPUS LIMITED"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "OVO Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "ViZ Fanclub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Gigs in Scotland Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins",
+    "city": "Belfast",
+    "country": "Great Britain",
+    "venue": "Ormeau Park",
+    "datetime_iso": "2027-06-05T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "38006579DCE62D5E",
+    "ticketmaster_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "38006579DCE62D5E",
+        "discovery_event_id": "1AzZk4yGkdjyxgr",
+        "url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AzZk4yGkdjyxgr",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "organizer_names": [
+      "BELSONIC LTD"
+    ],
+    "ticket_limit": 9,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Band VIP Presale",
+        "start": "2026-12-01T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "ViZ FanClub Presale",
+        "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-forest-brussels-z698xzg2z16v4nvopk",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins – The Rats in a Cage Tour",
+    "city": "Forest (Brussels)",
+    "country": "Belgium",
+    "venue": "Vorst Nationaal/Forest National",
+    "datetime_iso": "2027-06-16T16:30:00Z",
+    "tour_name": "The Rats in a Cage Tour",
+    "ticketmaster_event_id": "1563051953",
+    "ticketmaster_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1563051953",
+        "discovery_event_id": "Z698xZG2Z16v4NvoPK",
+        "url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZG2Z16v4NvoPK",
+    "timezone": "Europe/Brussels",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Live Nation"
+    ],
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7",
+    "artist_slug": "the-smashing-pumpkins",
+    "artist_name": "The Smashing Pumpkins",
+    "event_name": "The Smashing Pumpkins - The Rats In A Cage Tour",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "Ziggo Dome",
+    "datetime_iso": "2027-06-18T17:00:00Z",
+    "tour_name": "The Rats In A Cage Tour",
+    "ticketmaster_event_id": "395286804",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "395286804",
+        "discovery_event_id": "Z698xZbpZ1kC41kO7",
+        "url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1kC41kO7",
+    "timezone": "Europe/Amsterdam",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Alternative",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "Fanclub Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-02T11:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      },
+      {
+        "name": "MOJO Presale",
+        "start": "2026-12-03T09:00:00Z",
+        "end": "2026-12-03T21:00:00Z"
+      }
+    ]
   }
 ]

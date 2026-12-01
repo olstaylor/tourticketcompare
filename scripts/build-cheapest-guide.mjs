@@ -134,7 +134,7 @@ export function renderGuide(figures) {
     `description: "${description.replace(/"/g, "'")}"`,
     `summary: "${artist} ticket prices by date and site on ${nextDate}, and what prices did before ${runUp.shows} shows that have already played."`,
     `date: ${asOf}`,
-    "status: published",
+    `status: ${figures.status === "draft" ? "draft" : "published"}`,
     "tags:",
     "  - tour-data",
     "  - ticket-prices",

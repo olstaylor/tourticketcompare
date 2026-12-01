@@ -1,10 +1,10 @@
 {
   "artistSlug": "zach-bryan",
   "artist": "Zach Bryan",
-  "asOf": "2026-11-26",
+  "asOf": "2026-12-01",
   "currency": "USD",
-  "capturedFrom": "2026-11-26T19:02:00Z",
-  "capturedTo": "2026-11-26T22:39:00Z",
+  "capturedFrom": "2026-12-01T05:00:00Z",
+  "capturedTo": "2026-12-01T05:13:00Z",
   "pricePath": "",
   "current": {
     "pricedDates": 20,
@@ -19,6 +19,15 @@
         "country": "Canada",
         "venue": "BC Place",
         "localDate": "2027-07-27"
+      },
+      {
+        "eventId": "tm-zach-bryan-2027-edmonton-16v7z_43bg7l9tm",
+        "vividSeats": null,
+        "ticketNetwork": 50.6,
+        "city": "Edmonton",
+        "country": "Canada",
+        "venue": "Commonwealth Stadium / Stade du Commonwealth",
+        "localDate": "2027-07-31"
       },
       {
         "eventId": "tm-zach-bryan-2027-edmonton-1av7z_fgkw2fvlh",
@@ -46,15 +55,6 @@
         "country": "United States Of America",
         "venue": "Lucas Oil Stadium",
         "localDate": "2027-05-01"
-      },
-      {
-        "eventId": "tm-zach-bryan-2027-edmonton-16v7z_43bg7l9tm",
-        "vividSeats": null,
-        "ticketNetwork": 63.25,
-        "city": "Edmonton",
-        "country": "Canada",
-        "venue": "Commonwealth Stadium / Stade du Commonwealth",
-        "localDate": "2027-07-31"
       }
     ],
     "upcomingDates": 20
@@ -93,7 +93,7 @@
     "note": "Most comparisons were higher two days before the show than a month before. Several of these shows had lowest listings under $60, where a few dollars is a large percentage."
   },
   "sql": {
-    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-11-25T23:00Z, expires_at > 2026-11-26T23:00Z, low_price >= 10 (MIN_PLAUSIBLE_LISTED_PRICE); Vivid Seats and TicketNetwork only; read 26 Nov 2026",
+    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-11-30T00:00Z (all rows read were verified 1 Dec 2026 05:00-05:14 UTC), shows after 2026-12-01 only, low_price >= 10 (MIN_PLAUSIBLE_LISTED_PRICE); Vivid Seats and TicketNetwork only; read 1 Dec 2026",
     "runUp": "provider_pricing_daily (low_price_last): Vivid Seats + TicketNetwork, USD, shows before 2026-11-21; isolated spikes dropped (functions/_price-outliers.js rule); reading nearest 30 days out within 21-40 days vs nearest 2 days out within 0-4 days; same show, same site"
   }
 }

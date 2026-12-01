@@ -364,7 +364,7 @@
     "city": "Newcastle Upon Tyne",
     "country": "Great Britain",
     "venue": "Utilita Arena Newcastle",
-    "datetime_iso": "2026-12-13T18:00:00Z",
+    "datetime_iso": "2026-12-13T18:30:00Z",
     "tour_name": "The Singles Tour",
     "ticketmaster_event_id": "1F0064B5F96084AC",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-newcastle-upon-tyne-13-12-2026/event/1F0064B5F96084AC",
@@ -372,7 +372,7 @@
     "vividseats_url": "https://www.vividseats.com/culture-club-tickets-newcastle-upon-tyne-utilita-arena-newcastle-12-13-2026/production/7068019",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-newcastle-upon-tyne-13-12-2026/event/1F0064B5F96084AC",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

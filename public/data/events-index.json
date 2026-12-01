@@ -55274,7 +55274,7 @@
     "country": "Great Britain",
     "city": "Liverpool",
     "venue": "Liverpool Philharmonic Hall",
-    "datetime_iso": "2027-02-20T19:00:00Z",
+    "datetime_iso": "2027-02-20T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -62093,7 +62093,7 @@
     "datetime_iso": "2027-05-15T18:30:00Z",
     "timezone": "Europe/Madrid",
     "tour_name": "The Greatest Show On Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-sevilla-z698xz2qz1k0efyqs",
@@ -62105,7 +62105,7 @@
     "datetime_iso": "2027-05-22T18:30:00Z",
     "timezone": "Europe/Madrid",
     "tour_name": "The Greatest Show On Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-london-1adfz_4gkbq3_od",
@@ -72182,7 +72182,7 @@
     "country": "Great Britain",
     "city": "Newcastle Upon Tyne",
     "venue": "Utilita Arena Newcastle",
-    "datetime_iso": "2026-12-13T18:00:00Z",
+    "datetime_iso": "2026-12-13T18:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Singles Tour",
     "status": "on-sale"
@@ -73070,7 +73070,7 @@
     "country": "Switzerland",
     "city": "Zürich",
     "venue": "Hallenstadion",
-    "datetime_iso": "2026-12-07T19:00:00Z",
+    "datetime_iso": "2026-12-07T18:30:00Z",
     "timezone": "Europe/Zurich",
     "tour_name": "The Wow! Signal Europa Tour",
     "status": "on-sale"
@@ -73082,7 +73082,7 @@
     "country": "Switzerland",
     "city": "Zürich",
     "venue": "Hallenstadion",
-    "datetime_iso": "2026-12-08T19:00:00Z",
+    "datetime_iso": "2026-12-08T18:30:00Z",
     "timezone": "Europe/Zurich",
     "tour_name": "The Wow! Signal Europa Tour",
     "status": "on-sale"
@@ -73241,7 +73241,7 @@
     "datetime_iso": "2027-05-23T03:00:00Z",
     "timezone": "America/Mexico_City",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-mon-laferte-2027-zapopan-g5dvz_pud06_8",
@@ -73253,7 +73253,7 @@
     "datetime_iso": "2027-05-30T03:00:00Z",
     "timezone": "America/Mexico_City",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-mat-kearney-2027-ventura-z7r9jz1aaakg7",
@@ -75365,6 +75365,6 @@
     "datetime_iso": "2027-11-27T21:30:00Z",
     "timezone": "Australia/Adelaide",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   }
 ]

@@ -169,7 +169,7 @@
     "city": "Zürich",
     "country": "Switzerland",
     "venue": "Hallenstadion",
-    "datetime_iso": "2026-12-07T19:00:00Z",
+    "datetime_iso": "2026-12-07T18:30:00Z",
     "tour_name": "The Wow! Signal Europa Tour",
     "ticketmaster_event_id": "268683083",
     "ticketmaster_url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us",
@@ -177,7 +177,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -250,7 +250,7 @@
     "city": "Zürich",
     "country": "Switzerland",
     "venue": "Hallenstadion",
-    "datetime_iso": "2026-12-08T19:00:00Z",
+    "datetime_iso": "2026-12-08T18:30:00Z",
     "tour_name": "The Wow! Signal Europa Tour",
     "ticketmaster_event_id": "1125567705",
     "ticketmaster_url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/1125567705?language=en-us",
@@ -258,7 +258,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/1125567705?language=en-us",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -796,7 +796,7 @@
     "vividseats_url": "https://www.vividseats.com/muse-tickets-leeds-roundhay-park-6-27-2027/production/7834672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/american-express-presents-roundhay-festival-muse-leeds-27-06-2027/event/1F0065659F0A3775",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -854,7 +854,7 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "organizer_names": [
-      "AEG PRESENTS LTD"
+      "AEG PRESENTS"
     ],
     "ticket_limit": 6,
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8365852",

@@ -1226,7 +1226,7 @@
     "vividseats_url": "https://www.vividseats.com/greta-van-fleet-tickets-philadelphia-xfinity-mobile-arena-3-10-2027/production/7642134",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-philadelphia-pennsylvania-03-10-2027/event/3000653D190391F0",
-    "last_verified_at": "2026-11-19",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1290,11 +1290,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-15T14:00:00Z",
         "end": "2027-03-03T04:55:00Z"
-      },
-      {
-        "name": "Black Friday/ Cyber Monday",
-        "start": "2026-11-26T05:01:00Z",
-        "end": "2026-12-01T04:59:00Z"
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/greta-van-fleet-philadelphia-tickets-3-10-2027/event/107671869",
@@ -3383,7 +3378,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-saint-louis-missouri-07-14-2027/event/0600653DD9C7F1B4",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3438,11 +3433,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-15T15:00:00Z",
         "end": "2027-07-07T04:55:00Z"
-      },
-      {
-        "name": "Black Friday/Cyber Monday Special",
-        "start": "2026-11-26T14:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
       }
     ],
     "organizer_names": [

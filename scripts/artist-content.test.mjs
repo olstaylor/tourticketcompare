@@ -264,7 +264,17 @@ assert(
   !faq.some(([question]) => /prices can i see/i.test(question)),
   "the authored pricing question is superseded by the shared help component"
 );
-assert(faq.some(([question]) => question === "Is TourTicketCompare official?"), "authored questions the page does not answer are kept");
+assert(
+  !faq.some(([question]) => /is tourticketcompare official|ticket link is real/i.test(question)),
+  "the identical trust questions are dropped: the page states them once"
+);
+assert(
+  faq.some(([question]) => question === "What should I check before buying Harry Styles tickets?") ||
+    artistFaqEntries({ name: "Harry Styles", faq: [{ question: "What should I check before buying Harry Styles tickets?", answer: "The date, venue and total." }] }, bigStatus, options).some(
+      ([question]) => question === "What should I check before buying Harry Styles tickets?"
+    ),
+  "authored questions the page does not answer are kept"
+);
 faq.forEach(([question, answer]) => assertCopySafe(`${question} ${answer}`, "faq entry"));
 
 const pickEntry = faq.find(([question]) => question === "Which Harry Styles date should I pick?");

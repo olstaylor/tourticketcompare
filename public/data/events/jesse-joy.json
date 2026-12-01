@@ -1677,7 +1677,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "00006563E0BFD12F",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-06-04-8-pm/concert/18741009",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
@@ -1693,11 +1693,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18741009,
+        "url": "https://seatgeek.com/jesse-joy-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-06-04-8-pm/concert/18741009",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

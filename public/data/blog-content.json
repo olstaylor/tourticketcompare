@@ -11,7 +11,7 @@
       "summary": "TourTicketCompare compared the lowest listed resale price for 1,039 shows in 2027, each site against itself, between its first week on record and 18 to 24 November 2026. Prices were lower at 54% of comparisons and higher at 33%. Gracie Abrams and Harry Styles dates fell by about a third; Olivia Rodrigo's rose by nearly half.",
       "datePublished": "2026-12-01",
       "dateModified": "2026-12-01",
-      "status": "draft",
+      "status": "published",
       "author": "TourTicketCompare",
       "tags": [
         "ticket-prices",
@@ -4576,12 +4576,12 @@
     {
       "slug": "tour-data",
       "label": "Tour Data",
-      "postCount": 26
+      "postCount": 27
     },
     {
       "slug": "ticket-prices",
       "label": "Ticket Prices",
-      "postCount": 11
+      "postCount": 12
     },
     {
       "slug": "how-we-work",

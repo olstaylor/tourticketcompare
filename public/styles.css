@@ -3427,3 +3427,33 @@ code {
   box-sizing: border-box;
   font-weight: 700;
 }
+
+/* "Playing in the next 3 days" jump list (functions/_last-minute.js): one
+   44px+ tap row per show, to that date's own card. */
+.last-minute {
+  margin: 14px 0;
+  padding: 12px 14px 10px;
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--green);
+  border-radius: var(--radius-md);
+  background: var(--green-soft);
+}
+.last-minute h2 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.25; }
+.last-minute ul { margin: 0; padding: 0; list-style: none; }
+.last-minute li + li { border-top: 1px solid var(--line-strong); }
+.last-minute li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "when go" "what go";
+  column-gap: 12px;
+  align-items: center;
+  min-height: 48px;
+  padding: 6px 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+.last-minute li strong { grid-area: when; font-size: .95rem; }
+.last-minute li span { grid-area: what; font-size: .9rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+.last-minute li em { grid-area: go; font-style: normal; font-weight: 700; font-size: .9rem; color: var(--green); text-decoration: underline; }
+.last-minute-note { margin: 6px 0 0; font-size: .85rem; color: var(--ink-soft); }
+.last-minute-note a { display: inline-block; min-height: 44px; line-height: 44px; font-weight: 700; }

@@ -2032,5 +2032,59 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8365093",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365093/Journey-tickets-Fri-Apr-23-2027-Tahoe-Blue-Event-Center"
+  },
+  {
+    "id": "tm-journey-2027-las-vegas-1a9zk4ygkeyhgmz",
+    "artist_slug": "journey",
+    "artist_name": "Journey",
+    "event_name": "Journey",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "The Cosmopolitan of Las Vegas",
+    "datetime_iso": "2027-01-01T05:45:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579B06CCDF8",
+    "ticketmaster_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579B06CCDF8",
+        "discovery_event_id": "1A9Zk4yGkeYhGMz",
+        "url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4yGkeYhGMz",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-02T18:00:00Z"
   }
 ]

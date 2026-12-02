@@ -2010,7 +2010,7 @@
       {
         "type": "section",
         "title": "What the Buyer Guarantee does not cover",
-        "content": "SeatGeek lists what the guarantee generally excludes:\n\n- Buying the wrong tickets by mistake.\n- Not being able to go any more.\n- Lineup, performer or schedule changes that are not a cancellation.\n- Being refused entry for venue rules, age limits or behaviour.\n- Travel, hotel, parking and other costs around the event.\n\nMost complaints that SeatGeek \"isn't legit\" come from this list, a postponed show, or a resale price well above face value. None of those mean the tickets were fake."
+        "content": "SeatGeek lists what the guarantee generally excludes:\n\n- Buying the wrong tickets by mistake.\n- Not being able to go any more.\n- Lineup, performer or schedule changes that are not a cancellation.\n- Being refused entry for venue rules, age limits or behaviour.\n- Travel, hotel, parking and other costs around the event.\n\nA high resale price or a refused refund for a postponed show does not, by itself, mean the tickets were fake."
       },
       {
         "type": "section",
@@ -2025,7 +2025,7 @@
       {
         "type": "section",
         "title": "\"My tickets haven't arrived yet\"",
-        "content": "A late-looking delivery is often normal. SeatGeek says some tickets appear within minutes, but others are released closer to the event, often 24 to 48 hours before it starts. Some venues also require delivery through their own platform, such as AXS, so the tickets appear in that app rather than in SeatGeek. The delivery destination is shown before checkout and cannot be changed afterwards.\n\nIf the event is close and nothing has arrived, contact SeatGeek directly; late delivery is one of the things the Buyer Guarantee covers."
+        "content": "A late-looking delivery is often normal. SeatGeek says some tickets appear within minutes, but others are released closer to the event, often 24 to 48 hours before it starts. Some venues also require delivery through their own platform, such as AXS, so the tickets appear in that app rather than in SeatGeek. The delivery destination is shown before checkout and cannot be changed afterwards.\n\n1. Open **Tickets** in your SeatGeek account and check the delivery method in the order details.\n2. If the order uses a third-party mobile transfer, sign in directly to the named provider, such as Ticketmaster or AXS, using the email address from your SeatGeek order. SeatGeek [cannot resend third-party transfer emails](https://support.seatgeek.com/hc/en-us/articles/49606763441555-Can-SeatGeek-resend-my-tickets-or-transfer-email). If you already accepted the transfer, the tickets stay in that provider's app or account.\n3. If you still cannot find the tickets and the event is close, choose **Contact Support** from the [order details in SeatGeek](https://support.seatgeek.com/hc/en-us/articles/360007287753-How-do-I-contact-SeatGeek-customer-service). Use the contact options shown there rather than calling a number from a search result."
       },
       {
         "type": "section",
@@ -2067,6 +2067,18 @@
         "publisher": "SeatGeek Help Center",
         "url": "https://support.seatgeek.com/hc/en-us/articles/360058426253-How-and-when-will-my-tickets-be-delivered",
         "lastChecked": "2026-09-25"
+      },
+      {
+        "name": "Can SeatGeek resend my tickets or transfer email?",
+        "publisher": "SeatGeek Help Center",
+        "url": "https://support.seatgeek.com/hc/en-us/articles/49606763441555-Can-SeatGeek-resend-my-tickets-or-transfer-email",
+        "lastChecked": "2026-12-02"
+      },
+      {
+        "name": "How do I contact SeatGeek customer service?",
+        "publisher": "SeatGeek Help Center",
+        "url": "https://support.seatgeek.com/hc/en-us/articles/360007287753-How-do-I-contact-SeatGeek-customer-service",
+        "lastChecked": "2026-12-02"
       },
       {
         "name": "What are the signs of a scam?",

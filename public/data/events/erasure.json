@@ -119,6 +119,13 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8397813",
+        "url": "https://www.ticketliquidator.com/tickets/8397813/Erasure-tickets-Mon-Apr-26-2027-Windsor-Hall-At-Bournemouth-International-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "15dbZ_Kx7jxjo",
@@ -130,7 +137,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397813"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397813",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397813/Erasure-tickets-Mon-Apr-26-2027-Windsor-Hall-At-Bournemouth-International-Centre"
   },
   {
     "id": "tm-erasure-2027-liverpool-1amzkfugkdiq68r",

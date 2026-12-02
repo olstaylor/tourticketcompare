@@ -46,8 +46,7 @@ function fakeDb() {
           } else if (/^UPDATE price_alert_subscriptions SET confirm_sent_at/.test(q)) {
             subs.get(`${st.a[1]}|${st.a[2]}`).confirm_sent_at = st.a[0];
           } else if (/^UPDATE price_alert_subscriptions SET status = 'confirmed'/.test(q)) {
-            const row = [...subs.values()].find((r) => r.confirm_token === st.a[1] && r.status === "pending");
-            if (row) { row.status = "confirmed"; row.confirmed_at = st.a[0]; }
+            for (const row of subs.values()) if (row.email === st.a[1] && row.status === "pending" && row.created_at >= st.a[2]) { row.status = "confirmed"; row.confirmed_at = st.a[0]; }
           }
           return {};
         },

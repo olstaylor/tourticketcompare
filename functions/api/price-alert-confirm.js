@@ -1,5 +1,5 @@
-import { EMAIL_ALERT_SCHEMA_STATEMENTS } from "../_email-alerts.js";
-import { PRICE_ALERT_SCHEMA_STATEMENTS, PRICE_ALERT_CAPS, isConfirmToken } from "../_price-alerts.js";
+import { PRICE_ALERT_CAPS, isConfirmToken } from "../_price-alerts.js";
+import { getDb, ensureSchema } from "../_subscriber.js";
 
 // Confirm a price alert, from the button in the confirmation email
 // (functions/api/price-alert.js).
@@ -38,10 +38,10 @@ export async function onRequestGet({ request }) {
 export async function onRequestPost({ request, env }) {
   const token = tokenFrom(request);
   if (!token) return page("invalid");
-  const db = env?.DEMAND_DB && typeof env.DEMAND_DB.prepare === "function" ? env.DEMAND_DB : null;
+  const db = getDb(env);
   if (!db) return page("unavailable");
   try {
-    for (const sql of [...EMAIL_ALERT_SCHEMA_STATEMENTS, ...PRICE_ALERT_SCHEMA_STATEMENTS]) await db.prepare(sql).run();
+    await ensureSchema(db);
     const row = await db
       .prepare("SELECT email, event_id, status, created_at FROM price_alert_subscriptions WHERE confirm_token = ?1")
       .bind(token)
@@ -50,9 +50,12 @@ export async function onRequestPost({ request, env }) {
     if (row.status === "confirmed") return page("done");
     const age = Date.now() - Date.parse(row.created_at);
     if (!(age >= 0 && age <= PRICE_ALERT_CAPS.confirmValidDays * 86400000)) return page("invalid");
+    // One confirmation covers every request this address made (for example
+    // all the shows saved from My shows): the link proves the mailbox is theirs.
+    const validFrom = new Date(Date.now() - PRICE_ALERT_CAPS.confirmValidDays * 86400000).toISOString();
     await db
-      .prepare("UPDATE price_alert_subscriptions SET status = 'confirmed', confirmed_at = ?1 WHERE confirm_token = ?2 AND status = 'pending'")
-      .bind(new Date().toISOString(), token)
+      .prepare("UPDATE price_alert_subscriptions SET status = 'confirmed', confirmed_at = ?1 WHERE email = ?2 AND status = 'pending' AND created_at >= ?3")
+      .bind(new Date().toISOString(), row.email, validFrom)
       .run();
     return page("done");
   } catch {

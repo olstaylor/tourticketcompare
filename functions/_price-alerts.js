@@ -70,6 +70,7 @@ const INDEPENDENCE = "TourTicketCompare is an independent fan site, not affiliat
 
 export const confirmUrl = (token) => `${SITE_URL}/api/price-alert-confirm?t=${token}`;
 export const unsubscribeUrl = (token) => `${SITE_URL}/api/unsubscribe?t=${token}`;
+export const deleteDataUrl = (token) => `${SITE_URL}/api/my-data?t=${token}`;
 
 /** Confirmation email: nothing else is sent until this is confirmed. */
 export function buildConfirmEmail({ showLabel, confirmToken, unsubscribeToken, postalAddress }) {
@@ -78,10 +79,10 @@ export function buildConfirmEmail({ showLabel, confirmToken, unsubscribeToken, p
   const unsubscribe = unsubscribeUrl(unsubscribeToken);
   const intro = `Someone entered this address on TourTicketCompare to get an email when the lowest listed ticket price drops for ${showLabel}. If that was you, confirm below. If not, ignore this email and nothing will be sent.`;
   const why = `You get this once. The confirm link works for ${PRICE_ALERT_CAPS.confirmValidDays} days.`;
-  const text = [intro, "", `Confirm: ${confirm}`, "", why, "", "--", `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, INDEPENDENCE, postalAddress].join("\n");
+  const text = [intro, "", `Confirm: ${confirm}`, "", why, "", "--", `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, `Delete the information we hold about you: ${deleteDataUrl(unsubscribeToken)}`, INDEPENDENCE, postalAddress].join("\n");
   const html = shell(subject, `<p style="margin:0 0 16px">${escapeHtml(intro)}</p>${button(confirm, "Confirm price alert")}`, [
     escapeHtml(why),
-    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a>.`,
+    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a> or <a href="${escapeHtml(deleteDataUrl(unsubscribeToken))}" style="color:#555">delete the information we hold about you</a>.`,
     escapeHtml(INDEPENDENCE),
     escapeHtml(postalAddress)
   ]);
@@ -124,10 +125,10 @@ export function buildPriceDropEmail({ drop, unsubscribeToken, postalAddress }) {
   url.searchParams.set("utm_campaign", "price_alert");
   const why = `You asked for price emails for this show and confirmed by email. We send at most ${PRICE_ALERT_CAPS.perAddressPerWeek} a week.`;
   const unsubscribe = unsubscribeUrl(unsubscribeToken);
-  const text = [line, captured, "", `See this show: ${url}`, "", caveat, "", "--", why, `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, INDEPENDENCE, postalAddress].join("\n");
+  const text = [line, captured, "", `See this show: ${url}`, "", caveat, "", "--", why, `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, `Delete the information we hold about you: ${deleteDataUrl(unsubscribeToken)}`, INDEPENDENCE, postalAddress].join("\n");
   const html = shell(subject, `<p style="margin:0 0 8px">${escapeHtml(line)}</p><p style="margin:0 0 16px;font-size:14px;color:#555">${escapeHtml(captured)}</p>${button(url.toString(), `See ${drop.artist} in ${drop.city}`)}<p style="margin:0 0 16px;font-size:14px">${escapeHtml(caveat)}</p>`, [
     escapeHtml(why),
-    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a>.`,
+    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a> or <a href="${escapeHtml(deleteDataUrl(unsubscribeToken))}" style="color:#555">delete the information we hold about you</a>.`,
     escapeHtml(INDEPENDENCE),
     escapeHtml(postalAddress)
   ]);

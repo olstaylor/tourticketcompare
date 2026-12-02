@@ -204,7 +204,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","seatgeek"],
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-02"
   },
   "/guides/is-ticket-liquidator-legit": {
     title: "Is Ticket Liquidator Legit? Guarantee and Refunds",

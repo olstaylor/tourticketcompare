@@ -1416,6 +1416,15 @@ summary {
     box-shadow 160ms ease;
 }
 
+/* Seller buttons open in a new tab. Give screen readers that cue without
+   changing what sighted visitors see: the pseudo-element is empty and out of
+   the flex flow, and carries only the spoken alternative. Browsers without
+   the "content: x / alt" syntax drop the rule and render as before. */
+.provider-cta[target="_blank"]::after {
+  content: "" / ", opens in a new tab";
+  position: absolute;
+}
+
 .provider-cta:hover,
 .provider-cta:focus-visible {
   transform: translateY(-1px);

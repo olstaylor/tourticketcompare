@@ -1430,13 +1430,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107689541",
+        "url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqiuGL",
     "timezone": "Europe/London",
     "status": "announced",
     "public_onsale_at": "2026-12-04T10:00:00Z",
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -1485,6 +1493,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107689570",
+        "url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-manchester-co-op-live-31-5-2027/event/107689570",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZk40GkeRx7Zd",
@@ -1512,7 +1527,8 @@
         "start": "2026-12-02T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-manchester-co-op-live-31-5-2027/event/107689570"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva",
@@ -1561,6 +1577,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107689598",
+        "url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-cardiff-cardiff-castle-1-6-2027/event/107689598",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_pp_eKvA",
@@ -1609,7 +1632,8 @@
         "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-cardiff-cardiff-castle-1-6-2027/event/107689598"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu-",
@@ -1658,6 +1682,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107689599",
+        "url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-glasgow-ovo-hydro-arena-glasgow-3-6-2027/event/107689599",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdbZ_9GkmDXQU-",
@@ -1696,7 +1727,8 @@
         "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-glasgow-ovo-hydro-arena-glasgow-3-6-2027/event/107689599"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr",

@@ -2285,11 +2285,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "106969160",
-        "url": "https://www.stubhub.ie/doja-cat-new-york-tickets-12-1-2026/event/106969160",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -2303,7 +2303,7 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/doja-cat-new-york-tickets-12-1-2026/event/106969160",
+    "stubhub_international_url": "",
     "ticketliquidator_url": "",
     "presales": [
       {

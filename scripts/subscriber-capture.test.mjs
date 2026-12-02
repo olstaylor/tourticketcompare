@@ -109,9 +109,24 @@ const db = newDb();
   const live = await (await call(db2, good, env)).json();
   assert(live.emailSent === true && sent.length === 1, "live provider sends exactly one confirmation for the batch");
   assert(sent[0].to[0] === "fan@example.org" && sent[0].text.includes("the 2 shows you saved") && sent[0].text.includes("/api/price-alert-confirm?t=") && sent[0].text.includes("/api/my-data?t=") && sent[0].text.includes("/api/unsubscribe?t="), "email: confirm, unsubscribe and delete links");
+  const tokensBefore = rows(db2, "SELECT confirm_token FROM price_alert_subscriptions ORDER BY event_id").map((r) => r.confirm_token).join();
   await call(db2, good, env);
   assert(sent.length === 1, "asking again within minutes sends nothing more");
+  assert(rows(db2, "SELECT confirm_token FROM price_alert_subscriptions ORDER BY event_id").map((r) => r.confirm_token).join() === tokensBefore, "the emailed confirm link stays valid when a repeat sends nothing");
   globalThis.fetch = realFetch;
+}
+
+// A stale target is cleared; an opt-out after confirming needs fresh consent.
+{
+  const db4 = newDb();
+  await call(db4, good);
+  db4.sqlite.exec("UPDATE price_alert_subscriptions SET target_price = 50, target_currency = 'GBP'");
+  await call(db4, good);
+  assert(rows(db4, "SELECT * FROM price_alert_subscriptions WHERE target_price IS NOT NULL").length === 0, "replacing a pending request clears the old target");
+  db4.sqlite.exec("UPDATE price_alert_subscriptions SET status = 'confirmed', confirmed_at = '2026-01-01T00:00:00.000Z'");
+  db4.sqlite.exec("INSERT INTO email_unsubscribes (email, unsubscribed_at, source) VALUES ('fan@example.org', '2026-06-01T00:00:00.000Z', 'link')");
+  await call(db4, good);
+  assert(rows(db4, "SELECT * FROM price_alert_subscriptions WHERE status = 'pending'").length === 2, "signing up again after an opt-out returns confirmed shows to pending");
 }
 
 // Names are optional and never overwritten with blanks; markup is refused.

@@ -75,17 +75,22 @@ export async function onRequestPost({ request, env }) {
     const canSendNow = createEmailProvider(env).live && Boolean(clean(env?.ALERT_POSTAL_ADDRESS, 300));
     const respond = () => json({ ok: true, status: "pending_confirmation", emailSent: canSendNow, shows: valid.length });
 
+    const optOut = await db.prepare("SELECT unsubscribed_at FROM email_unsubscribes WHERE email = ?1").bind(email).first();
     let firstToken = "";
     for (const { slug, id } of valid) {
       const existing = await db
-        .prepare("SELECT status, confirm_token FROM price_alert_subscriptions WHERE email = ?1 AND event_id = ?2")
+        .prepare("SELECT status, confirm_token, confirmed_at FROM price_alert_subscriptions WHERE email = ?1 AND event_id = ?2")
         .bind(email, id)
         .first();
       await db
         .prepare("INSERT INTO subscriber_saved_shows (email, event_id, artist_slug, saved_at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(email, event_id) DO NOTHING")
         .bind(email, id, slug, nowIso)
         .run();
-      if (existing?.status === "confirmed") continue;
+      // Still confirmed unless they opted out after confirming; then fresh consent is needed.
+      const confirmedStill = existing?.status === "confirmed" && !(optOut?.unsubscribed_at && String(optOut.unsubscribed_at) > String(existing.confirmed_at || ""));
+      if (confirmedStill) continue;
+      // A confirmation went out moments ago and no new one will be sent: keep its token valid.
+      if (justAsked && existing?.status === "pending") continue;
       const token = randomToken();
       if (!firstToken) firstToken = token;
       await db
@@ -94,7 +99,8 @@ export async function onRequestPost({ request, env }) {
            VALUES (?1, ?2, ?3, 'pending', ?4, ?5, ?6, ?7)
            ON CONFLICT(email, event_id) DO UPDATE SET
              status = 'pending', confirm_token = excluded.confirm_token, consent_text = excluded.consent_text,
-             source_path = excluded.source_path, created_at = excluded.created_at, confirmed_at = NULL`
+             source_path = excluded.source_path, created_at = excluded.created_at, confirmed_at = NULL,
+             target_price = NULL, target_currency = NULL`
         )
         .bind(email, id, slug, token, SAVED_SHOWS_CONSENT_TEXT, sourcePath, nowIso)
         .run();

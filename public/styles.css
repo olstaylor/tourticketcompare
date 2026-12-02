@@ -3474,3 +3474,21 @@ code {
 .last-minute li em { grid-area: go; font-style: normal; font-weight: 700; font-size: .9rem; color: var(--green); text-decoration: underline; }
 .last-minute-note { margin: 6px 0 0; font-size: .85rem; color: var(--ink-soft); }
 .last-minute-note a { display: inline-block; min-height: 44px; line-height: 44px; font-weight: 700; }
+
+/* Optional first and last name next to the email field (artist, event and
+   My shows email forms). */
+.name-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 8px;
+}
+
+.name-fields input[type="text"] {
+  flex: 1 1 140px;
+  min-width: 0;
+  padding: 9px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font: inherit;
+}

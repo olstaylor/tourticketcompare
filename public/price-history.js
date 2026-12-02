@@ -33,6 +33,14 @@
       input.id = "price-alert-email-" + suffix;
       label.setAttribute("for", input.id);
     }
+    ["first", "last"].forEach(function (part) {
+      var nameInput = form.querySelector('input[name="' + (part === "first" ? "firstName" : "lastName") + '"]');
+      var nameLabel = nameInput && nameInput.previousElementSibling;
+      if (nameInput && nameLabel) {
+        nameInput.id = "price-alert-name-" + suffix + "-" + part;
+        nameLabel.setAttribute("for", nameInput.id);
+      }
+    });
     var targetInput = form.querySelector('input[name="target"]');
     var targetLabel = form.querySelector('[data-alert-target] label');
     if (targetInput && targetLabel) {
@@ -230,6 +238,8 @@
         website: website,
         artistSlug: String(form.dataset.priceAlertInterest || ""),
         eventId: String(form.dataset.eventId || ""),
+        firstName: String((form.querySelector('input[name="firstName"]') || {}).value || "").trim(),
+        lastName: String((form.querySelector('input[name="lastName"]') || {}).value || "").trim(),
         target: String((form.querySelector('input[name="target"]') || {}).value || "").trim(),
         targetCurrency: String(form.dataset.targetCurrency || ""),
         sourcePath: window.location.pathname

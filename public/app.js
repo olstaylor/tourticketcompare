@@ -2317,7 +2317,7 @@ function renderPriceAlertInterest(artistSlug, eventId) {
   form.className = "price-alert-interest";
   form.dataset.priceAlertInterest = slug;
   form.dataset.eventId = id;
-  text(form, "p", "Want an email when this price drops? Enter your email and we'll send a link to confirm first. You'll get price-drop emails for this show only, at most 2 a week, and can unsubscribe any time.", "muted");
+  text(form, "p", "Want an email when this price drops? Enter your email and a link to confirm is sent first. You'll get price-drop emails for this show only, at most 2 a week, and can unsubscribe any time.", "muted");
   const row = document.createElement("div");
   row.className = "price-alert-interest-row";
   const inputId = `price-alert-email-${slugify(id)}`;
@@ -2344,7 +2344,7 @@ function renderPriceAlertInterest(artistSlug, eventId) {
   submit.type = "submit";
   submit.textContent = "Email me price drops";
   row.append(email, honeypot, submit);
-  form.append(label, row);
+  form.append(label, row, buildNameFields(`price-alert-name-${slugify(id)}`));
   const status = text(form, "p", "", "disclosure-note");
   status.setAttribute("data-alert-interest-status", "");
   status.setAttribute("aria-live", "polite");
@@ -2802,7 +2802,7 @@ function renderShowBoardEmptyState(artistName = "", artistSlug = "", pastShows =
     submit.type = "submit";
     submit.textContent = "Notify me";
     row.append(email, honeypot, submit);
-    form.append(label, hiddenArtist, hiddenSource, row);
+    form.append(label, hiddenArtist, hiddenSource, row, buildNameFields(`watchlist-name-${artistSlug}`));
     // Optional, unticked, and separate from the date alert. Keep the wording
     // identical to UPDATES_CONSENT_TEXT in functions/_email-alerts.js.
     const updatesLine = text(form, "p", "", "muted");
@@ -3999,7 +3999,7 @@ function renderSimplePage(type) {
     const actions = document.createElement("div"); actions.className = "action-row"; actions.append(buttonLink("About TourTicketCompare", "/about", "primary"), buttonLink("Contact", "/contact", "secondary"), buttonLink("Affiliate disclosure", "/affiliate-disclosure", "secondary"), buttonLink("Terms of use", "/terms", "secondary"));
     section.append(
       policySection("Information the site collects", [], [
-        "Email forms. The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email.",
+        "Email forms. The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. A first and last name are optional on these forms and on the “My shows” email box; if you give them they are stored with your address. If you ask on “My shows” for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.",
         "Site measurement. When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time.",
         "Request keys. A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records."
       ]),
@@ -4010,7 +4010,8 @@ function renderSimplePage(type) {
       ]]),
       policySection("How the information is used", [], [
         "To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.",
-        "To email you when the lowest listed price for a date you asked about drops, only after you confirm by email. At most two price emails a week, each with an unsubscribe link.",
+        "To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.",
+        "To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. At most two price emails a week, each with an unsubscribe link.",
         "To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.",
         "To investigate broken links, incorrect event details, abuse, and technical problems."
       ]),
@@ -4021,7 +4022,7 @@ function renderSimplePage(type) {
         "Ticket sites receive your visit when you click a ticket button. TourTicketCompare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there."
       ]),
       policySection("How long it is kept", [[
-        "Email signups are kept until you ask for them to be removed. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule."
+        "Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule."
       ]]),
       policySection("Your choices and rights", [[
         "You don't need to give an email address to use the site. To have your email address removed, or to ask what the site holds about you, email ",
@@ -4752,6 +4753,28 @@ document.addEventListener("click", (event) => {
   });
 });
 
+// Optional first and last name inputs, shared by the artist and event forms.
+function buildNameFields(idBase) {
+  const wrapEl = document.createElement("div");
+  wrapEl.className = "name-fields";
+  [["firstName", "First name (optional)", "given-name"], ["lastName", "Last name (optional)", "family-name"]].forEach(([name, label, autocomplete]) => {
+    const id = `${idBase}-${name === "firstName" ? "first" : "last"}`;
+    const lab = document.createElement("label");
+    lab.className = "sr-only";
+    lab.setAttribute("for", id);
+    lab.textContent = label;
+    const input = document.createElement("input");
+    input.type = "text";
+    input.id = id;
+    input.name = name;
+    input.maxLength = 60;
+    input.autocomplete = autocomplete;
+    input.placeholder = label;
+    wrapEl.append(lab, input);
+  });
+  return wrapEl;
+}
+
 // Delegated watchlist signup for the zero-event board state (server-rendered
 // and hydrated forms). Posts to the existing gated /api/signup endpoint.
 document.addEventListener("submit", async (event) => {
@@ -4782,6 +4805,8 @@ document.addEventListener("submit", async (event) => {
         email,
         website: String(form.querySelector('input[name="website"]')?.value || ""),
         artistSlug: String(form.dataset.watchlistSignup || "").trim(),
+        firstName: String(form.querySelector('input[name="firstName"]')?.value || "").trim(),
+        lastName: String(form.querySelector('input[name="lastName"]')?.value || "").trim(),
         sourcePath: window.location.pathname,
         updates: Boolean(updatesInput?.checked)
       })
@@ -4885,6 +4910,8 @@ document.addEventListener("submit", async (event) => {
         website: honeypot,
         artistSlug: String(form.dataset.priceAlertInterest || "").trim(),
         eventId: String(form.dataset.eventId || "").trim(),
+        firstName: String(form.querySelector('input[name="firstName"]')?.value || "").trim(),
+        lastName: String(form.querySelector('input[name="lastName"]')?.value || "").trim(),
         target: String(form.querySelector('input[name="target"]')?.value || "").trim(),
         targetCurrency: String(form.dataset.targetCurrency || ""),
         sourcePath: window.location.pathname

@@ -2,7 +2,9 @@
    its current lowest listed price against the one recorded when they saved it.
    Saved shows live only in this browser (localStorage); nothing is sent to the
    site except the saved show ids when /my-shows is opened, to look up current
-   prices (/api/my-shows). No account, no email, no tracking. */
+   prices (/api/my-shows). No account. Only if the visitor ticks the consent box
+   in the email form are the saved show ids and their email sent to
+   /api/subscribe and kept with it. */
 (function () {
   "use strict";
   var KEY = "ttc_my_shows_v1";
@@ -99,6 +101,56 @@
     });
   }
 
+  // Email box: only shown once something is saved. Posts the saved show ids
+  // (and the optional name) to /api/subscribe; the checkbox is the consent.
+  function wireEmailBox() {
+    var box = document.querySelector("form[data-my-shows-email]");
+    if (!box) return;
+    box.hidden = false;
+    var note = box.querySelector("[data-my-shows-email-status]");
+    function tell(text) { if (note) note.textContent = text; }
+    box.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (box.dataset.submitting === "true") return;
+      var field = function (name) { var el = box.querySelector('[name="' + name + '"]'); return el ? String(el.value || "").trim() : ""; };
+      var consent = box.querySelector('input[name="consent"]');
+      if (!field("email")) { tell("Enter your email address first."); return; }
+      if (!consent || !consent.checked) { tell("Tick the box to agree before we can email you."); return; }
+      var shows = load().map(function (s) { return { slug: s.slug, id: s.id }; });
+      if (!shows.length) { tell("Save a show first."); return; }
+      box.dataset.submitting = "true";
+      var button = box.querySelector('button[type="submit"]');
+      if (button) button.disabled = true;
+      tell("Sending…");
+      fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: field("email"), firstName: field("firstName"), lastName: field("lastName"),
+          website: field("website"), consent: true, shows: shows, sourcePath: "/my-shows"
+        })
+      }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d && d.ok, data: d || {} }; }); })
+        .then(function (res) {
+          if (!res.ok) throw new Error(res.data.status || "failed");
+          tell(res.data.emailSent
+            ? "Check your inbox for a link to confirm. Nothing is sent until you do."
+            : "Request noted, but price emails aren't switched on yet. Nothing is sent until they are and you confirm.");
+          var input = box.querySelector('input[name="email"]');
+          if (input) input.value = "";
+          if (consent) consent.checked = false;
+          box.dataset.submitting = "";
+          if (button) button.disabled = false;
+        })
+        .catch(function (err) {
+          tell(err && err.message === "rate_limited" ? "Too many tries just now. Please try again in a few minutes."
+            : err && err.message === "invalid_show" ? "None of those shows can take alerts any more. Save a current show first."
+            : "That couldn't be saved just now. Please try again later.");
+          box.dataset.submitting = "";
+          if (button) button.disabled = false;
+        });
+    });
+  }
+
   // 2. The /my-shows page.
   var root = document.querySelector("[data-my-shows]");
   if (!root) return;
@@ -110,6 +162,7 @@
     say("You have not saved any shows yet. Open an artist page and choose “Save this date” on a show.");
     return;
   }
+  wireEmailBox();
   say("Checking current prices…");
   fetchShows(list).then(function (rows) {
     var byId = {};

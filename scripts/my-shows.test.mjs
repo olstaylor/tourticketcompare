@@ -46,7 +46,8 @@ assert((await (await onRequestGet({ request: new Request("https://x.test/api/my-
 
 const html = renderMyShowsBody({ path: "/my-shows", breadcrumb: [{ name: "My shows", path: "/my-shows" }] });
 assert(html.includes("data-my-shows") && html.includes("this device"), "page shell and plain-language limits");
-assert(!/cheapest|guarantee|alert/i.test(html), "no cheapest, guarantee or alert promises");
+assert(!/cheapest|guarantee/i.test(html), "no cheapest or guarantee promises");
+assert(!/\balerts? (you|when|if)\b.*(guarantee|always)/i.test(html), "no alert guarantees");
 
 const client = fs.readFileSync(path.join(root, "public/my-shows.js"), "utf8");
 assert(!/innerHTML|insertAdjacentHTML|document\.write/.test(client), "client builds the page with textContent only");

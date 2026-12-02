@@ -1,0 +1,509 @@
+[
+  {
+    "id": "tm-silvestre-dangond-2026-charlotte-g5evz_2eo69q5",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Ovens Auditorium",
+    "datetime_iso": "2026-12-04T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D0064F9D11D768B",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/charlotte-north-carolina-ovens-auditorium-2026-12-03-8-pm/concert/18555264",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0064F9D11D768B",
+        "discovery_event_id": "G5eVZ_2Eo69Q5",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555264,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/charlotte-north-carolina-ovens-auditorium-2026-12-03-8-pm/concert/18555264",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245693",
+        "url": "https://www.ticketnetwork.com/en/p/8245693",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245693",
+        "url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_2Eo69Q5",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245693",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Atlanta Coliseum",
+    "datetime_iso": "2026-12-05T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E00650735A08710",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/duluth-georgia-atlanta-coliseum-2026-12-04-9-pm/concert/18555226",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00650735A08710",
+        "discovery_event_id": "vvG1zZ_8jgIFj8",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555226,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/duluth-georgia-atlanta-coliseum-2026-12-04-9-pm/concert/18555226",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245692",
+        "url": "https://www.ticketnetwork.com/en/p/8245692",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245692",
+        "url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_8jgIFj8",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245692",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Hollywood",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live",
+    "datetime_iso": "2026-12-06T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006504CC766EF5",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/hollywood-florida-hard-rock-live-hollywood-2026-12-05-8-pm/concert/18555572",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006504CC766EF5",
+        "discovery_event_id": "vvG1VZ_8KGqJDg",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555572,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/hollywood-florida-hard-rock-live-hollywood-2026-12-05-8-pm/concert/18555572",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8233353",
+        "url": "https://www.ticketnetwork.com/en/p/8233353",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8233353",
+        "url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107665799",
+        "url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "Yuengling Center",
+    "datetime_iso": "2026-12-07T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006506B9176D10",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/tampa-florida-yuengling-center-2026-12-06-8-pm/concert/18555211",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006506B9176D10",
+        "discovery_event_id": "vvG1VZ_8QyAUV8",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555211,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/tampa-florida-yuengling-center-2026-12-06-8-pm/concert/18555211",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245690",
+        "url": "https://www.ticketnetwork.com/en/p/8245690",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245690",
+        "url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_8QyAUV8",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245690",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond",
+    "city": "Sugar Land",
+    "country": "United States Of America",
+    "venue": "Smart Financial Centre at Sugar Land",
+    "datetime_iso": "2026-12-12T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAA41f",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/sugar-land-texas-smart-financial-centre-2026-12-11-8-pm/concert/18557258",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAA41f",
+        "discovery_event_id": "Z7r9jZ1AAA41f",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18557258,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/sugar-land-texas-smart-financial-centre-2026-12-11-8-pm/concert/18557258",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8249102",
+        "url": "https://www.ticketnetwork.com/en/p/8249102",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8249102",
+        "url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666766",
+        "url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "Los Angeles",
+    "country": "United States Of America",
+    "venue": "Orpheum Theatre",
+    "datetime_iso": "2026-12-13T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "09006504C2599941",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/los-angeles-california-orpheum-theatre-los-angeles-2026-12-12-8-pm/concert/18555204",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006504C2599941",
+        "discovery_event_id": "vv1AaZkf7Gkdep_Pv",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555204,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/los-angeles-california-orpheum-theatre-los-angeles-2026-12-12-8-pm/concert/18555204",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8247045",
+        "url": "https://www.ticketnetwork.com/en/p/8247045",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8247045",
+        "url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkf7Gkdep_Pv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles"
+  },
+  {
+    "id": "tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo",
+    "artist_slug": "silvestre-dangond",
+    "artist_name": "Silvestre Dangond",
+    "event_name": "Silvestre Dangond - El Baile de Todos",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "San Jose Civic",
+    "datetime_iso": "2026-12-14T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C00650703906F60",
+    "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/san-jose-california-san-jose-civic-2026-12-13-8-pm/concert/18555200",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00650703906F60",
+        "discovery_event_id": "G5vYZ_8jd0kWO",
+        "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18555200,
+        "url": "https://seatgeek.com/silvestre-dangond-tickets/san-jose-california-san-jose-civic-2026-12-13-8-pm/concert/18555200",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8247044",
+        "url": "https://www.ticketnetwork.com/en/p/8247044",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8247044",
+        "url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666767",
+        "url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_8jd0kWO",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767"
+  }
+]

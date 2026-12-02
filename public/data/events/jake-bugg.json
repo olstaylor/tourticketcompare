@@ -224,7 +224,7 @@
         "event_id": "107674272",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-glasgow-the-old-fruitmarket-14-2-2027/event/107674272",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -304,7 +304,7 @@
     "city": "Liverpool",
     "country": "Great Britain",
     "venue": "Liverpool Philharmonic Hall",
-    "datetime_iso": "2027-02-20T19:00:00Z",
+    "datetime_iso": "2027-02-20T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00651CB2F8B1EA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/jake-bugg-liverpool-20-02-2027/event/1F00651CB2F8B1EA",
@@ -312,7 +312,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/jake-bugg-liverpool-20-02-2027/event/1F00651CB2F8B1EA",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462,7 +462,7 @@
         "event_id": "107669041",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-nottingham-nottingham-royal-concert-hall-23-2-2027/event/107669041",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -527,7 +527,7 @@
         "event_id": "107674266",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-london-union-chapel-london-25-2-2027/event/107674266",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -590,7 +590,7 @@
         "event_id": "107674265",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-london-union-chapel-london-26-2-2027/event/107674265",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -708,7 +708,7 @@
         "event_id": "107665739",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-madrid-teatro-eslava-ochoymedio-club-6-4-2027/event/107665739",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -773,7 +773,7 @@
         "event_id": "107665740",
         "url": "https://www.stubhub.ie/jake-bugg-tickets-barcelona-sala-la-paloma-7-4-2027/event/107665740",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },

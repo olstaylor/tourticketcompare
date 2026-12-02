@@ -51,21 +51,21 @@
         "event_id": "8297417",
         "url": "https://www.ticketnetwork.com/en/p/8297417",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8297417",
         "url": "https://www.ticketliquidator.com/tickets/8297417/Jesse-Joy-tickets-Sun-Dec-6-2026-Auditorio-Nacional-Mexico",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107670951",
         "url": "https://www.stubhub.ie/jesse-and-joy-tickets-mexico-city-auditorio-nacional-6-12-2026/event/107670951",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -183,14 +183,14 @@
         "event_id": "8360705",
         "url": "https://www.ticketnetwork.com/en/p/8360705",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8360705",
         "url": "https://www.ticketliquidator.com/tickets/8360705/Jesse-Joy-tickets-Fri-Apr-2-2027-Bob-Hope-Theatre-CA",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -265,14 +265,14 @@
         "event_id": "8344027",
         "url": "https://www.ticketnetwork.com/en/p/8344027",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8344027",
         "url": "https://www.ticketliquidator.com/tickets/8344027/Jesse-Joy-tickets-Fri-Apr-9-2027-Bellco-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -301,7 +301,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-salt-lake-city-utah-04-10-2027/event/1E0065578CAE2FE4",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -337,14 +337,14 @@
         "event_id": "8341828",
         "url": "https://www.ticketnetwork.com/en/p/8341828",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341828",
         "url": "https://www.ticketliquidator.com/tickets/8341828/Jesse-Joy-tickets-Sat-Apr-10-2027-The-Union-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -373,6 +373,16 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T16:00:00Z",
         "end": "2027-04-03T05:55:00Z"
+      },
+      {
+        "name": "2 For 1 Tickets",
+        "start": "2026-11-30T19:00:00Z",
+        "end": "2026-12-05T06:59:00Z"
+      },
+      {
+        "name": "Black Friday Deal",
+        "start": "2026-12-01T21:00:00Z",
+        "end": "2026-12-05T06:59:00Z"
       }
     ]
   },
@@ -428,14 +438,14 @@
         "event_id": "8341840",
         "url": "https://www.ticketnetwork.com/en/p/8341840",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341840",
         "url": "https://www.ticketliquidator.com/tickets/8341840/Jesse-Joy-tickets-Mon-Apr-12-2027-Queen-Elizabeth-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -512,14 +522,14 @@
         "event_id": "8341830",
         "url": "https://www.ticketnetwork.com/en/p/8341830",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341830",
         "url": "https://www.ticketliquidator.com/tickets/8341830/Jesse-Joy-tickets-Tue-Apr-13-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -598,14 +608,14 @@
         "event_id": "8341824",
         "url": "https://www.ticketnetwork.com/en/p/8341824",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341824",
         "url": "https://www.ticketliquidator.com/tickets/8341824/Jesse-Joy-tickets-Wed-Apr-14-2027-Keller-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -670,14 +680,14 @@
         "event_id": "8341831",
         "url": "https://www.ticketnetwork.com/en/p/8341831",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341831",
         "url": "https://www.ticketliquidator.com/tickets/8341831/Jesse-Joy-tickets-Fri-Apr-16-2027-The-Masonic-San-Francisco",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -761,21 +771,21 @@
         "event_id": "8341833",
         "url": "https://www.ticketnetwork.com/en/p/8341833",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341833",
         "url": "https://www.ticketliquidator.com/tickets/8341833/Jesse-Joy-tickets-Sat-Apr-17-2027-YouTube-Theater-at-Hollywood-Park",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107678906",
         "url": "https://www.stubhub.ie/jesse-and-joy-inglewood-tickets-4-17-2027/event/107678906",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -855,14 +865,14 @@
         "event_id": "8341836",
         "url": "https://www.ticketnetwork.com/en/p/8341836",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341836",
         "url": "https://www.ticketliquidator.com/tickets/8341836/Jesse-Joy-tickets-Sun-Apr-18-2027-Gallagher-Square-at-Petco-Park",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -946,14 +956,14 @@
         "event_id": "8341837",
         "url": "https://www.ticketnetwork.com/en/p/8341837",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341837",
         "url": "https://www.ticketliquidator.com/tickets/8341837/Jesse-Joy-tickets-Fri-Apr-23-2027-Arizona-Financial-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1047,7 +1057,7 @@
         "event_id": "8344038",
         "url": "https://www.ticketnetwork.com/en/p/8344038",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1111,14 +1121,14 @@
         "event_id": "8342260",
         "url": "https://www.ticketnetwork.com/en/p/8342260",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8342260",
         "url": "https://www.ticketliquidator.com/tickets/8342260/Jesse-Joy-tickets-Wed-Apr-28-2027-Boeing-Center-at-Tech-Port",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1183,14 +1193,14 @@
         "event_id": "8341838",
         "url": "https://www.ticketnetwork.com/en/p/8341838",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341838",
         "url": "https://www.ticketliquidator.com/tickets/8341838/Jesse-Joy-tickets-Fri-Apr-30-2027-The-Pavilion-at-Toyota-Music-Factory",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1233,7 +1243,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-hidalgo-texas-05-01-2027/event/3A006556E2018A54",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1269,14 +1279,14 @@
         "event_id": "8341839",
         "url": "https://www.ticketnetwork.com/en/p/8341839",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8341839",
         "url": "https://www.ticketliquidator.com/tickets/8341839/Jesse-Joy-tickets-Sat-May-1-2027-Payne-Arena",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1304,6 +1314,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T15:00:00Z",
         "end": "2027-04-24T04:55:00Z"
+      },
+      {
+        "name": "Black Friday Deal",
+        "start": "2026-12-01T16:00:00Z",
+        "end": "2026-12-03T05:59:00Z"
       }
     ]
   },
@@ -1359,21 +1374,21 @@
         "event_id": "8349736",
         "url": "https://www.ticketnetwork.com/en/p/8349736",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8349736",
         "url": "https://www.ticketliquidator.com/tickets/8349736/Jesse-Joy-tickets-Sun-May-2-2027-Smart-Financial-Centre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685755",
         "url": "https://www.stubhub.ie/jesse-and-joy-sugar-land-tickets-5-2-2027/event/107685755",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1436,14 +1451,14 @@
         "event_id": "8357186",
         "url": "https://www.ticketnetwork.com/en/p/8357186",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8357186",
         "url": "https://www.ticketliquidator.com/tickets/8357186/Jesse-Joy-tickets-Fri-May-7-2027-Rosemont-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1506,14 +1521,14 @@
         "event_id": "8354519",
         "url": "https://www.ticketnetwork.com/en/p/8354519",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8354519",
         "url": "https://www.ticketliquidator.com/tickets/8354519/Jesse-Joy-tickets-Thu-May-13-2027-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1577,14 +1592,14 @@
         "event_id": "8354518",
         "url": "https://www.ticketnetwork.com/en/p/8354518",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8354518",
         "url": "https://www.ticketliquidator.com/tickets/8354518/Jesse-Joy-tickets-Fri-May-14-2027-James-L-Knight-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1647,14 +1662,14 @@
         "event_id": "8356170",
         "url": "https://www.ticketnetwork.com/en/p/8356170",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8356170",
         "url": "https://www.ticketliquidator.com/tickets/8356170/Jesse-Joy-tickets-Sun-May-30-2027-United-Palace-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1677,7 +1692,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "00006563E0BFD12F",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-06-04-8-pm/concert/18741009",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
@@ -1693,11 +1708,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18741009,
+        "url": "https://seatgeek.com/jesse-joy-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-06-04-8-pm/concert/18741009",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

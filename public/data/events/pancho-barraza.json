@@ -1,0 +1,655 @@
+[
+  {
+    "id": "tm-pancho-barraza-2026-tulsa-z7r9jz1a7xar3",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza & Grupo Arriesgado - Ages 21+",
+    "city": "Tulsa",
+    "country": "United States Of America",
+    "venue": "The Cove at River Spirit Casino Resort",
+    "datetime_iso": "2026-12-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1A7xar3",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/tulsa-oklahoma-river-spirit-casino-2026-12-05-9-pm/concert/18351965",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1A7xar3",
+        "discovery_event_id": "Z7r9jZ1A7xar3",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xar3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18351965,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/tulsa-oklahoma-river-spirit-casino-2026-12-05-9-pm/concert/18351965",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1A7xar3",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-ontario-vv1f0z_4g337zdg5u",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-01-23T04:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900655312484BAC",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/ontario-california-toyota-arena-ontario-2027-01-22-8-30-pm/concert/18703420",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900655312484BAC",
+        "discovery_event_id": "vv1F0Z_4G337ZdG5u",
+        "url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18703420,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/ontario-california-toyota-arena-ontario-2027-01-22-8-30-pm/concert/18703420",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8333165",
+        "url": "https://www.ticketnetwork.com/en/p/8333165",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8333165",
+        "url": "https://www.ticketliquidator.com/tickets/8333165/Pancho-Barraza-tickets-Fri-Jan-22-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107676184",
+        "url": "https://www.stubhub.ie/pancho-barraza-ontario-tickets-1-22-2027/event/107676184",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1F0Z_4G337ZdG5u",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333165",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333165/Pancho-Barraza-tickets-Fri-Jan-22-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-ontario-tickets-1-22-2027/event/107676184"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-glendale-1a_zk4pgkdzzaau",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - 35 Aniversario Tour 2027",
+    "city": "Glendale",
+    "country": "United States Of America",
+    "venue": "Desert Diamond Arena",
+    "datetime_iso": "2027-01-24T03:00:00Z",
+    "tour_name": "35 Aniversario Tour 2027",
+    "ticketmaster_event_id": "19006556F8E0924D",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/glendale-arizona-desert-diamond-arena-2027-01-23-8-pm/concert/18723853",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006556F8E0924D",
+        "discovery_event_id": "1A_Zk4pGkdzzaau",
+        "url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18723853,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/glendale-arizona-desert-diamond-arena-2027-01-23-8-pm/concert/18723853",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8344120",
+        "url": "https://www.ticketnetwork.com/en/p/8344120",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8344120",
+        "url": "https://www.ticketliquidator.com/tickets/8344120/Pancho-Barraza-tickets-Sat-Jan-23-2027-Desert-Diamond-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107679382",
+        "url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4pGkdzzaau",
+    "timezone": "America/Phoenix",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344120",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8344120/Pancho-Barraza-tickets-Sat-Jan-23-2027-Desert-Diamond-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-grand-prairie-z7r9jz1aa7v8o",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Grand Prairie",
+    "country": "United States Of America",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-01-30T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7V8O",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-01-29-8-pm/concert/18728095",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7V8O",
+        "discovery_event_id": "Z7r9jZ1AA7V8O",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18728095,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-01-29-8-pm/concert/18728095",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349765",
+        "url": "https://www.ticketnetwork.com/en/p/8349765",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8349765",
+        "url": "https://www.ticketliquidator.com/tickets/8349765/Pancho-Barraza-tickets-Fri-Jan-29-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7V8O",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349765",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349765/Pancho-Barraza-tickets-Fri-Jan-29-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-houston-g5diz_4bamr6p",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - 35 Aniversario Tour 2027",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "Arena Theatre",
+    "datetime_iso": "2027-01-31T02:00:00Z",
+    "tour_name": "35 Aniversario Tour 2027",
+    "ticketmaster_event_id": "3A00655605DEF1E5",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/houston-texas-arena-theatre-houston-2027-01-30-8-pm/concert/18723932",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00655605DEF1E5",
+        "discovery_event_id": "G5dIZ_4bAMR6P",
+        "url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18723932,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/houston-texas-arena-theatre-houston-2027-01-30-8-pm/concert/18723932",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349808",
+        "url": "https://www.ticketnetwork.com/en/p/8349808",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8349808",
+        "url": "https://www.ticketliquidator.com/tickets/8349808/Pancho-Barraza-tickets-Sat-Jan-30-2027-Houston-Arena-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107678435",
+        "url": "https://www.stubhub.ie/pancho-barraza-houston-tickets-1-30-2027/event/107678435",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_4bAMR6P",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349808",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349808/Pancho-Barraza-tickets-Sat-Jan-30-2027-Houston-Arena-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-houston-tickets-1-30-2027/event/107678435"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-rosemont-vv1a7zk44gkez2bjd",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-02-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006555B83D8703",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/rosemont-illinois-rosemont-theatre-2027-02-06-8-pm/concert/18724064",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006555B83D8703",
+        "discovery_event_id": "vv1A7Zk44Gkez2bjd",
+        "url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18724064,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/rosemont-illinois-rosemont-theatre-2027-02-06-8-pm/concert/18724064",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8349807",
+        "url": "https://www.ticketnetwork.com/en/p/8349807",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8349807",
+        "url": "https://www.ticketliquidator.com/tickets/8349807/Pancho-Barraza-tickets-Sat-Feb-6-2027-Rosemont-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107678447",
+        "url": "https://www.stubhub.ie/pancho-barraza-rosemont-tickets-2-6-2027/event/107678447",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7Zk44Gkez2bjd",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349807",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349807/Pancho-Barraza-tickets-Sat-Feb-6-2027-Rosemont-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-rosemont-tickets-2-6-2027/event/107678447"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-san-jose-g5vyz_pockncf",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-02-15T05:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C0065682D4EAB48",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/san-jose-california-sap-center-at-san-jose-2027-02-14-9-pm/concert/18758907",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C0065682D4EAB48",
+        "discovery_event_id": "G5vYZ_pOcKncF",
+        "url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18758907,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/san-jose-california-sap-center-at-san-jose-2027-02-14-9-pm/concert/18758907",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8366305",
+        "url": "https://www.ticketnetwork.com/en/p/8366305",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8366305",
+        "url": "https://www.ticketliquidator.com/tickets/8366305/Pancho-Barraza-tickets-Sun-Feb-14-2027-SAP-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107681737",
+        "url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_pOcKncF",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8366305",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8366305/Pancho-Barraza-tickets-Sun-Feb-14-2027-SAP-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Fresno",
+    "country": "United States Of America",
+    "venue": "Save Mart Center",
+    "datetime_iso": "2027-03-28T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006562AFFD9A5B",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/fresno-california-save-mart-center-2027-03-27-8-30-pm/concert/18743608",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006562AFFD9A5B",
+        "discovery_event_id": "G5vYZ_p1RT_th",
+        "url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18743608,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/fresno-california-save-mart-center-2027-03-27-8-30-pm/concert/18743608",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8361253",
+        "url": "https://www.ticketnetwork.com/en/p/8361253",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8361253",
+        "url": "https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_p1RT_th",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361253",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza",
+    "city": "Sacramento",
+    "country": "United States Of America",
+    "venue": "Golden 1 Center",
+    "datetime_iso": "2027-06-27T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006566D5B00F17",
+    "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+    "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/sacramento-california-golden-1-center-2027-06-26-8-30-pm/concert/18754812",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006566D5B00F17",
+        "discovery_event_id": "G5vYZ_ph4iZH9",
+        "url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18754812,
+        "url": "https://seatgeek.com/pancho-barraza-tickets/sacramento-california-golden-1-center-2027-06-26-8-30-pm/concert/18754812",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8363074",
+        "url": "https://www.ticketnetwork.com/en/p/8363074",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8363074",
+        "url": "https://www.ticketliquidator.com/tickets/8363074/Pancho-Barraza-tickets-Sat-Jun-26-2027-Golden-1-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107680745",
+        "url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_ph4iZH9",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8363074",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8363074/Pancho-Barraza-tickets-Sat-Jun-26-2027-Golden-1-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745"
+  }
+]

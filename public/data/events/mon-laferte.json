@@ -506,7 +506,7 @@
         "event_id": 7250274,
         "url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
         "verified": true,
-        "last_verified_at": "2026-11-25",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -520,7 +520,7 @@
         "event_id": "107447688",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-madrid-movistar-arena-palacio-de-los-deportes-13-1-2027/event/107447688",
         "verified": true,
-        "last_verified_at": "2026-11-26",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -606,7 +606,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -637,33 +637,30 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107685123",
+        "url": "https://www.stubhub.ie/mon-laferte-tickets-mexico-city-estadio-gnp-seguros-22-5-2027/event/107685123",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AfZk4SGkdYERbZ",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-01T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
       {
-        "name": "Preventa Banamex",
-        "start": "2026-11-30T20:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-11-30T20:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      },
-      {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-01T20:00:00Z",
         "end": "2027-05-23T03:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/mon-laferte-tickets-mexico-city-estadio-gnp-seguros-22-5-2027/event/107685123"
   },
   {
     "id": "tm-mon-laferte-2027-zapopan-g5dvz_pud06_8",
@@ -681,7 +678,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/mon-laferte-zapopan-29-05-2027/event/3D00656DBB907650",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -712,32 +709,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107685124",
+        "url": "https://www.stubhub.ie/mon-laferte-tickets-guadalajara-coliseo-gnp-seguros-estadio-3-de-marzo-29-5-2027/event/107685124",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dVZ_pUD06_8",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-01T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
       {
-        "name": "Preventa Banamex",
-        "start": "2026-11-30T20:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-11-30T20:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      },
-      {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-01T20:00:00Z",
         "end": "2027-05-30T03:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/mon-laferte-tickets-guadalajara-coliseo-gnp-seguros-estadio-3-de-marzo-29-5-2027/event/107685124"
   }
 ]

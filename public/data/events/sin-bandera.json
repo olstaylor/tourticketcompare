@@ -1,0 +1,546 @@
+[
+  {
+    "id": "tm-sin-bandera-2026-wheatland-g5vyz_ckielri",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera",
+    "city": "Wheatland",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live Sacramento",
+    "datetime_iso": "2026-12-07T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C0064E1A89EB7AC",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/wheatland-california-hard-rock-live-sacramento-2026-12-06-8-pm/concert/18356453",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C0064E1A89EB7AC",
+        "discovery_event_id": "G5vYZ_CkIElri",
+        "url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8114525",
+        "url": "https://www.ticketnetwork.com/en/p/8114525",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8114525",
+        "url": "https://www.ticketliquidator.com/tickets/8114525/Sin-Bandera-tickets-Sun-Dec-6-2026-Hard-Rock-Live-Sacramento",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_CkIElri",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114525",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114525/Sin-Bandera-tickets-Sun-Dec-6-2026-Hard-Rock-Live-Sacramento"
+  },
+  {
+    "id": "tm-sin-bandera-2027-indianapolis-vvg1fz_c54ochl",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Old National Centre",
+    "datetime_iso": "2027-01-30T01:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "050064E2D580EF1F",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-01-29-8-pm/concert/18356147",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "050064E2D580EF1F",
+        "discovery_event_id": "vvG1fZ_C54OCHL",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8114550",
+        "url": "https://www.ticketnetwork.com/en/p/8114550",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8114550",
+        "url": "https://www.ticketliquidator.com/tickets/8114550/Sin-Bandera-tickets-Fri-Jan-29-2027-Murat-Theatre-at-Old-National-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1fZ_C54OCHL",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114550",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114550/Sin-Bandera-tickets-Fri-Jan-29-2027-Murat-Theatre-at-Old-National-Centre"
+  },
+  {
+    "id": "tm-sin-bandera-2027-rosemont-vvg18z_ckuyio6",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera - Escensa US Tour",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-01-31T02:00:00Z",
+    "tour_name": "Escensa US Tour",
+    "ticketmaster_event_id": "040064E1B6E68807",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/rosemont-illinois-rosemont-theatre-2027-01-30-8-pm/concert/18356036",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "040064E1B6E68807",
+        "discovery_event_id": "vvG18Z_CkUyIO6",
+        "url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8114567",
+        "url": "https://www.ticketnetwork.com/en/p/8114567",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8114567",
+        "url": "https://www.ticketliquidator.com/tickets/8114567/Sin-Bandera-tickets-Sat-Jan-30-2027-Rosemont-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG18Z_CkUyIO6",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114567",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114567/Sin-Bandera-tickets-Sat-Jan-30-2027-Rosemont-Theatre"
+  },
+  {
+    "id": "tm-sin-bandera-2027-ciudad-de-mexico-g5dvz_knqyes6",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Auditorio Nacional",
+    "datetime_iso": "2027-02-08T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3D00646A9DE42C47",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3D00646A9DE42C47",
+        "discovery_event_id": "G5dVZ_knqyes6",
+        "url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107135654",
+        "url": "https://www.stubhub.ie/sin-bandera-tickets-mexico-city-auditorio-nacional-7-2-2027/event/107135654",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dVZ_knqyes6",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/sin-bandera-tickets-mexico-city-auditorio-nacional-7-2-2027/event/107135654"
+  },
+  {
+    "id": "tm-sin-bandera-2027-duluth-vvg1zz_cnmll13",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Gas South Arena",
+    "datetime_iso": "2027-04-02T00:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "0E0064EAB7AEB292",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/duluth-georgia-gas-south-arena-2027-04-01-8-pm/concert/18371883",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E0064EAB7AEB292",
+        "discovery_event_id": "vvG1zZ_CnMll13",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8134221",
+        "url": "https://www.ticketnetwork.com/en/p/8134221",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8134221",
+        "url": "https://www.ticketliquidator.com/tickets/8134221/Sin-Bandera-tickets-Thu-Apr-1-2027-Gas-South-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_CnMll13",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8134221",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134221/Sin-Bandera-tickets-Thu-Apr-1-2027-Gas-South-Arena"
+  },
+  {
+    "id": "tm-sin-bandera-2027-charlotte-g5evz_cn-qsgs",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA - ESCENAS US TOUR",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Ovens Auditorium",
+    "datetime_iso": "2027-04-03T00:00:00Z",
+    "tour_name": "ESCENAS US TOUR",
+    "ticketmaster_event_id": "2D0064EAA1771D71",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/charlotte-north-carolina-ovens-auditorium-2027-04-02-8-pm/concert/18372134",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0064EAA1771D71",
+        "discovery_event_id": "G5eVZ_Cn-qsgs",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8134224",
+        "url": "https://www.ticketnetwork.com/en/p/8134224",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8134224",
+        "url": "https://www.ticketliquidator.com/tickets/8134224/Sin-Bandera-tickets-Fri-Apr-2-2027-Ovens-Auditorium",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_Cn-qsgs",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8134224",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134224/Sin-Bandera-tickets-Fri-Apr-2-2027-Ovens-Auditorium"
+  },
+  {
+    "id": "tm-sin-bandera-2027-elizabeth-z7r9jz1aaaxqg",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "Sin Bandera - (Time Subject to Change)",
+    "city": "Elizabeth",
+    "country": "United States Of America",
+    "venue": "Ritz Theatre - NJ",
+    "datetime_iso": "2027-04-10T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAxqg",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAxqg",
+        "discovery_event_id": "Z7r9jZ1AAAxqg",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8325227",
+        "url": "https://www.ticketnetwork.com/en/p/8325227",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325227",
+        "url": "https://www.ticketliquidator.com/tickets/8325227/Sin-Bandera-tickets-Fri-Apr-9-2027-Ritz-Theatre-NJ",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAxqg",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325227",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325227/Sin-Bandera-tickets-Fri-Apr-9-2027-Ritz-Theatre-NJ"
+  },
+  {
+    "id": "tm-sin-bandera-2027-new-york-k7vgf_kewn7mx",
+    "artist_slug": "sin-bandera",
+    "artist_name": "Sin Bandera",
+    "event_name": "SIN BANDERA  ESCENAS US TOUR",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "United Palace",
+    "datetime_iso": "2027-04-11T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006539F28C4DFE",
+    "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+    "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/new-york-new-york-united-palace-theatre-2027-04-10-8-pm/concert/18663449",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006539F28C4DFE",
+        "discovery_event_id": "k7vGF_KEwN7MX",
+        "url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8318506",
+        "url": "https://www.ticketnetwork.com/en/p/8318506",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8318506",
+        "url": "https://www.ticketliquidator.com/tickets/8318506/Sin-Bandera-tickets-Sat-Apr-10-2027-United-Palace-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_KEwN7MX",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318506",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318506/Sin-Bandera-tickets-Sat-Apr-10-2027-United-Palace-Theatre"
+  }
+]

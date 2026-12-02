@@ -85,8 +85,8 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006537C29D1AF1",
     "ticketmaster_url": "https://www.ticketmaster.com/ronnie-bowman-tribute-nashville-tennessee-12-01-2026/event/1B006537C29D1AF1",
-    "seatgeek_url": "",
-    "vividseats_url": "",
+    "seatgeek_url": "https://seatgeek.com/chris-stapleton-tickets/nashville-tennessee-brooklyn-bowl-nashville-2026-12-01-8-pm/concert/18757681",
+    "vividseats_url": "https://www.vividseats.com/chris-stapleton-tickets-nashville-brooklyn-bowl---nashville-12-1-2026/production/7644415",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ronnie-bowman-tribute-nashville-tennessee-12-01-2026/event/1B006537C29D1AF1",
     "last_verified_at": "2026-11-07",
@@ -101,18 +101,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18757681,
+        "url": "https://seatgeek.com/chris-stapleton-tickets/nashville-tennessee-brooklyn-bowl-nashville-2026-12-01-8-pm/concert/18757681",
+        "verified": true,
+        "last_verified_at": "2026-11-28",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7644415,
+        "url": "https://www.vividseats.com/chris-stapleton-tickets-nashville-brooklyn-bowl---nashville-12-1-2026/production/7644415",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -122,18 +122,18 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8362337",
-        "url": "https://www.ticketnetwork.com/en/p/8362337",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8362337",
-        "url": "https://www.ticketliquidator.com/tickets/8362337/Chris-Stapleton-tickets-Tue-Dec-1-2026-Brooklyn-Bowl-Nashville",
-        "verified": true,
-        "last_verified_at": "2026-11-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_KLeEols",
@@ -143,7 +143,7 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362337",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8362337/Chris-Stapleton-tickets-Tue-Dec-1-2026-Brooklyn-Bowl-Nashville"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   }
 ]

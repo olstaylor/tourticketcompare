@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { impactMarketplacePublicEnabled } from "../_impact-marketplace-config.js";
 import { browserIntentIdFromRequest } from "../_browser-intent.js";
 import { describeNavigation, isLikelyBot, isSelfReferredRedirect } from "../_bot-detection.js";
@@ -16,7 +17,6 @@ import {
 } from "../_funnel.js";
 
 const PLACEHOLDER_URL_PATTERN = /example\.com|placeholder|your-link|replace-me|localhost|127\.0\.0\.1/i;
-const EVENTS_JSON_PATH = "/data/events.json";
 const EVENTS_INDEX_JSON_PATH = "/data/events-index.json";
 const EVENTS_PARTITION_PATH_PREFIX = "/data/events/";
 const ARTISTS_JSON_PATH = "/data/artists.json";
@@ -4145,6 +4145,132 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-jorja-smith",
     redirectUrl: "https://seatgeek.com/jorja-smith-tickets",
     verified: true
+  },
+  "jesse-joy:ticketmaster": {
+    artistSlug: "jesse-joy",
+    provider: "ticketmaster",
+    linkId: "tm-artist-jesse-joy",
+    redirectUrl: "https://www.ticketmaster.com/jesse-joy-tickets/artist/1208353",
+    verified: true
+  },
+  "jesse-joy:seatgeek": {
+    artistSlug: "jesse-joy",
+    provider: "seatgeek",
+    linkId: "sg-artist-jesse-joy",
+    redirectUrl: "https://seatgeek.com/jesse-joy-tickets",
+    verified: true
+  },
+  "banda-ms:ticketmaster": {
+    artistSlug: "banda-ms",
+    provider: "ticketmaster",
+    linkId: "tm-artist-banda-ms",
+    redirectUrl: "https://www.ticketmaster.com/banda-ms-tickets/artist/1571992",
+    verified: true
+  },
+  "banda-ms:seatgeek": {
+    artistSlug: "banda-ms",
+    provider: "seatgeek",
+    linkId: "sg-artist-banda-ms",
+    redirectUrl: "https://seatgeek.com/banda-ms-tickets",
+    verified: true
+  },
+  "enjambre:ticketmaster": {
+    artistSlug: "enjambre",
+    provider: "ticketmaster",
+    linkId: "tm-artist-enjambre",
+    redirectUrl: "https://www.ticketmaster.com/enjambre-tickets/artist/957148",
+    verified: true
+  },
+  "enjambre:seatgeek": {
+    artistSlug: "enjambre",
+    provider: "seatgeek",
+    linkId: "sg-artist-enjambre",
+    redirectUrl: "https://seatgeek.com/enjambre-tickets",
+    verified: true
+  },
+  "fonseca:ticketmaster": {
+    artistSlug: "fonseca",
+    provider: "ticketmaster",
+    linkId: "tm-artist-fonseca",
+    redirectUrl: "https://www.ticketmaster.com/fonseca-tickets/artist/1108359",
+    verified: true
+  },
+  "fonseca:seatgeek": {
+    artistSlug: "fonseca",
+    provider: "seatgeek",
+    linkId: "sg-artist-fonseca",
+    redirectUrl: "https://seatgeek.com/fonseca-tickets",
+    verified: true
+  },
+  "julieta-venegas:ticketmaster": {
+    artistSlug: "julieta-venegas",
+    provider: "ticketmaster",
+    linkId: "tm-artist-julieta-venegas",
+    redirectUrl: "https://www.ticketmaster.com/julieta-venegas-tickets/artist/821476",
+    verified: true
+  },
+  "julieta-venegas:seatgeek": {
+    artistSlug: "julieta-venegas",
+    provider: "seatgeek",
+    linkId: "sg-artist-julieta-venegas",
+    redirectUrl: "https://seatgeek.com/julieta-venegas-tickets",
+    verified: true
+  },
+  "yuri:ticketmaster": {
+    artistSlug: "yuri",
+    provider: "ticketmaster",
+    linkId: "tm-artist-yuri",
+    redirectUrl: "https://www.ticketmaster.com/yuri-tickets/artist/1170956",
+    verified: true
+  },
+  "yuri:seatgeek": {
+    artistSlug: "yuri",
+    provider: "seatgeek",
+    linkId: "sg-artist-yuri",
+    redirectUrl: "https://seatgeek.com/yuri-tickets",
+    verified: true
+  },
+  "sin-bandera:ticketmaster": {
+    artistSlug: "sin-bandera",
+    provider: "ticketmaster",
+    linkId: "tm-artist-sin-bandera",
+    redirectUrl: "https://www.ticketmaster.com/sin-bandera-tickets/artist/849520",
+    verified: true
+  },
+  "sin-bandera:seatgeek": {
+    artistSlug: "sin-bandera",
+    provider: "seatgeek",
+    linkId: "sg-artist-sin-bandera",
+    redirectUrl: "https://seatgeek.com/sin-bandera-tickets",
+    verified: true
+  },
+  "pancho-barraza:ticketmaster": {
+    artistSlug: "pancho-barraza",
+    provider: "ticketmaster",
+    linkId: "tm-artist-pancho-barraza",
+    redirectUrl: "https://www.ticketmaster.com/pancho-barraza-tickets/artist/784419",
+    verified: true
+  },
+  "pancho-barraza:seatgeek": {
+    artistSlug: "pancho-barraza",
+    provider: "seatgeek",
+    linkId: "sg-artist-pancho-barraza",
+    redirectUrl: "https://seatgeek.com/pancho-barraza-tickets",
+    verified: true
+  },
+  "silvestre-dangond:ticketmaster": {
+    artistSlug: "silvestre-dangond",
+    provider: "ticketmaster",
+    linkId: "tm-artist-silvestre-dangond",
+    redirectUrl: "https://www.ticketmaster.com/silvestre-dangond-tickets/artist/1494861",
+    verified: true
+  },
+  "silvestre-dangond:seatgeek": {
+    artistSlug: "silvestre-dangond",
+    provider: "seatgeek",
+    linkId: "sg-artist-silvestre-dangond",
+    redirectUrl: "https://seatgeek.com/silvestre-dangond-tickets",
+    verified: true
   }
 };
 
@@ -4251,17 +4377,7 @@ function validateConfiguredRedirect(provider, value) {
 }
 
 async function loadEventsFromAssets(env) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return null;
-
-  try {
-    const response = await assets.fetch(new Request(`https://assets.local${EVENTS_JSON_PATH}`));
-    if (!response.ok) return null;
-    const data = await response.json();
-    return Array.isArray(data) ? data : null;
-  } catch (error) {
-    return null;
-  }
+  return fetchAllEvents(env?.ASSETS);
 }
 
 // A demoted artist (a `demoted` object on its artists.json record, written by

@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-02",
   "artistSlug": "niall-horan",
   "artist": "Niall Horan",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-11-27T19:59:13.690Z",
-  "capturedTo": "2026-11-27T20:01:07.171Z",
+  "capturedFrom": "2026-12-02T00:19:35.561Z",
+  "capturedTo": "2026-12-02T11:02:20.315Z",
   "tourDates": 26,
   "coverage": {
     "marketCities": 23,
@@ -28,14 +28,14 @@
     ]
   },
   "low": {
-    "city": "Chicago",
+    "city": "Phoenix",
     "country": "United States",
-    "venue": "United Center",
-    "eventId": "tm-niall-horan-2027-chicago-vvg18z_1llyajb",
-    "localDate": "2027-03-23",
-    "price": 64.4,
+    "venue": "Mortgage Matchup Center",
+    "eventId": "tm-niall-horan-2027-phoenix-17k8v0g61ruofyr",
+    "localDate": "2027-05-20",
+    "price": 52.9,
     "currency": "USD",
-    "capturedAt": "2026-11-27T19:59:13.869Z"
+    "capturedAt": "2026-12-02T11:02:19.711Z"
   },
   "high": {
     "city": "Houston",
@@ -43,22 +43,44 @@
     "venue": "Toyota Center - TX",
     "eventId": "tm-niall-horan-2027-houston-z7r9jz1a709uy",
     "localDate": "2027-05-01",
-    "price": 135.7,
+    "price": 132.25,
     "currency": "USD",
-    "capturedAt": "2026-11-27T19:59:14.298Z"
+    "capturedAt": "2026-12-02T11:02:19.249Z"
   },
-  "median": 94.3,
-  "ratio": 2.1,
+  "median": 87.4,
+  "ratio": 2.5,
   "cities": [
+    {
+      "city": "Phoenix",
+      "country": "United States",
+      "venue": "Mortgage Matchup Center",
+      "eventId": "tm-niall-horan-2027-phoenix-17k8v0g61ruofyr",
+      "localDate": "2027-05-20",
+      "price": 52.9,
+      "currency": "USD",
+      "capturedAt": "2026-12-02T11:02:19.711Z",
+      "path": "/artists/niall-horan/tickets/phoenix-united-states"
+    },
+    {
+      "city": "Detroit",
+      "country": "United States",
+      "venue": "Little Caesars Arena",
+      "eventId": "tm-niall-horan-2027-detroit-vvg1oz_1rv4ast",
+      "localDate": "2027-03-19",
+      "price": 60.95,
+      "currency": "USD",
+      "capturedAt": "2026-12-02T11:02:18.116Z",
+      "path": "/artists/niall-horan/tickets/detroit-united-states"
+    },
     {
       "city": "Chicago",
       "country": "United States",
       "venue": "United Center",
       "eventId": "tm-niall-horan-2027-chicago-vvg18z_1llyajb",
       "localDate": "2027-03-23",
-      "price": 64.4,
+      "price": 62.1,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.869Z",
+      "capturedAt": "2026-12-02T11:02:18.116Z",
       "path": "/artists/niall-horan/tickets/chicago-united-states"
     },
     {
@@ -67,21 +89,10 @@
       "venue": "Nationwide Arena",
       "eventId": "tm-niall-horan-2027-columbus-vvg1fz_1x9ig7q",
       "localDate": "2027-03-20",
-      "price": 64.4,
+      "price": 63.25,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.869Z",
+      "capturedAt": "2026-12-02T11:02:18.116Z",
       "path": "/artists/niall-horan/tickets/columbus-united-states"
-    },
-    {
-      "city": "Phoenix",
-      "country": "United States",
-      "venue": "Mortgage Matchup Center",
-      "eventId": "tm-niall-horan-2027-phoenix-17k8v0g61ruofyr",
-      "localDate": "2027-05-20",
-      "price": 65.55,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.529Z",
-      "path": "/artists/niall-horan/tickets/phoenix-united-states"
     },
     {
       "city": "Orlando",
@@ -89,9 +100,9 @@
       "venue": "Kia Center",
       "eventId": "tm-niall-horan-2027-orlando-17fov0g61xk1ezu",
       "localDate": "2027-04-17",
-      "price": 66.7,
+      "price": 64.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.106Z",
+      "capturedAt": "2026-12-02T11:02:19.249Z",
       "path": "/artists/niall-horan/tickets/orlando-united-states"
     },
     {
@@ -100,21 +111,21 @@
       "venue": "CFG Bank Arena",
       "eventId": "tm-niall-horan-2027-baltimore-17a8v0g61lfcmsv",
       "localDate": "2027-04-08",
-      "price": 72.45,
+      "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.106Z",
+      "capturedAt": "2026-12-02T11:02:18.733Z",
       "path": "/artists/niall-horan/tickets/baltimore-united-states"
     },
     {
-      "city": "Austin",
+      "city": "Seattle",
       "country": "United States",
-      "venue": "Moody Center ATX",
-      "eventId": "tm-niall-horan-2027-austin-g5diz_1lpaglw",
-      "localDate": "2027-05-14",
-      "price": 74.75,
+      "venue": "Climate Pledge Arena",
+      "eventId": "tm-niall-horan-2027-seattle-vvg1hz_1hqc03-",
+      "localDate": "2027-05-27",
+      "price": 71.3,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.298Z",
-      "path": "/artists/niall-horan/tickets/austin-united-states"
+      "capturedAt": "2026-12-02T11:02:20.315Z",
+      "path": "/artists/niall-horan/tickets/seattle-united-states"
     },
     {
       "city": "Fort Worth",
@@ -122,21 +133,21 @@
       "venue": "Ariat Arena",
       "eventId": "tm-niall-horan-2027-fort-worth-vvg1yz_1r1jeer",
       "localDate": "2027-05-02",
-      "price": 82.8,
+      "price": 80.5,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.298Z",
+      "capturedAt": "2026-12-02T11:02:19.711Z",
       "path": "/artists/niall-horan/tickets/fort-worth-united-states"
     },
     {
-      "city": "Detroit",
+      "city": "Austin",
       "country": "United States",
-      "venue": "Little Caesars Arena",
-      "eventId": "tm-niall-horan-2027-detroit-vvg1oz_1rv4ast",
-      "localDate": "2027-03-19",
-      "price": 85.1,
+      "venue": "Moody Center ATX",
+      "eventId": "tm-niall-horan-2027-austin-g5diz_1lpaglw",
+      "localDate": "2027-05-14",
+      "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.690Z",
-      "path": "/artists/niall-horan/tickets/detroit-united-states"
+      "capturedAt": "2026-12-02T11:02:19.711Z",
+      "path": "/artists/niall-horan/tickets/austin-united-states"
     },
     {
       "city": "Indianapolis",
@@ -144,9 +155,9 @@
       "venue": "Gainbridge Fieldhouse",
       "eventId": "tm-niall-horan-2027-indianapolis-vvg1fz_1htnybv",
       "localDate": "2027-03-26",
-      "price": 86.25,
+      "price": 82.8,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.869Z",
+      "capturedAt": "2026-12-02T11:02:18.116Z",
       "path": "/artists/niall-horan/tickets/indianapolis-united-states"
     },
     {
@@ -155,9 +166,9 @@
       "venue": "Grand Casino Arena",
       "eventId": "tm-niall-horan-2027-saint-paul-z7r9jz1a704vb",
       "localDate": "2027-03-17",
-      "price": 89.7,
+      "price": 86.25,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.690Z",
+      "capturedAt": "2026-12-02T11:02:18.116Z",
       "path": "/artists/niall-horan/tickets/saint-paul-united-states"
     },
     {
@@ -166,9 +177,9 @@
       "venue": "State Farm Arena",
       "eventId": "tm-niall-horan-2027-atlanta-vvg1zz_1hoxudt",
       "localDate": "2027-04-28",
-      "price": 90.85,
+      "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.298Z",
+      "capturedAt": "2026-12-02T11:02:19.249Z",
       "path": "/artists/niall-horan/tickets/atlanta-united-states"
     },
     {
@@ -177,9 +188,9 @@
       "venue": "TD Garden",
       "eventId": "tm-niall-horan-2027-boston-vvg17z_1qxbhwy",
       "localDate": "2027-04-12",
-      "price": 94.3,
+      "price": 90.85,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.106Z",
+      "capturedAt": "2026-12-02T11:02:18.733Z",
       "path": "/artists/niall-horan/tickets/boston-united-states"
     },
     {
@@ -188,9 +199,9 @@
       "venue": "Enterprise Center",
       "eventId": "tm-niall-horan-2027-saint-louis-vvg1bz_1qy32om",
       "localDate": "2027-03-27",
-      "price": 94.3,
+      "price": 92,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:13.869Z",
+      "capturedAt": "2026-12-02T11:02:18.733Z",
       "path": "/artists/niall-horan/tickets/saint-louis-united-states"
     },
     {
@@ -199,9 +210,9 @@
       "venue": "Smoothie King Center",
       "eventId": "tm-niall-horan-2027-new-orleans-g5viz_1xkcnon",
       "localDate": "2027-04-29",
-      "price": 96.6,
+      "price": 93.15,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.298Z",
+      "capturedAt": "2026-12-02T11:02:19.249Z",
       "path": "/artists/niall-horan/tickets/new-orleans-united-states"
     },
     {
@@ -210,9 +221,9 @@
       "venue": "Lenovo Center",
       "eventId": "tm-niall-horan-2027-raleigh-g5evz_1r802la",
       "localDate": "2027-04-15",
-      "price": 96.6,
+      "price": 93.15,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.106Z",
+      "capturedAt": "2026-12-02T11:02:19.249Z",
       "path": "/artists/niall-horan/tickets/raleigh-united-states"
     },
     {
@@ -221,9 +232,9 @@
       "venue": "Kia Forum",
       "eventId": "tm-niall-horan-2027-inglewood-vvg10z_1jzwise",
       "localDate": "2027-05-22",
-      "price": 97.75,
+      "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.529Z",
+      "capturedAt": "2026-12-02T11:02:20.315Z",
       "path": "/artists/niall-horan/tickets/inglewood-united-states"
     },
     {
@@ -232,9 +243,9 @@
       "venue": "Canyon View Credit Union Stage at Maverik Center",
       "eventId": "tm-niall-horan-2027-west-valley-city-g5vzz_1xafaiw",
       "localDate": "2027-05-18",
-      "price": 97.75,
+      "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.529Z",
+      "capturedAt": "2026-12-02T11:02:19.711Z",
       "path": "/artists/niall-horan/tickets/west-valley-city-united-states"
     },
     {
@@ -243,9 +254,9 @@
       "venue": "Ball Arena",
       "eventId": "tm-niall-horan-2027-denver-g5vzz_1lspoiu",
       "localDate": "2027-05-16",
-      "price": 100.05,
+      "price": 97.75,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.529Z",
+      "capturedAt": "2026-12-02T11:02:19.711Z",
       "path": "/artists/niall-horan/tickets/denver-united-states"
     },
     {
@@ -254,9 +265,9 @@
       "venue": "Chase Center",
       "eventId": "tm-niall-horan-2027-san-francisco-g5vyz_195tivo",
       "localDate": "2027-05-25",
-      "price": 108.1,
+      "price": 104.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.529Z",
+      "capturedAt": "2026-12-02T11:02:20.315Z",
       "path": "/artists/niall-horan/tickets/san-francisco-united-states"
     },
     {
@@ -265,21 +276,10 @@
       "venue": "PeoplesBank Arena",
       "eventId": "tm-niall-horan-2027-hartford-z7r9jz1a709uz",
       "localDate": "2027-04-13",
-      "price": 110.4,
+      "price": 108.1,
       "currency": "USD",
-      "capturedAt": "2026-11-27T20:01:07.171Z",
+      "capturedAt": "2026-12-02T00:19:35.561Z",
       "path": "/artists/niall-horan/tickets/hartford-united-states"
-    },
-    {
-      "city": "Seattle",
-      "country": "United States",
-      "venue": "Climate Pledge Arena",
-      "eventId": "tm-niall-horan-2027-seattle-vvg1hz_1hqc03-",
-      "localDate": "2027-05-27",
-      "price": 111.55,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.709Z",
-      "path": "/artists/niall-horan/tickets/seattle-united-states"
     },
     {
       "city": "Brooklyn",
@@ -287,9 +287,9 @@
       "venue": "Barclays Center",
       "eventId": "tm-niall-horan-2027-brooklyn-17gzv0g61hpqmr1",
       "localDate": "2027-04-04",
-      "price": 117.3,
+      "price": 112.7,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.106Z",
+      "capturedAt": "2026-12-02T11:02:18.733Z",
       "path": "/artists/niall-horan/tickets/brooklyn-united-states"
     },
     {
@@ -298,9 +298,9 @@
       "venue": "Toyota Center - TX",
       "eventId": "tm-niall-horan-2027-houston-z7r9jz1a709uy",
       "localDate": "2027-05-01",
-      "price": 135.7,
+      "price": 132.25,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:59:14.298Z",
+      "capturedAt": "2026-12-02T11:02:19.249Z",
       "path": "/artists/niall-horan/tickets/houston-united-states"
     }
   ],
@@ -316,7 +316,7 @@
         "localDate": "2027-03-17",
         "price": 59,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/saint-paul-united-states"
       },
       {
@@ -327,7 +327,7 @@
         "localDate": "2027-03-19",
         "price": 64,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/detroit-united-states"
       },
       {
@@ -338,7 +338,7 @@
         "localDate": "2027-03-20",
         "price": 63,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/columbus-united-states"
       },
       {
@@ -347,9 +347,9 @@
         "venue": "United Center",
         "eventId": "tm-niall-horan-2027-chicago-vvg18z_1llyajb",
         "localDate": "2027-03-23",
-        "price": 64,
+        "price": 65,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/chicago-united-states"
       },
       {
@@ -360,7 +360,7 @@
         "localDate": "2027-03-26",
         "price": 80,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/indianapolis-united-states"
       },
       {
@@ -371,7 +371,7 @@
         "localDate": "2027-04-04",
         "price": 89,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/brooklyn-united-states"
       },
       {
@@ -380,9 +380,9 @@
         "venue": "CFG Bank Arena",
         "eventId": "tm-niall-horan-2027-baltimore-17a8v0g61lfcmsv",
         "localDate": "2027-04-08",
-        "price": 60,
+        "price": 57,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/baltimore-united-states"
       },
       {
@@ -393,7 +393,7 @@
         "localDate": "2027-04-12",
         "price": 87,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/boston-united-states"
       },
       {
@@ -402,9 +402,9 @@
         "venue": "PeoplesBank Arena",
         "eventId": "tm-niall-horan-2027-hartford-z7r9jz1a709uz",
         "localDate": "2027-04-13",
-        "price": 85,
+        "price": 86,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/hartford-united-states"
       },
       {
@@ -413,9 +413,9 @@
         "venue": "Lenovo Center",
         "eventId": "tm-niall-horan-2027-raleigh-g5evz_1r802la",
         "localDate": "2027-04-15",
-        "price": 82,
+        "price": 83,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/raleigh-united-states"
       },
       {
@@ -426,7 +426,7 @@
         "localDate": "2027-04-17",
         "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/orlando-united-states"
       },
       {
@@ -437,7 +437,7 @@
         "localDate": "2027-04-28",
         "price": 73,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/atlanta-united-states"
       },
       {
@@ -446,9 +446,9 @@
         "venue": "Smoothie King Center",
         "eventId": "tm-niall-horan-2027-new-orleans-g5viz_1xkcnon",
         "localDate": "2027-04-29",
-        "price": 101,
+        "price": 110,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/new-orleans-united-states"
       },
       {
@@ -459,7 +459,7 @@
         "localDate": "2027-05-01",
         "price": 105,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/houston-united-states"
       },
       {
@@ -470,7 +470,7 @@
         "localDate": "2027-05-14",
         "price": 59,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/austin-united-states"
       },
       {
@@ -481,7 +481,7 @@
         "localDate": "2027-05-16",
         "price": 87,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/denver-united-states"
       },
       {
@@ -490,9 +490,9 @@
         "venue": "Mortgage Matchup Center",
         "eventId": "tm-niall-horan-2027-phoenix-17k8v0g61ruofyr",
         "localDate": "2027-05-20",
-        "price": 70,
+        "price": 59,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/phoenix-united-states"
       },
       {
@@ -503,7 +503,7 @@
         "localDate": "2027-05-22",
         "price": 77,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/inglewood-united-states"
       },
       {
@@ -514,7 +514,7 @@
         "localDate": "2027-05-25",
         "price": 87,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/san-francisco-united-states"
       },
       {
@@ -523,9 +523,9 @@
         "venue": "Climate Pledge Arena",
         "eventId": "tm-niall-horan-2027-seattle-vvg1hz_1hqc03-",
         "localDate": "2027-05-27",
-        "price": 85,
+        "price": 57,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:25:46.065Z",
+        "capturedAt": "2026-12-02T11:01:06.244Z",
         "path": "/artists/niall-horan/tickets/seattle-united-states"
       }
     ]

@@ -10,69 +10,25 @@
 // Provider: functions/_email-provider.js. Default stub sends nothing; the
 // request is still stored as pending so the owner can see demand.
 
-import { EMAIL_ALERT_SCHEMA_STATEMENTS } from "../_email-alerts.js";
+import { PRICE_ALERT_CONSENT_TEXT, PRICE_ALERT_TARGET, PRICE_ALERT_CAPS, targetCurrencyOk, randomToken } from "../_price-alerts.js";
 import {
-  PRICE_ALERT_SCHEMA_STATEMENTS,
-  PRICE_ALERT_CONSENT_TEXT,
-  PRICE_ALERT_TARGET,
-  targetCurrencyOk,
-  PRICE_ALERT_CONFIRM_KIND_PREFIX,
-  PRICE_ALERT_CAPS,
-  randomToken,
-  buildConfirmEmail
-} from "../_price-alerts.js";
+  clean, emailOk, slugOk, idOk, json, getDb, ensureSchema, withinRateLimit, readPartition,
+  upsertProfile, sendConfirmation, sweepStale
+} from "../_subscriber.js";
 import { createEmailProvider } from "../_email-provider.js";
 import { isUpcomingShow } from "../_upcoming.js";
 import { eventLifecycleHeld } from "../_route-indexability.js";
 
 const MAX_BODY = 4 * 1024;
-const RATE_WINDOW_MS = 10 * 60 * 1000;
-const RATE_MAX = 5;
-const slugOk = (v) => /^[a-z0-9][a-z0-9-]{0,80}$/.test(v);
-const idOk = (v) => /^[A-Za-z0-9_.-]{1,160}$/.test(v);
-const emailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) && v.length <= 254;
-const clean = (v, max = 255) => String(v ?? "").trim().slice(0, max);
-
-const json = (payload, status = 200) =>
-  new Response(JSON.stringify(payload), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
-
-async function sha256Hex(text) {
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
-}
-
-async function withinRateLimit(db, request, now) {
-  const ip = clean(request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for"), 120);
-  const windowStart = new Date(Math.floor(now / RATE_WINDOW_MS) * RATE_WINDOW_MS).toISOString();
-  const key = `pricealert:${await sha256Hex(`price-alert-ip|${ip}`)}:${windowStart}`;
-  await db
-    .prepare(
-      `INSERT INTO rate_limits (key, window_start, count, reset_at) VALUES (?1, ?2, 1, ?3)
-       ON CONFLICT(key) DO UPDATE SET count = count + 1`
-    )
-    .bind(key, windowStart, new Date(Date.parse(windowStart) + RATE_WINDOW_MS).toISOString())
-    .run();
-  const row = await db.prepare("SELECT count FROM rate_limits WHERE key = ?1").bind(key).first();
-  return Number(row?.count || 0) <= RATE_MAX;
-}
 
 async function findEvent(env, slug, id) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return { error: "unavailable" };
-  try {
-    const res = await assets.fetch(new Request(`https://assets.local/data/events/${encodeURIComponent(slug)}.json`));
-    if (res.status === 404) return { event: null };
-    if (!res.ok) return { error: "unavailable" };
-    const list = await res.json();
-    const event = Array.isArray(list) ? list.find((e) => String(e?.id) === id) : null;
-    return { event: event || null };
-  } catch {
-    return { error: "unavailable" };
-  }
+  const list = await readPartition(env, slug);
+  if (list === null) return { error: "unavailable" };
+  return { event: list.find((e) => String(e?.id) === id) || null };
 }
 
 export async function onRequestPost({ request, env }) {
-  const db = env?.DEMAND_DB && typeof env.DEMAND_DB.prepare === "function" ? env.DEMAND_DB : null;
+  const db = getDb(env);
   if (!db) return json({ ok: false, status: "storage_unavailable" }, 503);
 
   const raw = new Uint8Array(await request.arrayBuffer().catch(() => new ArrayBuffer(0)));
@@ -112,8 +68,9 @@ export async function onRequestPost({ request, env }) {
   }
 
   try {
-    for (const sql of [...EMAIL_ALERT_SCHEMA_STATEMENTS, ...PRICE_ALERT_SCHEMA_STATEMENTS]) await db.prepare(sql).run();
+    await ensureSchema(db);
     if (!(await withinRateLimit(db, request, now))) return json({ ok: false, status: "rate_limited" }, 429);
+    if (Math.random() < 0.02) await sweepStale(db, now);
 
     const nowIso = new Date(now).toISOString();
     const existing = await db
@@ -128,12 +85,10 @@ export async function onRequestPost({ request, env }) {
     const confirmedStill = existing?.status === "confirmed" && !(optOut?.unsubscribed_at && String(optOut.unsubscribed_at) > String(existing.confirmed_at || ""));
     const settled = confirmedStill || (existing?.status === "pending" && recentlySent);
 
-    const provider = createEmailProvider(env);
-    const postal = clean(env?.ALERT_POSTAL_ADDRESS, 300);
-    const canSend = provider.live && Boolean(postal);
-    const respond = () => json({ ok: true, status: "pending_confirmation", emailSent: canSend });
     // Same answer whether or not the address is new, already confirmed or
     // asked a moment ago, so the endpoint cannot be used to look people up.
+    const canSendNow = createEmailProvider(env).live && Boolean(clean(env?.ALERT_POSTAL_ADDRESS, 300));
+    const respond = () => json({ ok: true, status: "pending_confirmation", emailSent: canSendNow });
     if (settled) return respond();
 
     const confirmToken = randomToken();
@@ -149,43 +104,11 @@ export async function onRequestPost({ request, env }) {
       )
       .bind(email, eventId, slug, confirmToken, PRICE_ALERT_CONSENT_TEXT, clean(payload?.sourcePath, 255) || "/", nowIso, target, targetCurrency)
       .run();
+    await upsertProfile(db, { email, firstName: payload?.firstName, lastName: payload?.lastName, sourcePath: payload?.sourcePath }, nowIso);
 
-    // The confirmation email carries its own unsubscribe token, recorded the
-    // same way as every other email so /api/unsubscribe works on it.
-    const kind = `${PRICE_ALERT_CONFIRM_KIND_PREFIX}${eventId}`;
-    await db
-      .prepare(
-        `INSERT INTO email_alert_sends (email, artist_slug, alert_kind, status, run_id, unsubscribe_token, claimed_at)
-         VALUES (?1, ?2, ?3, 'claimed', 'signup', ?4, ?5)
-         ON CONFLICT(email, artist_slug, alert_kind) DO UPDATE SET
-           status = 'claimed', unsubscribe_token = excluded.unsubscribe_token, claimed_at = excluded.claimed_at, error = NULL`
-      )
-      .bind(email, slug, kind, unsubscribeToken, nowIso)
-      .run();
-
-    let status = "not_sent";
-    let messageId = "";
-    let error = "";
-    if (canSend) {
-      try {
-        const label = `${clean(found.event.artist_name, 120)}, ${clean(found.event.city, 80)}`;
-        const message = buildConfirmEmail({ showLabel: label, confirmToken, unsubscribeToken, postalAddress: postal });
-        const result = await provider.send(email, message, `ttc-price-confirm-${unsubscribeToken}`);
-        status = result.delivered ? "sent" : "not_sent";
-        messageId = result.id || "";
-      } catch (err) {
-        status = "failed";
-        error = String(err?.message || err).slice(0, 300);
-      }
-    }
-    await db
-      .prepare(
-        `UPDATE email_alert_sends SET status = ?1, sent_at = ?2, provider_message_id = ?3, error = ?4
-         WHERE email = ?5 AND artist_slug = ?6 AND alert_kind = ?7`
-      )
-      .bind(status, status === "sent" ? nowIso : null, messageId || null, error || null, email, slug, kind)
-      .run();
-    if (status === "sent") {
+    const label = `${clean(found.event.artist_name, 120)}, ${clean(found.event.city, 80)}`;
+    const result = await sendConfirmation(db, env, { email, artistSlug: slug, kindKey: eventId, showLabel: label, confirmToken, unsubscribeToken, nowIso });
+    if (result.sent) {
       await db
         .prepare("UPDATE price_alert_subscriptions SET confirm_sent_at = ?1 WHERE email = ?2 AND event_id = ?3")
         .bind(nowIso, email, eventId)

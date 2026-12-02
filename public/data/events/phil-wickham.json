@@ -118,11 +118,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8324867",
-        "url": "https://www.ticketnetwork.com/en/p/8324867",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8324867",
@@ -136,7 +136,7 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324867",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324867/Phil-Wickham-tickets-Tue-Dec-1-2026-Water-of-Life-Community-Church"
   },
   {
@@ -198,7 +198,7 @@
         "event_id": "8324868",
         "url": "https://www.ticketnetwork.com/en/p/8324868",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -268,7 +268,7 @@
         "event_id": "8324869",
         "url": "https://www.ticketnetwork.com/en/p/8324869",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -338,7 +338,7 @@
         "event_id": "8324870",
         "url": "https://www.ticketnetwork.com/en/p/8324870",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },

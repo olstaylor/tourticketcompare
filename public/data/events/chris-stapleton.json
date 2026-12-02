@@ -122,11 +122,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8362337",
-        "url": "https://www.ticketnetwork.com/en/p/8362337",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8362337",
@@ -143,7 +143,7 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362337",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8362337/Chris-Stapleton-tickets-Tue-Dec-1-2026-Brooklyn-Bowl-Nashville"
   }
 ]

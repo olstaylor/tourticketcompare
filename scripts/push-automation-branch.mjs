@@ -245,6 +245,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       process.exit(2);
     }
     const flags = argv.filter((arg) => arg.startsWith("--"));
+    // --force-with-lease needs a remote-tracking ref to lease against. The
+    // workflows check out main only, so a leftover same-day branch (a rerun
+    // after a failed or closed PR) was rejected as "stale info" and the lane
+    // published nothing (auto-promote, 2026-12-01). Fetch it first; a missing
+    // remote branch is the normal case and is ignored.
+    if (flags.includes("--force-with-lease")) {
+      spawnSync("git", ["fetch", "--no-tags", "origin", `+refs/heads/${branch}:refs/remotes/origin/${branch}`], { stdio: "ignore" });
+    }
     const args = ["push", "-u", "origin", branch, ...flags];
     const verdict = await pushWithRetry({
       args,

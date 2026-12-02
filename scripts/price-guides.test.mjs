@@ -366,6 +366,35 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(!otherLead.includes("dates show a listed resale price right now"), "other artist leads do not receive the Lizzy pilot");
 }
 
+// Long artist names (Trans-Siberian Orchestra, 24 characters): at a figure with
+// cents the priced title and snippet used to overflow their budgets and fall
+// back to the price-free text (12 of 188 live guides, 27 Nov 2026). The shorter
+// candidates keep the same one-date, one-site, timestamped figure.
+{
+  const slug = "trans-siberian-orchestra";
+  const name = "Trans-Siberian Orchestra";
+  const longEvents = EVENTS.slice(0, 6).map((show, index) => ({
+    ...show, id: `tso-${index}`, artist_slug: slug, artist_name: name, event_name: `${name}: Fixture`,
+    country: "United States", timezone: "America/New_York", datetime_iso: `2026-09-${11 + index}T18:00:00Z`
+  }));
+  const priceRows = longEvents.flatMap((show, index) => [
+    snapshot(show.id, "vivid-seats", 60.5 + index * 7, "USD"),
+    snapshot(show.id, "ticketnetwork", 33.35 + index * 9, "USD")
+  ]);
+  const page = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: longEvents, dbOptions: { priceRows } });
+  assert(page.status === 200, "the long-name guide renders");
+  assert(page.title.replace(/\s/g, " ") === `${name} Ticket Prices: Cheapest USD 33.35`, `a long name keeps a priced title (got ${page.title})`);
+  assert(page.title.length <= 60, "the shorter title still fits the title budget");
+  assert(
+    page.description.replace(/\s/g, " ") === `${name} 2026 ticket prices: soonest Sep 11, 2026, Manchester, USD 33.35 on TicketNetwork, checked 2026-08-09 09:00 UTC. Check fees.`,
+    `a long-name focus guide falls back to the plain priced snippet (got ${page.description})`
+  );
+  assert(page.description.length <= 160, "the fallback snippet fits the description budget");
+  assert(text(page.main).includes("USD 33.35 on TicketNetwork"), "the title and snippet figure is the one the page prints");
+  const unpriced = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: longEvents, dbOptions: { priceRows: [] } });
+  assert(!/USD|Cheapest/.test(unpriced.title + unpriced.description), "no snapshot, no price in the title or snippet");
+}
+
 {
   const page = await render(GUIDE_PATH);
   assert(page.status === 200, "an approved guide renders");
@@ -426,6 +455,8 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     `the artist-page pick carries site, date, place and check time (got ${text(artistCheapest).slice(0, 240)})`
   );
   assert(artistCheapest.replace(/&amp;/g, "&").includes("ctaLocation=artist_cheapest") && artistLead.indexOf("price-cheapest") < artistLead.indexOf("price-guide-link"), "the artist-page pick sits under the intro, before the price-guide link, and reports its own cta location");
+  assert(/<span class="provider-cta-role">Resale marketplace \u00b7 Fri, Sep 11, 2026 \u00b7 Manchester<\/span>/.test(artistCheapest), "the cross-city cheapest button names the city as well as the date");
+  assert(/fees not confirmed/.test(text(artistCheapest)), "the artist-page pick says fees are not confirmed beside its check time");
   // 2026-11-22: the artist page also counts recent same-site price changes,
   // and says nothing about which date is dearest or cheapest.
   const dataBlock = artistPage.html.match(/<section class="nested-panel" aria-labelledby="artistPriceDataTitle"[\s\S]*?<\/section>/)?.[0] || "";
@@ -660,8 +691,22 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     const expired = await serve(GUIDE_PATH);
     assert(expired.response.headers.get("x-ttc-edge-cache") === "MISS" && renders === rendersBeforeExpiry + 1, "past the stale window the visitor waits for a fresh render");
 
-    const artistPage = await serve("/artists/oasis");
-    assert(!artistPage.response.headers.has("x-ttc-edge-cache") && !storedFor("/artists/oasis"), "other routes are never edge cached");
+    const otherRoute = await serve("/artists");
+    assert(!otherRoute.response.headers.has("x-ttc-edge-cache") && !storedFor("/artists"), "other routes are never edge cached");
+    const artistMiss = await serve("/artists/oasis");
+    assert(artistMiss.response.headers.get("x-ttc-edge-cache") === "MISS" && !artistMiss.response.headers.has("x-ttc-edge-valid-until"), "an artist page is rendered and stored on a miss, without leaking the validity bound");
+    const artistRenders = renders;
+    now += 30 * 1000;
+    const artistHit = await serve("/artists/oasis");
+    assert(artistHit.response.headers.get("x-ttc-edge-cache") === "HIT" && renders === artistRenders, "a fresh artist page copy is served without rendering");
+    now += 40 * 1000;
+    const artistStale = await serve("/artists/oasis");
+    assert(artistStale.response.headers.get("x-ttc-edge-cache") === "STALE", "an artist page copy goes stale after one minute");
+    now += 361 * 1000;
+    const artistExpired = await serve("/artists/oasis");
+    assert(artistExpired.response.headers.get("x-ttc-edge-cache") === "MISS", "an artist page copy is never served past five stale minutes");
+    assert(Number(storedFor("/artists/oasis").headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), "an artist page copy expires no later than its earliest price snapshot");
+    now = Date.parse("2026-08-09T09:00:00Z") + 0;
     const unknown = await serve("/artists/not-an-artist/ticket-prices");
     assert(unknown.response.status !== 200 && !storedFor("/artists/not-an-artist/ticket-prices"), "a non-200 guide response is never stored");
 

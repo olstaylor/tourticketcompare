@@ -1,0 +1,852 @@
+[
+  {
+    "id": "tm-yuri-2026-hidalgo-g5diz_23smn63",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Hidalgo",
+    "country": "United States Of America",
+    "venue": "Payne Arena",
+    "datetime_iso": "2026-11-30T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A0064F4B3DEA1D2",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A0064F4B3DEA1D2",
+        "discovery_event_id": "G5dIZ_23SMn63",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-hidalgo-texas-11-29-2026/event/3A0064F4B3DEA1D2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18426181,
+        "url": "https://seatgeek.com/yuri-tickets/hidalgo-texas-payne-arena-2026-11-29-8-pm/concert/18426181",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7389281,
+        "url": "https://www.vividseats.com/yuri-tickets-hidalgo-payne-arena-11-29-2026/production/7389281",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214682",
+        "url": "https://www.ticketliquidator.com/tickets/8214682/Yuri-tickets-Sun-Nov-29-2026-Payne-Arena",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490087",
+        "url": "https://www.stubhub.ie/yuri-hidalgo-tickets-11-29-2026/event/107490087",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_23SMn63",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214682/Yuri-tickets-Sun-Nov-29-2026-Payne-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-hidalgo-tickets-11-29-2026/event/107490087"
+  },
+  {
+    "id": "tm-yuri-2026-ciudad-de-mexico-g5dvz_8uhrj5f",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Auditorio Nacional",
+    "datetime_iso": "2026-12-02T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3D00650DBC7A62D4",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3D00650DBC7A62D4",
+        "discovery_event_id": "G5dVZ_8UHrJ5f",
+        "url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8279651",
+        "url": "https://www.ticketnetwork.com/en/p/8279651",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8279651",
+        "url": "https://www.ticketliquidator.com/tickets/8279651/Yuri-tickets-Tue-Dec-1-2026-Auditorio-Nacional-Mexico",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482718",
+        "url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dVZ_8UHrJ5f",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8279651",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8279651/Yuri-tickets-Tue-Dec-1-2026-Auditorio-Nacional-Mexico",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-tickets-mexico-city-auditorio-nacional-1-12-2026/event/107482718",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop"
+  },
+  {
+    "id": "tm-yuri-2027-san-jose-g5vyz_8rmvl2x",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-04-16T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C00650BF7D1F3E2",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-jose-california-sap-center-at-san-jose-2027-04-15-8-pm/concert/18507208",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00650BF7D1F3E2",
+        "discovery_event_id": "G5vYZ_8RMVL2x",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507208,
+        "url": "https://seatgeek.com/yuri-tickets/san-jose-california-sap-center-at-san-jose-2027-04-15-8-pm/concert/18507208",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214683",
+        "url": "https://www.ticketnetwork.com/en/p/8214683",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214683",
+        "url": "https://www.ticketliquidator.com/tickets/8214683/Yuri-tickets-Thu-Apr-15-2027-SAP-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490088",
+        "url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_8RMVL2x",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214683",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214683/Yuri-tickets-Thu-Apr-15-2027-SAP-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
+    "ticket_limit": 12,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-09T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "San Diego",
+    "country": "United States Of America",
+    "venue": "The Rady Shell at Jacobs Park",
+    "datetime_iso": "2027-04-19T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A00650C149FD8CB",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00650C149FD8CB",
+        "discovery_event_id": "vvG1IZ_8YfEWN5",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-diego-california-04-18-2027/event/0A00650C149FD8CB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507877,
+        "url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7448717,
+        "url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214684",
+        "url": "https://www.ticketnetwork.com/en/p/8214684",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214684",
+        "url": "https://www.ticketliquidator.com/tickets/8214684/Yuri-tickets-Sun-Apr-18-2027-The-Rady-Shell-at-Jacobs-Park",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482425",
+        "url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_8YfEWN5",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214684",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214684/Yuri-tickets-Sun-Apr-18-2027-The-Rady-Shell-at-Jacobs-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-12T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900650ED430DA8E",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900650ED430DA8E",
+        "discovery_event_id": "vv170Z_8GkDfGunC",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-ontario-california-04-23-2027/event/0900650ED430DA8E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507366,
+        "url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447781,
+        "url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214686",
+        "url": "https://www.ticketnetwork.com/en/p/8214686",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214686",
+        "url": "https://www.ticketliquidator.com/tickets/8214686/Yuri-tickets-Fri-Apr-23-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107490089",
+        "url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_8GkDfGunC",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214686",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214686/Yuri-tickets-Fri-Apr-23-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-17T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Glendale",
+    "country": "United States Of America",
+    "venue": "Desert Diamond Arena",
+    "datetime_iso": "2027-04-25T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1900650EB92CA8F9",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+    "last_verified_at": "2026-12-01",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900650EB92CA8F9",
+        "discovery_event_id": "1Av0Z_8GkBy51Ny",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507217,
+        "url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447791,
+        "url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214687",
+        "url": "https://www.ticketnetwork.com/en/p/8214687",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214687",
+        "url": "https://www.ticketliquidator.com/tickets/8214687/Yuri-tickets-Sat-Apr-24-2027-Desert-Diamond-Arena",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482976",
+        "url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_8GkBy51Ny",
+    "timezone": "America/Phoenix",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214687",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214687/Yuri-tickets-Sat-Apr-24-2027-Desert-Diamond-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-08-21T17:00:00Z",
+        "end": "2027-04-18T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-el-paso-vvg1yz_8bft9nm",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "El Paso",
+    "country": "United States Of America",
+    "venue": "GECU Arena at the Don Haskins Center",
+    "datetime_iso": "2027-04-26T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C00650E94A57AAE",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+    "last_verified_at": "2026-12-01",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C00650E94A57AAE",
+        "discovery_event_id": "vvG1YZ_8Bft9nm",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507236,
+        "url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447789,
+        "url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214688",
+        "url": "https://www.ticketnetwork.com/en/p/8214688",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214688",
+        "url": "https://www.ticketliquidator.com/tickets/8214688/Yuri-tickets-Sun-Apr-25-2027-Don-Haskins-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482426",
+        "url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_8Bft9nm",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214688",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214688/Yuri-tickets-Sun-Apr-25-2027-Don-Haskins-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
+    "organizer_names": [
+      "UNIV.OF TEXAS EL PASO"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T16:00:00Z",
+        "end": "2027-04-19T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-05-02T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006506BA39BA05",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+    "last_verified_at": "2026-12-01",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006506BA39BA05",
+        "discovery_event_id": "vv1A7ZkfkGkeBChIA",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507454,
+        "url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447793,
+        "url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214689",
+        "url": "https://www.ticketnetwork.com/en/p/8214689",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214689",
+        "url": "https://www.ticketliquidator.com/tickets/8214689/Yuri-tickets-Sat-May-1-2027-Rosemont-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482427",
+        "url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7ZkfkGkeBChIA",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214689",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214689/Yuri-tickets-Sat-May-1-2027-Rosemont-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T15:00:00Z",
+        "end": "2027-04-25T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Fairfax",
+    "country": "United States Of America",
+    "venue": "EagleBank Arena",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500650CDABCCF86",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500650CDABCCF86",
+        "discovery_event_id": "1AvfZ_8GkSQRGXk",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-fairfax-virginia-05-08-2027/event/1500650CDABCCF86",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507332,
+        "url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447785,
+        "url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214690",
+        "url": "https://www.ticketnetwork.com/en/p/8214690",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214690",
+        "url": "https://www.ticketliquidator.com/tickets/8214690/Yuri-tickets-Sat-May-8-2027-EagleBank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_8GkSQRGXk",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214690",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214690/Yuri-tickets-Sat-May-8-2027-EagleBank-Arena",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T14:00:00Z",
+        "end": "2027-05-02T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-yuri-2027-newark-vv17fz_8gkbyf1ne",
+    "artist_slug": "yuri",
+    "artist_name": "Yuri",
+    "event_name": "Yuri & Lucero - ENTRE AMIGAS TOUR",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-05-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0200650EB920AAA7",
+    "ticketmaster_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+    "seatgeek_url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
+    "vividseats_url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200650EB920AAA7",
+        "discovery_event_id": "vv17FZ_8GkByF1nE",
+        "url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-newark-new-jersey-05-09-2027/event/0200650EB920AAA7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18507223,
+        "url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7447787,
+        "url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
+        "verified": true,
+        "last_verified_at": "2026-11-30",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8214691",
+        "url": "https://www.ticketnetwork.com/en/p/8214691",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8214691",
+        "url": "https://www.ticketliquidator.com/tickets/8214691/Yuri-tickets-Sun-May-9-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-11-29",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107482862",
+        "url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_8GkByF1nE",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214691",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214691/Yuri-tickets-Sun-May-9-2027-Prudential-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
+    "organizer_names": [
+      "CMN - CARDENAS MARKETING NETWORK"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-08-21T14:00:00Z",
+        "end": "2027-05-03T02:00:00Z"
+      }
+    ]
+  }
+]

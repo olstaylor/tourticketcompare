@@ -1,7 +1,7 @@
 ---
-title: Primary vs Resale Concert Tickets
+title: 'Primary vs Resale Concert Tickets: Which to Buy?'
 h1: What is the difference between official tickets and resale?
-description: Decide between primary and resale concert tickets by weighing ticket type, seat choice, final total, transfer timing, provider terms, and certainty.
+description: Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.
 status: published
 date_published: 2026-06-11
 sources:

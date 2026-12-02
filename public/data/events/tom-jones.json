@@ -666,7 +666,7 @@
         "event_id": 7883808,
         "url": "https://www.vividseats.com/tom-jones-tickets-cardiff-cardiff-castle-5-30-2027/production/7883808",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -680,7 +680,7 @@
         "event_id": "107682852",
         "url": "https://www.stubhub.ie/tom-jones-tickets-cardiff-cardiff-castle-30-5-2027/event/107682852",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -806,7 +806,7 @@
         "event_id": "107683868",
         "url": "https://www.stubhub.ie/tom-jones-tickets-liverpool-pier-head-liverpool-20-6-2027/event/107683868",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -858,7 +858,7 @@
         "event_id": 7886004,
         "url": "https://www.vividseats.com/tom-jones-tickets-lincoln-lincoln-castle-6-23-2027--concerts-pop/production/7886004",
         "verified": true,
-        "last_verified_at": "2026-11-22",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -872,7 +872,7 @@
         "event_id": "107683866",
         "url": "https://www.stubhub.ie/tom-jones-tickets-lincoln-lincoln-castle-23-6-2027/event/107683866",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -899,7 +899,7 @@
     "ticketmaster_event_id": "37006569A6D04998",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-heather-rugeley-25-06-2027/event/37006569A6D04998",
     "last_verified_at": "2026-11-20",
@@ -921,11 +921,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7883846,
+        "url": "https://www.vividseats.com/tom-jones-tickets-rugeley-cannock-chase-forest-6-25-2027/production/7883846",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -938,7 +938,7 @@
         "event_id": "107683850",
         "url": "https://www.stubhub.ie/tom-jones-tickets-rugeley-cannock-chase-forest-25-6-2027/event/107683850",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -1005,7 +1005,7 @@
         "event_id": "107682873",
         "url": "https://www.stubhub.ie/tom-jones-tickets-llangollen-llangollen-pavilion-28-6-2027/event/107682873",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -1057,7 +1057,7 @@
         "event_id": 7888562,
         "url": "https://www.vividseats.com/tom-jones-tickets-woodstock-blenheim-palace-6-30-2027--concerts-pop/production/7888562",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-11-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1071,7 +1071,7 @@
         "event_id": "107682871",
         "url": "https://www.stubhub.ie/tom-jones-tickets-woodstock-blenheim-palace-30-6-2027/event/107682871",
         "verified": true,
-        "last_verified_at": "2026-11-23",
+        "last_verified_at": "2026-12-01",
         "availability_status": "listed"
       }
     },
@@ -1100,7 +1100,7 @@
     "ticketmaster_event_id": "1F006569BA724559",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/in-the-park-newcastle-presents-tom-newcastle-11-07-2027/event/1F006569BA724559",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-7-11-2027/production/7886148",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/in-the-park-newcastle-presents-tom-newcastle-11-07-2027/event/1F006569BA724559",
     "last_verified_at": "2026-11-20",
@@ -1110,6 +1110,71 @@
         "event_id": "1F006569BA724559",
         "discovery_event_id": "G5vHZ_pJBj04_",
         "url": "https://www.ticketmaster.co.uk/in-the-park-newcastle-presents-tom-newcastle-11-07-2027/event/1F006569BA724559",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": 7886148,
+        "url": "https://www.vividseats.com/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-7-11-2027/production/7886148",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107682854",
+        "url": "https://www.stubhub.ie/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-newcastle-11-7-2027/event/107682854",
+        "verified": true,
+        "last_verified_at": "2026-12-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_pJBj04_",
+    "timezone": "Europe/London",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOST MINDS LTD"
+    ],
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-newcastle-11-7-2027/event/107682854"
+  },
+  {
+    "id": "tm-tom-jones-2027-tramore-rd-cork-1abzk4ygkdk8vmb",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "Tom Jones",
+    "city": "Tramore Rd Cork",
+    "country": "Ireland",
+    "venue": "Virgin Media Park",
+    "datetime_iso": "2027-07-02T16:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "18006570C6434B98",
+    "ticketmaster_url": "https://www.ticketmaster.ie/tom-jones-tramore-rd-cork-02-07-2027/event/18006570C6434B98",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/tom-jones-tramore-rd-cork-02-07-2027/event/18006570C6434B98",
+    "last_verified_at": "2026-11-27",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "18006570C6434B98",
+        "discovery_event_id": "1AbZk4YGkdk8Vmb",
+        "url": "https://www.ticketmaster.ie/tom-jones-tramore-rd-cork-02-07-2027/event/18006570C6434B98",
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
@@ -1134,22 +1199,199 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
-      },
-      "stubhub-international": {
-        "event_id": "107682854",
-        "url": "https://www.stubhub.ie/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-newcastle-11-7-2027/event/107682854",
-        "verified": true,
-        "last_verified_at": "2026-11-23",
-        "availability_status": "listed"
       }
     },
-    "ticketmaster_discovery_event_id": "G5vHZ_pJBj04_",
+    "ticketmaster_discovery_event_id": "1AbZk4YGkdk8Vmb",
     "timezone": "Europe/London",
     "status": "on-sale",
     "organizer_names": [
-      "LOST MINDS LTD"
+      "MCD PRODUCTIONS"
+    ],
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-tom-jones-2027-london-g5vhz_9c-qabn",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "Hampton Court Palace Festival Presents Tom Jones",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Hampton Court",
+    "datetime_iso": "2027-06-17T16:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F006573A1685623",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/hampton-court-palace-festival-presents-tom-london-17-06-2027/event/1F006573A1685623",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/hampton-court-palace-festival-presents-tom-london-17-06-2027/event/1F006573A1685623",
+    "last_verified_at": "2026-11-25",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F006573A1685623",
+        "discovery_event_id": "G5vHZ_9C-QAbN",
+        "url": "https://www.ticketmaster.co.uk/hampton-court-palace-festival-presents-tom-london-17-06-2027/event/1F006573A1685623",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_9C-QAbN",
+    "timezone": "Europe/London",
+    "status": "on-sale",
+    "organizer_names": [
+      "PWR EVENTS",
+      "HISTORIC ROYAL PALACES LTD"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-tom-jones-2027-abu-dhabi-z698xz52z16vzso4qd",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "Saadiyat Nights - Tom Jones",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "venue": "Saadiyat Island (Open Air Venue)",
+    "datetime_iso": "2027-01-23T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1031815743",
+    "ticketmaster_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+    "last_verified_at": "2026-11-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1031815743",
+        "discovery_event_id": "Z698xZ52Z16vZsO4qd",
+        "url": "https://www.ticketmaster.ae/event/saadiyat-nights-tom-jones-tickets/1031815743",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ52Z16vZsO4qd",
+    "timezone": "Asia/Dubai",
+    "status": "on-sale",
+    "organizer_names": [
+      "Department of Culture and Tourism of Abu Dhabi"
+    ]
+  },
+  {
+    "id": "tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt",
+    "artist_slug": "tom-jones",
+    "artist_name": "Tom Jones",
+    "event_name": "Tom Jones - COME GATHER ROUND",
+    "city": "Pardubice",
+    "country": "Czech Republic",
+    "venue": "enteria arena Pardubice",
+    "datetime_iso": "2027-06-14T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1987826969",
+    "ticketmaster_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+    "last_verified_at": "2026-12-01",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1987826969",
+        "discovery_event_id": "Z698xZu0Z16vJ6OJPt",
+        "url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZu0Z16vJ6OJPt",
+    "timezone": "Europe/Prague",
+    "status": "announced",
+    "public_onsale_at": "2026-12-03T09:00:00Z",
+    "organizer_names": [
+      "LIVE NATION CZECH REPUBLIC s.r.o."
     ],
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/tom-jones-tickets-newcastle-upon-tyne-exhibition-park-newcastle-11-7-2027/event/107682854"
+    "presales": [
+      {
+        "name": "CSOB Mastercard® Presale",
+        "start": "2026-12-01T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-03T08:00:00Z"
+      }
+    ]
   }
 ]

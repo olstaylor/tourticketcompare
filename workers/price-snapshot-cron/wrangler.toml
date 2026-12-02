@@ -1,0 +1,17 @@
+name = "ttc-price-snapshot-cron"
+main = "index.js"
+compatibility_date = "2025-01-01"
+workers_dev = false
+
+# Backstop for GitHub's hourly price-snapshot ticks. Secret GITHUB_TOKEN
+# (fine-grained, Actions read/write on this repo only) is set by
+# .github/workflows/deploy-price-snapshot-cron.yml, never committed.
+[triggers]
+crons = ["25 * * * *"]
+
+# Keep each tick's JSON log line (lanes checked, dispatched or skipped) in the
+# Cloudflare dashboard: Workers > ttc-price-snapshot-cron > Logs. About 24
+# events a day, well inside the included Workers Logs allowance.
+[observability]
+enabled = true
+head_sampling_rate = 1

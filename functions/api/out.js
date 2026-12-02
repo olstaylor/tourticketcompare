@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { impactMarketplacePublicEnabled } from "../_impact-marketplace-config.js";
 import { browserIntentIdFromRequest } from "../_browser-intent.js";
 import { describeNavigation, isLikelyBot, isSelfReferredRedirect } from "../_bot-detection.js";
@@ -16,7 +17,8 @@ import {
 } from "../_funnel.js";
 
 const PLACEHOLDER_URL_PATTERN = /example\.com|placeholder|your-link|replace-me|localhost|127\.0\.0\.1/i;
-const EVENTS_JSON_PATH = "/data/events.json";
+const EVENTS_INDEX_JSON_PATH = "/data/events-index.json";
+const EVENTS_PARTITION_PATH_PREFIX = "/data/events/";
 const ARTISTS_JSON_PATH = "/data/artists.json";
 const DEFAULT_IMPACT_API_BASE = "https://api.impact.com";
 const IMPACT_PXF_TRACKING_HOSTS = ["pxf.io"];
@@ -4038,6 +4040,237 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-rascal-flatts",
     redirectUrl: "https://seatgeek.com/rascal-flatts-tickets",
     verified: true
+  },
+  "powderfinger:ticketmaster": {
+    artistSlug: "powderfinger",
+    provider: "ticketmaster",
+    linkId: "tm-artist-powderfinger",
+    redirectUrl: "https://www.ticketmaster.com/powderfinger-tickets/artist/781242",
+    verified: true
+  },
+  "powderfinger:seatgeek": {
+    artistSlug: "powderfinger",
+    provider: "seatgeek",
+    linkId: "sg-artist-powderfinger",
+    redirectUrl: "https://seatgeek.com/powderfinger-tickets",
+    verified: true
+  },
+  "slash:ticketmaster": {
+    artistSlug: "slash",
+    provider: "ticketmaster",
+    linkId: "tm-artist-slash",
+    redirectUrl: "https://www.ticketmaster.com/slash-tickets/artist/771959",
+    verified: true
+  },
+  "slash:seatgeek": {
+    artistSlug: "slash",
+    provider: "seatgeek",
+    linkId: "sg-artist-slash",
+    redirectUrl: "https://seatgeek.com/slash-tickets",
+    verified: true
+  },
+  "culture-club:ticketmaster": {
+    artistSlug: "culture-club",
+    provider: "ticketmaster",
+    linkId: "tm-artist-culture-club",
+    redirectUrl: "https://www.ticketmaster.com/culture-club-tickets/artist/894686",
+    verified: true
+  },
+  "culture-club:seatgeek": {
+    artistSlug: "culture-club",
+    provider: "seatgeek",
+    linkId: "sg-artist-culture-club",
+    redirectUrl: "https://seatgeek.com/culture-club-tickets",
+    verified: true
+  },
+  "rush:ticketmaster": {
+    artistSlug: "rush",
+    provider: "ticketmaster",
+    linkId: "tm-artist-rush",
+    redirectUrl: "https://www.ticketmaster.com/rush-tickets/artist/807344",
+    verified: true
+  },
+  "rush:seatgeek": {
+    artistSlug: "rush",
+    provider: "seatgeek",
+    linkId: "sg-artist-rush",
+    redirectUrl: "https://seatgeek.com/rush-tickets",
+    verified: true
+  },
+  "muse:ticketmaster": {
+    artistSlug: "muse",
+    provider: "ticketmaster",
+    linkId: "tm-artist-muse",
+    redirectUrl: "https://www.ticketmaster.com/muse-tickets/artist/1400322",
+    verified: true
+  },
+  "10cc:ticketmaster": {
+    artistSlug: "10cc",
+    provider: "ticketmaster",
+    linkId: "tm-artist-10cc",
+    redirectUrl: "https://www.ticketmaster.com/10cc-tickets/artist/767049",
+    verified: true
+  },
+  "10cc:seatgeek": {
+    artistSlug: "10cc",
+    provider: "seatgeek",
+    linkId: "sg-artist-10cc",
+    redirectUrl: "https://seatgeek.com/10cc-tickets",
+    verified: true
+  },
+  "the-doobie-brothers:ticketmaster": {
+    artistSlug: "the-doobie-brothers",
+    provider: "ticketmaster",
+    linkId: "tm-artist-the-doobie-brothers",
+    redirectUrl: "https://www.ticketmaster.com/the-doobie-brothers-tickets/artist/734946",
+    verified: true
+  },
+  "the-doobie-brothers:seatgeek": {
+    artistSlug: "the-doobie-brothers",
+    provider: "seatgeek",
+    linkId: "sg-artist-the-doobie-brothers",
+    redirectUrl: "https://seatgeek.com/the-doobie-brothers-tickets",
+    verified: true
+  },
+  "jorja-smith:ticketmaster": {
+    artistSlug: "jorja-smith",
+    provider: "ticketmaster",
+    linkId: "tm-artist-jorja-smith",
+    redirectUrl: "https://www.ticketmaster.com/jorja-smith-tickets/artist/2319329",
+    verified: true
+  },
+  "jorja-smith:seatgeek": {
+    artistSlug: "jorja-smith",
+    provider: "seatgeek",
+    linkId: "sg-artist-jorja-smith",
+    redirectUrl: "https://seatgeek.com/jorja-smith-tickets",
+    verified: true
+  },
+  "jesse-joy:ticketmaster": {
+    artistSlug: "jesse-joy",
+    provider: "ticketmaster",
+    linkId: "tm-artist-jesse-joy",
+    redirectUrl: "https://www.ticketmaster.com/jesse-joy-tickets/artist/1208353",
+    verified: true
+  },
+  "jesse-joy:seatgeek": {
+    artistSlug: "jesse-joy",
+    provider: "seatgeek",
+    linkId: "sg-artist-jesse-joy",
+    redirectUrl: "https://seatgeek.com/jesse-joy-tickets",
+    verified: true
+  },
+  "banda-ms:ticketmaster": {
+    artistSlug: "banda-ms",
+    provider: "ticketmaster",
+    linkId: "tm-artist-banda-ms",
+    redirectUrl: "https://www.ticketmaster.com/banda-ms-tickets/artist/1571992",
+    verified: true
+  },
+  "banda-ms:seatgeek": {
+    artistSlug: "banda-ms",
+    provider: "seatgeek",
+    linkId: "sg-artist-banda-ms",
+    redirectUrl: "https://seatgeek.com/banda-ms-tickets",
+    verified: true
+  },
+  "enjambre:ticketmaster": {
+    artistSlug: "enjambre",
+    provider: "ticketmaster",
+    linkId: "tm-artist-enjambre",
+    redirectUrl: "https://www.ticketmaster.com/enjambre-tickets/artist/957148",
+    verified: true
+  },
+  "enjambre:seatgeek": {
+    artistSlug: "enjambre",
+    provider: "seatgeek",
+    linkId: "sg-artist-enjambre",
+    redirectUrl: "https://seatgeek.com/enjambre-tickets",
+    verified: true
+  },
+  "fonseca:ticketmaster": {
+    artistSlug: "fonseca",
+    provider: "ticketmaster",
+    linkId: "tm-artist-fonseca",
+    redirectUrl: "https://www.ticketmaster.com/fonseca-tickets/artist/1108359",
+    verified: true
+  },
+  "fonseca:seatgeek": {
+    artistSlug: "fonseca",
+    provider: "seatgeek",
+    linkId: "sg-artist-fonseca",
+    redirectUrl: "https://seatgeek.com/fonseca-tickets",
+    verified: true
+  },
+  "julieta-venegas:ticketmaster": {
+    artistSlug: "julieta-venegas",
+    provider: "ticketmaster",
+    linkId: "tm-artist-julieta-venegas",
+    redirectUrl: "https://www.ticketmaster.com/julieta-venegas-tickets/artist/821476",
+    verified: true
+  },
+  "julieta-venegas:seatgeek": {
+    artistSlug: "julieta-venegas",
+    provider: "seatgeek",
+    linkId: "sg-artist-julieta-venegas",
+    redirectUrl: "https://seatgeek.com/julieta-venegas-tickets",
+    verified: true
+  },
+  "yuri:ticketmaster": {
+    artistSlug: "yuri",
+    provider: "ticketmaster",
+    linkId: "tm-artist-yuri",
+    redirectUrl: "https://www.ticketmaster.com/yuri-tickets/artist/1170956",
+    verified: true
+  },
+  "yuri:seatgeek": {
+    artistSlug: "yuri",
+    provider: "seatgeek",
+    linkId: "sg-artist-yuri",
+    redirectUrl: "https://seatgeek.com/yuri-tickets",
+    verified: true
+  },
+  "sin-bandera:ticketmaster": {
+    artistSlug: "sin-bandera",
+    provider: "ticketmaster",
+    linkId: "tm-artist-sin-bandera",
+    redirectUrl: "https://www.ticketmaster.com/sin-bandera-tickets/artist/849520",
+    verified: true
+  },
+  "sin-bandera:seatgeek": {
+    artistSlug: "sin-bandera",
+    provider: "seatgeek",
+    linkId: "sg-artist-sin-bandera",
+    redirectUrl: "https://seatgeek.com/sin-bandera-tickets",
+    verified: true
+  },
+  "pancho-barraza:ticketmaster": {
+    artistSlug: "pancho-barraza",
+    provider: "ticketmaster",
+    linkId: "tm-artist-pancho-barraza",
+    redirectUrl: "https://www.ticketmaster.com/pancho-barraza-tickets/artist/784419",
+    verified: true
+  },
+  "pancho-barraza:seatgeek": {
+    artistSlug: "pancho-barraza",
+    provider: "seatgeek",
+    linkId: "sg-artist-pancho-barraza",
+    redirectUrl: "https://seatgeek.com/pancho-barraza-tickets",
+    verified: true
+  },
+  "silvestre-dangond:ticketmaster": {
+    artistSlug: "silvestre-dangond",
+    provider: "ticketmaster",
+    linkId: "tm-artist-silvestre-dangond",
+    redirectUrl: "https://www.ticketmaster.com/silvestre-dangond-tickets/artist/1494861",
+    verified: true
+  },
+  "silvestre-dangond:seatgeek": {
+    artistSlug: "silvestre-dangond",
+    provider: "seatgeek",
+    linkId: "sg-artist-silvestre-dangond",
+    redirectUrl: "https://seatgeek.com/silvestre-dangond-tickets",
+    verified: true
   }
 };
 
@@ -4144,17 +4377,7 @@ function validateConfiguredRedirect(provider, value) {
 }
 
 async function loadEventsFromAssets(env) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return null;
-
-  try {
-    const response = await assets.fetch(new Request(`https://assets.local${EVENTS_JSON_PATH}`));
-    if (!response.ok) return null;
-    const data = await response.json();
-    return Array.isArray(data) ? data : null;
-  } catch (error) {
-    return null;
-  }
+  return fetchAllEvents(env?.ASSETS);
 }
 
 // A demoted artist (a `demoted` object on its artists.json record, written by
@@ -4298,11 +4521,42 @@ function eventFacts(event) {
   };
 }
 
-async function resolveShowLink(env, showId, provider) {
+// The event behind a showId, without parsing the whole 18 MB events.json on
+// every click (about 74 ms of CPU and about 55 MB per request, which a burst of
+// clicks multiplies inside one isolate). The 2 MB events-index.json names the
+// event's artist and that artist's partition file (about 100 KB) holds the same
+// record events.json does (`npm run events:partition` writes it from
+// events.json; scripts/out-show-lookup.test.mjs proves they are identical).
+// Anything unexpected falls back to the full file, so a missing partition or a
+// stale index can only cost time, never change or lose a redirect.
+async function findEventForShowId(env, showId) {
+  const assets = env?.ASSETS;
+  if (assets && typeof assets.fetch === "function") {
+    try {
+      const indexResponse = await assets.fetch(new Request(`https://assets.local${EVENTS_INDEX_JSON_PATH}`));
+      const index = indexResponse.ok ? await indexResponse.json() : null;
+      const row = Array.isArray(index) ? index.find((candidate) => clean(candidate?.id, 255) === showId) : null;
+      const slug = typeof row?.artist_slug === "string" ? row.artist_slug : "";
+      if (/^[a-z0-9][a-z0-9-]*$/.test(slug)) {
+        const partitionResponse = await assets.fetch(new Request(`https://assets.local${EVENTS_PARTITION_PATH_PREFIX}${slug}.json`));
+        const partition = partitionResponse.ok ? await partitionResponse.json() : null;
+        const event = Array.isArray(partition) ? partition.find((candidate) => clean(candidate?.id, 255) === showId) : null;
+        if (event) return { events: true, event };
+      }
+    } catch (error) {
+      // Fall through to the full file.
+    }
+  }
   const events = await loadEventsFromAssets(env);
-  if (!events) return { ok: false, legitimate: false, status: "event_data_unavailable", httpStatus: 503 };
+  if (!events) return { events: false, event: null };
+  return { events: true, event: events.find((candidate) => clean(candidate?.id, 255) === showId) || null };
+}
 
-  const event = events.find((candidate) => clean(candidate?.id, 255) === showId);
+async function resolveShowLink(env, showId, provider) {
+  const found = await findEventForShowId(env, showId);
+  if (!found.events) return { ok: false, legitimate: false, status: "event_data_unavailable", httpStatus: 503 };
+
+  const event = found.event;
   if (!event) return { ok: false, legitimate: false, status: "show_not_found" };
   if (!providerEventPublishable(event, provider)) return { ok: false, legitimate: true, status: "event_link_not_publishable" };
   const artistState = await artistRedirectState(env, event.artist_slug);

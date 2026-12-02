@@ -11,9 +11,11 @@ function assert(condition, message) {
 }
 
 const appJs = await readFile(new URL("../public/app.js", import.meta.url), "utf8");
-for (const name of ["PRICE_SUMMARY", "PRICE_DISCLOSURE", "NO_PRICE_NOTE", "PRICE_HISTORY_LABEL", "MONEY_DISCLOSURE"]) {
+for (const name of ["PRICE_SUMMARY", "PRICE_DISCLOSURE", "NO_PRICE_NOTE", "PRICE_HISTORY_LABEL", "MONEY_DISCLOSURE", "LOWEST_FEE_NOTE", "VIVID_NON_US_NOTE"]) {
   assert(appJs.includes(JSON.stringify(wording[name])), `public/app.js mirrors ${name} (${JSON.stringify(wording[name])})`);
 }
+assert(appJs.includes(JSON.stringify(wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL).replace(/\\u0027/g, "'")) || appJs.includes(wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL), "public/app.js mirrors LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL");
+assert(wording.lowestFeeNote("stubhub-international") === wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL && wording.lowestFeeNote("vivid-seats") === wording.LOWEST_FEE_NOTE && wording.lowestFeeNote() === wording.LOWEST_FEE_NOTE, "only StubHub International gets the longer note");
 assert(appJs.includes(JSON.stringify(wording.LAST_SEEN_TAIL)), "public/app.js mirrors LAST_SEEN_TAIL");
 assert(appJs.includes(`const LAST_SEEN_MAX_DAYS = ${wording.LAST_SEEN_MAX_DAYS};`), "public/app.js mirrors LAST_SEEN_MAX_DAYS");
 {
@@ -67,3 +69,13 @@ for (const blanket of [
 }
 
 console.log(`price-wording: ${passed} assertions passed`);
+
+// Vivid Seats prices are USD with no fee/quantity field; outside the US and
+// Canada the card says so (owner-approved 2026-12-01). Unknown country: no note.
+{
+  const nonUs = ["Great Britain", "United Kingdom", "Germany", "Ireland", "Mexico"];
+  const us = ["United States Of America", "United States", "US", "Canada", ""];
+  assert(nonUs.every((c) => wording.vividNonUsBasis(c)) && us.every((c) => !wording.vividNonUsBasis(c)) && !wording.vividNonUsBasis(undefined), "vividNonUsBasis flags only known non-US/CA countries");
+  assert(/USD/.test(wording.VIVID_NON_US_NOTE) && /not confirmed/.test(wording.VIVID_NON_US_NOTE) && /do not compare/.test(wording.VIVID_NON_US_NOTE), "note says USD, unconfirmed, do not compare");
+  assert(appJs.includes("function vividNonUsBasis") && appJs.includes('"united states of america"'), "public/app.js mirrors vividNonUsBasis");
+}

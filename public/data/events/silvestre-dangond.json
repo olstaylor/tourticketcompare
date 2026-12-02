@@ -198,13 +198,21 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107665799",
+        "url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799"
   },
   {
     "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
@@ -336,13 +344,21 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666766",
+        "url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766"
   },
   {
     "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
@@ -474,12 +490,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666767",
+        "url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8jd0kWO",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic",
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767"
   }
 ]

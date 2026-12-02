@@ -211,6 +211,13 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689576",
+        "url": "https://www.stubhub.ie/lola-young-washington-tickets-4-9-2027/event/107689576",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4eGkeysTl8",
@@ -219,7 +226,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307251",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307251/Lola-Young-tickets-Fri-Apr-9-2027-The-Anthem-DC",
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-washington-tickets-4-9-2027/event/107689576"
   },
   {
     "id": "tm-lola-young-2027-philadelphia-vv17fz_kgkmkg0sm",
@@ -1264,7 +1272,7 @@
         "event_id": "107672789",
         "url": "https://www.stubhub.ie/lola-young-san-francisco-tickets-5-1-2027/event/107672789",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1358,7 +1366,7 @@
         "event_id": "107672791",
         "url": "https://www.stubhub.ie/lola-young-los-angeles-tickets-5-4-2027/event/107672791",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },

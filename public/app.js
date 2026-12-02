@@ -2317,7 +2317,7 @@ function renderPriceAlertInterest(artistSlug, eventId) {
   form.className = "price-alert-interest";
   form.dataset.priceAlertInterest = slug;
   form.dataset.eventId = id;
-  text(form, "p", "Want an email when this price drops? Enter your email and we'll send a link to confirm first. You'll get price-drop emails for this show only, at most 2 a week, and can unsubscribe any time.", "muted");
+  text(form, "p", "Want an email when this price drops? Enter your email and a link to confirm is sent first. You'll get price-drop emails for this show only, at most 2 a week, and can unsubscribe any time.", "muted");
   const row = document.createElement("div");
   row.className = "price-alert-interest-row";
   const inputId = `price-alert-email-${slugify(id)}`;
@@ -4010,7 +4010,7 @@ function renderSimplePage(type) {
       ]]),
       policySection("How the information is used", [], [
         "To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.",
-        "To greet you by name in the emails you asked for, if you gave one, and to find your records if you ask us to delete them. Names and saved shows are not sold, shared with ticket sites or used for advertising.",
+        "To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.",
         "To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. At most two price emails a week, each with an unsubscribe link.",
         "To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.",
         "To investigate broken links, incorrect event details, abuse, and technical problems."
@@ -4022,7 +4022,7 @@ function renderSimplePage(type) {
         "Ticket sites receive your visit when you click a ticket button. TourTicketCompare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there."
       ]),
       policySection("How long it is kept", [[
-        "Email signups, names and saved shows are kept until you delete them. Unsubscribing stops our emails but does not delete what we hold; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information we hold about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so we don't contact you again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule."
+        "Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule."
       ]]),
       policySection("Your choices and rights", [[
         "You don't need to give an email address to use the site. To have your email address removed, or to ask what the site holds about you, email ",

@@ -1,7 +1,7 @@
 ---
-title: How Resale Ticket Pricing Works
+title: How Resale Ticket Pricing Works and Why It Varies
 h1: How does resale ticket pricing work?
-description: Understand resale ticket pricing by reviewing seller-set prices, fees, seat details, delivery timing, and provider terms before checkout.
+description: Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.
 status: published
 date_published: 2026-06-11
 sources:

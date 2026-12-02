@@ -2028,5 +2028,62 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock"
+  },
+  {
+    "id": "tm-powderfinger-2027-adelaide-1apzk4mgkeeouhh",
+    "artist_slug": "powderfinger",
+    "artist_name": "Powderfinger",
+    "event_name": "Powderfinger The Odyssey Zone (GA Standing) - bp Adelaide Grand Final",
+    "city": "Adelaide",
+    "country": "Australia",
+    "venue": "Adelaide Street Circuit",
+    "datetime_iso": "2027-11-27T21:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "25006577A74766DB",
+    "ticketmaster_url": "https://www.ticketmaster.com.au/powderfinger-bp-adelaide-grand-final-adelaide-28-11-2027/event/25006577A74766DB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.au/powderfinger-bp-adelaide-grand-final-adelaide-28-11-2027/event/25006577A74766DB",
+    "last_verified_at": "2026-12-01",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "25006577A74766DB",
+        "discovery_event_id": "1APZk4MGkeEoUhh",
+        "url": "https://www.ticketmaster.com.au/powderfinger-bp-adelaide-grand-final-adelaide-28-11-2027/event/25006577A74766DB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1APZk4MGkeEoUhh",
+    "timezone": "Australia/Adelaide",
+    "status": "on-sale",
+    "organizer_names": [
+      "SOUTH AUSTRALIAN MOTOR SPORT BOARD"
+    ],
+    "genre": "Rock"
   }
 ]

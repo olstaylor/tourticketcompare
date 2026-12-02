@@ -173,6 +173,17 @@ function fakeDb() {
                 queriedIds.push(...bindings.map(String).filter((b) => b.startsWith("fixture-")));
                 return { results: PRICE_ROWS.filter((row) => wanted.has(String(row.event_id))) };
               }
+              if (/provider_pricing_daily/.test(sql) && /SELECT provider, currency, observed_date/.test(sql)) {
+                // The chart's per-day points: one row per recorded day, with a gap in the middle.
+                const out = [];
+                for (const row of DAILY_RANGE_ROWS.filter((r) => wanted.has(r.event_id))) {
+                  for (let i = 0; i < Number(row.days); i += 1) {
+                    const day = new Date(Date.parse("2026-06-01T00:00:00Z") + (i < 20 ? i : i + 6) * 86400000).toISOString().slice(0, 10);
+                    out.push({ provider: row.provider, currency: row.currency, observed_date: day, low_price_last: row.low + ((row.high - row.low) * (i % 5)) / 4 });
+                  }
+                }
+                return { results: out };
+              }
               if (/provider_pricing_daily/.test(sql)) return { results: DAILY_RANGE_ROWS.filter((row) => wanted.has(row.event_id)) };
               if (/ROW_NUMBER/.test(sql)) return { results: SERIES_ROWS.filter((row) => wanted.has(row.event_id)) };
               if (/MIN\(low_price\)/.test(sql)) return { results: WINDOW_MIN_ROWS.filter((row) => wanted.has(row.event_id)) };
@@ -681,6 +692,14 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(body.includes("Vivid Seats: USD 150 to USD 210 · 40 days"), "each site's range names the site, the currency and the days it covers");
   assert(!/TicketNetwork: USD 190 to/.test(body), "a site with fewer than 7 tracked days has no range");
   assert(body.includes("not final totals"), "the range is qualified as listed prices, not totals");
+  const pilotMain = mainOf(page.html);
+  const charts = pilotMain.match(/<svg class="price-history-spark price-chart"/g) || [];
+  assert(charts.length === 1, `one chart, for the one site with enough tracked days (got ${charts.length})`);
+  assert(/<polyline[^>]*points="/.test(pilotMain) && (pilotMain.match(/<polyline/g) || []).length >= 2, "a multi-day gap breaks the line into separate segments instead of joining it");
+  assert(!/<svg[^>]*price-chart[^>]*>[^]*?<text/.test(pilotMain.replace(/<\/svg>[^]*/, "")), "the chart carries no text of its own");
+  assert(/Vivid Seats · USD · /.test(text(pilotMain)) && /at last check/.test(text(pilotMain)), "the chart is captioned with site, currency, dates and the first and last figures");
+  assert(text(pilotMain).includes("Gaps are days without a check"), "the chart says a gap is a missing check, not a price change");
+  assert(!/\b(cheapest|save|guarantee)/i.test(text(pilotMain.match(/<section[^>]*eventPriceRangeTitle[^]*?<\/section>/)?.[0] || "")), "the chart section uses no cheapest/save/guarantee wording");
   assert(body.includes("Getting in at Scotiabank Arena"), "a pilot date at a sourced venue shows the venue's door rules");
   assert(body.includes("Bag check costs $25"), "the venue facts carry the venue's own figures");
   assert(page.html.includes('href="https://www.scotiabankarena.com/plan-your-visit/bag-policy"'), "the venue facts link their source");

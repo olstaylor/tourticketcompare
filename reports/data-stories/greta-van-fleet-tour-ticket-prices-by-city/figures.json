@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-01",
   "artistSlug": "greta-van-fleet",
   "artist": "Greta Van Fleet",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-11-27T19:58:46.530Z",
-  "capturedTo": "2026-11-27T19:58:48.681Z",
+  "capturedFrom": "2026-11-30T14:26:14.616Z",
+  "capturedTo": "2026-11-30T14:26:16.409Z",
   "tourDates": 52,
   "coverage": {
     "marketCities": 36,
@@ -65,7 +65,7 @@
     "localDate": "2027-07-17",
     "price": 39.1,
     "currency": "USD",
-    "capturedAt": "2026-11-27T19:58:48.465Z"
+    "capturedAt": "2026-11-30T14:26:16.235Z"
   },
   "high": {
     "city": "Uncasville",
@@ -75,7 +75,7 @@
     "localDate": "2027-07-24",
     "price": 113.85,
     "currency": "USD",
-    "capturedAt": "2026-11-27T19:58:48.465Z"
+    "capturedAt": "2026-11-30T14:26:16.409Z"
   },
   "median": 81.65,
   "ratio": 2.9,
@@ -88,7 +88,7 @@
       "localDate": "2027-07-17",
       "price": 39.1,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.465Z",
+      "capturedAt": "2026-11-30T14:26:16.235Z",
       "path": "/artists/greta-van-fleet/tickets/noblesville-united-states"
     },
     {
@@ -99,7 +99,7 @@
       "localDate": "2027-07-26",
       "price": 46,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.681Z",
+      "capturedAt": "2026-11-30T14:26:16.409Z",
       "path": "/artists/greta-van-fleet/tickets/gilford-united-states"
     },
     {
@@ -110,7 +110,7 @@
       "localDate": "2027-07-31",
       "price": 58.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.681Z",
+      "capturedAt": "2026-11-30T14:26:16.409Z",
       "path": "/artists/greta-van-fleet/tickets/grand-rapids-united-states"
     },
     {
@@ -121,7 +121,7 @@
       "localDate": "2027-07-16",
       "price": 63.25,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.263Z",
+      "capturedAt": "2026-11-30T14:26:16.235Z",
       "path": "/artists/greta-van-fleet/tickets/columbus-united-states"
     },
     {
@@ -132,7 +132,7 @@
       "localDate": "2027-02-20",
       "price": 64.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.123Z",
+      "capturedAt": "2026-11-30T14:26:15.087Z",
       "path": "/artists/greta-van-fleet/tickets/pittsburgh-united-states"
     },
     {
@@ -143,7 +143,7 @@
       "localDate": "2027-03-06",
       "price": 65.55,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.123Z",
+      "capturedAt": "2026-11-30T14:26:15.263Z",
       "path": "/artists/greta-van-fleet/tickets/albany-united-states"
     },
     {
@@ -154,7 +154,7 @@
       "localDate": "2027-03-25",
       "price": 65.55,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.912Z",
+      "capturedAt": "2026-11-30T14:26:15.608Z",
       "path": "/artists/greta-van-fleet/tickets/portland-united-states"
     },
     {
@@ -165,8 +165,19 @@
       "localDate": "2027-02-06",
       "price": 67.85,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.530Z",
+      "capturedAt": "2026-11-30T14:26:14.783Z",
       "path": "/artists/greta-van-fleet/tickets/jacksonville-united-states"
+    },
+    {
+      "city": "Rosemont",
+      "country": "United States",
+      "venue": "Allstate Arena",
+      "eventId": "tm-greta-van-fleet-2027-rosemont-vv178z_kgkmrjctr",
+      "localDate": "2027-02-12",
+      "price": 67.85,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:14.783Z",
+      "path": "/artists/greta-van-fleet/tickets/rosemont-united-states"
     },
     {
       "city": "Seattle",
@@ -176,8 +187,19 @@
       "localDate": "2027-03-24",
       "price": 67.85,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.625Z",
+      "capturedAt": "2026-11-30T14:26:15.608Z",
       "path": "/artists/greta-van-fleet/tickets/seattle-united-states"
+    },
+    {
+      "city": "Philadelphia",
+      "country": "United States",
+      "venue": "Xfinity Mobile Arena",
+      "eventId": "tm-greta-van-fleet-2027-philadelphia-1adzz_kgkv_zy6y",
+      "localDate": "2027-03-10",
+      "price": 70.15,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:15.263Z",
+      "path": "/artists/greta-van-fleet/tickets/philadelphia-united-states"
     },
     {
       "city": "Boston",
@@ -187,19 +209,8 @@
       "localDate": "2027-03-05",
       "price": 71.3,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.123Z",
+      "capturedAt": "2026-11-30T14:26:15.263Z",
       "path": "/artists/greta-van-fleet/tickets/boston-united-states"
-    },
-    {
-      "city": "Philadelphia",
-      "country": "United States",
-      "venue": "Xfinity Mobile Arena",
-      "eventId": "tm-greta-van-fleet-2027-philadelphia-1adzz_kgkv_zy6y",
-      "localDate": "2027-03-10",
-      "price": 71.3,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.316Z",
-      "path": "/artists/greta-van-fleet/tickets/philadelphia-united-states"
     },
     {
       "city": "Columbia",
@@ -209,19 +220,8 @@
       "localDate": "2027-07-21",
       "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.465Z",
+      "capturedAt": "2026-11-30T14:26:16.235Z",
       "path": "/artists/greta-van-fleet/tickets/columbia-united-states"
-    },
-    {
-      "city": "Rosemont",
-      "country": "United States",
-      "venue": "Allstate Arena",
-      "eventId": "tm-greta-van-fleet-2027-rosemont-vv178z_kgkmrjctr",
-      "localDate": "2027-02-12",
-      "price": 77.05,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.781Z",
-      "path": "/artists/greta-van-fleet/tickets/rosemont-united-states"
     },
     {
       "city": "Brooklyn",
@@ -231,7 +231,7 @@
       "localDate": "2027-03-08",
       "price": 78.2,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.316Z",
+      "capturedAt": "2026-11-30T14:26:15.263Z",
       "path": "/artists/greta-van-fleet/tickets/brooklyn-united-states"
     },
     {
@@ -242,7 +242,7 @@
       "localDate": "2027-03-20",
       "price": 78.2,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.625Z",
+      "capturedAt": "2026-11-30T14:26:15.436Z",
       "path": "/artists/greta-van-fleet/tickets/phoenix-united-states"
     },
     {
@@ -253,7 +253,7 @@
       "localDate": "2027-03-02",
       "price": 80.5,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.123Z",
+      "capturedAt": "2026-11-30T14:26:15.087Z",
       "path": "/artists/greta-van-fleet/tickets/detroit-united-states"
     },
     {
@@ -264,8 +264,19 @@
       "localDate": "2027-03-19",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.625Z",
+      "capturedAt": "2026-11-30T14:26:15.436Z",
       "path": "/artists/greta-van-fleet/tickets/anaheim-united-states"
+    },
+    {
+      "city": "Boise",
+      "country": "United States",
+      "venue": "ExtraMile Arena",
+      "eventId": "tm-greta-van-fleet-2027-boise-g5vzz_fkffj8x",
+      "localDate": "2027-03-27",
+      "price": 81.65,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:15.608Z",
+      "path": "/artists/greta-van-fleet/tickets/boise-united-states"
     },
     {
       "city": "Louisville",
@@ -275,7 +286,7 @@
       "localDate": "2027-02-19",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.123Z",
+      "capturedAt": "2026-11-30T14:26:15.087Z",
       "path": "/artists/greta-van-fleet/tickets/louisville-united-states"
     },
     {
@@ -286,7 +297,7 @@
       "localDate": "2027-02-13",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.781Z",
+      "capturedAt": "2026-11-30T14:26:15.087Z",
       "path": "/artists/greta-van-fleet/tickets/omaha-united-states"
     },
     {
@@ -297,7 +308,7 @@
       "localDate": "2027-03-16",
       "price": 81.65,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.625Z",
+      "capturedAt": "2026-11-30T14:26:15.436Z",
       "path": "/artists/greta-van-fleet/tickets/tulsa-united-states"
     },
     {
@@ -308,7 +319,7 @@
       "localDate": "2027-03-30",
       "price": 82.8,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.912Z",
+      "capturedAt": "2026-11-30T14:26:15.608Z",
       "path": "/artists/greta-van-fleet/tickets/denver-united-states"
     },
     {
@@ -319,7 +330,7 @@
       "localDate": "2027-07-20",
       "price": 82.8,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.465Z",
+      "capturedAt": "2026-11-30T14:26:16.235Z",
       "path": "/artists/greta-van-fleet/tickets/raleigh-united-states"
     },
     {
@@ -330,7 +341,7 @@
       "localDate": "2027-03-13",
       "price": 83.95,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.316Z",
+      "capturedAt": "2026-11-30T14:26:15.436Z",
       "path": "/artists/greta-van-fleet/tickets/knoxville-united-states"
     },
     {
@@ -341,7 +352,7 @@
       "localDate": "2027-02-10",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.781Z",
+      "capturedAt": "2026-11-30T14:26:14.783Z",
       "path": "/artists/greta-van-fleet/tickets/nashville-united-states"
     },
     {
@@ -352,7 +363,7 @@
       "localDate": "2027-03-15",
       "price": 86.25,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.316Z",
+      "capturedAt": "2026-11-30T14:26:15.436Z",
       "path": "/artists/greta-van-fleet/tickets/fort-worth-united-states"
     },
     {
@@ -363,7 +374,7 @@
       "localDate": "2027-03-12",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.316Z",
+      "capturedAt": "2026-11-30T14:26:15.263Z",
       "path": "/artists/greta-van-fleet/tickets/charlotte-united-states"
     },
     {
@@ -374,7 +385,7 @@
       "localDate": "2027-07-13",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.263Z",
+      "capturedAt": "2026-11-30T14:26:15.977Z",
       "path": "/artists/greta-van-fleet/tickets/kansas-city-united-states"
     },
     {
@@ -385,8 +396,19 @@
       "localDate": "2027-02-15",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.781Z",
+      "capturedAt": "2026-11-30T14:26:15.087Z",
       "path": "/artists/greta-van-fleet/tickets/minneapolis-united-states"
+    },
+    {
+      "city": "Atlanta",
+      "country": "United States",
+      "venue": "State Farm Arena",
+      "eventId": "tm-greta-van-fleet-2027-atlanta-vvg1zz_kmneaip",
+      "localDate": "2027-02-09",
+      "price": 89.7,
+      "currency": "USD",
+      "capturedAt": "2026-11-30T14:26:14.783Z",
+      "path": "/artists/greta-van-fleet/tickets/atlanta-united-states"
     },
     {
       "city": "Saint Louis",
@@ -396,19 +418,8 @@
       "localDate": "2027-07-14",
       "price": 89.7,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.263Z",
+      "capturedAt": "2026-11-30T14:26:16.235Z",
       "path": "/artists/greta-van-fleet/tickets/saint-louis-united-states"
-    },
-    {
-      "city": "Atlanta",
-      "country": "United States",
-      "venue": "State Farm Arena",
-      "eventId": "tm-greta-van-fleet-2027-atlanta-vvg1zz_kmneaip",
-      "localDate": "2027-02-09",
-      "price": 92,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.781Z",
-      "path": "/artists/greta-van-fleet/tickets/atlanta-united-states"
     },
     {
       "city": "Tampa",
@@ -418,7 +429,7 @@
       "localDate": "2027-02-05",
       "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.530Z",
+      "capturedAt": "2026-11-30T14:26:14.783Z",
       "path": "/artists/greta-van-fleet/tickets/tampa-united-states"
     },
     {
@@ -429,19 +440,8 @@
       "localDate": "2027-07-23",
       "price": 101.2,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.465Z",
+      "capturedAt": "2026-11-30T14:26:16.409Z",
       "path": "/artists/greta-van-fleet/tickets/hershey-united-states"
-    },
-    {
-      "city": "Boise",
-      "country": "United States",
-      "venue": "ExtraMile Arena",
-      "eventId": "tm-greta-van-fleet-2027-boise-g5vzz_fkffj8x",
-      "localDate": "2027-03-27",
-      "price": 105.8,
-      "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.912Z",
-      "path": "/artists/greta-van-fleet/tickets/boise-united-states"
     },
     {
       "city": "Reno",
@@ -451,7 +451,7 @@
       "localDate": "2027-03-22",
       "price": 105.8,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:47.625Z",
+      "capturedAt": "2026-11-30T14:26:15.608Z",
       "path": "/artists/greta-van-fleet/tickets/reno-united-states"
     },
     {
@@ -462,7 +462,7 @@
       "localDate": "2027-02-03",
       "price": 110.4,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:46.530Z",
+      "capturedAt": "2026-11-30T14:26:14.616Z",
       "path": "/artists/greta-van-fleet/tickets/savannah-united-states"
     },
     {
@@ -473,7 +473,7 @@
       "localDate": "2027-07-24",
       "price": 113.85,
       "currency": "USD",
-      "capturedAt": "2026-11-27T19:58:48.465Z",
+      "capturedAt": "2026-11-30T14:26:16.409Z",
       "path": "/artists/greta-van-fleet/tickets/uncasville-united-states"
     }
   ],
@@ -489,7 +489,7 @@
         "localDate": "2027-02-03",
         "price": 85,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/savannah-united-states"
       },
       {
@@ -500,7 +500,7 @@
         "localDate": "2027-02-05",
         "price": 74,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/tampa-united-states"
       },
       {
@@ -511,7 +511,7 @@
         "localDate": "2027-02-06",
         "price": 64,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/jacksonville-united-states"
       },
       {
@@ -520,9 +520,9 @@
         "venue": "State Farm Arena",
         "eventId": "tm-greta-van-fleet-2027-atlanta-vvg1zz_kmneaip",
         "localDate": "2027-02-09",
-        "price": 75,
+        "price": 73,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/atlanta-united-states"
       },
       {
@@ -533,7 +533,7 @@
         "localDate": "2027-02-10",
         "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/nashville-united-states"
       },
       {
@@ -542,9 +542,9 @@
         "venue": "Allstate Arena",
         "eventId": "tm-greta-van-fleet-2027-rosemont-vv178z_kgkmrjctr",
         "localDate": "2027-02-12",
-        "price": 59,
+        "price": 72,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/rosemont-united-states"
       },
       {
@@ -555,7 +555,7 @@
         "localDate": "2027-02-13",
         "price": 67,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/omaha-united-states"
       },
       {
@@ -566,7 +566,7 @@
         "localDate": "2027-02-15",
         "price": 67,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/minneapolis-united-states"
       },
       {
@@ -577,7 +577,7 @@
         "localDate": "2027-02-19",
         "price": 60,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/louisville-united-states"
       },
       {
@@ -588,7 +588,7 @@
         "localDate": "2027-02-20",
         "price": 62,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/pittsburgh-united-states"
       },
       {
@@ -599,7 +599,7 @@
         "localDate": "2027-03-02",
         "price": 65,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/detroit-united-states"
       },
       {
@@ -610,7 +610,7 @@
         "localDate": "2027-03-05",
         "price": 77,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/boston-united-states"
       },
       {
@@ -621,7 +621,7 @@
         "localDate": "2027-03-06",
         "price": 64,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/albany-united-states"
       },
       {
@@ -632,7 +632,7 @@
         "localDate": "2027-03-08",
         "price": 61,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/brooklyn-united-states"
       },
       {
@@ -643,7 +643,7 @@
         "localDate": "2027-03-10",
         "price": 56,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/philadelphia-united-states"
       },
       {
@@ -654,7 +654,7 @@
         "localDate": "2027-03-12",
         "price": 72,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/charlotte-united-states"
       },
       {
@@ -663,9 +663,9 @@
         "venue": "Food City Center",
         "eventId": "tm-greta-van-fleet-2027-knoxville-g5viz_fat50pa",
         "localDate": "2027-03-13",
-        "price": 73,
+        "price": 72,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.686Z",
         "path": "/artists/greta-van-fleet/tickets/knoxville-united-states"
       },
       {
@@ -676,7 +676,7 @@
         "localDate": "2027-03-16",
         "price": 65,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/tulsa-united-states"
       },
       {
@@ -687,7 +687,7 @@
         "localDate": "2027-03-19",
         "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/anaheim-united-states"
       },
       {
@@ -698,7 +698,7 @@
         "localDate": "2027-03-20",
         "price": 64,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/phoenix-united-states"
       },
       {
@@ -709,7 +709,7 @@
         "localDate": "2027-03-22",
         "price": 103,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/reno-united-states"
       },
       {
@@ -720,7 +720,7 @@
         "localDate": "2027-03-24",
         "price": 68,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/seattle-united-states"
       },
       {
@@ -731,7 +731,7 @@
         "localDate": "2027-03-25",
         "price": 67,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/portland-united-states"
       },
       {
@@ -742,7 +742,7 @@
         "localDate": "2027-03-27",
         "price": 82,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/boise-united-states"
       },
       {
@@ -753,7 +753,7 @@
         "localDate": "2027-03-30",
         "price": 83,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/denver-united-states"
       },
       {
@@ -764,7 +764,7 @@
         "localDate": "2027-07-13",
         "price": 69,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/kansas-city-united-states"
       },
       {
@@ -773,9 +773,9 @@
         "venue": "Nationwide Arena",
         "eventId": "tm-greta-van-fleet-2027-columbus-vv1aazk4vgkexl1ix",
         "localDate": "2027-07-16",
-        "price": 64,
+        "price": 63,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/columbus-united-states"
       },
       {
@@ -786,7 +786,7 @@
         "localDate": "2027-07-17",
         "price": 48,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/noblesville-united-states"
       },
       {
@@ -797,7 +797,7 @@
         "localDate": "2027-07-20",
         "price": 72,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/raleigh-united-states"
       },
       {
@@ -808,7 +808,7 @@
         "localDate": "2027-07-21",
         "price": 63,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/columbia-united-states"
       },
       {
@@ -819,7 +819,7 @@
         "localDate": "2027-07-23",
         "price": 82,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/hershey-united-states"
       },
       {
@@ -830,7 +830,7 @@
         "localDate": "2027-07-24",
         "price": 115,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/uncasville-united-states"
       },
       {
@@ -841,7 +841,7 @@
         "localDate": "2027-07-26",
         "price": 59,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/gilford-united-states"
       },
       {
@@ -852,7 +852,7 @@
         "localDate": "2027-07-31",
         "price": 54,
         "currency": "USD",
-        "capturedAt": "2026-11-27T14:27:18.039Z",
+        "capturedAt": "2026-11-30T14:35:30.687Z",
         "path": "/artists/greta-van-fleet/tickets/grand-rapids-united-states"
       }
     ]

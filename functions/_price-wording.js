@@ -38,6 +38,35 @@ export const MONEY_DISCLOSURE =
  *  (owner-approved 2026-11-24). */
 export const LOWEST_FEE_NOTE = "fees not confirmed";
 
+/** StubHub International's own event pages state their price with fees
+ *  included (JSON-LD priceWithFees:true) and showed 26-31% more than the
+ *  starting price we record on 5 of 5 US events checked on 2026-11-27
+ *  (analysis/click-no-sale-2026-11-27/findings.md). So when it is the lowest
+ *  listed seller the note says the seller's page may show a higher price. No
+ *  fee amount is stated or estimated; no ordering or link changes. */
+export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+
+/** The note under a card's "Lowest listed" line for the seller named there. */
+export function lowestFeeNote(providerSlug) {
+  return providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE;
+}
+
+/** Vivid Seats' feed returns USD for every event, including UK and EU dates
+ *  (audit 2026-11-30: 17 of 70 priority events, all USD), and gives no fee,
+ *  quantity or checkout-currency field. Outside the US and Canada the card says
+ *  so, and the Vivid price is not named "Lowest listed" against other sellers
+ *  (owner-approved 2026-12-01). No ordering or link changes. */
+export const VIVID_NON_US_NOTE =
+  "Vivid Seats prices for this event are in USD. Fees, ticket quantity and the checkout currency are not confirmed, so do not compare them with other sellers' prices.";
+
+const VIVID_US_BASIS_COUNTRIES = new Set(["us", "usa", "united states", "united states of america", "ca", "canada"]);
+
+/** True when the show has a known country outside the US and Canada. */
+export function vividNonUsBasis(country) {
+  const value = String(country || "").trim().toLowerCase();
+  return Boolean(value) && !VIVID_US_BASIS_COUNTRIES.has(value);
+}
+
 /** A card or row whose price lanes were checked and none had a price. */
 export const NO_PRICE_NOTE = "No listed price yet.";
 

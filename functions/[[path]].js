@@ -6608,6 +6608,8 @@ function toursHubArtistMeta(artist) {
     .join(" · ");
 }
 
+const TOURS_HUB_LEAD_NAMES = 8;
+
 export function renderToursHubBody(route) {
   const hub = route.hub || { artists: [], artistCount: 0, showCount: 0, countryCount: 0, year: TOURS_HUB_YEAR };
   const plural = (count, one, many) => `${count.toLocaleString("en-US")} ${count === 1 ? one : many}`;
@@ -6618,6 +6620,16 @@ export function renderToursHubBody(route) {
         "countries"
       )}.`
     : `No tracked artist has upcoming dates in ${hub.year} yet. Dates are added as tours are announced.`;
+  // Searchers land here asking who is touring (Search Console, Nov 2026: "world
+  // tours 2027", "which artists are touring in 2027"). Name the biggest tours by
+  // date count straight under the lead, and jump to the full list, so the answer
+  // is not three sections down. Same counts as the list itself.
+  const topArtists = hub.artists.slice(0, TOURS_HUB_LEAD_NAMES);
+  const topHtml = topArtists.length >= 3
+    ? `<p class="tours-hub-top">${escapeHtml(`Most ${hub.year} dates: `)}${topArtists
+        .map((artist) => `${anchor(artist.artistName, artist.path, "text-link")} (${escapeHtml(plural(artist.showCount, "date", "dates"))})`)
+        .join(", ")}. ${anchor(`See all ${plural(hub.artistCount, "artist", "artists")}`, "#toursHubArtistsTitle", "text-link")}</p>`
+    : "";
   const listHtml = hub.artists.length
     ? `${renderTileFilterHtml("Filter artists by name", "Find an artist")}${renderTileListHtml(
         hub.artists.map((artist) => ({
@@ -6660,7 +6672,7 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
+  )}</p>${topHtml}${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
     `Artists with ${hub.year} dates`
   )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${collapsedGroupHtml(
     "About this list",

@@ -97,7 +97,7 @@ assert(deriveToursHubCityRuns(runEvents, ["artist-a"], 2028, NOW_MS).length === 
 const runBody = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, cityRuns: [{ artistSlug: "artist-a", path: "/artists/artist-a/tickets/springfield-united-states", city: "Springfield", country: "United States", showCount: 2, venueCount: 1 }] }, breadcrumb: [] });
 assert(runBody.includes("Longest 2027 city runs") && runBody.includes('href="/artists/artist-a/tickets/springfield-united-states"'), "the page links each city run");
 
-// Only the first six runs sit above the artist list; the rest stay as links in a closed <details>.
+// Only the first six runs show by default; the rest stay as links in a closed <details>.
 const manyRuns = Array.from({ length: 10 }, (_, i) => ({ artistSlug: "artist-a", path: `/artists/artist-a/tickets/city-${i}-united-states`, city: `City ${i}`, country: "United States", showCount: 10 - i, venueCount: 1 }));
 const manyBody = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, cityRuns: manyRuns }, breadcrumb: [] });
 const [beforeMore, afterMore] = manyBody.split("<details");
@@ -135,8 +135,8 @@ const withReport = renderToursHubBody({
 assert(withReport.includes("Prices were lower at 54% of comparisons.") && withReport.includes("not a forecast") && withReport.includes("Dec 1, 2026"), "the price box quotes the published report with its date and caveat");
 assert(!withChips.includes("toursHubPriceTitle") && !empty.includes("toursHubPriceTitle"), "no price box without a published report");
 
-// "Next on sale" strip (/tours/2027): same gating as the artist-page cards.
-const { renderToursHubNextOnSale } = await load("functions/[[path]].js");
+// "Upcoming shows" strip (/tours/2027): same gating as the artist-page cards.
+const { renderToursHubUpcomingShows } = await load("functions/[[path]].js");
 const sgEnv = { IMPACT_SEATGEEK_BASE_TRACKING_URL: "https://seatgeek.example-impact.test/c/1" };
 const sgEvent = (id, artist, datetime, extra = {}) =>
   event(id, artist, datetime, {
@@ -154,17 +154,18 @@ const stripEvents = [
   sgEvent("s6", "s-x", "2027-02-15T03:00:00Z")
 ];
 const stripNow = Date.parse("2026-12-02T09:00:00Z");
-const strip = renderToursHubNextOnSale(stripEvents, sgEnv, stripSlugs, 2027, stripNow);
-assert(strip.includes('id="next-on-sale"') && strip.includes("data-nosnippet") && strip.includes("as of"), "the strip renders, dated and out of snippets");
+const strip = renderToursHubUpcomingShows(stripEvents, sgEnv, stripSlugs, 2027, stripNow);
+assert(strip.includes('id="next-on-sale"') && strip.includes("data-nosnippet") && strip.includes("Upcoming shows, as of") && !strip.includes("Next on sale"), "the strip says these are upcoming shows, keeps its anchor, and stays out of snippets");
 assert(strip.includes('data-cta-location="event_card"'), "strip seller buttons carry the event_card location");
 assert((strip.match(/View artist page/g) || []).length === 3, "one show per artist (3 qualify), no duplicates");
 assert(strip.indexOf("/artists/s-a") < strip.indexOf("/artists/s-b") && strip.indexOf("/artists/s-b") < strip.indexOf("/artists/s-c"), "soonest first, one per artist");
 assert(!strip.includes("/artists/s-d") && !strip.includes("s-x"), "cancelled shows and artists outside the hub list are left out");
-assert(renderToursHubNextOnSale(stripEvents.slice(0, 3), sgEnv, stripSlugs, 2027, stripNow) === "", "fewer than three artists omits the block");
-assert(renderToursHubNextOnSale(stripEvents, {}, stripSlugs, 2027, stripNow) === "", "no live seller lane omits the block");
-assert(renderToursHubNextOnSale(stripEvents, sgEnv, [], 2027, stripNow) === "", "an empty hub list omits the block");
-const withStrip = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, nextOnSaleHtml: strip }, breadcrumb: [] });
-assert(withStrip.includes('id="next-on-sale"') && withStrip.indexOf("next-on-sale") < withStrip.indexOf("Artists with 2027 dates"), "the strip sits above the artist list");
+assert(renderToursHubUpcomingShows(stripEvents.slice(0, 3), sgEnv, stripSlugs, 2027, stripNow) === "", "fewer than three artists omits the block");
+assert(renderToursHubUpcomingShows(stripEvents, {}, stripSlugs, 2027, stripNow) === "", "no live seller lane omits the block");
+assert(renderToursHubUpcomingShows(stripEvents, sgEnv, [], 2027, stripNow) === "", "an empty hub list omits the block");
+const withStrip = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, upcomingShowsHtml: strip, countryChoices: [{ country: "United States", artistCount: 2 }] }, breadcrumb: [] });
+const stripPosition = withStrip.indexOf('id="next-on-sale"');
+assert(stripPosition !== -1 && ["Artists with 2027 dates", "data-country-chooser", "Filter artists by name"].every((label) => withStrip.indexOf(label) !== -1 && withStrip.indexOf(label) < stripPosition), "the artist list and its filters appear before the show cards");
 assert(!body.includes("next-on-sale"), "no strip without data");
 
 console.log(`tours-hub: ${passed} assertions passed`);

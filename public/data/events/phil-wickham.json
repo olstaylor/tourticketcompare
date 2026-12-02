@@ -81,7 +81,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "14344824",
     "ticketmaster_url": "https://www.ticketweb.com/event/southern-california-christmas-tour-with-water-of-life-church-tickets/14344824",
-    "seatgeek_url": "https://seatgeek.com/phil-wickham-tickets/fontana-california-water-of-life-community-church-2026-12-01-7-pm/concert/18694095",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/phil-wickham-tickets-fontana-water-of-life-community-church-12-1-2026/production/7699426",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketweb.com/event/southern-california-christmas-tour-with-water-of-life-church-tickets/14344824",
@@ -97,11 +97,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18694095,
-        "url": "https://seatgeek.com/phil-wickham-tickets/fontana-california-water-of-life-community-church-2026-12-01-7-pm/concert/18694095",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7699426,
@@ -170,7 +170,7 @@
         "event_id": 18694097,
         "url": "https://seatgeek.com/phil-wickham-tickets/san-diego-california-maranatha-chapel-2026-12-03-7-pm/concert/18694097",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -240,7 +240,7 @@
         "event_id": 18694096,
         "url": "https://seatgeek.com/phil-wickham-tickets/san-diego-california-maranatha-chapel-2026-12-04-7-pm/concert/18694096",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -310,7 +310,7 @@
         "event_id": 18694098,
         "url": "https://seatgeek.com/phil-wickham-tickets/downey-california-calvary-chapel-of-downey-2026-12-06-6-pm/concert/18694098",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {

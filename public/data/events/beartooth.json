@@ -1079,7 +1079,7 @@
     "tour_name": "Pure Ecstasy World Tour",
     "ticketmaster_event_id": "2D0064ABB2D71F8A",
     "ticketmaster_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-charlotte-north-carolina-12-01-2026/event/2D0064ABB2D71F8A",
-    "seatgeek_url": "https://seatgeek.com/beartooth-tickets/charlotte-north-carolina-the-fillmore-charlotte-2026-12-01-6-30-pm/concert/18253056",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/beartooth-tickets-charlotte-the-fillmore-charlotte-12-1-2026--concerts-hard-rock/production/7052767",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-charlotte-north-carolina-12-01-2026/event/2D0064ABB2D71F8A",
@@ -1095,11 +1095,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18253056,
-        "url": "https://seatgeek.com/beartooth-tickets/charlotte-north-carolina-the-fillmore-charlotte-2026-12-01-6-30-pm/concert/18253056",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7052767,
@@ -1172,7 +1172,7 @@
         "event_id": 18253061,
         "url": "https://seatgeek.com/beartooth-tickets/saint-augustine-florida-st-augustine-amphitheatre-2026-12-04-6-pm/concert/18253061",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1245,7 +1245,7 @@
         "event_id": 18235668,
         "url": "https://seatgeek.com/beartooth-tickets/fort-lauderdale-florida-ftl-war-memorial-auditorium-2026-12-05-6-30-pm/concert/18235668",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1392,7 +1392,7 @@
         "event_id": 18253067,
         "url": "https://seatgeek.com/beartooth-tickets/dallas-texas-south-side-ballroom-in-gilley-s-2026-12-10-6-30-pm/concert/18253067",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1473,7 +1473,7 @@
         "event_id": 18253068,
         "url": "https://seatgeek.com/beartooth-tickets/denver-colorado-fillmore-auditorium-denver-2026-12-12-5-pm/concert/18253068",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1547,7 +1547,7 @@
         "event_id": 18253071,
         "url": "https://seatgeek.com/beartooth-tickets/salt-lake-city-utah-the-union-event-center-salt-lake-city-2026-12-13-6-pm/concert/18253071",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1621,7 +1621,7 @@
         "event_id": 18253074,
         "url": "https://seatgeek.com/beartooth-tickets/phoenix-arizona-the-van-buren-2026-12-16-6-30-pm/concert/18253074",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1777,7 +1777,7 @@
         "event_id": 18253079,
         "url": "https://seatgeek.com/beartooth-tickets/wheatland-california-hard-rock-live-sacramento-2026-12-19-6-30-pm/concert/18253079",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2078,7 +2078,7 @@
         "event_id": 18253063,
         "url": "https://seatgeek.com/beartooth-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2026-12-09-6-30-pm/concert/18253063",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2143,7 +2143,7 @@
         "event_id": 18253073,
         "url": "https://seatgeek.com/beartooth-tickets/albuquerque-new-mexico-revel-entertainment-center-2026-12-15-6-30-pm/concert/18253073",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {

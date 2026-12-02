@@ -30,6 +30,10 @@ export const MAX_PER_WEEK = 21;
 export const RAISED_FROM = "2026-12-16";
 export const RAISED_PER_DAY = 8;
 export const RAISED_PER_WEEK = 56;
+// Owner decision 2026-12-02: no new auto-promoted artists while the site recovers from the
+// 29 Nov 2026 sitewide Google ranking drop. Scheduled runs still screen and list candidates,
+// but promote none. Set to false to resume (the caps above then apply again).
+export const AUTO_PROMOTE_PAUSED = true;
 const caps = (today) => (today >= RAISED_FROM ? [RAISED_PER_DAY, RAISED_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
@@ -125,10 +129,10 @@ export function recaptureProblems(row, recaptured = {}) {
 const autoProvenance = (today) => (plan) =>
   `Auto-promoted ${today} (sanctioned path D): SeatGeek performer ${plan.sgId} and Ticketmaster attraction ${plan.tmId} captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check.`;
 
-export function planRun(manifest, data, today, recaptured = new Map()) {
+export function planRun(manifest, data, today, recaptured = new Map(), { paused = false } = {}) {
   const promoted = [];
   const held = [];
-  let quota = remainingQuota(data.artists, today);
+  let quota = paused ? 0 : remainingQuota(data.artists, today);
   for (const row of manifest.artists || []) {
     // Every row the job looked at is accounted for, so a same-job screen
     // failure is visible in the PR summary and the candidates issue.
@@ -136,7 +140,7 @@ export function planRun(manifest, data, today, recaptured = new Map()) {
     if (!row.screen?.eligible) { held.push({ slug: row.slug, reasons: row.screen?.reasons?.length ? row.screen.reasons : ["not screened"] }); continue; }
     const recapture = recaptureProblems(row, recaptured.get(row.slug));
     if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); continue; }
-    if (quota <= 0) { held.push({ slug: row.slug, reasons: ["daily/weekly cap reached"] }); continue; }
+    if (quota <= 0) { held.push({ slug: row.slug, reasons: [paused ? "auto-promote paused (owner decision 2026-12-02)" : "daily/weekly cap reached"] }); continue; }
     const shell = shellRecords(row, row.screen.seo_title);
     const problems = shellProblems(shell.catalogArtist, data.catalog);
     if (data.artists.some((a) => a.slug === row.slug)) problems.push("slug already in artists.json");
@@ -200,7 +204,7 @@ async function main(argv) {
   for (const row of (manifest.artists || []).filter((r) => !r.exclusion && r.screen?.eligible)) {
     recaptured.set(row.slug, await recaptureById(row));
   }
-  const result = planRun(manifest, data, today, recaptured);
+  const result = planRun(manifest, data, today, recaptured, { paused: AUTO_PROMOTE_PAUSED });
   for (const p of result.promoted) console.log(`  + ${p.slug} (${p.providers.join(", ")}) · ${p.seo_title}`);
   for (const h of result.held) console.log(`  - ${h.slug}: held (${h.reasons.join("; ")})`);
   if (arg("--json")) await fs.writeFile(arg("--json"), `${JSON.stringify(result, null, 2)}\n`);
@@ -240,6 +244,8 @@ function selfTest() {
   check(/sanctioned path D/.test(d.registry.artists[0]?.notes) && !/human batch spot-check/.test(d.registry.artists[0]?.notes), "registry provenance records the automated checks, not a human spot-check");
   const moved = planRun({ artists: [row("four")] }, data(), "2026-10-01", new Map([["four", { ...same(row("four")), seatgeek: { id: 99, name: "FOUR", url: "https://seatgeek.com/four-tickets" } }]]));
   check(!moved.promoted.length && /SeatGeek performer did not recapture/.test(moved.held[0]?.reasons[0]), "a SeatGeek id that does not recapture holds the candidate");
+  const paused = planRun({ artists: [row("six")] }, data(), "2026-10-01", recap(row("six")), { paused: true });
+  check(paused.promoted.length === 0 && /paused/.test(paused.held[0]?.reasons?.[0] || ""), "a paused run promotes nobody");
   const unreached = planRun({ artists: [row("five")] }, data(), "2026-10-01");
   check(!unreached.promoted.length && unreached.held[0]?.reasons.length === 2, "no recapture at all holds the candidate");
   const one = d.artists.find((a) => a.slug === "one");

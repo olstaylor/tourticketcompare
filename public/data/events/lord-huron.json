@@ -11,7 +11,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAZbfY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbfY",
-    "seatgeek_url": "https://seatgeek.com/lord-huron-tickets/nashville-tennessee-ryman-auditorium-2026-12-01-8-pm/concert/18421956",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-nashville-ryman-auditorium-12-1-2026--concerts-country-and-folk/production/7382289",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbfY",
@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18421956,
-        "url": "https://seatgeek.com/lord-huron-tickets/nashville-tennessee-ryman-auditorium-2026-12-01-8-pm/concert/18421956",
-        "verified": true,
-        "last_verified_at": "2026-11-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7382289,
@@ -100,7 +100,7 @@
         "event_id": 18421955,
         "url": "https://seatgeek.com/lord-huron-tickets/cincinnati-ohio-andrew-j-brady-music-center-2026-12-02-8-pm/concert/18421955",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -170,7 +170,7 @@
         "event_id": 18421959,
         "url": "https://seatgeek.com/lord-huron-tickets/detroit-michigan-the-masonic-temple-theatre-detroit-2026-12-05-6-30-pm/concert/18421959",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -240,7 +240,7 @@
         "event_id": 18421960,
         "url": "https://seatgeek.com/lord-huron-tickets/grand-rapids-michigan-glc-live-at-20-monroe-2026-12-06-8-pm/concert/18421960",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -313,7 +313,7 @@
         "event_id": 18421958,
         "url": "https://seatgeek.com/lord-huron-tickets/chicago-illinois-the-chicago-theatre-2026-12-08-8-pm/concert/18421958",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -406,7 +406,7 @@
         "event_id": 18421967,
         "url": "https://seatgeek.com/lord-huron-tickets/chicago-illinois-the-chicago-theatre-2026-12-09-8-pm/concert/18421967",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -499,7 +499,7 @@
         "event_id": 18421968,
         "url": "https://seatgeek.com/lord-huron-tickets/albany-new-york-palace-theatre-albany-2026-12-11-8-pm/concert/18421968",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -576,7 +576,7 @@
         "event_id": 18421969,
         "url": "https://seatgeek.com/lord-huron-tickets/philadelphia-pennsylvania-the-met-philadelphia-2026-12-12-8-pm/concert/18421969",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -657,7 +657,7 @@
         "event_id": 18421970,
         "url": "https://seatgeek.com/lord-huron-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2026-12-13-8-pm/concert/18421970",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -745,7 +745,7 @@
         "event_id": 18421973,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-15-8-pm/concert/18421973",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -834,7 +834,7 @@
         "event_id": 18421974,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-16-8-pm/concert/18421974",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -923,7 +923,7 @@
         "event_id": 18421979,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-18-8-pm/concert/18421979",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1001,7 +1001,7 @@
         "event_id": 18421980,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-19-8-pm/concert/18421980",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "vivid-seats": {

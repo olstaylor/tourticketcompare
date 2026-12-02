@@ -30,9 +30,11 @@ for (const name of ["cheapestFirstBucket", "applyCheapestFirst", "lowestListedSp
 assert(constant(serverSrc) === constant(appSrc), "pilot percent matches on server and in the browser");
 assert(!/commission|affiliate/i.test(extract(serverSrc, "applyCheapestFirst")), "the pilot ordering never reads commission");
 
+// The server imports vividNonUsBasis; the browser defines it. Test against the browser's copy.
+const vividBasis = `${(appSrc.match(/const VIVID_US_BASIS_COUNTRIES = [^\n]*/) || [""])[0]}\n${extract(appSrc, "vividNonUsBasis")}`;
 const load = (percent) =>
   new Function(
-    `const CHEAPEST_FIRST_PILOT_PERCENT = ${percent};\n${extract(serverSrc, "lowestListedSpec")}\n${extract(serverSrc, "cheapestFirstBucket")}\n${extract(serverSrc, "applyCheapestFirst")}\nreturn { applyCheapestFirst, cheapestFirstBucket };`
+    `const CHEAPEST_FIRST_PILOT_PERCENT = ${percent};\n${vividBasis}\n${extract(serverSrc, "lowestListedSpec")}\n${extract(serverSrc, "cheapestFirstBucket")}\n${extract(serverSrc, "applyCheapestFirst")}\nreturn { applyCheapestFirst, cheapestFirstBucket };`
   )();
 
 const spec = (provider, price, currency = "USD") => ({
@@ -47,40 +49,46 @@ const all = load(100);
 const none = load(0);
 
 // Treatment: lowest first, the rest keep their relative order.
-let r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 90), spec("vivid-seats", 70), spec("stubhub", 80)], "e1");
+let r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 90), spec("vivid-seats", 70), spec("stubhub", 80)], { id: "e1", country: "US" });
 assert(providers(r).join() === "vivid-seats,ticketmaster,seatgeek,stubhub" && r.variant === "cheapest_first", "lowest moves to slot 1, others keep order, Ticketmaster stays");
 assert(r.specs.length === 4, "no button removed");
 // Tie: the lane already earlier wins; never commission.
-r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 70), spec("vivid-seats", 70)], "e1");
+r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 70), spec("vivid-seats", 70)], { id: "e1", country: "US" });
 assert(providers(r)[0] === "seatgeek", "tie keeps the existing order");
 // Fallbacks: card unchanged, no variant.
 const base = [spec("ticketmaster", null), spec("seatgeek", 70), spec("vivid-seats", 60, "EUR")];
-r = all.applyCheapestFirst(base, "e1");
+r = all.applyCheapestFirst(base, { id: "e1", country: "US" });
 assert(r.variant === "" && r.specs === base, "mixed currencies: unchanged");
 const one = [spec("ticketmaster", null), spec("seatgeek", 70), spec("vivid-seats", null)];
-r = all.applyCheapestFirst(one, "e1");
+r = all.applyCheapestFirst(one, { id: "e1", country: "US" });
 assert(r.variant === "" && r.specs === one, "one priced lane (missing, stale or errored others): unchanged");
 const zero = [spec("ticketmaster", null), spec("seatgeek", 0), spec("vivid-seats", 50)];
-assert(all.applyCheapestFirst(zero, "e1").variant === "", "a zero price is not eligible");
-assert(all.applyCheapestFirst([], "e1").variant === "", "no specs: unchanged");
+assert(all.applyCheapestFirst(zero, { id: "e1", country: "US" }).variant === "", "a zero price is not eligible");
+assert(all.applyCheapestFirst([], { id: "e1", country: "US" }).variant === "", "no specs: unchanged");
 // StubHub International's understated cached price is never promoted.
 const sh = [spec("ticketmaster", null), spec("seatgeek", 90), spec("stubhub-international", 70)];
-r = all.applyCheapestFirst(sh, "e1");
+r = all.applyCheapestFirst(sh, { id: "e1", country: "US" });
 assert(r.variant === "" && r.specs === sh, "StubHub International as the lowest lane: card unchanged");
-r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 60), spec("stubhub-international", 70)], "e1");
+r = all.applyCheapestFirst([spec("ticketmaster", null), spec("seatgeek", 60), spec("stubhub-international", 70)], { id: "e1", country: "US" });
 assert(r.variant === "cheapest_first" && r.specs[0].provider === "seatgeek", "another seller lowest: promoted as normal");
+// Vivid Seats prices on non-US/CA dates are not comparable (main's lowestListedSpec skips them), so never promote them there.
+const vv = [spec("ticketmaster", null), spec("seatgeek", 90), spec("ticketnetwork", 80), spec("vivid-seats", 60)];
+r = all.applyCheapestFirst(vv, { id: "e1", country: "United Kingdom" });
+assert(r.specs[0].provider === "ticketnetwork", "non-US date: Vivid Seats is skipped, the promoted lane matches the Lowest listed line");
+r = all.applyCheapestFirst(vv, { id: "e1", country: "US" });
+assert(r.specs[0].provider === "vivid-seats", "US date: Vivid Seats can be the lowest");
 // Off switch.
 const two = [spec("ticketmaster", null), spec("seatgeek", 90), spec("vivid-seats", 70)];
-r = none.applyCheapestFirst(two, "e1");
+r = none.applyCheapestFirst(two, { id: "e1", country: "US" });
 assert(r.variant === "" && r.specs === two, "percent 0 changes nothing");
 // Split.
 const sample = load(50);
 let treat = 0;
 const total = 4000;
-for (let i = 0; i < total; i += 1) if (sample.applyCheapestFirst(two, `tm-event-${i}`).variant === "cheapest_first") treat += 1;
+for (let i = 0; i < total; i += 1) if (sample.applyCheapestFirst(two, { id: `tm-event-${i}`, country: "US" }).variant === "cheapest_first") treat += 1;
 assert(treat > total * 0.46 && treat < total * 0.54, `split near 50/50 (${treat}/${total})`);
-assert(sample.applyCheapestFirst(two, "tm-event-7").variant === sample.applyCheapestFirst(two, "tm-event-7").variant, "an event always gets the same variant");
-r = sample.applyCheapestFirst(two, "tm-event-9");
+assert(sample.applyCheapestFirst(two, { id: "tm-event-7", country: "US" }).variant === sample.applyCheapestFirst(two, { id: "tm-event-7", country: "US" }).variant, "an event always gets the same variant");
+r = sample.applyCheapestFirst(two, { id: "tm-event-9", country: "US" });
 assert(["cheapest_first", "control"].includes(r.variant), "eligible card always carries a variant");
 if (r.variant === "control") assert(r.specs === two, "control keeps today's order");
 // Pending on-sale cards, links and routing are out of scope.

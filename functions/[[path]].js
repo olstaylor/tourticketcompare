@@ -7328,8 +7328,9 @@ function cheapestFirstBucket(showId) {
   h ^= h >>> 12;
   return (h >>> 0) % 100;
 }
-function applyCheapestFirst(ctaSpecs, showId) {
-  const low = CHEAPEST_FIRST_PILOT_PERCENT > 0 ? lowestListedSpec(ctaSpecs) : null;
+function applyCheapestFirst(ctaSpecs, show) {
+  const showId = show?.id;
+  const low = CHEAPEST_FIRST_PILOT_PERCENT > 0 ? lowestListedSpec(ctaSpecs, show) : null;
   // StubHub International's cached price sits well below StubHub's own page
   // (fees), so it is never moved to the first slot; the card stays as is.
   if (!low || low.provider === "stubhub-international") return { specs: ctaSpecs, variant: "", lowest: null };
@@ -7416,7 +7417,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
     }
   } else if (show.id) {
     const baseSpecs = serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability });
-    const { specs: ctaSpecs, variant: ctaVariant, lowest: pilotLowest } = applyCheapestFirst(baseSpecs, show.id);
+    const { specs: ctaSpecs, variant: ctaVariant, lowest: pilotLowest } = applyCheapestFirst(baseSpecs, show);
     // A date with no matched link on a resale site still offers that site's
     // artist page (SeatGeek) or an artist search (TicketNetwork, Ticket
     // Liquidator) as a generic "Check prices" button (owner request

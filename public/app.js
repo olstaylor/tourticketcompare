@@ -2447,8 +2447,9 @@ function cheapestFirstBucket(showId) {
   h ^= h >>> 12;
   return (h >>> 0) % 100;
 }
-function applyCheapestFirst(ctaSpecs, showId) {
-  const low = CHEAPEST_FIRST_PILOT_PERCENT > 0 ? lowestListedSpec(ctaSpecs) : null;
+function applyCheapestFirst(ctaSpecs, show) {
+  const showId = show?.id;
+  const low = CHEAPEST_FIRST_PILOT_PERCENT > 0 ? lowestListedSpec(ctaSpecs, show) : null;
   // StubHub International's cached price sits well below StubHub's own page
   // (fees), so it is never moved to the first slot; the card stays as is.
   if (!low || low.provider === "stubhub-international") return { specs: ctaSpecs, variant: "", lowest: null };
@@ -2625,7 +2626,7 @@ function renderShowCard(show, options = {}) {
       ctaGroup.className = "provider-cta-group";
       const orderArm = providerOrderArm(show.id);
       ctaSpecs.sort((a, b) => providerDisplayRankForArm(a.provider, orderArm) - providerDisplayRankForArm(b.provider, orderArm));
-      const pilot = applyCheapestFirst(ctaSpecs, show.id);
+      const pilot = applyCheapestFirst(ctaSpecs, show);
       pilot.specs.forEach((spec, index) => {
         ctaGroup.append(renderProviderCtaButton(spec.name, spec.href, spec.priceAmount || "", { ...analyticsBase, provider: spec.provider, orderArm, ctaVariant: pilot.variant, lowestListed: spec === pilot.lowest, position: index + 1 }));
       });

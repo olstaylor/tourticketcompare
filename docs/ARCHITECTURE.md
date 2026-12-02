@@ -27,7 +27,7 @@ public/
     guides-content.json      Guide content keyed by route
     events.json              Reviewed event records
     events/                  Generated per-artist partitions
-      _shards/               Generated contiguous slices of events.json (router reads these)
+      _shards/               Generated contiguous slices of events.json (every runtime function reads these, never events.json; it nears Cloudflare's 25 MiB per-file limit)
     events-index.json        Generated partition index
   og/                        Generated per-page Open Graph cards (1200x630 PNG)
   og-image.png               Shared Open Graph card, used where no per-page card exists
@@ -65,6 +65,7 @@ functions/
     analytics.js             First-party write-only analytics beacon
     signup.js                Email/interest capture; artist date-alert signups are emailed
                              once by scripts/send-date-alerts.mjs, price interest never
+    subscribe.js             My shows email box: consent, optional name, saved shows, pending price-alert requests; my-data.js views or erases an address
     unsubscribe.js           Opt-out from the link in a date-alert email (GET confirms, POST records)
     price-history.js         Read-only snapshot history behind the badge display gate
     rates.js                 Cache-backed ECB reference rates for /currency-converter

@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -51,14 +51,14 @@
         "event_id": "8324778",
         "url": "https://www.ticketnetwork.com/en/p/8324778",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324778",
         "url": "https://www.ticketliquidator.com/tickets/8324778/Fonseca-tickets-Fri-Mar-19-2027-Atlanta-Coliseum",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -70,14 +70,7 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday",
-        "start": "2026-11-24T22:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -131,14 +124,14 @@
         "event_id": "8324779",
         "url": "https://www.ticketnetwork.com/en/p/8324779",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324779",
         "url": "https://www.ticketliquidator.com/tickets/8324779/Fonseca-tickets-Sat-Mar-20-2027-Durham-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -202,21 +195,21 @@
         "event_id": "8324780",
         "url": "https://www.ticketnetwork.com/en/p/8324780",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324780",
         "url": "https://www.ticketliquidator.com/tickets/8324780/Fonseca-tickets-Sun-Mar-21-2027-The-Anthem-DC",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674953",
         "url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -245,7 +238,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -281,14 +274,14 @@
         "event_id": "8324781",
         "url": "https://www.ticketnetwork.com/en/p/8324781",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324781",
         "url": "https://www.ticketliquidator.com/tickets/8324781/Fonseca-tickets-Wed-Mar-24-2027-Santander-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -301,14 +294,7 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-24T16:15:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -362,21 +348,21 @@
         "event_id": "8324782",
         "url": "https://www.ticketnetwork.com/en/p/8324782",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324782",
         "url": "https://www.ticketliquidator.com/tickets/8324782/Fonseca-tickets-Thu-Mar-25-2027-Radio-City-Music-Hall",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674952",
         "url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -455,21 +441,21 @@
         "event_id": "8324783",
         "url": "https://www.ticketnetwork.com/en/p/8324783",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324783",
         "url": "https://www.ticketliquidator.com/tickets/8324783/Fonseca-tickets-Wed-Mar-31-2027-The-Aztec-Theatre",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674951",
         "url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -537,14 +523,14 @@
         "event_id": "8326385",
         "url": "https://www.ticketnetwork.com/en/p/8326385",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8326385",
         "url": "https://www.ticketliquidator.com/tickets/8326385/Fonseca-tickets-Fri-Apr-2-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -606,14 +592,14 @@
         "event_id": "8326388",
         "url": "https://www.ticketnetwork.com/en/p/8326388",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8326388",
         "url": "https://www.ticketliquidator.com/tickets/8326388/Fonseca-tickets-Sat-Apr-3-2027-The-Criterion-Oklahoma-City",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -675,14 +661,14 @@
         "event_id": "8324784",
         "url": "https://www.ticketnetwork.com/en/p/8324784",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324784",
         "url": "https://www.ticketliquidator.com/tickets/8324784/Fonseca-tickets-Mon-Apr-5-2027-The-Factory-Chesterfield",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -712,7 +698,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -748,21 +734,21 @@
         "event_id": "8324785",
         "url": "https://www.ticketnetwork.com/en/p/8324785",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324785",
         "url": "https://www.ticketliquidator.com/tickets/8324785/Fonseca-tickets-Sat-Apr-10-2027-Kaseya-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674168",
         "url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -775,14 +761,7 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Oferta Black Friday - 30% OFF",
-        "start": "2026-11-24T15:00:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -800,7 +779,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -836,21 +815,21 @@
         "event_id": "8324786",
         "url": "https://www.ticketnetwork.com/en/p/8324786",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324786",
         "url": "https://www.ticketliquidator.com/tickets/8324786/Fonseca-tickets-Sun-Apr-11-2027-Kia-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674852",
         "url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -864,14 +843,7 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Oferta Black Friday - 30% OFF",
-        "start": "2026-11-24T16:30:00Z",
-        "end": "2026-12-01T04:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -925,21 +897,21 @@
         "event_id": "8324787",
         "url": "https://www.ticketnetwork.com/en/p/8324787",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324787",
         "url": "https://www.ticketliquidator.com/tickets/8324787/Fonseca-tickets-Fri-Apr-16-2027-YouTube-Theater-at-Hollywood-Park",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674857",
         "url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -987,7 +959,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1062,14 +1034,14 @@
         "event_id": "8326606",
         "url": "https://www.ticketnetwork.com/en/p/8326606",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8326606",
         "url": "https://www.ticketliquidator.com/tickets/8326606/Fonseca-tickets-Sun-Apr-18-2027-Yaamava-Theater-at-Yaamava-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1131,14 +1103,14 @@
         "event_id": "8324789",
         "url": "https://www.ticketnetwork.com/en/p/8324789",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8324789",
         "url": "https://www.ticketliquidator.com/tickets/8324789/Fonseca-tickets-Tue-Apr-20-2027-The-Magnolia-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1176,7 +1148,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1212,21 +1184,21 @@
         "event_id": "8325296",
         "url": "https://www.ticketnetwork.com/en/p/8325296",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8325296",
         "url": "https://www.ticketliquidator.com/tickets/8325296/Fonseca-tickets-Wed-Apr-21-2027-San-Jose-Civic",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107674950",
         "url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1239,13 +1211,6 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday",
-        "start": "2026-11-25T01:00:00Z",
-        "end": "2026-12-01T07:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   }
 ]

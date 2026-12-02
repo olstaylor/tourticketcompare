@@ -1,6 +1,7 @@
 import { insertAnalyticsRow } from "../_analytics-write.js";
 import { classifyDeviceCategory, classifyPageType, normalizeAnalyticsPath } from "../_funnel.js";
 import { EMAIL_ALERT_SCHEMA_STATEMENTS, UPDATES_CONSENT_TEXT } from "../_email-alerts.js";
+import { SUBSCRIBER_SCHEMA_STATEMENTS, upsertProfile } from "../_subscriber.js";
 
 const MAX_BODY_SIZE = 8 * 1024;
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
@@ -333,6 +334,17 @@ export async function onRequestPost({ request, env }) {
       )
       .bind(email, artistSlug, createdAt, row.sourcePath, requestKey, row.referrer || null, row.userAgent || null)
       .run();
+  }
+
+  // Optional first and last name from the date-alert form, kept only to greet
+  // the person in the emails they asked for and to find their records.
+  if (alertArtistSlug && (clean(payload?.firstName, 80) || clean(payload?.lastName, 80))) {
+    try {
+      for (const sql of SUBSCRIBER_SCHEMA_STATEMENTS) await db.prepare(sql).run();
+      await upsertProfile(db, { email, firstName: payload?.firstName, lastName: payload?.lastName, sourcePath: row.sourcePath }, createdAt);
+    } catch (error) {
+      // The name is optional; never fail a signup over it.
+    }
   }
 
   if (updatesOptIn) {

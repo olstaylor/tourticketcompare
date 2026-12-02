@@ -1,0 +1,59 @@
+name: Beyoncé dates watch
+
+# Launch backstop (coordinator request 2026-12-01). The only scheduled Ticketmaster
+# new-shows pass is 02:40 UTC, so a first Beyoncé announcement could wait about a
+# day. This asks Ticketmaster Discovery ONE question every 30 minutes (does her
+# verified attraction ID list any upcoming event?) and, only while her event file
+# is still empty, dispatches `Ticketmaster new shows PR` for her alone in
+# write-pr mode with auto-merge. That lane keeps every gate (exact attraction ID,
+# in-job validation, required checks), so this adds no new publishing path.
+#
+# It costs one Discovery call per run and none once her dates are in the repo.
+# It stands down when a new-shows run was dispatched in the last 6 hours or is
+# in flight, so a withheld row cannot cause a dispatch loop. Delete this file
+# once her tour is on the site, or when the 02:40 pass is enough.
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: beyonce-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: github.repository == 'olstaylor/tourticketcompare'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Look for her dates and dispatch the new-shows lane
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+        run: |
+          set -euo pipefail
+          have=$(jq 'length' public/data/events/beyonce.json)
+          if [ "$have" -gt 0 ]; then echo "Her dates are already in the repository ($have). Nothing to do."; exit 0; fi
+          if [ -z "${TICKETMASTER_API_KEY:-}" ]; then echo "No TICKETMASTER_API_KEY; skipping."; exit 0; fi
+          id=$(jq -r '.artists[]? // .[]? | select(.slug=="beyonce") | .ticketmaster_attraction_id' data/provider-identities.json | head -1)
+          [ -n "$id" ] || { echo "No verified attraction ID for beyonce"; exit 1; }
+          total=$(curl -fsS --get "https://app.ticketmaster.com/discovery/v2/events.json" \
+            --data-urlencode "apikey=${TICKETMASTER_API_KEY}" \
+            --data-urlencode "attractionId=${id}" \
+            --data-urlencode "size=1" | jq -r '.page.totalElements // 0')
+          echo "Ticketmaster lists $total event(s) for attraction $id."
+          if [ "$total" -eq 0 ]; then exit 0; fi
+          recent=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/tm-new-shows-pr.yml/runs?event=workflow_dispatch&per_page=20" \
+            --jq "[.workflow_runs[] | select((.created_at | fromdateiso8601) > (now - 21600))] | length")
+          if [ "$recent" -gt 0 ]; then echo "A new-shows run was dispatched in the last 6 hours; standing down."; exit 0; fi
+          gh workflow run tm-new-shows-pr.yml --repo "$GITHUB_REPOSITORY" -f artist=beyonce -f mode=write-pr -f auto_merge=true
+          echo "Dispatched Ticketmaster new shows PR for beyonce."

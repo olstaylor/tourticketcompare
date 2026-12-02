@@ -1,3 +1,4 @@
+import { fetchAllEvents } from "../_events-assets.js";
 import { createImpactTrackingUrlResult, impactConfig as outImpactConfig, inspectImpactProgram, safeImpactDiagnosticConfig } from "./out.js";
 
 // Debug endpoint: Test SeatGeek event matching without public redirect.
@@ -6,7 +7,6 @@ import { createImpactTrackingUrlResult, impactConfig as outImpactConfig, inspect
 // Without valid token: returns 404 (not found)
 // With valid token: returns detailed debug info for testing.
 
-const EVENTS_JSON_PATH = "/data/events.json";
 const DEFAULT_IMPACT_API_BASE = "https://api.impact.com";
 
 function clean(value, max = 255) {
@@ -56,17 +56,7 @@ function impactConfig(env = {}) {
 }
 
 async function loadEventsFromAssets(env) {
-  const assets = env?.ASSETS;
-  if (!assets || typeof assets.fetch !== "function") return null;
-
-  try {
-    const response = await assets.fetch(new Request(`https://assets.local${EVENTS_JSON_PATH}`));
-    if (!response.ok) return null;
-    const data = await response.json();
-    return Array.isArray(data) ? data : null;
-  } catch (error) {
-    return null;
-  }
+  return fetchAllEvents(env?.ASSETS);
 }
 
 async function searchSeatGeekCandidates(env, artistSlug, eventDate, venueName) {

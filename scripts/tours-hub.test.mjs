@@ -127,4 +127,36 @@ assert(venueTypeFromName("O2 Arena") === "arena", "arena is read from the venue 
 assert(venueTypeFromName("Madison Square Garden") === "" && venueTypeFromName("") === "" && venueTypeFromName(null) === "", "a venue whose name says neither is left unclassified");
 assert(withChips.includes('data-size="stadium"') && withChips.includes("matched on the venue's name only"), "venue type chips and the name-only note render");
 
+// "Next on sale" strip (/tours/2027): same gating as the artist-page cards.
+const { renderToursHubNextOnSale } = await load("functions/[[path]].js");
+const sgEnv = { IMPACT_SEATGEEK_BASE_TRACKING_URL: "https://seatgeek.example-impact.test/c/1" };
+const sgEvent = (id, artist, datetime, extra = {}) =>
+  event(id, artist, datetime, {
+    seatgeek_url: `https://seatgeek.com/${artist}-tickets/concert/${id.replace(/\D/g, "") || "1"}`,
+    provider_links: { seatgeek: { verified: true } },
+    ...extra
+  });
+const stripSlugs = ["s-a", "s-b", "s-c", "s-d"];
+const stripEvents = [
+  sgEvent("s1", "s-a", "2027-03-01T03:00:00Z"),
+  sgEvent("s2", "s-a", "2027-02-01T03:00:00Z"),
+  sgEvent("s3", "s-b", "2027-04-01T03:00:00Z"),
+  sgEvent("s4", "s-c", "2027-05-01T03:00:00Z"),
+  sgEvent("s5", "s-d", "2027-06-01T03:00:00Z", { ticketmaster_status_code: "cancelled" }),
+  sgEvent("s6", "s-x", "2027-02-15T03:00:00Z")
+];
+const stripNow = Date.parse("2026-12-02T09:00:00Z");
+const strip = renderToursHubNextOnSale(stripEvents, sgEnv, stripSlugs, 2027, stripNow);
+assert(strip.includes('id="next-on-sale"') && strip.includes("data-nosnippet") && strip.includes("as of"), "the strip renders, dated and out of snippets");
+assert(strip.includes('data-cta-location="event_card"'), "strip seller buttons carry the event_card location");
+assert((strip.match(/View artist page/g) || []).length === 3, "one show per artist (3 qualify), no duplicates");
+assert(strip.indexOf("/artists/s-a") < strip.indexOf("/artists/s-b") && strip.indexOf("/artists/s-b") < strip.indexOf("/artists/s-c"), "soonest first, one per artist");
+assert(!strip.includes("/artists/s-d") && !strip.includes("s-x"), "cancelled shows and artists outside the hub list are left out");
+assert(renderToursHubNextOnSale(stripEvents.slice(0, 3), sgEnv, stripSlugs, 2027, stripNow) === "", "fewer than three artists omits the block");
+assert(renderToursHubNextOnSale(stripEvents, {}, stripSlugs, 2027, stripNow) === "", "no live seller lane omits the block");
+assert(renderToursHubNextOnSale(stripEvents, sgEnv, [], 2027, stripNow) === "", "an empty hub list omits the block");
+const withStrip = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, nextOnSaleHtml: strip }, breadcrumb: [] });
+assert(withStrip.includes('id="next-on-sale"') && withStrip.indexOf("next-on-sale") < withStrip.indexOf("Artists with 2027 dates"), "the strip sits above the artist list");
+assert(!body.includes("next-on-sale"), "no strip without data");
+
 console.log(`tours-hub: ${passed} assertions passed`);

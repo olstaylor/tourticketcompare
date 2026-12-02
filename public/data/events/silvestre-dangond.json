@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245693",
+        "url": "https://www.ticketnetwork.com/en/p/8245693",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_2Eo69Q5",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245693"
   },
   {
     "id": "tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245692",
+        "url": "https://www.ticketnetwork.com/en/p/8245692",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_8jgIFj8",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245692"
   },
   {
     "id": "tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg",
@@ -152,11 +168,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8233353",
+        "url": "https://www.ticketnetwork.com/en/p/8233353",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353"
   },
   {
     "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
@@ -205,11 +229,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8245690",
+        "url": "https://www.ticketnetwork.com/en/p/8245690",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8QyAUV8",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245690"
   },
   {
     "id": "tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f",
@@ -258,11 +290,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8249102",
+        "url": "https://www.ticketnetwork.com/en/p/8249102",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102"
   },
   {
     "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
@@ -311,11 +351,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8247045",
+        "url": "https://www.ticketnetwork.com/en/p/8247045",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkf7Gkdep_Pv",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045"
   },
   {
     "id": "tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo",
@@ -364,10 +412,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8247044",
+        "url": "https://www.ticketnetwork.com/en/p/8247044",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8jd0kWO",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-02",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3230,6 +3230,39 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-11-29 (sanctioned path D): SeatGeek performer 19459 and Ticketmaster attraction K8vZ917GFv0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "sin-bandera",
+      "ticketmaster_attraction_id": "K8vZ9175Ml7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/sin-bandera-tickets/artist/849520",
+      "seatgeek_performer_id": 94086,
+      "seatgeek_artist_url": "https://seatgeek.com/sin-bandera-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-02 (sanctioned path D): SeatGeek performer 94086 and Ticketmaster attraction K8vZ9175Ml7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "pancho-barraza",
+      "ticketmaster_attraction_id": "K8vZ91788DV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/pancho-barraza-tickets/artist/784419",
+      "seatgeek_performer_id": 4858,
+      "seatgeek_artist_url": "https://seatgeek.com/pancho-barraza-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-02 (sanctioned path D): SeatGeek performer 4858 and Ticketmaster attraction K8vZ91788DV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "silvestre-dangond",
+      "ticketmaster_attraction_id": "K8vZ917uAw7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/silvestre-dangond-tickets/artist/1494861",
+      "seatgeek_performer_id": 22128,
+      "seatgeek_artist_url": "https://seatgeek.com/silvestre-dangond-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-02 (sanctioned path D): SeatGeek performer 22128 and Ticketmaster attraction K8vZ917uAw7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

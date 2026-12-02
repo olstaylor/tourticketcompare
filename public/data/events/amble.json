@@ -1982,7 +1982,7 @@
     "ticketmaster_event_id": "380064F682FC0AE1",
     "ticketmaster_url": "https://www.ticketmaster.ie/amble-belfast-23-06-2027/event/380064F682FC0AE1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/belsonic-tickets-belfast-ormeau-park-6-23-2027/production/7453484",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/amble-belfast-23-06-2027/event/380064F682FC0AE1",
     "last_verified_at": "2026-11-07",
@@ -2004,11 +2004,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7453484,
+        "url": "https://www.vividseats.com/belsonic-tickets-belfast-ormeau-park-6-23-2027/production/7453484",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

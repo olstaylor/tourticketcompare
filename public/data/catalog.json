@@ -8690,6 +8690,84 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "sin-bandera",
+      "name": "Sin Bandera",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Sin Bandera artist ticket information",
+      "factual_summary": "Sin Bandera is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Sin Bandera page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Sin Bandera Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Sin Bandera tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Sin Bandera tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "pancho-barraza",
+      "name": "Pancho Barraza",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Pancho Barraza artist ticket information",
+      "factual_summary": "Pancho Barraza is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Pancho Barraza page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Pancho Barraza Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Pancho Barraza tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Pancho Barraza tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "silvestre-dangond",
+      "name": "Silvestre Dangond",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Silvestre Dangond artist ticket information",
+      "factual_summary": "Silvestre Dangond is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Silvestre Dangond page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Silvestre Dangond Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Silvestre Dangond tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Silvestre Dangond tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -17276,6 +17354,90 @@
       "last_checked_at": "2026-11-29",
       "disclosure_required": true,
       "url": "https://seatgeek.com/yuri-tickets"
+    },
+    {
+      "link_id": "tm-artist-sin-bandera",
+      "artist_slug": "sin-bandera",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/sin-bandera-tickets/artist/849520"
+    },
+    {
+      "link_id": "sg-artist-sin-bandera",
+      "artist_slug": "sin-bandera",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/sin-bandera-tickets"
+    },
+    {
+      "link_id": "tm-artist-pancho-barraza",
+      "artist_slug": "pancho-barraza",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/pancho-barraza-tickets/artist/784419"
+    },
+    {
+      "link_id": "sg-artist-pancho-barraza",
+      "artist_slug": "pancho-barraza",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/pancho-barraza-tickets"
+    },
+    {
+      "link_id": "tm-artist-silvestre-dangond",
+      "artist_slug": "silvestre-dangond",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/silvestre-dangond-tickets/artist/1494861"
+    },
+    {
+      "link_id": "sg-artist-silvestre-dangond",
+      "artist_slug": "silvestre-dangond",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-02",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/silvestre-dangond-tickets"
     }
   ],
   "safety_rules": [

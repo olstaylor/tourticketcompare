@@ -1473,7 +1473,7 @@
         "event_id": 7939391,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-8-2027/production/7939391",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2148,7 +2148,7 @@
     "ticketmaster_event_id": "1275342546",
     "ticketmaster_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1275342546?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-23-2027/production/7945567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1275342546?language=en-us",
     "last_verified_at": "2026-11-27",
@@ -2170,11 +2170,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945567,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-23-2027/production/7945567",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2244,7 +2244,7 @@
     "ticketmaster_event_id": "1333288702",
     "ticketmaster_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1333288702?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-30-2027/production/7945632",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1333288702?language=en-us",
     "last_verified_at": "2026-11-27",
@@ -2266,11 +2266,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945632,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-30-2027/production/7945632",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2340,7 +2340,7 @@
     "ticketmaster_event_id": "303960957",
     "ticketmaster_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/303960957?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-31-2027/production/7945634",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/303960957?language=en-us",
     "last_verified_at": "2026-11-27",
@@ -2362,11 +2362,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945634,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-31-2027/production/7945634",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

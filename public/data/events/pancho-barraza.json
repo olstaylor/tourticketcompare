@@ -65,7 +65,7 @@
     "ticketmaster_event_id": "0900655312484BAC",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/ontario-california-toyota-arena-ontario-2027-01-22-8-30-pm/concert/18703420",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-ontario-toyota-arena---ca-1-22-2027/production/7728861",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
     "last_verified_at": null,
@@ -87,11 +87,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7728861,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-ontario-toyota-arena---ca-1-22-2027/production/7728861",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -142,7 +142,7 @@
     "ticketmaster_event_id": "19006556F8E0924D",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/glendale-arizona-desert-diamond-arena-2027-01-23-8-pm/concert/18723853",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-glendale-desert-diamond-arena-1-23-2027/production/7758187",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
     "last_verified_at": null,
@@ -164,11 +164,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7758187,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-glendale-desert-diamond-arena-1-23-2027/production/7758187",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -219,7 +219,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7V8O",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-01-29-8-pm/concert/18728095",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-1-29-2027/production/7759621",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V8O",
     "last_verified_at": null,
@@ -241,11 +241,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7759621,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-1-29-2027/production/7759621",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -288,7 +288,7 @@
     "ticketmaster_event_id": "3A00655605DEF1E5",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/houston-texas-arena-theatre-houston-2027-01-30-8-pm/concert/18723932",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-houston-houston-arena-theatre-1-30-2027/production/7758131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
     "last_verified_at": null,
@@ -310,11 +310,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7758131,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-houston-houston-arena-theatre-1-30-2027/production/7758131",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -365,7 +365,7 @@
     "ticketmaster_event_id": "04006555B83D8703",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/rosemont-illinois-rosemont-theatre-2027-02-06-8-pm/concert/18724064",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-rosemont-rosemont-theatre-2-6-2027/production/7758125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
     "last_verified_at": null,
@@ -387,11 +387,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7758125,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-rosemont-rosemont-theatre-2-6-2027/production/7758125",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -519,7 +519,7 @@
     "ticketmaster_event_id": "1C006562AFFD9A5B",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/fresno-california-save-mart-center-2027-03-27-8-30-pm/concert/18743608",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-fresno-save-mart-center-3-27-2027--concerts-latin-music/production/7810650",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
     "last_verified_at": null,
@@ -541,11 +541,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7810650,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-fresno-save-mart-center-3-27-2027--concerts-latin-music/production/7810650",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -588,7 +588,7 @@
     "ticketmaster_event_id": "1C006566D5B00F17",
     "ticketmaster_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
     "seatgeek_url": "https://seatgeek.com/pancho-barraza-tickets/sacramento-california-golden-1-center-2027-06-26-8-30-pm/concert/18754812",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pancho-barraza-tickets-sacramento-golden-1-center-6-26-2027/production/7835336",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
     "last_verified_at": null,
@@ -610,11 +610,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835336,
+        "url": "https://www.vividseats.com/pancho-barraza-tickets-sacramento-golden-1-center-6-26-2027/production/7835336",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

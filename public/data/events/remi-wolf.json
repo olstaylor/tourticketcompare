@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689455",
+        "url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-23-2027/event/107689455",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk46GketSpLA",
@@ -75,7 +82,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-23-2027/event/107689455"
   },
   {
     "id": "tm-remi-wolf-2027-philadelphia-vv1aovpotga2njys",
@@ -309,7 +317,7 @@
         "event_id": "107672948",
         "url": "https://www.stubhub.ie/remi-wolf-boston-tickets-3-2-2027/event/107672948",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -398,7 +406,7 @@
         "event_id": "107677326",
         "url": "https://www.stubhub.ie/remi-wolf-boston-tickets-3-3-2027/event/107677326",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1391,7 +1399,7 @@
         "event_id": "107672957",
         "url": "https://www.stubhub.ie/remi-wolf-houston-tickets-5-7-2027/event/107672957",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -1761,7 +1769,7 @@
         "event_id": "107686386",
         "url": "https://www.stubhub.ie/remi-wolf-morrison-tickets-5-16-2027/event/107686386",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },
@@ -2064,6 +2072,13 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689458",
+        "url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-24-2027/event/107689458",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4aGkemrIIF",
@@ -2072,7 +2087,8 @@
     "ticket_limit": 4,
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376396",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376396/Remi-Wolf-tickets-Wed-Feb-24-2027-The-Anthem-DC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376396/Remi-Wolf-tickets-Wed-Feb-24-2027-The-Anthem-DC",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-24-2027/event/107689458"
   },
   {
     "id": "tm-remi-wolf-2027-berkeley-g5vyz_pmrwpif",
@@ -2140,7 +2156,7 @@
         "event_id": "107686378",
         "url": "https://www.stubhub.ie/remi-wolf-berkeley-tickets-4-30-2027/event/107686378",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-02",
         "availability_status": "listed"
       }
     },

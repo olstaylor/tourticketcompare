@@ -1663,6 +1663,13 @@
         "verified": true,
         "last_verified_at": "2026-12-01",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689385",
+        "url": "https://www.stubhub.ie/daughtry-orlando-tickets-1-27-2027/event/107689385",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kFOvPGdGA2huxQ",
@@ -1678,7 +1685,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/daughtry-orlando-tickets-1-27-2027/event/107689385"
   },
   {
     "id": "tm-daughtry-2027-biloxi-g5viz_ksbnt-6",

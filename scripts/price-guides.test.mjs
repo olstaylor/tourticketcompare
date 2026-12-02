@@ -179,7 +179,7 @@ const HISTORY_ROWS = [
   { event_id: "pg-lon-1", provider: "ticketnetwork", currency: "GBP", low_price: 350, observed_at: "2026-07-30T09:00:00Z" }
 ];
 
-function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false } = {}) {
+function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false, tourRows = [] } = {}) {
   return {
     prepare(sql) {
       return {
@@ -189,6 +189,11 @@ function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFai
               const wanted = new Set(bindings.map(String));
               if (/provider_pricing_cache/.test(sql)) return { results: priceRows.filter((row) => wanted.has(row.event_id)) };
               if (historyFails) throw new Error("History unavailable");
+              // The tour price history read (functions/_tour-price-history.js): ids arrive as one JSON array.
+              if (/json_each/.test(sql)) {
+                const ids = new Set(JSON.parse(String(bindings[0] || "[]")));
+                return { results: ids.size ? tourRows : [] };
+              }
               // The move query (ROW_NUMBER over the window): newest rows per series.
               if (/ROW_NUMBER\(\)/.test(sql)) {
                 const windowStart = String(bindings.at(-1));
@@ -537,6 +542,25 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(!body.includes("show a listed resale price right now"), "with no price read, the page claims nothing about prices");
   assert(!body.includes("How Oasis resale prices have moved"), "and renders no move section");
   assert(body.includes("Prices couldn't be loaded just now"), "failed reads are explained near the top without implying zero coverage");
+}
+
+// Tour price history: one chart per site in its own currency, near the top,
+// only with 7+ recorded days, and no "cheapest/save" wording.
+{
+  const day = (n) => new Date(Date.parse("2026-07-20T00:00:00Z") + n * 86400000).toISOString().slice(0, 10);
+  const tourRows = [];
+  for (let n = 0; n < 12; n += 1) tourRows.push({ provider: "vivid-seats", currency: "GBP", observed_date: day(n), low: 180 + n, shows: 2 });
+  for (let n = 0; n < 3; n += 1) tourRows.push({ provider: "ticketnetwork", currency: "GBP", observed_date: day(n), low: 300, shows: 1 });
+  const page = await render(GUIDE_PATH, { withDb: true, dbOptions: { tourRows } });
+  const section = page.main.match(/<section[^>]*priceGuideHistoryTitle[^]*?<\/section>/)?.[0] || "";
+  assert(section.includes("Oasis ticket prices over time"), "the price guide shows the tour price history section");
+  assert((section.match(/<svg class="price-history-spark price-chart"/g) || []).length === 1, "one chart, only for the site with 7+ recorded days");
+  assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
+  assert(text(section).includes("before fees, not final totals") && text(section).includes("sites are not compared"), "the section states the price basis");
+  assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
+  assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
+  const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });
+  assert(!none.main.includes("priceGuideHistoryTitle"), "no recorded history, no section");
 }
 
 for (const dbOptions of [{ historyRows: [] }, { historyFails: true }]) {

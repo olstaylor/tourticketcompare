@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245693",
+        "url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_2Eo69Q5",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245693"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245693",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium"
   },
   {
     "id": "tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8",
@@ -114,12 +122,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245692",
+        "url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_8jgIFj8",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245692"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245692",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum"
   },
   {
     "id": "tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg",
@@ -175,12 +191,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8233353",
+        "url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood"
   },
   {
     "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
@@ -236,12 +260,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8245690",
+        "url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8QyAUV8",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245690"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245690",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center"
   },
   {
     "id": "tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f",
@@ -297,12 +329,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8249102",
+        "url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre"
   },
   {
     "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
@@ -358,12 +398,20 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8247045",
+        "url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkf7Gkdep_Pv",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles"
   },
   {
     "id": "tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo",
@@ -419,11 +467,19 @@
         "verified": true,
         "last_verified_at": "2026-12-02",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8247044",
+        "url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic",
+        "verified": true,
+        "last_verified_at": "2026-12-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8jd0kWO",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic"
   }
 ]

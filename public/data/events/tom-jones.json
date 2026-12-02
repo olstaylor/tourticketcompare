@@ -1328,7 +1328,7 @@
     "id": "tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt",
     "artist_slug": "tom-jones",
     "artist_name": "Tom Jones",
-    "event_name": "TOM JONES",
+    "event_name": "Tom Jones - COME GATHER ROUND",
     "city": "Pardubice",
     "country": "Czech Republic",
     "venue": "enteria arena Pardubice",
@@ -1340,7 +1340,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.cz/event/tom-jones-tickets/1987826969?language=en-us",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

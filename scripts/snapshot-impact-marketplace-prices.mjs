@@ -231,6 +231,15 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
               ? `upstream HTTP ${body.httpStatus}` : "";
             const parts = [status, upstream].filter(Boolean);
             if (parts.length) detail = ` (${parts.join(", ")})`;
+            else if (body && typeof body === "object") {
+              // JSON the proxy would not have produced: name its shape with
+              // only key names and short code-like values, never free text.
+              const keys = Object.keys(body).filter((key) => /^[A-Za-z_]{1,30}$/.test(key)).slice(0, 8);
+              const codes = ["status", "code", "error"]
+                .map((key) => (typeof body[key] === "string" && /^[A-Za-z0-9_. -]{1,40}$/.test(body[key]) && !body[key].includes(env.IMPACT_CATALOG_PROXY_TOKEN || "\u0000") ? `${key}=${body[key]}` : ""))
+                .filter(Boolean);
+              detail = ` (unrecognised JSON body: keys ${keys.join("/") || "none"}${codes.length ? `; ${codes.join(", ")}` : ""})`;
+            }
           } catch {
             // The proxy always answers 502 with JSON, so a body that is not
             // JSON came from a gateway in front of it (Cloudflare edge or
@@ -605,13 +614,17 @@ async function selfTest() {
   for (const [body, expected] of [
     [{ status: "request_rejected", httpStatus: 429, error: "secret-token", message: "secret-token" }, " (request_rejected, upstream HTTP 429)"],
     [{ status: "request_failed", message: "secret-token" }, " (request_failed)"],
-    [{ status: "secret-token", httpStatus: "secret-token", error: "secret-token" }, ""]
+    [{ status: "secret-token", httpStatus: "secret-token", error: "secret-token" }, " (unrecognised JSON body: keys status/httpStatus/error)"]
   ]) {
     const failure = await fetchArtistCatalog(config, "tl-1", proxyEnv,
       async () => new Response(JSON.stringify(body), { status: 502 }), noSleep);
     assert.equal(failure.reason, `Impact Catalogs returned HTTP 502${expected}`);
     assert.doesNotMatch(failure.reason, /secret-token/);
   }
+  const oddBody = await fetchArtistCatalog(config, "tl-1", proxyEnv,
+    async () => new Response(JSON.stringify({ error: "rate limited", status: "secret-token", message: "secret-token free text" }), { status: 502 }), noSleep);
+  assert.equal(oddBody.reason, "Impact Catalogs returned HTTP 502 (unrecognised JSON body: keys error/status/message; error=rate limited)");
+  assert.doesNotMatch(oddBody.reason, /secret-token/);
   const gatewayFailure = await fetchArtistCatalog(config, "tl-1", proxyEnv,
     async () => new Response("<html>gateway failure</html>", { status: 502, headers: { "content-type": "text/html; charset=UTF-8", server: "cloudflare", "set-cookie": "secret-token" } }), noSleep);
   assert.equal(gatewayFailure.reason, "Impact Catalogs returned HTTP 502 (non-JSON gateway response: content-type text/html, server cloudflare)");

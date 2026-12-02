@@ -1091,7 +1091,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/u2-the-greatest-show-on-earth-world-tour-tickets/180682429?language=en-us",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1140,8 +1140,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1kkZQe8t",
     "timezone": "Europe/Madrid",
-    "status": "announced",
-    "public_onsale_at": "2026-11-13T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION ESPAÑA CONCERT EXPLORERS SL"
     ],
@@ -1165,7 +1164,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-sevilla-estadio-la-cartuja-de-sevilla-5-22-2027--concerts-rock/production/7817726",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/u2-the-greatest-show-on-earth-world-tour-tickets/902239771?language=en-us",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1221,8 +1220,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1k0eFyqs",
     "timezone": "Europe/Madrid",
-    "status": "announced",
-    "public_onsale_at": "2026-11-13T09:00:00Z",
+    "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357092",
     "organizer_names": [
       "LIVE NATION ESPAÑA CONCERT EXPLORERS SL"

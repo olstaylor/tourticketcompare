@@ -437,7 +437,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507,11 +507,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-08-21T17:00:00Z",
         "end": "2027-04-18T05:00:00Z"
-      },
-      {
-        "name": "Cyber Weekend Sale",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2026-12-01T06:59:00Z"
       }
     ]
   },
@@ -531,7 +526,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-el-paso-texas-04-25-2027/event/0C00650E94A57AAE",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -600,11 +595,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-21T16:00:00Z",
         "end": "2027-04-19T04:00:00Z"
-      },
-      {
-        "name": "Cyber Weekend Sale",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2026-12-01T06:59:00Z"
       }
     ]
   },
@@ -624,7 +614,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -690,11 +680,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-21T15:00:00Z",
         "end": "2027-04-25T03:00:00Z"
-      },
-      {
-        "name": "Cyber Weekend Sale",
-        "start": "2026-11-27T16:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
       }
     ]
   },

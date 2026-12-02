@@ -73,7 +73,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/chris-stassy-at-platt-fields-park-manchester-07-08-2027/event/1F00656AF23A8CA5",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -122,11 +122,6 @@
         "end": "2026-12-03T09:00:00Z"
       },
       {
-        "name": "Live Nation Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-03T09:00:00Z"
-      },
-      {
         "name": "Mastercard Presale",
         "start": "2026-12-02T10:00:00Z",
         "end": "2026-12-03T09:00:00Z"
@@ -137,8 +132,18 @@
         "end": "2026-12-03T09:00:00Z"
       },
       {
+        "name": "Live Nation Presale",
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T09:00:00Z"
+      },
+      {
         "name": "Ticketmaster Presale",
-        "start": "2026-12-02T10:00:00Z",
+        "start": "2026-12-02T12:00:00Z",
+        "end": "2026-12-03T09:00:00Z"
+      },
+      {
+        "name": "Warehouse Project Presale",
+        "start": "2026-12-02T12:00:00Z",
         "end": "2026-12-03T09:00:00Z"
       }
     ]

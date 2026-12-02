@@ -649,7 +649,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-birmingham-bjcc-concert-hall-12-5-2026--concerts-latin-music/production/6711178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-birmingham-alabama-12-05-2026/event/20006458C68AEF1B",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -715,11 +715,6 @@
         "name": "VIP Onsale",
         "start": "2026-02-27T17:00:00Z",
         "end": "2026-12-04T23:00:00Z"
-      },
-      {
-        "name": "Cyber Savings Week",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -895,7 +890,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-oklahoma-city-paycom-center-2-12-2027/production/7794871",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-los-tigres-oklahoma-city-oklahoma-02-12-2027/event/0C006542D1ADD76D",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -950,14 +945,7 @@
     "organizer_names": [
       "ZAMORA LIVE"
     ],
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-27T09:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-fort-worth-vvg1yz_4bmn9we",
@@ -1061,7 +1049,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-rosemont-allstate-arena-3-20-2027/production/7794809",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-los-tigres-rosemont-illinois-03-20-2027/event/04006546C23AB42E",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1126,11 +1114,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-05T17:00:00Z",
         "end": "2027-03-19T22:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2026-12-01T05:59:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8355708",
@@ -1464,7 +1447,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-seattle-wamu-theater---seattle-5-21-2027/production/7794956",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-seattle-washington-05-21-2027/event/0F00655E394938A0",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1524,11 +1507,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-05T17:00:00Z",
         "end": "2027-05-21T00:00:00Z"
-      },
-      {
-        "name": "20% off",
-        "start": "2026-11-28T22:30:00Z",
-        "end": "2026-12-01T07:59:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -1550,7 +1528,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-portland-moda-center-5-22-2027/production/7794976",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-portland-oregon-05-22-2027/event/0F006547F42EC2AF",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1605,11 +1583,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-05T17:00:00Z",
         "end": "2027-05-23T04:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-27T14:00:00Z",
-        "end": "2026-12-01T07:59:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8355710",

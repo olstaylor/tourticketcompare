@@ -812,7 +812,7 @@ async function resolveRoute(pathname, env) {
     hub.priceReport = priceReport
       ? { path: priceReport.path, summary: priceReport.summary, dateModified: priceReport.dateModified }
       : null;
-    hub.nextOnSaleHtml = renderToursHubNextOnSale(hubEvents, env, hub.artists.map((artist) => artist.artistSlug));
+    hub.upcomingShowsHtml = renderToursHubUpcomingShows(hubEvents, env, hub.artists.map((artist) => artist.artistSlug));
     return {
       type: "tours-hub",
       path,
@@ -5025,14 +5025,14 @@ function publishableFutureShowsUncached(events, now = Date.now()) {
     .sort((a, b) => showStartMs(a) - showStartMs(b));
 }
 
-// "Next on sale" strip on /tours/2027: the soonest show per artist that already
+// "Upcoming shows" strip on /tours/2027: the soonest show per artist that already
 // has a live seller button, rendered with the same card and gating the artist
 // pages use. Artists are limited to the hub list; sellers are never reordered
 // and nothing is ranked by commission. Fewer than TOURS_HUB_NEXT_MIN qualifying
 // artists omits the block rather than showing a thin one.
 const TOURS_HUB_NEXT_MAX = 6;
 const TOURS_HUB_NEXT_MIN = 3;
-export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs = [], year = TOURS_HUB_YEAR, now = null) {
+export function renderToursHubUpcomingShows(events = [], env = {}, hubArtistSlugs = [], year = TOURS_HUB_YEAR, now = null) {
   const allowed = new Set([...hubArtistSlugs].map((slug) => slugify(slug)));
   if (!allowed.size) return "";
   const clock = Number.isFinite(now) ? now : Date.now();
@@ -5056,9 +5056,9 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
   }
   if (shows.length < TOURS_HUB_NEXT_MIN) return "";
   const asOf = formatVerificationDate(new Date(clock).toISOString().slice(0, 10));
-  return `<section id="next-on-sale" class="nested-panel" data-nosnippet><h2>Next on sale${
+  return `<section id="next-on-sale" class="nested-panel" data-nosnippet><h2>Upcoming shows${
     asOf ? `, as of ${escapeHtml(asOf)}` : ""
-  }</h2><p>${escapeHtml(`The soonest ${year} date for each of these artists with a checked ticket link. Open the artist for every date.`)}</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
+  }</h2><p>${escapeHtml(`The soonest ${year} concert date with a checked ticket link for each artist shown. Open the artist page for all tracked dates.`)}</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
     .map((show) =>
       renderShowCardServerHtml(show, seatGeekAvailable, true, vividSeatsAvailable, show.artist_name, marketplaceAvailability, show.artist_slug, {}, {
         includeCopyLink: false,
@@ -6647,8 +6647,8 @@ export function renderToursHubBody(route) {
           meta: [`${run.showCount} dates`, run.venueCount === 1 ? "1 venue" : `${run.venueCount} venues`, run.country].join(" · "),
           attrs: `data-run-country="${escapeAttr(run.country)}"`
         }));
-        // Phones: the artist list below is what most visitors came for, so only
-        // the first runs sit above it. The rest stay as plain links in the page.
+        // Keep the city-run section short on phones. The remaining runs
+        // stay as plain links inside the disclosure.
         if (tiles.length <= TOURS_HUB_RUNS_SHOWN) return renderTileListHtml(tiles);
         return `${renderTileListHtml(tiles.slice(0, TOURS_HUB_RUNS_SHOWN))}<details class="guide-more-events"><summary>${escapeHtml(
           `Show ${tiles.length - TOURS_HUB_RUNS_SHOWN} more city runs`
@@ -6659,9 +6659,9 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
+  )}</p><section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
     `Artists with ${hub.year} dates`
-  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${collapsedGroupHtml(
+  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${hub.upcomingShowsHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}${collapsedGroupHtml(
     "About this list",
     `<section class="nested-panel"><h2>How this list works</h2><div class="card-grid"><article class="info-card"><h3>The same checked dates</h3><p>Each count comes from the same checked dates on each artist page. Nothing is estimated, and a tour only shows up once its dates are confirmed.</p></article><article class="info-card"><h3>Upcoming dates only</h3><p>Cancelled and postponed shows are left out, and a date drops off once it has passed.</p></article><article class="info-card"><h3>Coverage</h3><p>Coverage is strongest in the United States, with selected UK, Europe and Canada dates. If an artist is missing, they may not be on the site yet.</p></article></div></section>`
   )}<div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor(

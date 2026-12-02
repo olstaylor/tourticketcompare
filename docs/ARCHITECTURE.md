@@ -64,8 +64,8 @@ functions/
     health.js                Runtime/config presence without secret values
     analytics.js             First-party write-only analytics beacon
     signup.js                Email/interest capture; artist date-alert signups are emailed
-    subscribe.js             My shows email box: consent, optional name, saved shows, pending price-alert requests; my-data.js views or erases an address
                              once by scripts/send-date-alerts.mjs, price interest never
+    subscribe.js             My shows email box: consent, optional name, saved shows, pending price-alert requests; my-data.js views or erases an address
     unsubscribe.js           Opt-out from the link in a date-alert email (GET confirms, POST records)
     price-history.js         Read-only snapshot history behind the badge display gate
     rates.js                 Cache-backed ECB reference rates for /currency-converter

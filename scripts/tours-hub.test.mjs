@@ -110,6 +110,17 @@ assert(runBody.indexOf("<details") === -1 || !runBody.includes("more city runs")
 assert(deriveHomeCityRuns(runEvents, ["artist-a", "artist-b"], NOW_MS).length === 0, "the homepage strip needs a priced run");
 assert(deriveHomeCityRuns(runEvents, [], NOW_MS).length === 0, "the homepage strip skips noindex artists");
 
+// The lead names the biggest tours by date count and jumps to the full list.
+{
+  const many = Array.from({ length: 10 }, (_, i) => ({ ...hub.artists[0], artistSlug: `artist-${i}`, artistName: `Artist ${i}`, path: `/artists/artist-${i}`, showCount: 20 - i }));
+  const bigHub = { ...hub, artists: many, artistCount: many.length };
+  const body = renderToursHubBody({ path: TOURS_HUB_PATH, hub: bigHub, breadcrumb: [] });
+  const top = body.match(/<p class="tours-hub-top">[^]*?<\/p>/)?.[0] || "";
+  assert(top.includes("Artist 0</a> (20 dates)") && top.includes('href="/artists/artist-0"'), "the lead names and links the artist with most dates");
+  assert(body.indexOf("tours-hub-top") < body.indexOf('id="toursHubArtistsTitle"') && top.includes('href="#toursHubArtistsTitle"'), "the names sit above the list and jump to it");
+  assert((top.match(/<a /g) || []).length === 9 && !top.includes("Artist 8") && top.includes("See all 10 artists"), "at most eight names plus the jump link");
+  assert(!renderToursHubBody({ path: TOURS_HUB_PATH, hub, breadcrumb: [] }).includes("tours-hub-top"), "fewer than three artists: no name line");
+}
 const empty = renderToursHubBody({ path: TOURS_HUB_PATH, hub: deriveToursHub([], catalog, 2027, NOW_MS), breadcrumb: [] });
 assert(empty.includes("No tracked artist has upcoming dates in 2027 yet"), "an empty hub says so");
 

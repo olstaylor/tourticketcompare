@@ -361,7 +361,7 @@
         "event_id": "7808973",
         "url": "https://www.ticketnetwork.com/en/p/7808973",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -434,7 +434,7 @@
         "event_id": "7808860",
         "url": "https://www.ticketnetwork.com/en/p/7808860",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -508,7 +508,7 @@
         "event_id": "7784220",
         "url": "https://www.ticketnetwork.com/en/p/7784220",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -597,7 +597,7 @@
         "event_id": "7409995",
         "url": "https://www.ticketnetwork.com/en/p/7409995",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -669,7 +669,7 @@
         "event_id": "8127263",
         "url": "https://www.ticketnetwork.com/en/p/8127263",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -752,7 +752,7 @@
         "event_id": "8127262",
         "url": "https://www.ticketnetwork.com/en/p/8127262",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2152,11 +2152,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7410020",
-        "url": "https://www.ticketnetwork.com/en/p/7410020",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7410020",
@@ -2170,7 +2170,7 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7410020",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7410020/Sabaton-tickets-Wed-Dec-2-2026-The-Met-Presented-by-Highmark",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -2230,7 +2230,7 @@
         "event_id": "7410022",
         "url": "https://www.ticketnetwork.com/en/p/7410022",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2305,7 +2305,7 @@
         "event_id": "7410023",
         "url": "https://www.ticketnetwork.com/en/p/7410023",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2380,7 +2380,7 @@
         "event_id": "7410025",
         "url": "https://www.ticketnetwork.com/en/p/7410025",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

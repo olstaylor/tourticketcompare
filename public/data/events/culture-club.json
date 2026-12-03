@@ -65,7 +65,7 @@
         "event_id": "107189082",
         "url": "https://www.stubhub.ie/culture-club-tickets-bournemouth-bournemouth-international-centre-7-12-2026/event/107189082",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -142,6 +142,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107456092",
+        "url": "https://www.stubhub.ie/culture-club-tickets-cardiff-utilita-arena-cardiff-8-12-2026/event/107456092",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G65QatJh8",
@@ -155,7 +162,8 @@
       "LIVE NATION MUSIC UK LTD"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/culture-club-tickets-cardiff-utilita-arena-cardiff-8-12-2026/event/107456092"
   },
   {
     "id": "tm-culture-club-2026-manchester-g5vhz_g33v7ia",
@@ -220,11 +228,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "107189083",
+        "url": "https://www.stubhub.ie/culture-club-tickets-manchester-manchester-ao-arena-10-12-2026/event/107189083",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_G33V7ia",
@@ -238,7 +246,7 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": ""
+    "stubhub_international_url": "https://www.stubhub.ie/culture-club-tickets-manchester-manchester-ao-arena-10-12-2026/event/107189083"
   },
   {
     "id": "tm-culture-club-2026-liverpool-17uyv0g659ybvks",
@@ -578,7 +586,7 @@
         "event_id": "107189085",
         "url": "https://www.stubhub.ie/culture-club-tickets-sheffield-utilita-arena-sheffield-17-12-2026/event/107189085",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -736,7 +744,7 @@
         "event_id": "107189086",
         "url": "https://www.stubhub.ie/culture-club-tickets-london-the-o2-arena-19-12-2026/event/107189086",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },

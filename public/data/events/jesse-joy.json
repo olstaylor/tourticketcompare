@@ -93,7 +93,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -129,7 +129,7 @@
     "ticketmaster_discovery_event_id": "G5dVZ_4dFcDpK",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Latin"
   },
   {
     "id": "tm-jesse-joy-2027-stockton-g5vyz_p1aka02",
@@ -644,7 +644,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-francisco-california-04-16-2027/event/1C006555C9F651AC",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -715,7 +715,7 @@
       {
         "name": "Black Friday Deal",
         "start": "2026-11-26T01:00:00Z",
-        "end": "2026-12-03T07:59:00Z"
+        "end": "2026-12-05T07:59:00Z"
       }
     ]
   },

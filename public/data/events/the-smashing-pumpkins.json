@@ -1340,7 +1340,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1381,7 +1381,14 @@
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "presales": [
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
@@ -1399,7 +1406,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1444,7 +1451,18 @@
     "status": "announced",
     "public_onsale_at": "2026-12-04T10:00:00Z",
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541"
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "presales": [
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -1462,7 +1480,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1525,6 +1543,11 @@
       {
         "name": "Fan Club Presale",
         "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
     ],
@@ -1907,7 +1930,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1953,11 +1976,6 @@
         "name": "VIP Presale",
         "start": "2026-12-01T09:00:00Z",
         "end": "2026-12-03T21:00:00Z"
-      },
-      {
-        "name": "Fanclub Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-02T11:00:00Z"
       },
       {
         "name": "Mastercard Presale",

@@ -2449,5 +2449,653 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8266258",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8266258/Barry-Manilow-tickets-Sat-Apr-3-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
     "stubhub_international_url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-4-3-2027/event/107668653"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_906obzdc1c",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907458D9D",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907458D9D",
+        "discovery_event_id": "1avjZ_906obZdC1C",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_906obZdC1C",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-08T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579074B8DB6",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579074B8DB6",
+        "discovery_event_id": "169Zk4yvVZAGaCG6",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvVZAGaCG6",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_906ffzdcuf",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-09T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907508DC7",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907508DC7",
+        "discovery_event_id": "1avjZ_906fFZdCuF",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_906fFZdCuF",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_9064izdccf",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-14T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907568DD7",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907568DD7",
+        "discovery_event_id": "1avjZ_9064IZdCCF",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_9064IZdCCF",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvgzagac82",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-15T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579075B8DFE",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579075B8DFE",
+        "discovery_event_id": "169Zk4yvgZAGaC82",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvgZAGaC82",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_906bfzd2ad",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-16T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907608E42",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907608E42",
+        "discovery_event_id": "1avjZ_906bFZd2Ad",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_906bFZd2Ad",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_906_bzd2a2",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-11T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907658E4E",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907658E4E",
+        "discovery_event_id": "1avjZ_906_bZd2A2",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_906_bZd2A2",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza5a26u",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-12T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579076A8E6C",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579076A8E6C",
+        "discovery_event_id": "169Zk4yvUZA5a26u",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvUZA5a26u",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza8a2fc",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-13T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579076F8E7D",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579076F8E7D",
+        "discovery_event_id": "169Zk4yvUZA8a2FC",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvUZA8a2FC",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-1avjz_906qbzd215",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-18T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700657907758E9A",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657907758E9A",
+        "discovery_event_id": "1avjZ_906qbZd215",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avjZ_906qbZd215",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza5a25k",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-19T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579077A8EA5",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579077A8EA5",
+        "discovery_event_id": "169Zk4yvMZA5a25k",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvMZA5a25k",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
+  },
+  {
+    "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza8a2gg",
+    "artist_slug": "barry-manilow",
+    "artist_name": "Barry Manilow",
+    "event_name": "Barry Manilow",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-06-20T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006579077F8EBB",
+    "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006579077F8EBB",
+        "discovery_event_id": "169Zk4yvMZA8a2GG",
+        "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "169Zk4yvMZA8a2GG",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
   }
 ]

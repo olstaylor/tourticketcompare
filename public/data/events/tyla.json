@@ -1404,11 +1404,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8164835",
-        "url": "https://www.ticketnetwork.com/en/p/8164835",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8164835",
@@ -1428,7 +1428,7 @@
     "ticketmaster_discovery_event_id": "17A8v0G6267w7kc",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164835",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164835/Tyla-tickets-Wed-Dec-2-2026-The-Anthem-DC",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-washington-tickets-12-2-2026/event/107460129",
     "ticket_limit": 4,
@@ -1486,7 +1486,7 @@
         "event_id": "8164840",
         "url": "https://www.ticketnetwork.com/en/p/8164840",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1568,7 +1568,7 @@
         "event_id": "8164845",
         "url": "https://www.ticketnetwork.com/en/p/8164845",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1650,7 +1650,7 @@
         "event_id": "8164850",
         "url": "https://www.ticketnetwork.com/en/p/8164850",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1731,7 +1731,7 @@
         "event_id": "8164851",
         "url": "https://www.ticketnetwork.com/en/p/8164851",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1819,7 +1819,7 @@
         "event_id": "8164672",
         "url": "https://www.ticketnetwork.com/en/p/8164672",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1913,7 +1913,7 @@
         "event_id": "8164852",
         "url": "https://www.ticketnetwork.com/en/p/8164852",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2007,7 +2007,7 @@
         "event_id": "8164857",
         "url": "https://www.ticketnetwork.com/en/p/8164857",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2088,7 +2088,7 @@
         "event_id": "8164858",
         "url": "https://www.ticketnetwork.com/en/p/8164858",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2177,7 +2177,7 @@
         "event_id": "8164859",
         "url": "https://www.ticketnetwork.com/en/p/8164859",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2338,7 +2338,7 @@
         "event_id": "8324825",
         "url": "https://www.ticketnetwork.com/en/p/8324825",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2411,7 +2411,7 @@
         "event_id": "8324827",
         "url": "https://www.ticketnetwork.com/en/p/8324827",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

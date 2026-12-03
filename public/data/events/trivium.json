@@ -1344,11 +1344,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8151257",
-        "url": "https://www.ticketnetwork.com/en/p/8151257",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8151257",
@@ -1361,7 +1361,7 @@
     "ticketmaster_discovery_event_id": "17k8v0G62dOuIHB",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151257",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8151257/Trivium-tickets-Wed-Dec-2-2026-Arizona-Financial-Theatre",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1421,7 +1421,7 @@
         "event_id": "8151261",
         "url": "https://www.ticketnetwork.com/en/p/8151261",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1503,7 +1503,7 @@
         "event_id": "8151262",
         "url": "https://www.ticketnetwork.com/en/p/8151262",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1577,7 +1577,7 @@
         "event_id": "8151283",
         "url": "https://www.ticketnetwork.com/en/p/8151283",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1647,7 +1647,7 @@
         "event_id": "8151273",
         "url": "https://www.ticketnetwork.com/en/p/8151273",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1718,7 +1718,7 @@
         "event_id": "8151265",
         "url": "https://www.ticketnetwork.com/en/p/8151265",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1801,7 +1801,7 @@
         "event_id": "8151267",
         "url": "https://www.ticketnetwork.com/en/p/8151267",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1884,7 +1884,7 @@
         "event_id": "8151286",
         "url": "https://www.ticketnetwork.com/en/p/8151286",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1954,7 +1954,7 @@
         "event_id": "8359228",
         "url": "https://www.ticketnetwork.com/en/p/8359228",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2024,7 +2024,7 @@
         "event_id": "8151268",
         "url": "https://www.ticketnetwork.com/en/p/8151268",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2110,7 +2110,7 @@
         "event_id": "8151269",
         "url": "https://www.ticketnetwork.com/en/p/8151269",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2196,7 +2196,7 @@
         "event_id": "8151270",
         "url": "https://www.ticketnetwork.com/en/p/8151270",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2349,7 +2349,7 @@
         "event_id": "8233453",
         "url": "https://www.ticketnetwork.com/en/p/8233453",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2693,7 +2693,7 @@
         "event_id": "8151259",
         "url": "https://www.ticketnetwork.com/en/p/8151259",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

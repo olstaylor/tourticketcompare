@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "1C0064E1A89EB7AC",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/wheatland-california-hard-rock-live-sacramento-2026-12-06-8-pm/concert/18356453",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-wheatland-sacramento-hard-rock-hotel-and-casino-12-6-2026/production/7258535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
     "last_verified_at": "2026-12-03",
@@ -34,11 +34,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7258535,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-wheatland-sacramento-hard-rock-hotel-and-casino-12-6-2026/production/7258535",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -93,7 +93,7 @@
     "ticketmaster_event_id": "050064E2D580EF1F",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-01-29-8-pm/concert/18356147",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-indianapolis-murat-theatre-at-old-national-centre-1-29-2027--concerts-latin-music/production/7258677",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
     "last_verified_at": "2026-12-03",
@@ -115,11 +115,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7258677,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-indianapolis-murat-theatre-at-old-national-centre-1-29-2027--concerts-latin-music/production/7258677",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -167,7 +167,7 @@
     "ticketmaster_event_id": "040064E1B6E68807",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/rosemont-illinois-rosemont-theatre-2027-01-30-8-pm/concert/18356036",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-rosemont-rosemont-theatre-1-30-2027--concerts-latin-music/production/7258665",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
     "last_verified_at": "2026-12-03",
@@ -189,11 +189,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7258665,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-rosemont-rosemont-theatre-1-30-2027--concerts-latin-music/production/7258665",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -299,7 +299,7 @@
     "ticketmaster_event_id": "0E0064EAB7AEB292",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/duluth-georgia-gas-south-arena-2027-04-01-8-pm/concert/18371883",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-duluth-gas-south-arena-4-1-2027--concerts-latin-music/production/7288901",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
     "last_verified_at": "2026-12-03",
@@ -321,11 +321,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7288901,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-duluth-gas-south-arena-4-1-2027--concerts-latin-music/production/7288901",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -369,7 +369,7 @@
     "ticketmaster_event_id": "2D0064EAA1771D71",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/charlotte-north-carolina-ovens-auditorium-2027-04-02-8-pm/concert/18372134",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-charlotte-ovens-auditorium-4-2-2027/production/7292551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
     "last_verified_at": "2026-12-03",
@@ -391,11 +391,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7292551,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-charlotte-ovens-auditorium-4-2-2027/production/7292551",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -440,7 +440,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAxqg",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-elizabeth-ritz-theatre---nj-4-9-2027--concerts-latin-music/production/7711575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
     "last_verified_at": "2026-12-03",
@@ -462,11 +462,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7711575,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-elizabeth-ritz-theatre---nj-4-9-2027--concerts-latin-music/production/7711575",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -510,7 +510,7 @@
     "ticketmaster_event_id": "00006539F28C4DFE",
     "ticketmaster_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
     "seatgeek_url": "https://seatgeek.com/sin-bandera-tickets/new-york-new-york-united-palace-theatre-2027-04-10-8-pm/concert/18663449",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sin-bandera-tickets-new-york-united-palace-theatre-4-10-2027/production/7679085",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
     "last_verified_at": "2026-12-03",
@@ -532,11 +532,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679085,
+        "url": "https://www.vividseats.com/sin-bandera-tickets-new-york-united-palace-theatre-4-10-2027/production/7679085",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -258,7 +258,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "19006352DD7E4FC6",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-fifty-something-glendale-arizona-12-03-2026/event/19006352DD7E4FC6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/glendale-arizona-desert-diamond-arena-2026-12-03-7-30-pm/concert/17853749",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-glendale-desert-diamond-arena-12-3-2026--concerts-rock/production/6173924",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-fifty-something-glendale-arizona-12-03-2026/event/19006352DD7E4FC6",
@@ -274,11 +274,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 17853749,
+        "url": "https://seatgeek.com/rush-tickets/glendale-arizona-desert-diamond-arena-2026-12-03-7-30-pm/concert/17853749",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6173924,
@@ -415,7 +415,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "11006351E834BD69",
     "ticketmaster_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-10-2026/event/11006351E834BD69",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/edmonton-canada-rogers-place-2026-12-10-7-30-pm/concert/17846267",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-edmonton-rogers-place-12-10-2026--concerts-rock/production/6163485",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-10-2026/event/11006351E834BD69",
@@ -431,11 +431,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 17846267,
+        "url": "https://seatgeek.com/rush-tickets/edmonton-canada-rogers-place-2026-12-10-7-30-pm/concert/17846267",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6163485,
@@ -507,7 +507,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "11006351E839BD71",
     "ticketmaster_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-12-2026/event/11006351E839BD71",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/edmonton-canada-rogers-place-2026-12-12-7-30-pm/concert/17853750",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-edmonton-rogers-place-12-12-2026--concerts-rock/production/6173329",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-12-2026/event/11006351E839BD71",
@@ -523,11 +523,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 17853750,
+        "url": "https://seatgeek.com/rush-tickets/edmonton-canada-rogers-place-2026-12-12-7-30-pm/concert/17853750",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6173329,
@@ -599,7 +599,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1100635144054746",
     "ticketmaster_url": "https://www.ticketmaster.ca/rush-fifty-something-vancouver-british-columbia-12-15-2026/event/1100635144054746",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/vancouver-canada-rogers-arena-2026-12-15-7-30-pm/concert/17846271",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-vancouver-rogers-arena-12-15-2026--concerts-rock/production/6164894",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-vancouver-british-columbia-12-15-2026/event/1100635144054746",
@@ -615,11 +615,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 17846271,
+        "url": "https://seatgeek.com/rush-tickets/vancouver-canada-rogers-arena-2026-12-15-7-30-pm/concert/17846271",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6164894,
@@ -691,7 +691,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "110063559C4268D7",
     "ticketmaster_url": "https://www.ticketmaster.ca/rush-fifty-something-vancouver-british-columbia-12-17-2026/event/110063559C4268D7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/vancouver-canada-rogers-arena-2026-12-17-7-30-pm/concert/17853756",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-vancouver-rogers-arena-12-17-2026--concerts-rock/production/6173332",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-vancouver-british-columbia-12-17-2026/event/110063559C4268D7",
@@ -707,11 +707,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 17853756,
+        "url": "https://seatgeek.com/rush-tickets/vancouver-canada-rogers-arena-2026-12-17-7-30-pm/concert/17853756",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6173332,

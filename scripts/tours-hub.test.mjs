@@ -175,7 +175,9 @@ assert(renderToursHubNextOnSale(stripEvents.slice(0, 3), sgEnv, stripSlugs, 2027
 assert(renderToursHubNextOnSale(stripEvents, {}, stripSlugs, 2027, stripNow) === "", "no live seller lane omits the block");
 assert(renderToursHubNextOnSale(stripEvents, sgEnv, [], 2027, stripNow) === "", "an empty hub list omits the block");
 const withStrip = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, nextOnSaleHtml: strip }, breadcrumb: [] });
-assert(withStrip.includes('id="next-on-sale"') && withStrip.indexOf("next-on-sale") < withStrip.indexOf("Artists with 2027 dates"), "the strip sits above the artist list");
+assert(withStrip.includes('id="next-on-sale"') && withStrip.includes("<h2>Upcoming shows"), "retains the old anchor and labels this as show dates");
+assert(withStrip.indexOf('id="toursHubArtistsTitle"') < withStrip.indexOf('id="next-on-sale"'), "the artists and filters come before the show strip");
+assert(withStrip.indexOf("Filter artists by name") < withStrip.indexOf('id="next-on-sale"'), "the name filter is available before the show strip");
 assert(!body.includes("next-on-sale"), "no strip without data");
 
 console.log(`tours-hub: ${passed} assertions passed`);

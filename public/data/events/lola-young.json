@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690551",
+        "url": "https://www.stubhub.ie/lola-young-nashville-tickets-4-6-2027/event/107690551",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebv0",
@@ -67,7 +74,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307847",
     "genre": "Alternative",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307847/Lola-Young-tickets-Tue-Apr-6-2027-The-Pinnacle-At-Nashville-Yards"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307847/Lola-Young-tickets-Tue-Apr-6-2027-The-Pinnacle-At-Nashville-Yards",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-nashville-tickets-4-6-2027/event/107690551"
   },
   {
     "id": "tm-lola-young-2027-atlanta-vvg1zz_f7qhai6",
@@ -130,6 +138,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690508",
+        "url": "https://www.stubhub.ie/lola-young-atlanta-tickets-4-7-2027/event/107690508",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_f7Qhai6",
@@ -148,7 +163,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-atlanta-tickets-4-7-2027/event/107690508"
   },
   {
     "id": "tm-lola-young-2027-washington-1a4zk4egkeystl8",
@@ -216,7 +232,7 @@
         "event_id": "107689576",
         "url": "https://www.stubhub.ie/lola-young-washington-tickets-4-9-2027/event/107689576",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -371,6 +387,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690520",
+        "url": "https://www.stubhub.ie/lola-young-new-york-tickets-4-12-2027/event/107690520",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_fkt1eua",
@@ -393,7 +416,8 @@
         "end": "2027-04-13T01:00:00Z"
       }
     ],
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-new-york-tickets-4-12-2027/event/107690520"
   },
   {
     "id": "tm-lola-young-2027-boston-z7r9jz1aaebvp",
@@ -618,6 +642,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690512",
+        "url": "https://www.stubhub.ie/lola-young-detroit-tickets-4-18-2027/event/107690512",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk4vGkdwfh0c",
@@ -641,7 +672,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-detroit-tickets-4-18-2027/event/107690512"
   },
   {
     "id": "tm-lola-young-2027-chicago-vv118z_f13zkq9",
@@ -860,6 +892,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690552",
+        "url": "https://www.stubhub.ie/lola-young-saint-paul-tickets-4-23-2027/event/107690552",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebvE",
@@ -867,7 +906,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307849",
     "genre": "Alternative",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307849/Lola-Young-tickets-Fri-Apr-23-2027-The-Palace-Theatre-St-Paul"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307849/Lola-Young-tickets-Fri-Apr-23-2027-The-Palace-Theatre-St-Paul",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-saint-paul-tickets-4-23-2027/event/107690552"
   },
   {
     "id": "tm-lola-young-2027-denver-g5vzz_f11k7mj",
@@ -930,6 +970,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690542",
+        "url": "https://www.stubhub.ie/lola-young-denver-tickets-4-25-2027/event/107690542",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_f11k7mj",
@@ -953,7 +1000,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307257",
     "ticket_limit": 8,
     "genre": "R&B",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307257/Lola-Young-tickets-Sun-Apr-25-2027-Fillmore-Auditorium-Colorado"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307257/Lola-Young-tickets-Sun-Apr-25-2027-Fillmore-Auditorium-Colorado",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-denver-tickets-4-25-2027/event/107690542"
   },
   {
     "id": "tm-lola-young-2027-salt-lake-city-g5vzz_fk8daho",
@@ -1016,6 +1064,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690516",
+        "url": "https://www.stubhub.ie/lola-young-salt-lake-city-tickets-4-26-2027/event/107690516",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_fk8DAHo",
@@ -1034,7 +1089,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-salt-lake-city-tickets-4-26-2027/event/107690516"
   },
   {
     "id": "tm-lola-young-2027-seattle-vvg1hz_falrsfg",
@@ -1097,6 +1153,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690531",
+        "url": "https://www.stubhub.ie/lola-young-seattle-tickets-4-28-2027/event/107690531",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_faLRsFG",
@@ -1115,7 +1178,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-seattle-tickets-4-28-2027/event/107690531"
   },
   {
     "id": "tm-lola-young-2027-vancouver-16ozk4vpyzau66a6",
@@ -1178,6 +1242,13 @@
         "verified": true,
         "last_verified_at": "2026-12-03",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690518",
+        "url": "https://www.stubhub.ie/lola-young-vancouver-tickets-4-29-2027/event/107690518",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16oZk4vPYZAu66a6",
@@ -1204,7 +1275,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "R&B"
+    "genre": "R&B",
+    "stubhub_international_url": "https://www.stubhub.ie/lola-young-vancouver-tickets-4-29-2027/event/107690518"
   },
   {
     "id": "tm-lola-young-2027-san-francisco-g5vyz_f6gluub",
@@ -1272,7 +1344,7 @@
         "event_id": "107672789",
         "url": "https://www.stubhub.ie/lola-young-san-francisco-tickets-5-1-2027/event/107672789",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1366,7 +1438,7 @@
         "event_id": "107672791",
         "url": "https://www.stubhub.ie/lola-young-los-angeles-tickets-5-4-2027/event/107672791",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },

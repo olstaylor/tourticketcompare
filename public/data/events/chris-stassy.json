@@ -104,6 +104,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107685011",
+        "url": "https://www.stubhub.ie/chris-stassy-tickets-manchester-platt-fields-park-7-8-2027/event/107685011",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_plwCIwP",
@@ -146,6 +153,7 @@
         "start": "2026-12-02T12:00:00Z",
         "end": "2026-12-03T09:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/chris-stassy-tickets-manchester-platt-fields-park-7-8-2027/event/107685011"
   }
 ]

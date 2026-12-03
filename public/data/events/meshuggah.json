@@ -2878,5 +2878,59 @@
     "stubhub_international_url": "https://www.stubhub.ie/meshuggah-new-haven-tickets-3-5-2027/event/107678637",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343270",
     "genre": "Rock"
+  },
+  {
+    "id": "tm-meshuggah-2027-oslo-z698xzb_z1kg6gvpb",
+    "artist_slug": "meshuggah",
+    "artist_name": "Meshuggah",
+    "event_name": "MESHUGGAH: THE FORTY-YEAR ANOMALY w/ Cult of Luna & Vildhjarta",
+    "city": "Oslo",
+    "country": "Norway",
+    "venue": "Oslo Spektrum",
+    "datetime_iso": "2027-08-27T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "307301958",
+    "ticketmaster_url": "https://www.ticketmaster.no/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna--vildhjarta-tickets/307301958?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.no/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna--vildhjarta-tickets/307301958?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "307301958",
+        "discovery_event_id": "Z698xZb_Z1kG6GvPb",
+        "url": "https://www.ticketmaster.no/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna--vildhjarta-tickets/307301958?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZb_Z1kG6GvPb",
+    "timezone": "Europe/Oslo",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T10:00:00Z"
   }
 ]

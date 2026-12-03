@@ -2025,5 +2025,59 @@
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8286223/Foreigner-The-Hits-Unplugged-Tribute-tickets-Tue-Feb-16-2027-Ruth-Eckerd-Hall",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8286223"
+  },
+  {
+    "id": "tm-foreigner-2027-windsor-1avzz_9o6uvzd56e",
+    "artist_slug": "foreigner",
+    "artist_name": "Foreigner",
+    "event_name": "Foreigner: Celebrating Fifty Years",
+    "city": "Windsor",
+    "country": "Canada",
+    "venue": "The Colosseum at Caesars Windsor",
+    "datetime_iso": "2027-07-04T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1000657807341A61",
+    "ticketmaster_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1000657807341A61",
+        "discovery_event_id": "1avZZ_9O6uvZd56e",
+        "url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1avZZ_9O6uvZd56e",
+    "timezone": "America/Toronto",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T15:00:00Z"
   }
 ]

@@ -1597,5 +1597,221 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7833448",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7833448/Dermot-Kennedy-tickets-Fri-Sep-17-2027-Paramount-Theatre-Seattle"
+  },
+  {
+    "id": "tm-dermot-kennedy-2027-halifax-1adfz_pgksgbf1i",
+    "artist_slug": "dermot-kennedy",
+    "artist_name": "Dermot Kennedy",
+    "event_name": "Dermot Kennedy With Special Guest Aaron Rowe",
+    "city": "Halifax",
+    "country": "Great Britain",
+    "venue": "The Piece Hall",
+    "datetime_iso": "2027-06-28T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500656CF5E882AC",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500656CF5E882AC",
+        "discovery_event_id": "1AdfZ_pGkSgBF1i",
+        "url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_pGkSgBF1i",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-dermot-kennedy-2027-scarborough-1agzk4mgkeel760",
+    "artist_slug": "dermot-kennedy",
+    "artist_name": "Dermot Kennedy",
+    "event_name": "Dermot Kennedy With Special Guest Aaron Rowe",
+    "city": "Scarborough",
+    "country": "Great Britain",
+    "venue": "Scarborough Open Air Theatre",
+    "datetime_iso": "2027-06-29T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "35006577A77C41E4",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "35006577A77C41E4",
+        "discovery_event_id": "1AgZk4MGkeEL760",
+        "url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AgZk4MGkeEL760",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-dermot-kennedy-2027-cardiff-g5vhz_pfcqgfl",
+    "artist_slug": "dermot-kennedy",
+    "artist_name": "Dermot Kennedy",
+    "event_name": "Dermot Kennedy With Special Guest Aaron Rowe",
+    "city": "Cardiff",
+    "country": "Great Britain",
+    "venue": "Cardiff Castle",
+    "datetime_iso": "2027-07-01T16:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F0065652D74C52B",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F0065652D74C52B",
+        "discovery_event_id": "G5vHZ_pfcqGfl",
+        "url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_pfcqGfl",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-dermot-kennedy-2027-london-1amzk4sgkd7fyb3",
+    "artist_slug": "dermot-kennedy",
+    "artist_name": "Dermot Kennedy",
+    "event_name": "Dermot Kennedy",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Crystal Palace Park",
+    "datetime_iso": "2027-07-02T12:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006573C4539612",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006573C4539612",
+        "discovery_event_id": "1AMZk4SGkd7fyb3",
+        "url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZk4SGkd7fyb3",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
   }
 ]

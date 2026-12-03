@@ -716,5 +716,58 @@
         "end": "2027-04-03T23:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-the-rankin-family-2027-victoria-z7r9jz1aaa73z",
+    "artist_slug": "the-rankin-family",
+    "artist_name": "The Rankin Family",
+    "event_name": "The Rankin Family",
+    "city": "Victoria",
+    "country": "Canada",
+    "venue": "Royal Theater-BC",
+    "datetime_iso": "2027-03-09T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAA73Z",
+    "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA73Z",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA73Z",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAA73Z",
+        "discovery_event_id": "Z7r9jZ1AAA73Z",
+        "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA73Z",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAA73Z",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

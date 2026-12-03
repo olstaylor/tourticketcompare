@@ -2024,5 +2024,221 @@
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387947",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387947/Garth-Brooks-tickets-Sat-Feb-20-2027-Legacy-Arena-at-The-BJCC"
+  },
+  {
+    "id": "tm-garth-brooks-2027-omaha-vv17bz_9gkd3udys",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Omaha",
+    "country": "United States Of America",
+    "venue": "CHI Health Center Omaha",
+    "datetime_iso": "2027-02-27T02:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "0600657ED237BE71",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600657ED237BE71",
+        "discovery_event_id": "vv17bZ_9GkD3uDys",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_9GkD3uDys",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-garth-brooks-2027-omaha-vv17bz_9gkd8ghml",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Omaha",
+    "country": "United States Of America",
+    "venue": "CHI Health Center Omaha",
+    "datetime_iso": "2027-02-28T02:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "0600657ED0D5BB9F",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600657ED0D5BB9F",
+        "discovery_event_id": "vv17bZ_9GkD8ghmL",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_9GkD8ghmL",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-garth-brooks-2027-boise-g5vzz_b6-jfjp",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Boise",
+    "country": "United States Of America",
+    "venue": "ExtraMile Arena",
+    "datetime_iso": "2027-03-13T03:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "1E006581E1988716",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006581E1988716",
+        "discovery_event_id": "G5vzZ_b6-JFjp",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_b6-JFjp",
+    "timezone": "America/Denver",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T19:00:00Z"
+  },
+  {
+    "id": "tm-garth-brooks-2027-boise-g5vzz_b6xpf-l",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Boise",
+    "country": "United States Of America",
+    "venue": "ExtraMile Arena",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "1E006581E258885F",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006581E258885F",
+        "discovery_event_id": "G5vzZ_b6xpF-L",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_b6xpF-L",
+    "timezone": "America/Denver",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T19:00:00Z"
   }
 ]

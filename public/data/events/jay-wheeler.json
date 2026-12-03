@@ -1338,15 +1338,15 @@
     "city": "Inglewood",
     "country": "United States Of America",
     "venue": "YouTube Theater",
-    "datetime_iso": "2027-04-11T03:00:00Z",
+    "datetime_iso": "2027-04-10T03:00:00Z",
     "tour_name": "La Voz Favorita Tour",
     "ticketmaster_event_id": "0A00654405517B6A",
     "ticketmaster_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
-    "seatgeek_url": "https://seatgeek.com/jay-wheeler-tickets/inglewood-california-youtube-theater-2027-04-10-8-pm/concert/18649617",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/jay-wheeler-tickets-inglewood-youtube-theater-4-10-2027/production/7654128",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1358,11 +1358,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18649617,
-        "url": "https://seatgeek.com/jay-wheeler-tickets/inglewood-california-youtube-theater-2027-04-10-8-pm/concert/18649617",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": 7654128,
@@ -1386,11 +1386,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "8307369",
-        "url": "https://www.ticketliquidator.com/tickets/8307369/Jay-Wheeler-tickets-Sat-Apr-10-2027-YouTube-Theater-at-Hollywood-Park",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "stubhub-international": {
         "event_id": "107671878",
@@ -1404,13 +1404,16 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307369",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307369/Jay-Wheeler-tickets-Sat-Apr-10-2027-YouTube-Theater-at-Hollywood-Park",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/jay-wheeler-inglewood-tickets-4-10-2027/event/107671878",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-04-11T03:00:00Z",
+    "previous_start_timezone": "America/Los_Angeles"
   },
   {
     "id": "tm-jay-wheeler-2027-orlando-1axzk4vgkd6tfj5",

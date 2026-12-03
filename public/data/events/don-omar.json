@@ -1132,15 +1132,15 @@
     "city": "Ontario",
     "country": "United States Of America",
     "venue": "Toyota Arena",
-    "datetime_iso": "2026-11-11T04:00:00Z",
+    "datetime_iso": "2027-03-18T03:00:00Z",
     "tour_name": "The Last King World Tour",
     "ticketmaster_event_id": "090064AFE55AB260",
     "ticketmaster_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-10-29-2026/event/090064AFE55AB260",
-    "seatgeek_url": "https://seatgeek.com/don-omar-tickets/ontario-california-toyota-arena-ontario-2026-11-10-8-pm/concert/18250868",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-10-29-2026/event/090064AFE55AB260",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1152,11 +1152,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18250868,
-        "url": "https://seatgeek.com/don-omar-tickets/ontario-california-toyota-arena-ontario-2026-11-10-8-pm/concert/18250868",
-        "verified": true,
-        "last_verified_at": "2026-11-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1180,11 +1180,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "7976488",
-        "url": "https://www.ticketliquidator.com/tickets/7976488/Don-Omar-tickets-Tue-Nov-10-2026-Toyota-Arena-Ontario",
-        "verified": true,
-        "last_verified_at": "2026-11-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "stubhub-international": {
         "event_id": null,
@@ -1198,13 +1198,20 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7976488",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7976488/Don-Omar-tickets-Tue-Nov-10-2026-Toyota-Arena-Ontario",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "",
-    "ticketmaster_status_code": "postponed",
+    "ticketmaster_status_code": "rescheduled",
     "previous_start_date": "2026-10-30T03:00:00Z",
     "previous_start_timezone": "America/Los_Angeles",
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-05-22T17:00:00Z",
+        "end": "2027-03-08T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-don-omar-2026-las-vegas-z7r9jz1a70eqs",
@@ -2102,7 +2109,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-toronto-scotiabank-arena-2-17-2027/production/7201125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-toronto-ontario-02-17-2027/event/100064D3C8F45ABA",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2143,11 +2150,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-10T22:00:00Z"
-      },
-      {
-        "name": "Cyber Monday Offer",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2253,7 +2255,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-rosemont-allstate-arena-2-26-2027/production/7198546",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-rosemont-illinois-02-26-2027/event/040064D2F74DED5B",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2318,11 +2320,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T15:00:00Z",
         "end": "2027-02-19T23:00:00Z"
-      },
-      {
-        "name": "Cyber Monday Offer",
-        "start": "2026-11-30T16:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
       }
     ],
     "organizer_names": [

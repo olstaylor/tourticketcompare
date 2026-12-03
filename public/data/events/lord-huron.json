@@ -298,7 +298,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-08-2026/event/070064FDA19F3131",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -362,11 +362,6 @@
     ],
     "presales": [
       {
-        "name": "VIP Package",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
-      {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",
         "end": "2026-12-09T03:00:00Z"
@@ -391,7 +386,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-09-2026/event/070064FDA199312B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -454,11 +449,6 @@
       "JAM PRODUCTIONS"
     ],
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",

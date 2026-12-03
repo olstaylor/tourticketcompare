@@ -1532,7 +1532,7 @@
     "vividseats_url": "https://www.vividseats.com/beartooth-tickets-salt-lake-city-the-union-event-center---salt-lake-city-12-13-2026--concerts-hard-rock/production/7052886",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-salt-lake-city-utah-12-13-2026/event/1E0064AC8748616E",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1588,7 +1588,14 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Metal"
+    "genre": "Metal",
+    "presales": [
+      {
+        "name": "Holiday Promo Offer",
+        "start": "2026-12-02T19:30:00Z",
+        "end": "2026-12-13T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-beartooth-2026-phoenix-17k8v0g61i5gitx",

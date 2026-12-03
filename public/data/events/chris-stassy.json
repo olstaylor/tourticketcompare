@@ -65,7 +65,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Platt Fields Park",
-    "datetime_iso": "2027-08-07T14:00:00Z",
+    "datetime_iso": "2027-08-07T12:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00656AF23A8CA5",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/chris-stassy-at-platt-fields-park-manchester-07-08-2027/event/1F00656AF23A8CA5",
@@ -73,7 +73,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/chris-stassy-at-platt-fields-park-manchester-07-08-2027/event/1F00656AF23A8CA5",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

@@ -1385,7 +1385,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-nashville-bridgestone-arena-12-9-2026--concerts-pop/production/7394203",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-nashville-tennessee-12-09-2026/event/1B00650583B04F68",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1445,13 +1445,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184431",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184431/Pentatonix-tickets-Wed-Dec-9-2026-Bridgestone-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/pentatonix-nashville-tickets-12-9-2026/event/107469565",
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-08-14T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1643,7 +1636,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-bossier-city-brookshire-grocery-arena-12-13-2026/production/7394179",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-bossier-city-louisiana-12-13-2026/event/1B0064FD70E4366E",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1696,11 +1689,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184435",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184435/Pentatonix-tickets-Sun-Dec-13-2026-Brookshire-Grocery-Arena",
     "presales": [
-      {
-        "name": "VIP Package Public Onsale",
-        "start": "2026-08-14T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "Ticket Deals Offer",
         "start": "2026-11-23T06:01:00Z",

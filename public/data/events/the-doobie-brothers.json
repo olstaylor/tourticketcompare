@@ -919,7 +919,7 @@
     "vividseats_url": "https://www.vividseats.com/doobie-brothers-tickets-abbotsford-rogers-forum-8-24-2027/production/7921891",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-abbotsford-british-columbia-08-24-2027/event/1100657397009392",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -985,7 +985,7 @@
       {
         "name": "VIP Package Onsale",
         "start": "2026-11-27T17:00:00Z",
-        "end": "2027-08-21T05:00:00Z"
+        "end": "2027-08-20T19:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386498",

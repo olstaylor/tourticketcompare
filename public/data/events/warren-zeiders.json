@@ -762,7 +762,7 @@
     "vividseats_url": "https://www.vividseats.com/warren-zeiders-tickets-grand-rapids-glc-live-at-20-monroe-4-15-2027/production/7654266",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/warren-zeiders-no-brakes-tour-grand-rapids-michigan-04-15-2027/event/08006541B02463F9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -822,6 +822,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-04-09T02:00:00Z"
+      },
+      {
+        "name": "Holiday 2-Pack: 2 Tickets for $50",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307489",
@@ -1258,7 +1263,7 @@
     "vividseats_url": "https://www.vividseats.com/warren-zeiders-tickets-atlanta-coca-cola-roxy-theatre-4-30-2027/production/7654298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/warren-zeiders-no-brakes-tour-atlanta-georgia-04-30-2027/event/0E006541C3E15265",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1325,6 +1330,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-04-24T02:00:00Z"
+      },
+      {
+        "name": "Holiday 2-Pack",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307496",

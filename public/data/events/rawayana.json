@@ -756,7 +756,7 @@
     "vividseats_url": "https://www.vividseats.com/rawayana-tickets-miami-kaseya-center-12-6-2026/production/6802298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-miami-florida-12-06-2026/event/0D006471A8AEA4EB",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -818,13 +818,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/rawayana-miami-tickets-12-6-2026/event/107141315",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-03-19T14:00:00Z",
-        "end": "2026-12-02T17:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Pop"

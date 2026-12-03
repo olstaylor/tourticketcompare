@@ -28516,7 +28516,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-oakland-oakland-arena-12-6-2026--concerts-alternative/production/7091523",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-06-2026/event/1C0064ADBB8886FE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -28576,13 +28576,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002237",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-oakland-tickets-12-6-2026/event/107198459",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002237/Gracie-Abrams-tickets-Sun-Dec-6-2026-Oakland-Arena",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-05T16:00:00Z",
-        "end": "2026-12-02T20:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -54428,15 +54421,15 @@
     "city": "Ontario",
     "country": "United States Of America",
     "venue": "Toyota Arena",
-    "datetime_iso": "2026-11-11T04:00:00Z",
+    "datetime_iso": "2027-03-18T03:00:00Z",
     "tour_name": "The Last King World Tour",
     "ticketmaster_event_id": "090064AFE55AB260",
     "ticketmaster_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-10-29-2026/event/090064AFE55AB260",
-    "seatgeek_url": "https://seatgeek.com/don-omar-tickets/ontario-california-toyota-arena-ontario-2026-11-10-8-pm/concert/18250868",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-10-29-2026/event/090064AFE55AB260",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -54448,11 +54441,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18250868,
-        "url": "https://seatgeek.com/don-omar-tickets/ontario-california-toyota-arena-ontario-2026-11-10-8-pm/concert/18250868",
-        "verified": true,
-        "last_verified_at": "2026-11-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": null,
@@ -54476,11 +54469,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "7976488",
-        "url": "https://www.ticketliquidator.com/tickets/7976488/Don-Omar-tickets-Tue-Nov-10-2026-Toyota-Arena-Ontario",
-        "verified": true,
-        "last_verified_at": "2026-11-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "stubhub-international": {
         "event_id": null,
@@ -54494,13 +54487,20 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7976488",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7976488/Don-Omar-tickets-Tue-Nov-10-2026-Toyota-Arena-Ontario",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "",
-    "ticketmaster_status_code": "postponed",
+    "ticketmaster_status_code": "rescheduled",
     "previous_start_date": "2026-10-30T03:00:00Z",
     "previous_start_timezone": "America/Los_Angeles",
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-05-22T17:00:00Z",
+        "end": "2027-03-08T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-don-omar-2026-las-vegas-z7r9jz1a70eqs",
@@ -55398,7 +55398,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-toronto-scotiabank-arena-2-17-2027/production/7201125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-toronto-ontario-02-17-2027/event/100064D3C8F45ABA",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -55439,11 +55439,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-10T22:00:00Z"
-      },
-      {
-        "name": "Cyber Monday Offer",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -55549,7 +55544,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-rosemont-allstate-arena-2-26-2027/production/7198546",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-rosemont-illinois-02-26-2027/event/040064D2F74DED5B",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -55614,11 +55609,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T15:00:00Z",
         "end": "2027-02-19T23:00:00Z"
-      },
-      {
-        "name": "Cyber Monday Offer",
-        "start": "2026-11-30T16:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
       }
     ],
     "organizer_names": [
@@ -63272,7 +63262,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-nashville-bridgestone-arena-12-9-2026--concerts-pop/production/7394203",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-nashville-tennessee-12-09-2026/event/1B00650583B04F68",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63332,13 +63322,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184431",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184431/Pentatonix-tickets-Wed-Dec-9-2026-Bridgestone-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/pentatonix-nashville-tickets-12-9-2026/event/107469565",
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-08-14T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -63530,7 +63513,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-bossier-city-brookshire-grocery-arena-12-13-2026/production/7394179",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-bossier-city-louisiana-12-13-2026/event/1B0064FD70E4366E",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63583,11 +63566,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184435",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184435/Pentatonix-tickets-Sun-Dec-13-2026-Brookshire-Grocery-Arena",
     "presales": [
-      {
-        "name": "VIP Package Public Onsale",
-        "start": "2026-08-14T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "Ticket Deals Offer",
         "start": "2026-11-23T06:01:00Z",
@@ -65732,7 +65710,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-irving-pavilion-at-toyota-music-factory-12-9-2026--concerts-pop/production/7347453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-irving-texas-12-09-2026/event/0C0064F6DB45AFBE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -65792,13 +65770,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164850",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164850/Tyla-tickets-Wed-Dec-9-2026-The-Pavilion-at-Toyota-Music-Factory",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-irving-tickets-12-9-2026/event/107460139",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -69752,7 +69723,7 @@
     "vividseats_url": "https://www.vividseats.com/trivium-tickets-phoenix-arizona-financial-theatre-12-2-2026--concerts-rock/production/7325306",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-phoenix-arizona-12-02-2026/event/190064F0E0368F3A",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -69804,13 +69775,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151257",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8151257/Trivium-tickets-Wed-Dec-2-2026-Arizona-Financial-Theatre",
-    "presales": [
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-02T23:30:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -70059,7 +70023,7 @@
     "vividseats_url": "https://www.vividseats.com/trivium-tickets-vancouver-doug-mitchell-thunderbird-sports-centre-12-8-2026--concerts-rock/production/7325476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/trivium-crown-in-the-grave-world-vancouver-british-columbia-12-08-2026/event/110064F1C6BDA98A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70111,18 +70075,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151273",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8151273/Trivium-tickets-Tue-Dec-8-2026-UBC-Doug-Mitchell-Thunderbird-Sports-Centre",
-    "presales": [
-      {
-        "name": "In Flames VIP Packages Onsale",
-        "start": "2026-07-24T17:00:00Z",
-        "end": "2026-12-02T06:55:00Z"
-      },
-      {
-        "name": "Trivium VIP Packages Onsale",
-        "start": "2026-07-24T17:00:00Z",
-        "end": "2026-12-02T06:55:00Z"
-      }
-    ],
     "ticket_limit": 6,
     "genre": "Rock"
   },
@@ -71368,7 +71320,7 @@
     "vividseats_url": "https://www.vividseats.com/sabaton-tickets-nashville-the-truth-12-9-2026/production/6789881",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sabaton-legends-on-tour-nashville-tennessee-12-09-2026/event/1B00646BB024E931",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -71420,13 +71372,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7808860",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7808860/Sabaton-tickets-Wed-Dec-9-2026-The-Truth",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-03-20T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -73349,7 +73294,7 @@
     "vividseats_url": "https://www.vividseats.com/beartooth-tickets-salt-lake-city-the-union-event-center---salt-lake-city-12-13-2026--concerts-hard-rock/production/7052886",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-salt-lake-city-utah-12-13-2026/event/1E0064AC8748616E",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -73405,7 +73350,14 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Metal"
+    "genre": "Metal",
+    "presales": [
+      {
+        "name": "Holiday Promo Offer",
+        "start": "2026-12-02T19:30:00Z",
+        "end": "2026-12-13T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-beartooth-2026-phoenix-17k8v0g61i5gitx",
@@ -104614,7 +104566,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-nashville-bridgestone-arena-12-2-2026/production/7536635",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-nashville-tennessee-12-02-2026/event/1B00651B2A7F1795",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -104665,23 +104617,6 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255062",
-    "presales": [
-      {
-        "name": "Preferred Aisle Seat Offer",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T01:00:00Z"
-      },
-      {
-        "name": "Debranded Platinum Onsale",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "TSO Red Cross Promotion",
-        "start": "2026-10-05T17:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255062/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Bridgestone-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -104704,7 +104639,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-charleston-charleston-coliseum-and-convention-center-12-3-2026/production/7536609",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charleston-west-virginia-12-03-2026/event/1600650CA03760B5",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -104756,13 +104691,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255063",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255063/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Charleston-Coliseum-Convention-Center-Charleston",
-    "presales": [
-      {
-        "name": "Lowe's Discount Ticket Offer",
-        "start": "2026-10-15T20:00:00Z",
-        "end": "2026-12-02T00:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -167507,7 +167435,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-raleigh-lenovo-center-1-22-2027--concerts-country-and-folk/production/7637000",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-raleigh-north-carolina-01-22-2027/event/2D00653CB7AEBFCA",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167568,11 +167496,6 @@
         "name": "Amex Reserved Tickets®",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-01-22T23:00:00Z"
-      },
-      {
-        "name": "Cyber Monday Offer",
-        "start": "2026-11-23T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300893/The-Red-Clay-Strays-tickets-Fri-Jan-22-2027-Lenovo-Center",
@@ -190077,7 +190000,7 @@
     "vividseats_url": "https://www.vividseats.com/the-neighbourhood-tickets-san-francisco-bill-graham-civic-auditorium-12-2-2026--concerts-rock/production/6690371",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-neighbourhood-the-wourld-tour-san-francisco-california-12-02-2026/event/1C006453D3D07859",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -190134,13 +190057,6 @@
     "ticketmaster_discovery_event_id": "G5vYZ_A2KV6-_",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-02-26T19:00:00Z",
-        "end": "2026-12-03T03:30:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7748323",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7748323/The-Neighbourhood-tickets-Wed-Dec-2-2026-Bill-Graham-Civic-Auditorium",
     "stubhub_international_url": "https://www.stubhub.ie/the-neighbourhood-san-francisco-tickets-12-2-2026/event/107123114",
@@ -197296,7 +197212,7 @@
     "vividseats_url": "https://www.vividseats.com/warren-zeiders-tickets-grand-rapids-glc-live-at-20-monroe-4-15-2027/production/7654266",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/warren-zeiders-no-brakes-tour-grand-rapids-michigan-04-15-2027/event/08006541B02463F9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -197356,6 +197272,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-04-09T02:00:00Z"
+      },
+      {
+        "name": "Holiday 2-Pack: 2 Tickets for $50",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307489",
@@ -197792,7 +197713,7 @@
     "vividseats_url": "https://www.vividseats.com/warren-zeiders-tickets-atlanta-coca-cola-roxy-theatre-4-30-2027/production/7654298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/warren-zeiders-no-brakes-tour-atlanta-georgia-04-30-2027/event/0E006541C3E15265",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -197859,6 +197780,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-04-24T02:00:00Z"
+      },
+      {
+        "name": "Holiday 2-Pack",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307496",
@@ -212120,15 +212046,15 @@
     "city": "Inglewood",
     "country": "United States Of America",
     "venue": "YouTube Theater",
-    "datetime_iso": "2027-04-11T03:00:00Z",
+    "datetime_iso": "2027-04-10T03:00:00Z",
     "tour_name": "La Voz Favorita Tour",
     "ticketmaster_event_id": "0A00654405517B6A",
     "ticketmaster_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
-    "seatgeek_url": "https://seatgeek.com/jay-wheeler-tickets/inglewood-california-youtube-theater-2027-04-10-8-pm/concert/18649617",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/jay-wheeler-tickets-inglewood-youtube-theater-4-10-2027/production/7654128",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -212140,11 +212066,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18649617,
-        "url": "https://seatgeek.com/jay-wheeler-tickets/inglewood-california-youtube-theater-2027-04-10-8-pm/concert/18649617",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": 7654128,
@@ -212168,11 +212094,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "8307369",
-        "url": "https://www.ticketliquidator.com/tickets/8307369/Jay-Wheeler-tickets-Sat-Apr-10-2027-YouTube-Theater-at-Hollywood-Park",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "stubhub-international": {
         "event_id": "107671878",
@@ -212186,13 +212112,16 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307369",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307369/Jay-Wheeler-tickets-Sat-Apr-10-2027-YouTube-Theater-at-Hollywood-Park",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/jay-wheeler-inglewood-tickets-4-10-2027/event/107671878",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-04-11T03:00:00Z",
+    "previous_start_timezone": "America/Los_Angeles"
   },
   {
     "id": "tm-jay-wheeler-2027-orlando-1axzk4vgkd6tfj5",
@@ -214786,7 +214715,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-kansas-city-missouri-12-29-2026/event/060065198EC83CB6",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -214838,11 +214767,6 @@
     "status": "on-sale",
     "presales": [
       {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
-      {
         "name": "T-Mobile Concert Perks",
         "start": "2026-09-18T15:00:00Z",
         "end": "2026-12-16T04:00:00Z"
@@ -214876,7 +214800,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-buffalo-new-york-12-30-2026/event/00006514DBEFF80C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -214926,13 +214850,6 @@
     "ticketmaster_discovery_event_id": "k7vGF_oKhDTOG",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255136",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255136/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-KeyBank-Center",
     "ticket_limit": 8,
@@ -214954,7 +214871,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-saint-louis-missouri-12-30-2026/event/06006518DECC3331",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -215005,11 +214922,6 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "T-Mobile® Concert Perks",
         "start": "2026-09-18T15:00:00Z",
@@ -221131,7 +221043,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sabaton-legends-on-tour-atlanta-georgia-12-08-2026/event/0E006329A34D31F8",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -221182,13 +221094,6 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2025-09-19T14:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7410025",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7410025/Sabaton-tickets-Tue-Dec-8-2026-Coca-Cola-Roxy",
     "organizer_names": [
@@ -246975,7 +246880,7 @@
     "vividseats_url": "https://www.vividseats.com/the-eagles-tickets-las-vegas-sphere-at-the-venetian-resort-12-11-2026--concerts-adult-contemporary/production/7256971",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-11-2026/event/17006483D6FAFC60",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -247032,13 +246937,6 @@
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXRsO",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "On The List VIP Package Onsale",
-        "start": "2026-07-17T17:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8113666/The-Eagles-tickets-Fri-Dec-11-2026-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-12-11-2026/event/107450173",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8113666",
@@ -283856,7 +283754,7 @@
     "vividseats_url": "https://www.vividseats.com/lil-wayne-tickets-savannah-enmarket-arena-12-5-2026--concerts-rap-hip-hop/production/7654768",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -283909,13 +283807,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307423/Lil-Wayne-tickets-Sat-Dec-5-2026-Enmarket-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-10-09T14:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307423",
     "ticket_limit": 8,
@@ -311559,7 +311450,7 @@
     "id": "tm-koe-wetzel-2026-las-vegas-1ayzkfkgkdtup_a",
     "artist_slug": "koe-wetzel",
     "artist_name": "Koe Wetzel",
-    "event_name": "Koe Wetzel",
+    "event_name": "Rocker Steiner?s Hell On Wheels Party featuring Koe Wetzel",
     "city": "Las Vegas",
     "country": "United States Of America",
     "venue": "PH Live at Planet Hollywood",
@@ -311571,7 +311462,7 @@
     "vividseats_url": "https://www.vividseats.com/koe-wetzel-tickets-las-vegas-ph-live-at-planet-hollywood-12-11-2026/production/7410841",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/koe-wetzel-las-vegas-nevada-12-11-2026/event/39006506E9356649",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -313131,7 +313022,7 @@
     "vividseats_url": "https://www.vividseats.com/victoria-monet-tickets-inglewood-youtube-theater-12-8-2026--concerts-pop/production/7540377",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-inglewood-california-12-08-2026/event/0A006528B4649609",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -313193,13 +313084,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/victoria-monet-inglewood-tickets-12-8-2026/event/107667948",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-09-16T17:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Pop"
@@ -345655,7 +345539,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-08-2026/event/070064FDA19F3131",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345719,11 +345603,6 @@
     ],
     "presales": [
       {
-        "name": "VIP Package",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
-      {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",
         "end": "2026-12-09T03:00:00Z"
@@ -345748,7 +345627,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-09-2026/event/070064FDA199312B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345811,11 +345690,6 @@
       "JAM PRODUCTIONS"
     ],
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",
@@ -367985,7 +367859,7 @@
     "vividseats_url": "https://www.vividseats.com/rawayana-tickets-miami-kaseya-center-12-6-2026/production/6802298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-miami-florida-12-06-2026/event/0D006471A8AEA4EB",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -368047,13 +367921,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/rawayana-miami-tickets-12-6-2026/event/107141315",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-03-19T14:00:00Z",
-        "end": "2026-12-02T17:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Pop"
@@ -369628,7 +369495,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-savannah-savannah-civic-center---johnny-mercer-theatre-12-8-2026/production/7353314",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-savannah-georgia-12-08-2026/event/0E0064F6ADE5B208",
-    "last_verified_at": "2026-11-19",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -369668,11 +369535,6 @@
       "LIVE NATION MUSIC"
     ],
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T14:00:00Z",
-        "end": "2026-12-02T04:55:00Z"
-      },
       {
         "name": "Jodeci Holiday Offer",
         "start": "2026-11-27T13:00:00Z",
@@ -451282,7 +451144,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-13-2027/production/7926437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-miami-florida-08-13-2027/event/0D0065716A581A54",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451347,26 +451209,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -451402,7 +451244,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-atlanta-mercedes-benz-stadium-8-17-2027/production/7926434",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-atlanta-georgia-08-17-2027/event/0E006574428E1D0E",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451467,26 +451309,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -451522,7 +451344,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-26-2027/production/7926442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-26-2027/event/00006574EDE1A895",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451586,26 +451408,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -451641,7 +451443,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-28-2027/production/7926444",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-28-2027/event/00006577DE8DB9E3",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451705,26 +451507,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -451760,7 +451542,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-chicago-soldier-field-9-3-2027/production/7926436",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-03-2027/event/04006574E5C2F911",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451825,26 +451607,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T16:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T16:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T16:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T16:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T16:00:00Z",
         "end": "2026-12-04T04:00:00Z"
@@ -451880,7 +451642,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-7-2027--concerts-rock/production/7926466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-07-2027/event/10006577D4D6A6EF",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451925,21 +451687,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -451972,7 +451719,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-9-2027--concerts-rock/production/7926470",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-09-2027/event/10006577D87CABC5",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452017,21 +451764,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -452064,7 +451796,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-14-2027/production/7926440",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-14-2027/event/01006572BD3F9C10",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452129,26 +451861,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T15:00:00Z",
-        "end": "2026-12-02T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "Visa Presale",
-        "start": "2026-12-02T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
         "name": "Artist Presale",
         "start": "2026-12-03T15:00:00Z",
         "end": "2026-12-04T03:00:00Z"
@@ -452184,7 +451896,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-1-2027/production/7926432",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-01-2027/event/0A006573FEDD5364",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452249,16 +451961,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
@@ -452304,7 +452006,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-2-2027/production/7926454",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-02-2027/event/0A0065733620A37C",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452369,16 +452071,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
@@ -452424,7 +452116,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-las-vegas-nevada-10-09-2027/event/1700657477465F71",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452488,16 +452180,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
@@ -452544,7 +452226,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-santa-clara-california-10-15-2027/event/1C006573B3AF245A",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452609,16 +452291,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "VIP Package Presale: Feedback Group",
-        "start": "2026-11-30T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale: The Hype Group",
-        "start": "2026-12-01T18:00:00Z",
-        "end": "2026-12-02T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-02T18:00:00Z",
         "end": "2026-12-03T06:00:00Z"
@@ -452664,7 +452336,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-vancouver-bc-place-stadium-10-18-2027/production/7926458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-vancouver-british-columbia-10-18-2027/event/11006574E577E70A",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452729,16 +452401,6 @@
     "ticket_limit": 4,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "VIP Package Presale:Feedback Group",
-        "start": "2026-11-30T17:00:00Z",
-        "end": "2026-12-02T05:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale:The Hype Group",
-        "start": "2026-12-01T17:00:00Z",
-        "end": "2026-12-02T05:00:00Z"
-      },
       {
         "name": "VIP Package Presale",
         "start": "2026-12-02T17:00:00Z",
@@ -457517,7 +457179,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Platt Fields Park",
-    "datetime_iso": "2027-08-07T14:00:00Z",
+    "datetime_iso": "2027-08-07T12:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00656AF23A8CA5",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/chris-stassy-at-platt-fields-park-manchester-07-08-2027/event/1F00656AF23A8CA5",
@@ -457525,7 +457187,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/chris-stassy-at-platt-fields-park-manchester-07-08-2027/event/1F00656AF23A8CA5",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -460678,7 +460340,7 @@
     "vividseats_url": "https://www.vividseats.com/doobie-brothers-tickets-abbotsford-rogers-forum-8-24-2027/production/7921891",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-doobie-brothers-walk-this-world-abbotsford-british-columbia-08-24-2027/event/1100657397009392",
-    "last_verified_at": "2026-11-28",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -460744,7 +460406,7 @@
       {
         "name": "VIP Package Onsale",
         "start": "2026-11-27T17:00:00Z",
-        "end": "2027-08-21T05:00:00Z"
+        "end": "2027-08-20T19:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386498",
@@ -462784,7 +462446,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462820,7 +462482,7 @@
     "ticketmaster_discovery_event_id": "G5dVZ_4dFcDpK",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Latin"
   },
   {
     "id": "tm-jesse-joy-2027-stockton-g5vyz_p1aka02",
@@ -463335,7 +462997,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-francisco-california-04-16-2027/event/1C006555C9F651AC",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -463406,7 +463068,7 @@
       {
         "name": "Black Friday Deal",
         "start": "2026-11-26T01:00:00Z",
-        "end": "2026-12-03T07:59:00Z"
+        "end": "2026-12-05T07:59:00Z"
       }
     ]
   },
@@ -469629,7 +469291,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469670,7 +469332,14 @@
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "presales": [
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
@@ -469688,7 +469357,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469733,7 +469402,18 @@
     "status": "announced",
     "public_onsale_at": "2026-12-04T10:00:00Z",
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541"
+    "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "presales": [
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -469751,7 +469431,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469814,6 +469494,11 @@
       {
         "name": "Fan Club Presale",
         "start": "2026-12-02T10:00:00Z",
+        "end": "2026-12-04T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-03T10:00:00Z",
         "end": "2026-12-04T09:00:00Z"
       }
     ],
@@ -470196,7 +469881,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470242,11 +469927,6 @@
         "name": "VIP Presale",
         "start": "2026-12-01T09:00:00Z",
         "end": "2026-12-03T21:00:00Z"
-      },
-      {
-        "name": "Fanclub Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-02T11:00:00Z"
       },
       {
         "name": "Mastercard Presale",
@@ -470731,7 +470411,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-wheatland-california-12-06-2026/event/1C0064E1A89EB7AC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470782,7 +470462,19 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114525",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114525/Sin-Bandera-tickets-Sun-Dec-6-2026-Hard-Rock-Live-Sacramento"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114525/Sin-Bandera-tickets-Sun-Dec-6-2026-Hard-Rock-Live-Sacramento",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "tm holiday",
+        "start": "2026-11-27T18:00:00Z",
+        "end": "2026-12-07T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-sin-bandera-2027-indianapolis-vvg1fz_c54ochl",
@@ -470800,7 +470492,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-indianapolis-indiana-01-29-2027/event/050064E2D580EF1F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470851,7 +470543,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114550",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114550/Sin-Bandera-tickets-Fri-Jan-29-2027-Murat-Theatre-at-Old-National-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114550/Sin-Bandera-tickets-Fri-Jan-29-2027-Murat-Theatre-at-Old-National-Centre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-sin-bandera-2027-rosemont-vvg18z_ckuyio6",
@@ -470869,7 +470566,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escensa-us-tour-rosemont-illinois-01-30-2027/event/040064E1B6E68807",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470920,7 +470617,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8114567",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114567/Sin-Bandera-tickets-Sat-Jan-30-2027-Rosemont-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8114567/Sin-Bandera-tickets-Sat-Jan-30-2027-Rosemont-Theatre",
+    "genre": "Latin"
   },
   {
     "id": "tm-sin-bandera-2027-ciudad-de-mexico-g5dvz_knqyes6",
@@ -470938,7 +470636,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/sin-bandera-ciudad-de-mexico-07-02-2027/event/3D00646A9DE42C47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -470981,7 +470679,8 @@
     "ticketmaster_discovery_event_id": "G5dVZ_knqyes6",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/sin-bandera-tickets-mexico-city-auditorio-nacional-7-2-2027/event/107135654"
+    "stubhub_international_url": "https://www.stubhub.ie/sin-bandera-tickets-mexico-city-auditorio-nacional-7-2-2027/event/107135654",
+    "genre": "Latin"
   },
   {
     "id": "tm-sin-bandera-2027-duluth-vvg1zz_cnmll13",
@@ -470999,7 +470698,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-duluth-georgia-04-01-2027/event/0E0064EAB7AEB292",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471050,7 +470749,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8134221",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134221/Sin-Bandera-tickets-Thu-Apr-1-2027-Gas-South-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134221/Sin-Bandera-tickets-Thu-Apr-1-2027-Gas-South-Arena",
+    "genre": "Latin"
   },
   {
     "id": "tm-sin-bandera-2027-charlotte-g5evz_cn-qsgs",
@@ -471068,7 +470768,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-charlotte-north-carolina-04-02-2027/event/2D0064EAA1771D71",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471119,7 +470819,9 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8134224",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134224/Sin-Bandera-tickets-Fri-Apr-2-2027-Ovens-Auditorium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8134224/Sin-Bandera-tickets-Fri-Apr-2-2027-Ovens-Auditorium",
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-sin-bandera-2027-elizabeth-z7r9jz1aaaxqg",
@@ -471137,7 +470839,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxqg",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -471188,7 +470890,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325227",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325227/Sin-Bandera-tickets-Fri-Apr-9-2027-Ritz-Theatre-NJ"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325227/Sin-Bandera-tickets-Fri-Apr-9-2027-Ritz-Theatre-NJ",
+    "genre": "World"
   },
   {
     "id": "tm-sin-bandera-2027-new-york-k7vgf_kewn7mx",
@@ -471206,7 +470909,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sin-bandera-escenas-us-tour-new-york-new-york-04-10-2027/event/00006539F28C4DFE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471257,7 +470960,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318506",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318506/Sin-Bandera-tickets-Sat-Apr-10-2027-United-Palace-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318506/Sin-Bandera-tickets-Sat-Apr-10-2027-United-Palace-Theatre",
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2026-tulsa-z7r9jz1a7xar3",
@@ -471328,7 +471032,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-ontario-california-01-22-2027/event/0900655312484BAC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471387,7 +471091,11 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333165",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333165/Pancho-Barraza-tickets-Fri-Jan-22-2027-Toyota-Arena-Ontario",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-ontario-tickets-1-22-2027/event/107676184"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-ontario-tickets-1-22-2027/event/107676184",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-glendale-1a_zk4pgkdzzaau",
@@ -471405,7 +471113,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-glendale-arizona-01-23-2027/event/19006556F8E0924D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471464,7 +471172,9 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344120",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8344120/Pancho-Barraza-tickets-Sat-Jan-23-2027-Desert-Diamond-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382",
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-grand-prairie-z7r9jz1aa7v8o",
@@ -471551,7 +471261,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-35-aniversario-tour-2027-houston-texas-01-30-2027/event/3A00655605DEF1E5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471610,7 +471320,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349808",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349808/Pancho-Barraza-tickets-Sat-Jan-30-2027-Houston-Arena-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-houston-tickets-1-30-2027/event/107678435"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-houston-tickets-1-30-2027/event/107678435",
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-rosemont-vv1a7zk44gkez2bjd",
@@ -471628,7 +471339,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-rosemont-illinois-02-06-2027/event/04006555B83D8703",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471687,7 +471398,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349807",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349807/Pancho-Barraza-tickets-Sat-Feb-6-2027-Rosemont-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-rosemont-tickets-2-6-2027/event/107678447"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-rosemont-tickets-2-6-2027/event/107678447",
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-san-jose-g5vyz_pockncf",
@@ -471705,7 +471417,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-san-jose-california-02-14-2027/event/1C0065682D4EAB48",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471764,7 +471476,9 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8366305",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8366305/Pancho-Barraza-tickets-Sun-Feb-14-2027-SAP-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th",
@@ -471782,7 +471496,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-fresno-california-03-27-2027/event/1C006562AFFD9A5B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471833,7 +471547,9 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361253",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center",
+    "ticket_limit": 8,
+    "genre": "Latin"
   },
   {
     "id": "tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9",
@@ -471851,7 +471567,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pancho-barraza-sacramento-california-06-26-2027/event/1C006566D5B00F17",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471910,7 +471626,9 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8363074",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8363074/Pancho-Barraza-tickets-Sat-Jun-26-2027-Golden-1-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745"
+    "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745",
+    "ticket_limit": 10,
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-charlotte-g5evz_2eo69q5",
@@ -471928,7 +471646,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charlotte-north-carolina-12-03-2026/event/2D0064F9D11D768B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471979,7 +471697,9 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245693",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8",
@@ -471997,7 +471717,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-duluth-georgia-12-04-2026/event/0E00650735A08710",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472048,7 +471768,11 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245692",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg",
@@ -472066,7 +471790,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472125,7 +471849,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8233353",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
-    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799"
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8",
@@ -472143,7 +471872,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-tampa-florida-12-06-2026/event/0D006506B9176D10",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472194,7 +471923,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8245690",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f",
@@ -472212,7 +471946,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -472271,7 +472005,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
-    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766"
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766",
+    "genre": "World"
   },
   {
     "id": "tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv",
@@ -472289,7 +472024,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472340,7 +472075,11 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo",
@@ -472358,7 +472097,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-san-jose-california-12-13-2026/event/1C00650703906F60",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472417,6 +472156,11 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247044",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic",
-    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767"
+    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   }
 ]

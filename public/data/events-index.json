@@ -9050,7 +9050,7 @@
     "country": "United States Of America",
     "city": "Ontario",
     "venue": "Toyota Arena",
-    "datetime_iso": "2026-11-11T04:00:00Z",
+    "datetime_iso": "2027-03-18T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Last King World Tour",
     "status": "on-sale"
@@ -33830,7 +33830,7 @@
     "country": "United States Of America",
     "city": "Inglewood",
     "venue": "YouTube Theater",
-    "datetime_iso": "2027-04-11T03:00:00Z",
+    "datetime_iso": "2027-04-10T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "La Voz Favorita Tour",
     "status": "on-sale"
@@ -73226,7 +73226,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Platt Fields Park",
-    "datetime_iso": "2027-08-07T14:00:00Z",
+    "datetime_iso": "2027-08-07T12:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "announced"

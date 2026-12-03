@@ -156,7 +156,7 @@
     "tour_name": "Norteña Us Tour 2027",
     "ticketmaster_event_id": "1900654991D159BC",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-03-13-8-pm/concert/18673959",
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
@@ -172,11 +172,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18673959,
+        "url": "https://seatgeek.com/julieta-venegas-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-03-13-8-pm/concert/18673959",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7690079,
@@ -722,7 +722,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00653CEB61640A",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/mcallen-texas-mcallen-performing-arts-center-2027-03-27-8-pm/concert/18674410",
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
@@ -738,11 +738,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674410,
+        "url": "https://seatgeek.com/julieta-venegas-tickets/mcallen-texas-mcallen-performing-arts-center-2027-03-27-8-pm/concert/18674410",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7689674,

@@ -856,7 +856,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZP-S",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "seatgeek_url": "https://seatgeek.com/pink-martini-tickets/bellingham-washington-mount-baker-theatre-2027-01-24-7-pm/concert/18668823",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "last_verified_at": "2026-11-07",
@@ -878,11 +878,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7412091,
+        "url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1848,7 +1848,7 @@
         "event_id": 7940460,
         "url": "https://www.vividseats.com/pink-martini-tickets-edinburgh-usher-hall-7-4-2027/production/7940460",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {

@@ -160,6 +160,7 @@
     "report:seo-opportunities": "node scripts/report-seo-opportunities.mjs",
     "report:seo-opportunities:self-test": "node scripts/report-seo-opportunities.mjs --self-test",
     "report:scorecard": "node scripts/report-scorecard.mjs",
+    "report:recovery": "node scripts/search-recovery-tracker.mjs",
     "report:scorecard:self-test": "node scripts/report-scorecard.mjs --self-test",
     "report:affiliate-performance": "node scripts/report-affiliate-performance.mjs",
     "report:affiliate-performance:self-test": "node scripts/report-affiliate-performance.mjs --self-test",
@@ -244,6 +245,7 @@
     "test:out-show-lookup": "node --test scripts/out-show-lookup.test.mjs",
     "test:bot-traffic": "node scripts/bot-traffic.test.mjs",
     "test:price-timing": "node scripts/price-timing.test.mjs",
+    "test:tour-price-history": "node scripts/tour-price-history.test.mjs",
     "blog:draft": "node scripts/draft-blog-article.mjs",
     "blog:draft:test": "node --test scripts/blog-drafting.test.mjs"
   },

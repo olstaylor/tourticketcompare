@@ -3,116 +3,144 @@
   "note": "Content fingerprints for static routes. content_updated_at advances only when content_hash changes, so a published \"Updated\" date never moves without the copy moving. Do not hand-edit; run `npm run content:provenance`.",
   "routes": {
     "/guides/how-to-compare-concert-ticket-prices": {
-      "content_hash": "3ee3cc10d34e0362",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "54745d5947451155",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-ticketmaster": {
-      "content_hash": "c1e42c5fa53f289b",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "9006611ec29fb483",
+      "content_updated_at": "2026-12-04",
+      "fingerprint_scheme": 2
     },
     "/guides/ticketmaster-vs-seatgeek-vs-vivid-seats": {
-      "content_hash": "9c153c4aaaa0b36c",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "05851e6c1a51fd5d",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/seatgeek-vs-ticketmaster": {
-      "content_hash": "31eb9fdcd5b9986e",
-      "content_updated_at": "2026-11-22"
+      "content_hash": "b7b0a096f0ed51e6",
+      "content_updated_at": "2026-12-04",
+      "fingerprint_scheme": 2
     },
     "/guides/ticketnetwork-vs-ticketmaster": {
-      "content_hash": "5e60eb420ec41ad3",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "b04e656e287bbff9",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/how-to-avoid-overpaying-for-concert-tickets": {
-      "content_hash": "c66473210f2c535d",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "48e7f7b6118fdbf8",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/when-is-the-best-time-to-buy-concert-tickets": {
-      "content_hash": "30b6286f1738a613",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "6fee7c641c71d14b",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/primary-vs-resale-concert-tickets": {
-      "content_hash": "d333d22ab320bc19",
-      "content_updated_at": "2026-11-29"
+      "content_hash": "5e678aac94b370d8",
+      "content_updated_at": "2026-11-29",
+      "fingerprint_scheme": 2
     },
     "/guides/how-to-avoid-ticket-scams": {
-      "content_hash": "caee35137f861007",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "d039458bb30e2e32",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/why-ticket-prices-change": {
-      "content_hash": "f6fc7181722382d1",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "84eabfa1cc9a1e99",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/ticketmaster-vs-stubhub": {
-      "content_hash": "3350f0cb7dba16cc",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "997fdde1fe40a7d2",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/seatgeek-promo-code-guide": {
-      "content_hash": "40a51193650a9059",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "5c9251b8e7dec8bb",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/concert-ticket-fees-explained": {
-      "content_hash": "d47bf30c320b37f9",
-      "content_updated_at": "2026-11-29"
+      "content_hash": "ed2aa68b411b79ac",
+      "content_updated_at": "2026-11-29",
+      "fingerprint_scheme": 2
     },
     "/guides/ticket-delivery-and-transfer-timing": {
-      "content_hash": "b444c208bd751caa",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "5d3e2a0da958ba11",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/how-resale-ticket-pricing-works": {
-      "content_hash": "c0e08f14e14d7aae",
-      "content_updated_at": "2026-11-29"
+      "content_hash": "69acca3b7ce2117d",
+      "content_updated_at": "2026-11-29",
+      "fingerprint_scheme": 2
     },
     "/guides/how-to-prepare-for-a-ticket-onsale": {
-      "content_hash": "035cd7606fa49e9d",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "79c01df1fd811b7e",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/how-to-read-a-ticket-listing": {
-      "content_hash": "631027976bd9962c",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "13656fecebb3369b",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/what-to-do-if-a-concert-is-postponed-or-cancelled": {
-      "content_hash": "cbe305e3005aed58",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "5326ec1871c9e12d",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/seatgeek-vs-stubhub": {
-      "content_hash": "5e010d696321ee80",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "0624db44cdccacf1",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-seatgeek": {
-      "content_hash": "1fffa87146340f18",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "39c8f7c829297500",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-stubhub": {
-      "content_hash": "f6266f6cc5d49847",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "5ab4fd8b16b756e3",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/is-vivid-seats-legit": {
-      "content_hash": "c17792fb779289c1",
-      "content_updated_at": "2026-11-29"
+      "content_hash": "d833bb63131940ec",
+      "content_updated_at": "2026-11-29",
+      "fingerprint_scheme": 2
     },
     "/guides/is-seatgeek-legit": {
-      "content_hash": "97590f0e813b81a7",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "db8723c9a7b45a92",
+      "content_updated_at": "2026-12-04",
+      "fingerprint_scheme": 2
     },
     "/guides/is-ticket-liquidator-legit": {
-      "content_hash": "c8df7d8a77242ff3",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "98ef22825e94cc42",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/is-ticketnetwork-legit": {
-      "content_hash": "1f96154a8f606aed",
-      "content_updated_at": "2026-11-26"
+      "content_hash": "83e1ddd2e770a029",
+      "content_updated_at": "2026-11-26",
+      "fingerprint_scheme": 2
     },
     "/guides/no-tickets-left-on-ticketmaster": {
-      "content_hash": "729bbb3900fed301",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "aee4125d20bcadb8",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/stubhub-international-explained": {
-      "content_hash": "bb6a445e5e7611dd",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "3361c377baa15533",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-promo-codes-and-fees": {
-      "content_hash": "12b08ca336e0f4df",
-      "content_updated_at": "2026-11-20"
+      "content_hash": "0e4ca05715ef035d",
+      "content_updated_at": "2026-11-20",
+      "fingerprint_scheme": 2
     },
     "/": {
       "content_hash": "53c843bb11ca2385",

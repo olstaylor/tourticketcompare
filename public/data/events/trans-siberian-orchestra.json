@@ -1001,18 +1001,18 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255061",
-        "url": "https://www.ticketnetwork.com/en/p/8255061",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8255061",
-        "url": "https://www.ticketliquidator.com/tickets/8255061/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Golden-1-Center",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8hiVHsQ",
@@ -1021,8 +1021,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255061",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255061/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Golden-1-Center",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
     "ticket_limit": 8,
     "genre": "Rock"
   },
@@ -1042,7 +1042,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-nashville-bridgestone-arena-12-2-2026/production/7536635",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-nashville-tennessee-12-02-2026/event/1B00651B2A7F1795",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1075,42 +1075,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255062",
-        "url": "https://www.ticketnetwork.com/en/p/8255062",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8255062",
-        "url": "https://www.ticketliquidator.com/tickets/8255062/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Bridgestone-Arena",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_oinLsr4",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255062",
-    "presales": [
-      {
-        "name": "Preferred Aisle Seat Offer",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T01:00:00Z"
-      },
-      {
-        "name": "Debranded Platinum Onsale",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      },
-      {
-        "name": "TSO Red Cross Promotion",
-        "start": "2026-10-05T17:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      }
-    ],
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255062/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Bridgestone-Arena",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1132,7 +1115,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-charleston-charleston-coliseum-and-convention-center-12-3-2026/production/7536609",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charleston-west-virginia-12-03-2026/event/1600650CA03760B5",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1168,14 +1151,14 @@
         "event_id": "8255063",
         "url": "https://www.ticketnetwork.com/en/p/8255063",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255063",
         "url": "https://www.ticketliquidator.com/tickets/8255063/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Charleston-Coliseum-Convention-Center-Charleston",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1184,13 +1167,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255063",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255063/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Charleston-Coliseum-Convention-Center-Charleston",
-    "presales": [
-      {
-        "name": "Lowe's Discount Ticket Offer",
-        "start": "2026-10-15T20:00:00Z",
-        "end": "2026-12-02T00:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1249,14 +1225,14 @@
         "event_id": "8255064",
         "url": "https://www.ticketnetwork.com/en/p/8255064",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255064",
         "url": "https://www.ticketliquidator.com/tickets/8255064/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Save-Mart-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1323,14 +1299,14 @@
         "event_id": "8255065",
         "url": "https://www.ticketnetwork.com/en/p/8255065",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255065",
         "url": "https://www.ticketliquidator.com/tickets/8255065/Trans-Siberian-Orchestra-tickets-Fri-Dec-4-2026-Huntington-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1396,14 +1372,14 @@
         "event_id": "8255068",
         "url": "https://www.ticketnetwork.com/en/p/8255068",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255068",
         "url": "https://www.ticketliquidator.com/tickets/8255068/Trans-Siberian-Orchestra-tickets-Sat-Dec-5-2026-Nationwide-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1470,14 +1446,14 @@
         "event_id": "8255071",
         "url": "https://www.ticketnetwork.com/en/p/8255071",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255071",
         "url": "https://www.ticketliquidator.com/tickets/8255071/Trans-Siberian-Orchestra-tickets-Sat-Dec-5-2026-Toyota-Arena-Ontario",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1540,14 +1516,14 @@
         "event_id": "8255072",
         "url": "https://www.ticketnetwork.com/en/p/8255072",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255072",
         "url": "https://www.ticketliquidator.com/tickets/8255072/Trans-Siberian-Orchestra-tickets-Sun-Dec-6-2026-Van-Andel-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1614,14 +1590,14 @@
         "event_id": "8255079",
         "url": "https://www.ticketnetwork.com/en/p/8255079",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255079",
         "url": "https://www.ticketliquidator.com/tickets/8255079/Trans-Siberian-Orchestra-tickets-Sun-Dec-6-2026-Mortgage-Matchup-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1687,14 +1663,14 @@
         "event_id": "8255080",
         "url": "https://www.ticketnetwork.com/en/p/8255080",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255080",
         "url": "https://www.ticketliquidator.com/tickets/8255080/Trans-Siberian-Orchestra-tickets-Wed-Dec-9-2026-PPL-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1761,21 +1737,21 @@
         "event_id": "8255081",
         "url": "https://www.ticketnetwork.com/en/p/8255081",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107667756",
         "url": "https://www.stubhub.ie/trans-siberian-orchestra-austin-tickets-12-9-2026/event/107667756",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255081",
         "url": "https://www.ticketliquidator.com/tickets/8255081/Trans-Siberian-Orchestra-tickets-Wed-Dec-9-2026-Moody-Center-ATX",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1842,21 +1818,21 @@
         "event_id": "8255082",
         "url": "https://www.ticketnetwork.com/en/p/8255082",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107667924",
         "url": "https://www.stubhub.ie/trans-siberian-orchestra-raleigh-tickets-12-10-2026/event/107667924",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255082",
         "url": "https://www.ticketliquidator.com/tickets/8255082/Trans-Siberian-Orchestra-tickets-Thu-Dec-10-2026-Lenovo-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1924,14 +1900,14 @@
         "event_id": "8255084",
         "url": "https://www.ticketnetwork.com/en/p/8255084",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255084",
         "url": "https://www.ticketliquidator.com/tickets/8255084/Trans-Siberian-Orchestra-tickets-Thu-Dec-10-2026-Brookshire-Grocery-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1997,14 +1973,14 @@
         "event_id": "8256376",
         "url": "https://www.ticketnetwork.com/en/p/8256376",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8256376",
         "url": "https://www.ticketliquidator.com/tickets/8256376/Trans-Siberian-Orchestra-tickets-Fri-Dec-11-2026-Bon-Secours-Wellness-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2071,14 +2047,14 @@
         "event_id": "8255087",
         "url": "https://www.ticketnetwork.com/en/p/8255087",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255087",
         "url": "https://www.ticketliquidator.com/tickets/8255087/Trans-Siberian-Orchestra-tickets-Fri-Dec-11-2026-Toyota-Center-TX",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2144,14 +2120,14 @@
         "event_id": "8255089",
         "url": "https://www.ticketnetwork.com/en/p/8255089",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255089",
         "url": "https://www.ticketliquidator.com/tickets/8255089/Trans-Siberian-Orchestra-tickets-Sat-Dec-12-2026-Spectrum-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2229,14 +2205,14 @@
         "event_id": "8255092",
         "url": "https://www.ticketnetwork.com/en/p/8255092",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255092",
         "url": "https://www.ticketliquidator.com/tickets/8255092/Trans-Siberian-Orchestra-tickets-Sat-Dec-12-2026-Frost-Bank-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2302,14 +2278,14 @@
         "event_id": "8255093",
         "url": "https://www.ticketnetwork.com/en/p/8255093",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255093",
         "url": "https://www.ticketliquidator.com/tickets/8255093/Trans-Siberian-Orchestra-tickets-Sun-Dec-13-2026-Gas-South-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2375,14 +2351,14 @@
         "event_id": "8255097",
         "url": "https://www.ticketnetwork.com/en/p/8255097",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255097",
         "url": "https://www.ticketliquidator.com/tickets/8255097/Trans-Siberian-Orchestra-tickets-Sun-Dec-13-2026-American-Airlines-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2448,14 +2424,14 @@
         "event_id": "8255100",
         "url": "https://www.ticketnetwork.com/en/p/8255100",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255100",
         "url": "https://www.ticketliquidator.com/tickets/8255100/Trans-Siberian-Orchestra-tickets-Wed-Dec-16-2026-John-Paul-Jones-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2528,21 +2504,21 @@
         "event_id": "8255101",
         "url": "https://www.ticketnetwork.com/en/p/8255101",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107667920",
         "url": "https://www.stubhub.ie/trans-siberian-orchestra-north-birmingham-tickets-12-16-2026/event/107667920",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255101",
         "url": "https://www.ticketliquidator.com/tickets/8255101/Trans-Siberian-Orchestra-tickets-Wed-Dec-16-2026-Legacy-Arena-at-The-BJCC",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2575,7 +2551,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-jacksonville-vystar-veterans-memorial-arena-12-17-2026/production/7536615",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-jacksonville-florida-12-17-2026/event/2200651CB8B35463",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2611,14 +2587,14 @@
         "event_id": "8255102",
         "url": "https://www.ticketnetwork.com/en/p/8255102",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255102",
         "url": "https://www.ticketliquidator.com/tickets/8255102/Trans-Siberian-Orchestra-tickets-Thu-Dec-17-2026-VyStar-Veterans-Memorial-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2626,13 +2602,6 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255102",
-    "presales": [
-      {
-        "name": "T-Mobile® Concert Perks",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-04T03:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255102/Trans-Siberian-Orchestra-tickets-Thu-Dec-17-2026-VyStar-Veterans-Memorial-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -2656,7 +2625,7 @@
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-albany-mvp-arena-12-17-2026--concerts-world-music/production/7536715",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-albany-new-york-12-17-2026/event/0000650D9ACEC58C",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2692,14 +2661,14 @@
         "event_id": "8255103",
         "url": "https://www.ticketnetwork.com/en/p/8255103",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255103",
         "url": "https://www.ticketliquidator.com/tickets/8255103/Trans-Siberian-Orchestra-tickets-Thu-Dec-17-2026-MVP-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2707,13 +2676,6 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255103",
-    "presales": [
-      {
-        "name": "T-Mobile® Concert Perks",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-04T03:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255103/Trans-Siberian-Orchestra-tickets-Thu-Dec-17-2026-MVP-Arena",
     "ticket_limit": 14,
     "genre": "Rock"
@@ -2770,14 +2732,14 @@
         "event_id": "8255105",
         "url": "https://www.ticketnetwork.com/en/p/8255105",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255105",
         "url": "https://www.ticketliquidator.com/tickets/8255105/Trans-Siberian-Orchestra-tickets-Fri-Dec-18-2026-Giant-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2856,21 +2818,21 @@
         "event_id": "8255106",
         "url": "https://www.ticketnetwork.com/en/p/8255106",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107666302",
         "url": "https://www.stubhub.ie/trans-siberian-orchestra-sunrise-tickets-12-18-2026/event/107666302",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255106",
         "url": "https://www.ticketliquidator.com/tickets/8255106/Trans-Siberian-Orchestra-tickets-Fri-Dec-18-2026-Amerant-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2937,14 +2899,14 @@
         "event_id": "8255108",
         "url": "https://www.ticketnetwork.com/en/p/8255108",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255108",
         "url": "https://www.ticketliquidator.com/tickets/8255108/Trans-Siberian-Orchestra-tickets-Sat-Dec-19-2026-Kia-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3010,14 +2972,14 @@
         "event_id": "8255109",
         "url": "https://www.ticketnetwork.com/en/p/8255109",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255109",
         "url": "https://www.ticketliquidator.com/tickets/8255109/Trans-Siberian-Orchestra-tickets-Sat-Dec-19-2026-PPG-Paints-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3084,14 +3046,14 @@
         "event_id": "8255113",
         "url": "https://www.ticketnetwork.com/en/p/8255113",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255113",
         "url": "https://www.ticketliquidator.com/tickets/8255113/Trans-Siberian-Orchestra-tickets-Sun-Dec-20-2026-Xfinity-Mobile-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3164,14 +3126,14 @@
         "event_id": "8255112",
         "url": "https://www.ticketnetwork.com/en/p/8255112",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255112",
         "url": "https://www.ticketliquidator.com/tickets/8255112/Trans-Siberian-Orchestra-tickets-Sun-Dec-20-2026-Benchmark-International-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3244,14 +3206,14 @@
         "event_id": "8255116",
         "url": "https://www.ticketnetwork.com/en/p/8255116",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255116",
         "url": "https://www.ticketliquidator.com/tickets/8255116/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Rocket-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3317,14 +3279,14 @@
         "event_id": "8255117",
         "url": "https://www.ticketnetwork.com/en/p/8255117",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255117",
         "url": "https://www.ticketliquidator.com/tickets/8255117/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Gainbridge-Fieldhouse",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3398,14 +3360,14 @@
         "event_id": "8255120",
         "url": "https://www.ticketnetwork.com/en/p/8255120",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255120",
         "url": "https://www.ticketliquidator.com/tickets/8255120/Trans-Siberian-Orchestra-tickets-Wed-Dec-23-2026-Little-Caesars-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3478,14 +3440,14 @@
         "event_id": "8255121",
         "url": "https://www.ticketnetwork.com/en/p/8255121",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255121",
         "url": "https://www.ticketliquidator.com/tickets/8255121/Trans-Siberian-Orchestra-tickets-Wed-Dec-23-2026-Allstate-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3564,14 +3526,14 @@
         "event_id": "8255124",
         "url": "https://www.ticketnetwork.com/en/p/8255124",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255124",
         "url": "https://www.ticketliquidator.com/tickets/8255124/Trans-Siberian-Orchestra-tickets-Sat-Dec-26-2026-Prudential-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3634,14 +3596,14 @@
         "event_id": "8255125",
         "url": "https://www.ticketnetwork.com/en/p/8255125",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255125",
         "url": "https://www.ticketliquidator.com/tickets/8255125/Trans-Siberian-Orchestra-tickets-Sat-Dec-26-2026-Fiserv-Forum",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3709,14 +3671,14 @@
         "event_id": "8255128",
         "url": "https://www.ticketnetwork.com/en/p/8255128",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255128",
         "url": "https://www.ticketliquidator.com/tickets/8255128/Trans-Siberian-Orchestra-tickets-Sun-Dec-27-2026-Capital-One-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3790,14 +3752,14 @@
         "event_id": "8255130",
         "url": "https://www.ticketnetwork.com/en/p/8255130",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255130",
         "url": "https://www.ticketliquidator.com/tickets/8255130/Trans-Siberian-Orchestra-tickets-Sun-Dec-27-2026-Target-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -3943,21 +3905,21 @@
         "event_id": "8255067",
         "url": "https://www.ticketnetwork.com/en/p/8255067",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255067",
         "url": "https://www.ticketliquidator.com/tickets/8255067/Trans-Siberian-Orchestra-tickets-Fri-Dec-4-2026-Michelob-ULTRA-Arena-At-Mandalay-Bay",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107667930",
         "url": "https://www.stubhub.ie/trans-siberian-orchestra-las-vegas-tickets-12-4-2026/event/107667930",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -4049,7 +4011,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-kansas-city-missouri-12-29-2026/event/060065198EC83CB6",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4085,14 +4047,14 @@
         "event_id": "8255134",
         "url": "https://www.ticketnetwork.com/en/p/8255134",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255134",
         "url": "https://www.ticketliquidator.com/tickets/8255134/Trans-Siberian-Orchestra-tickets-Tue-Dec-29-2026-T-Mobile-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -4100,11 +4062,6 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
       {
         "name": "T-Mobile Concert Perks",
         "start": "2026-09-18T15:00:00Z",
@@ -4139,7 +4096,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-buffalo-new-york-12-30-2026/event/00006514DBEFF80C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4154,7 +4111,7 @@
         "event_id": 18573528,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/buffalo-new-york-keybank-center-2026-12-30-3-pm/concert/18573528",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -4175,27 +4132,20 @@
         "event_id": "8255136",
         "url": "https://www.ticketnetwork.com/en/p/8255136",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255136",
         "url": "https://www.ticketliquidator.com/tickets/8255136/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-KeyBank-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_oKhDTOG",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-03T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255136",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255136/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-KeyBank-Center",
     "ticket_limit": 8,
@@ -4217,7 +4167,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-saint-louis-missouri-12-30-2026/event/06006518DECC3331",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4232,7 +4182,7 @@
         "event_id": 18573529,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/saint-louis-missouri-enterprise-center-2026-12-30-3-pm/concert/18573529",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -4253,14 +4203,14 @@
         "event_id": "8255139",
         "url": "https://www.ticketnetwork.com/en/p/8255139",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8255139",
         "url": "https://www.ticketliquidator.com/tickets/8255139/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-Enterprise-Center",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -4268,11 +4218,6 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
       {
         "name": "T-Mobile® Concert Perks",
         "start": "2026-09-18T15:00:00Z",

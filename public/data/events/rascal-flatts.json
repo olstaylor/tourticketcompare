@@ -37,7 +37,7 @@
         "event_id": 7254262,
         "url": "https://www.vividseats.com/rascal-flatts-tickets-las-vegas-the-colosseum-at-caesars-palace-12-5-2026--concerts-country-and-folk/production/7254262",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,21 +51,21 @@
         "event_id": "8112214",
         "url": "https://www.ticketnetwork.com/en/p/8112214",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8112214",
         "url": "https://www.ticketliquidator.com/tickets/8112214/Rascal-Flatts-tickets-Sat-Dec-5-2026-The-Colosseum-At-Caesars-Palace",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107457438",
         "url": "https://www.stubhub.ie/rascal-flatts-las-vegas-tickets-12-5-2026/event/107457438",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -123,7 +123,7 @@
         "event_id": 7905457,
         "url": "https://www.vividseats.com/rascal-flatts-tickets-rexburg-byu-idaho-center-3-20-2027/production/7905457",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -137,14 +137,14 @@
         "event_id": "8381500",
         "url": "https://www.ticketnetwork.com/en/p/8381500",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8381500",
         "url": "https://www.ticketliquidator.com/tickets/8381500/Rascal-Flatts-tickets-Sat-Mar-20-2027-BYU-Idaho-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },

@@ -37,7 +37,7 @@
         "event_id": 7689539,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-denver-paramount-theatre-denver-3-11-2027/production/7689539",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,14 +51,14 @@
         "event_id": "8318671",
         "url": "https://www.ticketnetwork.com/en/p/8318671",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318671",
         "url": "https://www.ticketliquidator.com/tickets/8318671/Julieta-Venegas-tickets-Thu-Mar-11-2027-Paramount-Theatre-Denver",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -112,7 +112,7 @@
         "event_id": 7690826,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-albuquerque-isleta-casino-and-resort-3-12-2027/production/7690826",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -126,14 +126,14 @@
         "event_id": "8318674",
         "url": "https://www.ticketnetwork.com/en/p/8318674",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318674",
         "url": "https://www.ticketliquidator.com/tickets/8318674/Julieta-Venegas-tickets-Fri-Mar-12-2027-Isleta-Resort-Casino-Showroom",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -156,7 +156,7 @@
     "tour_name": "Norteña Us Tour 2027",
     "ticketmaster_event_id": "1900654991D159BC",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-03-13-8-pm/concert/18673959",
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
@@ -172,17 +172,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18673959,
+        "url": "https://seatgeek.com/julieta-venegas-tickets/maricopa-arizona-harrahs-ak-chin-casino-resort-2027-03-13-8-pm/concert/18673959",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7690079,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -196,14 +196,14 @@
         "event_id": "8318816",
         "url": "https://www.ticketnetwork.com/en/p/8318816",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318816",
         "url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -260,7 +260,7 @@
         "event_id": 7690075,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-tucson-rialto-theatre-tucson-3-16-2027/production/7690075",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -274,14 +274,14 @@
         "event_id": "8318818",
         "url": "https://www.ticketnetwork.com/en/p/8318818",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318818",
         "url": "https://www.ticketliquidator.com/tickets/8318818/Julieta-Venegas-tickets-Tue-Mar-16-2027-Rialto-Theatre-Tucson",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -331,7 +331,7 @@
         "event_id": 7689558,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-el-paso-the-plaza-theatre-performing-arts-center-3-17-2027/production/7689558",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -345,14 +345,14 @@
         "event_id": "8318819",
         "url": "https://www.ticketnetwork.com/en/p/8318819",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318819",
         "url": "https://www.ticketliquidator.com/tickets/8318819/Julieta-Venegas-tickets-Wed-Mar-17-2027-The-Plaza-Theatre-El-Paso",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -402,7 +402,7 @@
         "event_id": 7689913,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-san-antonio-aztec-theatre---san-antonio-3-19-2027/production/7689913",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -416,14 +416,14 @@
         "event_id": "8318820",
         "url": "https://www.ticketnetwork.com/en/p/8318820",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318820",
         "url": "https://www.ticketliquidator.com/tickets/8318820/Julieta-Venegas-tickets-Fri-Mar-19-2027-The-Aztec-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -476,7 +476,7 @@
         "event_id": 7689646,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-houston-sarofim-hall---hobby-center-3-20-2027/production/7689646",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -490,14 +490,14 @@
         "event_id": "8318883",
         "url": "https://www.ticketnetwork.com/en/p/8318883",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318883",
         "url": "https://www.ticketliquidator.com/tickets/8318883/Julieta-Venegas-tickets-Sat-Mar-20-2027-Sarofim-Hall-Hobby-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -546,7 +546,7 @@
         "event_id": 7692994,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-dallas-the-bomb-factory-3-21-2027/production/7692994",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -560,14 +560,14 @@
         "event_id": "8318672",
         "url": "https://www.ticketnetwork.com/en/p/8318672",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318672",
         "url": "https://www.ticketliquidator.com/tickets/8318672/Julieta-Venegas-tickets-Sun-Mar-21-2027-The-Bomb-Factory",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -630,14 +630,14 @@
         "event_id": "8318822",
         "url": "https://www.ticketnetwork.com/en/p/8318822",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318822",
         "url": "https://www.ticketliquidator.com/tickets/8318822/Julieta-Venegas-tickets-Tue-Mar-23-2027-The-Criterion-Oklahoma-City",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -686,7 +686,7 @@
         "event_id": 7689915,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -700,7 +700,7 @@
         "event_id": "8318673",
         "url": "https://www.ticketnetwork.com/en/p/8318673",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -722,7 +722,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00653CEB61640A",
     "ticketmaster_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/julieta-venegas-tickets/mcallen-texas-mcallen-performing-arts-center-2027-03-27-8-pm/concert/18674410",
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-mcallen-texas-03-27-2027/event/3A00653CEB61640A",
@@ -738,17 +738,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674410,
+        "url": "https://seatgeek.com/julieta-venegas-tickets/mcallen-texas-mcallen-performing-arts-center-2027-03-27-8-pm/concert/18674410",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7689674,
         "url": "https://www.vividseats.com/julieta-venegas-tickets-mcallen-mcallen-performing-arts-center-3-27-2027/production/7689674",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -762,14 +762,14 @@
         "event_id": "8318823",
         "url": "https://www.ticketnetwork.com/en/p/8318823",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318823",
         "url": "https://www.ticketliquidator.com/tickets/8318823/Julieta-Venegas-tickets-Sat-Mar-27-2027-McAllen-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },

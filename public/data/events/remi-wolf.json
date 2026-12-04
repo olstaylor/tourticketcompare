@@ -51,21 +51,21 @@
         "event_id": "8315064",
         "url": "https://www.ticketnetwork.com/en/p/8315064",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315064",
         "url": "https://www.ticketliquidator.com/tickets/8315064/Remi-Wolf-tickets-Tue-Feb-23-2027-The-Anthem-DC",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107689455",
         "url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-23-2027/event/107689455",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -137,14 +137,14 @@
         "event_id": "8315065",
         "url": "https://www.ticketnetwork.com/en/p/8315065",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315065",
         "url": "https://www.ticketliquidator.com/tickets/8315065/Remi-Wolf-tickets-Fri-Feb-26-2027-The-Met-Presented-by-Highmark",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -218,14 +218,21 @@
         "event_id": "8315066",
         "url": "https://www.ticketnetwork.com/en/p/8315066",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315066",
         "url": "https://www.ticketliquidator.com/tickets/8315066/Remi-Wolf-tickets-Sat-Feb-27-2027-Radio-City-Music-Hall",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690507",
+        "url": "https://www.stubhub.ie/remi-wolf-new-york-tickets-2-27-2027/event/107690507",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -249,7 +256,8 @@
         "end": "2027-02-28T02:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-new-york-tickets-2-27-2027/event/107690507"
   },
   {
     "id": "tm-remi-wolf-2027-boston-vv1avzk4kgkdrztka",
@@ -282,7 +290,7 @@
         "event_id": 18664755,
         "url": "https://seatgeek.com/remi-wolf-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-02-8-pm/concert/18664755",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -303,21 +311,21 @@
         "event_id": "8315068",
         "url": "https://www.ticketnetwork.com/en/p/8315068",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315068",
         "url": "https://www.ticketliquidator.com/tickets/8315068/Remi-Wolf-tickets-Tue-Mar-2-2027-MGM-Music-Hall-at-Fenway-Park",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672948",
         "url": "https://www.stubhub.ie/remi-wolf-boston-tickets-3-2-2027/event/107672948",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -371,7 +379,7 @@
         "event_id": 18693829,
         "url": "https://seatgeek.com/remi-wolf-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-03-8-pm/concert/18693829",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -392,21 +400,21 @@
         "event_id": "8325850",
         "url": "https://www.ticketnetwork.com/en/p/8325850",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8325850",
         "url": "https://www.ticketliquidator.com/tickets/8325850/Remi-Wolf-tickets-Wed-Mar-3-2027-MGM-Music-Hall-at-Fenway-Park",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107677326",
         "url": "https://www.stubhub.ie/remi-wolf-boston-tickets-3-3-2027/event/107677326",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -596,14 +604,21 @@
         "event_id": "8315229",
         "url": "https://www.ticketnetwork.com/en/p/8315229",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315229",
         "url": "https://www.ticketliquidator.com/tickets/8315229/Remi-Wolf-tickets-Sun-Mar-7-2027-Masonic-Temple-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690524",
+        "url": "https://www.stubhub.ie/remi-wolf-detroit-tickets-3-7-2027/event/107690524",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -611,7 +626,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315229",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315229/Remi-Wolf-tickets-Sun-Mar-7-2027-Masonic-Temple-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315229/Remi-Wolf-tickets-Sun-Mar-7-2027-Masonic-Temple-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-detroit-tickets-3-7-2027/event/107690524"
   },
   {
     "id": "tm-remi-wolf-2027-chicago-vv1a7zk4fgkdb7-a0",
@@ -665,14 +681,14 @@
         "event_id": "8315069",
         "url": "https://www.ticketnetwork.com/en/p/8315069",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315069",
         "url": "https://www.ticketliquidator.com/tickets/8315069/Remi-Wolf-tickets-Tue-Mar-9-2027-The-Salt-Shed-Indoors-Chicago",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -747,14 +763,14 @@
         "event_id": "8326055",
         "url": "https://www.ticketnetwork.com/en/p/8326055",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8326055",
         "url": "https://www.ticketliquidator.com/tickets/8326055/Remi-Wolf-tickets-Wed-Mar-10-2027-The-Salt-Shed-Indoors-Chicago",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -822,14 +838,21 @@
         "event_id": "8315071",
         "url": "https://www.ticketnetwork.com/en/p/8315071",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315071",
         "url": "https://www.ticketliquidator.com/tickets/8315071/Remi-Wolf-tickets-Fri-Mar-12-2027-The-Armory-Minneapolis",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690536",
+        "url": "https://www.stubhub.ie/remi-wolf-minneapolis-tickets-3-12-2027/event/107690536",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -849,7 +872,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-minneapolis-tickets-3-12-2027/event/107690536"
   },
   {
     "id": "tm-remi-wolf-2027-milwaukee-vv1a6zk4kgkei14ha",
@@ -903,14 +927,14 @@
         "event_id": "8315072",
         "url": "https://www.ticketnetwork.com/en/p/8315072",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315072",
         "url": "https://www.ticketliquidator.com/tickets/8315072/Remi-Wolf-tickets-Sat-Mar-13-2027-Landmark-Credit-Union-Live",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -984,14 +1008,14 @@
         "event_id": "8315073",
         "url": "https://www.ticketnetwork.com/en/p/8315073",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315073",
         "url": "https://www.ticketliquidator.com/tickets/8315073/Remi-Wolf-tickets-Tue-Mar-16-2027-The-Factory-Chesterfield",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1064,14 +1088,14 @@
         "event_id": "8315076",
         "url": "https://www.ticketnetwork.com/en/p/8315076",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315076",
         "url": "https://www.ticketliquidator.com/tickets/8315076/Remi-Wolf-tickets-Wed-Mar-17-2027-The-Andrew-J-Brady-ICON-Music-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1138,14 +1162,14 @@
         "event_id": "8315079",
         "url": "https://www.ticketnetwork.com/en/p/8315079",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315079",
         "url": "https://www.ticketliquidator.com/tickets/8315079/Remi-Wolf-tickets-Fri-Mar-19-2027-The-Truth",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1224,14 +1248,21 @@
         "event_id": "8315080",
         "url": "https://www.ticketnetwork.com/en/p/8315080",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315080",
         "url": "https://www.ticketliquidator.com/tickets/8315080/Remi-Wolf-tickets-Sat-Mar-20-2027-Coca-Cola-Roxy",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690511",
+        "url": "https://www.stubhub.ie/remi-wolf-atlanta-tickets-3-20-2027/event/107690511",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1250,7 +1281,8 @@
         "end": "2027-02-21T03:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-atlanta-tickets-3-20-2027/event/107690511"
   },
   {
     "id": "tm-remi-wolf-2027-austin-g5diz_fncgjpo",
@@ -1283,7 +1315,7 @@
         "event_id": 18664777,
         "url": "https://seatgeek.com/remi-wolf-tickets/austin-texas-moody-amphitheater-2027-05-06-7-pm/concert/18664777",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1304,14 +1336,21 @@
         "event_id": "8315230",
         "url": "https://www.ticketnetwork.com/en/p/8315230",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315230",
         "url": "https://www.ticketliquidator.com/tickets/8315230/Remi-Wolf-tickets-Thu-May-6-2027-Moody-Amphitheater",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690535",
+        "url": "https://www.stubhub.ie/remi-wolf-austin-tickets-5-6-2027/event/107690535",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1331,7 +1370,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-austin-tickets-5-6-2027/event/107690535"
   },
   {
     "id": "tm-remi-wolf-2027-houston-g5diz_f9ubux3",
@@ -1385,21 +1425,21 @@
         "event_id": "8315081",
         "url": "https://www.ticketnetwork.com/en/p/8315081",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315081",
         "url": "https://www.ticketliquidator.com/tickets/8315081/Remi-Wolf-tickets-Fri-May-7-2027-713-Music-Hall",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672957",
         "url": "https://www.stubhub.ie/remi-wolf-houston-tickets-5-7-2027/event/107672957",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1446,7 +1486,7 @@
         "event_id": 18664783,
         "url": "https://seatgeek.com/remi-wolf-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-05-08-8-pm/concert/18664783",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1467,14 +1507,21 @@
         "event_id": "8315082",
         "url": "https://www.ticketnetwork.com/en/p/8315082",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315082",
         "url": "https://www.ticketliquidator.com/tickets/8315082/Remi-Wolf-tickets-Sat-May-8-2027-The-Pavilion-at-Toyota-Music-Factory",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690540",
+        "url": "https://www.stubhub.ie/remi-wolf-irving-tickets-5-8-2027/event/107690540",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1494,7 +1541,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-irving-tickets-5-8-2027/event/107690540"
   },
   {
     "id": "tm-remi-wolf-2027-tulsa-z7r9jz1aa7ar_",
@@ -1548,14 +1596,21 @@
         "event_id": "8315231",
         "url": "https://www.ticketnetwork.com/en/p/8315231",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315231",
         "url": "https://www.ticketliquidator.com/tickets/8315231/Remi-Wolf-tickets-Mon-May-10-2027-Cains-Ballroom",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690523",
+        "url": "https://www.stubhub.ie/remi-wolf-tulsa-tickets-5-10-2027/event/107690523",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1563,7 +1618,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315231",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315231/Remi-Wolf-tickets-Mon-May-10-2027-Cains-Ballroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315231/Remi-Wolf-tickets-Mon-May-10-2027-Cains-Ballroom",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-tulsa-tickets-5-10-2027/event/107690523"
   },
   {
     "id": "tm-remi-wolf-2027-kansas-city-z7r9jz1aa7kjk",
@@ -1617,14 +1673,21 @@
         "event_id": "8315232",
         "url": "https://www.ticketnetwork.com/en/p/8315232",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315232",
         "url": "https://www.ticketliquidator.com/tickets/8315232/Remi-Wolf-tickets-Tue-May-11-2027-The-Midland-Theatre-MO",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690528",
+        "url": "https://www.stubhub.ie/remi-wolf-kansas-city-tickets-5-11-2027/event/107690528",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1632,7 +1695,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315232",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315232/Remi-Wolf-tickets-Tue-May-11-2027-The-Midland-Theatre-MO"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315232/Remi-Wolf-tickets-Tue-May-11-2027-The-Midland-Theatre-MO",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-kansas-city-tickets-5-11-2027/event/107690528"
   },
   {
     "id": "tm-remi-wolf-2027-west-des-moines-z7r9jz1aa7aj7",
@@ -1686,14 +1750,21 @@
         "event_id": "8315233",
         "url": "https://www.ticketnetwork.com/en/p/8315233",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315233",
         "url": "https://www.ticketliquidator.com/tickets/8315233/Remi-Wolf-tickets-Wed-May-12-2027-Val-Air-Ballroom",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690541",
+        "url": "https://www.stubhub.ie/remi-wolf-west-des-moines-tickets-5-12-2027/event/107690541",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1701,7 +1772,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315233",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315233/Remi-Wolf-tickets-Wed-May-12-2027-Val-Air-Ballroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315233/Remi-Wolf-tickets-Wed-May-12-2027-Val-Air-Ballroom",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-west-des-moines-tickets-5-12-2027/event/107690541"
   },
   {
     "id": "tm-remi-wolf-2027-morrison-z7r9jz1aa7kap",
@@ -1755,21 +1827,21 @@
         "event_id": "8315032",
         "url": "https://www.ticketnetwork.com/en/p/8315032",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315032",
         "url": "https://www.ticketliquidator.com/tickets/8315032/Remi-Wolf-tickets-Sun-May-16-2027-Red-Rocks-Amphitheatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686386",
         "url": "https://www.stubhub.ie/remi-wolf-morrison-tickets-5-16-2027/event/107686386",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1832,14 +1904,21 @@
         "event_id": "8315083",
         "url": "https://www.ticketnetwork.com/en/p/8315083",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315083",
         "url": "https://www.ticketliquidator.com/tickets/8315083/Remi-Wolf-tickets-Wed-May-19-2027-KettleHouse-Amphitheater",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690514",
+        "url": "https://www.stubhub.ie/remi-wolf-bonner-tickets-5-19-2027/event/107690514",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1859,7 +1938,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-bonner-tickets-5-19-2027/event/107690514"
   },
   {
     "id": "tm-remi-wolf-2027-vancouver-z7r9jz1aa7kaf",
@@ -1913,14 +1993,21 @@
         "event_id": "8315400",
         "url": "https://www.ticketnetwork.com/en/p/8315400",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315400",
         "url": "https://www.ticketliquidator.com/tickets/8315400/Remi-Wolf-tickets-Fri-May-21-2027-PNE-Forum",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690529",
+        "url": "https://www.stubhub.ie/remi-wolf-tickets-vancouver-pne-forum-5-21-2027/event/107690529",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1928,7 +2015,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315400",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315400/Remi-Wolf-tickets-Fri-May-21-2027-PNE-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8315400/Remi-Wolf-tickets-Fri-May-21-2027-PNE-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-tickets-vancouver-pne-forum-5-21-2027/event/107690529"
   },
   {
     "id": "tm-remi-wolf-2027-seattle-vvg1hz_fqhwypl",
@@ -1982,14 +2070,21 @@
         "event_id": "8315084",
         "url": "https://www.ticketnetwork.com/en/p/8315084",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8315084",
         "url": "https://www.ticketliquidator.com/tickets/8315084/Remi-Wolf-tickets-Sat-May-22-2027-Wamu-Theater-At-Lumen-Field-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690510",
+        "url": "https://www.stubhub.ie/remi-wolf-seattle-tickets-5-22-2027/event/107690510",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2009,7 +2104,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-seattle-tickets-5-22-2027/event/107690510"
   },
   {
     "id": "tm-remi-wolf-2027-washington-1a4zk4agkemriif",
@@ -2063,21 +2159,21 @@
         "event_id": "8376396",
         "url": "https://www.ticketnetwork.com/en/p/8376396",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8376396",
         "url": "https://www.ticketliquidator.com/tickets/8376396/Remi-Wolf-tickets-Wed-Feb-24-2027-The-Anthem-DC",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107689458",
         "url": "https://www.stubhub.ie/remi-wolf-washington-tickets-2-24-2027/event/107689458",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2142,21 +2238,21 @@
         "event_id": "8376395",
         "url": "https://www.ticketnetwork.com/en/p/8376395",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8376395",
         "url": "https://www.ticketliquidator.com/tickets/8376395/Remi-Wolf-tickets-Fri-Apr-30-2027-Greek-Theatre-UC-Berkeley",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686378",
         "url": "https://www.stubhub.ie/remi-wolf-berkeley-tickets-4-30-2027/event/107686378",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2224,14 +2320,21 @@
         "event_id": "8376394",
         "url": "https://www.ticketnetwork.com/en/p/8376394",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8376394",
         "url": "https://www.ticketliquidator.com/tickets/8376394/Remi-Wolf-tickets-Mon-May-3-2027-The-Van-Buren",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690513",
+        "url": "https://www.stubhub.ie/remi-wolf-phoenix-tickets-5-3-2027/event/107690513",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2251,7 +2354,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376394",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376394/Remi-Wolf-tickets-Mon-May-3-2027-The-Van-Buren"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376394/Remi-Wolf-tickets-Mon-May-3-2027-The-Van-Buren",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-phoenix-tickets-5-3-2027/event/107690513"
   },
   {
     "id": "tm-remi-wolf-2027-phoenix-1av0z_pgkubifhc",
@@ -2305,14 +2409,21 @@
         "event_id": "8383030",
         "url": "https://www.ticketliquidator.com/tickets/8383030/Remi-Wolf-tickets-Tue-May-4-2027-The-Van-Buren",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8383030",
         "url": "https://www.ticketnetwork.com/en/p/8383030",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690522",
+        "url": "https://www.stubhub.ie/remi-wolf-phoenix-tickets-5-4-2027/event/107690522",
+        "verified": true,
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -2332,6 +2443,7 @@
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8383030/Remi-Wolf-tickets-Tue-May-4-2027-The-Van-Buren",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383030"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383030",
+    "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-phoenix-tickets-5-4-2027/event/107690522"
   }
 ]

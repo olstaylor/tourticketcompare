@@ -556,7 +556,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(section.includes("Oasis ticket prices over time"), "the price guide shows the tour price history section");
   assert((section.match(/<svg class="price-history-spark price-chart"/g) || []).length === 1, "one chart, only for the site with 7+ recorded days");
   assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
-  assert(text(section).includes("before fees, not final totals") && text(section).includes("sites are not compared"), "the section states the price basis");
+  assert(text(section).includes("may not include all fees") && text(section).includes("final total") && !text(section).includes("before fees") && text(section).includes("sites are not compared"), "the section states the price basis");
   assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
   assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
   const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });

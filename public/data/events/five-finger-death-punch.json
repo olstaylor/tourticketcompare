@@ -2380,5 +2380,58 @@
       "Veikkaus Arena VN Helsinki Oy"
     ],
     "genre": "Metal"
+  },
+  {
+    "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
+    "artist_slug": "five-finger-death-punch",
+    "artist_name": "Five Finger Death Punch",
+    "event_name": "Five Finger Death Punch | Sky Lounge",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "AFAS Live Sky Lounge",
+    "datetime_iso": "2027-02-07T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "268730713",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/five-finger-death-punch-%7C-sky-lounge-tickets/268730713?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/five-finger-death-punch-%7C-sky-lounge-tickets/268730713?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "268730713",
+        "discovery_event_id": "Z698xZbpZ1kaIjYjK",
+        "url": "https://www.ticketmaster.nl/event/five-finger-death-punch-%7C-sky-lounge-tickets/268730713?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1kaIjYjK",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale"
   }
 ]

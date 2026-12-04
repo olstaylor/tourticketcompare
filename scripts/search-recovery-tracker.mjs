@@ -13,31 +13,45 @@
 // config.json (all paths relative to the config file):
 //   gscDirs:   folders, each one extracted Search Console Performance export
 //              (Chart.csv, Pages.csv, Queries.csv, Devices.csv, Countries.csv,
-//              Filters.csv, optional export.json {"exportedAt": "YYYY-MM-DD"}).
-//              Single-range and two-range comparison exports both work.
+//              Filters.csv, export.json {"exportedAt": "YYYY-MM-DD"}).
+//              Single-range and two-range comparison exports both work. An
+//              export whose Filters.csv does not state a Web search type, or
+//              that carries any filter beyond search type and date, is excluded.
 //   ga4Files:  GA4 Traffic acquisition CSV exports (one or more date blocks).
-//   sellerClicksFile (optional): CSV date,acquisition_source,verified_seller_clicks.
-//   ordersFile (optional): CSV week_start,orders,join_method. Rows without a
-//              join_method are ignored; orders are otherwise "unavailable".
+//   sellerClicksFile (optional): CSV date,attribution,verified_seller_clicks.
+//              Only rows whose attribution equals sellerClickAttribution
+//              (default "google / organic") count; a period needs every day
+//              present in the file, or it is unavailable.
+//   ordersFile (optional): CSV start,end,orders,join_method. Used only for a
+//              row whose start AND end equal the period's, with a join method.
 //   baselines: [{id, label, start, end, note?}]  exact ranges to compare against.
 //   cohorts:   [{id, label, urls: [...], noindex?: true}]  frozen URL lists.
 //   queryGroups: [{id, label, pattern}]  case-insensitive regular expressions.
-//   changes:   [{pr, commit?, deployedAt?, summary}]  external change log; an
-//              entry without deployedAt is reported as "not deployed".
+//   changes:   [{pr, commit?, deployedAt?, summary}]  external change log;
+//              deployedAt is an ISO time (UTC if no offset). Without it the
+//              entry is "not deployed".
 //   ga4Timezone: the GA4 property's reporting time zone, as set in GA4 admin.
 //
-// Rules the report follows (owner brief, 4 Dec 2026): weeks are complete
-// Sunday-Saturday weeks; missing or partial data is flagged and never counted
-// as zero; percentage change is N/A when the baseline is zero; position is a
-// supporting measure only; "early improvement" needs 2+ complete weeks after an
-// actual deployment across several pages, and is an operational checkpoint,
-// not proof of cause.
+// Rules (owner brief and review, 4 Dec 2026):
+//   - weeks are complete Sunday-Saturday weeks in Search Console's reporting
+//     time zone (Pacific Time); a deployment counts from the first whole week
+//     that starts after its Pacific-Time deploy date;
+//   - missing or partial data is "unavailable", never zero; a figure is final
+//     only when the export it came from was taken FINAL_LAG_DAYS or more after
+//     the period, judged per observation, not by the newest export overall;
+//   - % change is N/A when the baseline is zero; position is supporting only;
+//   - the improvement checkpoint needs 2+ genuinely consecutive complete, final
+//     weeks after an actual deployment, each above the pre-change week, with
+//     gains on 2+ distinct tracked URLs. It is an initial review checkpoint,
+//     not proof of cause and not a publishing-release gate.
 
 import fs from "node:fs";
 import path from "node:path";
 
 const DAY = 86400000;
-const FINAL_LAG_DAYS = 3; // Search Console figures for the latest ~2-3 days are preliminary.
+export const FINAL_LAG_DAYS = 3; // Search Console figures for the latest ~2-3 days are preliminary.
+export const GSC_TIMEZONE = "America/Los_Angeles";
+export const GSC_ROW_CAP = 1000; // Search Console UI exports stop at 1,000 rows per table.
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 
 // ---------------------------------------------------------------- utilities
@@ -70,10 +84,23 @@ const ms = (day) => Date.parse(`${day}T00:00:00Z`);
 export const addDays = (day, n) => iso(ms(day) + n * DAY);
 const daysBetween = (a, b) => Math.round((ms(b) - ms(a)) / DAY);
 const rangeKey = (start, end) => `${start}..${end}`;
+const isDay = (value) => /^\d{4}-\d{2}-\d{2}$/.test(String(value || ""));
 const num = (value) => {
-  const n = Number(String(value ?? "").replace(/[%,\s]/g, ""));
+  const text = String(value ?? "").replace(/[%,\s]/g, "");
+  if (text === "") return null;
+  const n = Number(text);
   return Number.isFinite(n) ? n : null;
 };
+
+// The Search Console reporting date of an instant (Pacific Time).
+export function gscDate(instant) {
+  const text = String(instant || "").trim();
+  if (!text) return null;
+  const t = Date.parse(/[zZ]|[+-]\d{2}:?\d{2}$/.test(text) || isDay(text) ? text : `${text}Z`);
+  if (!Number.isFinite(t)) return null;
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone: GSC_TIMEZONE, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(t));
+  return parts; // en-CA formats as YYYY-MM-DD
+}
 
 export function pctChange(before, after) {
   if (before === null || after === null || before === undefined || after === undefined) return null;
@@ -124,6 +151,9 @@ export function completeWeeks(first, last) {
   return weeks;
 }
 
+export const finalityFor = (end, exportedAt) =>
+  !isDay(exportedAt) ? "unknown" : daysBetween(end, exportedAt) >= FINAL_LAG_DAYS ? "final" : "preliminary";
+
 // ---------------------------------------------------------------- readers
 
 function readCsvFile(file) {
@@ -133,21 +163,31 @@ function readCsvFile(file) {
 // One extracted Search Console export folder.
 export function readGscExport(dir, { dateOrder = "dmy" } = {}) {
   const problems = [];
-  const filters = new Map((readCsvFile(path.join(dir, "Filters.csv")) || []).slice(1).map((r) => [r[0].trim(), (r[1] || "").trim()]));
+  const fatal = [];
+  const filterRows = readCsvFile(path.join(dir, "Filters.csv"));
+  const filters = new Map((filterRows || []).slice(1).map((r) => [r[0].trim(), (r[1] || "").trim()]));
   const searchType = filters.get("Search type") || null;
   const filterRange = parseRangeLabel(filters.get("Date"), dateOrder);
   const extraFilters = [...filters.keys()].filter((key) => key !== "Search type" && key !== "Date");
-  if (!searchType) problems.push("search type not stated in Filters.csv");
-  else if (!/^web\b/i.test(searchType)) problems.push(`search type is "${searchType}", not Web`);
-  if (extraFilters.length) problems.push(`extra filters applied: ${extraFilters.join(", ")}`);
+  if (!filterRows) fatal.push("no Filters.csv, so search type and filters cannot be verified");
+  else if (!searchType) fatal.push("search type not stated in Filters.csv, so it cannot be verified as Web");
+  else if (!/^web\b/i.test(searchType)) fatal.push(`search type is "${searchType}", not Web`);
+  if (extraFilters.length) fatal.push(`extra filters applied: ${extraFilters.join(", ")}`);
   let exportedAt = null;
   const metaFile = path.join(dir, "export.json");
   if (fs.existsSync(metaFile)) {
-    try { exportedAt = JSON.parse(fs.readFileSync(metaFile, "utf8")).exportedAt || null; } catch { problems.push("export.json unreadable"); }
-  }
+    try {
+      const value = JSON.parse(fs.readFileSync(metaFile, "utf8")).exportedAt;
+      if (isDay(value)) exportedAt = value;
+      else problems.push("export.json has no YYYY-MM-DD exportedAt; its figures cannot be marked final");
+    } catch {
+      problems.push("export.json unreadable; its figures cannot be marked final");
+    }
+  } else problems.push("no export.json; its figures cannot be marked final");
 
   // Dimension tables: header "<range> Clicks" (comparison) or "Clicks" (single range).
   const tables = {};
+  let undatedTables = false;
   for (const [name, file] of [["pages", "Pages.csv"], ["queries", "Queries.csv"], ["devices", "Devices.csv"], ["countries", "Countries.csv"]]) {
     const rows = readCsvFile(path.join(dir, file));
     if (!rows || !rows.length) continue;
@@ -159,36 +199,43 @@ export function readGscExport(dir, { dateOrder = "dmy" } = {}) {
       if (!m) return;
       const range = m[1] ? parseRangeLabel(m[1], dateOrder) : filterRange;
       if (m[1] && !range) problems.push(`${file}: unreadable date range "${m[1]}"`);
+      if (!range) undatedTables = true;
       cols.push({ i, metric: m[2].toLowerCase(), key: range ? rangeKey(range.start, range.end) : null });
     });
     const byRange = {};
-    for (const row of rows.slice(1)) {
-      const dim = String(row[0] || "").trim();
-      if (!dim) continue;
+    const dataRows = rows.slice(1).filter((row) => String(row[0] || "").trim());
+    for (const col of cols) {
+      if (!col.key) continue;
+      byRange[col.key] ||= { rows: new Map(), capped: dataRows.length >= GSC_ROW_CAP, incomplete: 0 };
+    }
+    for (const row of dataRows) {
+      const dim = String(row[0]).trim();
       for (const col of cols) {
         if (!col.key) continue;
-        const value = num(row[col.i]);
-        if (value === null) continue;
-        byRange[col.key] ||= new Map();
-        const rec = byRange[col.key].get(dim) || {};
-        rec[col.metric] = value;
-        byRange[col.key].set(dim, rec);
+        const table = byRange[col.key];
+        const rec = table.rows.get(dim) || {};
+        rec[col.metric] = num(row[col.i]); // null stays null: missing, not zero
+        table.rows.set(dim, rec);
       }
+    }
+    for (const table of Object.values(byRange)) {
+      table.incomplete = [...table.rows.values()].filter((rec) => rec.clicks === null || rec.clicks === undefined || rec.impressions === null || rec.impressions === undefined).length;
     }
     tables[name] = byRange;
   }
-  if (!filterRange && Object.values(tables).some((t) => Object.keys(t).length === 0)) problems.push("page, query, device and country tables ignored: Filters.csv states no exact date range (daily chart still used)");
+  if (undatedTables) problems.push("page, query, device and country tables ignored: Filters.csv states no exact date range (daily chart still used)");
 
-  // Daily property totals.
+  // Daily property totals, each carrying its own source and export date.
   const daily = new Map();
   const chart = readCsvFile(path.join(dir, "Chart.csv"));
   if (chart) {
     for (const row of chart.slice(1)) {
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(row[0] || "").trim())) continue;
-      daily.set(row[0].trim(), { clicks: num(row[1]), impressions: num(row[2]), position: num(row[4]) });
+      const day = String(row[0] || "").trim();
+      if (!isDay(day)) continue;
+      daily.set(day, { clicks: num(row[1]), impressions: num(row[2]), position: num(row[4]), exportedAt, source: path.basename(dir) });
     }
   }
-  return { dir, searchType, filterRange, extraFilters, exportedAt, problems, tables, daily };
+  return { dir, searchType, filterRange, extraFilters, exportedAt, problems, fatal, tables, daily };
 }
 
 // GA4 Traffic acquisition CSV: blocks introduced by "# Start date: YYYYMMDD".
@@ -213,10 +260,10 @@ export function readGa4(file) {
     const src = col("session source/medium");
     const sessions = col("sessions");
     const engaged = col("engaged sessions");
-    const row = rows.slice(1).find((r) => String(r[src] || "").trim() === "google / organic");
+    const row = src >= 0 ? rows.slice(1).find((r) => String(r[src] || "").trim() === "google / organic") : null;
     out.set(rangeKey(block.start, block.end), {
-      sessions: row ? num(row[sessions]) : null,
-      engagedSessions: row ? num(row[engaged]) : null
+      sessions: row && sessions >= 0 ? num(row[sessions]) : null,
+      engagedSessions: row && engaged >= 0 ? num(row[engaged]) : null
     });
   }
   return out;
@@ -228,43 +275,62 @@ export function normaliseUrl(url) {
   const text = String(url || "").trim();
   try {
     const u = new URL(text, "https://tourticketcompare.com");
-    const p = u.pathname.replace(/\/+$/, "") || "/";
-    return p;
+    return u.pathname.replace(/\/+$/, "") || "/";
   } catch {
     return text;
   }
 }
 
-function sumRows(map, filter = () => true) {
-  let clicks = 0, impressions = 0, posWeight = 0, rows = 0;
-  for (const [dim, rec] of map || []) {
+// Sum a dimension table; any row with a missing metric makes the sum unavailable.
+function sumRows(table, filter = () => true) {
+  let clicks = 0, impressions = 0, posWeight = 0, rows = 0, missing = 0;
+  for (const [dim, rec] of table?.rows || []) {
     if (!filter(dim)) continue;
     rows += 1;
-    clicks += rec.clicks || 0;
-    impressions += rec.impressions || 0;
+    if (rec.clicks === null || rec.clicks === undefined || rec.impressions === null || rec.impressions === undefined) { missing += 1; continue; }
+    clicks += rec.clicks;
+    impressions += rec.impressions;
     if (rec.position && rec.impressions) posWeight += rec.position * rec.impressions;
   }
-  return { rows, clicks, impressions, position: impressions ? posWeight / impressions : null };
+  if (missing) return { rows, missing, clicks: null, impressions: null, position: null };
+  return { rows, missing, clicks, impressions, position: impressions ? posWeight / impressions : null };
 }
 
-// Property totals for [start, end] from daily rows; missing days are named, not zeroed.
-export function propertyTotals(daily, start, end, exportedAt = null) {
+// Merge daily rows across exports: for each day keep the observation from the
+// export taken latest (a dated export beats an undated one).
+export function mergeDaily(exports) {
+  const daily = new Map();
+  for (const e of exports) {
+    for (const [day, rec] of e.daily) {
+      const have = daily.get(day);
+      if (!have || (rec.exportedAt && (!have.exportedAt || rec.exportedAt > have.exportedAt))) daily.set(day, rec);
+    }
+  }
+  return daily;
+}
+
+// Property totals for [start, end]; missing days and metrics are named, not zeroed.
+// Finality is judged per day against that day's own source export.
+export function propertyTotals(daily, start, end) {
   const missing = [];
   let clicks = 0, impressions = 0, posWeight = 0;
+  let finality = "final";
+  const rank = { final: 2, preliminary: 1, unknown: 0 };
   for (let day = start; day <= end; day = addDays(day, 1)) {
     const rec = daily.get(day);
     if (!rec || rec.clicks === null || rec.impressions === null) { missing.push(day); continue; }
     clicks += rec.clicks;
     impressions += rec.impressions;
     if (rec.position && rec.impressions) posWeight += rec.position * rec.impressions;
+    const f = finalityFor(day, rec.exportedAt);
+    if (rank[f] < rank[finality]) finality = f;
   }
   const complete = missing.length === 0;
-  const finality = !exportedAt ? "unknown" : daysBetween(end, exportedAt) >= FINAL_LAG_DAYS ? "final" : "preliminary";
   return {
-    start, end, complete, missing, finality,
+    start, end, complete, missing, finality: complete ? finality : "incomplete",
     clicks: complete ? clicks : null,
     impressions: complete ? impressions : null,
-    ctr: complete && impressions ? (clicks / impressions) * 100 : complete ? null : null,
+    ctr: complete && impressions ? (clicks / impressions) * 100 : null,
     position: complete && impressions ? posWeight / impressions : null
   };
 }
@@ -273,40 +339,39 @@ export function buildReport(config, data) {
   const { exports: gscExports, ga4, sellerClicks, orders } = data;
   const notes = [];
   const usable = gscExports.filter((e) => {
-    const fatal = e.problems.filter((p) => /not Web|extra filters/.test(p));
-    if (fatal.length) notes.push(`Excluded ${path.basename(e.dir)}: ${fatal.join("; ")}.`);
+    if (e.fatal.length) notes.push(`Excluded ${path.basename(e.dir)}: ${e.fatal.join("; ")}.`);
     else if (e.problems.length) notes.push(`${path.basename(e.dir)}: ${e.problems.join("; ")}.`);
-    return !fatal.length;
+    return !e.fatal.length;
   });
 
-  // Merge daily rows; a later export (by folder order) overrides an earlier one.
-  const daily = new Map();
-  let exportedAt = null;
-  for (const e of usable) {
-    for (const [day, rec] of e.daily) daily.set(day, rec);
-    if (e.exportedAt && (!exportedAt || e.exportedAt > exportedAt)) exportedAt = e.exportedAt;
-  }
+  const daily = mergeDaily(usable);
   const days = [...daily.keys()].sort();
   const firstDay = days[0] || null;
   const lastDay = days.at(-1) || null;
-  if (!exportedAt) notes.push("No export.json with exportedAt: finality of recent weeks is unknown.");
+  const exportDates = [...new Set(usable.map((e) => e.exportedAt).filter(Boolean))].sort();
 
-  // Dimension tables for an exact range, from any usable export.
+  // Dimension table for an exact range: the matching export taken latest.
   const tableFor = (name, start, end) => {
     const key = rangeKey(start, end);
-    for (const e of usable) if (e.tables[name]?.[key]) return e.tables[name][key];
-    return null;
+    let best = null;
+    for (const e of usable) {
+      const t = e.tables[name]?.[key];
+      if (!t) continue;
+      if (!best || (e.exportedAt && (!best.exportedAt || e.exportedAt > best.exportedAt))) best = { ...t, exportedAt: e.exportedAt, source: path.basename(e.dir) };
+    }
+    return best;
   };
 
-  // Change log and the pre-change baseline.
-  const changes = (config.changes || []).map((c) => ({ ...c, status: c.deployedAt ? "deployed" : "not deployed" }));
-  const deployed = changes.filter((c) => c.deployedAt).sort((a, b) => a.deployedAt.localeCompare(b.deployedAt));
-  const firstDeploy = deployed[0]?.deployedAt?.slice(0, 10) || null;
+  // Change log; deploy dates in Search Console's reporting time zone.
+  const changes = (config.changes || []).map((c) => ({ ...c, status: c.deployedAt ? "deployed" : "not deployed", deployDate: c.deployedAt ? gscDate(c.deployedAt) : null }));
+  for (const c of changes) if (c.deployedAt && !c.deployDate) notes.push(`Change #${c.pr}: deployedAt "${c.deployedAt}" is not a readable time; treated as not deployed.`);
+  const firstDeploy = changes.filter((c) => c.deployDate).map((c) => c.deployDate).sort()[0] || null;
   const weeks = completeWeeks(firstDay, lastDay);
+  // Pre-change: the latest complete week that ends before the deploy date.
   const preWeeks = weeks.filter((w) => !firstDeploy || w.end < firstDeploy);
   const preChange = preWeeks.at(-1) || null;
 
-  const baselines = [...(config.baselines || []).map((b) => ({ ...b, kind: "fixed" }))];
+  const baselines = (config.baselines || []).map((b) => ({ ...b, kind: "fixed" }));
   if (preChange) {
     baselines.push({
       id: "pre-change",
@@ -315,38 +380,56 @@ export function buildReport(config, data) {
       end: preChange.end,
       kind: "pre-change",
       note: firstDeploy
-        ? `Latest complete Sun-Sat week before the first recovery deployment (${firstDeploy}).`
+        ? `Latest complete Sun-Sat week ending before the first deployment's Search Console date (${firstDeploy}, Pacific Time).`
         : "PROVISIONAL, deployment pending: latest complete Sun-Sat week in the data. Recomputed once a change is deployed."
     });
   }
 
+  const sellerAttribution = config.sellerClickAttribution || "google / organic";
+
   const describePeriod = (start, end) => {
-    const property = propertyTotals(daily, start, end, exportedAt);
+    const property = propertyTotals(daily, start, end);
     const pages = tableFor("pages", start, end);
     const queries = tableFor("queries", start, end);
     const devices = tableFor("devices", start, end);
     const countries = tableFor("countries", start, end);
+    const tableFinality = (t) => (t ? finalityFor(end, t.exportedAt) : null);
     const cohorts = (config.cohorts || []).map((cohort) => {
-      const wanted = new Set(cohort.urls.map(normaliseUrl));
-      const perUrl = cohort.urls.map((url) => {
-        const key = normaliseUrl(url);
-        if (!pages) return { url: key, available: false };
-        const rec = [...pages].find(([dim]) => normaliseUrl(dim) === key)?.[1];
-        // A URL absent from a page export had no impressions in that range (GSC
-        // omits zero rows), except when the export hit its row cap.
-        const capped = pages.size >= 1000;
-        return rec
-          ? { url: key, available: true, clicks: rec.clicks || 0, impressions: rec.impressions || 0, position: rec.position ?? null }
-          : { url: key, available: !capped, clicks: capped ? null : 0, impressions: capped ? null : 0, position: null };
+      const urls = [...new Set(cohort.urls.map(normaliseUrl))];
+      const perUrl = urls.map((key) => {
+        if (!pages) return { url: key, available: false, reason: "no page export for this range" };
+        // The page's own row only. Rows for the same page with a #fragment are
+        // jump links inside the same result: listed, never added, so one
+        // search result is not counted twice.
+        const matches = [...pages.rows].filter(([dim]) => normaliseUrl(dim) === key);
+        const rec = matches.find(([dim]) => !dim.includes("#"))?.[1];
+        const jumpLinks = matches.filter(([dim]) => dim.includes("#")).map(([dim, r]) => ({ fragment: dim.slice(dim.indexOf("#")), impressions: r.impressions }));
+        if (rec) {
+          const ok = rec.clicks !== null && rec.clicks !== undefined && rec.impressions !== null && rec.impressions !== undefined;
+          return ok
+            ? { url: key, available: true, clicks: rec.clicks, impressions: rec.impressions, position: rec.position ?? null, jumpLinks }
+            : { url: key, available: false, reason: "metric missing in export", jumpLinks };
+        }
+        // Search Console omits zero rows, so an absent URL had no impressions,
+        // unless the table hit the export row cap.
+        return pages.capped
+          ? { url: key, available: false, reason: "not in a row-capped export" }
+          : { url: key, available: true, clicks: 0, impressions: 0, position: null };
       });
-      const total = pages ? sumRows(pages, (dim) => wanted.has(normaliseUrl(dim))) : null;
+      const availableUrls = perUrl.filter((u) => u.available);
+      const complete = pages && availableUrls.length === perUrl.length;
+      const knownClicks = availableUrls.reduce((s, u) => s + u.clicks, 0);
+      const knownImpressions = availableUrls.reduce((s, u) => s + u.impressions, 0);
       return {
         id: cohort.id, label: cohort.label, noindex: Boolean(cohort.noindex), perUrl,
-        clicks: total ? total.clicks : null,
-        impressions: total ? total.impressions : null,
-        position: total ? total.position : null,
-        urlsWithImpressions: pages ? perUrl.filter((u) => (u.impressions || 0) > 0).length : null,
-        urlCount: cohort.urls.length
+        state: !pages ? "unavailable" : complete ? "complete" : availableUrls.length ? "partial" : "unavailable",
+        clicks: complete ? knownClicks : null,
+        impressions: complete ? knownImpressions : null,
+        partialClicks: pages && !complete && availableUrls.length ? knownClicks : null,
+        partialImpressions: pages && !complete && availableUrls.length ? knownImpressions : null,
+        urlsWithImpressions: complete ? perUrl.filter((u) => u.impressions > 0).length : null,
+        urlCount: perUrl.length,
+        finality: tableFinality(pages)
       };
     });
     const groups = queries ? (config.queryGroups || []).map((g) => {
@@ -355,25 +438,31 @@ export function buildReport(config, data) {
       return { id: g.id, label: g.label, clicks: t.clicks, impressions: t.impressions, queries: t.rows };
     }) : null;
     const allQueries = queries ? sumRows(queries) : null;
-    const omitted = allQueries && property.complete
+    const omitted = allQueries && allQueries.clicks !== null && property.complete
       ? { clicks: property.clicks - allQueries.clicks, impressions: property.impressions - allQueries.impressions }
       : null;
+    const listTable = (t, limit = Infinity) => (t
+      ? [...t.rows].sort((a, b) => (b[1].impressions || 0) - (a[1].impressions || 0)).slice(0, limit).map(([k, v]) => ({ key: k, ...v }))
+      : null);
     const ga = ga4.get(rangeKey(start, end)) || null;
     let seller = null;
     if (sellerClicks) {
-      const rows = sellerClicks.filter((r) => r.date >= start && r.date <= end && /google/i.test(r.source));
       const covered = new Set(sellerClicks.map((r) => r.date));
       let allDays = true;
       for (let d = start; d <= end; d = addDays(d, 1)) if (!covered.has(d)) allDays = false;
-      seller = allDays ? rows.reduce((s, r) => s + r.clicks, 0) : null;
+      const rows = sellerClicks.filter((r) => r.date >= start && r.date <= end && r.attribution === sellerAttribution);
+      seller = allDays && rows.every((r) => r.clicks !== null) ? rows.reduce((s, r) => s + r.clicks, 0) : null;
     }
-    const order = orders?.find((o) => o.weekStart === start && o.joinMethod) || null;
+    const order = orders?.find((o) => o.start === start && o.end === end && o.joinMethod && o.orders !== null) || null;
     return {
       start, end, property, cohorts, groups, omitted,
-      devices: devices ? [...devices].map(([k, v]) => ({ key: k, ...v })) : null,
-      countries: countries ? [...countries].sort((a, b) => (b[1].impressions || 0) - (a[1].impressions || 0)).slice(0, 8).map(([k, v]) => ({ key: k, ...v })) : null,
+      queriesCapped: queries ? queries.capped : null,
+      tableFinality: tableFinality(pages || queries),
+      devices: listTable(devices),
+      countries: listTable(countries, 8),
       ga4: ga,
       sellerClicks: seller,
+      sellerAttribution,
       orders: order ? { orders: order.orders, joinMethod: order.joinMethod } : null
     };
   };
@@ -381,62 +470,103 @@ export function buildReport(config, data) {
   const baselinePeriods = baselines.map((b) => ({ ...b, period: describePeriod(b.start, b.end) }));
   const weekPeriods = weeks.map((w) => describePeriod(w.start, w.end));
 
-  // Interpretation: only after an actual deployment, only complete final weeks.
+  // Comparisons: week on week (only between consecutive weeks) and against
+  // every fixed or pre-change baseline of the same length (7 days).
+  const sevenDay = baselinePeriods.filter((b) => daysBetween(b.start, b.end) === 6);
+  for (let i = 0; i < weekPeriods.length; i += 1) {
+    const w = weekPeriods[i];
+    const prev = weekPeriods[i - 1];
+    const consecutive = prev && addDays(prev.start, 7) === w.start;
+    w.weekOnWeek = consecutive
+      ? { clicks: fmtChange(prev.property.clicks, w.property.clicks), impressions: fmtChange(prev.property.impressions, w.property.impressions) }
+      : { clicks: "unavailable", impressions: "unavailable" };
+    w.vsBaselines = sevenDay
+      .filter((b) => !(b.start === w.start && b.end === w.end))
+      .map((b) => ({ id: b.id, label: b.label, clicks: fmtChange(b.period.property.clicks, w.property.clicks), impressions: fmtChange(b.period.property.impressions, w.property.impressions) }));
+  }
+
+  // Interpretation: only whole weeks after an actual deployment.
   const pre = baselinePeriods.find((b) => b.id === "pre-change");
   let status;
+  let checkpoint = null;
   if (!firstDeploy) status = "No recovery change deployed yet. Weekly figures are monitoring only.";
   else {
-    const after = weekPeriods.filter((w) => w.start >= firstDeploy && w.property.complete && w.property.finality === "final");
-    const improved = after.map((w) => {
+    const after = weekPeriods.filter((w) => w.start > firstDeploy); // whole weeks entirely after the deploy date
+    const preUrls = new Map();
+    for (const c of pre?.period.cohorts || []) if (!c.noindex) for (const u of c.perUrl) if (u.available) preUrls.set(u.url, u.impressions);
+    const qualifies = (w) => {
       const p = w.property, b = pre?.period.property;
-      const propertyUp = b && b.complete && p.clicks > b.clicks && p.impressions > b.impressions;
-      const pagesUp = (w.cohorts || []).filter((c) => !c.noindex).flatMap((c) => c.perUrl)
-        .filter((u) => {
-          const base = pre?.period.cohorts.flatMap((c) => c.perUrl).find((x) => x.url === u.url);
-          return u.available && base?.available && u.impressions > base.impressions;
-        }).length;
-      return propertyUp && pagesUp >= 2;
-    });
+      if (!p.complete || p.finality !== "final" || !b || !b.complete) return { ok: false, why: !p.complete ? "incomplete" : p.finality !== "final" ? p.finality : "no pre-change week" };
+      if (!(p.clicks > b.clicks && p.impressions > b.impressions)) return { ok: false, why: "not above the pre-change week" };
+      const improved = new Set();
+      for (const c of w.cohorts) {
+        if (c.noindex) continue;
+        for (const u of c.perUrl) {
+          if (u.available && preUrls.has(u.url) && u.impressions > preUrls.get(u.url)) improved.add(u.url);
+        }
+      }
+      if (w.cohorts.every((c) => c.state === "unavailable")) return { ok: false, why: "no page export for the week" };
+      return improved.size >= 2 ? { ok: true, urls: improved.size } : { ok: false, why: `${improved.size} distinct tracked URL(s) improved` };
+    };
+    // Trailing streak of calendar-consecutive qualifying weeks ending at the
+    // latest week; any gap or non-qualifying week resets it.
     let streak = 0;
-    for (const ok of improved) streak = ok ? streak + 1 : 0;
+    let prevStart = null;
+    const evaluated = after.map((w) => ({ week: w, ...qualifies(w) }));
+    for (const e of evaluated) {
+      const consecutive = prevStart === null || addDays(prevStart, 7) === e.week.start;
+      streak = e.ok ? (consecutive ? streak + 1 : 1) : 0;
+      prevStart = e.week.start;
+    }
+    checkpoint = evaluated.map((e) => ({ start: e.week.start, end: e.week.end, qualifies: e.ok, detail: e.ok ? `${e.urls} distinct URLs improved` : e.why }));
     const reassessFrom = addDays(firstDeploy, 28), reassessTo = addDays(firstDeploy, 42);
-    status = after.length < 2
-      ? `Too early: ${after.length} complete final week(s) since the first deployment on ${firstDeploy}. Reassess between ${reassessFrom} and ${reassessTo}.`
+    const finalAfter = evaluated.filter((e) => e.week.property.finality === "final").length;
+    status = after.length < 2 || finalAfter < 2
+      ? `Too early: ${finalAfter} complete final week(s) entirely after the first deployment (${firstDeploy}, Pacific Time). Reassess between ${reassessFrom} and ${reassessTo}.`
       : streak >= 2
-      ? `Early improvement (operational checkpoint, not proof of cause): ${streak} consecutive complete weeks above the pre-change week on property clicks and impressions, with gains on 2+ tracked pages. Reassess between ${reassessFrom} and ${reassessTo}.`
-      : `No sustained improvement yet across ${after.length} complete weeks since ${firstDeploy}. Reassess between ${reassessFrom} and ${reassessTo}.`;
+      ? `Initial review checkpoint reached: ${streak} consecutive complete, final weeks above the pre-change week on property clicks and impressions, with gains on 2+ distinct tracked URLs. This is a prompt to review, not proof of cause and not a publishing-release gate. Reassess between ${reassessFrom} and ${reassessTo}.`
+      : `No sustained improvement yet across ${after.length} whole week(s) since ${firstDeploy}. Reassess between ${reassessFrom} and ${reassessTo}.`;
   }
 
   return {
-    generatedFrom: { firstDay, lastDay, exportedAt, gscExports: usable.map((e) => path.basename(e.dir)) },
-    gscTimezone: "Search Console reporting days (Pacific Time)",
+    generatedFrom: { firstDay, lastDay, exportDates, gscExports: usable.map((e) => path.basename(e.dir)) },
+    gscTimezone: `Search Console reporting days (${GSC_TIMEZONE})`,
     ga4Timezone: config.ga4Timezone || "unknown: confirm in GA4 admin",
-    notes, changes, baselines: baselinePeriods, weeks: weekPeriods, status
+    notes, changes, baselines: baselinePeriods, weeks: weekPeriods, status, checkpoint
   };
 }
 
 // ---------------------------------------------------------------- output
 
 const fmt = (v, d = 0) => (v === null || v === undefined ? "unavailable" : Number(v).toFixed(d));
+const dataState = (p) => (p.complete ? p.finality : `missing ${p.missing.length} day(s)`);
 
 export function renderMarkdown(report) {
   const out = [];
   const L = (s = "") => out.push(s);
   L("# Search recovery tracker");
   L();
-  L(`Data: ${report.generatedFrom.firstDay || "none"} to ${report.generatedFrom.lastDay || "none"}; exported ${report.generatedFrom.exportedAt || "date unknown"}. ${report.gscTimezone}. GA4 time zone: ${report.ga4Timezone}.`);
+  L(`Data: ${report.generatedFrom.firstDay || "none"} to ${report.generatedFrom.lastDay || "none"}; exports dated ${report.generatedFrom.exportDates.join(", ") || "unknown"}. ${report.gscTimezone}. GA4 time zone: ${report.ga4Timezone}.`);
   L();
   L(`**Status:** ${report.status}`);
   if (report.notes.length) { L(); for (const n of report.notes) L(`- ${n}`); }
   L();
   L("## Change log");
   L();
-  L("| PR | Commit | Deployed | Change |");
-  L("|---|---|---|---|");
-  for (const c of report.changes) L(`| #${c.pr} | ${c.commit || "-"} | ${c.deployedAt || "not deployed"} | ${c.summary || ""} |`);
-  if (!report.changes.length) L("| - | - | - | none recorded |");
+  L("| PR | Commit | Deployed | Search Console date | Change |");
+  L("|---|---|---|---|---|");
+  for (const c of report.changes) L(`| #${c.pr} | ${c.commit || "-"} | ${c.deployedAt || "not deployed"} | ${c.deployDate || "-"} | ${c.summary || ""} |`);
+  if (!report.changes.length) L("| - | - | - | - | none recorded |");
+  if (report.checkpoint) {
+    L();
+    L("## Weeks after deployment (checkpoint test)");
+    L();
+    L("| Week | Counts toward checkpoint | Detail |");
+    L("|---|---|---|");
+    for (const c of report.checkpoint) L(`| ${c.start} to ${c.end} | ${c.qualifies ? "yes" : "no"} | ${c.detail} |`);
+  }
 
-  const periodLine = (label, p) => `| ${label} | ${p.start} to ${p.end} | ${fmt(p.property.clicks)} | ${fmt(p.property.impressions)} | ${p.property.ctr === null ? "unavailable" : `${p.property.ctr.toFixed(2)}%`} | ${fmt(p.property.position, 1)} | ${p.property.complete ? p.property.finality : `missing ${p.property.missing.length} day(s)`} |`;
+  const periodLine = (label, p) => `| ${label} | ${p.start} to ${p.end} | ${fmt(p.property.clicks)} | ${fmt(p.property.impressions)} | ${p.property.ctr === null ? "unavailable" : `${p.property.ctr.toFixed(2)}%`} | ${fmt(p.property.position, 1)} | ${dataState(p.property)} |`;
   L();
   L("## Baselines (property, Web search)");
   L();
@@ -444,38 +574,54 @@ export function renderMarkdown(report) {
   L("|---|---|---:|---:|---:|---:|---|");
   for (const b of report.baselines) L(periodLine(b.label, b.period));
   for (const b of report.baselines) if (b.note) L(`\n${b.label}: ${b.note}`);
+  const before = report.baselines.find((b) => b.id === "matched-before");
+  const after = report.baselines.find((b) => b.id === "matched-after");
+  if (before && after) {
+    L();
+    L(`Matched comparison: clicks ${fmtChange(before.period.property.clicks, after.period.property.clicks)}; impressions ${fmtChange(before.period.property.impressions, after.period.property.impressions)}.`);
+  }
   L();
   L("## Weekly (complete Sunday-Saturday weeks)");
   L();
-  L("| Week | Dates | Clicks | Impressions | CTR | Position* | Data |");
-  L("|---|---|---:|---:|---:|---:|---|");
-  for (const w of report.weeks) L(periodLine("Week", w));
+  const allLabels = [...new Set(report.weeks.flatMap((w) => w.vsBaselines.map((b) => b.label)))];
+  L(`| Dates | Clicks | Impressions | CTR | Position* | Data | Clicks vs previous week | Impressions vs previous week |${allLabels.map((l) => ` Clicks vs ${l} | Impressions vs ${l} |`).join("")}`);
+  L(`|---|---:|---:|---:|---:|---|---:|---:|${allLabels.map(() => "---:|---:|").join("")}`);
+  for (const w of report.weeks) {
+    const vs = allLabels.map((l) => {
+      const b = w.vsBaselines.find((x) => x.label === l);
+      return b ? ` ${b.clicks} | ${b.impressions} |` : " (same week) | (same week) |";
+    }).join("");
+    L(`| ${w.start} to ${w.end} | ${fmt(w.property.clicks)} | ${fmt(w.property.impressions)} | ${w.property.ctr === null ? "unavailable" : `${w.property.ctr.toFixed(2)}%`} | ${fmt(w.property.position, 1)} | ${dataState(w.property)} | ${w.weekOnWeek.clicks} | ${w.weekOnWeek.impressions} |${vs}`);
+  }
   L();
   L("*Position is a supporting measure only.");
 
-  const ref = report.baselines.find((b) => b.id === "pre-change") || report.baselines[0];
-  const latest = report.weeks.at(-1);
-  if (ref && latest && latest.start === ref.start && latest.end === ref.end) {
+  const cohortSection = (title, period, reference) => {
     L();
-    L("The latest complete week is the pre-change week itself: there is no later complete week to compare yet.");
-  } else if (ref && latest) {
+    L(`## ${title}: URL cohorts (${period.start} to ${period.end})${period.tableFinality ? `, ${period.tableFinality}` : ""}`);
     L();
-    L(`## Latest week (${latest.start} to ${latest.end}) against ${ref.label} (${ref.start} to ${ref.end})`);
-    L();
-    L(`Property clicks ${fmtChange(ref.period.property.clicks, latest.property.clicks)}; impressions ${fmtChange(ref.period.property.impressions, latest.property.impressions)}.`);
-  }
-
-  const cohortSection = (title, period) => {
-    L();
-    L(`## ${title}: URL cohorts (${period.start} to ${period.end})`);
-    L();
-    L("| Cohort | URLs with impressions | Clicks | Impressions |");
-    L("|---|---:|---:|---:|");
-    for (const c of period.cohorts) L(`| ${c.label}${c.noindex ? " (noindex, tracked separately)" : ""} | ${c.urlsWithImpressions === null ? "unavailable" : `${c.urlsWithImpressions} of ${c.urlCount}`} | ${fmt(c.clicks)} | ${fmt(c.impressions)} |`);
+    L(`| Cohort | URLs with impressions | Clicks | Impressions |${reference ? ` Impressions vs ${reference.label} |` : ""}`);
+    L(`|---|---:|---:|---:|${reference ? "---:|" : ""}`);
+    for (const c of period.cohorts) {
+      const ref = reference?.period.cohorts.find((x) => x.id === c.id);
+      const clicks = c.state === "partial" ? `partial: at least ${c.partialClicks}` : fmt(c.clicks);
+      const impressions = c.state === "partial" ? `partial: at least ${c.partialImpressions}` : fmt(c.impressions);
+      L(`| ${c.label}${c.noindex ? " (noindex, tracked separately)" : ""} | ${c.urlsWithImpressions === null ? "unavailable" : `${c.urlsWithImpressions} of ${c.urlCount}`} | ${clicks} | ${impressions} |${reference ? ` ${fmtChange(ref?.impressions ?? null, c.impressions)} |` : ""}`);
+    }
     L();
     L("| URL | Clicks | Impressions |");
     L("|---|---:|---:|");
-    for (const c of period.cohorts) for (const u of c.perUrl) L(`| ${u.url} | ${u.available ? fmt(u.clicks) : "unavailable"} | ${u.available ? fmt(u.impressions) : "unavailable"} |`);
+    const seen = new Set();
+    for (const c of period.cohorts) for (const u of c.perUrl) {
+      if (seen.has(u.url)) continue;
+      seen.add(u.url);
+      L(`| ${u.url} | ${u.available ? fmt(u.clicks) : `unavailable (${u.reason})`} | ${u.available ? fmt(u.impressions) : "unavailable"} |`);
+    }
+    const jumps = [...seen].map((url) => period.cohorts.flatMap((c) => c.perUrl).find((u) => u.url === url)).filter((u) => u?.jumpLinks?.length);
+    if (jumps.length) {
+      L();
+      L("Jump-link rows (same result, not added to totals): " + jumps.map((u) => `${u.url}: ${u.jumpLinks.slice().sort((a, b) => (b.impressions || 0) - (a.impressions || 0)).slice(0, 4).map((j) => `${j.fragment} ${fmt(j.impressions)}`).join(", ")}${u.jumpLinks.length > 4 ? ` (+${u.jumpLinks.length - 4} more)` : ""}`).join("; ") + ".");
+    }
   };
   const splits = (title, period) => {
     L();
@@ -484,27 +630,35 @@ export function renderMarkdown(report) {
     if (period.groups) {
       L("| Query group | Queries | Clicks | Impressions |");
       L("|---|---:|---:|---:|");
-      for (const g of period.groups) L(`| ${g.label} | ${g.queries} | ${g.clicks} | ${g.impressions} |`);
-      L(`\nNot attributable to any query row (Google omits rare queries): ${period.omitted ? `${period.omitted.clicks} clicks, ${period.omitted.impressions} impressions` : "unavailable"}.`);
+      for (const g of period.groups) L(`| ${g.label} | ${g.queries} | ${fmt(g.clicks)} | ${fmt(g.impressions)} |`);
+      L(`\nNot attributable to any query row (Google omits rare queries${period.queriesCapped ? "; export also row-capped" : ""}): ${period.omitted ? `${period.omitted.clicks} clicks, ${period.omitted.impressions} impressions` : "unavailable"}.`);
     } else L("Query export for this exact range: unavailable.");
     L();
     L(`Devices: ${period.devices ? period.devices.map((d) => `${d.key} ${fmt(d.clicks)} clicks / ${fmt(d.impressions)} impr.`).join("; ") : "unavailable"}.`);
     L(`Top countries by impressions: ${period.countries ? period.countries.map((d) => `${d.key} ${fmt(d.clicks)}/${fmt(d.impressions)}`).join("; ") : "unavailable"}.`);
-    L(`GA4 google / organic: sessions ${fmt(period.ga4?.sessions)}, engaged sessions ${fmt(period.ga4?.engagedSessions)}. Verified seller clicks from Google visits: ${fmt(period.sellerClicks)}. Orders: ${period.orders ? `${period.orders.orders} (joined by ${period.orders.joinMethod})` : "unavailable (no valid join)"}.`);
+    L(`GA4 google / organic: sessions ${fmt(period.ga4?.sessions)}, engaged sessions ${fmt(period.ga4?.engagedSessions)}. Verified seller clicks attributed to "${period.sellerAttribution}": ${fmt(period.sellerClicks)}. Orders: ${period.orders ? `${period.orders.orders} (joined by ${period.orders.joinMethod})` : "unavailable (no valid join for this exact range)"}.`);
   };
+  const ref = report.baselines.find((b) => b.id === "pre-change");
   for (const b of report.baselines) {
-    if (b.period.cohorts.some((c) => c.clicks !== null)) cohortSection(b.label, b.period);
+    if (b.period.cohorts.some((c) => c.state !== "unavailable")) cohortSection(b.label, b.period, null);
     splits(b.label, b.period);
   }
-  if (latest && !(ref && latest.start === ref.start && latest.end === ref.end)) { cohortSection("Latest week", latest); splits("Latest week", latest); }
+  const latest = report.weeks.at(-1);
+  if (latest && !(ref && latest.start === ref.start && latest.end === ref.end)) {
+    cohortSection("Latest week", latest, ref);
+    splits("Latest week", latest);
+  } else if (latest) {
+    L();
+    L("The latest complete week is the pre-change week itself: there is no later complete week to compare yet.");
+  }
   L();
-  L("GA4 sessions are not Search Console clicks: GA4 google / organic has run at about ten times Search Console web clicks with very short engagement, so it is shown for direction only.");
+  L("GA4 google / organic sessions and Search Console clicks measure different things. On the matched dates GA4 recorded far more sessions than Search Console recorded clicks; the reason is unresolved, so GA4 is shown for direction only.");
   return `${out.join("\n")}\n`;
 }
 
 // ---------------------------------------------------------------- CLI
 
-function loadInputs(configPath) {
+export function loadInputs(configPath) {
   const base = path.dirname(path.resolve(configPath));
   const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
   const rel = (p) => path.resolve(base, p);
@@ -512,10 +666,10 @@ function loadInputs(configPath) {
   const ga4 = new Map();
   for (const f of config.ga4Files || []) for (const [k, v] of readGa4(rel(f))) ga4.set(k, v);
   const sellerClicks = config.sellerClicksFile && fs.existsSync(rel(config.sellerClicksFile))
-    ? parseCsv(fs.readFileSync(rel(config.sellerClicksFile), "utf8")).slice(1).map((r) => ({ date: r[0], source: r[1] || "", clicks: num(r[2]) || 0 }))
+    ? parseCsv(fs.readFileSync(rel(config.sellerClicksFile), "utf8")).slice(1).map((r) => ({ date: (r[0] || "").trim(), attribution: (r[1] || "").trim(), clicks: num(r[2]) }))
     : null;
   const orders = config.ordersFile && fs.existsSync(rel(config.ordersFile))
-    ? parseCsv(fs.readFileSync(rel(config.ordersFile), "utf8")).slice(1).map((r) => ({ weekStart: r[0], orders: num(r[1]), joinMethod: (r[2] || "").trim() }))
+    ? parseCsv(fs.readFileSync(rel(config.ordersFile), "utf8")).slice(1).map((r) => ({ start: (r[0] || "").trim(), end: (r[1] || "").trim(), orders: num(r[2]), joinMethod: (r[3] || "").trim() }))
     : null;
   return { config, data: { exports, ga4, sellerClicks, orders } };
 }

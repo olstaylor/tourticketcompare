@@ -5,8 +5,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import {
-  buildReport, completeWeeks, fmtChange, parseCsv, parseRangeLabel, pctChange,
-  propertyTotals, readGa4, readGscExport, renderMarkdown
+  GSC_ROW_CAP, addDays, buildReport, completeWeeks, fmtChange, gscDate, mergeDaily, parseCsv, parseRangeLabel,
+  pctChange, propertyTotals, readGa4, readGscExport, renderMarkdown
 } from "./search-recovery-tracker.mjs";
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "recovery-tracker-"));
@@ -15,6 +15,24 @@ const write = (rel, text) => {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, text);
   return file;
+};
+const WEB = "Filter,Value\nSearch type,Web (text-based)\n";
+const fmtRange = (start, end) => {
+  const f = (d) => { const [y, m, day] = d.split("-"); return `${Number(day)} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(m) - 1]} ${y}`; };
+  return `${f(start)}-${f(end)}`;
+};
+// One export folder: daily chart rows [day, clicks, impressions], optional page rows.
+function gscExport(name, { exportedAt, chart = [], range = null, pages = null, filters = WEB }) {
+  write(`gsc/${name}/Filters.csv`, `${filters}${range ? `Date,${fmtRange(range[0], range[1])}\n` : ""}`);
+  if (chart.length) write(`gsc/${name}/Chart.csv`, `Date,Clicks,Impressions,CTR,Position\n${chart.map(([d, c, i]) => `${d},${c},${i},1%,12`).join("\n")}\n`);
+  if (pages) write(`gsc/${name}/Pages.csv`, `Top pages,Clicks,Impressions,CTR,Position\n${pages.map(([u, c, i]) => `https://tourticketcompare.com${u},${c},${i},1%,10`).join("\n")}\n`);
+  if (exportedAt) write(`gsc/${name}/export.json`, JSON.stringify({ exportedAt }));
+  return readGscExport(path.join(tmp, "gsc", name));
+}
+const days = (start, end, clicks, impressions) => {
+  const out = [];
+  for (let d = start; d <= end; d = addDays(d, 1)) out.push([d, clicks, impressions]);
+  return out;
 };
 
 // --- parsing
@@ -25,119 +43,226 @@ assert.deepEqual(parseRangeLabel("29 Nov 2026-2 Dec 2026"), { start: "2026-11-29
 assert.equal(parseRangeLabel("02/12/2026 - 29/11/2026"), null, "end before start is rejected");
 assert.equal(parseRangeLabel("Last 3 months"), null);
 
-// --- weeks: Sunday to Saturday, complete only
+// --- weeks and the Search Console (Pacific) date of a deployment
 assert.deepEqual(completeWeeks("2026-11-18", "2026-12-02"), [{ start: "2026-11-22", end: "2026-11-28" }]);
 assert.deepEqual(completeWeeks("2026-11-22", "2026-11-27"), [], "a partial week is not a week");
+assert.equal(gscDate("2026-12-06T05:00:00Z"), "2026-12-05", "05:00 UTC Sunday is still Saturday in Pacific Time");
+assert.equal(gscDate("2026-12-06T10:00:00Z"), "2026-12-06");
+assert.equal(gscDate("not a time"), null);
 
 // --- zero denominators and missing values
 assert.equal(pctChange(0, 5), null);
 assert.equal(fmtChange(0, 5), "+5 (N/A)");
 assert.equal(fmtChange(124, 5), "-119 (-96.0%)");
 assert.equal(fmtChange(null, 5), "unavailable");
+{
+  const daily = new Map([
+    ["2026-11-22", { clicks: 3, impressions: 100, position: 10, exportedAt: "2026-12-04" }],
+    ["2026-11-23", { clicks: null, impressions: 90, position: 10, exportedAt: "2026-12-04" }]
+  ]);
+  const t = propertyTotals(daily, "2026-11-22", "2026-11-24");
+  assert.equal(t.complete, false);
+  assert.equal(t.clicks, null, "partial periods are unavailable, not a smaller number");
+  assert.deepEqual(t.missing, ["2026-11-23", "2026-11-24"], "a blank metric counts as missing, not zero");
+  assert.equal(t.finality, "incomplete");
+}
 
-// --- missing days are flagged, never zero
-const daily = new Map([["2026-11-22", { clicks: 3, impressions: 100, position: 10 }]]);
-const partial = propertyTotals(daily, "2026-11-22", "2026-11-24", "2026-12-04");
-assert.equal(partial.complete, false);
-assert.equal(partial.clicks, null, "partial periods report unavailable, not a smaller number");
-assert.deepEqual(partial.missing, ["2026-11-23", "2026-11-24"]);
-assert.equal(propertyTotals(daily, "2026-11-22", "2026-11-22", "2026-11-23").finality, "preliminary");
-assert.equal(propertyTotals(daily, "2026-11-22", "2026-11-22", null).finality, "unknown");
+// --- exports that cannot be verified are excluded
+const noFilters = gscExport("nofilters", { exportedAt: "2026-12-04", chart: days("2026-11-22", "2026-11-28", 99, 999), filters: "" });
+fs.rmSync(path.join(tmp, "gsc/nofilters/Filters.csv"));
+const noFiltersRead = readGscExport(path.join(tmp, "gsc/nofilters"));
+assert(noFiltersRead.fatal.some((p) => /cannot be verified/.test(p)), "no Filters.csv: excluded");
+void noFilters;
+const noType = gscExport("notype", { exportedAt: "2026-12-04", chart: days("2026-11-22", "2026-11-28", 99, 999), filters: "Filter,Value\n" });
+assert(noType.fatal.some((p) => /not stated/.test(p)), "unstated search type: excluded");
+const image = gscExport("image", { exportedAt: "2026-12-04", chart: days("2026-11-22", "2026-11-28", 99, 999), filters: "Filter,Value\nSearch type,Image\n" });
+assert(image.fatal.some((p) => /not Web/.test(p)));
+const device = gscExport("device", { exportedAt: "2026-12-04", chart: days("2026-11-22", "2026-11-28", 99, 999), filters: `${WEB}Device,Mobile\n` });
+assert(device.fatal.some((p) => /extra filters/.test(p)));
 
-// --- fixture exports
-const chartRows = [];
-for (let d = 15; d <= 30; d += 1) chartRows.push(`2026-11-${d},${d < 29 ? 20 : 1},${d < 29 ? 4000 : 200},0.5%,${d < 29 ? 11 : 25}`);
-for (let d = 1; d <= 12; d += 1) chartRows.push(`2026-12-${String(d).padStart(2, "0")},2,300,0.67%,22`);
-const cmpHeader = "Top pages,29/11/2026 - 02/12/2026 Clicks,22/11/2026 - 25/11/2026 Clicks,29/11/2026 - 02/12/2026 Impressions,22/11/2026 - 25/11/2026 Impressions,29/11/2026 - 02/12/2026 CTR,22/11/2026 - 25/11/2026 CTR,29/11/2026 - 02/12/2026 Position,22/11/2026 - 25/11/2026 Position";
-write("gsc/cmp/Filters.csv", "Filter,Value\nSearch type,Web (text-based)\nDate,29 Nov 2026-2 Dec 2026\n");
-write("gsc/cmp/Chart.csv", `Date,Clicks,Impressions,CTR,Position\n${chartRows.join("\n")}\n`);
-write("gsc/cmp/export.json", JSON.stringify({ exportedAt: "2026-12-16" }));
-write("gsc/cmp/Pages.csv", `${cmpHeader}\nhttps://tourticketcompare.com/tours/2027,1,36,39,1466,2.5%,2.4%,20,8\nhttps://tourticketcompare.com/,0,5,113,656,0%,0.7%,30,9\nhttps://tourticketcompare.com/artists/hardy/presale,0,10,0,172,0%,5%,0,6\n`);
-write("gsc/cmp/Queries.csv", `${cmpHeader.replace("Top pages", "Top queries")}\n"2027 tours",1,20,30,900,3%,2%,15,7\n"olivia rodrigo tickets",0,4,5,300,0%,1%,40,12\n`);
-write("gsc/cmp/Devices.csv", `${cmpHeader.replace("Top pages", "Device")}\nMobile,4,94,405,11555,1%,0.8%,24,12\nDesktop,1,30,354,5475,0.3%,0.5%,32,15\n`);
-// A weekly single-range export for 6-12 Dec.
-write("gsc/w1206/Filters.csv", "Filter,Value\nSearch type,Web (text-based)\nDate,6 Dec 2026-12 Dec 2026\n");
-write("gsc/w1206/Pages.csv", "Top pages,Clicks,Impressions,CTR,Position\nhttps://tourticketcompare.com/tours/2027,4,120,3.3%,14\n");
-write("gsc/w1206/export.json", JSON.stringify({ exportedAt: "2026-12-16" }));
-// Mismatched exports that must be excluded.
-write("gsc/images/Filters.csv", "Filter,Value\nSearch type,Image\nDate,6 Dec 2026-12 Dec 2026\n");
-write("gsc/images/Pages.csv", "Top pages,Clicks,Impressions,CTR,Position\nhttps://tourticketcompare.com/tours/2027,99,9999,1%,1\n");
-write("gsc/filtered/Filters.csv", "Filter,Value\nSearch type,Web (text-based)\nDate,6 Dec 2026-12 Dec 2026\nDevice,Mobile\n");
-write("gsc/filtered/Pages.csv", "Top pages,Clicks,Impressions,CTR,Position\nhttps://tourticketcompare.com/tours/2027,77,7777,1%,1\n");
-const ga4File = write("ga4.csv", [
-  "# Start date: 20261129", "# End date: 20261202",
-  "Session primary channel group (Default channel group),Session source/medium,Sessions,Engaged sessions",
-  "Organic Search,google / organic,590,105", "",
-  "# Start date: 20261122", "# End date: 20261125",
-  "Session primary channel group (Default channel group),Session source/medium,Sessions,Engaged sessions",
-  "Organic Search,google / organic,1238,191", ""
-].join("\n"));
-assert.deepEqual(readGa4(ga4File).get("2026-11-22..2026-11-25"), { sessions: 1238, engagedSessions: 191 });
+// --- freshness follows each observation's own export
+{
+  const older = gscExport("older", { exportedAt: "2026-11-29", chart: days("2026-11-15", "2026-11-28", 20, 4000) });
+  const newerUnrelated = gscExport("newer", { exportedAt: "2026-12-20", chart: days("2026-12-01", "2026-12-12", 2, 300) });
+  const merged = mergeDaily([older, newerUnrelated]);
+  assert.equal(propertyTotals(merged, "2026-11-15", "2026-11-21").finality, "final");
+  assert.equal(propertyTotals(merged, "2026-11-22", "2026-11-28").finality, "preliminary", "a newer, unrelated export does not finalise older days");
+  const refreshed = gscExport("refresh", { exportedAt: "2026-12-04", chart: days("2026-11-22", "2026-11-28", 21, 4100) });
+  const remerged = mergeDaily([refreshed, older]);
+  assert.equal(propertyTotals(remerged, "2026-11-22", "2026-11-28").finality, "final", "the later export of the same days wins, whatever the folder order");
+  assert.equal(propertyTotals(remerged, "2026-11-22", "2026-11-28").clicks, 147);
+}
 
-const exportsRead = ["cmp", "w1206", "images", "filtered"].map((d) => readGscExport(path.join(tmp, "gsc", d)));
-assert(exportsRead[2].problems.some((p) => /not Web/.test(p)), "non-Web search type is flagged");
-assert(exportsRead[3].problems.some((p) => /extra filters/.test(p)), "extra filters are flagged");
-
+// --- main fixture: three exports and page tables per week
+const chart = gscExport("chart", {
+  exportedAt: "2027-01-10",
+  chart: [
+    ...days("2026-11-15", "2026-11-28", 20, 4000),
+    ...days("2026-11-29", "2026-12-05", 1, 200),
+    ...days("2026-12-06", "2026-12-12", 30, 5000),
+    ...days("2026-12-13", "2026-12-19", 30, 5000),
+    ...days("2026-12-20", "2026-12-26", 30, 5000),
+    ...days("2026-12-27", "2027-01-02", 30, 5000)
+  ]
+});
+const weekPages = (start, end, rows) => gscExport(`pages-${start}`, { exportedAt: "2027-01-10", range: [start, end], pages: rows });
+const PRE = [["/tours/2027", 1, 39], ["/", 0, 100], ["/guides/a", 0, 10]];
+const UP = [["/tours/2027", 4, 120], ["/", 2, 300], ["/guides/a", 1, 40]];
+const exportsMain = [
+  chart,
+  weekPages("2026-11-22", "2026-11-28", PRE),
+  weekPages("2026-11-29", "2026-12-05", PRE),
+  weekPages("2026-12-06", "2026-12-12", UP),
+  weekPages("2026-12-13", "2026-12-19", UP),
+  weekPages("2026-12-20", "2026-12-26", UP),
+  weekPages("2026-12-27", "2027-01-02", UP),
+  noFiltersRead, noType, image, device
+];
 const config = {
-  ga4Timezone: "Europe/London (assumed for the fixture)",
-  baselines: [
-    { id: "matched-before", label: "Matched 4 days before", start: "2026-11-22", end: "2026-11-25" },
-    { id: "matched-after", label: "Matched 4 days after", start: "2026-11-29", end: "2026-12-02" },
-    { id: "full-week", label: "Full week 22-28 Nov", start: "2026-11-22", end: "2026-11-28" }
-  ],
+  baselines: [{ id: "full-week", label: "Full week 22-28 Nov", start: "2026-11-22", end: "2026-11-28" }],
   cohorts: [
-    { id: "tours", label: "/tours/2027", urls: ["/tours/2027"] },
+    { id: "tours", label: "/tours/2027", urls: ["/tours/2027", "https://tourticketcompare.com/tours/2027/"] },
+    { id: "tours-again", label: "Tours page again", urls: ["/tours/2027"] },
     { id: "home", label: "Homepage", urls: ["https://tourticketcompare.com/"] },
-    { id: "presale", label: "Hardy presale", urls: ["/artists/hardy/presale"], noindex: true }
+    { id: "guides", label: "Guides", urls: ["/guides/a"] }
   ],
-  queryGroups: [{ id: "tours", label: "Tour year", pattern: "\\b20(26|27)\\b.*tour|tours? 20(26|27)" }],
-  changes: [{ pr: 9999, summary: "Guide reading order (fixture)" }]
+  changes: [{ pr: 9999, summary: "fixture" }]
 };
-const sellerRows = [];
-for (let d = 22; d <= 28; d += 1) sellerRows.push({ date: `2026-11-${d}`, source: "google", clicks: 2 });
-const data = { exports: exportsRead, ga4: readGa4(ga4File), sellerClicks: sellerRows, orders: [{ weekStart: "2026-11-22", orders: 1, joinMethod: "" }] };
-const report = buildReport(config, data);
+const sellerClicks = [
+  ...days("2026-11-22", "2026-11-28", 0, 0).map(([d]) => ({ date: d, attribution: "google / organic", clicks: 2 })),
+  ...days("2026-11-22", "2026-11-28", 0, 0).map(([d]) => ({ date: d, attribution: "google", clicks: 50 }))
+];
+const orders = [
+  { start: "2026-11-22", end: "2026-11-25", orders: 9, joinMethod: "sub_id" },
+  { start: "2026-11-22", end: "2026-11-28", orders: 1, joinMethod: "" },
+  { start: "2026-11-29", end: "2026-12-05", orders: 2, joinMethod: "sub_id" }
+];
+const data = { exports: exportsMain, ga4: new Map(), sellerClicks, orders };
 
-assert(report.notes.some((n) => /Excluded images/.test(n)) && report.notes.some((n) => /Excluded filtered/.test(n)));
-const byId = Object.fromEntries(report.baselines.map((b) => [b.id, b]));
-assert.equal(byId["matched-before"].period.property.clicks, 80, "4 days x 20 clicks from daily rows");
-assert.equal(byId["matched-before"].period.cohorts[0].clicks, 36, "page cohort from the matching comparison column");
-assert.equal(byId["matched-after"].period.cohorts[0].clicks, 1);
-assert.equal(byId["matched-before"].period.ga4.sessions, 1238);
-assert.equal(byId["full-week"].period.cohorts[0].clicks, null, "no 22-28 page export: unavailable, not manufactured");
-assert.equal(byId["full-week"].period.groups, null);
-assert.equal(byId["full-week"].period.property.clicks, 140, "property week from daily rows is real data");
-assert.equal(byId["full-week"].period.sellerClicks, 14);
-assert.equal(byId["full-week"].period.orders, null, "orders without a join method stay unavailable");
-assert.equal(byId["matched-before"].period.sellerClicks, 8);
-assert.equal(byId["matched-after"].period.sellerClicks, null, "seller clicks with uncovered days are unavailable");
-assert.equal(byId["matched-before"].period.groups[0].clicks, 20);
-assert.equal(byId["matched-before"].period.omitted.clicks, 56, "clicks with no query row are reported");
-assert.equal(byId["matched-before"].period.cohorts[2].noindex, true);
-// Pre-change baseline: provisional while nothing is deployed.
-assert.equal(byId["pre-change"].start, "2026-12-06");
-assert.match(byId["pre-change"].note, /PROVISIONAL, deployment pending/);
-assert.match(report.status, /No recovery change deployed yet/);
-assert.equal(report.changes[0].status, "not deployed");
-// Weeks: 15-21 Nov to 6-12 Dec; the mismatched exports never leak in.
-assert.deepEqual(report.weeks.map((w) => w.start), ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06"]);
-const last = report.weeks.at(-1);
-assert.equal(last.cohorts[0].clicks, 4, "Image and device-filtered exports are ignored");
-assert.equal(last.property.finality, "final");
+{
+  const report = buildReport(config, data);
+  for (const name of ["nofilters", "notype", "image", "device"]) assert(report.notes.some((n) => n.startsWith(`Excluded ${name}`)), `${name} is excluded`);
+  const full = report.baselines.find((b) => b.id === "full-week").period;
+  assert.equal(full.property.clicks, 140, "excluded exports never leak into totals");
+  assert.equal(full.sellerClicks, 14, "only explicit google / organic attribution counts");
+  assert.equal(full.orders, null, "an order row without a join method is unavailable");
+  assert.equal(report.weeks.find((w) => w.start === "2026-11-22").orders, null, "an order row for a different range never applies");
+  assert.deepEqual(report.weeks.find((w) => w.start === "2026-11-29").orders, { orders: 2, joinMethod: "sub_id" }, "exact range and join: used");
+  assert.equal(report.weeks.find((w) => w.start === "2026-11-29").sellerClicks, null, "uncovered seller-click days: unavailable");
+  assert.match(report.status, /No recovery change deployed yet/);
+  assert.match(report.baselines.find((b) => b.id === "pre-change").note, /PROVISIONAL, deployment pending/);
+  // Week on week and fixed-baseline comparisons.
+  const w1206 = report.weeks.find((w) => w.start === "2026-12-06");
+  assert.equal(w1206.weekOnWeek.clicks, "+203 (+2900.0%)");
+  assert.equal(w1206.vsBaselines.find((b) => b.id === "full-week").clicks, "+70 (+50.0%)");
+  assert.equal(report.weeks[0].weekOnWeek.clicks, "unavailable", "the first week has no previous week");
+  // Distinct URLs inside a cohort.
+  const tours = w1206.cohorts.find((c) => c.id === "tours");
+  assert.equal(tours.urlCount, 1, "URLs are normalised and de-duplicated");
+  assert.equal(tours.clicks, 4);
+  const md = renderMarkdown(report);
+  assert.match(md, /Clicks vs previous week/);
+  assert.match(md, /Clicks vs Full week 22-28 Nov/);
+  assert.match(md, /reason is unresolved/);
+  assert(!/NaN|Infinity|undefined/.test(md), "no broken numbers in the report");
+}
 
-// After a deployment: too early with one week, and the baseline moves.
-const deployed = buildReport({ ...config, changes: [{ pr: 9999, commit: "abc1234", deployedAt: "2026-12-06T10:00:00Z", summary: "fixture" }] }, data);
-assert.equal(deployed.baselines.find((b) => b.id === "pre-change").start, "2026-11-29");
-assert.match(deployed.status, /Too early: 1 complete final week/);
-assert.match(deployed.status, /Reassess between 2027-01-03 and 2027-01-17/);
+// --- deployment, Pacific Time, consecutive weeks and distinct URLs
+{
+  // 05:00 UTC Sunday 6 Dec is Saturday 5 Dec in Pacific Time: the week of 6 Dec
+  // is the first whole week after it, and the week holding the deploy day
+  // (29 Nov-5 Dec) is excluded, so the pre-change week is 22-28 Nov.
+  const early = buildReport({ ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }] }, data);
+  assert.equal(early.changes[0].deployDate, "2026-12-05");
+  assert.equal(early.baselines.find((b) => b.id === "pre-change").start, "2026-11-22");
+  assert.equal(early.checkpoint[0].start, "2026-12-06");
+  assert.match(early.status, /Initial review checkpoint reached: 4 consecutive/);
+  assert.match(early.status, /not a publishing-release gate/);
 
-const md = renderMarkdown(report);
-assert.match(md, /not deployed/);
-assert.match(md, /Position is a supporting measure only/);
-assert.match(md, /unavailable \(no valid join\)/);
-assert(!/NaN|Infinity|undefined/.test(md), "no broken numbers in the report");
-assert.match(md, /no later complete week to compare yet/, "a week is never compared with itself");
-assert.match(renderMarkdown(deployed), /## Latest week \(2026-12-06 to 2026-12-12\) against Pre-change week \(2026-11-29 to 2026-12-05\)/);
+  // 10:00 UTC is 6 Dec in Pacific Time: the week of 6 Dec contains the deploy,
+  // so the first whole week after it starts on 13 Dec.
+  const late = buildReport({ ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T10:00:00Z", summary: "x" }] }, data);
+  assert.equal(late.checkpoint[0].start, "2026-12-13", "a week containing the deployment never counts");
+  assert.equal(late.baselines.find((b) => b.id === "pre-change").start, "2026-11-29");
+
+  // Gains on one URL listed in two cohorts are one URL, not two.
+  const oneUrl = buildReport({
+    ...config,
+    cohorts: [{ id: "a", label: "A", urls: ["/tours/2027"] }, { id: "b", label: "B", urls: ["/tours/2027/"] }],
+    changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }]
+  }, data);
+  assert.match(oneUrl.checkpoint[0].detail, /1 distinct tracked URL/);
+  assert.match(oneUrl.status, /No sustained improvement/);
+
+  // A missing day in the middle week breaks the streak: no two consecutive weeks.
+  const gapChart = gscExport("gap", { exportedAt: "2027-01-10", chart: [
+    ...days("2026-11-15", "2026-11-28", 20, 4000), ...days("2026-11-29", "2026-12-05", 1, 200),
+    ...days("2026-12-06", "2026-12-12", 30, 5000),
+    ...days("2026-12-13", "2026-12-15", 30, 5000), ...days("2026-12-17", "2026-12-19", 30, 5000),
+    ...days("2026-12-20", "2026-12-26", 30, 5000)
+  ] });
+  const gapData = { ...data, exports: [gapChart, ...exportsMain.slice(1, 6)] };
+  const gap = buildReport({ ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }] }, gapData);
+  assert.deepEqual(gap.checkpoint.map((c) => c.qualifies), [true, false, true]);
+  assert.match(gap.status, /No sustained improvement/, "a gap breaks the streak");
+
+  // A preliminary week breaks it too.
+  const prelim = gscExport("prelim", { exportedAt: "2026-12-21", chart: [
+    ...days("2026-11-15", "2026-11-28", 20, 4000), ...days("2026-11-29", "2026-12-05", 1, 200),
+    ...days("2026-12-06", "2026-12-19", 30, 5000)
+  ] });
+  const prelimReport = buildReport({ ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }] }, { ...data, exports: [prelim, ...exportsMain.slice(1, 5)] });
+  assert.equal(prelimReport.weeks.find((w) => w.start === "2026-12-13").property.finality, "preliminary");
+  assert.match(prelimReport.status, /Too early: 1 complete final week/);
+}
+
+// --- #fragment rows are jump links in the same result: listed, never added
+{
+  const frag = gscExport("frag", { exportedAt: "2027-01-10", range: ["2026-12-27", "2027-01-02"], pages: [["/guides/a", 1, 100], ["/guides/a#reading-section-2", 0, 90], ["/guides/a#guideBuy2", 0, 70]] });
+  const r = buildReport({ ...config, cohorts: [{ id: "g", label: "G", urls: ["/guides/a"] }] }, { ...data, exports: [chart, frag] });
+  const c = r.weeks.at(-1).cohorts[0];
+  assert.equal(c.impressions, 100, "fragment rows are not double counted");
+  assert.equal(c.perUrl[0].jumpLinks.length, 2);
+  assert.match(renderMarkdown(r), /Jump-link rows \(same result, not added to totals\): \/guides\/a: #reading-section-2 90, #guideBuy2 70/);
+}
+
+// --- capped and incomplete page exports stay unavailable or explicitly partial
+{
+  const many = [["/tours/2027", 4, 120]];
+  for (let i = 0; i < GSC_ROW_CAP - 1; i += 1) many.push([`/x/${i}`, 0, 1]);
+  const capped = gscExport("capped", { exportedAt: "2027-01-10", range: ["2026-12-27", "2027-01-02"], pages: many });
+  const r = buildReport({ ...config, cohorts: [{ id: "mix", label: "Mix", urls: ["/tours/2027", "/not-listed"] }] }, { ...data, exports: [chart, capped] });
+  const c = r.weeks.find((w) => w.start === "2026-12-27").cohorts[0];
+  assert.equal(c.state, "partial");
+  assert.equal(c.impressions, null, "a capped cohort total is never presented as complete");
+  assert.equal(c.partialImpressions, 120);
+  assert.equal(c.perUrl.find((u) => u.url === "/not-listed").available, false);
+  assert.match(renderMarkdown(r), /partial: at least 120/);
+
+  write("gsc/blank/Filters.csv", `${WEB}Date,${fmtRange("2026-12-06", "2026-12-12")}\n`);
+  write("gsc/blank/Pages.csv", "Top pages,Clicks,Impressions,CTR,Position\nhttps://tourticketcompare.com/tours/2027,,120,,\n");
+  write("gsc/blank/export.json", JSON.stringify({ exportedAt: "2027-01-10" }));
+  const blank = readGscExport(path.join(tmp, "gsc/blank"));
+  const rb = buildReport({ ...config, cohorts: [{ id: "t", label: "T", urls: ["/tours/2027"] }] }, { ...data, exports: [chart, blank] });
+  const cb = rb.weeks.find((w) => w.start === "2026-12-06").cohorts[0];
+  assert.equal(cb.clicks, null, "a blank metric is unavailable, not zero");
+  assert.equal(cb.perUrl[0].reason, "metric missing in export");
+}
+
+// --- GA4 blocks
+{
+  const ga4File = write("ga4.csv", [
+    "# Start date: 20261129", "# End date: 20261202",
+    "Session primary channel group (Default channel group),Session source/medium,Sessions,Engaged sessions",
+    "Organic Search,google / organic,590,105", "",
+    "# Start date: 20261122", "# End date: 20261125",
+    "Session primary channel group (Default channel group),Session source/medium,Sessions,Engaged sessions",
+    "Organic Search,bing / organic,4,4", ""
+  ].join("\n"));
+  const ga = readGa4(ga4File);
+  assert.deepEqual(ga.get("2026-11-29..2026-12-02"), { sessions: 590, engagedSessions: 105 });
+  assert.deepEqual(ga.get("2026-11-22..2026-11-25"), { sessions: null, engagedSessions: null }, "no google / organic row: unavailable");
+}
 
 fs.rmSync(tmp, { recursive: true, force: true });
-console.log("search-recovery-tracker: parsing, weeks, missing data, zero baselines, mismatched filters and status rules passed");
+console.log("search-recovery-tracker: verified exports, per-source freshness, Pacific deploy dates, consecutive weeks, distinct URLs, capped/missing data, joins and comparisons passed");

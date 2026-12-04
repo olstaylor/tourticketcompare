@@ -161,6 +161,17 @@ async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sl
   throw lastError;
 }
 
+// Lookups per lane per run. The :47 pass over shows inside 48h is the small
+// one. Override with IMPACT_MAX_LOOKUPS_PER_RUN once Impact states its limit.
+const DEFAULT_LOOKUP_BUDGET = 900;
+const DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET = 300;
+function lookupBudget(options, env = process.env) {
+  if (options.maxLookups) return options.maxLookups;
+  const configured = Number(env?.IMPACT_MAX_LOOKUPS_PER_RUN);
+  if (Number.isInteger(configured) && configured >= 1) return configured;
+  return options.withinHours ? DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET : DEFAULT_LOOKUP_BUDGET;
+}
+
 function parseArgs(argv) {
   const options = { provider: "", apply: false, selfTest: false, limit: null, eventId: "", freshnessHours: DEFAULT_FRESHNESS_HOURS, database: "tourticketcompare-demand", remote: true, json: false };
   for (let i = 0; i < argv.length; i += 1) {
@@ -451,7 +462,16 @@ async function run(options, deps = {}) {
       provider: config.slug, database: options.database, remote: options.remote
     }) };
   }
-  const selected = selectEligible(events, artists, config, options, now);
+  const eligible = selectEligible(events, artists, config, options, now);
+  // Impact's Catalogs quota is shared by both lanes and runs out well below
+  // the roster size (about 1,450 lookups per lane per window on 2026-12-04,
+  // against 3,557 + 1,877 events). Look up a bounded slice per run instead of
+  // running into HTTP 429. Selection order is already priority shows first,
+  // then least recently checked, so the slice rotates through the roster and
+  // an event not reached now goes first next time.
+  const budget = options.eventId ? Infinity : lookupBudget(options, deps.env || process.env);
+  const selected = eligible.slice(0, budget);
+  if (selected.length < eligible.length) console.error(`::notice::${config.slug}: lookup budget ${budget} per run; ${eligible.length - selected.length} of ${eligible.length} eligible events wait for a later run`);
   const rows = [];
   const checks = [];
   const timingObservations = [];
@@ -589,6 +609,21 @@ async function selfTest() {
   assert.equal(isRetriableCatalogStatus(429), false, "a rate limit does not clear in the retry backoff");
   assert.equal(isRetriableCatalogStatus(404), false);
   assert.equal(isRetriableCatalogStatus(200), false);
+
+  // Lookup budget: a run looks up at most the budget, in selection order.
+  {
+    const cEvents = Array.from({ length: 30 }, (_, i) => ({ id: `c${i}`, artist_slug: "raye", artist_name: "RAYE", datetime_iso: "2027-07-09T19:00:00Z", ticketliquidator_url: `https://ticketliquidator.com/tickets/raye/c${i}`, provider_links: { "ticket-liquidator": { verified: true, event_id: `tl-c${i}` } } }));
+    const seen = [];
+    const budgeted = await run({ provider: "ticket-liquidator", apply: false, eventId: "", limit: null, freshnessHours: 6, database: "x", remote: true, maxLookups: 7 }, {
+      data: [cEvents, []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog(_c, id) { seen.push(id); return { ok: true, candidates: [] }; }
+    });
+    assert.equal(seen.length, 7, "the budget caps lookups per run");
+    assert.equal(budgeted.eligible, 7);
+    assert.equal(lookupBudget({}, {}), 900);
+    assert.equal(lookupBudget({ withinHours: 48 }, {}), 300);
+    assert.equal(lookupBudget({}, { IMPACT_MAX_LOOKUPS_PER_RUN: "120" }), 120);
+  }
 
   // Circuit breaker: a rate-limited lane stops and defers the rest instead of
   // hammering Impact with every remaining lookup.

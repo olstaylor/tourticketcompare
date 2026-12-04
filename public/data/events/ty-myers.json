@@ -331,6 +331,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396287",
+        "url": "https://www.ticketnetwork.com/en/p/8396287",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_pGkwLy4ye",
@@ -344,7 +351,8 @@
       "LIVE NATION CANADA-RBC"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396287"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m",
@@ -393,6 +401,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396288",
+        "url": "https://www.ticketnetwork.com/en/p/8396288",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4MGke0rJ_m",
@@ -413,7 +428,8 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-03-27T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396288"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozkpegkedyzce",
@@ -531,6 +547,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396289",
+        "url": "https://www.ticketnetwork.com/en/p/8396289",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk4VGkeggDUA",
@@ -544,7 +567,8 @@
       "AEG LIVE (CANADA)"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396289"
   },
   {
     "id": "tm-ty-myers-2027-toronto-1avzz_pgkzc_01m",

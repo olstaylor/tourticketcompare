@@ -344,6 +344,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399976",
+        "url": "https://www.ticketnetwork.com/en/p/8399976",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkd0SrQZ",
@@ -372,7 +379,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399976"
   },
   {
     "id": "tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5",
@@ -421,6 +429,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400078",
+        "url": "https://www.ticketnetwork.com/en/p/8400078",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b6iMTb5",
@@ -444,7 +459,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400078"
   },
   {
     "id": "tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz",
@@ -493,6 +509,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399977",
+        "url": "https://www.ticketnetwork.com/en/p/8399977",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpvGkeEmxYz",
@@ -520,7 +543,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399977"
   },
   {
     "id": "tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz",
@@ -569,6 +593,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400001",
+        "url": "https://www.ticketnetwork.com/en/p/8400001",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZkpvGkdtpyhZ",
@@ -576,7 +607,8 @@
     "status": "announced",
     "public_onsale_at": "2026-12-11T15:00:00Z",
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400001"
   },
   {
     "id": "tm-treaty-oak-revival-2027-hamilton-1avzz_9gkrnvix_",
@@ -707,6 +739,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399978",
+        "url": "https://www.ticketnetwork.com/en/p/8399978",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkBMW_ON",
@@ -749,7 +788,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-09T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399978"
   },
   {
     "id": "tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe",
@@ -798,6 +838,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399979",
+        "url": "https://www.ticketnetwork.com/en/p/8399979",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_9GkBxYSoE",
@@ -840,7 +887,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-10T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399979"
   },
   {
     "id": "tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns",
@@ -889,6 +937,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399980",
+        "url": "https://www.ticketnetwork.com/en/p/8399980",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9J3ZpNs",
@@ -916,7 +971,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399980"
   },
   {
     "id": "tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep",
@@ -965,6 +1021,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399981",
+        "url": "https://www.ticketnetwork.com/en/p/8399981",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bk4MUEp",
@@ -998,7 +1061,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981"
   },
   {
     "id": "tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun",
@@ -1047,6 +1111,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400005",
+        "url": "https://www.ticketnetwork.com/en/p/8400005",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpvGkeEYMun",
@@ -1084,7 +1155,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400005"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr",
@@ -1133,6 +1205,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399983",
+        "url": "https://www.ticketnetwork.com/en/p/8399983",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9DBJILr",
@@ -1170,7 +1249,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-05-14T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399983"
   },
   {
     "id": "tm-treaty-oak-revival-2027-george-vvg1hz_9dhambe",
@@ -1285,6 +1365,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399986",
+        "url": "https://www.ticketnetwork.com/en/p/8399986",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vjZ_9OeG7ITxS",
@@ -1317,7 +1404,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399986"
   },
   {
     "id": "tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8",
@@ -1366,6 +1454,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399988",
+        "url": "https://www.ticketnetwork.com/en/p/8399988",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpvGkeDsyD8",
@@ -1382,7 +1477,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399988"
   },
   {
     "id": "tm-treaty-oak-revival-2027-kanata-1kg8vpjzga57sha",
@@ -1511,6 +1607,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399989",
+        "url": "https://www.ticketnetwork.com/en/p/8399989",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b6oLSgi",
@@ -1543,7 +1646,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-06T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399989"
   },
   {
     "id": "tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur",
@@ -1592,6 +1696,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399992",
+        "url": "https://www.ticketnetwork.com/en/p/8399992",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdreCUr",
@@ -1649,7 +1760,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-17T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399992"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi",
@@ -1698,6 +1810,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399993",
+        "url": "https://www.ticketnetwork.com/en/p/8399993",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkd9RCGi",
@@ -1746,7 +1865,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-18T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993"
   },
   {
     "id": "tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa",
@@ -1795,6 +1915,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399996",
+        "url": "https://www.ticketnetwork.com/en/p/8399996",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b60ksxa",
@@ -1808,7 +1935,8 @@
         "start": "2026-12-09T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399996"
   },
   {
     "id": "tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9",
@@ -1857,6 +1985,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399997",
+        "url": "https://www.ticketnetwork.com/en/p/8399997",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bk0Cb-9",
@@ -1888,7 +2023,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399997"
   },
   {
     "id": "tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h",
@@ -1937,6 +2073,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399998",
+        "url": "https://www.ticketnetwork.com/en/p/8399998",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bkWfk0h",
@@ -1954,7 +2097,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2026-12-11T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399998"
   },
   {
     "id": "tm-treaty-oak-revival-2027-belfast-1azzkpvpof8ze8k",

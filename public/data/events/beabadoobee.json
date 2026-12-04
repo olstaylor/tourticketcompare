@@ -849,11 +849,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8094858",
-        "url": "https://www.ticketnetwork.com/en/p/8094858",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8094858",
@@ -870,7 +870,7 @@
       "Live Nation"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8094858",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8094858/beabadoobee-tickets-Fri-Dec-4-2026-Vorst-Nationaal"
   },
   {
@@ -939,7 +939,7 @@
         "event_id": "8094855",
         "url": "https://www.ticketnetwork.com/en/p/8094855",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -1020,7 +1020,7 @@
         "event_id": "8094856",
         "url": "https://www.ticketnetwork.com/en/p/8094856",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },

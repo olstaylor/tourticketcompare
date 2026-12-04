@@ -58,7 +58,7 @@
         "event_id": "8381239",
         "url": "https://www.ticketnetwork.com/en/p/8381239",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -130,7 +130,7 @@
         "event_id": "8329063",
         "url": "https://www.ticketnetwork.com/en/p/8329063",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -223,7 +223,7 @@
         "event_id": "8329064",
         "url": "https://www.ticketnetwork.com/en/p/8329064",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -317,7 +317,7 @@
         "event_id": "8329065",
         "url": "https://www.ticketnetwork.com/en/p/8329065",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -557,7 +557,7 @@
         "event_id": "8356991",
         "url": "https://www.ticketnetwork.com/en/p/8356991",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -638,7 +638,7 @@
         "event_id": "8329073",
         "url": "https://www.ticketnetwork.com/en/p/8329073",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -716,6 +716,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397571",
+        "url": "https://www.ticketnetwork.com/en/p/8397571",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1k_afEZF",
@@ -747,7 +754,8 @@
         "start": "2026-12-03T09:00:00Z",
         "end": "2026-12-04T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397571"
   },
   {
     "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kfvuuba",
@@ -796,6 +804,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397569",
+        "url": "https://www.ticketnetwork.com/en/p/8397569",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kfvuUba",
@@ -822,7 +837,8 @@
         "start": "2026-12-03T09:00:00Z",
         "end": "2026-12-04T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397569"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1k4m_jop",
@@ -871,6 +887,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397567",
+        "url": "https://www.ticketnetwork.com/en/p/8397567",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1k4M_JOp",
@@ -907,7 +930,8 @@
         "start": "2026-12-03T09:00:00Z",
         "end": "2026-12-04T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397567"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1kpf4b79",
@@ -1014,6 +1038,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397564",
+        "url": "https://www.ticketnetwork.com/en/p/8397564",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_9GkDXYDa6",
@@ -1046,6 +1077,7 @@
         "start": "2027-01-28T15:00:00Z",
         "end": "2027-01-29T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397564"
   }
 ]

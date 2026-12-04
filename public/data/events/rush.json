@@ -295,11 +295,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7510407",
-        "url": "https://www.ticketnetwork.com/en/p/7510407",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7510407",
@@ -324,7 +324,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7510407",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7510407/Rush-tickets-Thu-Dec-3-2026-Desert-Diamond-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/rush-glendale-tickets-12-3-2026/event/106999091"
   },
@@ -380,7 +380,7 @@
         "event_id": "7510112",
         "url": "https://www.ticketnetwork.com/en/p/7510112",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -455,7 +455,7 @@
         "event_id": "7503538",
         "url": "https://www.ticketnetwork.com/en/p/7503538",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -540,7 +540,7 @@
         "event_id": "7510114",
         "url": "https://www.ticketnetwork.com/en/p/7510114",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -625,7 +625,7 @@
         "event_id": "7503539",
         "url": "https://www.ticketnetwork.com/en/p/7503539",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -717,7 +717,7 @@
         "event_id": "7510406",
         "url": "https://www.ticketnetwork.com/en/p/7510406",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -809,7 +809,7 @@
         "event_id": "7756385",
         "url": "https://www.ticketnetwork.com/en/p/7756385",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -890,7 +890,7 @@
         "event_id": "7796479",
         "url": "https://www.ticketnetwork.com/en/p/7796479",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -973,7 +973,7 @@
         "event_id": "7796480",
         "url": "https://www.ticketnetwork.com/en/p/7796480",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1056,7 +1056,7 @@
         "event_id": "7752300",
         "url": "https://www.ticketnetwork.com/en/p/7752300",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1138,7 +1138,7 @@
         "event_id": "7763826",
         "url": "https://www.ticketnetwork.com/en/p/7763826",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1220,7 +1220,7 @@
         "event_id": "7756291",
         "url": "https://www.ticketnetwork.com/en/p/7756291",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1302,7 +1302,7 @@
         "event_id": "7756292",
         "url": "https://www.ticketnetwork.com/en/p/7756292",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1384,7 +1384,7 @@
         "event_id": "7785490",
         "url": "https://www.ticketnetwork.com/en/p/7785490",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1466,7 +1466,7 @@
         "event_id": "7756388",
         "url": "https://www.ticketnetwork.com/en/p/7756388",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1604,7 +1604,7 @@
         "event_id": "8357197",
         "url": "https://www.ticketnetwork.com/en/p/8357197",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1698,7 +1698,7 @@
         "event_id": "8357200",
         "url": "https://www.ticketnetwork.com/en/p/8357200",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1792,7 +1792,7 @@
         "event_id": "8357201",
         "url": "https://www.ticketnetwork.com/en/p/8357201",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1886,7 +1886,7 @@
         "event_id": "8357202",
         "url": "https://www.ticketnetwork.com/en/p/8357202",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1980,7 +1980,7 @@
         "event_id": "8357203",
         "url": "https://www.ticketnetwork.com/en/p/8357203",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2074,7 +2074,7 @@
         "event_id": "8366487",
         "url": "https://www.ticketnetwork.com/en/p/8366487",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2168,7 +2168,7 @@
         "event_id": "8366489",
         "url": "https://www.ticketnetwork.com/en/p/8366489",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2262,7 +2262,7 @@
         "event_id": "8366424",
         "url": "https://www.ticketnetwork.com/en/p/8366424",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2356,7 +2356,7 @@
         "event_id": "8366490",
         "url": "https://www.ticketnetwork.com/en/p/8366490",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2450,7 +2450,7 @@
         "event_id": "8366491",
         "url": "https://www.ticketnetwork.com/en/p/8366491",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

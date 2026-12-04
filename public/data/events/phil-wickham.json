@@ -195,18 +195,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8324868",
-        "url": "https://www.ticketnetwork.com/en/p/8324868",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "rZ7HnEZ1Afu7OV",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324868/Phil-Wickham-tickets-Thu-Dec-3-2026-Maranatha-Chapel",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324868",
+    "ticketnetwork_url": "",
     "genre": "Religious"
   },
   {
@@ -268,7 +268,7 @@
         "event_id": "8324869",
         "url": "https://www.ticketnetwork.com/en/p/8324869",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -338,7 +338,7 @@
         "event_id": "8324870",
         "url": "https://www.ticketnetwork.com/en/p/8324870",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },

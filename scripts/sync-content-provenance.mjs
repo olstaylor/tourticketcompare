@@ -104,6 +104,36 @@ const RENDER_CONTAINER = 'renderMainContent';
 // headings, link blocks — comes from here, so it is part of every guide's copy.
 const GUIDE_RENDER_BLOCK = 'if (route.type === "guide") {';
 
+// Slots in that shared branch that render only on some guides. A guide outside
+// a slot's gate always renders the slot empty, so the slot's text and position
+// are not part of that guide's copy: they are stripped before its fingerprint
+// is taken. Moving the buy-path panel therefore advances the "Updated" date of
+// the guides that show it and of no others. Each gate is read from the router,
+// so widening a gate changes the fingerprint of every guide it adds.
+export const GUIDE_ROUTE_GATED_SLOTS = [{ token: '${route.guideBuyHtml || ""}', gate: 'GUIDE_BUY_PATHS' }];
+
+// Scheme 1 fingerprinted the whole branch for every guide; scheme 2 applies the
+// gated-slot rule above. A guide recorded under scheme 1 migrates only when its
+// scheme-1 fingerprint still matches the current source, i.e. its copy did not
+// change; it keeps its date. Anything else is treated as a copy change.
+export const GUIDE_FINGERPRINT_SCHEME = 2;
+
+// Reads `export const NAME = new Set([...])` of string literals from the router.
+export function readPathSet(source, name) {
+  const match = String(source).match(new RegExp(`export const ${name} = new Set\\(\\[([\\s\\S]*?)\\]\\)`));
+  if (!match) return null;
+  return new Set([...match[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]));
+}
+
+// The guide branch as one guide sees it: gated slots it never renders removed.
+export function guideBlockForRoute(guideBody, routePath, gates) {
+  let block = guideBody;
+  for (const slot of GUIDE_ROUTE_GATED_SLOTS) {
+    if (!gates.get(slot.gate)?.has(routePath)) block = block.split(slot.token).join('');
+  }
+  return block;
+}
+
 /**
  * How to find each trust route's body copy inside renderMainContent().
  *
@@ -471,18 +501,28 @@ async function buildFingerprints() {
         `Fix GUIDE_RENDER_BLOCK rather than fingerprinting the wrong source.`
     );
   }
-  const guideRender = normalizeRenderSource(
-    [guideBody, ...collectCopyDependencies(declarations, guideBody)].join('\n')
-  );
+  const guideDependencies = collectCopyDependencies(declarations, guideBody);
+  const legacyGuideRender = normalizeRenderSource([guideBody, ...guideDependencies].join('\n'));
+  const gates = new Map();
+  for (const slot of GUIDE_ROUTE_GATED_SLOTS) {
+    if (!guideBody.includes(slot.token)) {
+      fail(`gated guide slot ${slot.token} is no longer in the guide render block. The renderer changed — update GUIDE_ROUTE_GATED_SLOTS.`);
+    }
+    const gate = readPathSet(routerSource, slot.gate);
+    if (!gate || !gate.size) fail(`could not read ${slot.gate} from functions/[[path]].js for the gated guide slot.`);
+    gates.set(slot.gate, gate);
+  }
 
   for (const routePath of guides.paths) {
     const metadata = extractMetadataEntry(guides.block, routePath);
     if (!metadata) fail(`guide route ${routePath} could not be fingerprinted`);
     const content = guideContentFingerprint(guidesContent[routePath]);
     if (!content) fail(`guide route ${routePath} has no entry in public/data/guides-content.json`);
+    const guideRender = normalizeRenderSource([guideBlockForRoute(guideBody, routePath, gates), ...guideDependencies].join('\n'));
     routes.set(routePath, {
       kind: 'guide',
       hash: hash(`${metadata} ${content} ${guideRender}`),
+      legacyHash: hash(`${metadata} ${content} ${legacyGuideRender}`),
       declared: declaredLastmod(guides.block, routePath),
       datePublished: declaredDatePublished(guides.block, routePath)
     });
@@ -579,6 +619,7 @@ async function run() {
   const recorded = state.routes && typeof state.routes === 'object' ? state.routes : {};
 
   const seeded = [];
+  const migrated = [];
   const changed = [];
   const unchanged = [];
   const removed = Object.keys(recorded).filter((routePath) => !routes.has(routePath));
@@ -586,21 +627,34 @@ async function run() {
   const nextRoutes = {};
   for (const [routePath, info] of routes) {
     const prior = recorded[routePath];
+    const scheme = info.kind === 'guide' ? { fingerprint_scheme: GUIDE_FINGERPRINT_SCHEME } : {};
+    if (info.kind === 'guide' && prior?.content_hash && (prior.fingerprint_scheme || 1) < GUIDE_FINGERPRINT_SCHEME) {
+      // Scheme migration: keep the date only if the copy is provably unchanged
+      // under the scheme the recorded fingerprint was taken with.
+      if (prior.content_hash === info.legacyHash) {
+        nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: prior.content_updated_at, ...scheme };
+        migrated.push(routePath);
+      } else {
+        nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: TODAY, ...scheme };
+        changed.push({ routePath, from: prior.content_updated_at, to: TODAY });
+      }
+      continue;
+    }
     if (!prior || !prior.content_hash) {
       // Seed: adopt the date that is already published rather than asserting a
       // review today. Falls back to today only for a route that has never had
       // a date at all.
       const date = ISO_DATE.test(String(info.declared || '')) ? info.declared : TODAY;
-      nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: date };
+      nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: date, ...scheme };
       seeded.push({ routePath, date });
       continue;
     }
     if (prior.content_hash === info.hash) {
-      nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: prior.content_updated_at };
+      nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: prior.content_updated_at, ...scheme };
       unchanged.push(routePath);
       continue;
     }
-    nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: TODAY };
+    nextRoutes[routePath] = { content_hash: info.hash, content_updated_at: TODAY, ...scheme };
     changed.push({ routePath, from: prior.content_updated_at, to: TODAY });
   }
 
@@ -626,6 +680,12 @@ async function run() {
       problems.push(
         `${changed.length} route(s) have edited copy with a stale published date:\n` +
           changed.map((c) => `    ${c.routePath}  (published ${c.from})`).join('\n')
+      );
+    }
+    if (migrated.length) {
+      problems.push(
+        `${migrated.length} guide(s) carry a fingerprint from an older scheme (dates are kept on migration):\n` +
+          migrated.map((r) => `    ${r}`).join('\n')
       );
     }
     if (seeded.length) {
@@ -701,6 +761,9 @@ async function run() {
   if (seeded.length) {
     console.log(`\n  Seeded ${seeded.length} route(s) at their already-published date (no date moved):`);
     for (const s of seeded) console.log(`    ${s.date}  ${s.routePath}`);
+  }
+  if (migrated.length) {
+    console.log(`\n  Migrated ${migrated.length} guide fingerprint(s) to scheme ${GUIDE_FINGERPRINT_SCHEME}; copy unchanged, dates kept.`);
   }
   if (changed.length) {
     console.log(`\n  Copy changed — date advanced on ${changed.length} route(s):`);

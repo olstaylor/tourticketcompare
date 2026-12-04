@@ -126,8 +126,9 @@ function isRetriableD1WriteError(error) {
 // isCatalogProxyRejection reports — and a refusal that survives every attempt
 // is returned as it stands, so it still counts as a failure and still reds the
 // run. What changes is only that a blip no longer speaks for the lane.
+// 424 is the catalog proxy's "upstream failed" status (it replaced 502, which Cloudflare masks).
 function isRetriableCatalogStatus(status) {
-  return status === 429 || (status >= 500 && status <= 599);
+  return status === 429 || status === 424 || (status >= 500 && status <= 599);
 }
 
 async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))) {

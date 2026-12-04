@@ -280,6 +280,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402500",
+        "url": "https://www.ticketnetwork.com/en/p/8402500",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWmfH8",
@@ -302,7 +309,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-03-06T01:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402500"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -351,6 +359,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402501",
+        "url": "https://www.ticketnetwork.com/en/p/8402501",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWnVH7",
@@ -373,7 +388,8 @@
         "start": "2026-12-10T19:00:00Z",
         "end": "2027-03-07T01:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402501"
   },
   {
     "id": "tm-ella-langley-2027-phoenix-1a_zkpegked5gjk",
@@ -422,6 +438,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402502",
+        "url": "https://www.ticketnetwork.com/en/p/8402502",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpeGkeD5gJK",
@@ -444,7 +467,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-03-12T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402502"
   },
   {
     "id": "tm-ella-langley-2027-vancouver-1aozkpegkddcfsm",
@@ -493,13 +517,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402533",
+        "url": "https://www.ticketnetwork.com/en/p/8402533",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkddcFSm",
     "timezone": "America/Vancouver",
     "status": "announced",
     "public_onsale_at": "2026-12-10T19:00:00Z",
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402533"
   },
   {
     "id": "tm-ella-langley-2027-portland-vvg1hz_b6duuvf",
@@ -548,6 +580,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402503",
+        "url": "https://www.ticketnetwork.com/en/p/8402503",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b6dUUvf",
@@ -565,7 +604,8 @@
         "start": "2026-12-10T19:00:00Z",
         "end": "2027-03-13T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402503"
   },
   {
     "id": "tm-ella-langley-2027-tacoma-vvg1hz_b1cies3",
@@ -614,6 +654,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402504",
+        "url": "https://www.ticketnetwork.com/en/p/8402504",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b1cIES3",
@@ -624,7 +671,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402504"
   },
   {
     "id": "tm-ella-langley-2027-sacramento-g5vyz_b52esfm",
@@ -673,6 +721,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402506",
+        "url": "https://www.ticketnetwork.com/en/p/8402506",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b52esFm",
@@ -683,7 +738,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402506"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv",
@@ -732,6 +788,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402508",
+        "url": "https://www.ticketnetwork.com/en/p/8402508",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYOzyv",
@@ -749,7 +812,8 @@
         "start": "2026-12-10T19:00:00Z",
         "end": "2027-03-27T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402508"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyxzyk",
@@ -798,6 +862,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402509",
+        "url": "https://www.ticketnetwork.com/en/p/8402509",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYxzyK",
@@ -815,7 +886,8 @@
         "start": "2026-12-10T21:00:00Z",
         "end": "2027-03-28T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402509"
   },
   {
     "id": "tm-ella-langley-2027-pittsburgh-16vbz_b1bg7wviw",
@@ -864,6 +936,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402511",
+        "url": "https://www.ticketnetwork.com/en/p/8402511",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_b1bG7WVIw",
@@ -873,7 +952,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402511"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -922,6 +1002,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402513",
+        "url": "https://www.ticketnetwork.com/en/p/8402513",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16dZZ_bFdG7XyZF",
@@ -938,7 +1025,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-04-09T23:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402513"
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -987,6 +1075,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402515",
+        "url": "https://www.ticketnetwork.com/en/p/8402515",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_bkfG7WUKr",
@@ -1003,7 +1098,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2027-04-11T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402515"
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -1052,6 +1148,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402517",
+        "url": "https://www.ticketnetwork.com/en/p/8402517",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b6rZ2-w",
@@ -1061,7 +1164,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402517"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -1110,6 +1214,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402519",
+        "url": "https://www.ticketnetwork.com/en/p/8402519",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpeGkeV_AUu",
@@ -1120,7 +1231,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402519"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -1169,6 +1281,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402521",
+        "url": "https://www.ticketnetwork.com/en/p/8402521",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaNE-Y",
@@ -1179,7 +1298,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402521"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -1228,6 +1348,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402522",
+        "url": "https://www.ticketnetwork.com/en/p/8402522",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaXEtJ",
@@ -1238,7 +1365,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402522"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -1287,6 +1415,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402524",
+        "url": "https://www.ticketnetwork.com/en/p/8402524",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGVgCa",
@@ -1308,7 +1443,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2027-05-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402524"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -1357,6 +1493,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402526",
+        "url": "https://www.ticketnetwork.com/en/p/8402526",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGUACh",
@@ -1378,7 +1521,8 @@
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-05-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402526"
   },
   {
     "id": "tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s",
@@ -1427,6 +1571,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402530",
+        "url": "https://www.ticketnetwork.com/en/p/8402530",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpvGkde8s3S",
@@ -1437,7 +1588,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402530"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -1486,6 +1638,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402531",
+        "url": "https://www.ticketnetwork.com/en/p/8402531",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpvGkeybVLp",
@@ -1496,6 +1655,7 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402531"
   }
 ]

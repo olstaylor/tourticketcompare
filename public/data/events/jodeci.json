@@ -1392,11 +1392,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8167878",
-        "url": "https://www.ticketnetwork.com/en/p/8167878",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17FZv0G62rrJ3c3",
@@ -1407,7 +1407,7 @@
     ],
     "genre": "R&B",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167878/Jodeci-tickets-Thu-Dec-3-2026-Concert-Hall-at-the-BJCC",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8167878"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-jodeci-2026-lake-charles-g5viz_2mnhtb3",
@@ -1461,7 +1461,7 @@
         "event_id": "8167887",
         "url": "https://www.ticketnetwork.com/en/p/8167887",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1531,7 +1531,7 @@
         "event_id": "8167879",
         "url": "https://www.ticketnetwork.com/en/p/8167879",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1670,7 +1670,7 @@
         "event_id": "8167881",
         "url": "https://www.ticketnetwork.com/en/p/8167881",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1751,7 +1751,7 @@
         "event_id": "8167882",
         "url": "https://www.ticketnetwork.com/en/p/8167882",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1836,7 +1836,7 @@
         "event_id": "8167883",
         "url": "https://www.ticketnetwork.com/en/p/8167883",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1916,7 +1916,7 @@
         "event_id": "8173206",
         "url": "https://www.ticketnetwork.com/en/p/8173206",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1989,7 +1989,7 @@
         "event_id": "8167884",
         "url": "https://www.ticketnetwork.com/en/p/8167884",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2070,7 +2070,7 @@
         "event_id": "8167885",
         "url": "https://www.ticketnetwork.com/en/p/8167885",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2151,7 +2151,7 @@
         "event_id": "8231624",
         "url": "https://www.ticketnetwork.com/en/p/8231624",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2232,7 +2232,7 @@
         "event_id": "8167859",
         "url": "https://www.ticketnetwork.com/en/p/8167859",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2314,7 +2314,7 @@
         "event_id": "8167860",
         "url": "https://www.ticketnetwork.com/en/p/8167860",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2389,7 +2389,7 @@
         "event_id": "8167863",
         "url": "https://www.ticketnetwork.com/en/p/8167863",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2471,7 +2471,7 @@
         "event_id": "8165300",
         "url": "https://www.ticketnetwork.com/en/p/8165300",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2558,7 +2558,7 @@
         "event_id": "8167861",
         "url": "https://www.ticketnetwork.com/en/p/8167861",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -65,7 +65,7 @@
         "event_id": "8223803",
         "url": "https://www.ticketnetwork.com/en/p/8223803",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -154,7 +154,7 @@
         "event_id": "8223802",
         "url": "https://www.ticketnetwork.com/en/p/8223802",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -243,7 +243,7 @@
         "event_id": "8194445",
         "url": "https://www.ticketnetwork.com/en/p/8194445",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -332,7 +332,7 @@
         "event_id": "8194446",
         "url": "https://www.ticketnetwork.com/en/p/8194446",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -421,7 +421,7 @@
         "event_id": "8194447",
         "url": "https://www.ticketnetwork.com/en/p/8194447",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -1412,7 +1412,7 @@
         "event_id": "8330023",
         "url": "https://www.ticketnetwork.com/en/p/8330023",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -1487,7 +1487,7 @@
         "event_id": "8392537",
         "url": "https://www.ticketnetwork.com/en/p/8392537",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1573,7 +1573,7 @@
         "event_id": "8392538",
         "url": "https://www.ticketnetwork.com/en/p/8392538",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1659,7 +1659,7 @@
         "event_id": "8392539",
         "url": "https://www.ticketnetwork.com/en/p/8392539",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1745,7 +1745,7 @@
         "event_id": "8392540",
         "url": "https://www.ticketnetwork.com/en/p/8392540",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1831,7 +1831,7 @@
         "event_id": "8397280",
         "url": "https://www.ticketnetwork.com/en/p/8397280",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1925,7 +1925,7 @@
         "event_id": "8397281",
         "url": "https://www.ticketnetwork.com/en/p/8397281",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2019,7 +2019,7 @@
         "event_id": "8397285",
         "url": "https://www.ticketnetwork.com/en/p/8397285",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2211,7 +2211,7 @@
         "event_id": "8397291",
         "url": "https://www.ticketnetwork.com/en/p/8397291",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2315,7 +2315,7 @@
         "event_id": "8397292",
         "url": "https://www.ticketnetwork.com/en/p/8397292",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2419,7 +2419,7 @@
         "event_id": "8397294",
         "url": "https://www.ticketnetwork.com/en/p/8397294",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2688,6 +2688,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397361",
+        "url": "https://www.ticketnetwork.com/en/p/8397361",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl-O1zV",
@@ -2701,7 +2708,8 @@
         "start": "2026-12-01T13:00:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397361"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkl03ldz",
@@ -2750,6 +2758,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397362",
+        "url": "https://www.ticketnetwork.com/en/p/8397362",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl03ldZ",
@@ -2763,7 +2778,8 @@
         "start": "2026-12-01T13:00:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397362"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkljmh2s",
@@ -2812,6 +2828,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397363",
+        "url": "https://www.ticketnetwork.com/en/p/8397363",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklJmh2s",
@@ -2825,7 +2848,8 @@
         "start": "2026-12-01T13:00:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397363"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkltfdjk",
@@ -2874,6 +2898,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8397364",
+        "url": "https://www.ticketnetwork.com/en/p/8397364",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkltfDjk",
@@ -2887,7 +2918,8 @@
         "start": "2026-12-01T13:00:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397364"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklludxb",
@@ -3220,6 +3252,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399661",
+        "url": "https://www.ticketnetwork.com/en/p/8399661",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kO-ANof",
@@ -3251,7 +3290,8 @@
         "start": "2026-12-02T11:30:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399661"
   },
   {
     "id": "tm-backstreet-boys-2027-munich-z698xzc2z16vpeefgs",
@@ -3300,6 +3340,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399699",
+        "url": "https://www.ticketnetwork.com/en/p/8399699",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vPEeFGs",
@@ -3331,6 +3378,7 @@
         "start": "2026-12-02T11:30:00Z",
         "end": "2026-12-04T11:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399699"
   }
 ]

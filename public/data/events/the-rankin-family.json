@@ -58,7 +58,7 @@
         "event_id": "8370370",
         "url": "https://www.ticketnetwork.com/en/p/8370370",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -135,7 +135,7 @@
         "event_id": "8370534",
         "url": "https://www.ticketnetwork.com/en/p/8370534",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -212,7 +212,7 @@
         "event_id": "8372058",
         "url": "https://www.ticketnetwork.com/en/p/8372058",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -473,7 +473,7 @@
         "event_id": "8370341",
         "url": "https://www.ticketnetwork.com/en/p/8370341",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -549,7 +549,7 @@
         "event_id": "8372070",
         "url": "https://www.ticketnetwork.com/en/p/8372070",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -624,7 +624,7 @@
         "event_id": "8370417",
         "url": "https://www.ticketnetwork.com/en/p/8370417",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -699,7 +699,7 @@
         "event_id": "8372071",
         "url": "https://www.ticketnetwork.com/en/p/8372071",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -764,10 +764,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367720",
+        "url": "https://www.ticketnetwork.com/en/p/8367720",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA73Z",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367720"
   }
 ]

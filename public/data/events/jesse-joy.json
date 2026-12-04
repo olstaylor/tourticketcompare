@@ -829,7 +829,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-diego-california-04-18-2027/event/0A006553D964B840",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -896,11 +896,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-04-11T06:55:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-25T20:45:00Z",
-        "end": "2026-12-03T07:59:00Z"
       }
     ]
   },
@@ -920,7 +915,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-phoenix-arizona-04-23-2027/event/19006557BCC892F0",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -997,11 +992,6 @@
         "name": "Holiday Offer",
         "start": "2026-11-23T17:00:00Z",
         "end": "2026-12-12T05:00:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-25T21:00:00Z",
-        "end": "2026-12-03T06:59:00Z"
       }
     ]
   },
@@ -1243,7 +1233,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-hidalgo-texas-05-01-2027/event/3A006556E2018A54",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1314,11 +1304,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T15:00:00Z",
         "end": "2027-04-24T04:55:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-12-01T16:00:00Z",
-        "end": "2026-12-03T05:59:00Z"
       }
     ]
   },

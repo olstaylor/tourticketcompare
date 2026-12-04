@@ -1249,7 +1249,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1298,38 +1298,6 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Artist ViZ Fanclub Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Priority from O2",
-        "start": "2026-12-02T12:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Cuffe & Taylor Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-scarborough-scarborough-open-air-theatre-26-5-2027/event/107689478"
   },
   {
@@ -1785,7 +1753,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1834,23 +1802,6 @@
     ],
     "ticket_limit": 9,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "ViZ FanClub Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-02T12:00:00Z",
-        "end": "2026-12-03T22:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-belfast-ormeau-park-5-6-2027/event/107689600"
   },
   {
@@ -1869,7 +1820,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1909,34 +1860,7 @@
     "organizer_names": [
       "Live Nation"
     ],
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Band VIP Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-03T08:00:00Z"
-      },
-      {
-        "name": "ViZ FanClub Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-03T08:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-03T08:00:00Z"
-      },
-      {
-        "name": "Mastercard® Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-03T08:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-03T08:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7",
@@ -1954,7 +1878,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2002,23 +1926,6 @@
       "Mojo Concerts"
     ],
     "genre": "Alternative",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-03T21:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-03T21:00:00Z"
-      },
-      {
-        "name": "MOJO Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-03T21:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-amsterdam-ziggo-dome-18-6-2027/event/107688325"
   }
 ]

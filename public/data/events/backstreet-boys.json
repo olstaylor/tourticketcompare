@@ -2487,7 +2487,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-17-04-2027/event/1400657E97953869",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2523,7 +2523,38 @@
     "ticketmaster_discovery_event_id": "1Av8Z_9GkB9PK-t",
     "timezone": "America/Mexico_City",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z"
+    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Venta Backstreet Army Fan Club",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2026-12-08T05:00:00Z"
+      },
+      {
+        "name": "Venta Backstreet Army Fan Club Paq VIP",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2026-12-08T05:00:00Z"
+      },
+      {
+        "name": "Preventa Banamex",
+        "start": "2026-12-09T20:00:00Z",
+        "end": "2026-12-10T05:00:00Z"
+      },
+      {
+        "name": "Preventa Banamex Paquetes VIP",
+        "start": "2026-12-09T20:00:00Z",
+        "end": "2026-12-10T05:00:00Z"
+      },
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-04-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckep",
@@ -2541,7 +2572,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-18-04-2027/event/1400657E98B539E5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2577,7 +2608,38 @@
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcKEP",
     "timezone": "America/Mexico_City",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z"
+    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Venta Backstreet Army Fan Club",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2026-12-08T05:00:00Z"
+      },
+      {
+        "name": "Venta Backstreet Army Fan Club Paq VIP",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2026-12-08T05:00:00Z"
+      },
+      {
+        "name": "Preventa Banamex",
+        "start": "2026-12-09T20:00:00Z",
+        "end": "2026-12-10T05:00:00Z"
+      },
+      {
+        "name": "Preventa Banamex Paquetes VIP",
+        "start": "2026-12-09T20:00:00Z",
+        "end": "2026-12-10T05:00:00Z"
+      },
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-04-19T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkl-o1zv",
@@ -2595,7 +2657,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-06-2027/event/3500657AE180AE34",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2631,7 +2693,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl-O1zV",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-01T13:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkl03ldz",
@@ -2649,7 +2719,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-06-2027/event/3500657AE44AB0C0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2685,7 +2755,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl03ldZ",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-01T13:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkljmh2s",
@@ -2703,7 +2781,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-16-06-2027/event/3500657AE6B9B3F1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2739,7 +2817,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GklJmh2s",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-01T13:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkltfdjk",
@@ -2757,7 +2843,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-18-06-2027/event/3500657AE953B706",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2793,7 +2879,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GkltfDjk",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-01T13:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklludxb",
@@ -2811,7 +2905,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-19-06-2027/event/3500657AEB37B8BA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2847,7 +2941,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GklluDxB",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-04T10:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklca5iv",
@@ -2865,7 +2967,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-20-06-2027/event/3500657AED14BA34",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2901,7 +3003,15 @@
     "ticketmaster_discovery_event_id": "1AdfZ_9GklcA5IV",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z"
+    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-04T10:00:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-amsterdam-z698xzbpz1kbg8ax3",
@@ -2919,8 +3029,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/backstreet-boys-into-the-millennium-homecoming-tickets/635409892?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "635409892",
@@ -2955,7 +3065,28 @@
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kbg8ax3",
     "timezone": "Europe/Amsterdam",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z"
+    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-03T09:15:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-03T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "MOJO Presale",
+        "start": "2026-12-03T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-zurich-z698xzu3z16vpo08qw",
@@ -2973,8 +3104,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1591910772?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1591910772",
@@ -3009,7 +3140,38 @@
     "ticketmaster_discovery_event_id": "Z698xZu3Z16vpo08qw",
     "timezone": "Europe/Zurich",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z"
+    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "organizer_names": [
+      "Live Nation Schweiz AG"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "Sunrise Priority Tickets",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "Supercard/Scoop Prio Tickets",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      },
+      {
+        "name": "TWINT Prio Tickets",
+        "start": "2026-12-02T11:00:00Z",
+        "end": "2026-12-04T10:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-hamburg-z698xzc2z1ko-anof",
@@ -3027,8 +3189,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/821163454?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "821163454",
@@ -3063,7 +3225,33 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kO-ANof",
     "timezone": "Europe/Berlin",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z"
+    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "PayPal Prio Tickets",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "Telekom Prio Tickets",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-munich-z698xzc2z16vpeefgs",
@@ -3081,8 +3269,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1967088331?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1967088331",
@@ -3117,6 +3305,32 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vPEeFGs",
     "timezone": "Europe/Berlin",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z"
+    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "PayPal Prio Tickets",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "Telekom Prio Tickets",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-02T11:30:00Z",
+        "end": "2026-12-04T11:00:00Z"
+      }
+    ]
   }
 ]

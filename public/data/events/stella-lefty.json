@@ -1115,7 +1115,7 @@
     "vividseats_url": "https://www.vividseats.com/stella-lefty-tickets-montreal-mtelus-1-15-2027--concerts-pop/production/7473897",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/stella-lefty-long-way-home-tour-montreal-quebec-01-15-2027/event/310065139B293F7D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1172,6 +1172,11 @@
         "name": "Forfait VIP Package",
         "start": "2026-08-28T14:00:00Z",
         "end": "2027-01-11T17:00:00Z"
+      },
+      {
+        "name": "Offre Assise / Seated Offer",
+        "start": "2026-12-07T18:00:00Z",
+        "end": "2027-01-16T03:00:00Z"
       }
     ],
     "organizer_names": [

@@ -2397,8 +2397,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/five-finger-death-punch-%7C-sky-lounge-tickets/268730713?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "268730713",
@@ -2432,6 +2432,10 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kaIjYjK",
     "timezone": "Europe/Amsterdam",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation Venues Netherlands BV Afas Live"
+    ],
+    "genre": "Metal"
   }
 ]

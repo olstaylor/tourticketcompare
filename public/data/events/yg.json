@@ -244,7 +244,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -280,6 +280,33 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpvGkdSAiq2",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z"
+    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Hip-Hop/Rap",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-03T18:00:00Z",
+        "end": "2026-12-04T07:59:00Z"
+      },
+      {
+        "name": "Intuit Dome Presale",
+        "start": "2026-12-03T18:00:00Z",
+        "end": "2026-12-04T07:59:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-03T18:00:00Z",
+        "end": "2026-12-04T07:59:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-04T18:00:00Z",
+        "end": "2027-02-05T07:59:00Z"
+      }
+    ]
   }
 ]

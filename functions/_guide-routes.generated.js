@@ -20,7 +20,7 @@ export const GUIDE_ROUTES = {
     description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/vivid-seats-vs-ticketmaster": {
     title: "Vivid Seats vs Ticketmaster 2026: Fees and Which Is Better",
@@ -29,7 +29,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-08-20",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/ticketmaster-vs-seatgeek-vs-vivid-seats": {
     title: "Ticketmaster vs SeatGeek vs Vivid Seats: Which to Use",
@@ -38,7 +38,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["seatgeek","vivid-seats"],
     datePublished: "2026-06-11",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/seatgeek-vs-ticketmaster": {
     title: "SeatGeek vs Ticketmaster 2026: Fees and Prices Compared",
@@ -47,7 +47,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","seatgeek"],
     datePublished: "2026-07-13",
-    lastmod: "2026-11-22"
+    lastmod: "2026-12-04"
   },
   "/guides/ticketnetwork-vs-ticketmaster": {
     title: "TicketNetwork vs Ticketmaster: Which Should You Use?",
@@ -56,7 +56,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","ticketnetwork"],
     datePublished: "2026-08-19",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/how-to-avoid-overpaying-for-concert-tickets": {
     title: "How to Find Cheap Concert Tickets Without Overpaying",
@@ -64,7 +64,7 @@ export const GUIDE_ROUTES = {
     description: "Compare ticket sites side by side to find cheap concert tickets, then check final fees, seat location, seller terms and delivery timing before you buy.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/when-is-the-best-time-to-buy-concert-tickets": {
     title: "When to Buy Concert Tickets | TourTicketCompare",
@@ -72,7 +72,7 @@ export const GUIDE_ROUTES = {
     description: "Learn how to choose when to buy concert tickets by weighing certainty, seat choice, group seating, budget, delivery timing, provider terms, and risk tolerance.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/primary-vs-resale-concert-tickets": {
     title: "Primary vs Resale Concert Tickets: Which to Buy?",
@@ -80,7 +80,7 @@ export const GUIDE_ROUTES = {
     description: "Primary tickets come from the official seller, resale from someone else. How they differ on price, seats, fees, delivery and protection, and which to pick.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-29"
+    lastmod: "2026-12-04"
   },
   "/guides/how-to-avoid-ticket-scams": {
     title: "How to Avoid Ticket Scams | TourTicketCompare",
@@ -88,7 +88,7 @@ export const GUIDE_ROUTES = {
     description: "Learn how to spot fraudulent ticket sellers, fake platforms, counterfeit tickets, and scam tactics. Use verified platforms and protect yourself at checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/why-ticket-prices-change": {
     title: "Why Do Concert Ticket Prices Change? | TourTicketCompare",
@@ -96,7 +96,7 @@ export const GUIDE_ROUTES = {
     description: "Learn why concert ticket totals can change because of onsale demand, provider pricing methods, resale seller decisions, fees, seat details, delivery, and terms.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/ticketmaster-vs-stubhub": {
     title: "Ticketmaster vs StubHub: Compare Safely | TourTicketCompare",
@@ -104,7 +104,7 @@ export const GUIDE_ROUTES = {
     description: "Compare Ticketmaster and StubHub by checking event source, ticket type, final totals, delivery timing, and provider terms before checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/seatgeek-promo-code-guide": {
     title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
@@ -113,7 +113,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","seatgeek"],
     datePublished: "2026-06-11",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/concert-ticket-fees-explained": {
     title: "Concert Ticket Fees Explained: What to Check",
@@ -121,7 +121,7 @@ export const GUIDE_ROUTES = {
     description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-29"
+    lastmod: "2026-12-04"
   },
   "/guides/ticket-delivery-and-transfer-timing": {
     title: "Ticket Delivery & Transfer Timing | TourTicketCompare",
@@ -129,7 +129,7 @@ export const GUIDE_ROUTES = {
     description: "Learn how to check ticket delivery methods and transfer timing so checkout terms match your travel and event plans.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/how-resale-ticket-pricing-works": {
     title: "How Resale Ticket Pricing Works and Why It Varies",
@@ -137,7 +137,7 @@ export const GUIDE_ROUTES = {
     description: "Who sets a resale price, why the asking price is not your final total, why prices are hard to time and how to judge a listing before checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-29"
+    lastmod: "2026-12-04"
   },
   "/guides/how-to-prepare-for-a-ticket-onsale": {
     title: "How to Prepare for a Concert Onsale | TourTicketCompare",
@@ -145,7 +145,7 @@ export const GUIDE_ROUTES = {
     description: "Practical pre-onsale and onsale-day routine for major concert tickets, covering presales, account setup, queues, listing checks, and what to do if you miss out.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/how-to-read-a-ticket-listing": {
     title: "How to Read a Concert Ticket Listing | TourTicketCompare",
@@ -153,7 +153,7 @@ export const GUIDE_ROUTES = {
     description: "Learn how to read concert ticket listings by checking section, row, seat, listing notes, ticket type, delivery method, and cross-checks before checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/what-to-do-if-a-concert-is-postponed-or-cancelled": {
     title: "Concert Postponed or Cancelled | TourTicketCompare",
@@ -161,7 +161,7 @@ export const GUIDE_ROUTES = {
     description: "Learn what to check if a concert is postponed, rescheduled, or cancelled, including provider updates, refunds, transfers, resale rules, and ticket delivery.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/seatgeek-vs-stubhub": {
     title: "SeatGeek vs StubHub: Which Is Cheaper or Safer?",
@@ -169,7 +169,7 @@ export const GUIDE_ROUTES = {
     description: "Neither is cheaper or safer for every event. Both are resale marketplaces with buyer protection. Compare fees, protection, delivery and cancelled shows.",
     fullContent: true,
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/vivid-seats-vs-seatgeek": {
     title: "Vivid Seats vs SeatGeek: Which Is Cheaper?",
@@ -178,7 +178,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["vivid-seats","seatgeek"],
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/vivid-seats-vs-stubhub": {
     title: "Vivid Seats vs StubHub: Which Is Cheaper or Better?",
@@ -186,7 +186,7 @@ export const GUIDE_ROUTES = {
     description: "Both are resale marketplaces where sellers set the price, so the lower one depends on the listing. Guarantees, cancelled shows, delivery and which StubHub site.",
     fullContent: true,
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/is-vivid-seats-legit": {
     title: "Is Vivid Seats Legit? Is It Safe to Buy From?",
@@ -195,7 +195,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-09-25",
-    lastmod: "2026-11-29"
+    lastmod: "2026-12-04"
   },
   "/guides/is-seatgeek-legit": {
     title: "Is SeatGeek Legit? What Buyer Protection Covers",
@@ -204,7 +204,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","seatgeek"],
     datePublished: "2026-09-25",
-    lastmod: "2026-12-02"
+    lastmod: "2026-12-04"
   },
   "/guides/is-ticket-liquidator-legit": {
     title: "Is Ticket Liquidator Legit? Guarantee and Refunds",
@@ -213,7 +213,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","ticket-liquidator"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/is-ticketnetwork-legit": {
     title: "Is TicketNetwork Legit? Guarantee, Fees and Refunds",
@@ -222,7 +222,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","ticketnetwork"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-04"
   },
   "/guides/no-tickets-left-on-ticketmaster": {
     title: "No Tickets Left on Ticketmaster? What to Do Next",
@@ -231,7 +231,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["seatgeek","vivid-seats"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/stubhub-international-explained": {
     title: "StubHub International: Why a US Show Opens stubhub.ie",
@@ -240,7 +240,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","stubhub-international"],
     datePublished: "2026-09-25",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   },
   "/guides/vivid-seats-promo-codes-and-fees": {
     title: "Vivid Seats Promo Codes and Fees Explained",
@@ -249,7 +249,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-04"
   }
 };
 
@@ -271,5 +271,5 @@ export const PRICE_GUIDE_FALLBACK = {
   description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
   fullContent: true,
   datePublished: "2026-06-11",
-  lastmod: "2026-11-26"
+  lastmod: "2026-12-04"
 };

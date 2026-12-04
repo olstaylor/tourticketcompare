@@ -9062,7 +9062,7 @@
     "country": "United States Of America",
     "city": "Las Vegas",
     "venue": "Michelob Ultra Arena",
-    "datetime_iso": "2026-11-12T04:00:00Z",
+    "datetime_iso": "2027-03-20T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
     "status": "on-sale"
@@ -40814,7 +40814,7 @@
     "country": "Australia",
     "city": "Olympic Park",
     "venue": "ENGIE Stadium",
-    "datetime_iso": "2026-12-14T06:00:00Z",
+    "datetime_iso": "2026-12-14T06:30:00Z",
     "timezone": "Australia/Sydney",
     "tour_name": "World Tour 2026",
     "status": "on-sale"
@@ -73229,7 +73229,7 @@
     "datetime_iso": "2027-08-07T12:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-mon-laferte-2027-ciudad-de-mexico-1afzk4sgkdyerbz",
@@ -75305,7 +75305,7 @@
     "datetime_iso": "2027-06-14T18:00:00Z",
     "timezone": "Europe/Prague",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gknxkhhb",
@@ -75317,7 +75317,7 @@
     "datetime_iso": "2027-03-17T09:00:00Z",
     "timezone": "Australia/Melbourne",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc6",
@@ -75329,7 +75329,7 @@
     "datetime_iso": "2027-03-19T09:00:00Z",
     "timezone": "Australia/Melbourne",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzhc1",
@@ -75341,7 +75341,7 @@
     "datetime_iso": "2027-03-20T09:00:00Z",
     "timezone": "Australia/Melbourne",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-air-supply-2027-southbank-1aefz_9gkmdzlc2",
@@ -75353,7 +75353,7 @@
     "datetime_iso": "2027-03-21T09:00:00Z",
     "timezone": "Australia/Melbourne",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-powderfinger-2027-adelaide-1apzk4mgkeeouhh",

@@ -1138,7 +1138,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/interpol-sesto-san-giovanni-07-07-2027/event/kn7oqdofy6ft",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1174,6 +1174,7 @@
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1ddA",
     "timezone": "Europe/Rome",
     "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z"
+    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "genre": "Rock"
   }
 ]

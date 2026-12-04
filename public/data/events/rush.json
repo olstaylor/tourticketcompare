@@ -419,7 +419,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-edmonton-rogers-place-12-10-2026--concerts-rock/production/6163485",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-10-2026/event/11006351E834BD69",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -484,13 +484,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Package Public Onsale",
-        "start": "2025-10-31T18:00:00Z",
-        "end": "2026-12-04T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7503538",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7503538/Rush-tickets-Thu-Dec-10-2026-Rogers-Place",
     "stubhub_international_url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-10-2026/event/106997149"
@@ -511,7 +504,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-edmonton-rogers-place-12-12-2026--concerts-rock/production/6173329",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-edmonton-alberta-12-12-2026/event/11006351E839BD71",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -576,13 +569,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Package Public Onsale",
-        "start": "2025-10-31T18:00:00Z",
-        "end": "2026-12-04T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7510114",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7510114/Rush-tickets-Sat-Dec-12-2026-Rogers-Place",
     "stubhub_international_url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-12-2026/event/106999092"

@@ -2913,5 +2913,59 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387564",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387564/U2-tickets-Mon-Oct-18-2027-BC-Place-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/u2-tickets-vancouver-bc-place-stadium-10-18-2027/event/107684847"
+  },
+  {
+    "id": "tm-u2-2027-chicago-vv1a7zk4ygkezipiz",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "event_name": "U2: The Greatest Show on Earth World Tour",
+    "city": "Chicago",
+    "country": "United States Of America",
+    "venue": "Soldier Field",
+    "datetime_iso": "2027-09-05T00:30:00Z",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "ticketmaster_event_id": "04006579B8A25B00",
+    "ticketmaster_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-04-2027/event/04006579B8A25B00",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-04-2027/event/04006579B8A25B00",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006579B8A25B00",
+        "discovery_event_id": "vv1A7Zk4yGkezIPiZ",
+        "url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-04-2027/event/04006579B8A25B00",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7Zk4yGkezIPiZ",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T16:00:00Z"
   }
 ]

@@ -863,8 +863,48 @@ async function selfTest() {
   assert('writeLastmod does not interpret $ patterns', dollarsOut.includes('title: "Save $& now $\' and $$ and $1"'));
   assert('writeLastmod still updates alongside $ patterns', dollarsOut.includes('lastmod: "2026-09-09"'));
 
+  // --- gated guide slots: a template move only dates the guides that show it --
+  const slot = GUIDE_ROUTE_GATED_SLOTS[0];
+  const gates = new Map([[slot.gate, new Set(['/guides/shown'])]]);
+  const slotBefore = `<p>intro</p>${slot.token}<section>body</section>`;
+  const slotMoved = `<p>intro</p><section>body</section>${slot.token}`;
+  assert(
+    'moving a gated slot leaves an unaffected guide unchanged',
+    guideBlockForRoute(slotBefore, '/guides/unaffected', gates) === guideBlockForRoute(slotMoved, '/guides/unaffected', gates)
+  );
+  assert(
+    'moving a gated slot changes a guide inside the gate',
+    guideBlockForRoute(slotBefore, '/guides/shown', gates) !== guideBlockForRoute(slotMoved, '/guides/shown', gates)
+  );
+  assert(
+    'a non-slot edit still changes an unaffected guide',
+    guideBlockForRoute(slotBefore, '/guides/unaffected', gates) !==
+      guideBlockForRoute(slotBefore.replace('intro', 'new intro'), '/guides/unaffected', gates)
+  );
+  assert(
+    'readPathSet reads a router Set',
+    [...(readPathSet('export const X = new Set([\n  "/a",\n  "/b"\n]);', 'X') || [])].join() === '/a,/b'
+  );
+
   // Every real route must resolve to real copy.
   const { routes } = await buildFingerprints();
+  // Against the real router: an unaffected guide must hash the same whether or
+  // not the buy-path slot is present, and a gated guide must differ.
+  {
+    const routerSource = await fs.readFile(ROUTER_PATH, 'utf8');
+    const realGates = new Map([[slot.gate, readPathSet(routerSource, slot.gate)]]);
+    const gated = [...realGates.get(slot.gate)][0];
+    const unaffected = [...routes.keys()].find((p) => p.startsWith('/guides/') && !realGates.get(slot.gate).has(p));
+    const body = extractBlock(extractFunction(routerSource, RENDER_CONTAINER), GUIDE_RENDER_BLOCK);
+    const without = body.split(slot.token).join('');
+    assert('real router: the guide branch carries the slot', body.includes(slot.token));
+    assert('real router: an unaffected guide exists', Boolean(unaffected));
+    assert(
+      'real router: an unaffected guide ignores the buy-path slot',
+      guideBlockForRoute(body, unaffected, realGates) === without
+    );
+    assert('real router: a buy-path guide keeps the slot', guideBlockForRoute(body, gated, realGates) === body);
+  }
   assert('all routes fingerprinted', [...routes.values()].every((r) => /^[0-9a-f]{16}$/.test(r.hash)));
   // Against the real router: the /guides page renders its cluster headings and
   // introductions out of GUIDE_CLUSTERS via renderGuideClusters() and

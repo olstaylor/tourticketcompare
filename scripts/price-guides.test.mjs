@@ -556,7 +556,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(section.includes("Oasis ticket prices over time"), "the price guide shows the tour price history section");
   assert((section.match(/<svg class="price-history-spark price-chart"/g) || []).length === 1, "one chart, only for the site with 7+ recorded days");
   assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
-  assert(text(section).includes("before fees, not final totals") && text(section).includes("sites are not compared"), "the section states the price basis");
+  assert(text(section).includes("may not include all fees") && text(section).includes("final total") && !text(section).includes("before fees") && text(section).includes("sites are not compared"), "the section states the price basis");
   assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
   assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
   const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });
@@ -761,6 +761,25 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     delete globalThis.caches;
     Date.now = realNow;
   }
+}
+
+// ─── part 4: comparison-guide reading order (owner review 2026-12-04) ──────
+// Rendered through the middleware with priced dates: on each of the three
+// guides with a buy path, the guide's own editorial sections come first and
+// the "Compare prices for a real show" panel follows them, with its artist
+// headings as h3 so they stay out of the "On this page" list.
+for (const guidePath of router.GUIDE_BUY_PATHS) {
+  const page = await render(guidePath);
+  assert(page.status === 200, `${guidePath} renders`);
+  const panelAt = page.main.indexOf('class="section-grid guide-buy-path"');
+  assert(panelAt > 0, `${guidePath} shows the buy path when two sellers are priced`);
+  const editorial = [...page.main.matchAll(/class="nested-panel editorial-section"/g)].map((m) => m.index);
+  assert(editorial.length >= 2, `${guidePath} renders its editorial sections`);
+  assert(editorial.every((index) => index < panelAt), `${guidePath}: every editorial section precedes the buy path`);
+  const panel = page.main.slice(panelAt);
+  assert((panel.match(/<h2\b/g) || []).length >= 1 && /<h3 id="guideBuy0">/.test(panel), `${guidePath}: artist headings in the panel are h3`);
+  const contents = (page.main.match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/) || [])[1] || "";
+  assert(contents && !contents.includes(`${ARTIST.name}: next date`), `${guidePath}: artist headings stay out of the contents list`);
 }
 
 console.log(`price-guides: ${passed} assertions passed.`);

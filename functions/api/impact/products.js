@@ -59,6 +59,18 @@ function safeProduct(product) {
   return safe;
 }
 
+// Cloudflare replaces the body of any 502 an origin returns with its own
+// "origin_bad_gateway" page, which hid impact.com's real status from the
+// snapshot logs for days (2026-12-04). Upstream failures therefore use 424
+// (Failed Dependency), which passes through with our JSON body intact; the
+// snapshot client treats every non-2xx as a failure, so behaviour is unchanged.
+const UPSTREAM_FAILURE_STATUS = 424;
+
+function retryAfterHeaders(response) {
+  const value = response.headers.get("retry-after");
+  return value && /^\d{1,6}$/.test(value.trim()) ? { "Retry-After": value.trim() } : undefined;
+}
+
 export async function onRequestGet({ request, env }) {
   if (!isDiagnosticAuthorised(request, env)) return diagnosticNotFound();
 
@@ -107,7 +119,7 @@ export async function onRequestGet({ request, env }) {
         httpStatus: response.status,
         message: "impact.com rejected the Catalogs request.",
         ...diagnostic
-      }, response.status === 401 || response.status === 403 ? 403 : 502);
+      }, response.status === 401 || response.status === 403 ? 403 : response.status === 429 ? 429 : UPSTREAM_FAILURE_STATUS, retryAfterHeaders(response));
     }
     const allProducts = Array.isArray(payload)
       ? payload
@@ -143,6 +155,6 @@ export async function onRequestGet({ request, env }) {
       status: "request_failed",
       source: "impact-catalog-items",
       message: "Unable to reach the impact.com Catalogs API from Cloudflare Pages."
-    }, 502);
+    }, UPSTREAM_FAILURE_STATUS);
   }
 }

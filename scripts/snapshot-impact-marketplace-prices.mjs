@@ -126,8 +126,9 @@ function isRetriableD1WriteError(error) {
 // isCatalogProxyRejection reports — and a refusal that survives every attempt
 // is returned as it stands, so it still counts as a failure and still reds the
 // run. What changes is only that a blip no longer speaks for the lane.
+// 424 is the catalog proxy's "upstream failed" status (it replaced 502, which Cloudflare masks).
 function isRetriableCatalogStatus(status) {
-  return status === 429 || (status >= 500 && status <= 599);
+  return status === 429 || status === 424 || (status >= 500 && status <= 599);
 }
 
 async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))) {
@@ -235,8 +236,10 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
               // JSON the proxy would not have produced: name its shape with
               // only key names and short code-like values, never free text.
               const keys = Object.keys(body).filter((key) => /^[A-Za-z_]{1,30}$/.test(key)).slice(0, 8);
-              const codes = ["status", "code", "error"]
-                .map((key) => (typeof body[key] === "string" && /^[A-Za-z0-9_. -]{1,40}$/.test(body[key]) && !body[key].includes(env.IMPACT_CATALOG_PROXY_TOKEN || "\u0000") ? `${key}=${body[key]}` : ""))
+              // error_code/error_name/error_category/title are the fields of a
+              // Cloudflare platform error (RFC 9457 JSON), seen on 2026-12-04.
+              const codes = ["status", "code", "error", "error_code", "error_name", "error_category", "title"]
+                .map((key) => (["string", "number"].includes(typeof body[key]) && /^[A-Za-z0-9_. -]{1,40}$/.test(String(body[key])) && !String(body[key]).includes(env.IMPACT_CATALOG_PROXY_TOKEN || "\u0000") ? `${key}=${body[key]}` : ""))
                 .filter(Boolean);
               detail = ` (unrecognised JSON body: keys ${keys.join("/") || "none"}${codes.length ? `; ${codes.join(", ")}` : ""})`;
             }
@@ -625,6 +628,10 @@ async function selfTest() {
     async () => new Response(JSON.stringify({ error: "rate limited", status: "secret-token", message: "secret-token free text" }), { status: 502 }), noSleep);
   assert.equal(oddBody.reason, "Impact Catalogs returned HTTP 502 (unrecognised JSON body: keys error/status/message; error=rate limited)");
   assert.doesNotMatch(oddBody.reason, /secret-token/);
+  const cfBody = await fetchArtistCatalog(config, "tl-1", proxyEnv,
+    async () => new Response(JSON.stringify({ title: "Bad gateway", status: 502, error_code: 1234, error_name: "example_error", error_category: "gateway", detail: "secret-token free text" }), { status: 502 }), noSleep);
+  assert.match(cfBody.reason, /error_code=1234, error_name=example_error, error_category=gateway/);
+  assert.doesNotMatch(cfBody.reason, /secret-token/);
   const gatewayFailure = await fetchArtistCatalog(config, "tl-1", proxyEnv,
     async () => new Response("<html>gateway failure</html>", { status: 502, headers: { "content-type": "text/html; charset=UTF-8", server: "cloudflare", "set-cookie": "secret-token" } }), noSleep);
   assert.equal(gatewayFailure.reason, "Impact Catalogs returned HTTP 502 (non-JSON gateway response: content-type text/html, server cloudflare)");

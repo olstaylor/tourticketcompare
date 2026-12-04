@@ -64,6 +64,8 @@ const DEFAULT_FRESHNESS_HOURS = 24;
 // seconds, not minutes.
 const REQUEST_TIMEOUT_MS = 15000;
 const MAX_ATTEMPTS = 3;
+// Consecutive rate-limited lookups after which a lane stops and defers the rest.
+const RATE_LIMIT_BREAKER = 10;
 const RETRY_BACKOFF_MS = 500;
 
 // Every lane in the scheduled matrix writes to the same D1 database, and D1
@@ -128,7 +130,10 @@ function isRetriableD1WriteError(error) {
 // run. What changes is only that a blip no longer speaks for the lane.
 // 424 is the catalog proxy's "upstream failed" status (it replaced 502, which Cloudflare masks).
 function isRetriableCatalogStatus(status) {
-  return status === 429 || status === 424 || (status >= 500 && status <= 599);
+  // 429 is deliberately not retried here: Impact's quota does not clear in
+  // 500ms, and retrying every refused lookup tripled the request volume while
+  // the lane was rate-limited (2026-12-04). run() stops the lane instead.
+  return status === 424 || (status >= 500 && status <= 599);
 }
 
 async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))) {
@@ -453,6 +458,8 @@ async function run(options, deps = {}) {
   const errors = [];
   let fetched = 0;
   let deferred = 0;
+  let consecutiveRateLimited = 0;
+  let rateLimited = false;
   const clock = deps.clock || Date.now;
   const startedAt = clock();
   const deadlineMs = deps.fetchDeadlineMs ?? FETCH_DEADLINE_MS;
@@ -467,6 +474,12 @@ async function run(options, deps = {}) {
       console.error(`::warning::${config.slug}: fetch deadline of ${Math.round(deadlineMs / 1000)}s reached after ${index} of ${selected.length} events; ${deferred} deferred to the next run`);
       break;
     }
+    if (consecutiveRateLimited >= RATE_LIMIT_BREAKER) {
+      deferred = selected.length - index;
+      rateLimited = true;
+      console.error(`::warning::${config.slug}: Impact rate limit (HTTP 429) on ${consecutiveRateLimited} lookups in a row; stopping after ${index} of ${selected.length} events, ${deferred} deferred to the next run`);
+      break;
+    }
     const batch = selected.slice(index, index + concurrency);
     // Query by the already-verified provider event ID, not by artist name.
     // This keeps every cache row tied to one exact catalog record and avoids
@@ -478,11 +491,13 @@ async function run(options, deps = {}) {
       const catalog = catalogs[offset];
       const capturedAt = deps.now || new Date();
       if (!catalog.ok) {
+        consecutiveRateLimited = /HTTP 429\b/.test(catalog.reason || "") ? consecutiveRateLimited + 1 : 0;
         timingObservations.push(timingObservation(item.event, config.slug, item.externalId, "failed", capturedAt));
         errors.push({ event_id: item.id, reason: catalog.reason });
         continue;
       }
       fetched += 1;
+      consecutiveRateLimited = 0;
       const price = exactPrice(catalog.candidates, item.externalId);
       timingObservations.push(timingObservation(item.event, config.slug, item.externalId, checkOutcome(catalog.candidates, item.externalId, price), capturedAt, price));
       if (price) rows.push(buildRow(config, item, price, capturedAt, options.freshnessHours));
@@ -496,6 +511,7 @@ async function run(options, deps = {}) {
     : { recorded: 0 };
   return {
     provider: config.slug, mode: options.apply ? "apply" : "dry-run", eligible: selected.length,
+    ...(rateLimited ? { rate_limited: true } : {}),
     fetched, usable: rows.length, written, skipped: selected.length - rows.length - deferred, deferred, failed: errors.length,
     checks: checks.length, checks_recorded: checkResult.recorded, ...(checkResult.error ? { checks_error: checkResult.error } : {}),
     timing_attempts: timingObservations.length, timing_capture_status: options.apply ? (checkResult.error ? "failed" : "imported") : "dry-run",
@@ -569,9 +585,26 @@ async function selfTest() {
   // verdict on the first attempt, so the token-gated 404 keeps its own
   // reporting path; and a refusal that never clears must still fail.
   assert.equal(isRetriableCatalogStatus(503), true);
-  assert.equal(isRetriableCatalogStatus(429), true);
+  assert.equal(isRetriableCatalogStatus(424), true);
+  assert.equal(isRetriableCatalogStatus(429), false, "a rate limit does not clear in the retry backoff");
   assert.equal(isRetriableCatalogStatus(404), false);
   assert.equal(isRetriableCatalogStatus(200), false);
+
+  // Circuit breaker: a rate-limited lane stops and defers the rest instead of
+  // hammering Impact with every remaining lookup.
+  {
+    const bConfig = providerConfig("ticket-liquidator");
+    const bEvents = Array.from({ length: 40 }, (_, i) => ({ id: `b${i}`, artist_slug: "raye", artist_name: "RAYE", datetime_iso: "2027-07-09T19:00:00Z", ticketliquidator_url: `https://ticketliquidator.com/tickets/raye/b${i}`, provider_links: { "ticket-liquidator": { verified: true, event_id: `tl-b${i}` } } }));
+    let calls = 0;
+    const limited = await run({ provider: "ticket-liquidator", apply: false, eventId: "", limit: null, freshnessHours: 6, database: "x", remote: true }, {
+      data: [bEvents, []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog() { calls += 1; return { ok: false, reason: "Impact Catalogs returned HTTP 429 (request_rejected, upstream HTTP 429)" }; }
+    });
+    assert.ok(calls <= 10 + FETCH_CONCURRENCY, `breaker must stop early, made ${calls} calls`);
+    assert.equal(limited.deferred, 40 - calls);
+    assert.equal(limited.failed, calls);
+    assert.equal(limited.rate_limited, true);
+  }
 
   const noSleep = async () => {};
   let refusals = 0;
@@ -775,6 +808,7 @@ async function selfTest() {
   assert.equal(failuresAreUnhealthy({ eligible: 40, usable: 30, failed: 5 }), true, "more than 5% failing fails the run");
   assert.equal(failuresAreUnhealthy({ eligible: 10, usable: 0, failed: 1 }), true, "failure with nothing usable fails the run");
   assert.equal(failuresAreUnhealthy({ eligible: 10, usable: 10, failed: 0 }), false);
+  assert.equal(failuresAreUnhealthy({ eligible: 400, usable: 1, failed: 14, rate_limited: true }), true, "a rate-limited lane is unhealthy even with deferred events diluting the share");
   return 88;
 }
 

@@ -2165,5 +2165,58 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "genre": "Alternative"
+  },
+  {
+    "id": "tm-dinosaur-jr-2027-kansas-city-z7r9jz1aaas--",
+    "artist_slug": "dinosaur-jr",
+    "artist_name": "Dinosaur Jr.",
+    "event_name": "Dinosaur Jr w/ Starcrawler",
+    "city": "Kansas City",
+    "country": "United States Of America",
+    "venue": "The Truman - Kansas City",
+    "datetime_iso": "2027-03-03T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAs--",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs--",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs--",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAs--",
+        "discovery_event_id": "Z7r9jZ1AAAs--",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs--",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAs--",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

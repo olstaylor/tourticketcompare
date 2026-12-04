@@ -1023,5 +1023,58 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8379101",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
     "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-birmingham-1aezz_9gkmp83ru",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "event_name": "Christmas with Chris Tomlin",
+    "city": "Birmingham",
+    "country": "United States Of America",
+    "venue": "Alabama Theatre",
+    "datetime_iso": "2027-12-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2000657BA5412BF6",
+    "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2000657BA5412BF6",
+        "discovery_event_id": "1AeZZ_9GkmP83RU",
+        "url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AeZZ_9GkmP83RU",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

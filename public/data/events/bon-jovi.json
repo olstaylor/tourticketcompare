@@ -668,5 +668,275 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329073",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329073/Bon-Jovi-tickets-Thu-Jun-24-2027-Hyde-Park-London",
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-london-hyde-park-24-6-2027/event/107675356"
+  },
+  {
+    "id": "tm-bon-jovi-2027-nijmegen-z698xzbpz1k_afezf",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Nijmegen",
+    "country": "Netherlands",
+    "venue": "Goffertpark",
+    "datetime_iso": "2027-06-01T17:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "649527008",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/bon-jovi-forever-tour-tickets/649527008?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/bon-jovi-forever-tour-tickets/649527008?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "649527008",
+        "discovery_event_id": "Z698xZbpZ1k_afEZF",
+        "url": "https://www.ticketmaster.nl/event/bon-jovi-forever-tour-tickets/649527008?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1k_afEZF",
+    "timezone": "Europe/Amsterdam",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kfvuuba",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Vienna",
+    "country": "Austria",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-06-11T17:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "501376609",
+    "ticketmaster_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "501376609",
+        "discovery_event_id": "Z698xZ5rZ1kfvuUba",
+        "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ5rZ1kfvuUba",
+    "timezone": "Europe/Vienna",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-bon-jovi-2027-munich-z698xzc2z1k4m_jop",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-06-16T17:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "577666816",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "577666816",
+        "discovery_event_id": "Z698xZC2Z1k4M_JOp",
+        "url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z1k4M_JOp",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-bon-jovi-2027-munich-z698xzc2z1kpf4b79",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-06-18T17:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "588558117",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "588558117",
+        "discovery_event_id": "Z698xZC2Z1kpF4b79",
+        "url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z1kpF4b79",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T09:00:00Z"
+  },
+  {
+    "id": "tm-bon-jovi-2027-washington-1avfz_9gkdxyda6",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi",
+    "city": "Washington",
+    "country": "United States Of America",
+    "venue": "Nationals Park",
+    "datetime_iso": "2027-07-17T22:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500657EFEC3B247",
+    "ticketmaster_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500657EFEC3B247",
+        "discovery_event_id": "1AvfZ_9GkDXYDa6",
+        "url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_9GkDXYDa6",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2027-01-29T15:00:00Z"
   }
 ]

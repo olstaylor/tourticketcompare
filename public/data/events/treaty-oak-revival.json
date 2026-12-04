@@ -296,5 +296,1247 @@
     ],
     "ticket_limit": 6,
     "genre": "Country"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-newark-vv1aezkpvgkd0srqz",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-02-20T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "02006581E4CDE680",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006581E4CDE680",
+        "discovery_event_id": "vv1AeZkpvGkd0SrQZ",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZkpvGkd0SrQZ",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Biloxi",
+    "country": "United States Of America",
+    "venue": "Mississippi Coast Coliseum",
+    "datetime_iso": "2027-03-06T01:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1B006581ECDFF60B",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006581ECDFF60B",
+        "discovery_event_id": "G5viZ_b6iMTb5",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_b6iMTb5",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Milwaukee",
+    "country": "United States Of America",
+    "venue": "Fiserv Forum",
+    "datetime_iso": "2027-04-10T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "07006581A7BA2C38",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "07006581A7BA2C38",
+        "discovery_event_id": "vv1A6ZkpvGkeEmxYz",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A6ZkpvGkeEmxYz",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Laval",
+    "country": "Canada",
+    "venue": "Place Bell",
+    "datetime_iso": "2027-04-15T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "31006581E95B96C0",
+    "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "31006581E95B96C0",
+        "discovery_event_id": "1AsZkpvGkdtpyhZ",
+        "url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AsZkpvGkdtpyhZ",
+    "timezone": "America/Toronto",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-hamilton-1avzz_9gkrnvix_",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Hamilton",
+    "country": "Canada",
+    "venue": "TD Coliseum",
+    "datetime_iso": "2027-04-16T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1000657BE306CF99",
+    "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1000657BE306CF99",
+        "discovery_event_id": "1AvZZ_9GkRNviX_",
+        "url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvZZ_9GkRNviX_",
+    "timezone": "America/Toronto",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Maryland Heights",
+    "country": "United States Of America",
+    "venue": "Hollywood Casino Amphitheater",
+    "datetime_iso": "2027-05-07T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "0600657EB7F59823",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600657EB7F59823",
+        "discovery_event_id": "vv17bZ_9GkBMW_ON",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_9GkBMW_ON",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Noblesville",
+    "country": "United States Of America",
+    "venue": "Ruoff Music Center",
+    "datetime_iso": "2027-05-07T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "0500657EA2C33467",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500657EA2C33467",
+        "discovery_event_id": "vv17fZ_9GkBxYSoE",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17fZ_9GkBxYSoE",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Jonesboro",
+    "country": "United States Of America",
+    "venue": "First National Bank Arena",
+    "datetime_iso": "2027-05-14T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1B006579920168F1",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006579920168F1",
+        "discovery_event_id": "G5viZ_9J3ZpNs",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_9J3ZpNs",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Rogers",
+    "country": "United States Of America",
+    "venue": "Walmart AMP",
+    "datetime_iso": "2027-05-15T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1B00658195DF69D6",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B00658195DF69D6",
+        "discovery_event_id": "G5viZ_bk4MUEp",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_bk4MUEp",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Saskatoon",
+    "country": "Canada",
+    "venue": "SaskTel Centre",
+    "datetime_iso": "2027-05-29T01:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "11006581A7C3736A",
+    "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "11006581A7C3736A",
+        "discovery_event_id": "1AoZkpvGkeEYMun",
+        "url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AoZkpvGkeEYMun",
+    "timezone": "America/Swift_Current",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Bend",
+    "country": "United States Of America",
+    "venue": "Hayden Homes Amphitheater",
+    "datetime_iso": "2027-06-11T01:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "0F00657EFA9A87DE",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00657EFA9A87DE",
+        "discovery_event_id": "vvG1HZ_9DBJILr",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_9DBJILr",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-george-vvg1hz_9dhambe",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "George",
+    "country": "United States Of America",
+    "venue": "Gorge Amphitheatre",
+    "datetime_iso": "2027-06-12T02:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "0F00657EDB277602",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00657EDB277602",
+        "discovery_event_id": "vvG1HZ_9DhaMbe",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_9DhaMbe",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-lake-tahoe-16vjz_9oeg7itxs",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Lake Tahoe",
+    "country": "United States Of America",
+    "venue": "Lake Tahoe Amphitheatre at Caesars Republic",
+    "datetime_iso": "2027-06-25T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1700657802A3F8B3",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700657802A3F8B3",
+        "discovery_event_id": "16vjZ_9OeG7ITxS",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16vjZ_9OeG7ITxS",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Grand Forks",
+    "country": "United States Of America",
+    "venue": "Alerus Center",
+    "datetime_iso": "2027-07-31T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "06006581BBC79ED0",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006581BBC79ED0",
+        "discovery_event_id": "vv1AkZkpvGkeDsyD8",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkpvGkeDsyD8",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-kanata-1kg8vpjzga57sha",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Kanata",
+    "country": "Canada",
+    "venue": "Canadian Tire Centre",
+    "datetime_iso": "2027-08-07T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "310065738B1336C9",
+    "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "310065738B1336C9",
+        "discovery_event_id": "1kG8vPjzGA57Sha",
+        "url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kG8vPjzGA57Sha",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-hartford-g5vvz_b6olsgi",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Hartford",
+    "country": "United States Of America",
+    "venue": "The Meadows Music Theatre",
+    "datetime_iso": "2027-08-13T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1D006581D17F3D6C",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D006581D17F3D6C",
+        "discovery_event_id": "G5vVZ_b6oLSgi",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_b6oLSgi",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Gilford",
+    "country": "United States Of America",
+    "venue": "BankNH Pavilion",
+    "datetime_iso": "2027-08-13T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "01006581DE08ED9E",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006581DE08ED9E",
+        "discovery_event_id": "vv1AvZkpvGkdreCUr",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZkpvGkdreCUr",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Bangor",
+    "country": "United States Of America",
+    "venue": "Maine Savings Amphitheater",
+    "datetime_iso": "2027-08-14T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "01006581D7BCE32C",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006581D7BCE32C",
+        "discovery_event_id": "vv1AvZkpvGkd9RCGi",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZkpvGkd9RCGi",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Raleigh",
+    "country": "United States Of America",
+    "venue": "Coastal Credit Union Music Park at Walnut Creek",
+    "datetime_iso": "2027-09-16T23:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "2D006581E41B1889",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006581E41B1889",
+        "discovery_event_id": "G5eVZ_b60ksxa",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_b60ksxa",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Charleston",
+    "country": "United States Of America",
+    "venue": "Credit One Stadium",
+    "datetime_iso": "2027-09-23T22:30:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "2D006581A4398857",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006581A4398857",
+        "discovery_event_id": "G5eVZ_bk0Cb-9",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bk0Cb-9",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival: Best Behavior World Tour",
+    "city": "Albuquerque",
+    "country": "United States Of America",
+    "venue": "First Financial Credit Union Amphitheater",
+    "datetime_iso": "2027-10-03T01:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1E006581BD50691B",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006581BD50691B",
+        "discovery_event_id": "G5vzZ_bkWfk0h",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_bkWfk0h",
+    "timezone": "America/Denver",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T17:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-belfast-1azzkpvpof8ze8k",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Belfast",
+    "country": "Great Britain",
+    "venue": "Ulster Hall Belfast",
+    "datetime_iso": "2027-11-20T20:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "38006581960510F5",
+    "ticketmaster_url": "https://www.ticketmaster.ie/treaty-oak-revival-belfast-20-11-2027/event/38006581960510F5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/treaty-oak-revival-belfast-20-11-2027/event/38006581960510F5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "38006581960510F5",
+        "discovery_event_id": "1azZkpvPOf8Ze8k",
+        "url": "https://www.ticketmaster.ie/treaty-oak-revival-belfast-20-11-2027/event/38006581960510F5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1azZkpvPOf8Ze8k",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0tj7g",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "Vicar Street",
+    "datetime_iso": "2027-11-22T20:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1800657EE4A5C10C",
+    "ticketmaster_url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-22-11-2027/event/1800657EE4A5C10C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-22-11-2027/event/1800657EE4A5C10C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1800657EE4A5C10C",
+        "discovery_event_id": "1AvOZ_9GkD0tj7G",
+        "url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-22-11-2027/event/1800657EE4A5C10C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvOZ_9GkD0tj7G",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
   }
 ]

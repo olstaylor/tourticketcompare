@@ -227,5 +227,59 @@
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/yg-oakland-tickets-12-19-2026/event/107684094"
+  },
+  {
+    "id": "tm-yg-2027-inglewood-vv1aazkpvgkdsaiq2",
+    "artist_slug": "yg",
+    "artist_name": "YG",
+    "event_name": "YG: THE GENTLEMEN'S CLUB TOUR",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "Intuit Dome",
+    "datetime_iso": "2027-02-12T04:00:00Z",
+    "tour_name": "THE GENTLEMEN'S CLUB TOUR",
+    "ticketmaster_event_id": "09006581F316C74F",
+    "ticketmaster_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006581F316C74F",
+        "discovery_event_id": "vv1AaZkpvGkdSAiq2",
+        "url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkpvGkdSAiq2",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T18:00:00Z"
   }
 ]

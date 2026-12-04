@@ -1195,5 +1195,113 @@
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-9-2027/event/107678064",
     "ticket_limit": 8,
     "genre": "Rock"
+  },
+  {
+    "id": "tm-eagles-2027-las-vegas-1avjz_fgkwrpbjf",
+    "artist_slug": "eagles",
+    "artist_name": "Eagles",
+    "event_name": "Eagles Live at Sphere",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Sphere",
+    "datetime_iso": "2027-03-27T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700654C9E598994",
+    "ticketmaster_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-26-2027/event/1700654C9E598994",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-26-2027/event/1700654C9E598994",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700654C9E598994",
+        "discovery_event_id": "1AvjZ_fGkwrpbJf",
+        "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-26-2027/event/1700654C9E598994",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvjZ_fGkwrpbJf",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-eagles-2027-las-vegas-1avjz_fgkwrbfjx",
+    "artist_slug": "eagles",
+    "artist_name": "Eagles",
+    "event_name": "Eagles Live at Sphere",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Sphere",
+    "datetime_iso": "2027-03-28T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1700654C9E6089A2",
+    "ticketmaster_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-27-2027/event/1700654C9E6089A2",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-27-2027/event/1700654C9E6089A2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1700654C9E6089A2",
+        "discovery_event_id": "1AvjZ_fGkwrbFJx",
+        "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-27-2027/event/1700654C9E6089A2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvjZ_fGkwrbFJx",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
   }
 ]

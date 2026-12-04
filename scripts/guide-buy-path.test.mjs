@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
-import { GUIDE_BUY_PATHS, renderGuideBuyPath } from "../functions/[[path]].js";
+import { GUIDE_BUY_PATHS, placeGuideBuyPath, renderGuideBuyPath } from "../functions/[[path]].js";
 import { normalizeCtaLocation } from "../functions/_funnel.js";
 import { readingLayout } from "../functions/_reading-layout.js";
 
@@ -41,4 +41,15 @@ assert.match(html, /<h3 id="guideBuy0">Test Artist: next date<\/h3>/);
 const page = `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle"><h1 id="guideTitle">Guide</h1><p class="lead">Lead.</p><section class="nested-panel editorial-section"><h2>Fees compared</h2><p>Editorial.</p></section><section class="nested-panel editorial-section"><h2>Buyer protection</h2><p>Editorial.</p></section>${html}</section></main>`;
 const nav = readingLayout(page, { type: "guide", path: route.path }).match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/)[1];
 assert(nav.includes("Fees compared") && !nav.includes("Test Artist"), "artist headings are not in the contents list");
+
+// Placement: after the guide body and provider examples, before related links,
+// sources and actions; never before the editorial content.
+const guideMain = `<main id="mainContent"><section class="content-page guide-page"><h1 id="guideTitle">Guide</h1><p class="lead">Lead.</p><section class="nested-panel editorial-section"><h2>Answer</h2></section><section class="nested-panel guide-provider-pair">Examples</section><section class="nested-panel"><h2>More on SeatGeek</h2></section><section class="nested-panel guide-sources"><h2>Sources</h2></section><div class="action-row">Next</div></section></main>`;
+const placed = placeGuideBuyPath(guideMain, "<section>PANEL</section>");
+assert(placed.indexOf("PANEL") > placed.indexOf("Examples") && placed.indexOf("PANEL") < placed.indexOf("More on SeatGeek"), "panel follows the guide and precedes related links");
+const bare = `<main id="mainContent"><section class="content-page guide-page"><h1>G</h1><section class="nested-panel"><h2>A</h2></section><div class="action-row">Next</div></section></main>`;
+assert(placeGuideBuyPath(bare, "PANEL").indexOf("PANEL") < placeGuideBuyPath(bare, "PANEL").indexOf("action-row"), "falls back to before the actions");
+const noMarkers = `<main id="mainContent"><section class="content-page"><h2>A</h2></section></main>`;
+assert.equal(placeGuideBuyPath(noMarkers, "PANEL"), `<main id="mainContent"><section class="content-page"><h2>A</h2>PANEL</section></main>`);
+assert.equal(placeGuideBuyPath(guideMain, ""), guideMain, "no panel, no change");
 console.log("guide-buy-path tests passed");

@@ -2681,6 +2681,24 @@ function guideBuyCandidates(catalog, events, isIndexable, now = Date.now()) {
   return picks;
 }
 
+// The buy path goes after the guide's own explanation and provider examples
+// (owner audit 2026-12-04: a ~256-word promotion ahead of the answer), before
+// the related-guide, blog, sources and action blocks. Inserted after rendering
+// so the guide template, and with it every guide's copy fingerprint and
+// "Updated" date (scripts/sync-content-provenance.mjs), is unchanged.
+const GUIDE_BUY_PATH_BEFORE = [
+  '<section class="nested-panel"><h2>More on ',
+  '<section class="nested-panel"><h2>From the blog</h2>',
+  '<section class="nested-panel guide-sources">',
+  '<div class="action-row">'
+];
+export function placeGuideBuyPath(mainHtml, panelHtml) {
+  if (!panelHtml) return mainHtml;
+  const at = GUIDE_BUY_PATH_BEFORE.map((marker) => mainHtml.indexOf(marker)).filter((index) => index >= 0);
+  const index = at.length ? Math.min(...at) : mainHtml.lastIndexOf("</section></main>");
+  return index < 0 ? mainHtml : `${mainHtml.slice(0, index)}${panelHtml}${mainHtml.slice(index)}`;
+}
+
 export function renderGuideBuyPath(route, picks, availability) {
   if (!GUIDE_BUY_PATHS.has(route?.path)) return "";
   const panels = [];
@@ -9009,7 +9027,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       route
     )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | TourTicketCompare", ""))}</h1><p class="lead">${escapeHtml(
       route.description
-    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${contentHtml}${providerPairHtml}${route.guideBuyHtml || ""}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
+    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${route.guideBuyHtml || ""}${contentHtml}${providerPairHtml}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
       guideContent[route.path]?.sources
     )}<div class="action-row">${
       route.path === "/guides/how-to-compare-concert-ticket-prices"
@@ -9522,7 +9540,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/i,
     () => `<script type="application/ld+json">${jsonForScriptTag(routeSchema(route, origin, guideContent, events, catalog, env))}</script>`
   );
-  next = next.replace(/<main\s+id="mainContent">[\s\S]*?<\/main>/i, () => readingLayout(renderMainContent(route, catalog, events, guideContent, env), route));
+  next = next.replace(/<main\s+id="mainContent">[\s\S]*?<\/main>/i, () => readingLayout(placeGuideBuyPath(renderMainContent(route, catalog, events, guideContent, env), route.guideBuyAfterHtml), route));
   // Footer copyright year. public/app.js fills #currentYear on load, so every
   // JS visitor saw the right year and nobody noticed that the served HTML ships
   // an empty span — crawlers and no-JS visitors were reading a bare
@@ -10214,7 +10232,8 @@ async function renderRequest(context) {
       vividSeatsAvailable: isVividSeatsConfigured(env),
       marketplaceAvailability: Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)]))
     });
-    if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyHtml };
+    // Placed after the guide body (see placeGuideBuyPath), not in route.guideBuyHtml.
+    if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyAfterHtml: guideBuyHtml };
   }
   if (route.type === "this-week-tickets") {
     renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env) };

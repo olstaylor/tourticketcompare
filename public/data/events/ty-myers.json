@@ -338,6 +338,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396287",
+        "url": "https://www.ticketliquidator.com/tickets/8396287/Ty-Myers-tickets-Wed-Apr-7-2027-Midway-Edmonton",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_pGkwLy4ye",
@@ -352,7 +359,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396287"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396287",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396287/Ty-Myers-tickets-Wed-Apr-7-2027-Midway-Edmonton"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m",
@@ -408,6 +416,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396288",
+        "url": "https://www.ticketliquidator.com/tickets/8396288/Ty-Myers-tickets-Fri-Apr-9-2027-Burton-Cummings-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4MGke0rJ_m",
@@ -429,7 +444,8 @@
         "end": "2027-03-27T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396288"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396288",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396288/Ty-Myers-tickets-Fri-Apr-9-2027-Burton-Cummings-Theatre"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozkpegkedyzce",
@@ -478,6 +494,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404374",
+        "url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkeDyzCE",
@@ -498,7 +521,8 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-03-27T03:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre"
   },
   {
     "id": "tm-ty-myers-2027-montreal-1aszk4vgkeggdua",
@@ -554,6 +578,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396289",
+        "url": "https://www.ticketliquidator.com/tickets/8396289/Ty-Myers-tickets-Wed-Apr-21-2027-MTelus",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk4VGkeggDUA",
@@ -568,7 +599,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396289"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396289",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396289/Ty-Myers-tickets-Wed-Apr-21-2027-MTelus"
   },
   {
     "id": "tm-ty-myers-2027-toronto-1avzz_pgkzc_01m",

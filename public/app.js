@@ -2071,7 +2071,7 @@ function renderProviderCtaButton(name, href, amount, analytics = {}) {
   const ctaLocation = analytics.ctaLocation || "event_card";
   const trackedHref = withCtaLocation(href, ctaLocation);
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
-  cta.className = `provider-cta${amount ? " provider-cta-priced" : ""}${analytics.provider === "ticketmaster" ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}`;
+  cta.className = `provider-cta${amount ? " provider-cta-priced" : ""}${analytics.provider === "ticketmaster" ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.lowestListed ? " provider-cta-pick" : ""}`;
   cta.href = trackedHref;
   cta.target = "_blank";
   cta.rel = outboundCtaRel(trackedHref) || "noopener";

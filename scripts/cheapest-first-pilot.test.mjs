@@ -93,4 +93,12 @@ assert(["cheapest_first", "control"].includes(r.variant), "eligible card always 
 if (r.variant === "control") assert(r.specs === two, "control keeps today's order");
 // Pending on-sale cards, links and routing are out of scope.
 assert(!/applyCheapestFirst/.test(serverSrc.slice(serverSrc.indexOf("publicOnsalePending(show)) {"), serverSrc.indexOf("} else if (show.id) {", serverSrc.indexOf("publicOnsalePending(show)) {")))), "pending on-sale cards are not in the pilot");
+// Review fixes (Codex, 4 Dec): the variant must reach storage, and the promoted label must stay visible on a phone.
+const analyticsSrc = await readFile(new URL("../functions/api/analytics.js", import.meta.url), "utf8");
+const shellSrc = await readFile(new URL("../public/shell.js", import.meta.url), "utf8");
+const cssSrc = await readFile(new URL("../public/styles.css", import.meta.url), "utf8");
+assert(/"ctaVariant"/.test(analyticsSrc.slice(analyticsSrc.indexOf("SAFE_METADATA_KEYS"), analyticsSrc.indexOf("]);", analyticsSrc.indexOf("SAFE_METADATA_KEYS")))), "analytics keeps ctaVariant");
+assert(/ctaVariant:\s*cta\.dataset\.ctaVariant/.test(shellSrc), "the shell's provider_click listener sends ctaVariant");
+assert(/\.provider-cta:not\(\.provider-cta-primary\):not\(\.provider-cta-general\):not\(\.provider-cta-pick\)/.test(cssSrc), "the compact phone rule keeps the promoted label");
+assert(/provider-cta-pick/.test(serverSrc) && /provider-cta-pick/.test(appSrc), "both renderers mark the promoted button");
 console.log(`cheapest-first-pilot: ${passed} checks passed`);

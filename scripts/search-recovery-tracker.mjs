@@ -469,6 +469,15 @@ export function buildReport(config, data) {
 
   const baselinePeriods = baselines.map((b) => ({ ...b, period: describePeriod(b.start, b.end) }));
   const weekPeriods = weeks.map((w) => describePeriod(w.start, w.end));
+  // The checkpoint needs final page-level data for the pre-change week; say so
+  // up front rather than only once a deployment is recorded.
+  for (const b of baselinePeriods) {
+    if (b.id !== "pre-change") continue;
+    const f = b.period.tableFinality;
+    const hasPages = b.period.cohorts.some((c) => c.state !== "unavailable");
+    if (!hasPages) b.note += ` No page export for exactly ${b.start} to ${b.end}: the checkpoint cannot qualify any week until one is added (Web, no other filters).`;
+    else if (f !== "final") b.note += ` Its page export is ${f}: the checkpoint cannot qualify any week until a final export (3+ days after ${b.end}) replaces it.`;
+  }
 
   // Comparisons: week on week (only between consecutive weeks) and against
   // every fixed or pre-change baseline of the same length (7 days).
@@ -492,20 +501,39 @@ export function buildReport(config, data) {
   if (!firstDeploy) status = "No recovery change deployed yet. Weekly figures are monitoring only.";
   else {
     const after = weekPeriods.filter((w) => w.start > firstDeploy); // whole weeks entirely after the deploy date
+    // Page-level evidence must be as settled as the property totals: a final,
+    // available baseline observation and a final, available observation in
+    // the week, for every URL counted. Preliminary or undated (unknown) page
+    // exports on either side stop the week from qualifying.
+    const pageFinality = (period) => {
+      const tracked = (period?.cohorts || []).filter((c) => !c.noindex);
+      if (!tracked.length || tracked.every((c) => c.state === "unavailable")) return null;
+      return tracked[0].finality || "unknown";
+    };
+    const baselinePageFinality = pageFinality(pre?.period);
     const preUrls = new Map();
-    for (const c of pre?.period.cohorts || []) if (!c.noindex) for (const u of c.perUrl) if (u.available) preUrls.set(u.url, u.impressions);
+    if (baselinePageFinality === "final") {
+      for (const c of pre.period.cohorts) if (!c.noindex) for (const u of c.perUrl) if (u.available) preUrls.set(u.url, u.impressions);
+    }
     const qualifies = (w) => {
       const p = w.property, b = pre?.period.property;
-      if (!p.complete || p.finality !== "final" || !b || !b.complete) return { ok: false, why: !p.complete ? "incomplete" : p.finality !== "final" ? p.finality : "no pre-change week" };
+      if (!p.complete) return { ok: false, why: "incomplete" };
+      if (p.finality !== "final") return { ok: false, why: `property totals ${p.finality}` };
+      if (!b || !b.complete) return { ok: false, why: "no complete pre-change week" };
+      if (b.finality !== "final") return { ok: false, why: `pre-change property totals ${b.finality}` };
+      if (!baselinePageFinality) return { ok: false, why: "no pre-change page export" };
+      if (baselinePageFinality !== "final") return { ok: false, why: `pre-change page export ${baselinePageFinality}` };
+      const weekPageFinality = pageFinality(w);
+      if (!weekPageFinality) return { ok: false, why: "no page export for the week" };
+      if (weekPageFinality !== "final") return { ok: false, why: `page export ${weekPageFinality}` };
       if (!(p.clicks > b.clicks && p.impressions > b.impressions)) return { ok: false, why: "not above the pre-change week" };
       const improved = new Set();
       for (const c of w.cohorts) {
-        if (c.noindex) continue;
+        if (c.noindex || c.finality !== "final") continue;
         for (const u of c.perUrl) {
           if (u.available && preUrls.has(u.url) && u.impressions > preUrls.get(u.url)) improved.add(u.url);
         }
       }
-      if (w.cohorts.every((c) => c.state === "unavailable")) return { ok: false, why: "no page export for the week" };
       return improved.size >= 2 ? { ok: true, urls: improved.size } : { ok: false, why: `${improved.size} distinct tracked URL(s) improved` };
     };
     // Trailing streak of calendar-consecutive qualifying weeks ending at the
@@ -520,11 +548,11 @@ export function buildReport(config, data) {
     }
     checkpoint = evaluated.map((e) => ({ start: e.week.start, end: e.week.end, qualifies: e.ok, detail: e.ok ? `${e.urls} distinct URLs improved` : e.why }));
     const reassessFrom = addDays(firstDeploy, 28), reassessTo = addDays(firstDeploy, 42);
-    const finalAfter = evaluated.filter((e) => e.week.property.finality === "final").length;
+    const finalAfter = evaluated.filter((e) => e.week.property.finality === "final" && pageFinality(e.week) === "final").length;
     status = after.length < 2 || finalAfter < 2
-      ? `Too early: ${finalAfter} complete final week(s) entirely after the first deployment (${firstDeploy}, Pacific Time). Reassess between ${reassessFrom} and ${reassessTo}.`
+      ? `Too early: ${finalAfter} complete week(s) with final property and page data entirely after the first deployment (${firstDeploy}, Pacific Time). Reassess between ${reassessFrom} and ${reassessTo}.`
       : streak >= 2
-      ? `Initial review checkpoint reached: ${streak} consecutive complete, final weeks above the pre-change week on property clicks and impressions, with gains on 2+ distinct tracked URLs. This is a prompt to review, not proof of cause and not a publishing-release gate. Reassess between ${reassessFrom} and ${reassessTo}.`
+      ? `Initial review checkpoint reached: ${streak} consecutive complete weeks with final property and page data, above the final pre-change week on property clicks and impressions, with gains on 2+ distinct tracked URLs (final page data on both sides). This is a prompt to review, not proof of cause and not a publishing-release gate. Reassess between ${reassessFrom} and ${reassessTo}.`
       : `No sustained improvement yet across ${after.length} whole week(s) since ${firstDeploy}. Reassess between ${reassessFrom} and ${reassessTo}.`;
   }
 

@@ -213,7 +213,49 @@ const data = { exports: exportsMain, ga4: new Map(), sellerClicks, orders };
   ] });
   const prelimReport = buildReport({ ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }] }, { ...data, exports: [prelim, ...exportsMain.slice(1, 5)] });
   assert.equal(prelimReport.weeks.find((w) => w.start === "2026-12-13").property.finality, "preliminary");
-  assert.match(prelimReport.status, /Too early: 1 complete final week/);
+  assert.match(prelimReport.status, /Too early: 1 complete week\(s\) with final property and page data/);
+}
+
+// --- page-level evidence must be final on both sides, whatever the property totals say
+{
+  const deployed = { ...config, changes: [{ pr: 1, deployedAt: "2026-12-06T05:00:00Z", summary: "x" }] };
+  const swap = (start, replacement) => exportsMain.map((e, i) => (i > 0 && i < 7 && e.dir.endsWith(`pages-${start}`) ? replacement : e));
+
+  // Final property totals, preliminary page export for the week of 13 Dec.
+  const prelimPages = gscExport("pages-prelim-1213", { exportedAt: "2026-12-21", range: ["2026-12-13", "2026-12-19"], pages: UP });
+  const r1 = buildReport(deployed, { ...data, exports: swap("2026-12-13", prelimPages) });
+  const w1213 = r1.checkpoint.find((c) => c.start === "2026-12-13");
+  assert.equal(r1.weeks.find((w) => w.start === "2026-12-13").property.finality, "final", "property totals are final");
+  assert.equal(w1213.qualifies, false, "a preliminary page export stops the week qualifying");
+  assert.equal(w1213.detail, "page export preliminary");
+  assert.deepEqual(r1.checkpoint.map((c) => c.qualifies), [true, false, true, true]);
+  assert.match(r1.status, /Initial review checkpoint reached: 2 consecutive/, "the streak restarts after the preliminary week");
+
+  // Final property totals, undated page export (no export.json) for the week of 6 Dec and 13 Dec.
+  const undated6 = gscExport("pages-undated-1206", { range: ["2026-12-06", "2026-12-12"], pages: UP });
+  const undated13 = gscExport("pages-undated-1213", { range: ["2026-12-13", "2026-12-19"], pages: UP });
+  const r2exports = swap("2026-12-06", undated6).map((e) => (e.dir.endsWith("pages-2026-12-13") ? undated13 : e));
+  const r2 = buildReport(deployed, { ...data, exports: r2exports });
+  assert.deepEqual(r2.checkpoint.slice(0, 2).map((c) => c.detail), ["page export unknown", "page export unknown"]);
+  assert.deepEqual(r2.checkpoint.map((c) => c.qualifies), [false, false, true, true]);
+
+  // Final property totals everywhere, preliminary baseline page export: nothing qualifies.
+  const prelimBase = gscExport("pages-prelim-1122", { exportedAt: "2026-11-30", range: ["2026-11-22", "2026-11-28"], pages: PRE });
+  const r3 = buildReport(deployed, { ...data, exports: swap("2026-11-22", prelimBase) });
+  assert.equal(r3.baselines.find((b) => b.id === "pre-change").period.property.finality, "final");
+  assert(r3.checkpoint.every((c) => !c.qualifies && c.detail === "pre-change page export preliminary"), "a preliminary baseline page export blocks every week");
+  assert.match(r3.status, /No sustained improvement/);
+
+  // Undated baseline page export: nothing qualifies either.
+  const undatedBase = gscExport("pages-undated-1122", { range: ["2026-11-22", "2026-11-28"], pages: PRE });
+  const r4 = buildReport(deployed, { ...data, exports: swap("2026-11-22", undatedBase) });
+  assert(r4.checkpoint.every((c) => !c.qualifies && c.detail === "pre-change page export unknown"));
+
+  // No baseline page export at all.
+  const r5 = buildReport(deployed, { ...data, exports: exportsMain.filter((e) => !e.dir.endsWith("pages-2026-11-22")) });
+  assert(r5.checkpoint.every((c) => !c.qualifies && c.detail === "no pre-change page export"));
+  assert.match(r5.baselines.find((b) => b.id === "pre-change").note, /No page export for exactly 2026-11-22 to 2026-11-28/);
+  assert.match(r3.baselines.find((b) => b.id === "pre-change").note, /page export is preliminary/);
 }
 
 // --- #fragment rows are jump links in the same result: listed, never added

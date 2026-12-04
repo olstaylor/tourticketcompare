@@ -2693,6 +2693,7 @@ export function renderGuideBuyPath(route, picks, availability) {
       caption: `Ticket options for the next ${artist.name} date`,
       titleId: `guideBuy${panels.length}`,
       ctaLocation: "guide_answer",
+      headingLevel: 3,
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (panel) panels.push(panel);
@@ -3930,9 +3931,11 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions
     ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` "Sites priced" counts the sites with a price for that date. ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
-  return `<section class="nested-panel artist-city-price-answer" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
+  // A panel nested under another section's heading (the guide buy path) uses h3.
+  const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
+  return `<section class="nested-panel artist-city-price-answer" aria-labelledby="${escapeAttr(titleId)}"><${headingTag} id="${escapeAttr(titleId)}">${escapeHtml(
     heading
-  )}</h2>${summary ? `<p>${escapeHtml(summary)}</p>` : ""}${
+  )}</${headingTag}>${summary ? `<p>${escapeHtml(summary)}</p>` : ""}${
     surface || !artistCity?.slug ? "" : faceValueLineHtml(artist.slug, artistCity.slug, escapeHtml)
   }<div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(caption)}</caption><thead><tr><th scope="col">Date</th>${
     singleVenue ? "" : '<th scope="col">Venue</th>'
@@ -6357,7 +6360,8 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     }])),
     placeFor: (row) => placeById.get(row.showId) || row.venue,
     cardHrefFor: surface.cardHrefFor,
-    ctaLocation: surface.ctaLocation
+    ctaLocation: surface.ctaLocation,
+    headingLevel: surface.headingLevel
   });
 }
 
@@ -8300,7 +8304,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
   return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
     `${artist.name} ticket prices over time`
   )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
-    "Listed prices at each site's last check of the day, before fees, not final totals. Only dates still upcoming are included. A price far below another site's price for the same date that day is left out as a likely feed error. Gaps are days without a check, not price changes. Each site is charted in its own currency and sites are not compared here."
+    "Each site's lowest listed price at its last check of the day. Listed prices may not include all fees, so check the seller's final total before you pay. Only dates still upcoming are included. A price far below another site's price for the same date that day is left out as a likely feed error. Gaps are days without a check, not price changes. Each site is charted in its own currency and sites are not compared here."
   )}</p></section>`;
 }
 
@@ -9005,7 +9009,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       route
     )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | TourTicketCompare", ""))}</h1><p class="lead">${escapeHtml(
       route.description
-    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${route.guideBuyHtml || ""}${contentHtml}${providerPairHtml}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
+    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${contentHtml}${providerPairHtml}${route.guideBuyHtml || ""}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
       guideContent[route.path]?.sources
     )}<div class="action-row">${
       route.path === "/guides/how-to-compare-concert-ticket-prices"

@@ -2049,7 +2049,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2084,6 +2084,8 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4yGkeYhGMz",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Rock"
   }
 ]

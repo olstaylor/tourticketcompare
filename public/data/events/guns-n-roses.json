@@ -293,7 +293,7 @@
     "city": "Olympic Park",
     "country": "Australia",
     "venue": "ENGIE Stadium",
-    "datetime_iso": "2026-12-14T06:00:00Z",
+    "datetime_iso": "2026-12-14T06:30:00Z",
     "tour_name": "World Tour 2026",
     "ticketmaster_event_id": "13006459BEE3B8C8",
     "ticketmaster_url": "https://www.ticketmaster.com.au/guns-n-roses-world-tour-2026-olympic-park-14-12-2026/event/13006459BEE3B8C8",
@@ -301,7 +301,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/guns-n-roses-world-tour-2026-olympic-park-14-12-2026/event/13006459BEE3B8C8",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

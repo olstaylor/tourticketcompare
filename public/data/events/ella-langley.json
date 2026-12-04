@@ -249,7 +249,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-05-2027/event/0C006581BDB94F10",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -285,7 +285,24 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWmfH8",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T17:00:00Z"
+    "public_onsale_at": "2026-12-10T17:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-02-27T04:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-03-06T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -303,7 +320,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -339,7 +356,24 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWnVH7",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z"
+    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-02-28T04:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-03-07T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-phoenix-1a_zkpegked5gjk",
@@ -357,7 +391,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -393,7 +427,24 @@
     "ticketmaster_discovery_event_id": "1A_ZkpeGkeD5gJK",
     "timezone": "America/Phoenix",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z"
+    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-03-05T05:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-03-12T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-vancouver-1aozkpegkddcfsm",
@@ -411,7 +462,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ella-langley-the-dandelion-tour-vancouver-british-columbia-03-18-2027/event/11006582C3B48CEE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -447,7 +498,8 @@
     "ticketmaster_discovery_event_id": "1AoZkpeGkddcFSm",
     "timezone": "America/Vancouver",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z"
+    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-portland-vvg1hz_b6duuvf",
@@ -465,7 +517,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-portland-oregon-03-19-2027/event/0F006581C3DB6054",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -501,7 +553,19 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_b6dUUvf",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z"
+    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-03-13T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-tacoma-vvg1hz_b1cies3",
@@ -519,7 +583,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tacoma-washington-03-20-2027/event/0F006582ADA27CD2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -555,7 +619,12 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_b1cIES3",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z"
+    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-sacramento-g5vyz_b52esfm",
@@ -573,7 +642,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-sacramento-california-03-25-2027/event/1C006582CF0B122E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -609,7 +678,12 @@
     "ticketmaster_discovery_event_id": "G5vYZ_b52esFm",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z"
+    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv",
@@ -627,7 +701,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -663,7 +737,19 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYOzyv",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z"
+    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-03-27T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyxzyk",
@@ -681,7 +767,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-27-2027/event/09006582B08B8E53",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -717,7 +803,19 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYxzyK",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z"
+    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-28T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-pittsburgh-16vbz_b1bg7wviw",
@@ -735,7 +833,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-pittsburgh-pennsylvania-04-08-2027/event/1600658298F74A32",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -771,7 +869,11 @@
     "ticketmaster_discovery_event_id": "16vbZ_b1bG7WVIw",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T15:00:00Z"
+    "public_onsale_at": "2026-12-10T15:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -789,7 +891,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-philadelphia-pennsylvania-04-09-2027/event/3000658203FB9008",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -825,7 +927,18 @@
     "ticketmaster_discovery_event_id": "16dZZ_bFdG7XyZF",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T17:00:00Z"
+    "public_onsale_at": "2026-12-10T17:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-09T23:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -843,7 +956,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-boston-massachusetts-04-10-2027/event/0100658194F764DE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -879,7 +992,18 @@
     "ticketmaster_discovery_event_id": "vv1k7Z_bkfG7WUKr",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T15:00:00Z"
+    "public_onsale_at": "2026-12-10T15:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2027-04-11T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -897,7 +1021,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-charlotte-north-carolina-04-22-2027/event/2D006581DE00F872",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -933,7 +1057,11 @@
     "ticketmaster_discovery_event_id": "G5eVZ_b6rZ2-w",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T15:00:00Z"
+    "public_onsale_at": "2026-12-10T15:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -951,7 +1079,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-milwaukee-wisconsin-04-24-2027/event/07006582B4645D8D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -987,7 +1115,12 @@
     "ticketmaster_discovery_event_id": "vv1A6ZkpeGkeV_AUu",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T17:00:00Z"
+    "public_onsale_at": "2026-12-10T17:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -1005,7 +1138,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-06-2027/event/1B006582098E7870",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1041,7 +1174,12 @@
     "ticketmaster_discovery_event_id": "G5viZ_bFaNE-Y",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T16:00:00Z"
+    "public_onsale_at": "2026-12-10T16:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -1059,7 +1197,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-07-2027/event/1B00658209FA7A66",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1095,7 +1233,12 @@
     "ticketmaster_discovery_event_id": "G5viZ_bFaXEtJ",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T18:00:00Z"
+    "public_onsale_at": "2026-12-10T18:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -1113,7 +1256,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-20-2027/event/20006582CCD35389",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1149,7 +1292,23 @@
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGVgCa",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T18:00:00Z"
+    "public_onsale_at": "2026-12-10T18:00:00Z",
+    "organizer_names": [
+      "AEG PRESENTS"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Preferred Seating Onsale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-05-21T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-05-21T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -1167,7 +1326,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-21-2027/event/20006582CCD8539B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1203,7 +1362,23 @@
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGUACh",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z"
+    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "organizer_names": [
+      "AEG PRESENTS"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Preferred Seating Onsale",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-21T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-21T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s",
@@ -1221,7 +1396,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-indianapolis-indiana-06-11-2027/event/05006581C24314B3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1257,7 +1432,12 @@
     "ticketmaster_discovery_event_id": "vv1AAZkpvGkde8s3S",
     "timezone": "America/Indiana/Indianapolis",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T18:00:00Z"
+    "public_onsale_at": "2026-12-10T18:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -1275,7 +1455,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-detroit-michigan-06-12-2027/event/08006581B96347D6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1311,6 +1491,11 @@
     "ticketmaster_discovery_event_id": "vv1AFZkpvGkeybVLp",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T15:00:00Z"
+    "public_onsale_at": "2026-12-10T15:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   }
 ]

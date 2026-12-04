@@ -1,6 +1,6 @@
 # Ticket Liquidator event sync log
 
-Generated: 2026-12-03T16:34:46.896Z
+Generated: 2026-12-04T22:12:07.394Z
 
 Written by `scripts/sync-impact-marketplace-events.mjs`. One Impact catalog
 fetch per registry-verified artist; a link is written only for one
@@ -10,23 +10,22 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 ## Run summary
 
 - Mode: apply
-- Events selected: 4518
-- API calls made: 760
+- Events selected: 4635
+- API calls made: 782
 - Verified provenance written: 0
-- Verified dates refreshed (link re-confirmed against the live listing): 3488
-- URLs added: 9
+- Verified dates refreshed (link re-confirmed against the live listing): 3473
+- URLs added: 90
 - URLs corrected: 69
 - URLs cleared: 0
-- Provenance un-verified: 15
+- Provenance un-verified: 23
 - Conflicts (ambiguous, untouched): 3
-- No qualifying listing (complete catalog): 949
+- No qualifying listing (complete catalog): 1000
 - Not checked (catalog incomplete): 0
 
 ## Outcomes
 
 | showId | artist | action | Ticket Liquidator id | url | notes |
 | --- | --- | --- | --- | --- | --- |
-| tm-olivia-rodrigo-2026-vancouver-1av7z_agkueckzj | Olivia Rodrigo | unverify (applied) | 7921692 | https://www.ticketliquidator.com/tickets/7921692/Olivia-Rodrigo-tickets-Wed-Dec-2-2026-Rogers-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-olivia-rodrigo-2026-seattle-vvg1hz_amovxty | Olivia Rodrigo | refresh (applied) | 7921671 | https://www.ticketliquidator.com/tickets/7921671/Olivia-Rodrigo-tickets-Mon-Dec-7-2026-Climate-Pledge-Arena | - |
 | tm-olivia-rodrigo-2026-seattle-vvg1hz_amegpa1 | Olivia Rodrigo | refresh (applied) | 7921672 | https://www.ticketliquidator.com/tickets/7921672/Olivia-Rodrigo-tickets-Tue-Dec-8-2026-Climate-Pledge-Arena | - |
 | tm-olivia-rodrigo-2026-oakland-g5vyz_ambko0b | Olivia Rodrigo | refresh (applied) | 7921673 | https://www.ticketliquidator.com/tickets/7921673/Olivia-Rodrigo-tickets-Fri-Dec-11-2026-Oakland-Arena | - |
@@ -76,8 +75,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-olivia-rodrigo-2027-barcelona-z698xz2qz1k8ffjf_ | Olivia Rodrigo | refresh (applied) | 8127307 | https://www.ticketliquidator.com/tickets/8127307/Olivia-Rodrigo-tickets-Thu-May-6-2027-Palau-Sant-Jordi | - |
 | tm-olivia-rodrigo-2027-london-1adfz_agkdz-z3p | Olivia Rodrigo | refresh (applied) | 7944496 | https://www.ticketliquidator.com/tickets/7944496/Olivia-Rodrigo-tickets-Sun-May-9-2027-O2-Arena-London | - |
 | tm-olivia-rodrigo-2027-london-1adfz_agkdd-fh3 | Olivia Rodrigo | refresh (applied) | 7944497 | https://www.ticketliquidator.com/tickets/7944497/Olivia-Rodrigo-tickets-Mon-May-10-2027-O2-Arena-London | - |
-| tm-gracie-abrams-2026-denver-g5vzz_55eui2w | Gracie Abrams | unverify (applied) | 8002235 | https://www.ticketliquidator.com/tickets/8002235/Gracie-Abrams-tickets-Wed-Dec-2-2026-Ball-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-gracie-abrams-2026-denver-g5vzz_5lhxedg | Gracie Abrams | refresh (applied) | 8002236 | https://www.ticketliquidator.com/tickets/8002236/Gracie-Abrams-tickets-Thu-Dec-3-2026-Ball-Arena | - |
+| tm-gracie-abrams-2026-denver-g5vzz_5lhxedg | Gracie Abrams | unverify (applied) | 8002236 | https://www.ticketliquidator.com/tickets/8002236/Gracie-Abrams-tickets-Thu-Dec-3-2026-Ball-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-gracie-abrams-2026-oakland-g5vyz_1udxfhx | Gracie Abrams | refresh (applied) | 8002237 | https://www.ticketliquidator.com/tickets/8002237/Gracie-Abrams-tickets-Sun-Dec-6-2026-Oakland-Arena | - |
 | tm-gracie-abrams-2026-oakland-g5vyz_5mq0w7n | Gracie Abrams | refresh (applied) | 8002238 | https://www.ticketliquidator.com/tickets/8002238/Gracie-Abrams-tickets-Mon-Dec-7-2026-Oakland-Arena | - |
 | tm-gracie-abrams-2026-glendale-17k8v0g652smnjw | Gracie Abrams | refresh (applied) | 8002239 | https://www.ticketliquidator.com/tickets/8002239/Gracie-Abrams-tickets-Wed-Dec-9-2026-Desert-Diamond-Arena | - |
@@ -202,7 +200,8 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tame-impala-2027-rotterdam-z698xzbpz1kppan3z | Tame Impala | refresh (applied) | 8235383 | https://www.ticketliquidator.com/tickets/8235383/Tame-Impala-tickets-Mon-Jun-7-2027-Ahoy-Rotterdam | - |
 | tm-tame-impala-2027-rotterdam-z698xzbpz1k_yjz0i | Tame Impala | refresh (applied) | 8235384 | https://www.ticketliquidator.com/tickets/8235384/Tame-Impala-tickets-Tue-Jun-8-2027-Ahoy-Rotterdam | - |
 | tm-tame-impala-2027-rotterdam-z698xzbpz1k3e07a0 | Tame Impala | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-don-omar-2026-ontario-vvg10z_1tpplao | Don Omar | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-don-omar-2026-ontario-vvg10z_1tpplao | Don Omar | add (applied) | 7976488 | https://www.ticketliquidator.com/tickets/7976488/Don-Omar-tickets-Wed-Mar-17-2027-Toyota-Arena-Ontario | - |
+| tm-don-omar-2026-las-vegas-z7r9jz1a70eqs | Don Omar | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-don-omar-2027-denver-g5vzz_u2hqxbt | Don Omar | refresh (applied) | 8071957 | https://www.ticketliquidator.com/tickets/8071957/Don-Omar-tickets-Wed-Feb-3-2027-Ball-Arena | - |
 | tm-don-omar-2027-sacramento-g5vyz_u1sfm0b | Don Omar | refresh (applied) | 8071958 | https://www.ticketliquidator.com/tickets/8071958/Don-Omar-tickets-Fri-Feb-5-2027-Golden-1-Center | - |
 | tm-don-omar-2027-seattle-vvg1hz_u4jzxck | Don Omar | refresh (applied) | 8071959 | https://www.ticketliquidator.com/tickets/8071959/Don-Omar-tickets-Sun-Feb-7-2027-Climate-Pledge-Arena | - |
@@ -231,7 +230,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-luke-combs-2027-boise-g5vzz_8lfjx4v | Luke Combs | refresh (applied) | 8203732 | https://www.ticketliquidator.com/tickets/8203732/Luke-Combs-tickets-Sat-Jun-12-2027-Albertsons-Stadium | - |
 | tm-luke-combs-2027-denver-g5vzz_8l39sxz | Luke Combs | refresh (applied) | 8203733 | https://www.ticketliquidator.com/tickets/8203733/Luke-Combs-tickets-Sat-Jun-19-2027-Empower-Field-At-Mile-High | - |
 | tm-luke-combs-2027-san-diego-vvg1iz_8l9y-6a | Luke Combs | refresh (applied) | 8203734 | https://www.ticketliquidator.com/tickets/8203734/Luke-Combs-tickets-Sat-Jun-26-2027-Petco-Park | - |
-| tm-blue-october-2026-kansas-city-z7r9jz1a7xk4- | Blue October | refresh (applied) | 7828059 | https://www.ticketliquidator.com/tickets/7828059/Blue-October-tickets-Thu-Dec-3-2026-The-Midland-Theatre-MO | - |
+| tm-blue-october-2026-kansas-city-z7r9jz1a7xk4- | Blue October | unverify (applied) | 7828059 | https://www.ticketliquidator.com/tickets/7828059/Blue-October-tickets-Thu-Dec-3-2026-The-Midland-Theatre-MO | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-blue-october-2026-minneapolis-vv1akzkowgkdjzvr0 | Blue October | refresh (applied) | 7827978 | https://www.ticketliquidator.com/tickets/7827978/Blue-October-tickets-Fri-Dec-4-2026-The-Fillmore-Minneapolis-Presented-by-Affinity-Plus | - |
 | tm-blue-october-2026-la-vista-1aezz_kgks7afny | Blue October | refresh (applied) | 7827979 | https://www.ticketliquidator.com/tickets/7827979/Blue-October-tickets-Sat-Dec-5-2026-The-Astro-NE | - |
 | tm-blue-october-2026-oklahoma-city-z7r9jz1a7-v0b | Blue October | refresh (applied) | 7828060 | https://www.ticketliquidator.com/tickets/7828060/Blue-October-tickets-Sun-Dec-6-2026-The-Criterion-Oklahoma-City | - |
@@ -269,7 +268,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-blue-october-2027-chicago-z7r9jz1a70_-s | Blue October | refresh (applied) | 7957500 | https://www.ticketliquidator.com/tickets/7957500/Blue-October-tickets-Thu-Mar-11-2027-Riviera-Theatre-IL | - |
 | tm-blue-october-2027-des-moines-vvg1bz_1xphcoz | Blue October | refresh (applied) | 7957280 | https://www.ticketliquidator.com/tickets/7957280/Blue-October-tickets-Fri-Mar-12-2027-Hoyt-Sherman-Place-Theater | - |
 | tm-blue-october-2027-rockford-17f8v0g61mnfk5g | Blue October | refresh (applied) | 7957282 | https://www.ticketliquidator.com/tickets/7957282/Blue-October-tickets-Sun-Mar-14-2027-Hard-Rock-Live-Rockford | - |
-| tm-pentatonix-2026-baltimore-17a8v0g62urg9es | Pentatonix | refresh (applied) | 8184425 | https://www.ticketliquidator.com/tickets/8184425/Pentatonix-tickets-Thu-Dec-3-2026-CFG-Bank-Arena | - |
+| tm-pentatonix-2026-baltimore-17a8v0g62urg9es | Pentatonix | unverify (applied) | 8184425 | https://www.ticketliquidator.com/tickets/8184425/Pentatonix-tickets-Thu-Dec-3-2026-CFG-Bank-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-pentatonix-2026-columbia-g5evz_2t_yqom | Pentatonix | refresh (applied) | 8184426 | https://www.ticketliquidator.com/tickets/8184426/Pentatonix-tickets-Sat-Dec-5-2026-Colonial-Life-Arena | - |
 | tm-pentatonix-2026-greenville-g5evz_2tznjd_ | Pentatonix | refresh (applied) | 8184428 | https://www.ticketliquidator.com/tickets/8184428/Pentatonix-tickets-Sun-Dec-6-2026-Bon-Secours-Wellness-Arena | - |
 | tm-pentatonix-2026-raleigh-g5evz_2xkfyfh | Pentatonix | refresh (applied) | 8184430 | https://www.ticketliquidator.com/tickets/8184430/Pentatonix-tickets-Mon-Dec-7-2026-Lenovo-Center | - |
@@ -283,7 +282,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pentatonix-2026-glendale-16_zkfdauzauuafa | Pentatonix | refresh (applied) | 8184445 | https://www.ticketliquidator.com/tickets/8184445/Pentatonix-tickets-Sat-Dec-19-2026-Desert-Diamond-Arena | - |
 | tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb | Pentatonix | refresh (applied) | 8184448 | https://www.ticketliquidator.com/tickets/8184448/Pentatonix-tickets-Sun-Dec-20-2026-Viejas-Arena-At-Aztec-Bowl | - |
 | tm-pentatonix-2026-inglewood-vv1aazkf7gkdi1gsn | Pentatonix | refresh (applied) | 8184452 | https://www.ticketliquidator.com/tickets/8184452/Pentatonix-tickets-Tue-Dec-22-2026-The-Kia-Forum | - |
-| tm-tyla-2026-washington-17a8v0g6267w7kc | Tyla | unverify (applied) | 8164835 | https://www.ticketliquidator.com/tickets/8164835/Tyla-tickets-Wed-Dec-2-2026-The-Anthem-DC | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-tyla-2026-tampa-vvg1vz_2xeqp5j | Tyla | refresh (applied) | 8164840 | https://www.ticketliquidator.com/tickets/8164840/Tyla-tickets-Sat-Dec-5-2026-The-Yuengling-Center | - |
 | tm-tyla-2026-atlanta-vvg1zz_2xnv9ge | Tyla | refresh (applied) | 8164845 | https://www.ticketliquidator.com/tickets/8164845/Tyla-tickets-Sun-Dec-6-2026-Coca-Cola-Roxy | - |
 | tm-tyla-2026-irving-vvg1yz_2hhoqxx | Tyla | refresh (applied) | 8164850 | https://www.ticketliquidator.com/tickets/8164850/Tyla-tickets-Wed-Dec-9-2026-The-Pavilion-at-Toyota-Music-Factory | - |
@@ -319,7 +317,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-nothing-but-thieves-2027-boston-vvg17z_5qrro-j | Nothing But Thieves | refresh (applied) | 7996251 | https://www.ticketliquidator.com/tickets/7996251/Nothing-But-Thieves-tickets-Mon-Apr-19-2027-Citizens-House-Of-Blues-Boston | - |
 | tm-nothing-but-thieves-2027-montreal-17g8v0g65q_kpje | Nothing But Thieves | refresh (applied) | 7996253 | https://www.ticketliquidator.com/tickets/7996253/Nothing-But-Thieves-tickets-Tue-Apr-20-2027-MTelus | - |
 | tm-nothing-but-thieves-2027-toronto-177zv0g65qu93gl | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-trivium-2026-phoenix-17k8v0g62douihb | Trivium | unverify (applied) | 8151257 | https://www.ticketliquidator.com/tickets/8151257/Trivium-tickets-Wed-Dec-2-2026-Arizona-Financial-Theatre | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-trivium-2026-inglewood-vvg1iz_ceqwhij | Trivium | refresh (applied) | 8151261 | https://www.ticketliquidator.com/tickets/8151261/Trivium-tickets-Fri-Dec-4-2026-YouTube-Theater-at-Hollywood-Park | - |
 | tm-trivium-2026-san-francisco-g5vyz_2ejmndl | Trivium | refresh (applied) | 8151262 | https://www.ticketliquidator.com/tickets/8151262/Trivium-tickets-Sat-Dec-5-2026-The-Masonic-San-Francisco | - |
 | tm-trivium-2026-penticton-z7r9jz1aazdbz | Trivium | refresh (applied) | 8151283 | https://www.ticketliquidator.com/tickets/8151283/Trivium-tickets-Mon-Dec-7-2026-Penticton-Trade-Convention-Centre | - |
@@ -335,7 +332,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-trivium-2027-manchester-1amzkffgkdkmgfp | Trivium | refresh (applied) | 8233453 | https://www.ticketliquidator.com/tickets/8233453/Trivium-tickets-Fri-Apr-2-2027-Co-Op-Live | - |
 | tm-trivium-2027-london-g5vhz_o63ceuv | Trivium | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-trivium-2027-cardiff-1kuovpa6gacrw-h | Trivium | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-sabaton-2026-pittsburgh-1avbz_kgkwfjp1j | Sabaton | refresh (applied) | 7808973 | https://www.ticketliquidator.com/tickets/7808973/Sabaton-tickets-Thu-Dec-3-2026-Citizens-Live-at-The-Wylie | - |
+| tm-sabaton-2026-pittsburgh-1avbz_kgkwfjp1j | Sabaton | unverify (applied) | 7808973 | https://www.ticketliquidator.com/tickets/7808973/Sabaton-tickets-Thu-Dec-3-2026-Citizens-Live-at-The-Wylie | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-sabaton-2026-nashville-g5viz_kmyac0s | Sabaton | refresh (applied) | 7808860 | https://www.ticketliquidator.com/tickets/7808860/Sabaton-tickets-Wed-Dec-9-2026-The-Truth | - |
 | tm-sabaton-2026-orlando-16efz_afzg7dbn1 | Sabaton | refresh (applied) | 7784220 | https://www.ticketliquidator.com/tickets/7784220/Sabaton-tickets-Fri-Dec-11-2026-Hard-Rock-Live-Orlando | - |
 | tm-sabaton-2026-fort-lauderdale-z7r9jz1a7-oqe | Sabaton | refresh (applied) | 7409995 | https://www.ticketliquidator.com/tickets/7409995/Sabaton-tickets-Sat-Dec-12-2026-FTL-War-Memorial-Auditorium | - |
@@ -516,7 +513,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-blondshell-2026-manchester-g5dzz_anefaed | Blondshell | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-blondshell-2026-glasgow-17uov0g616cnj6j | Blondshell | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-blondshell-2026-london-g5vhz_adn7kja | Blondshell | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-pink-martini-2026-reno-17ayv0g651b0bey | Pink Martini | refresh (applied) | 7997604 | https://www.ticketliquidator.com/tickets/7997604/Pink-Martini-tickets-Thu-Dec-3-2026-Grand-Sierra-Theatre | - |
+| tm-pink-martini-2026-reno-17ayv0g651b0bey | Pink Martini | unverify (applied) | 7997604 | https://www.ticketliquidator.com/tickets/7997604/Pink-Martini-tickets-Thu-Dec-3-2026-Grand-Sierra-Theatre | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-pink-martini-2026-redding-z7r9jz1a7ps3o | Pink Martini | refresh (applied) | 8082379 | https://www.ticketliquidator.com/tickets/8082379/Pink-Martini-All-Stars-tickets-Fri-Dec-4-2026-Cascade-Theatre | - |
 | tm-pink-martini-2026-fairfax-z7r9jz1aazojt | Pink Martini | refresh (applied) | 8166331 | https://www.ticketliquidator.com/tickets/8166331/Pink-Martini-All-Stars-tickets-Thu-Dec-10-2026-George-Mason-Center-For-The-Arts-Concert-Hall | - |
 | tm-pink-martini-2026-lebanon-z7r9jz1a7pwba | Pink Martini | refresh (applied) | 8087921 | https://www.ticketliquidator.com/tickets/8087921/Pink-Martini-All-Stars-tickets-Sat-Dec-12-2026-Lebanon-Opera-House | - |
@@ -540,7 +537,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pink-martini-2027-toronto-177zv0g65s2z1n6 | Pink Martini | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-pink-martini-2027-quebec-17g8v0g61ihh8sg | Pink Martini | refresh (applied) | 8173902 | https://www.ticketliquidator.com/tickets/8173902/Pink-Martini-tickets-Thu-Mar-18-2027-Le-Theatre-Capitole | - |
 | tm-pink-martini-2027-houston-g5diz_8uc2ajn | Pink Martini | refresh (applied) | 8223615 | https://www.ticketliquidator.com/tickets/8223615/Pink-Martini-All-Stars-tickets-Thu-Mar-25-2027-Sarofim-Hall-Hobby-Center | - |
-| tm-harry-styles-2026-docklands-1apzk8ugkd2broi | Harry Styles | refresh (applied) | 8178122 | https://www.ticketliquidator.com/tickets/8178122/Harry-Styles-tickets-Fri-Dec-4-2026-Marvel-Stadium | - |
+| tm-harry-styles-2026-docklands-1apzk8ugkd2broi | Harry Styles | unverify (applied) | 8178122 | https://www.ticketliquidator.com/tickets/8178122/Harry-Styles-tickets-Fri-Dec-4-2026-Marvel-Stadium | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-harry-styles-2026-sydney-olympic-park-1ka8v0ukgagf72c | Harry Styles | refresh (applied) | 7695899 | https://www.ticketliquidator.com/tickets/7695899/Harry-Styles-tickets-Sat-Dec-12-2026-Accor-Stadium | - |
 | tm-harry-styles-2026-sydney-olympic-park-1apzk8ugkdafgq9 | Harry Styles | refresh (applied) | 7695900 | https://www.ticketliquidator.com/tickets/7695900/Harry-Styles-tickets-Sun-Dec-13-2026-Accor-Stadium | - |
 | tm-harry-styles-2027-pasadena-vvg1iz_3npi4df | Harry Styles | refresh (applied) | 8257680 | https://www.ticketliquidator.com/tickets/8257680/Harry-Styles-tickets-Fri-Apr-23-2027-Rose-Bowl-Stadium-Pasadena | - |
@@ -674,11 +671,9 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tobymac-2027-fargo-vv1akzkf_gkd8vyo- | TobyMac | refresh (applied) | 8239104 | https://www.ticketliquidator.com/tickets/8239104/TobyMac-tickets-Wed-Mar-17-2027-Fargodome | - |
 | tm-tobymac-2027-tulsa-1aozkf_gkdn-dht | TobyMac | refresh (applied) | 8239106 | https://www.ticketliquidator.com/tickets/8239106/TobyMac-tickets-Sun-Mar-21-2027-BOK-Center | - |
 | tm-fkj-2027-new-orleans-z7r9jz1a7pd1a | FKJ | refresh (applied) | 8012974 | https://www.ticketliquidator.com/tickets/8012974/FKJ-tickets-Thu-Jun-10-2027-Saenger-Theatre-New-Orleans | - |
-| tm-trans-siberian-orchestra-2026-sacramento-g5vyz_8hivhsq | Trans-Siberian Orchestra | unverify (applied) | 8255061 | https://www.ticketliquidator.com/tickets/8255061/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Golden-1-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-trans-siberian-orchestra-2026-nashville-g5viz_oinlsr4 | Trans-Siberian Orchestra | unverify (applied) | 8255062 | https://www.ticketliquidator.com/tickets/8255062/Trans-Siberian-Orchestra-tickets-Wed-Dec-2-2026-Bridgestone-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-trans-siberian-orchestra-2026-charleston-1avbz_8gkwouueg | Trans-Siberian Orchestra | refresh (applied) | 8255063 | https://www.ticketliquidator.com/tickets/8255063/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Charleston-Coliseum-Convention-Center-Charleston | - |
-| tm-trans-siberian-orchestra-2026-fresno-g5vyz_o5rjusr | Trans-Siberian Orchestra | refresh (applied) | 8255064 | https://www.ticketliquidator.com/tickets/8255064/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Save-Mart-Center | - |
-| tm-trans-siberian-orchestra-2026-toledo-vv1kezvpv_gacwg13 | Trans-Siberian Orchestra | correct (applied) | 8255065 | https://www.ticketliquidator.com/tickets/8255065/Trans-Siberian-Orchestra-tickets-Fri-Dec-4-2026-Huntington-Center | - |
+| tm-trans-siberian-orchestra-2026-charleston-1avbz_8gkwouueg | Trans-Siberian Orchestra | unverify (applied) | 8255063 | https://www.ticketliquidator.com/tickets/8255063/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Charleston-Coliseum-Convention-Center-Charleston | no qualifying listing (the complete catalog no longer lists the stored link) |
+| tm-trans-siberian-orchestra-2026-fresno-g5vyz_o5rjusr | Trans-Siberian Orchestra | unverify (applied) | 8255064 | https://www.ticketliquidator.com/tickets/8255064/Trans-Siberian-Orchestra-tickets-Thu-Dec-3-2026-Save-Mart-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
+| tm-trans-siberian-orchestra-2026-toledo-vv1kezvpv_gacwg13 | Trans-Siberian Orchestra | correct (applied) | 8255066 | https://www.ticketliquidator.com/tickets/8255066/Trans-Siberian-Orchestra-tickets-Fri-Dec-4-2026-Huntington-Center | - |
 | tm-trans-siberian-orchestra-2026-columbus-vv17fz_8gkuihkxu | Trans-Siberian Orchestra | correct (applied) | 8255068 | https://www.ticketliquidator.com/tickets/8255068/Trans-Siberian-Orchestra-tickets-Sat-Dec-5-2026-Nationwide-Arena | - |
 | tm-trans-siberian-orchestra-2026-ontario-z7r9jz1aav08p | Trans-Siberian Orchestra | correct (applied) | 8255071 | https://www.ticketliquidator.com/tickets/8255071/Trans-Siberian-Orchestra-tickets-Sat-Dec-5-2026-Toyota-Arena-Ontario | - |
 | tm-trans-siberian-orchestra-2026-grand-rapids-vv17oz_8gksfqipn | Trans-Siberian Orchestra | correct (applied) | 8255072 | https://www.ticketliquidator.com/tickets/8255072/Trans-Siberian-Orchestra-tickets-Sun-Dec-6-2026-Van-Andel-Arena | - |
@@ -714,7 +709,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-alan-walker-2027-austin-z7r9jz1aavtfx | Alan Walker | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Alan Walker; text: Alan Walker Alan Walker /tickets/8265244/Alan-Walker-tickets-Thu-Jan-21-2027-ACL-Live-At-The-Moody-Theater Alan Walker Alan Walker ACL Live ) |
 | tm-alan-walker-2027-irving-vvg1yz_3nb2d-j | Alan Walker | refresh (applied) | 8265222 | https://www.ticketliquidator.com/tickets/8265222/Alan-Walker-tickets-Fri-Jan-22-2027-The-Pavilion-at-Toyota-Music-Factory | - |
 | tm-alan-walker-2027-houston-g5diz_3no4w3_ | Alan Walker | refresh (applied) | 8265214 | https://www.ticketliquidator.com/tickets/8265214/Alan-Walker-tickets-Sat-Jan-23-2027-713-Music-Hall | - |
-| tm-alan-walker-2027-saint-louis-1a-zkf0gkdapg7j | Alan Walker | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-alan-walker-2027-saint-louis-1a-zkf0gkdapg7j | Alan Walker | add (applied) | 8404543 | https://www.ticketliquidator.com/tickets/8404543/Alan-Walker-tickets-Tue-Jan-26-2027-The-Factory-Chesterfield | - |
 | tm-alan-walker-2027-nashville-z7r9jz1aavt47 | Alan Walker | refresh (applied) | 8265285 | https://www.ticketliquidator.com/tickets/8265285/Alan-Walker-tickets-Thu-Jan-28-2027-The-Pinnacle-At-Nashville-Yards | - |
 | tm-alan-walker-2027-raleigh-g5evz_31nnqnu | Alan Walker | refresh (applied) | 8265275 | https://www.ticketliquidator.com/tickets/8265275/Alan-Walker-tickets-Sat-Jan-30-2027-The-Ritz-Raleigh | - |
 | tm-alan-walker-2027-charleston-g5evz_3nuc_ky | Alan Walker | refresh (applied) | 8265282 | https://www.ticketliquidator.com/tickets/8265282/Alan-Walker-tickets-Sun-Jan-31-2027-Charleston-Music-Hall | - |
@@ -1085,7 +1080,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-five-finger-death-punch-2027-glasgow-1adbz_agkuc9oes | Five Finger Death Punch | refresh (applied) | 8090424 | https://www.ticketliquidator.com/tickets/8090424/Five-Finger-Death-Punch-tickets-Sun-Jan-17-2027-OVO-Hydro | - |
 | tm-blue-october-2026-san-antonio-z7r9jz1a7-vz7 | Blue October | refresh (applied) | 7827982 | https://www.ticketliquidator.com/tickets/7827982/Blue-October-tickets-Sat-Dec-12-2026-Boeing-Center-at-Tech-Port | - |
 | tm-blue-october-2027-albuquerque-z7r9jz1a70pgn | Blue October | refresh (applied) | 7957262 | https://www.ticketliquidator.com/tickets/7957262/Blue-October-tickets-Thu-Feb-4-2027-Revel-Entertainment-Center | - |
-| tm-trivium-2026-las-vegas-z7r9jz1a7j_4j | Trivium | refresh (applied) | 8151259 | https://www.ticketliquidator.com/tickets/8151259/Trivium-tickets-Thu-Dec-3-2026-Pearl-Concert-Theater-At-Palms-Casino-Resort | - |
+| tm-trivium-2026-las-vegas-z7r9jz1a7j_4j | Trivium | unverify (applied) | 8151259 | https://www.ticketliquidator.com/tickets/8151259/Trivium-tickets-Thu-Dec-3-2026-Pearl-Concert-Theater-At-Palms-Casino-Resort | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-beartooth-2026-austin-z7r9jz1a70i8v | Beartooth | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Beartooth, Don Broco, Magnolia Park & Windwaker; text: Beartooth, Don Broco, Magnolia Park & Windwaker Beartooth, Don Broco, Magnolia Park & Windwaker /tickets/7980232/Beartooth-tickets-Wed-Dec-9) |
 | tm-beartooth-2026-albuquerque-z7r9jz1a70i3o | Beartooth | refresh (applied) | 7980238 | https://www.ticketliquidator.com/tickets/7980238/Beartooth-tickets-Tue-Dec-15-2026-Revel-Entertainment-Center | - |
 | tm-polyphia-2027-raleigh-g5evz_oemqprp | Polyphia | refresh (applied) | 8056818 | https://www.ticketliquidator.com/tickets/8056818/Polyphia-tickets-Wed-Mar-10-2027-The-Ritz-Raleigh | - |
@@ -1154,7 +1149,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-the-lemonheads-2027-madison-vv17jz_3gkbfxvrj | The Lemonheads | refresh (applied) | 8266231 | https://www.ticketliquidator.com/tickets/8266231/The-Lemonheads-tickets-Fri-Mar-19-2027-Majestic-Theatre-Madison | - |
 | tm-the-lemonheads-2027-detroit-vv17oz_3gklkn916 | The Lemonheads | refresh (applied) | 8266235 | https://www.ticketliquidator.com/tickets/8266235/The-Lemonheads-tickets-Thu-Mar-25-2027-Saint-Andrews-Hall-Detroit | - |
 | tm-the-lemonheads-2027-cincinnati-1avbz_3gkmybpfp | The Lemonheads | refresh (applied) | 8266236 | https://www.ticketliquidator.com/tickets/8266236/The-Lemonheads-tickets-Fri-Mar-26-2027-Ludlow-Garage | - |
-| tm-tommy-emmanuel-2026-charleston-g5evz_aboyxr9 | Tommy Emmanuel | refresh (applied) | 7939252 | https://www.ticketliquidator.com/tickets/7939252/Tommy-Emmanuel-tickets-Thu-Dec-3-2026-Charleston-Music-Hall | - |
+| tm-tommy-emmanuel-2026-charleston-g5evz_aboyxr9 | Tommy Emmanuel | unverify (applied) | 7939252 | https://www.ticketliquidator.com/tickets/7939252/Tommy-Emmanuel-tickets-Thu-Dec-3-2026-Charleston-Music-Hall | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-tommy-emmanuel-2026-newberry-z7r9jz1aavs4z | Tommy Emmanuel | refresh (applied) | 7942280 | https://www.ticketliquidator.com/tickets/7942280/Tommy-Emmanuel-tickets-Fri-Dec-4-2026-Newberry-Opera-House | - |
 | tm-tommy-emmanuel-2026-chattanooga-g5viz_au3swzr | Tommy Emmanuel | refresh (applied) | 7941596 | https://www.ticketliquidator.com/tickets/7941596/Tommy-Emmanuel-tickets-Sat-Dec-5-2026-Robert-Kirk-Walker-Theatre | - |
 | tm-tommy-emmanuel-2026-durham-z7r9jz1a70f-w | Tommy Emmanuel | refresh (applied) | 7942282 | https://www.ticketliquidator.com/tickets/7942282/Tommy-Emmanuel-tickets-Sun-Dec-6-2026-Carolina-Theatre-Durham | - |
@@ -1241,7 +1236,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-valley-2027-philadelphia-vv1aezkfygkdw6utw | Valley | refresh (applied) | 8272778 | https://www.ticketliquidator.com/tickets/8272778/Valley-Band-tickets-Tue-Mar-16-2027-Brooklyn-Bowl-Philadelphia | - |
 | tm-valley-2027-new-york-z7r9jz1aavzfm | Valley | refresh (applied) | 8272779 | https://www.ticketliquidator.com/tickets/8272779/Valley-Band-tickets-Wed-Mar-17-2027-Webster-Hall | - |
 | tm-valley-2027-boston-vv177z_3gkmvpndn | Valley | refresh (applied) | 8272780 | https://www.ticketliquidator.com/tickets/8272780/Valley-Band-tickets-Thu-Mar-18-2027-Paradise-Rock-Club-Presented-by-Citizens | - |
-| tm-valley-2027-toronto-1avzz_3gkdexa9o | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Fox Valley Symphony: Look Up; text: Fox Valley Symphony: Look Up Fox Valley Symphony: Look Up /tickets/8228522/Fox-Valley-Symphony-tickets-Sat-Mar-20-2027-Thrivent-Financial-Ha) |
+| tm-valley-2027-toronto-1avzz_3gkdexa9o | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Cache Valley Civic Ballet: Cinderella; text: Cache Valley Civic Ballet: Cinderella Cache Valley Civic Ballet: Cinderella /tickets/8394520/Cinderella-Ballet-tickets-Sat-Mar-20-2027-Ellen) |
 | tm-valley-2027-amsterdam-z698xzbpz1kuzjpzo | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Chippewa Valley Symphony Orchestra: Cosmic Connections; text: Chippewa Valley Symphony Orchestra: Cosmic Connections Chippewa Valley Symphony Orchestra: Cosmic Connections /tickets/8274638/Chippewa-Vall) |
 | tm-valley-2027-bristol-g5vhz_3zkbafq | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: provider URL names a different date, city mismatch, venue mismatch; listing: Syracuse Mets vs. Lehigh Valley IronPigs; text: Syracuse Mets vs. Lehigh Valley IronPigs Syracuse Mets vs. Lehigh Valley IronPigs /tickets/8222861/Syracuse-Mets-tickets-Tue-May-11-2027-NBT) |
 | tm-valley-2027-birmingham-g5dzz_36osp2q | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Utah Utes vs. Utah Valley Wolverines; text: Utah Utes vs. Utah Valley Wolverines Utah Utes vs. Utah Valley Wolverines /tickets/8228194/Utah-Utes-Baseball-tickets-Tue-May-11-2027-Charli) |
@@ -1306,7 +1301,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-fantasia-2027-detroit-vv1afzkfsgkdkxfme | Fantasia | refresh (applied) | 8293981 | https://www.ticketliquidator.com/tickets/8293981/The-Love-of-Soul-Tour-tickets-Sat-May-15-2027-Little-Caesars-Arena | - |
 | tm-fantasia-2027-providence-vv1avzkfygkdtqjz9 | Fantasia | refresh (applied) | 8293982 | https://www.ticketliquidator.com/tickets/8293982/The-Love-of-Soul-Tour-tickets-Fri-May-21-2027-Amica-Mutual-Pavilion | - |
 | tm-fantasia-2027-newark-vv1aezkfugke-q6sn | Fantasia | refresh (applied) | 8293983 | https://www.ticketliquidator.com/tickets/8293983/The-Love-of-Soul-Tour-tickets-Sat-May-22-2027-Prudential-Center | - |
-| tm-a-perfect-circle-2026-adelaide-1aefz_kgkrmdjgo | A Perfect Circle | refresh (applied) | 8395158 | https://www.ticketliquidator.com/tickets/8395158/A-Perfect-Circle-tickets-Fri-Dec-4-2026-The-Drive-Adelaide | - |
+| tm-a-perfect-circle-2026-adelaide-1aefz_kgkrmdjgo | A Perfect Circle | unverify (applied) | 8395158 | https://www.ticketliquidator.com/tickets/8395158/A-Perfect-Circle-tickets-Fri-Dec-4-2026-The-Drive-Adelaide | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-a-perfect-circle-2026-brisbane-1avgz_kgklfnuo6 | A Perfect Circle | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-a-perfect-circle-2026-honolulu-vvg1iz_1qirhb6 | A Perfect Circle | refresh (applied) | 7964785 | https://www.ticketliquidator.com/tickets/7964785/A-Perfect-Circle-tickets-Sat-Dec-19-2026-Neal-S-Blaisdell-Center-Arena | - |
 | tm-a-perfect-circle-2027-vancouver-1k78vpcbgau8awz | A Perfect Circle | refresh (applied) | 8295085 | https://www.ticketliquidator.com/tickets/8295085/A-Perfect-Circle-tickets-Tue-Apr-13-2027-UBC-Doug-Mitchell-Thunderbird-Sports-Centre | - |
@@ -1591,7 +1586,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-the-red-clay-strays-2027-lubbock-z7r9jz1aaef4t | The Red Clay Strays | refresh (applied) | 8304060 | https://www.ticketliquidator.com/tickets/8304060/The-Red-Clay-Strays-tickets-Thu-Apr-29-2027-Cooks-Garage | - |
 | tm-pink-martini-2027-liverpool-g5vhz_fpr6w_w | Pink Martini | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-pink-martini-2027-edinburgh-1auzk4agkdmo6dj | Pink Martini | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-the-neighbourhood-2026-san-francisco-g5vyz_a2kv6-_ | The Neighbourhood | unverify (applied) | 7748323 | https://www.ticketliquidator.com/tickets/7748323/The-Neighbourhood-tickets-Wed-Dec-2-2026-Bill-Graham-Civic-Auditorium | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-the-neighbourhood-2026-inglewood-vv1aazkodgkdu9feo | The Neighbourhood | refresh (applied) | 7748324 | https://www.ticketliquidator.com/tickets/7748324/The-Neighbourhood-tickets-Fri-Dec-4-2026-The-Kia-Forum | - |
 | tm-the-neighbourhood-2026-inglewood-vv1k0z_a8dg7vtxb | The Neighbourhood | refresh (applied) | 7896352 | https://www.ticketliquidator.com/tickets/7896352/The-Neighbourhood-tickets-Sat-Dec-5-2026-The-Kia-Forum | - |
 | tm-staind-2027-manchester-vv177z_kgkbyj0rc | Staind | refresh (applied) | 8308766 | https://www.ticketliquidator.com/tickets/8308766/Staind-tickets-Thu-Mar-4-2027-SNHU-Arena | - |
@@ -1860,7 +1854,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-mico-2027-new-orleans-g5viz_f97lnal | Mico | refresh (applied) | 8315055 | https://www.ticketliquidator.com/tickets/8315055/Mico-tickets-Tue-Mar-2-2027-House-Of-Blues-New-Orleans | - |
 | tm-mico-2027-indianapolis-vv1aazk4kgkenppel | Mico | refresh (applied) | 8315056 | https://www.ticketliquidator.com/tickets/8315056/Mico-tickets-Tue-Mar-9-2027-The-Deluxe-at-Old-National-Centre | - |
 | tm-mico-2027-cincinnati-1apzk47gkdey9ag | Mico | refresh (applied) | 8315057 | https://www.ticketliquidator.com/tickets/8315057/Mico-tickets-Fri-Mar-12-2027-Bogarts | - |
-| tm-trans-siberian-orchestra-2026-toronto-1avzz_8gkmdenjm | Trans-Siberian Orchestra | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Trans-Siberian Orchestra; text: Trans-Siberian Orchestra Trans-Siberian Orchestra /tickets/8255134/Trans-Siberian-Orchestra-tickets-Tue-Dec-29-2026-T-Mobile-Center Trans-Si) |
+| tm-trans-siberian-orchestra-2026-toronto-1avzz_8gkmdenjm | Trans-Siberian Orchestra | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Trans-Siberian Orchestra; text: Trans-Siberian Orchestra Trans-Siberian Orchestra /tickets/8255135/Trans-Siberian-Orchestra-tickets-Tue-Dec-29-2026-T-Mobile-Center Trans-Si) |
 | tm-trans-siberian-orchestra-2026-kansas-city-vv1kvovpkbgacwdwu | Trans-Siberian Orchestra | correct (applied) | 8255134 | https://www.ticketliquidator.com/tickets/8255134/Trans-Siberian-Orchestra-tickets-Tue-Dec-29-2026-T-Mobile-Center | - |
 | tm-trans-siberian-orchestra-2026-buffalo-k7vgf_okhdtog | Trans-Siberian Orchestra | correct (applied) | 8255136 | https://www.ticketliquidator.com/tickets/8255136/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-KeyBank-Center | - |
 | tm-trans-siberian-orchestra-2026-saint-louis-vv1akzkfbgkdrsdgs | Trans-Siberian Orchestra | correct (applied) | 8255139 | https://www.ticketliquidator.com/tickets/8255139/Trans-Siberian-Orchestra-tickets-Wed-Dec-30-2026-Enterprise-Center | - |
@@ -1892,7 +1886,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-warren-zeiders-2027-fort-worth-z7r9jz1aaeb7s | Warren Zeiders | refresh (applied) | 8307504 | https://www.ticketliquidator.com/tickets/8307504/Warren-Zeiders-tickets-Fri-Apr-9-2027-Billy-Bobs | - |
 | tm-warren-zeiders-2027-helotes-z7r9jz1aaeb7v | Warren Zeiders | refresh (applied) | 8307508 | https://www.ticketliquidator.com/tickets/8307508/Warren-Zeiders-tickets-Sat-Apr-10-2027-John-T-Floore-Country-Store | - |
 | tm-warren-zeiders-2027-louisville-z7r9jz1aaeb7g | Warren Zeiders | refresh (applied) | 8307490 | https://www.ticketliquidator.com/tickets/8307490/Warren-Zeiders-tickets-Fri-Apr-16-2027-Old-Foresters-Paristown-Hall | - |
-| tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkesyi9m | Bruno Mars | refresh (applied) | 7798132 | https://www.ticketliquidator.com/tickets/7798132/Bruno-Mars-tickets-Thu-Dec-3-2026-Estadio-GNP-Seguros-Mexico-City | - |
+| tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkesyi9m | Bruno Mars | unverify (applied) | 7798132 | https://www.ticketliquidator.com/tickets/7798132/Bruno-Mars-tickets-Thu-Dec-3-2026-Estadio-GNP-Seguros-Mexico-City | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkehfcxu | Bruno Mars | refresh (applied) | 7798133 | https://www.ticketliquidator.com/tickets/7798133/Bruno-Mars-tickets-Fri-Dec-4-2026-Estadio-GNP-Seguros-Mexico-City | - |
 | tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkehfwxy | Bruno Mars | refresh (applied) | 7798135 | https://www.ticketliquidator.com/tickets/7798135/Bruno-Mars-tickets-Mon-Dec-7-2026-Estadio-GNP-Seguros-Mexico-City | - |
 | tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkehfwxd | Bruno Mars | refresh (applied) | 7798136 | https://www.ticketliquidator.com/tickets/7798136/Bruno-Mars-tickets-Tue-Dec-8-2026-Estadio-GNP-Seguros-Mexico-City | - |
@@ -1922,13 +1916,11 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tyla-2027-pretoria-z698xz05z1kqkoyov | Tyla | refresh (applied) | 8324827 | https://www.ticketliquidator.com/tickets/8324827/Tyla-tickets-Sat-Jan-9-2027-SunBet-Arena-At-Time-Square-Casino | - |
 | tm-nothing-but-thieves-2027-praha-9-z698xzu0z16vba7mjv | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-nothing-but-thieves-2027-san-diego-rz7hnez1afpvcd | Nothing But Thieves | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Nothing But Thieves; text: Nothing But Thieves Nothing But Thieves /tickets/7996256/Nothing-But-Thieves-tickets-Tue-Apr-6-2027-SOMA Nothing But Thieves Nothing But Thi) |
-| tm-sabaton-2026-philadelphia-vv17fzbwgklacdxp | Sabaton | unverify (applied) | 7410020 | https://www.ticketliquidator.com/tickets/7410020/Sabaton-tickets-Wed-Dec-2-2026-The-Met-Presented-by-Highmark | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-sabaton-2026-virginia-beach-vv177zbwgklinzle | Sabaton | refresh (applied) | 7410022 | https://www.ticketliquidator.com/tickets/7410022/Sabaton-tickets-Sat-Dec-5-2026-The-Dome-by-Rutter-Mills | - |
 | tm-sabaton-2026-national-harbor-1a4zkgtgkdyjn0o | Sabaton | refresh (applied) | 7410023 | https://www.ticketliquidator.com/tickets/7410023/Sabaton-tickets-Sun-Dec-6-2026-The-Theater-at-MGM-National-Harbor | - |
 | tm-sabaton-2026-atlanta-vvg1zzbwjnkk6z | Sabaton | refresh (applied) | 7410025 | https://www.ticketliquidator.com/tickets/7410025/Sabaton-tickets-Tue-Dec-8-2026-Coca-Cola-Roxy | - |
 | tm-sabaton-2027-praha-9-z698xzu0z1kggp0g_ | Sabaton | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-sabaton-2027-helsinki-z698xz8kz16vffuzea | Sabaton | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-beartooth-2026-charleston-rz7hnez1af0fgk | Beartooth | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2027-hollywood-vvg10z_glgj36a | Polyphia | refresh (applied) | 8056759 | https://www.ticketliquidator.com/tickets/8056759/Polyphia-tickets-Tue-Feb-9-2027-Hollywood-Palladium | - |
 | tm-polyphia-2027-anaheim-vvg10z_gea9xhx | Polyphia | refresh (applied) | 8056760 | https://www.ticketliquidator.com/tickets/8056760/Polyphia-tickets-Thu-Feb-11-2027-House-Of-Blues-Anaheim | - |
 | tm-polyphia-2027-san-francisco-g5vyz_gra3gjr | Polyphia | refresh (applied) | 8056761 | https://www.ticketliquidator.com/tickets/8056761/Polyphia-tickets-Sun-Feb-14-2027-The-Masonic-San-Francisco | - |
@@ -2139,7 +2131,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-slipknot-2027-inglewood-vvg1iz_k9by2hw | Slipknot | refresh (applied) | 8293118 | https://www.ticketliquidator.com/tickets/8293118/Slipknot-tickets-Fri-Aug-13-2027-SoFi-Stadium | - |
 | tm-slipknot-2027-san-francisco-g5vyz_khsbrlp | Slipknot | refresh (applied) | 8293120 | https://www.ticketliquidator.com/tickets/8293120/Slipknot-tickets-Sun-Aug-15-2027-Golden-Gate-Park | - |
 | tm-slipknot-2027-phoenix-1a_zkfggkdfoifq | Slipknot | refresh (applied) | 8293122 | https://www.ticketliquidator.com/tickets/8293122/Slipknot-tickets-Wed-Aug-18-2027-Chase-Field | - |
-| tm-noah-kahan-2026-munich-z698xzc2z1k3fveos | Noah Kahan | refresh (applied) | 7877198 | https://www.ticketliquidator.com/tickets/7877198/Noah-Kahan-tickets-Fri-Dec-4-2026-Kleine-Olympiahalle-Munich | - |
+| tm-noah-kahan-2026-munich-z698xzc2z1k3fveos | Noah Kahan | unverify (applied) | 7877198 | https://www.ticketliquidator.com/tickets/7877198/Noah-Kahan-tickets-Fri-Dec-4-2026-Kleine-Olympiahalle-Munich | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-noah-kahan-2027-glasgow-1adbz_8gkufqoce | Noah Kahan | refresh (applied) | 8224897 | https://www.ticketliquidator.com/tickets/8224897/Noah-Kahan-tickets-Tue-Jul-13-2027-National-Stadium-at-Hampden-Park | - |
 | tm-noah-kahan-2027-dublin-1abzkffgkeyrrov | Noah Kahan | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-noah-kahan-2027-dublin-1abzkfbgkd7h5py | Noah Kahan | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2324,11 +2316,10 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-weezer-2027-birmingham-1anzkf7gkdaoymm | Weezer | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-weezer-2027-london-g5vhz_83wtacz | Weezer | refresh (applied) | 8195680 | https://www.ticketliquidator.com/tickets/8195680/Weezer-tickets-Sat-May-22-2027-Alexandra-Palace | - |
 | tm-weezer-2027-cardiff-1auzkf7gkevbx3b | Weezer | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-weezer-2027-oslo-z698xzb_z16vpd8jgb | Weezer | add (applied) | 8398013 | https://www.ticketliquidator.com/tickets/8398013/Weezer-tickets-Sat-May-29-2027-Oslo-Spektrum | - |
+| tm-weezer-2027-oslo-z698xzb_z16vpd8jgb | Weezer | refresh (applied) | 8398013 | https://www.ticketliquidator.com/tickets/8398013/Weezer-tickets-Sat-May-29-2027-Oslo-Spektrum | - |
 | tm-weezer-2027-helsinki-z698xz8kz1ku3e4ea | Weezer | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-mana-2026-ciudad-de-mexico-17azv0g6glh8hre | MANA | refresh (applied) | 8178327 | https://www.ticketliquidator.com/tickets/8178327/Mana-tickets-Wed-Dec-16-2026-Estadio-GNP-Seguros-Mexico-City | - |
 | tm-mana-2026-ciudad-de-mexico-17azv0g6gcz4ax4 | MANA | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-jonas-brothers-2026-anaheim-vv170z_8gkskkuxl | Jonas Brothers | unverify (applied) | 8214371 | https://www.ticketliquidator.com/tickets/8214371/Jonas-Brothers-tickets-Wed-Dec-2-2026-Honda-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-jonas-brothers-2026-seattle-vvg1hz_8uqqunb | Jonas Brothers | refresh (applied) | 8214373 | https://www.ticketliquidator.com/tickets/8214373/Jonas-Brothers-tickets-Sat-Dec-5-2026-Climate-Pledge-Arena | - |
 | tm-jonas-brothers-2026-salt-lake-city-z7r9jz1aazwb9 | Jonas Brothers | refresh (applied) | 8214374 | https://www.ticketliquidator.com/tickets/8214374/Jonas-Brothers-tickets-Mon-Dec-7-2026-Delta-Center | - |
 | tm-jonas-brothers-2026-denver-g5vzz_8u_uayk | Jonas Brothers | refresh (applied) | 8214376 | https://www.ticketliquidator.com/tickets/8214376/Jonas-Brothers-tickets-Wed-Dec-9-2026-Ball-Arena | - |
@@ -2338,7 +2329,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-jonas-brothers-2026-belmont-park-1adzz_8gku_lwnk | Jonas Brothers | refresh (applied) | 8214384 | https://www.ticketliquidator.com/tickets/8214384/Jonas-Brothers-tickets-Sat-Dec-19-2026-UBS-Arena | - |
 | tm-jonas-brothers-2026-newark-vv17fz_8gkzo23wg | Jonas Brothers | refresh (applied) | 8214386 | https://www.ticketliquidator.com/tickets/8214386/Jonas-Brothers-tickets-Mon-Dec-21-2026-Prudential-Center | - |
 | tm-jonas-brothers-2026-newark-vv17fz_8gkzo8xsx | Jonas Brothers | refresh (applied) | 8235385 | https://www.ticketliquidator.com/tickets/8235385/Jonas-Brothers-tickets-Tue-Dec-22-2026-Prudential-Center | - |
-| tm-brent-faiyaz-2026-brooklyn-1adzz_3gkxkyvwj | Brent Faiyaz | refresh (applied) | 8287393 | https://www.ticketliquidator.com/tickets/8287393/Brent-Faiyaz-tickets-Thu-Dec-3-2026-Barclays-Center | - |
+| tm-brent-faiyaz-2026-brooklyn-1adzz_3gkxkyvwj | Brent Faiyaz | unverify (applied) | 8287393 | https://www.ticketliquidator.com/tickets/8287393/Brent-Faiyaz-tickets-Thu-Dec-3-2026-Barclays-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-brent-faiyaz-2026-los-angeles-z7r9jz1aae7ub | Brent Faiyaz | refresh (applied) | 8287395 | https://www.ticketliquidator.com/tickets/8287395/Brent-Faiyaz-tickets-Fri-Dec-11-2026-Cryptocom-Arena | - |
 | tm-zach-bryan-2027-indianapolis-vv17fz_fgkwtxpko | Zach Bryan | refresh (applied) | 8322365 | https://www.ticketliquidator.com/tickets/8322365/Zach-Bryan-tickets-Sat-May-1-2027-Lucas-Oil-Stadium | - |
 | tm-zach-bryan-2027-green-bay-vv17jz_fgkshdkie | Zach Bryan | refresh (applied) | 8322366 | https://www.ticketliquidator.com/tickets/8322366/Zach-Bryan-tickets-Tue-May-4-2027-Lambeau-Field | - |
@@ -2397,9 +2388,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kacey-musgraves-2027-glasgow-1adbz_agkdqknt2 | Kacey Musgraves | refresh (applied) | 7964274 | https://www.ticketliquidator.com/tickets/7964274/Kacey-Musgraves-tickets-Mon-Feb-22-2027-OVO-Hydro | - |
 | tm-kacey-musgraves-2027-manchester-g5vhz_gkaityt | Kacey Musgraves | refresh (applied) | 7964277 | https://www.ticketliquidator.com/tickets/7964277/Kacey-Musgraves-tickets-Wed-Feb-24-2027-AO-Arena | - |
 | tm-kacey-musgraves-2027-london-1adjz_agkmwrf6s | Kacey Musgraves | refresh (applied) | 7964279 | https://www.ticketliquidator.com/tickets/7964279/Kacey-Musgraves-tickets-Fri-Feb-26-2027-OVO-Arena-Wembley | - |
-| tm-phoebe-bridgers-2026-london-17u8v0g6gnyjt5y | Phoebe Bridgers | unverify (applied) | 8047974 | https://www.ticketliquidator.com/tickets/8047974/Phoebe-Bridgers-tickets-Wed-Dec-2-2026-O2-Arena-London | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-bryson-tiller-2026-manchester-17uyv0g65whosmd | Bryson Tiller | refresh (applied) | 8090585 | https://www.ticketliquidator.com/tickets/8090585/Bryson-Tiller-tickets-Thu-Dec-3-2026-Co-Op-Live | - |
-| tm-bryson-tiller-2026-leeds-g5vhz_5siv57- | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Bryson Tiller; text: Bryson Tiller Bryson Tiller /tickets/8090584/Bryson-Tiller-tickets-Fri-Dec-4-2026-First-Direct-Arena Bryson Tiller Bryson Tiller First Direc) |
+| tm-bryson-tiller-2026-leeds-g5vhz_5siv57- | Bryson Tiller | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-bryson-tiller-2026-cardiff-17uov0g65m7upzx | Bryson Tiller | refresh (applied) | 8090583 | https://www.ticketliquidator.com/tickets/8090583/Bryson-Tiller-tickets-Sat-Dec-5-2026-Cardiff-International-Arena | - |
 | tm-bryson-tiller-2026-london-17u8v0g6gkcb7og | Bryson Tiller | refresh (applied) | 8018102 | https://www.ticketliquidator.com/tickets/8018102/Bryson-Tiller-tickets-Mon-Dec-7-2026-O2-Arena-London | - |
 | tm-bryson-tiller-2026-birmingham-17fyv0g65u9_ewp | Bryson Tiller | refresh (applied) | 8090582 | https://www.ticketliquidator.com/tickets/8090582/Bryson-Tiller-tickets-Wed-Dec-9-2026-bp-pulse-LIVE | - |
@@ -2456,7 +2445,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-katseye-2026-chicago-vvg18z_1mip6i3 | KATSEYE | refresh (applied) | 7961638 | https://www.ticketliquidator.com/tickets/7961638/Katseye-tickets-Wed-Jan-6-2027-United-Center | - |
 | tm-katseye-2026-minneapolis-vvg1bz_1syoq0j | KATSEYE | refresh (applied) | 7961641 | https://www.ticketliquidator.com/tickets/7961641/Katseye-tickets-Sun-Jan-10-2027-Target-Center | - |
 | tm-katseye-2026-ciudad-de-mexico-17azv0g61m2a3xe | KATSEYE | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-beabadoobee-2026-forest-brussels-z698xzg2z16vovadfj | beabadoobee | refresh (applied) | 8094858 | https://www.ticketliquidator.com/tickets/8094858/beabadoobee-tickets-Fri-Dec-4-2026-Vorst-Nationaal | - |
+| tm-beabadoobee-2026-forest-brussels-z698xzg2z16vovadfj | beabadoobee | unverify (applied) | 8094858 | https://www.ticketliquidator.com/tickets/8094858/beabadoobee-tickets-Fri-Dec-4-2026-Vorst-Nationaal | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-beabadoobee-2026-berlin-z698xzc2z16vpmfp_a | beabadoobee | refresh (applied) | 8094855 | https://www.ticketliquidator.com/tickets/8094855/beabadoobee-tickets-Sun-Dec-6-2026-Tempodrom | - |
 | tm-beabadoobee-2026-dusseldorf-z698xzc2z1k09qy83 | beabadoobee | refresh (applied) | 8094856 | https://www.ticketliquidator.com/tickets/8094856/beabadoobee-tickets-Mon-Dec-7-2026-Mitsubishi-Electric-Halle | - |
 | tm-los-tigres-del-norte-2026-nashville-g5viz_an5hweq | Los Tigres del Norte | refresh (applied) | 7759916 | https://www.ticketliquidator.com/tickets/7759916/Los-Tigres-del-Norte-tickets-Fri-Dec-4-2026-Bridgestone-Arena | - |
@@ -2498,7 +2487,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-jack-johnson-2027-st-austell-g5vhz_4eimdn_ | Jack Johnson | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-jack-johnson-2027-st-austell-g5vhz_4d63ah_ | Jack Johnson | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-jack-johnson-2027-london-16dfz_4ebg7va-j | Jack Johnson | refresh (applied) | 8350780 | https://www.ticketliquidator.com/tickets/8350780/Jack-Johnson-tickets-Sun-Jul-4-2027-O2-Arena-London | - |
-| tm-phil-wickham-2026-san-diego-rz7hnez1afu7ov | Phil Wickham | refresh (applied) | 8324868 | https://www.ticketliquidator.com/tickets/8324868/Phil-Wickham-tickets-Thu-Dec-3-2026-Maranatha-Chapel | - |
+| tm-phil-wickham-2026-san-diego-rz7hnez1afu7ov | Phil Wickham | unverify (applied) | 8324868 | https://www.ticketliquidator.com/tickets/8324868/Phil-Wickham-tickets-Thu-Dec-3-2026-Maranatha-Chapel | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-phil-wickham-2026-san-diego-rz7hnez1afu7x7 | Phil Wickham | refresh (applied) | 8324869 | https://www.ticketliquidator.com/tickets/8324869/Phil-Wickham-tickets-Fri-Dec-4-2026-Maranatha-Chapel | - |
 | tm-phil-wickham-2026-downey-rz7hnez1afu7xf | Phil Wickham | refresh (applied) | 8324870 | https://www.ticketliquidator.com/tickets/8324870/Phil-Wickham-tickets-Sun-Dec-6-2026-Calvary-Chapel-Downey | - |
 | tm-gavin-adcock-2026-las-vegas-z7r9jz1a7paas | Gavin Adcock | refresh (applied) | 7927241 | https://www.ticketliquidator.com/tickets/7927241/Gavin-Adcock-tickets-Thu-Dec-10-2026-The-Theater-at-Virgin-Hotels-Las-Vegas | - |
@@ -2587,7 +2576,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-boyz-ii-men-2027-las-vegas-1kayvp7mgag-4fc | Boyz II Men | refresh (applied) | 8231601 | https://www.ticketliquidator.com/tickets/8231601/Boyz-II-Men-tickets-Sat-Mar-13-2027-The-Chelsea-The-Cosmopolitan-of-Las-Vegas | - |
 | tm-boyz-ii-men-2027-las-vegas-1kayvp7mgagn4f9 | Boyz II Men | refresh (applied) | 8231602 | https://www.ticketliquidator.com/tickets/8231602/Boyz-II-Men-tickets-Fri-Mar-19-2027-The-Chelsea-The-Cosmopolitan-of-Las-Vegas | - |
 | tm-boyz-ii-men-2027-las-vegas-1kayvp7mgag0pfj | Boyz II Men | refresh (applied) | 8231603 | https://www.ticketliquidator.com/tickets/8231603/Boyz-II-Men-tickets-Sat-Mar-20-2027-The-Chelsea-The-Cosmopolitan-of-Las-Vegas | - |
-| tm-barry-manilow-2026-las-vegas-17ayvxg62dw_pus | Barry Manilow | refresh (applied) | 7275346 | https://www.ticketliquidator.com/tickets/7275346/Barry-Manilow-tickets-Thu-Dec-3-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
+| tm-barry-manilow-2026-las-vegas-17ayvxg62dw_pus | Barry Manilow | unverify (applied) | 7275346 | https://www.ticketliquidator.com/tickets/7275346/Barry-Manilow-tickets-Thu-Dec-3-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-barry-manilow-2026-las-vegas-17ayvxg62dwqkuv | Barry Manilow | refresh (applied) | 7275347 | https://www.ticketliquidator.com/tickets/7275347/Barry-Manilow-tickets-Fri-Dec-4-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
 | tm-barry-manilow-2026-las-vegas-17ayvxg62dwqjuu | Barry Manilow | refresh (applied) | 7275348 | https://www.ticketliquidator.com/tickets/7275348/Barry-Manilow-tickets-Sat-Dec-5-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
 | tm-barry-manilow-2026-las-vegas-17ayvxg62dwhpuz | Barry Manilow | refresh (applied) | 7275350 | https://www.ticketliquidator.com/tickets/7275350/Barry-Manilow-tickets-Thu-Dec-10-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
@@ -2613,13 +2602,11 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-barry-manilow-2027-las-vegas-1avjz_3gkroi64s | Barry Manilow | refresh (applied) | 8266257 | https://www.ticketliquidator.com/tickets/8266257/Barry-Manilow-tickets-Thu-Apr-1-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
 | tm-barry-manilow-2027-las-vegas-1avjz_3gkrocmpa | Barry Manilow | refresh (applied) | 8266259 | https://www.ticketliquidator.com/tickets/8266259/Barry-Manilow-tickets-Fri-Apr-2-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
 | tm-barry-manilow-2027-las-vegas-1avjz_3gkrorept | Barry Manilow | refresh (applied) | 8266258 | https://www.ticketliquidator.com/tickets/8266258/Barry-Manilow-tickets-Sat-Apr-3-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino | - |
-| tm-koe-wetzel-2026-helotes-z7r9jz1aaebqp | Koe Wetzel | unverify (applied) | 8307857 | https://www.ticketliquidator.com/tickets/8307857/Koe-Wetzel-tickets-Wed-Dec-2-2026-John-T-Floore-Country-Store | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-koe-wetzel-2026-corpus-christi-z7r9jz1aaebqk | Koe Wetzel | refresh (applied) | 8307858 | https://www.ticketliquidator.com/tickets/8307858/Koe-Wetzel-tickets-Fri-Dec-4-2026-Concrete-Street-Amphitheater | - |
 | tm-koe-wetzel-2026-round-rock-z7r9jz1aaeb-n | Koe Wetzel | refresh (applied) | 8307859 | https://www.ticketliquidator.com/tickets/8307859/Koe-Wetzel-tickets-Sat-Dec-5-2026-Round-Rock-Amp | - |
 | tm-koe-wetzel-2026-fort-worth-z7r9jz1aa7evf | Koe Wetzel | refresh (applied) | 8310872 | https://www.ticketliquidator.com/tickets/8310872/Koe-Wetzel-tickets-Wed-Dec-9-2026-Billy-Bobs | - |
 | tm-koe-wetzel-2026-fort-worth-z7r9jz1aa7vfe | Koe Wetzel | correct (applied) | 8307148 | https://www.ticketliquidator.com/tickets/8307148/Koe-Wetzel-tickets-Thu-Dec-10-2026-Billy-Bobs | - |
 | tm-koe-wetzel-2026-las-vegas-1ayzkfkgkdtup_a | Koe Wetzel | refresh (applied) | 8194341 | https://www.ticketliquidator.com/tickets/8194341/Koe-Wetzel-tickets-Fri-Dec-11-2026-PH-Live-At-Planet-Hollywood | - |
-| tm-victoria-monet-2026-austin-z7r9jz1aavpbs | Victoria Monet | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-victoria-monet-2026-phoenix-1fk8vpadufz7ccuc | Victoria Monet | refresh (applied) | 8258116 | https://www.ticketliquidator.com/tickets/8258116/Victoria-Monet-tickets-Sat-Dec-5-2026-Arizona-Financial-Theatre | - |
 | tm-victoria-monet-2026-san-diego-vvg1iz_32hzdgh | Victoria Monet | refresh (applied) | 8258117 | https://www.ticketliquidator.com/tickets/8258117/Victoria-Monet-tickets-Sun-Dec-6-2026-Cal-Coast-Credit-Union-Open-Air-Theatre | - |
 | tm-victoria-monet-2026-inglewood-vvg1iz_3xv_aba | Victoria Monet | refresh (applied) | 8258118 | https://www.ticketliquidator.com/tickets/8258118/Victoria-Monet-tickets-Tue-Dec-8-2026-YouTube-Theater-at-Hollywood-Park | - |
@@ -3014,7 +3001,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-hollywood-undead-2027-manchester-g5vhz_kjdvnwu | Hollywood Undead | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-hollywood-undead-2027-glasgow-g5dzz_kpssdt2 | Hollywood Undead | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-hollywood-undead-2027-leeds-g5dzz_krmlxyq | Hollywood Undead | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-lord-huron-2026-cincinnati-17aov0g62ysdsyk | Lord Huron | unverify (applied) | 8180365 | https://www.ticketliquidator.com/tickets/8180365/Lord-Huron-tickets-Wed-Dec-2-2026-The-Andrew-J-Brady-ICON-Music-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-lord-huron-2026-detroit-z7r9jz1aazpf4 | Lord Huron | refresh (applied) | 8180367 | https://www.ticketliquidator.com/tickets/8180367/Lord-Huron-tickets-Sat-Dec-5-2026-Masonic-Temple-Theatre | - |
 | tm-lord-huron-2026-grand-rapids-vvg1oz_2sbbhp3 | Lord Huron | refresh (applied) | 8180368 | https://www.ticketliquidator.com/tickets/8180368/Lord-Huron-tickets-Sun-Dec-6-2026-GLC-Live-at-20-Monroe | - |
 | tm-lord-huron-2026-chicago-vvg1jz_2u-es7s | Lord Huron | refresh (applied) | 8180369 | https://www.ticketliquidator.com/tickets/8180369/Lord-Huron-tickets-Tue-Dec-8-2026-The-Chicago-Theatre | - |
@@ -3184,7 +3170,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-lady-a-2026-greensboro-g5evz_g5lge4i | Lady A | refresh (applied) | 8034632 | https://www.ticketliquidator.com/tickets/8034632/Lady-A-Country-Group-tickets-Sat-Dec-19-2026-Steven-Tanger-Center-for-the-Performing-Arts | - |
 | tm-lady-a-2026-nashville-z7r9jz1a7p0p9 | Lady A | correct (applied) | 8034649 | https://www.ticketliquidator.com/tickets/8034649/Lady-A-Country-Group-tickets-Mon-Dec-21-2026-Ryman-Auditorium | - |
 | tm-jason-aldean-2027-hollywood-vvg1vz_4r1id24 | Jason Aldean | refresh (applied) | 8341789 | https://www.ticketliquidator.com/tickets/8341789/Jason-Aldean-tickets-Sat-Feb-27-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood | - |
-| tm-mariah-carey-2026-manchester-1amzkfsgkejdwkf | Mariah Carey | unverify (applied) | 8276812 | https://www.ticketliquidator.com/tickets/8276812/Mariah-Carey-tickets-Wed-Dec-2-2026-Co-Op-Live | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-sting-2027-las-vegas-1ayzk4agkecv9ix | Sting | refresh (applied) | 8319776 | https://www.ticketliquidator.com/tickets/8319776/Sting-tickets-Thu-Mar-4-2027-The-Colosseum-At-Caesars-Palace | - |
 | tm-sting-2027-las-vegas-1ayzk4agkecemih | Sting | refresh (applied) | 8319777 | https://www.ticketliquidator.com/tickets/8319777/Sting-tickets-Sat-Mar-6-2027-The-Colosseum-At-Caesars-Palace | - |
 | tm-sting-2027-las-vegas-1ayzk4agkec79cl | Sting | refresh (applied) | 8319778 | https://www.ticketliquidator.com/tickets/8319778/Sting-tickets-Sun-Mar-7-2027-The-Colosseum-At-Caesars-Palace | - |
@@ -3244,12 +3229,11 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-shania-twain-2027-woodstock-1amzk4agkdk2pnt | Shania Twain | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-motionless-in-white-2027-dubendorf-z698xzu3z16ezmoj16 | Motionless in White | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-yg-2026-oakland-g5vyz_u2lcdvy | YG | refresh (applied) | 8075219 | https://www.ticketliquidator.com/tickets/8075219/YG-tickets-Sat-Dec-19-2026-Oakland-Arena | - |
-| tm-rawayana-2026-orlando-1aefz_kgkuqmj8a | Rawayana | refresh (applied) | 7808658 | https://www.ticketliquidator.com/tickets/7808658/Rawayana-tickets-Thu-Dec-3-2026-Kia-Center | - |
+| tm-rawayana-2026-orlando-1aefz_kgkuqmj8a | Rawayana | unverify (applied) | 7808658 | https://www.ticketliquidator.com/tickets/7808658/Rawayana-tickets-Thu-Dec-3-2026-Kia-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-rawayana-2026-miami-vvg1vz_fh4bcfd | Rawayana | refresh (applied) | 8314977 | https://www.ticketliquidator.com/tickets/8314977/Rawayana-tickets-Fri-Dec-4-2026-Kaseya-Center | - |
 | tm-rawayana-2026-miami-vvg1vz_kwnj_rj | Rawayana | refresh (applied) | 7808663 | https://www.ticketliquidator.com/tickets/7808663/Rawayana-tickets-Sat-Dec-5-2026-Kaseya-Center | - |
 | tm-rawayana-2026-miami-vvg1vz_6kilnkl | Rawayana | refresh (applied) | 7815294 | https://www.ticketliquidator.com/tickets/7815294/Rawayana-tickets-Sun-Dec-6-2026-Kaseya-Center | - |
-| tm-jodeci-2026-new-orleans-z7r9jz1aazk_o | Jodeci | unverify (applied) | 8165309 | https://www.ticketliquidator.com/tickets/8165309/Jodeci-tickets-Wed-Dec-2-2026-Saenger-Theatre-New-Orleans | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-jodeci-2026-birmingham-17fzv0g62rrj3c3 | Jodeci | refresh (applied) | 8167878 | https://www.ticketliquidator.com/tickets/8167878/Jodeci-tickets-Thu-Dec-3-2026-Concert-Hall-at-the-BJCC | - |
+| tm-jodeci-2026-birmingham-17fzv0g62rrj3c3 | Jodeci | unverify (applied) | 8167878 | https://www.ticketliquidator.com/tickets/8167878/Jodeci-tickets-Thu-Dec-3-2026-Concert-Hall-at-the-BJCC | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-jodeci-2026-lake-charles-g5viz_2mnhtb3 | Jodeci | refresh (applied) | 8167887 | https://www.ticketliquidator.com/tickets/8167887/Jodeci-tickets-Sat-Dec-5-2026-Lake-Charles-Event-Center | - |
 | tm-jodeci-2026-mobile-g5viz_2rkvisc | Jodeci | refresh (applied) | 8167879 | https://www.ticketliquidator.com/tickets/8167879/Jodeci-tickets-Sun-Dec-6-2026-Saenger-Theatre-Mobile | - |
 | tm-jodeci-2026-savannah-vvg1zz_2qcyhff | Jodeci | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Jodeci; text: Jodeci Jodeci /tickets/8167880/Jodeci-tickets-Tue-Dec-8-2026-Johnny-Mercer-Theatre Jodeci Jodeci Johnny Mercer Theatre 4364 CONCERTS 301 W. ) |
@@ -3398,7 +3382,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-lenny-pearce-2027-auckland-17azv0g6uncrehf | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lenny-pearce-2027-townsville-city-1avgz_ogkn2n3_q | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lenny-pearce-2027-hobart-1k7yvp7_gactwpw | Lenny Pearce | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-los-tucanes-de-tijuana-2026-austin-z7r9jz1aazgav | Los Tucanes de Tijuana | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Los Tucanes de Tijuana; text: Los Tucanes de Tijuana Los Tucanes de Tijuana /tickets/8219669/Los-Tucanes-De-Tijuana-tickets-Thu-Dec-3-2026-ACL-Live-At-The-Moody-Theater L) |
+| tm-los-tucanes-de-tijuana-2026-austin-z7r9jz1aazgav | Los Tucanes de Tijuana | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-los-tucanes-de-tijuana-2026-thackerville-z7r9jz1aaz9fb | Los Tucanes de Tijuana | refresh (applied) | 8174820 | https://www.ticketliquidator.com/tickets/8174820/Los-Tucanes-De-Tijuana-tickets-Fri-Dec-4-2026-Lucas-Oil-Live-At-WinStar-Casino | - |
 | tm-los-tucanes-de-tijuana-2026-catoosa-z7r9jz1aaef8- | Los Tucanes de Tijuana | refresh (applied) | 8296977 | https://www.ticketliquidator.com/tickets/8296977/Los-Tucanes-De-Tijuana-tickets-Sat-Dec-5-2026-Hard-Rock-Live-Hard-Rock-Hotel-Casino-Tulsa | - |
 | tm-los-tucanes-de-tijuana-2027-glendale-17k8v0g62nuo9-m | Los Tucanes de Tijuana | refresh (applied) | 8165995 | https://www.ticketliquidator.com/tickets/8165995/Los-Tucanes-De-Tijuana-tickets-Fri-Feb-12-2027-Desert-Diamond-Arena | - |
@@ -3714,7 +3698,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-fall-out-boy-2027-nashville-z7r9jz1aaaa0d | Fall Out Boy | refresh (applied) | 8362637 | https://www.ticketliquidator.com/tickets/8362637/Fall-Out-Boy-tickets-Tue-Jul-27-2027-FirstBank-Stadium | - |
 | tm-fall-out-boy-2027-saint-charles-z7r9jz1aaakz9 | Fall Out Boy | refresh (applied) | 8362657 | https://www.ticketliquidator.com/tickets/8362657/Fall-Out-Boy-tickets-Fri-Aug-6-2027-Roaming-Hills | - |
 | tm-fall-out-boy-2027-sandy-z7r9jz1aaaa0a | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Fall Out Boy, The Offspring, Good Charlotte & The Story So Far; text: Fall Out Boy, The Offspring, Good Charlotte & The Story So Far Fall Out Boy, The Offspring, Good Charlotte & The Story So Far /tickets/83626) |
-| tm-feid-2027-ciudad-de-mexico-1av8z_4gktipbpa | FEID | add (applied) | 8400188 | https://www.ticketliquidator.com/tickets/8400188/Feid-tickets-Sun-May-23-2027-Palacio-De-Los-Deportes-Mexico-City | - |
+| tm-feid-2027-ciudad-de-mexico-1av8z_4gktipbpa | FEID | refresh (applied) | 8400188 | https://www.ticketliquidator.com/tickets/8400188/Feid-tickets-Sun-May-23-2027-Palacio-De-Los-Deportes-Mexico-City | - |
 | tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp | KPop Demon Hunters | correct (applied) | 8369575 | https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena | - |
 | tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | KPop Demon Hunters | correct (applied) | 8369577 | https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center | - |
 | tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbhbjx | KPop Demon Hunters | refresh (applied) | 8369579 | https://www.ticketliquidator.com/tickets/8369579/KPOP-Demon-Hunters-tickets-Wed-Jun-16-2027-Value-City-Arena-at-The-Schottenstein-Center | - |
@@ -3737,7 +3721,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kpop-demon-hunters-2027-brussels-z698xzg2z1kup-z3o | KPop Demon Hunters | correct (applied) | 8369614 | https://www.ticketliquidator.com/tickets/8369614/KPOP-Demon-Hunters-tickets-Sat-Oct-2-2027-ING-Arena | - |
 | tm-kpop-demon-hunters-2027-dublin-1avoz_pgksg3dqw | KPop Demon Hunters | correct (applied) | 8369617 | https://www.ticketliquidator.com/tickets/8369617/KPOP-Demon-Hunters-tickets-Sat-Oct-9-2027-3Arena-Dublin | - |
 | tm-kpop-demon-hunters-2027-glasgow-1adbz_pgkrybqvg | KPop Demon Hunters | refresh (applied) | 8369645 | https://www.ticketliquidator.com/tickets/8369645/KPOP-Demon-Hunters-tickets-Tue-Oct-12-2027-OVO-Hydro | - |
-| tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 8369620 @ no start time ("KPop Demon Hunters Golden World Tour"), 8369619 @ no start time ("KPop Demon Hunters Golden World Tour") |
+| tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 8369619 @ no start time ("KPop Demon Hunters Golden World Tour"), 8369620 @ no start time ("KPop Demon Hunters Golden World Tour") |
 | tm-kpop-demon-hunters-2027-london-1adfz_pgkm7wjw0 | KPop Demon Hunters | refresh (applied) | 8369622 | https://www.ticketliquidator.com/tickets/8369622/KPOP-Demon-Hunters-tickets-Fri-Oct-22-2027-O2-Arena-London | - |
 | tm-kpop-demon-hunters-2027-london-1adfz_pgkmklpyh | KPop Demon Hunters | correct (applied) | 8369623 | https://www.ticketliquidator.com/tickets/8369623/KPOP-Demon-Hunters-tickets-Sat-Oct-23-2027-O2-Arena-London | - |
 | tm-the-rankin-family-2027-edmonton-1k78vpbmga2hetj | The Rankin Family | refresh (applied) | 8370370 | https://www.ticketliquidator.com/tickets/8370370/The-Rankin-Family-tickets-Fri-Mar-12-2027-Northern-Alberta-Jubilee-Auditorium | - |
@@ -3866,7 +3850,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-foo-fighters-2027-edinburgh-1auzkfegkecn0w6 | Foo Fighters | refresh (applied) | 8372604 | https://www.ticketliquidator.com/tickets/8372604/Foo-Fighters-tickets-Thu-Sep-16-2027-Murrayfield-Stadium | - |
 | tm-foo-fighters-2027-dublin-1avoz_3gktbqeds | Foo Fighters | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-leon-bridges-2027-warsaw-z698xzqpz1kfy4b8p | Leon Bridges | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-leon-bridges-2027-forest-brussels-z698xzg2z16vb_jsqs | Leon Bridges | add (applied) | 8397788 | https://www.ticketliquidator.com/tickets/8397788/Leon-Bridges-tickets-Wed-Jun-9-2027-Vorst-Nationaal | - |
+| tm-leon-bridges-2027-forest-brussels-z698xzg2z16vb_jsqs | Leon Bridges | refresh (applied) | 8397788 | https://www.ticketliquidator.com/tickets/8397788/Leon-Bridges-tickets-Wed-Jun-9-2027-Vorst-Nationaal | - |
 | tm-leon-bridges-2027-manchester-1adbz_pgkmxxe4x | Leon Bridges | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-leon-bridges-2027-bristol-1adfz_pgkidfay7 | Leon Bridges | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-leon-bridges-2027-london-1adbz_pgkgzqvyv | Leon Bridges | none | - | - | no qualifying listing (complete catalog checked) |
@@ -4028,7 +4012,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-travis-tritt-2027-nashville-vv1aazk4jgke0bm2- | Travis Tritt | refresh (applied) | 8364361 | https://www.ticketliquidator.com/tickets/8364361/Travis-Tritt-tickets-Thu-Sep-30-2027-Brown-County-Music-Center | - |
 | tm-travis-tritt-2027-mount-pleasant-z7r9jz1aaaark | Travis Tritt | refresh (applied) | 8364862 | https://www.ticketliquidator.com/tickets/8364862/Travis-Tritt-tickets-Fri-Oct-1-2027-Entertainment-Hall-At-Soaring-Eagle-Casino-Resort | - |
 | tm-travis-tritt-2027-lake-charles-z7r9jz1aaaajp | Travis Tritt | refresh (applied) | 8366592 | https://www.ticketliquidator.com/tickets/8366592/Travis-Tritt-tickets-Sat-Oct-9-2027-Grand-Event-Center-at-Golden-Nugget-Lake-Charles | - |
-| tm-grace-potter-2026-poughkeepsie-k7vgf_4m5us3r | Grace Potter | refresh (applied) | 8350236 | https://www.ticketliquidator.com/tickets/8350236/Grace-Potter-tickets-Thu-Dec-3-2026-The-Bardavon-1869-Opera-House | - |
+| tm-grace-potter-2026-poughkeepsie-k7vgf_4m5us3r | Grace Potter | unverify (applied) | 8350236 | https://www.ticketliquidator.com/tickets/8350236/Grace-Potter-tickets-Thu-Dec-3-2026-The-Bardavon-1869-Opera-House | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-grace-potter-2026-easton-z7r9jz1aaae7_ | Grace Potter | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-grace-potter-2027-rutland-z7r9jz1aaak__ | Grace Potter | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-grace-potter-2027-portland-vv1avzk4jgkebfxbx | Grace Potter | refresh (applied) | 8364352 | https://www.ticketliquidator.com/tickets/8364352/Grace-Potter-tickets-Fri-Jan-15-2027-State-Theatre-ME | - |
@@ -4182,8 +4166,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tori-kelly-2027-portland-z7r9jz1aaafff | Tori Kelly | refresh (applied) | 8375222 | https://www.ticketliquidator.com/tickets/8375222/Tori-Kelly-tickets-Fri-May-14-2027-McMenamins-Crystal-Ballroom | - |
 | tm-tori-kelly-2027-sacramento-g5vyz_puiau1t | Tori Kelly | refresh (applied) | 8374519 | https://www.ticketliquidator.com/tickets/8374519/Tori-Kelly-tickets-Tue-May-18-2027-Channel-24 | - |
 | tm-tori-kelly-2027-hollywood-vv170z_pgkwplbll | Tori Kelly | refresh (applied) | 8374521 | https://www.ticketliquidator.com/tickets/8374521/Tori-Kelly-tickets-Thu-May-20-2027-Hollywood-Palladium | - |
-| tm-chris-tomlin-2026-daytona-beach-z7r9jz1aav44a | Chris Tomlin | unverify (applied) | 8238946 | https://www.ticketliquidator.com/tickets/8238946/Chris-Tomlin-tickets-Wed-Dec-2-2026-Peabody-Auditorium | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-chris-tomlin-2026-north-charleston-g5evz_oontasw | Chris Tomlin | refresh (applied) | 8238834 | https://www.ticketliquidator.com/tickets/8238834/Chris-Tomlin-tickets-Thu-Dec-3-2026-North-Charleston-Performing-Arts-Center | - |
+| tm-chris-tomlin-2026-north-charleston-g5evz_oontasw | Chris Tomlin | unverify (applied) | 8238834 | https://www.ticketliquidator.com/tickets/8238834/Chris-Tomlin-tickets-Thu-Dec-3-2026-North-Charleston-Performing-Arts-Center | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-chris-tomlin-2026-pensacola-g5viz_on0-j6v | Chris Tomlin | refresh (applied) | 8238836 | https://www.ticketliquidator.com/tickets/8238836/Chris-Tomlin-tickets-Fri-Dec-4-2026-Saenger-Theatre-FL | - |
 | tm-chris-tomlin-2026-knoxville-g5viz_ojuxkcz | Chris Tomlin | refresh (applied) | 8238838 | https://www.ticketliquidator.com/tickets/8238838/Chris-Tomlin-tickets-Tue-Dec-8-2026-Knoxville-Civic-Auditorium | - |
 | tm-chris-tomlin-2026-newport-news-z7r9jz1aavoof | Chris Tomlin | refresh (applied) | 8238947 | https://www.ticketliquidator.com/tickets/8238947/Chris-Tomlin-tickets-Wed-Dec-9-2026-Diamonstein-Concert-Hall-CNU-Ferguson-Center-for-the-Arts | - |
@@ -4197,7 +4180,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-rascal-flatts-2027-rexburg-z7r9jz1aaa-fg | Rascal Flatts | refresh (applied) | 8381500 | https://www.ticketliquidator.com/tickets/8381500/Rascal-Flatts-tickets-Sat-Mar-20-2027-BYU-Idaho-Center | - |
 | tm-raye-2027-london-1amzk4pgkdnol-0 | RAYE | refresh (applied) | 8353468 | https://www.ticketliquidator.com/tickets/8353468/Raye-tickets-Sat-Jul-10-2027-Hyde-Park-London | - |
 | tm-raye-2027-london-1amzk49gkeww5xa | RAYE | refresh (applied) | 8386080 | https://www.ticketliquidator.com/tickets/8386080/Raye-tickets-Sun-Jul-11-2027-Hyde-Park-London | - |
-| tm-john-summit-2026-miami-beach-rz7hnez1a4vjgn | John Summit | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-john-summit-2026-los-angeles-vvg1iz_oam_0zm | John Summit | refresh (applied) | 8386725 | https://www.ticketliquidator.com/tickets/8386725/John-Summit-tickets-Fri-Dec-11-2026-Los-Angeles-Memorial-Coliseum | - |
 | tm-pink-martini-2026-santa-rosa-z7r9jz1aaax7p | Pink Martini | refresh (applied) | 7995465 | https://www.ticketliquidator.com/tickets/7995465/Pink-Martini-All-Stars-tickets-Tue-Dec-8-2026-Luther-Burbank-Center-for-the-Arts-Ruth-Finley-Person-Theater | - |
 | tm-chris-brown-2026-miami-beach-rz7hnez1a4vjgk | Chris Brown | none | - | - | no qualifying listing (complete catalog checked) |
@@ -4304,7 +4286,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-dermot-kennedy-2027-portland-vvg1hz_61kvuk5 | Dermot Kennedy | refresh (applied) | 7833449 | https://www.ticketliquidator.com/tickets/7833449/Dermot-Kennedy-tickets-Tue-Sep-14-2027-Moda-Center-at-the-Rose-Quarter | - |
 | tm-dermot-kennedy-2027-vancouver-1aozkosgkedfaj7 | Dermot Kennedy | refresh (applied) | 7836902 | https://www.ticketliquidator.com/tickets/7836902/Dermot-Kennedy-tickets-Thu-Sep-16-2027-Rogers-Arena | - |
 | tm-dermot-kennedy-2027-seattle-vvg1hz_6xvw_39 | Dermot Kennedy | refresh (applied) | 7833448 | https://www.ticketliquidator.com/tickets/7833448/Dermot-Kennedy-tickets-Fri-Sep-17-2027-Paramount-Theatre-Seattle | - |
-| tm-rush-2026-glendale-1a_zku3gkdql0tk | Rush | refresh (applied) | 7510407 | https://www.ticketliquidator.com/tickets/7510407/Rush-tickets-Thu-Dec-3-2026-Desert-Diamond-Arena | - |
+| tm-rush-2026-glendale-1a_zku3gkdql0tk | Rush | unverify (applied) | 7510407 | https://www.ticketliquidator.com/tickets/7510407/Rush-tickets-Thu-Dec-3-2026-Desert-Diamond-Arena | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-rush-2026-san-jose-g5vyzbg9ir1-u | Rush | refresh (applied) | 7510112 | https://www.ticketliquidator.com/tickets/7510112/Rush-tickets-Sun-Dec-6-2026-SAP-Center | - |
 | tm-rush-2026-edmonton-1aozkuogkdiu5gt | Rush | refresh (applied) | 7503538 | https://www.ticketliquidator.com/tickets/7503538/Rush-tickets-Thu-Dec-10-2026-Rogers-Place | - |
 | tm-rush-2026-edmonton-1aozkuogkdichgs | Rush | refresh (applied) | 7510114 | https://www.ticketliquidator.com/tickets/7510114/Rush-tickets-Sat-Dec-12-2026-Rogers-Place | - |
@@ -4408,13 +4390,13 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-backstreet-boys-2027-london-1adfz_9gkljcn0r | Backstreet Boys | refresh (applied) | 8392538 | https://www.ticketliquidator.com/tickets/8392538/Backstreet-Boys-tickets-Wed-Jun-9-2027-O2-Arena-London | - |
 | tm-backstreet-boys-2027-london-1adfz_9gkl9inpq | Backstreet Boys | refresh (applied) | 8392539 | https://www.ticketliquidator.com/tickets/8392539/Backstreet-Boys-tickets-Fri-Jun-11-2027-O2-Arena-London | - |
 | tm-backstreet-boys-2027-london-1adfz_9gklquqr2 | Backstreet Boys | refresh (applied) | 8392540 | https://www.ticketliquidator.com/tickets/8392540/Backstreet-Boys-tickets-Sat-Jun-12-2027-O2-Arena-London | - |
-| tm-backstreet-boys-2027-vienna-z698xz5rz1k0efdvi | Backstreet Boys | add (applied) | 8397280 | https://www.ticketliquidator.com/tickets/8397280/Backstreet-Boys-tickets-Thu-Jun-24-2027-Ernst-Happel-Stadium | - |
-| tm-backstreet-boys-2027-vienna-z698xz5rz16vos_wa7 | Backstreet Boys | add (applied) | 8397281 | https://www.ticketliquidator.com/tickets/8397281/Backstreet-Boys-tickets-Fri-Jun-25-2027-Ernst-Happel-Stadium | - |
-| tm-backstreet-boys-2027-amsterdam-z698xzbpz1ko30moe | Backstreet Boys | add (applied) | 8397285 | https://www.ticketliquidator.com/tickets/8397285/Backstreet-Boys-tickets-Fri-Jul-2-2027-Johan-Cruijff-Arena | - |
+| tm-backstreet-boys-2027-vienna-z698xz5rz1k0efdvi | Backstreet Boys | refresh (applied) | 8397280 | https://www.ticketliquidator.com/tickets/8397280/Backstreet-Boys-tickets-Thu-Jun-24-2027-Ernst-Happel-Stadium | - |
+| tm-backstreet-boys-2027-vienna-z698xz5rz16vos_wa7 | Backstreet Boys | refresh (applied) | 8397281 | https://www.ticketliquidator.com/tickets/8397281/Backstreet-Boys-tickets-Fri-Jun-25-2027-Ernst-Happel-Stadium | - |
+| tm-backstreet-boys-2027-amsterdam-z698xzbpz1ko30moe | Backstreet Boys | refresh (applied) | 8397285 | https://www.ticketliquidator.com/tickets/8397285/Backstreet-Boys-tickets-Fri-Jul-2-2027-Johan-Cruijff-Arena | - |
 | tm-backstreet-boys-2027-zurich-z698xzu3z16v4tp3v6 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Backstreet Boys; text: Backstreet Boys Backstreet Boys /tickets/8397365/Backstreet-Boys-tickets-Fri-Jul-16-2027-Letzigrund Backstreet Boys Backstreet Boys Letzigru) |
-| tm-backstreet-boys-2027-hamburg-z698xzc2z16vague4k | Backstreet Boys | add (applied) | 8397291 | https://www.ticketliquidator.com/tickets/8397291/Backstreet-Boys-tickets-Fri-Jul-23-2027-Volksparkstadion | - |
-| tm-backstreet-boys-2027-munich-z698xzc2z16vgs1fje | Backstreet Boys | add (applied) | 8397292 | https://www.ticketliquidator.com/tickets/8397292/Backstreet-Boys-tickets-Fri-Jul-30-2027-Allianz-Arena | - |
-| tm-backstreet-boys-2027-munich-z698xzc2z1kgdpop9 | Backstreet Boys | add (applied) | 8397294 | https://www.ticketliquidator.com/tickets/8397294/Backstreet-Boys-tickets-Sat-Jul-31-2027-Allianz-Arena | - |
+| tm-backstreet-boys-2027-hamburg-z698xzc2z16vague4k | Backstreet Boys | refresh (applied) | 8397291 | https://www.ticketliquidator.com/tickets/8397291/Backstreet-Boys-tickets-Fri-Jul-23-2027-Volksparkstadion | - |
+| tm-backstreet-boys-2027-munich-z698xzc2z16vgs1fje | Backstreet Boys | refresh (applied) | 8397292 | https://www.ticketliquidator.com/tickets/8397292/Backstreet-Boys-tickets-Fri-Jul-30-2027-Allianz-Arena | - |
+| tm-backstreet-boys-2027-munich-z698xzc2z1kgdpop9 | Backstreet Boys | refresh (applied) | 8397294 | https://www.ticketliquidator.com/tickets/8397294/Backstreet-Boys-tickets-Sat-Jul-31-2027-Allianz-Arena | - |
 | tm-jesse-joy-2026-ciudad-de-mexico-g5dvz_k3fnvkj | Jesse & Joy | refresh (applied) | 8297417 | https://www.ticketliquidator.com/tickets/8297417/Jesse-Joy-tickets-Sun-Dec-6-2026-Auditorio-Nacional-Mexico | - |
 | tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk | Jesse & Joy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-jesse-joy-2027-stockton-g5vyz_p1aka02 | Jesse & Joy | refresh (applied) | 8360705 | https://www.ticketliquidator.com/tickets/8360705/Jesse-Joy-tickets-Fri-Apr-2-2027-Bob-Hope-Theatre-CA | - |
@@ -4537,10 +4519,145 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pancho-barraza-2027-san-jose-g5vyz_pockncf | Pancho Barraza | refresh (applied) | 8366305 | https://www.ticketliquidator.com/tickets/8366305/Pancho-Barraza-tickets-Sun-Feb-14-2027-SAP-Center | - |
 | tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th | Pancho Barraza | refresh (applied) | 8361253 | https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center | - |
 | tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9 | Pancho Barraza | refresh (applied) | 8363074 | https://www.ticketliquidator.com/tickets/8363074/Pancho-Barraza-tickets-Sat-Jun-26-2027-Golden-1-Center | - |
-| tm-silvestre-dangond-2026-charlotte-g5evz_2eo69q5 | Silvestre Dangond | refresh (applied) | 8245693 | https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium | - |
+| tm-silvestre-dangond-2026-charlotte-g5evz_2eo69q5 | Silvestre Dangond | unverify (applied) | 8245693 | https://www.ticketliquidator.com/tickets/8245693/Silvestre-Dangond-tickets-Thu-Dec-3-2026-Ovens-Auditorium | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-silvestre-dangond-2026-duluth-vvg1zz_8jgifj8 | Silvestre Dangond | refresh (applied) | 8245692 | https://www.ticketliquidator.com/tickets/8245692/Silvestre-Dangond-tickets-Fri-Dec-4-2026-Atlanta-Coliseum | - |
 | tm-silvestre-dangond-2026-hollywood-vvg1vz_8kgqjdg | Silvestre Dangond | refresh (applied) | 8233353 | https://www.ticketliquidator.com/tickets/8233353/Silvestre-Dangond-tickets-Sat-Dec-5-2026-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood | - |
 | tm-silvestre-dangond-2026-tampa-vvg1vz_8qyauv8 | Silvestre Dangond | refresh (applied) | 8245690 | https://www.ticketliquidator.com/tickets/8245690/Silvestre-Dangond-tickets-Sun-Dec-6-2026-The-Yuengling-Center | - |
 | tm-silvestre-dangond-2026-sugar-land-z7r9jz1aaa41f | Silvestre Dangond | refresh (applied) | 8249102 | https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre | - |
 | tm-silvestre-dangond-2026-los-angeles-vv1aazkf7gkdep_pv | Silvestre Dangond | refresh (applied) | 8247045 | https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles | - |
 | tm-silvestre-dangond-2026-san-jose-g5vyz_8jd0kwo | Silvestre Dangond | refresh (applied) | 8247044 | https://www.ticketliquidator.com/tickets/8247044/Silvestre-Dangond-tickets-Sun-Dec-13-2026-San-Jose-Civic | - |
+| tm-bruno-mars-2027-dublin-16voz_bk3g7snxd | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-edinburgh-1kuovpobga22ezl | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-manchester-g5dzz_b6uepvf | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-manchester-g5dzz_b1mpf4l | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-munich-z698xzc2z1ke8jzao | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-stockholm-z698xzq2z1k0na7zt | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-warsaw-z698xzqpz1kk6zk40 | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-vienna-z698xz5rz1kuwoy4- | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-zurich-z698xzu3z1kb8-v0o | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bruno-mars-2027-barcelona-z698xz2qz16vgfudgo | Bruno Mars | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-foo-fighters-2027-milwaukee-vv1a6zk4zgkdci4xt | Foo Fighters | add (applied) | 8399947 | https://www.ticketliquidator.com/tickets/8399947/Foo-Fighters-tickets-Tue-May-11-2027-American-Family-Field | - |
+| tm-foo-fighters-2027-kansas-city-vv17bz_9gkb9epsa | Foo Fighters | add (applied) | 8399948 | https://www.ticketliquidator.com/tickets/8399948/Foo-Fighters-tickets-Fri-May-14-2027-Kauffman-Stadium | - |
+| tm-foo-fighters-2027-minneapolis-vv17bz_9gkdm2cky | Foo Fighters | add (applied) | 8399950 | https://www.ticketliquidator.com/tickets/8399950/Foo-Fighters-tickets-Wed-May-19-2027-Target-Field | - |
+| tm-foo-fighters-2027-houston-g5diz_9jcdpbs | Foo Fighters | add (applied) | 8399951 | https://www.ticketliquidator.com/tickets/8399951/Foo-Fighters-tickets-Sat-May-22-2027-Daikin-Park | - |
+| tm-foo-fighters-2027-atlanta-vvg1zz_90knpdz | Foo Fighters | add (applied) | 8399952 | https://www.ticketliquidator.com/tickets/8399952/Foo-Fighters-tickets-Mon-May-24-2027-Truist-Park | - |
+| tm-foo-fighters-2027-queens-g5vvz_9di-ve0 | Foo Fighters | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Foo Fighters; text: Foo Fighters Foo Fighters /tickets/8399957/Foo-Fighters-tickets-Fri-Jul-16-2027-Citi-Field Foo Fighters Foo Fighters Citi Field 381 CONCERTS) |
+| tm-foo-fighters-2027-pittsburgh-1apzk4ygkdvsbrr | Foo Fighters | add (applied) | 8399959 | https://www.ticketliquidator.com/tickets/8399959/Foo-Fighters-tickets-Sun-Jul-18-2027-PNC-Park | - |
+| tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob | Foo Fighters | add (applied) | 8399960 | https://www.ticketliquidator.com/tickets/8399960/Foo-Fighters-tickets-Tue-Jul-20-2027-Maine-Savings-Amphitheater | - |
+| tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv | Foo Fighters | add (applied) | 8399973 | https://www.ticketliquidator.com/tickets/8399973/Foo-Fighters-tickets-Thu-Jul-22-2027-Croix-Bleue-Medavie-Stadium | - |
+| tm-foo-fighters-2027-montreal-1aszk4pgkdjbxsh | Foo Fighters | add (applied) | 8399974 | https://www.ticketliquidator.com/tickets/8399974/Foo-Fighters-tickets-Sat-Jul-24-2027-Parc-Jean-Drapeau | - |
+| tm-foo-fighters-2027-boston-vv1avzk4mgkehpqrv | Foo Fighters | add (applied) | 8399962 | https://www.ticketliquidator.com/tickets/8399962/Foo-Fighters-tickets-Tue-Jul-27-2027-Fenway-Park | - |
+| tm-foo-fighters-2027-missoula-g5vzz_9dtry6o | Foo Fighters | add (applied) | 8399963 | https://www.ticketliquidator.com/tickets/8399963/Foo-Fighters-tickets-Thu-Aug-12-2027-Washington-Grizzly-Stadium | - |
+| tm-foo-fighters-2027-mountain-view-g5vyz_9nh_tji | Foo Fighters | add (applied) | 8399966 | https://www.ticketliquidator.com/tickets/8399966/Foo-Fighters-tickets-Mon-Aug-16-2027-Shoreline-Amphitheatre-CA | - |
+| tm-foo-fighters-2027-mountain-view-g5vyz_9nqvreo | Foo Fighters | add (applied) | 8399967 | https://www.ticketliquidator.com/tickets/8399967/Foo-Fighters-tickets-Wed-Aug-18-2027-Shoreline-Amphitheatre-CA | - |
+| tm-foo-fighters-2027-phoenix-1av0z_9gkbxluxa | Foo Fighters | add (applied) | 8399969 | https://www.ticketliquidator.com/tickets/8399969/Foo-Fighters-tickets-Fri-Aug-20-2027-Chase-Field | - |
+| tm-foo-fighters-2027-seattle-vvg1hz_9csl13m | Foo Fighters | add (applied) | 8399970 | https://www.ticketliquidator.com/tickets/8399970/Foo-Fighters-tickets-Wed-Aug-25-2027-T-Mobile-Park | - |
+| tm-foo-fighters-2027-portland-z7r9jz1aaai_z | Foo Fighters | add (applied) | 8399972 | https://www.ticketliquidator.com/tickets/8399972/Foo-Fighters-tickets-Fri-Aug-27-2027-Providence-Park | - |
+| tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk | Five Finger Death Punch | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-beartooth-2027-amsterdam-z698xzbpz16v44q3fy | Beartooth | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-josiah-queen-2027-columbus-vv1kfz_9ogg7l_qg | Josiah Queen | add (applied) | 8398007 | https://www.ticketliquidator.com/tickets/8398007/Josiah-Queen-tickets-Mon-Aug-2-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair | - |
+| tm-dinosaur-jr-2027-kansas-city-z7r9jz1aaas-- | Dinosaur Jr. | add (applied) | 8400722 | https://www.ticketliquidator.com/tickets/8400722/Dinosaur-Jr-tickets-Tue-Mar-2-2027-The-Truman-Kansas-City | - |
+| tm-the-red-clay-strays-2027-tucson-z7r9jz1aae8po | The Red Clay Strays | add (applied) | 8301036 | https://www.ticketliquidator.com/tickets/8301036/The-Red-Clay-Strays-tickets-Sun-Aug-15-2027-Tucson-Arena-At-Tucson-Convention-Center | - |
+| tm-mico-2027-fayetteville-z7r9jz1aaaizd | Mico | add (applied) | 8315395 | https://www.ticketliquidator.com/tickets/8315395/Mico-tickets-Thu-Mar-4-2027-Ozark-Music-Hall | - |
+| tm-eagles-2027-las-vegas-1avjz_fgkwrpbjf | Eagles | add (applied) | 8395220 | https://www.ticketliquidator.com/tickets/8395220/The-Eagles-tickets-Fri-Mar-26-2027-Sphere | - |
+| tm-eagles-2027-las-vegas-1avjz_fgkwrbfjx | Eagles | add (applied) | 8395221 | https://www.ticketliquidator.com/tickets/8395221/The-Eagles-tickets-Sat-Mar-27-2027-Sphere | - |
+| tm-journey-2027-las-vegas-1a9zk4ygkeyhgmz | Journey | add (applied) | 8396179 | https://www.ticketliquidator.com/tickets/8396179/Journey-tickets-Thu-Dec-31-2026-The-Chelsea-The-Cosmopolitan-of-Las-Vegas | - |
+| tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkb9pk-t | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckep | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-london-1adfz_9gkl-o1zv | Backstreet Boys | add (applied) | 8397361 | https://www.ticketliquidator.com/tickets/8397361/Backstreet-Boys-tickets-Sun-Jun-13-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkl03ldz | Backstreet Boys | add (applied) | 8397362 | https://www.ticketliquidator.com/tickets/8397362/Backstreet-Boys-tickets-Tue-Jun-15-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkljmh2s | Backstreet Boys | add (applied) | 8397363 | https://www.ticketliquidator.com/tickets/8397363/Backstreet-Boys-tickets-Wed-Jun-16-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkltfdjk | Backstreet Boys | add (applied) | 8397364 | https://www.ticketliquidator.com/tickets/8397364/Backstreet-Boys-tickets-Fri-Jun-18-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-london-1adfz_9gklludxb | Backstreet Boys | add (applied) | 8404104 | https://www.ticketliquidator.com/tickets/8404104/Backstreet-Boys-tickets-Sat-Jun-19-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-london-1adfz_9gklca5iv | Backstreet Boys | add (applied) | 8404105 | https://www.ticketliquidator.com/tickets/8404105/Backstreet-Boys-tickets-Sun-Jun-20-2027-O2-Arena-London | - |
+| tm-backstreet-boys-2027-amsterdam-z698xzbpz1kbg8ax3 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-backstreet-boys-2027-zurich-z698xzu3z16vpo08qw | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Backstreet Boys; text: Backstreet Boys Backstreet Boys /tickets/8399665/Backstreet-Boys-tickets-Sat-Jul-17-2027-Letzigrund Backstreet Boys Backstreet Boys Letzigru) |
+| tm-backstreet-boys-2027-hamburg-z698xzc2z1ko-anof | Backstreet Boys | add (applied) | 8399661 | https://www.ticketliquidator.com/tickets/8399661/Backstreet-Boys-tickets-Sat-Jul-24-2027-Volksparkstadion | - |
+| tm-backstreet-boys-2027-munich-z698xzc2z16vpeefgs | Backstreet Boys | add (applied) | 8399699 | https://www.ticketliquidator.com/tickets/8399699/Backstreet-Boys-tickets-Sun-Aug-1-2027-Allianz-Arena | - |
+| tm-ella-langley-2027-dallas-vvg1yz_bkwmfh8 | Ella Langley | add (applied) | 8402500 | https://www.ticketliquidator.com/tickets/8402500/Ella-Langley-tickets-Fri-Mar-5-2027-American-Airlines-Center | - |
+| tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7 | Ella Langley | add (applied) | 8402501 | https://www.ticketliquidator.com/tickets/8402501/Ella-Langley-tickets-Sat-Mar-6-2027-American-Airlines-Center | - |
+| tm-ella-langley-2027-phoenix-1a_zkpegked5gjk | Ella Langley | add (applied) | 8402502 | https://www.ticketliquidator.com/tickets/8402502/Ella-Langley-tickets-Thu-Mar-11-2027-Mortgage-Matchup-Center | - |
+| tm-ella-langley-2027-vancouver-1aozkpegkddcfsm | Ella Langley | add (applied) | 8402533 | https://www.ticketliquidator.com/tickets/8402533/Ella-Langley-tickets-Thu-Mar-18-2027-Rogers-Arena | - |
+| tm-ella-langley-2027-portland-vvg1hz_b6duuvf | Ella Langley | add (applied) | 8402503 | https://www.ticketliquidator.com/tickets/8402503/Ella-Langley-tickets-Fri-Mar-19-2027-Moda-Center-at-the-Rose-Quarter | - |
+| tm-ella-langley-2027-tacoma-vvg1hz_b1cies3 | Ella Langley | add (applied) | 8402504 | https://www.ticketliquidator.com/tickets/8402504/Ella-Langley-tickets-Sat-Mar-20-2027-Tacoma-Dome | - |
+| tm-ella-langley-2027-sacramento-g5vyz_b52esfm | Ella Langley | add (applied) | 8402506 | https://www.ticketliquidator.com/tickets/8402506/Ella-Langley-tickets-Thu-Mar-25-2027-Golden-1-Center | - |
+| tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv | Ella Langley | add (applied) | 8402508 | https://www.ticketliquidator.com/tickets/8402508/Ella-Langley-tickets-Fri-Mar-26-2027-The-Kia-Forum | - |
+| tm-ella-langley-2027-inglewood-vv1aazkpegkeyxzyk | Ella Langley | add (applied) | 8402509 | https://www.ticketliquidator.com/tickets/8402509/Ella-Langley-tickets-Sat-Mar-27-2027-The-Kia-Forum | - |
+| tm-ella-langley-2027-pittsburgh-16vbz_b1bg7wviw | Ella Langley | add (applied) | 8402511 | https://www.ticketliquidator.com/tickets/8402511/Ella-Langley-tickets-Thu-Apr-8-2027-PPG-Paints-Arena | - |
+| tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf | Ella Langley | add (applied) | 8402513 | https://www.ticketliquidator.com/tickets/8402513/Ella-Langley-tickets-Fri-Apr-9-2027-Xfinity-Mobile-Arena | - |
+| tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr | Ella Langley | add (applied) | 8402515 | https://www.ticketliquidator.com/tickets/8402515/Ella-Langley-tickets-Sat-Apr-10-2027-TD-Garden | - |
+| tm-ella-langley-2027-charlotte-g5evz_b6rz2-w | Ella Langley | add (applied) | 8402517 | https://www.ticketliquidator.com/tickets/8402517/Ella-Langley-tickets-Thu-Apr-22-2027-Spectrum-Center | - |
+| tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu | Ella Langley | add (applied) | 8402519 | https://www.ticketliquidator.com/tickets/8402519/Ella-Langley-tickets-Sat-Apr-24-2027-Fiserv-Forum | - |
+| tm-ella-langley-2027-nashville-g5viz_bfane-y | Ella Langley | add (applied) | 8402521 | https://www.ticketliquidator.com/tickets/8402521/Ella-Langley-tickets-Thu-May-6-2027-Bridgestone-Arena | - |
+| tm-ella-langley-2027-nashville-g5viz_bfaxetj | Ella Langley | add (applied) | 8402522 | https://www.ticketliquidator.com/tickets/8402522/Ella-Langley-tickets-Fri-May-7-2027-Bridgestone-Arena | - |
+| tm-ella-langley-2027-birmingham-1aozkpegkdgvgca | Ella Langley | add (applied) | 8402524 | https://www.ticketliquidator.com/tickets/8402524/Ella-Langley-tickets-Thu-May-20-2027-Legacy-Arena-at-The-BJCC | - |
+| tm-ella-langley-2027-birmingham-1aozkpegkdguach | Ella Langley | add (applied) | 8402526 | https://www.ticketliquidator.com/tickets/8402526/Ella-Langley-tickets-Fri-May-21-2027-Legacy-Arena-at-The-BJCC | - |
+| tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s | Ella Langley | add (applied) | 8402530 | https://www.ticketliquidator.com/tickets/8402530/Ella-Langley-tickets-Fri-Jun-11-2027-Gainbridge-Fieldhouse | - |
+| tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp | Ella Langley | add (applied) | 8402531 | https://www.ticketliquidator.com/tickets/8402531/Ella-Langley-tickets-Sat-Jun-12-2027-Little-Caesars-Arena | - |
+| tm-chris-stapleton-2027-milwaukee-vv1a6zk4zgkdeok0f | Chris Stapleton | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Chris Stapleton; text: Chris Stapleton Chris Stapleton /tickets/8395143/Chris-Stapleton-tickets-Fri-Jul-2-2027-American-Family-Insurance-Amphitheater Chris Staplet) |
+| tm-garth-brooks-2027-omaha-vv17bz_9gkd3udys | Garth Brooks | add (applied) | 8397635 | https://www.ticketliquidator.com/tickets/8397635/Garth-Brooks-tickets-Fri-Feb-26-2027-CHI-Health-Center-Omaha | - |
+| tm-garth-brooks-2027-omaha-vv17bz_9gkd8ghml | Garth Brooks | add (applied) | 8397636 | https://www.ticketliquidator.com/tickets/8397636/Garth-Brooks-tickets-Sat-Feb-27-2027-CHI-Health-Center-Omaha | - |
+| tm-garth-brooks-2027-boise-g5vzz_b6-jfjp | Garth Brooks | add (applied) | 8399933 | https://www.ticketliquidator.com/tickets/8399933/Garth-Brooks-tickets-Fri-Mar-12-2027-ExtraMile-Arena | - |
+| tm-garth-brooks-2027-boise-g5vzz_b6xpf-l | Garth Brooks | add (applied) | 8399934 | https://www.ticketliquidator.com/tickets/8399934/Garth-Brooks-tickets-Sat-Mar-13-2027-ExtraMile-Arena | - |
+| tm-ty-myers-2027-edmonton-1av7z_pgkwly4ye | Ty Myers | add (applied) | 8396287 | https://www.ticketliquidator.com/tickets/8396287/Ty-Myers-tickets-Wed-Apr-7-2027-Midway-Edmonton | - |
+| tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m | Ty Myers | add (applied) | 8396288 | https://www.ticketliquidator.com/tickets/8396288/Ty-Myers-tickets-Fri-Apr-9-2027-Burton-Cummings-Theatre | - |
+| tm-ty-myers-2027-winnipeg-1aozkpegkedyzce | Ty Myers | add (applied) | 8404374 | https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre | - |
+| tm-ty-myers-2027-montreal-1aszk4vgkeggdua | Ty Myers | add (applied) | 8396289 | https://www.ticketliquidator.com/tickets/8396289/Ty-Myers-tickets-Wed-Apr-21-2027-MTelus | - |
+| tm-ty-myers-2027-toronto-1avzz_pgkzc_01m | Ty Myers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-ty-myers-2027-toronto-1avzz_9gkvazuyw | Ty Myers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-ty-myers-2027-ottawa-1ad7z_pgkzgxggb | Ty Myers | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-u2-2027-chicago-vv1a7zk4ygkezipiz | U2 | add (applied) | 8400645 | https://www.ticketliquidator.com/tickets/8400645/U2-tickets-Sat-Sep-4-2027-Soldier-Field | - |
+| tm-dermot-kennedy-2027-halifax-1adfz_pgksgbf1i | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-dermot-kennedy-2027-scarborough-1agzk4mgkeel760 | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-dermot-kennedy-2027-cardiff-g5vhz_pfcqgfl | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-dermot-kennedy-2027-london-1amzk4sgkd7fyb3 | Dermot Kennedy | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-bon-jovi-2027-nijmegen-z698xzbpz1k_afezf | Bon Jovi | add (applied) | 8397571 | https://www.ticketliquidator.com/tickets/8397571/Bon-Jovi-tickets-Tue-Jun-1-2027-Goffertpark | - |
+| tm-bon-jovi-2027-vienna-z698xz5rz1kfvuuba | Bon Jovi | add (applied) | 8397569 | https://www.ticketliquidator.com/tickets/8397569/Bon-Jovi-tickets-Fri-Jun-11-2027-Ernst-Happel-Stadium | - |
+| tm-bon-jovi-2027-munich-z698xzc2z1k4m_jop | Bon Jovi | add (applied) | 8397567 | https://www.ticketliquidator.com/tickets/8397567/Bon-Jovi-tickets-Wed-Jun-16-2027-Allianz-Arena | - |
+| tm-bon-jovi-2027-munich-z698xzc2z1kpf4b79 | Bon Jovi | add (applied) | 8404044 | https://www.ticketliquidator.com/tickets/8404044/Bon-Jovi-tickets-Fri-Jun-18-2027-Allianz-Arena | - |
+| tm-bon-jovi-2027-washington-1avfz_9gkdxyda6 | Bon Jovi | add (applied) | 8397564 | https://www.ticketliquidator.com/tickets/8397564/Bon-Jovi-tickets-Sat-Jul-17-2027-Nationals-Park | - |
+| tm-treaty-oak-revival-2027-newark-vv1aezkpvgkd0srqz | Treaty Oak Revival | add (applied) | 8399976 | https://www.ticketliquidator.com/tickets/8399976/Treaty-Oak-Revival-tickets-Fri-Feb-19-2027-Prudential-Center | - |
+| tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5 | Treaty Oak Revival | add (applied) | 8400078 | https://www.ticketliquidator.com/tickets/8400078/Treaty-Oak-Revival-tickets-Fri-Mar-5-2027-Mississippi-Coast-Coliseum | - |
+| tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz | Treaty Oak Revival | add (applied) | 8399977 | https://www.ticketliquidator.com/tickets/8399977/Treaty-Oak-Revival-tickets-Fri-Apr-9-2027-Fiserv-Forum | - |
+| tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz | Treaty Oak Revival | add (applied) | 8400001 | https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell | - |
+| tm-treaty-oak-revival-2027-hamilton-1avzz_9gkrnvix_ | Treaty Oak Revival | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on | Treaty Oak Revival | add (applied) | 8399978 | https://www.ticketliquidator.com/tickets/8399978/Treaty-Oak-Revival-tickets-Thu-May-6-2027-Hollywood-Casino-Amphitheatre-MO | - |
+| tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe | Treaty Oak Revival | add (applied) | 8399979 | https://www.ticketliquidator.com/tickets/8399979/Treaty-Oak-Revival-tickets-Fri-May-7-2027-Ruoff-Music-Center | - |
+| tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns | Treaty Oak Revival | add (applied) | 8399980 | https://www.ticketliquidator.com/tickets/8399980/Treaty-Oak-Revival-tickets-Thu-May-13-2027-First-National-Bank-Arena | - |
+| tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep | Treaty Oak Revival | add (applied) | 8399981 | https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP | - |
+| tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun | Treaty Oak Revival | add (applied) | 8400005 | https://www.ticketliquidator.com/tickets/8400005/Treaty-Oak-Revival-tickets-Fri-May-28-2027-SaskTel-Centre | - |
+| tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr | Treaty Oak Revival | add (applied) | 8399983 | https://www.ticketliquidator.com/tickets/8399983/Treaty-Oak-Revival-tickets-Thu-Jun-10-2027-Hayden-Homes-Amphitheater | - |
+| tm-treaty-oak-revival-2027-george-vvg1hz_9dhambe | Treaty Oak Revival | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Treaty Oak Revival; text: Treaty Oak Revival Treaty Oak Revival /tickets/8399984/Treaty-Oak-Revival-tickets-Fri-Jun-11-2027-Gorge-Amphitheatre Treaty Oak Revival Trea) |
+| tm-treaty-oak-revival-2027-lake-tahoe-16vjz_9oeg7itxs | Treaty Oak Revival | add (applied) | 8399986 | https://www.ticketliquidator.com/tickets/8399986/Treaty-Oak-Revival-tickets-Thu-Jun-24-2027-Lake-Tahoe-Amphitheatre-at-Caesars-Republic | - |
+| tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8 | Treaty Oak Revival | add (applied) | 8399988 | https://www.ticketliquidator.com/tickets/8399988/Treaty-Oak-Revival-tickets-Fri-Jul-30-2027-Alerus-Center | - |
+| tm-treaty-oak-revival-2027-kanata-1kg8vpjzga57sha | Treaty Oak Revival | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-treaty-oak-revival-2027-hartford-g5vvz_b6olsgi | Treaty Oak Revival | add (applied) | 8399989 | https://www.ticketliquidator.com/tickets/8399989/Treaty-Oak-Revival-tickets-Thu-Aug-12-2027-The-Meadows-Music-Theatre | - |
+| tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur | Treaty Oak Revival | add (applied) | 8399992 | https://www.ticketliquidator.com/tickets/8399992/Treaty-Oak-Revival-tickets-Fri-Aug-13-2027-Bank-of-New-Hampshire-Pavilion | - |
+| tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi | Treaty Oak Revival | add (applied) | 8399993 | https://www.ticketliquidator.com/tickets/8399993/Treaty-Oak-Revival-tickets-Sat-Aug-14-2027-Maine-Savings-Amphitheater | - |
+| tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa | Treaty Oak Revival | add (applied) | 8399996 | https://www.ticketliquidator.com/tickets/8399996/Treaty-Oak-Revival-tickets-Thu-Sep-16-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek | - |
+| tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9 | Treaty Oak Revival | add (applied) | 8399997 | https://www.ticketliquidator.com/tickets/8399997/Treaty-Oak-Revival-tickets-Thu-Sep-23-2027-Credit-One-Stadium | - |
+| tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h | Treaty Oak Revival | add (applied) | 8399998 | https://www.ticketliquidator.com/tickets/8399998/Treaty-Oak-Revival-tickets-Sat-Oct-2-2027-First-Financial-Credit-Union-Amphitheater | - |
+| tm-treaty-oak-revival-2027-belfast-1azzkpvpof8ze8k | Treaty Oak Revival | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0tj7g | Treaty Oak Revival | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-1avjz_906obzdc1c | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6 | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-1avjz_906ffzdcuf | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-1avjz_9064izdccf | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvgzagac82 | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Daybreak - Tribute to Barry Manilow; text: Daybreak - Tribute to Barry Manilow Daybreak - Tribute to Barry Manilow /tickets/8318006/Daybreak-Tribute-to-Barry-Manilow-tickets-Fri-May-1) |
+| tm-barry-manilow-2027-las-vegas-1avjz_906bfzd2ad | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-1avjz_906_bzd2a2 | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvuza5a26u | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvuza8a2fc | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-1avjz_906qbzd215 | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvmza5a25k | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-barry-manilow-2027-las-vegas-169zk4yvmza8a2gg | Barry Manilow | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-interpol-2027-sesto-san-giovanni-zg9rmiynyz1dda | Interpol | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-foreigner-2027-windsor-1avzz_9o6uvzd56e | Foreigner | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-cody-johnson-2027-wichita-vv17bz_9gkyhowkl | Cody Johnson | add (applied) | 8398446 | https://www.ticketliquidator.com/tickets/8398446/Cody-Johnson-tickets-Fri-Apr-16-2027-INTRUST-Bank-Arena | - |
+| tm-yg-2027-inglewood-vv1aazkpvgkdsaiq2 | YG | add (applied) | 8400591 | https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome | - |
+| tm-meshuggah-2027-oslo-z698xzb_z1kg6gvpb | Meshuggah | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-mat-kearney-2027-greenville-z7r9jz1aaap0o | Mat Kearney | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Mat Kearney; text: Mat Kearney Mat Kearney /tickets/8344255/Mat-Kearney-tickets-Wed-Apr-14-2027-Coach-Music-Factory Mat Kearney Mat Kearney Coach Music Factory) |
+| tm-mat-kearney-2027-charlottesville-z7r9jz1aaaj7v | Mat Kearney | add (applied) | 8344256 | https://www.ticketliquidator.com/tickets/8344256/Mat-Kearney-tickets-Tue-Apr-20-2027-Paramount-Theater-Of-Charlottesville | - |
+| tm-the-rankin-family-2027-victoria-z7r9jz1aaa73z | The Rankin Family | add (applied) | 8367720 | https://www.ticketliquidator.com/tickets/8367720/The-Rankin-Family-tickets-Mon-Mar-8-2027-Royal-Theatre-BC | - |
+| tm-chris-tomlin-2027-birmingham-1aezz_9gkmp83ru | Chris Tomlin | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-jesse-joy-2027-las-vegas-z7r9jz1aaakxp | Jesse & Joy | add (applied) | 8370609 | https://www.ticketliquidator.com/tickets/8370609/Jesse-Joy-tickets-Fri-Sep-17-2027-The-Theater-at-Virgin-Hotels-Las-Vegas | - |

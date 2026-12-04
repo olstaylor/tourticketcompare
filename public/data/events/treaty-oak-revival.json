@@ -351,6 +351,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399976",
+        "url": "https://www.ticketliquidator.com/tickets/8399976/Treaty-Oak-Revival-tickets-Fri-Feb-19-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkd0SrQZ",
@@ -380,7 +387,8 @@
         "end": "2026-12-11T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399976"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399976",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399976/Treaty-Oak-Revival-tickets-Fri-Feb-19-2027-Prudential-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5",
@@ -436,6 +444,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400078",
+        "url": "https://www.ticketliquidator.com/tickets/8400078/Treaty-Oak-Revival-tickets-Fri-Mar-5-2027-Mississippi-Coast-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b6iMTb5",
@@ -460,7 +475,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400078"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400078",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400078/Treaty-Oak-Revival-tickets-Fri-Mar-5-2027-Mississippi-Coast-Coliseum"
   },
   {
     "id": "tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz",
@@ -516,6 +532,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399977",
+        "url": "https://www.ticketliquidator.com/tickets/8399977/Treaty-Oak-Revival-tickets-Fri-Apr-9-2027-Fiserv-Forum",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpvGkeEmxYz",
@@ -544,7 +567,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399977"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399977",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399977/Treaty-Oak-Revival-tickets-Fri-Apr-9-2027-Fiserv-Forum"
   },
   {
     "id": "tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz",
@@ -600,6 +624,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400001",
+        "url": "https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZkpvGkdtpyhZ",
@@ -608,7 +639,8 @@
     "public_onsale_at": "2026-12-11T15:00:00Z",
     "ticket_limit": 6,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400001"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400001",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell"
   },
   {
     "id": "tm-treaty-oak-revival-2027-hamilton-1avzz_9gkrnvix_",
@@ -746,6 +778,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399978",
+        "url": "https://www.ticketliquidator.com/tickets/8399978/Treaty-Oak-Revival-tickets-Thu-May-6-2027-Hollywood-Casino-Amphitheatre-MO",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkBMW_ON",
@@ -789,7 +828,8 @@
         "end": "2027-04-09T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399978"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399978",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399978/Treaty-Oak-Revival-tickets-Thu-May-6-2027-Hollywood-Casino-Amphitheatre-MO"
   },
   {
     "id": "tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe",
@@ -845,6 +885,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399979",
+        "url": "https://www.ticketliquidator.com/tickets/8399979/Treaty-Oak-Revival-tickets-Fri-May-7-2027-Ruoff-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_9GkBxYSoE",
@@ -888,7 +935,8 @@
         "end": "2027-04-10T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399979"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399979",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399979/Treaty-Oak-Revival-tickets-Fri-May-7-2027-Ruoff-Music-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns",
@@ -944,6 +992,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399980",
+        "url": "https://www.ticketliquidator.com/tickets/8399980/Treaty-Oak-Revival-tickets-Thu-May-13-2027-First-National-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9J3ZpNs",
@@ -972,7 +1027,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399980"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399980",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399980/Treaty-Oak-Revival-tickets-Thu-May-13-2027-First-National-Bank-Arena"
   },
   {
     "id": "tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep",
@@ -1028,6 +1084,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399981",
+        "url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bk4MUEp",
@@ -1062,7 +1125,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP"
   },
   {
     "id": "tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun",
@@ -1118,6 +1182,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400005",
+        "url": "https://www.ticketliquidator.com/tickets/8400005/Treaty-Oak-Revival-tickets-Fri-May-28-2027-SaskTel-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpvGkeEYMun",
@@ -1156,7 +1227,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400005"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400005",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400005/Treaty-Oak-Revival-tickets-Fri-May-28-2027-SaskTel-Centre"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr",
@@ -1212,6 +1284,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399983",
+        "url": "https://www.ticketliquidator.com/tickets/8399983/Treaty-Oak-Revival-tickets-Thu-Jun-10-2027-Hayden-Homes-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9DBJILr",
@@ -1250,7 +1329,8 @@
         "end": "2027-05-14T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399983"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399983",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399983/Treaty-Oak-Revival-tickets-Thu-Jun-10-2027-Hayden-Homes-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-george-vvg1hz_9dhambe",
@@ -1372,6 +1452,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399986",
+        "url": "https://www.ticketliquidator.com/tickets/8399986/Treaty-Oak-Revival-tickets-Thu-Jun-24-2027-Lake-Tahoe-Amphitheatre-at-Caesars-Republic",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vjZ_9OeG7ITxS",
@@ -1405,7 +1492,8 @@
         "end": "2026-12-11T06:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399986"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399986",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399986/Treaty-Oak-Revival-tickets-Thu-Jun-24-2027-Lake-Tahoe-Amphitheatre-at-Caesars-Republic"
   },
   {
     "id": "tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8",
@@ -1461,6 +1549,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399988",
+        "url": "https://www.ticketliquidator.com/tickets/8399988/Treaty-Oak-Revival-tickets-Fri-Jul-30-2027-Alerus-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpvGkeDsyD8",
@@ -1478,7 +1573,8 @@
         "end": "2026-12-11T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399988"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399988",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399988/Treaty-Oak-Revival-tickets-Fri-Jul-30-2027-Alerus-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-kanata-1kg8vpjzga57sha",
@@ -1614,6 +1710,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399989",
+        "url": "https://www.ticketliquidator.com/tickets/8399989/Treaty-Oak-Revival-tickets-Thu-Aug-12-2027-The-Meadows-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b6oLSgi",
@@ -1647,7 +1750,8 @@
         "end": "2027-08-06T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399989"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399989",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399989/Treaty-Oak-Revival-tickets-Thu-Aug-12-2027-The-Meadows-Music-Theatre"
   },
   {
     "id": "tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur",
@@ -1700,6 +1804,13 @@
       "ticketnetwork": {
         "event_id": "8399992",
         "url": "https://www.ticketnetwork.com/en/p/8399992",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399992",
+        "url": "https://www.ticketliquidator.com/tickets/8399992/Treaty-Oak-Revival-tickets-Fri-Aug-13-2027-Bank-of-New-Hampshire-Pavilion",
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
@@ -1761,7 +1872,8 @@
         "end": "2027-07-17T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399992"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399992",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399992/Treaty-Oak-Revival-tickets-Fri-Aug-13-2027-Bank-of-New-Hampshire-Pavilion"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi",
@@ -1817,6 +1929,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399993",
+        "url": "https://www.ticketliquidator.com/tickets/8399993/Treaty-Oak-Revival-tickets-Sat-Aug-14-2027-Maine-Savings-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkd9RCGi",
@@ -1866,7 +1985,8 @@
         "end": "2027-07-18T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399993/Treaty-Oak-Revival-tickets-Sat-Aug-14-2027-Maine-Savings-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa",
@@ -1922,6 +2042,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399996",
+        "url": "https://www.ticketliquidator.com/tickets/8399996/Treaty-Oak-Revival-tickets-Thu-Sep-16-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b60ksxa",
@@ -1936,7 +2063,8 @@
         "end": "2026-12-11T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399996"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399996",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399996/Treaty-Oak-Revival-tickets-Thu-Sep-16-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9",
@@ -1992,6 +2120,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399997",
+        "url": "https://www.ticketliquidator.com/tickets/8399997/Treaty-Oak-Revival-tickets-Thu-Sep-23-2027-Credit-One-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bk0Cb-9",
@@ -2024,7 +2159,8 @@
         "end": "2026-12-11T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399997"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399997",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399997/Treaty-Oak-Revival-tickets-Thu-Sep-23-2027-Credit-One-Stadium"
   },
   {
     "id": "tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h",
@@ -2080,6 +2216,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399998",
+        "url": "https://www.ticketliquidator.com/tickets/8399998/Treaty-Oak-Revival-tickets-Sat-Oct-2-2027-First-Financial-Credit-Union-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bkWfk0h",
@@ -2098,7 +2241,8 @@
         "end": "2026-12-11T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399998"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399998",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399998/Treaty-Oak-Revival-tickets-Sat-Oct-2-2027-First-Financial-Credit-Union-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-belfast-1azzkpvpof8ze8k",

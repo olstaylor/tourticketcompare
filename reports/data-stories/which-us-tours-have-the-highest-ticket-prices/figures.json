@@ -1,81 +1,61 @@
 {
   "storyType": "tour-league",
-  "asOf": "2026-11-02",
-  "newestReading": "2026-11-02",
-  "tourCount": 124,
-  "totalDates": 2053,
-  "largestTourShare": 0.025328787140769606,
-  "droppedImplausiblyLow": 4,
+  "asOf": "2026-12-04",
+  "newestReading": "2026-12-04",
+  "tourCount": 149,
+  "totalDates": 2648,
+  "largestTourShare": 0.017371601208459216,
+  "droppedImplausiblyLow": 1,
   "tours": [
     {
-      "slug": "stevie-wonder",
-      "label": "Stevie Wonder",
-      "path": "/artists/stevie-wonder",
-      "tourName": "",
-      "dates": 6,
-      "median": 560.26,
-      "p25": 451.3275,
-      "p75": 654.8525
+      "slug": "olivia-rodrigo",
+      "label": "Olivia Rodrigo",
+      "path": "/artists/olivia-rodrigo",
+      "tourName": "The Unraveled Tour",
+      "dates": 26,
+      "median": 390.58000000000004,
+      "p25": 358,
+      "p75": 428.6625
+    },
+    {
+      "slug": "noah-kahan",
+      "label": "Noah Kahan",
+      "path": "/artists/noah-kahan",
+      "tourName": "The Last Of The Bugs World Tour",
+      "dates": 21,
+      "median": 380.65,
+      "p25": 280,
+      "p75": 466.9
     },
     {
       "slug": "metallica",
       "label": "Metallica",
       "path": "/artists/metallica",
       "tourName": "Life Burns Faster",
-      "dates": 25,
-      "median": 544,
-      "p25": 131.45,
-      "p75": 575.17
+      "dates": 23,
+      "median": 370.25,
+      "p25": 122.67,
+      "p75": 463.79499999999996
     },
     {
-      "slug": "noah-kahan",
-      "label": "Noah Kahan",
-      "path": "/artists/noah-kahan",
-      "tourName": "",
-      "dates": 10,
-      "median": 424,
-      "p25": 409,
-      "p75": 429.25
+      "slug": "brandi-carlile",
+      "label": "Brandi Carlile",
+      "path": "/artists/brandi-carlile",
+      "tourName": "Burn The Setlist (The All Request Tour)",
+      "dates": 7,
+      "median": 350.75,
+      "p25": 207.625,
+      "p75": 552.575
     },
     {
       "slug": "eagles",
       "label": "Eagles",
       "path": "/artists/eagles",
       "tourName": "",
-      "dates": 14,
-      "median": 372.69,
-      "p25": 342.1725,
-      "p75": 393.5875
-    },
-    {
-      "slug": "olivia-rodrigo",
-      "label": "Olivia Rodrigo",
-      "path": "/artists/olivia-rodrigo",
-      "tourName": "The Unraveled Tour",
-      "dates": 36,
-      "median": 356.455,
-      "p25": 317.32,
-      "p75": 387.545
-    },
-    {
-      "slug": "katseye",
-      "label": "KATSEYE",
-      "path": "/artists/katseye",
-      "tourName": "",
       "dates": 8,
-      "median": 264.5,
-      "p25": 208.10000000000002,
-      "p75": 288.65
-    },
-    {
-      "slug": "brandi-carlile",
-      "label": "Brandi Carlile",
-      "path": "/artists/brandi-carlile",
-      "tourName": "",
-      "dates": 13,
-      "median": 254,
-      "p25": 202,
-      "p75": 373
+      "median": 319.125,
+      "p25": 276.3375,
+      "p75": 359
     },
     {
       "slug": "backstreet-boys",
@@ -83,19 +63,9 @@
       "path": "/artists/backstreet-boys",
       "tourName": "",
       "dates": 6,
-      "median": 242.975,
-      "p25": 233.5575,
-      "p75": 286.6825
-    },
-    {
-      "slug": "calvin-harris",
-      "label": "Calvin Harris",
-      "path": "/artists/calvin-harris",
-      "tourName": "",
-      "dates": 32,
-      "median": 212.025,
-      "p25": 175.75,
-      "p75": 285.515
+      "median": 241.985,
+      "p25": 235.1475,
+      "p75": 272.85249999999996
     },
     {
       "slug": "oasis",
@@ -103,19 +73,9 @@
       "path": "/artists/oasis",
       "tourName": "Oasis Live '27",
       "dates": 6,
-      "median": 203.68,
-      "p25": 169.1675,
-      "p75": 237.66
-    },
-    {
-      "slug": "lionel-richie",
-      "label": "Lionel Richie",
-      "path": "/artists/lionel-richie",
-      "tourName": "",
-      "dates": 6,
-      "median": 201,
-      "p25": 197.25,
-      "p75": 227.0625
+      "median": 215.65,
+      "p25": 173.1,
+      "p75": 254.45000000000002
     },
     {
       "slug": "mana",
@@ -123,9 +83,49 @@
       "path": "/artists/mana",
       "tourName": "",
       "dates": 6,
-      "median": 193.925,
-      "p25": 178.325,
-      "p75": 217.2125
+      "median": 204.125,
+      "p25": 187.975,
+      "p75": 225.975
+    },
+    {
+      "slug": "calvin-harris",
+      "label": "Calvin Harris",
+      "path": "/artists/calvin-harris",
+      "tourName": "North America Tour",
+      "dates": 31,
+      "median": 193,
+      "p25": 153.345,
+      "p75": 254.685
+    },
+    {
+      "slug": "rush",
+      "label": "Rush",
+      "path": "/artists/rush",
+      "tourName": "",
+      "dates": 10,
+      "median": 190.325,
+      "p25": 183.375,
+      "p75": 212.33749999999998
+    },
+    {
+      "slug": "garth-brooks",
+      "label": "Garth Brooks",
+      "path": "/artists/garth-brooks",
+      "tourName": "Blame It All On My Roots Arena Tour",
+      "dates": 8,
+      "median": 163.3,
+      "p25": 163.3,
+      "p75": 166.75
+    },
+    {
+      "slug": "sienna-spiro",
+      "label": "Sienna Spiro",
+      "path": "/artists/sienna-spiro",
+      "tourName": "My House Tour (Extended)",
+      "dates": 15,
+      "median": 151.82,
+      "p25": 131.145,
+      "p75": 166.735
     },
     {
       "slug": "john-mayer",
@@ -133,149 +133,109 @@
       "path": "/artists/john-mayer",
       "tourName": "",
       "dates": 21,
-      "median": 167.69,
-      "p25": 147.84,
-      "p75": 227.63
+      "median": 150.72,
+      "p25": 141.15,
+      "p75": 195
     },
     {
-      "slug": "steve-lacy",
-      "label": "Steve Lacy",
-      "path": "/artists/steve-lacy",
-      "tourName": "",
-      "dates": 8,
-      "median": 161.555,
-      "p25": 145.47,
-      "p75": 196.78750000000002
+      "slug": "morgan-wallen",
+      "label": "Morgan Wallen",
+      "path": "/artists/morgan-wallen",
+      "tourName": "THE LAST TIME I CHECKED TOUR 2027",
+      "dates": 14,
+      "median": 144.54000000000002,
+      "p25": 104.65,
+      "p75": 165.89499999999998
     },
     {
-      "slug": "marc-anthony",
-      "label": "Marc Anthony",
-      "path": "/artists/marc-anthony",
-      "tourName": "",
-      "dates": 12,
-      "median": 145,
-      "p25": 141.45,
-      "p75": 145
+      "slug": "remi-wolf",
+      "label": "Remi Wolf",
+      "path": "/artists/remi-wolf",
+      "tourName": "The Mud Tour",
+      "dates": 27,
+      "median": 140.3,
+      "p25": 123.625,
+      "p75": 180.55
     },
     {
-      "slug": "sienna-spiro",
-      "label": "Sienna Spiro",
-      "path": "/artists/sienna-spiro",
-      "tourName": "My House Tour",
-      "dates": 17,
-      "median": 141.63,
-      "p25": 129.7,
-      "p75": 169.05
+      "slug": "andrea-bocelli",
+      "label": "Andrea Bocelli",
+      "path": "/artists/andrea-bocelli",
+      "tourName": "Romanza - 30th Anniversary World Tour",
+      "dates": 14,
+      "median": 137.5,
+      "p25": 114.57249999999999,
+      "p75": 249.055
+    },
+    {
+      "slug": "u2",
+      "label": "U2",
+      "path": "/artists/u2",
+      "tourName": "The Greatest Show on Earth World Tour",
+      "dates": 10,
+      "median": 136.35,
+      "p25": 130.5625,
+      "p75": 142.3125
     },
     {
       "slug": "santana",
       "label": "Santana",
       "path": "/artists/santana",
-      "tourName": "",
-      "dates": 20,
-      "median": 137.25,
-      "p25": 137.25,
-      "p75": 137.91
-    },
-    {
-      "slug": "lady-a",
-      "label": "Lady A",
-      "path": "/artists/lady-a",
-      "tourName": "",
-      "dates": 7,
-      "median": 136.85,
-      "p25": 120.775,
-      "p75": 147.775
+      "tourName": "Planet of Free Will Global Tour 2027",
+      "dates": 29,
+      "median": 136.32,
+      "p25": 129.8,
+      "p75": 165.13
     },
     {
       "slug": "rod-stewart",
       "label": "Rod Stewart",
       "path": "/artists/rod-stewart",
       "tourName": "",
-      "dates": 9,
-      "median": 136,
-      "p25": 119,
-      "p75": 141
-    },
-    {
-      "slug": "sting",
-      "label": "Sting",
-      "path": "/artists/sting",
-      "tourName": "",
-      "dates": 22,
-      "median": 134.275,
-      "p25": 128,
-      "p75": 312.96000000000004
-    },
-    {
-      "slug": "andrea-bocelli",
-      "label": "Andrea Bocelli",
-      "path": "/artists/andrea-bocelli",
-      "tourName": "",
-      "dates": 15,
-      "median": 132.48,
-      "p25": 113.81,
-      "p75": 174.59
-    },
-    {
-      "slug": "rod-wave",
-      "label": "Rod Wave",
-      "path": "/artists/rod-wave",
-      "tourName": "",
-      "dates": 6,
-      "median": 126.74,
-      "p25": 95.4975,
-      "p75": 153.9925
-    },
-    {
-      "slug": "cristian-castro",
-      "label": "Cristian Castro",
-      "path": "/artists/cristian-castro",
-      "tourName": "",
-      "dates": 8,
-      "median": 122.025,
-      "p25": 98.6875,
-      "p75": 199.2625
-    },
-    {
-      "slug": "def-leppard",
-      "label": "Def Leppard",
-      "path": "/artists/def-leppard",
-      "tourName": "",
-      "dates": 39,
-      "median": 122,
-      "p25": 109.395,
-      "p75": 128.75
-    },
-    {
-      "slug": "the-neighbourhood",
-      "label": "The Neighbourhood",
-      "path": "/artists/the-neighbourhood",
-      "tourName": "",
-      "dates": 23,
-      "median": 122,
-      "p25": 84.475,
-      "p75": 154.32
+      "dates": 11,
+      "median": 135.7,
+      "p25": 116.725,
+      "p75": 185.925
     },
     {
       "slug": "lord-huron",
       "label": "Lord Huron",
       "path": "/artists/lord-huron",
       "tourName": "",
-      "dates": 17,
-      "median": 118.93,
-      "p25": 95.99,
-      "p75": 154
+      "dates": 13,
+      "median": 135.36,
+      "p25": 101.09,
+      "p75": 152.76
+    },
+    {
+      "slug": "sting",
+      "label": "Sting",
+      "path": "/artists/sting",
+      "tourName": "",
+      "dates": 11,
+      "median": 130.56,
+      "p25": 128,
+      "p75": 130.70499999999998
+    },
+    {
+      "slug": "the-doobie-brothers",
+      "label": "The Doobie Brothers",
+      "path": "/artists/the-doobie-brothers",
+      "tourName": "",
+      "dates": 9,
+      "median": 118,
+      "p25": 115,
+      "p75": 118
     },
     {
       "slug": "fantasia",
       "label": "Fantasia",
       "path": "/artists/fantasia",
       "tourName": "The Love of Soul Tour",
-      "dates": 23,
-      "median": 118.66,
-      "p25": 111.5,
-      "p75": 127.5
+      "dates": 24,
+      "median": 117.5,
+      "p25": 112.75,
+      "p75": 126.66
     },
     {
       "slug": "boyz-ii-men",
@@ -283,29 +243,79 @@
       "path": "/artists/boyz-ii-men",
       "tourName": "",
       "dates": 11,
-      "median": 114,
-      "p25": 112.775,
-      "p75": 144
+      "median": 116.26,
+      "p25": 114,
+      "p75": 144.5
+    },
+    {
+      "slug": "lizzy-mcalpine",
+      "label": "Lizzy McAlpine",
+      "path": "/artists/lizzy-mcalpine",
+      "tourName": "The Over Country Tour",
+      "dates": 27,
+      "median": 116.15,
+      "p25": 71.165,
+      "p75": 165.025
+    },
+    {
+      "slug": "def-leppard",
+      "label": "Def Leppard",
+      "path": "/artists/def-leppard",
+      "tourName": "",
+      "dates": 40,
+      "median": 115.56,
+      "p25": 104.05000000000001,
+      "p75": 126.7875
+    },
+    {
+      "slug": "marc-anthony",
+      "label": "Marc Anthony",
+      "path": "/artists/marc-anthony",
+      "tourName": "",
+      "dates": 21,
+      "median": 113.85,
+      "p25": 93.25,
+      "p75": 130.26
+    },
+    {
+      "slug": "phoebe-bridgers",
+      "label": "Phoebe Bridgers",
+      "path": "/artists/phoebe-bridgers",
+      "tourName": "The Lost Tour",
+      "dates": 18,
+      "median": 112.5,
+      "p25": 95.11500000000001,
+      "p75": 126.85249999999999
+    },
+    {
+      "slug": "lady-a",
+      "label": "Lady A",
+      "path": "/artists/lady-a",
+      "tourName": "This Winter's Night Tour 2026",
+      "dates": 6,
+      "median": 110.4,
+      "p25": 68.1375,
+      "p75": 170.77499999999998
+    },
+    {
+      "slug": "travis-tritt",
+      "label": "Travis Tritt",
+      "path": "/artists/travis-tritt",
+      "tourName": "",
+      "dates": 19,
+      "median": 109,
+      "p25": 93.725,
+      "p75": 121.32499999999999
     },
     {
       "slug": "saint-levant",
       "label": "Saint Levant",
       "path": "/artists/saint-levant",
-      "tourName": "AFANDI World Tour",
-      "dates": 21,
-      "median": 114,
-      "p25": 81.65,
-      "p75": 132.25
-    },
-    {
-      "slug": "don-omar",
-      "label": "Don Omar",
-      "path": "/artists/don-omar",
-      "tourName": "The Last King World Tour",
-      "dates": 15,
-      "median": 113.81,
-      "p25": 93.855,
-      "p75": 116.57
+      "tourName": "AFANDI WORLD TOUR",
+      "dates": 23,
+      "median": 108.48,
+      "p25": 67.275,
+      "p75": 140.875
     },
     {
       "slug": "hans-zimmer",
@@ -313,49 +323,69 @@
       "path": "/artists/hans-zimmer",
       "tourName": "Hans Zimmer Live – The Next Level",
       "dates": 26,
-      "median": 108.24000000000001,
-      "p25": 90.01,
-      "p75": 138.5
+      "median": 105.00999999999999,
+      "p25": 92.70750000000001,
+      "p75": 135.40249999999997
     },
     {
-      "slug": "foreigner",
-      "label": "Foreigner",
-      "path": "/artists/foreigner",
+      "slug": "kpop-demon-hunters",
+      "label": "KPop Demon Hunters",
+      "path": "/artists/kpop-demon-hunters",
+      "tourName": "",
+      "dates": 25,
+      "median": 104.64,
+      "p25": 97.92,
+      "p75": 126.5
+    },
+    {
+      "slug": "barry-manilow",
+      "label": "Barry Manilow",
+      "path": "/artists/barry-manilow",
+      "tourName": "",
+      "dates": 19,
+      "median": 103,
+      "p25": 81.475,
+      "p75": 105.12
+    },
+    {
+      "slug": "melissa-etheridge",
+      "label": "Melissa Etheridge",
+      "path": "/artists/melissa-etheridge",
+      "tourName": "",
+      "dates": 16,
+      "median": 103,
+      "p25": 76.7625,
+      "p75": 117.25
+    },
+    {
+      "slug": "cody-johnson",
+      "label": "Cody Johnson",
+      "path": "/artists/cody-johnson",
       "tourName": "",
       "dates": 11,
-      "median": 103,
-      "p25": 96.5,
-      "p75": 103
+      "median": 102.35,
+      "p25": 93.725,
+      "p75": 104.65
     },
     {
-      "slug": "two-door-cinema-club",
-      "label": "Two Door Cinema Club",
-      "path": "/artists/two-door-cinema-club",
-      "tourName": "",
-      "dates": 12,
-      "median": 102.275,
-      "p25": 94.215,
-      "p75": 110.75
+      "slug": "cristian-castro",
+      "label": "Cristian Castro",
+      "path": "/artists/cristian-castro",
+      "tourName": "Nada Solo Exitos Tour 2027",
+      "dates": 8,
+      "median": 100.025,
+      "p25": 94.3,
+      "p75": 131.5
     },
     {
-      "slug": "flans",
-      "label": "Flans",
-      "path": "/artists/flans",
-      "tourName": "",
-      "dates": 13,
-      "median": 101.2,
-      "p25": 94,
-      "p75": 109
-    },
-    {
-      "slug": "kenny-chesney",
-      "label": "Kenny Chesney",
-      "path": "/artists/kenny-chesney",
-      "tourName": "The Original Vibe Room Tour",
-      "dates": 19,
-      "median": 101,
-      "p25": 80,
-      "p75": 129.82
+      "slug": "pancho-barraza",
+      "label": "Pancho Barraza",
+      "path": "/artists/pancho-barraza",
+      "tourName": "35 Aniversario Tour 2027",
+      "dates": 8,
+      "median": 99,
+      "p25": 90.8025,
+      "p75": 110
     },
     {
       "slug": "luke-combs",
@@ -363,79 +393,109 @@
       "path": "/artists/luke-combs",
       "tourName": "My Kinda Saturday Night Tour",
       "dates": 10,
-      "median": 99.6,
-      "p25": 93.36749999999999,
-      "p75": 139.25
+      "median": 98.325,
+      "p25": 92.29249999999999,
+      "p75": 142.325
     },
     {
-      "slug": "air-supply",
-      "label": "Air Supply",
-      "path": "/artists/air-supply",
+      "slug": "flans",
+      "label": "Flans",
+      "path": "/artists/flans",
+      "tourName": "Sin Control Tour 2027",
+      "dates": 14,
+      "median": 97.375,
+      "p25": 91.5,
+      "p75": 110.5
+    },
+    {
+      "slug": "kenny-chesney",
+      "label": "Kenny Chesney",
+      "path": "/artists/kenny-chesney",
+      "tourName": "The Original Vibe Room Tour",
+      "dates": 20,
+      "median": 97.275,
+      "p25": 72.2875,
+      "p75": 124.25
+    },
+    {
+      "slug": "billy-strings",
+      "label": "Billy Strings",
+      "path": "/artists/billy-strings",
       "tourName": "",
-      "dates": 12,
-      "median": 98.6,
-      "p25": 73.325,
-      "p75": 107.1
+      "dates": 26,
+      "median": 96.6,
+      "p25": 71.75,
+      "p75": 286.0625
     },
     {
-      "slug": "interpol",
-      "label": "Interpol",
-      "path": "/artists/interpol",
-      "tourName": "",
-      "dates": 9,
-      "median": 94,
-      "p25": 81.4,
-      "p75": 114
-    },
-    {
-      "slug": "lizzy-mcalpine",
-      "label": "Lizzy McAlpine",
-      "path": "/artists/lizzy-mcalpine",
-      "tourName": "The Over Country Tour",
-      "dates": 24,
-      "median": 92.265,
-      "p25": 58.097500000000004,
-      "p75": 151.8
-    },
-    {
-      "slug": "fontaines-d-c",
-      "label": "Fontaines D.C.",
-      "path": "/artists/fontaines-d-c",
-      "tourName": "",
-      "dates": 15,
-      "median": 92,
-      "p25": 70.305,
-      "p75": 114.12
-    },
-    {
-      "slug": "remi-wolf",
-      "label": "Remi Wolf",
-      "path": "/artists/remi-wolf",
+      "slug": "fall-out-boy",
+      "label": "Fall Out Boy",
+      "path": "/artists/fall-out-boy",
       "tourName": "",
       "dates": 18,
-      "median": 91.5,
-      "p25": 73.3125,
-      "p75": 105.225
+      "median": 96.6,
+      "p25": 80.25,
+      "p75": 118.1625
     },
     {
-      "slug": "jay-wheeler",
-      "label": "Jay Wheeler",
-      "path": "/artists/jay-wheeler",
+      "slug": "the-neighbourhood",
+      "label": "The Neighbourhood",
+      "path": "/artists/the-neighbourhood",
       "tourName": "",
-      "dates": 16,
-      "median": 88.17,
-      "p25": 81.7425,
-      "p75": 103.5
+      "dates": 11,
+      "median": 96.6,
+      "p25": 79.325,
+      "p75": 105.78
     },
     {
-      "slug": "riley-green",
-      "label": "Riley Green",
-      "path": "/artists/riley-green",
-      "tourName": "That's Just Me Tour",
-      "dates": 28,
-      "median": 87.16499999999999,
-      "p25": 76.5,
-      "p75": 102.0875
+      "slug": "don-omar",
+      "label": "Don Omar",
+      "path": "/artists/don-omar",
+      "tourName": "The Last King World Tour",
+      "dates": 15,
+      "median": 95.98,
+      "p25": 86.615,
+      "p75": 103.03999999999999
+    },
+    {
+      "slug": "yuri",
+      "label": "Yuri",
+      "path": "/artists/yuri",
+      "tourName": "",
+      "dates": 8,
+      "median": 94,
+      "p25": 85.4075,
+      "p75": 98.34
+    },
+    {
+      "slug": "slipknot",
+      "label": "Slipknot",
+      "path": "/artists/slipknot",
+      "tourName": "(sic)est Stadium Tour",
+      "dates": 10,
+      "median": 93.68,
+      "p25": 79.025,
+      "p75": 113.5
+    },
+    {
+      "slug": "jodeci",
+      "label": "Jodeci",
+      "path": "/artists/jodeci",
+      "tourName": "35th Anniversary Tour of Forever My Lady",
+      "dates": 11,
+      "median": 93,
+      "p25": 82.025,
+      "p75": 98.9
+    },
+    {
+      "slug": "banda-ms",
+      "label": "Banda MS",
+      "path": "/artists/banda-ms",
+      "tourName": "Somos MS Tour 2026",
+      "dates": 10,
+      "median": 92.925,
+      "p25": 84.8125,
+      "p75": 128.75
     },
     {
       "slug": "eros-ramazzotti",
@@ -443,59 +503,129 @@
       "path": "/artists/eros-ramazzotti",
       "tourName": "Una Storia Importante World Tour",
       "dates": 6,
-      "median": 86.39,
-      "p25": 80.97749999999999,
-      "p75": 101.695
+      "median": 92.32,
+      "p25": 84.88,
+      "p75": 94.63
     },
     {
-      "slug": "slipknot",
-      "label": "Slipknot",
-      "path": "/artists/slipknot",
+      "slug": "jhene-aiko",
+      "label": "Jhene Aiko",
+      "path": "/artists/jhene-aiko",
       "tourName": "",
-      "dates": 10,
-      "median": 86.25999999999999,
-      "p25": 80.4,
-      "p75": 116
+      "dates": 36,
+      "median": 91.59,
+      "p25": 83,
+      "p75": 98.5425
+    },
+    {
+      "slug": "foreigner",
+      "label": "Foreigner",
+      "path": "/artists/foreigner",
+      "tourName": "",
+      "dates": 19,
+      "median": 91,
+      "p25": 73.77000000000001,
+      "p75": 92.575
+    },
+    {
+      "slug": "two-door-cinema-club",
+      "label": "Two Door Cinema Club",
+      "path": "/artists/two-door-cinema-club",
+      "tourName": "Tourist History 15th Anniversary Tour",
+      "dates": 13,
+      "median": 91,
+      "p25": 79.35,
+      "p75": 94.08
+    },
+    {
+      "slug": "fontaines-d-c",
+      "label": "Fontaines D.C.",
+      "path": "/artists/fontaines-d-c",
+      "tourName": "",
+      "dates": 18,
+      "median": 90.835,
+      "p25": 72.13250000000001,
+      "p75": 111.7025
+    },
+    {
+      "slug": "jon-pardi",
+      "label": "Jon Pardi",
+      "path": "/artists/jon-pardi",
+      "tourName": "Gamblin' Man Tour 2026",
+      "dates": 6,
+      "median": 89.125,
+      "p25": 57.787499999999994,
+      "p75": 118.0625
     },
     {
       "slug": "nickelback",
       "label": "Nickelback",
       "path": "/artists/nickelback",
-      "tourName": "",
-      "dates": 30,
-      "median": 85.7,
-      "p25": 74.78999999999999,
-      "p75": 111.88749999999999
+      "tourName": "Everything Under The Sun Tour",
+      "dates": 31,
+      "median": 88.55,
+      "p25": 75.495,
+      "p75": 110.975
     },
     {
-      "slug": "trans-siberian-orchestra",
-      "label": "Trans-Siberian Orchestra",
-      "path": "/artists/trans-siberian-orchestra",
-      "tourName": "The Ghosts of Christmas Eve – 30th Anniversary Winter Tour",
-      "dates": 52,
-      "median": 85.1,
-      "p25": 75.67500000000001,
-      "p75": 91.13749999999999
+      "slug": "meshuggah",
+      "label": "Meshuggah",
+      "path": "/artists/meshuggah",
+      "tourName": "The Forty-Year Anomaly Tour",
+      "dates": 29,
+      "median": 88.32,
+      "p25": 80.64,
+      "p75": 109
     },
     {
-      "slug": "the-interrupters",
-      "label": "The Interrupters",
-      "path": "/artists/the-interrupters",
+      "slug": "stray-kids",
+      "label": "Stray Kids",
+      "path": "/artists/stray-kids",
       "tourName": "",
-      "dates": 17,
-      "median": 85,
-      "p25": 80,
-      "p75": 89
+      "dates": 13,
+      "median": 87.09,
+      "p25": 79,
+      "p75": 88.62
     },
     {
-      "slug": "the-psychedelic-furs",
-      "label": "The Psychedelic Furs",
-      "path": "/artists/the-psychedelic-furs",
+      "slug": "intocable",
+      "label": "Intocable",
+      "path": "/artists/intocable",
+      "tourName": "Texicano Tour 2027",
+      "dates": 9,
+      "median": 86.84,
+      "p25": 83.95,
+      "p75": 93.32
+    },
+    {
+      "slug": "gavin-adcock",
+      "label": "Gavin Adcock",
+      "path": "/artists/gavin-adcock",
+      "tourName": "The Day I Hang It Up Tour 2027",
+      "dates": 13,
+      "median": 86,
+      "p25": 73,
+      "p75": 94.3
+    },
+    {
+      "slug": "jay-wheeler",
+      "label": "Jay Wheeler",
+      "path": "/artists/jay-wheeler",
+      "tourName": "LVF Tour",
+      "dates": 16,
+      "median": 85.5,
+      "p25": 60.5775,
+      "p75": 94.5875
+    },
+    {
+      "slug": "zach-bryan",
+      "label": "Zach Bryan",
+      "path": "/artists/zach-bryan",
       "tourName": "",
-      "dates": 22,
-      "median": 84.4,
-      "p25": 78,
-      "p75": 97.175
+      "dates": 16,
+      "median": 85.5,
+      "p25": 72.965,
+      "p75": 116.61250000000001
     },
     {
       "slug": "daughtry",
@@ -503,219 +633,339 @@
       "path": "/artists/daughtry",
       "tourName": "20 Years Unplugged Tour",
       "dates": 27,
+      "median": 85.1,
+      "p25": 75.9,
+      "p75": 100.625
+    },
+    {
+      "slug": "interpol",
+      "label": "Interpol",
+      "path": "/artists/interpol",
+      "tourName": "North America Tour 2027",
+      "dates": 10,
+      "median": 84.525,
+      "p25": 73.2525,
+      "p75": 113.94999999999999
+    },
+    {
+      "slug": "the-interrupters",
+      "label": "The Interrupters",
+      "path": "/artists/the-interrupters",
+      "tourName": "",
+      "dates": 20,
       "median": 84,
-      "p25": 78.1,
-      "p75": 112
-    },
-    {
-      "slug": "stella-lefty",
-      "label": "Stella Lefty",
-      "path": "/artists/stella-lefty",
-      "tourName": "Long Way Home Tour",
-      "dates": 22,
-      "median": 83.375,
-      "p25": 51.6375,
-      "p75": 92.75
-    },
-    {
-      "slug": "cece-winans",
-      "label": "CeCe Winans",
-      "path": "/artists/cece-winans",
-      "tourName": "",
-      "dates": 7,
-      "median": 82,
-      "p25": 80.5,
-      "p75": 112.75
-    },
-    {
-      "slug": "needtobreathe",
-      "label": "NEEDTOBREATHE",
-      "path": "/artists/needtobreathe",
-      "tourName": "The Long Surrender Tour",
-      "dates": 21,
-      "median": 82,
-      "p25": 73.18,
-      "p75": 89
-    },
-    {
-      "slug": "the-red-clay-strays",
-      "label": "The Red Clay Strays",
-      "path": "/artists/the-red-clay-strays",
-      "tourName": "Grateful Tour",
-      "dates": 33,
-      "median": 82,
-      "p25": 74,
-      "p75": 89
-    },
-    {
-      "slug": "earth-wind-fire",
-      "label": "Earth, Wind & Fire",
-      "path": "/artists/earth-wind-fire",
-      "tourName": "",
-      "dates": 13,
-      "median": 81,
-      "p25": 66,
-      "p75": 108
-    },
-    {
-      "slug": "gavin-adcock",
-      "label": "Gavin Adcock",
-      "path": "/artists/gavin-adcock",
-      "tourName": "",
-      "dates": 12,
-      "median": 81,
-      "p25": 68.2,
-      "p75": 92.6875
-    },
-    {
-      "slug": "leon-bridges",
-      "label": "Leon Bridges",
-      "path": "/artists/leon-bridges",
-      "tourName": "",
-      "dates": 23,
-      "median": 81,
-      "p25": 65,
-      "p75": 99.5
-    },
-    {
-      "slug": "pink-martini",
-      "label": "Pink Martini",
-      "path": "/artists/pink-martini",
-      "tourName": "",
-      "dates": 17,
-      "median": 81,
-      "p25": 71,
-      "p75": 91
-    },
-    {
-      "slug": "a-perfect-circle",
-      "label": "A Perfect Circle",
-      "path": "/artists/a-perfect-circle",
-      "tourName": "",
-      "dates": 23,
-      "median": 80.94,
-      "p25": 75.5,
-      "p75": 99
-    },
-    {
-      "slug": "dropkick-murphys",
-      "label": "Dropkick Murphys",
-      "path": "/artists/dropkick-murphys",
-      "tourName": "",
-      "dates": 16,
-      "median": 80.8,
-      "p25": 68.75,
-      "p75": 94.5
+      "p25": 74.175,
+      "p75": 89.175
     },
     {
       "slug": "sylvan-esso",
       "label": "Sylvan Esso",
       "path": "/artists/sylvan-esso",
       "tourName": "",
-      "dates": 14,
-      "median": 80.75,
-      "p25": 77.3375,
-      "p75": 87.25
-    },
-    {
-      "slug": "death-cab-for-cutie",
-      "label": "Death Cab for Cutie",
-      "path": "/artists/death-cab-for-cutie",
-      "tourName": "I Built You A Tower World Tour",
-      "dates": 21,
-      "median": 80.5,
-      "p25": 69,
-      "p75": 94
-    },
-    {
-      "slug": "zach-bryan",
-      "label": "Zach Bryan",
-      "path": "/artists/zach-bryan",
-      "tourName": "",
-      "dates": 15,
-      "median": 79.92,
-      "p25": 72.9,
-      "p75": 99.97999999999999
-    },
-    {
-      "slug": "michelle-branch",
-      "label": "Michelle Branch",
-      "path": "/artists/michelle-branch",
-      "tourName": "Everywhere and Back Again Tour",
-      "dates": 19,
-      "median": 79.35,
-      "p25": 44.275000000000006,
-      "p75": 94.8
-    },
-    {
-      "slug": "polyphia",
-      "label": "Polyphia",
-      "path": "/artists/polyphia",
-      "tourName": "BE NOT AFRAID World Tour",
-      "dates": 25,
-      "median": 78.5,
-      "p25": 62.66,
-      "p75": 98.9
+      "dates": 16,
+      "median": 83.5,
+      "p25": 78.8,
+      "p75": 90.75
     },
     {
       "slug": "tommy-emmanuel",
       "label": "Tommy Emmanuel",
       "path": "/artists/tommy-emmanuel",
       "tourName": "Living In The Light Tour",
+      "dates": 18,
+      "median": 83.125,
+      "p25": 65.55,
+      "p75": 103.075
+    },
+    {
+      "slug": "pink-martini",
+      "label": "Pink Martini",
+      "path": "/artists/pink-martini",
+      "tourName": "",
       "dates": 20,
-      "median": 78.19999999999999,
-      "p25": 71.225,
-      "p75": 89.225
+      "median": 83.05,
+      "p25": 67.85,
+      "p75": 105.05000000000001
+    },
+    {
+      "slug": "a-perfect-circle",
+      "label": "A Perfect Circle",
+      "path": "/artists/a-perfect-circle",
+      "tourName": "",
+      "dates": 27,
+      "median": 83,
+      "p25": 75,
+      "p75": 99.525
+    },
+    {
+      "slug": "earth-wind-fire",
+      "label": "Earth, Wind & Fire",
+      "path": "/artists/earth-wind-fire",
+      "tourName": "",
+      "dates": 15,
+      "median": 83,
+      "p25": 57.644999999999996,
+      "p75": 118.975
+    },
+    {
+      "slug": "death-cab-for-cutie",
+      "label": "Death Cab for Cutie",
+      "path": "/artists/death-cab-for-cutie",
+      "tourName": "I Built You A Tower World Tour",
+      "dates": 26,
+      "median": 80.825,
+      "p25": 64.71000000000001,
+      "p75": 90.69749999999999
+    },
+    {
+      "slug": "two-friends",
+      "label": "Two Friends",
+      "path": "/artists/two-friends",
+      "tourName": "",
+      "dates": 24,
+      "median": 80.5,
+      "p25": 62.9375,
+      "p75": 88.6625
+    },
+    {
+      "slug": "julieta-venegas",
+      "label": "Julieta Venegas",
+      "path": "/artists/julieta-venegas",
+      "tourName": "Norteña Us Tour 2027",
+      "dates": 11,
+      "median": 79.35,
+      "p25": 67.4,
+      "p75": 91.425
+    },
+    {
+      "slug": "riley-green",
+      "label": "Riley Green",
+      "path": "/artists/riley-green",
+      "tourName": "That's Just Me Tour",
+      "dates": 29,
+      "median": 79.35,
+      "p25": 73,
+      "p75": 89.7
+    },
+    {
+      "slug": "the-psychedelic-furs",
+      "label": "The Psychedelic Furs",
+      "path": "/artists/the-psychedelic-furs",
+      "tourName": "",
+      "dates": 23,
+      "median": 79.35,
+      "p25": 72.875,
+      "p75": 87.85
+    },
+    {
+      "slug": "air-supply",
+      "label": "Air Supply",
+      "path": "/artists/air-supply",
+      "tourName": "A Matter of Time Tour",
+      "dates": 13,
+      "median": 79,
+      "p25": 69,
+      "p75": 105.8
+    },
+    {
+      "slug": "the-red-clay-strays",
+      "label": "The Red Clay Strays",
+      "path": "/artists/the-red-clay-strays",
+      "tourName": "Grateful Tour",
+      "dates": 34,
+      "median": 78.775,
+      "p25": 64.5,
+      "p75": 94.875
+    },
+    {
+      "slug": "dropkick-murphys",
+      "label": "Dropkick Murphys",
+      "path": "/artists/dropkick-murphys",
+      "tourName": "St. Patrick's Day 2027 Tour",
+      "dates": 17,
+      "median": 78.2,
+      "p25": 66.7,
+      "p75": 90
+    },
+    {
+      "slug": "trans-siberian-orchestra",
+      "label": "Trans-Siberian Orchestra",
+      "path": "/artists/trans-siberian-orchestra",
+      "tourName": "The Ghosts of Christmas Eve – 30th Anniversary Winter Tour",
+      "dates": 27,
+      "median": 77.05,
+      "p25": 71.875,
+      "p75": 85.1
+    },
+    {
+      "slug": "leon-bridges",
+      "label": "Leon Bridges",
+      "path": "/artists/leon-bridges",
+      "tourName": "",
+      "dates": 25,
+      "median": 76,
+      "p25": 58,
+      "p75": 101
+    },
+    {
+      "slug": "the-dead-south",
+      "label": "The Dead South",
+      "path": "/artists/the-dead-south",
+      "tourName": "Silence, Please Tour 2027",
+      "dates": 13,
+      "median": 76,
+      "p25": 66.7,
+      "p75": 82
     },
     {
       "slug": "the-airborne-toxic-event",
       "label": "The Airborne Toxic Event",
       "path": "/artists/the-airborne-toxic-event",
+      "tourName": "The Way Home 20 Year Anniversary Tour",
+      "dates": 21,
+      "median": 75.9,
+      "p25": 62.1,
+      "p75": 90.85
+    },
+    {
+      "slug": "cece-winans",
+      "label": "CeCe Winans",
+      "path": "/artists/cece-winans",
       "tourName": "",
-      "dates": 14,
-      "median": 77.05000000000001,
-      "p25": 64.4,
-      "p75": 91.425
+      "dates": 6,
+      "median": 75.525,
+      "p25": 59,
+      "p75": 120.17500000000001
     },
     {
-      "slug": "journey",
-      "label": "Journey",
-      "path": "/artists/journey",
+      "slug": "needtobreathe",
+      "label": "NEEDTOBREATHE",
+      "path": "/artists/needtobreathe",
+      "tourName": "The Long Surrender Tour",
+      "dates": 22,
+      "median": 75.305,
+      "p25": 67.53,
+      "p75": 98.5
+    },
+    {
+      "slug": "fonseca",
+      "label": "Fonseca",
+      "path": "/artists/fonseca",
+      "tourName": "Antes Que El Tiempo Se Vaya Tour",
+      "dates": 15,
+      "median": 74,
+      "p25": 62.935,
+      "p75": 85.55
+    },
+    {
+      "slug": "yacht-rock-revue",
+      "label": "Yacht Rock Revue",
+      "path": "/artists/yacht-rock-revue",
       "tourName": "",
-      "dates": 9,
-      "median": 77.05,
-      "p25": 74,
-      "p75": 113.85
+      "dates": 17,
+      "median": 74,
+      "p25": 65,
+      "p75": 86.25
     },
     {
-      "slug": "carly-rae-jepsen",
-      "label": "Carly Rae Jepsen",
-      "path": "/artists/carly-rae-jepsen",
-      "tourName": "Day and Night Tour",
-      "dates": 19,
-      "median": 77,
-      "p25": 68.69,
-      "p75": 86.175
+      "slug": "staind",
+      "label": "Staind",
+      "path": "/artists/staind",
+      "tourName": "Break The Cycle 25th Anniversary Tour",
+      "dates": 24,
+      "median": 73.8,
+      "p25": 64.21000000000001,
+      "p75": 79.265
     },
     {
-      "slug": "sombr",
-      "label": "Sombr",
-      "path": "/artists/sombr",
-      "tourName": "You Are The Reason Tour",
-      "dates": 9,
-      "median": 77,
-      "p25": 73,
-      "p75": 77
-    },
-    {
-      "slug": "yuridia",
-      "label": "Yuridia",
-      "path": "/artists/yuridia",
+      "slug": "jesse-joy",
+      "label": "Jesse & Joy",
+      "path": "/artists/jesse-joy",
       "tourName": "",
-      "dates": 20,
-      "median": 76.735,
-      "p25": 73.32,
-      "p75": 99.3125
+      "dates": 18,
+      "median": 73.025,
+      "p25": 54.3375,
+      "p75": 89.4125
+    },
+    {
+      "slug": "grace-potter",
+      "label": "Grace Potter",
+      "path": "/artists/grace-potter",
+      "tourName": "",
+      "dates": 46,
+      "median": 73,
+      "p25": 67.25,
+      "p75": 83.9875
+    },
+    {
+      "slug": "feid",
+      "label": "FEID",
+      "path": "/artists/feid",
+      "tourName": "FERXXO - THE GREEN STAR Tour 2027",
+      "dates": 30,
+      "median": 72.42,
+      "p25": 63.6825,
+      "p75": 81.32249999999999
+    },
+    {
+      "slug": "sam-fender",
+      "label": "Sam Fender",
+      "path": "/artists/sam-fender",
+      "tourName": "North America Tour '27",
+      "dates": 7,
+      "median": 72.13,
+      "p25": 50.54,
+      "p75": 90.36
+    },
+    {
+      "slug": "enjambre",
+      "label": "Enjambre",
+      "path": "/artists/enjambre",
+      "tourName": "",
+      "dates": 16,
+      "median": 72,
+      "p25": 68.75,
+      "p75": 80.5
+    },
+    {
+      "slug": "sin-bandera",
+      "label": "Sin Bandera",
+      "path": "/artists/sin-bandera",
+      "tourName": "ESCENAS US TOUR",
+      "dates": 6,
+      "median": 71.875,
+      "p25": 67.85,
+      "p75": 103.5
+    },
+    {
+      "slug": "dermot-kennedy",
+      "label": "Dermot Kennedy",
+      "path": "/artists/dermot-kennedy",
+      "tourName": "The Weight of the Woods Tour",
+      "dates": 12,
+      "median": 71.30000000000001,
+      "p25": 57.2125,
+      "p75": 89.41250000000001
+    },
+    {
+      "slug": "dylan-gossett",
+      "label": "Dylan Gossett",
+      "path": "/artists/dylan-gossett",
+      "tourName": "The Ramblin' Tour 2027",
+      "dates": 22,
+      "median": 71.3,
+      "p25": 65.9125,
+      "p75": 76.5
+    },
+    {
+      "slug": "blue-october",
+      "label": "Blue October",
+      "path": "/artists/blue-october",
+      "tourName": "The Foiled 20th Anniversary World Tour",
+      "dates": 36,
+      "median": 70.5,
+      "p25": 57.4875,
+      "p75": 85.6
     },
     {
       "slug": "hilary-duff",
@@ -723,9 +973,129 @@
       "path": "/artists/hilary-duff",
       "tourName": "the lucky me tour",
       "dates": 20,
-      "median": 75.97,
-      "p25": 68.56,
-      "p75": 86.625
+      "median": 70.475,
+      "p25": 65.505,
+      "p75": 77.6
+    },
+    {
+      "slug": "yuridia",
+      "label": "Yuridia",
+      "path": "/artists/yuridia",
+      "tourName": "Cartas Sobre La Mesa Tour 2027",
+      "dates": 21,
+      "median": 70,
+      "p25": 63.25,
+      "p75": 92
+    },
+    {
+      "slug": "fkj",
+      "label": "FKJ",
+      "path": "/artists/fkj",
+      "tourName": "Tyber Tour",
+      "dates": 14,
+      "median": 69.46000000000001,
+      "p25": 61.105000000000004,
+      "p75": 83
+    },
+    {
+      "slug": "carly-rae-jepsen",
+      "label": "Carly Rae Jepsen",
+      "path": "/artists/carly-rae-jepsen",
+      "tourName": "Day and Night Tour",
+      "dates": 20,
+      "median": 69.28,
+      "p25": 59.33,
+      "p75": 80.01249999999999
+    },
+    {
+      "slug": "dinosaur-jr",
+      "label": "Dinosaur Jr.",
+      "path": "/artists/dinosaur-jr",
+      "tourName": "Spring Tour 2027",
+      "dates": 10,
+      "median": 69,
+      "p25": 61.849999999999994,
+      "p75": 73.44999999999999
+    },
+    {
+      "slug": "mat-kearney",
+      "label": "Mat Kearney",
+      "path": "/artists/mat-kearney",
+      "tourName": "Hanging By A Heartstring Tour",
+      "dates": 29,
+      "median": 69,
+      "p25": 64,
+      "p75": 78.2
+    },
+    {
+      "slug": "polyphia",
+      "label": "Polyphia",
+      "path": "/artists/polyphia",
+      "tourName": "BE NOT AFRAID World Tour",
+      "dates": 26,
+      "median": 68.485,
+      "p25": 58.65,
+      "p75": 94
+    },
+    {
+      "slug": "atmosphere",
+      "label": "Atmosphere",
+      "path": "/artists/atmosphere",
+      "tourName": "The Winter Carnival Tour 2027",
+      "dates": 17,
+      "median": 68,
+      "p25": 60,
+      "p75": 78.2
+    },
+    {
+      "slug": "warren-zeiders",
+      "label": "Warren Zeiders",
+      "path": "/artists/warren-zeiders",
+      "tourName": "No Brakes Tour",
+      "dates": 16,
+      "median": 68,
+      "p25": 60.915,
+      "p75": 73.25
+    },
+    {
+      "slug": "trivium",
+      "label": "Trivium",
+      "path": "/artists/trivium",
+      "tourName": "Crown In The Grave World Tour",
+      "dates": 6,
+      "median": 67.425,
+      "p25": 62.5,
+      "p75": 71.3
+    },
+    {
+      "slug": "breaking-benjamin",
+      "label": "Breaking Benjamin",
+      "path": "/artists/breaking-benjamin",
+      "tourName": "",
+      "dates": 16,
+      "median": 66.85,
+      "p25": 63.25,
+      "p75": 76.75
+    },
+    {
+      "slug": "lola-young",
+      "label": "Lola Young",
+      "path": "/artists/lola-young",
+      "tourName": "",
+      "dates": 14,
+      "median": 66.85,
+      "p25": 56.6375,
+      "p75": 68.75
+    },
+    {
+      "slug": "niall-horan",
+      "label": "Niall Horan",
+      "path": "/artists/niall-horan",
+      "tourName": "Dinner Party Live On Tour",
+      "dates": 23,
+      "median": 66.52,
+      "p25": 59.46,
+      "p75": 83
     },
     {
       "slug": "harry-styles",
@@ -733,159 +1103,159 @@
       "path": "/artists/harry-styles",
       "tourName": "Together, Together",
       "dates": 18,
-      "median": 74.945,
-      "p25": 51.875,
-      "p75": 87.275
-    },
-    {
-      "slug": "niall-horan",
-      "label": "Niall Horan",
-      "path": "/artists/niall-horan",
-      "tourName": "Dinner Party Live On Tour",
-      "dates": 21,
-      "median": 73.73,
-      "p25": 60,
-      "p75": 84
-    },
-    {
-      "slug": "blue-october",
-      "label": "Blue October",
-      "path": "/artists/blue-october",
-      "tourName": "The Foiled 20th Anniversary World Tour",
-      "dates": 49,
-      "median": 73.6,
-      "p25": 57.5,
-      "p75": 89
-    },
-    {
-      "slug": "los-tigres-del-norte",
-      "label": "Los Tigres del Norte",
-      "path": "/artists/los-tigres-del-norte",
-      "tourName": "",
-      "dates": 8,
-      "median": 72.2,
-      "p25": 60.065,
-      "p75": 92.9825
-    },
-    {
-      "slug": "yacht-rock-revue",
-      "label": "Yacht Rock Revue",
-      "path": "/artists/yacht-rock-revue",
-      "tourName": "",
-      "dates": 16,
-      "median": 71.5,
-      "p25": 61.75,
-      "p75": 75.8
-    },
-    {
-      "slug": "dylan-gossett",
-      "label": "Dylan Gossett",
-      "path": "/artists/dylan-gossett",
-      "tourName": "",
-      "dates": 19,
-      "median": 71,
-      "p25": 63.7,
-      "p75": 75
-    },
-    {
-      "slug": "lola-young",
-      "label": "Lola Young",
-      "path": "/artists/lola-young",
-      "tourName": "",
-      "dates": 11,
-      "median": 71,
-      "p25": 65,
-      "p75": 76
-    },
-    {
-      "slug": "staind",
-      "label": "Staind",
-      "path": "/artists/staind",
-      "tourName": "",
-      "dates": 24,
-      "median": 71,
-      "p25": 65.1625,
-      "p75": 73.94500000000001
-    },
-    {
-      "slug": "john-summit",
-      "label": "John Summit",
-      "path": "/artists/john-summit",
-      "tourName": "CTRL ESCAPE ARENA TOUR",
-      "dates": 12,
-      "median": 69.5,
-      "p25": 64.765,
-      "p75": 89.3375
-    },
-    {
-      "slug": "billy-strings",
-      "label": "Billy Strings",
-      "path": "/artists/billy-strings",
-      "tourName": "",
-      "dates": 9,
-      "median": 69,
-      "p25": 60.71,
-      "p75": 92
+      "median": 66.475,
+      "p25": 40.292500000000004,
+      "p75": 90.3
     },
     {
       "slug": "the-warning",
       "label": "The Warning",
       "path": "/artists/the-warning",
       "tourName": "Everything's Falling World Tour",
-      "dates": 13,
-      "median": 69,
-      "p25": 55.63,
-      "p75": 94.57
+      "dates": 14,
+      "median": 66.475,
+      "p25": 54.912499999999994,
+      "p75": 108.92999999999999
     },
     {
-      "slug": "atmosphere",
-      "label": "Atmosphere",
-      "path": "/artists/atmosphere",
-      "tourName": "The Winter Carnival Tour 2027",
-      "dates": 12,
-      "median": 68,
-      "p25": 59,
-      "p75": 75.8
-    },
-    {
-      "slug": "dinosaur-jr",
-      "label": "Dinosaur Jr.",
-      "path": "/artists/dinosaur-jr",
+      "slug": "karan-aujla",
+      "label": "Karan Aujla",
+      "path": "/artists/karan-aujla",
       "tourName": "",
       "dates": 7,
-      "median": 68,
-      "p25": 61.55,
-      "p75": 71.5
-    },
-    {
-      "slug": "fkj",
-      "label": "FKJ",
-      "path": "/artists/fkj",
-      "tourName": "Tyber Tour",
-      "dates": 12,
-      "median": 67.43,
-      "p25": 58.65,
-      "p75": 77.42500000000001
+      "median": 65.55,
+      "p25": 58.24,
+      "p75": 71.97999999999999
     },
     {
       "slug": "vnv-nation",
       "label": "VNV Nation",
       "path": "/artists/vnv-nation",
       "tourName": "",
-      "dates": 12,
-      "median": 65.7,
-      "p25": 53.1875,
-      "p75": 72.375
+      "dates": 19,
+      "median": 65.55,
+      "p25": 61.05,
+      "p75": 74.75
     },
     {
       "slug": "chelsea-cutler",
       "label": "Chelsea Cutler",
       "path": "/artists/chelsea-cutler",
       "tourName": "IS THIS THE END? Tour",
+      "dates": 23,
+      "median": 65,
+      "p25": 51.129999999999995,
+      "p75": 68.5
+    },
+    {
+      "slug": "alex-warren",
+      "label": "Alex Warren",
+      "path": "/artists/alex-warren",
+      "tourName": "",
+      "dates": 24,
+      "median": 64.775,
+      "p25": 60.95,
+      "p75": 75.135
+    },
+    {
+      "slug": "alan-walker",
+      "label": "Alan Walker",
+      "path": "/artists/alan-walker",
+      "tourName": "Legend of Atlantis Tour",
+      "dates": 21,
+      "median": 64,
+      "p25": 59.8,
+      "p75": 79
+    },
+    {
+      "slug": "los-tigres-del-norte",
+      "label": "Los Tigres del Norte",
+      "path": "/artists/los-tigres-del-norte",
+      "tourName": "",
+      "dates": 15,
+      "median": 64,
+      "p25": 55.775000000000006,
+      "p75": 79.875
+    },
+    {
+      "slug": "the-lemonheads",
+      "label": "The Lemonheads",
+      "path": "/artists/the-lemonheads",
+      "tourName": "The Love Chant Tour",
       "dates": 20,
-      "median": 65.2,
-      "p25": 59.5,
-      "p75": 69
+      "median": 62.675,
+      "p25": 59.375,
+      "p75": 74.875
+    },
+    {
+      "slug": "foy-vance",
+      "label": "Foy Vance",
+      "path": "/artists/foy-vance",
+      "tourName": "The Wake World Tour",
+      "dates": 12,
+      "median": 62.25,
+      "p25": 55.5,
+      "p75": 74.8125
+    },
+    {
+      "slug": "greta-van-fleet",
+      "label": "Greta Van Fleet",
+      "path": "/artists/greta-van-fleet",
+      "tourName": "Into The Beginning Tour",
+      "dates": 39,
+      "median": 62.1,
+      "p25": 58.7,
+      "p75": 71
+    },
+    {
+      "slug": "queens-of-the-stone-age",
+      "label": "Queens Of The Stone Age",
+      "path": "/artists/queens-of-the-stone-age",
+      "tourName": "PERFECTH WORLD TOUR",
+      "dates": 15,
+      "median": 62,
+      "p25": 56.3,
+      "p75": 65.85
+    },
+    {
+      "slug": "hazlett",
+      "label": "Hazlett",
+      "path": "/artists/hazlett",
+      "tourName": "",
+      "dates": 18,
+      "median": 61.475,
+      "p25": 54.287499999999994,
+      "p75": 79.35
+    },
+    {
+      "slug": "elevation-worship",
+      "label": "Elevation Worship",
+      "path": "/artists/elevation-worship",
+      "tourName": "",
+      "dates": 9,
+      "median": 60.95,
+      "p25": 51.75,
+      "p75": 65
+    },
+    {
+      "slug": "michelle-branch",
+      "label": "Michelle Branch",
+      "path": "/artists/michelle-branch",
+      "tourName": "Everywhere and Back Again Tour",
+      "dates": 19,
+      "median": 60.95,
+      "p25": 39.675,
+      "p75": 84.525
+    },
+    {
+      "slug": "blondshell",
+      "label": "Blondshell",
+      "path": "/artists/blondshell",
+      "tourName": "Scaring Strangers Tour",
+      "dates": 16,
+      "median": 60.475,
+      "p25": 54.037499999999994,
+      "p75": 67.85
     },
     {
       "slug": "morat",
@@ -893,79 +1263,9 @@
       "path": "/artists/morat",
       "tourName": "YEM: Ya Es Mañana World Tour 2027",
       "dates": 11,
-      "median": 65,
-      "p25": 61.34,
-      "p75": 75
-    },
-    {
-      "slug": "warren-zeiders",
-      "label": "Warren Zeiders",
-      "path": "/artists/warren-zeiders",
-      "tourName": "",
-      "dates": 11,
-      "median": 64.99,
-      "p25": 58.9,
-      "p75": 70.5
-    },
-    {
-      "slug": "amble",
-      "label": "Amble",
-      "path": "/artists/amble",
-      "tourName": "",
-      "dates": 6,
-      "median": 64.625,
-      "p25": 39.212500000000006,
-      "p75": 87.975
-    },
-    {
-      "slug": "barry-manilow",
-      "label": "Barry Manilow",
-      "path": "/artists/barry-manilow",
-      "tourName": "",
-      "dates": 7,
-      "median": 64.4,
-      "p25": 42.010000000000005,
-      "p75": 104.6
-    },
-    {
-      "slug": "alan-walker",
-      "label": "Alan Walker",
-      "path": "/artists/alan-walker",
-      "tourName": "Legend of Atlantis Tour",
-      "dates": 17,
-      "median": 64,
-      "p25": 59.96,
-      "p75": 66.58
-    },
-    {
-      "slug": "tyla",
-      "label": "Tyla",
-      "path": "/artists/tyla",
-      "tourName": "The A*POP World Tour",
-      "dates": 18,
-      "median": 63.6,
-      "p25": 51.15,
-      "p75": 74.16
-    },
-    {
-      "slug": "trivium",
-      "label": "Trivium",
-      "path": "/artists/trivium",
-      "tourName": "Crown In The Grave World Tour",
-      "dates": 20,
-      "median": 63.55,
-      "p25": 50.325,
-      "p75": 76.75
-    },
-    {
-      "slug": "dylan-scott",
-      "label": "Dylan Scott",
-      "path": "/artists/dylan-scott",
-      "tourName": "Dear Big City Tour",
-      "dates": 17,
-      "median": 63,
-      "p25": 58.65,
-      "p75": 73
+      "median": 59.33,
+      "p25": 54.285,
+      "p75": 71.74
     },
     {
       "slug": "ha-ash",
@@ -973,279 +1273,229 @@
       "path": "/artists/ha-ash",
       "tourName": "No Me Hablen de Amor Tour",
       "dates": 16,
-      "median": 62.7,
-      "p25": 59.61,
-      "p75": 70.25
+      "median": 58.695,
+      "p25": 56.58,
+      "p75": 64.005
     },
     {
-      "slug": "the-lemonheads",
-      "label": "The Lemonheads",
-      "path": "/artists/the-lemonheads",
-      "tourName": "The Love Chant Tour",
-      "dates": 18,
-      "median": 62.5,
-      "p25": 57.25,
-      "p75": 82.5125
+      "slug": "cody-jinks",
+      "label": "Cody Jinks",
+      "path": "/artists/cody-jinks",
+      "tourName": "The Working Man Tour",
+      "dates": 13,
+      "median": 58.65,
+      "p25": 46,
+      "p75": 75.9
     },
     {
-      "slug": "greta-van-fleet",
-      "label": "Greta Van Fleet",
-      "path": "/artists/greta-van-fleet",
-      "tourName": "Into The Beginning Tour",
-      "dates": 35,
-      "median": 62,
-      "p25": 59.455,
-      "p75": 70
-    },
-    {
-      "slug": "elevation-worship",
-      "label": "Elevation Worship",
-      "path": "/artists/elevation-worship",
-      "tourName": "",
-      "dates": 8,
-      "median": 61.475,
-      "p25": 56.25,
-      "p75": 62.6025
-    },
-    {
-      "slug": "queens-of-the-stone-age",
-      "label": "Queens Of The Stone Age",
-      "path": "/artists/queens-of-the-stone-age",
-      "tourName": "",
-      "dates": 15,
-      "median": 61,
-      "p25": 59,
-      "p75": 63.405
-    },
-    {
-      "slug": "hazlett",
-      "label": "Hazlett",
-      "path": "/artists/hazlett",
-      "tourName": "",
-      "dates": 16,
-      "median": 60.725,
-      "p25": 52.6125,
-      "p75": 65.2625
-    },
-    {
-      "slug": "blondshell",
-      "label": "Blondshell",
-      "path": "/artists/blondshell",
-      "tourName": "",
+      "slug": "hannah-harper",
+      "label": "Hannah Harper",
+      "path": "/artists/hannah-harper",
+      "tourName": "Behind This Guitar Tour 2027",
       "dates": 12,
-      "median": 60,
-      "p25": 55.08,
-      "p75": 69.575
-    },
-    {
-      "slug": "foy-vance",
-      "label": "Foy Vance",
-      "path": "/artists/foy-vance",
-      "tourName": "The Wake World Tour",
-      "dates": 15,
-      "median": 59,
-      "p25": 49.575,
-      "p75": 63
-    },
-    {
-      "slug": "sabaton",
-      "label": "Sabaton",
-      "path": "/artists/sabaton",
-      "tourName": "Legends On Tour",
-      "dates": 17,
-      "median": 58,
-      "p25": 37.95,
-      "p75": 81.65
+      "median": 58.4,
+      "p25": 52.287499999999994,
+      "p75": 70.25
     },
     {
       "slug": "nothing-but-thieves",
       "label": "Nothing But Thieves",
       "path": "/artists/nothing-but-thieves",
       "tourName": "The Stray Dogs World Tour",
-      "dates": 11,
-      "median": 57.6,
-      "p25": 53.86,
-      "p75": 74.95
+      "dates": 13,
+      "median": 57.84,
+      "p25": 53,
+      "p75": 77
     },
     {
-      "slug": "pentatonix",
-      "label": "Pentatonix",
-      "path": "/artists/pentatonix",
-      "tourName": "Christmas in the City Tour",
-      "dates": 25,
-      "median": 57,
-      "p25": 36.48,
-      "p75": 63
-    },
-    {
-      "slug": "doja-cat",
-      "label": "Doja Cat",
-      "path": "/artists/doja-cat",
-      "tourName": "Tour Ma Vie World Tour",
+      "slug": "too-many-zooz",
+      "label": "Too Many Zooz",
+      "path": "/artists/too-many-zooz",
+      "tourName": "Audio Lipstick Tour",
       "dates": 10,
-      "median": 56.5,
-      "p25": 52.150000000000006,
-      "p75": 75.005
+      "median": 57.475,
+      "p25": 51.5,
+      "p75": 65.775
     },
     {
-      "slug": "jonas-brothers",
-      "label": "Jonas Brothers",
-      "path": "/artists/jonas-brothers",
-      "tourName": "",
-      "dates": 21,
-      "median": 55,
-      "p25": 48.3,
-      "p75": 78
-    },
-    {
-      "slug": "missio",
-      "label": "Missio",
-      "path": "/artists/missio",
-      "tourName": "",
-      "dates": 19,
-      "median": 55,
-      "p25": 48,
-      "p75": 62
-    },
-    {
-      "slug": "mei-semones",
-      "label": "Mei Semones",
-      "path": "/artists/mei-semones",
-      "tourName": "",
-      "dates": 19,
-      "median": 54.05,
-      "p25": 49,
-      "p75": 62.125
-    },
-    {
-      "slug": "josiah-queen",
-      "label": "Josiah Queen",
-      "path": "/artists/josiah-queen",
-      "tourName": "",
-      "dates": 14,
-      "median": 54.025,
-      "p25": 48.542500000000004,
-      "p75": 62.0575
+      "slug": "dylan-scott",
+      "label": "Dylan Scott",
+      "path": "/artists/dylan-scott",
+      "tourName": "Dear Big City Tour",
+      "dates": 17,
+      "median": 57,
+      "p25": 50.6,
+      "p75": 65
     },
     {
       "slug": "beartooth",
       "label": "Beartooth",
       "path": "/artists/beartooth",
       "tourName": "Pure Ecstasy World Tour",
-      "dates": 22,
-      "median": 54,
-      "p25": 41.4,
-      "p75": 72.7375
-    },
-    {
-      "slug": "valley",
-      "label": "Valley",
-      "path": "/artists/valley",
-      "tourName": "Do You Need To Be Entertained? The Tour",
-      "dates": 15,
-      "median": 53,
-      "p25": 51.5,
-      "p75": 62.1
-    },
-    {
-      "slug": "too-many-zooz",
-      "label": "Too Many Zooz",
-      "path": "/artists/too-many-zooz",
-      "tourName": "",
-      "dates": 10,
-      "median": 52,
-      "p25": 49,
-      "p75": 64.75
-    },
-    {
-      "slug": "teddy-swims",
-      "label": "Teddy Swims",
-      "path": "/artists/teddy-swims",
-      "tourName": "The Ugly Tour",
       "dates": 6,
-      "median": 51.95,
-      "p25": 43.8975,
-      "p75": 65.1175
+      "median": 56.05,
+      "p25": 45.275000000000006,
+      "p75": 64.275
     },
     {
-      "slug": "three-days-grace",
-      "label": "Three Days Grace",
-      "path": "/artists/three-days-grace",
+      "slug": "tori-kelly",
+      "label": "Tori Kelly",
+      "path": "/artists/tori-kelly",
+      "tourName": "GOD MUST REALLY LOVE ME WORLD TOUR",
+      "dates": 32,
+      "median": 55.79,
+      "p25": 50.62,
+      "p75": 63.75
+    },
+    {
+      "slug": "mei-semones",
+      "label": "Mei Semones",
+      "path": "/artists/mei-semones",
       "tourName": "",
-      "dates": 8,
+      "dates": 20,
+      "median": 52.375,
+      "p25": 45.8875,
+      "p75": 60.25
+    },
+    {
+      "slug": "josiah-queen",
+      "label": "Josiah Queen",
+      "path": "/artists/josiah-queen",
+      "tourName": "",
+      "dates": 15,
       "median": 51.75,
-      "p25": 37.775000000000006,
-      "p75": 63.25
+      "p25": 46.465,
+      "p75": 56.84
     },
     {
-      "slug": "haiden-henderson",
-      "label": "Haiden Henderson",
-      "path": "/artists/haiden-henderson",
-      "tourName": "The dumblond Tour",
-      "dates": 14,
-      "median": 50.5,
-      "p25": 46,
-      "p75": 52.75
-    },
-    {
-      "slug": "lukas-graham",
-      "label": "Lukas Graham",
-      "path": "/artists/lukas-graham",
-      "tourName": "",
-      "dates": 10,
-      "median": 47.864999999999995,
-      "p25": 43.71,
-      "p75": 53
-    },
-    {
-      "slug": "little-big-town",
-      "label": "Little Big Town",
-      "path": "/artists/little-big-town",
-      "tourName": "",
-      "dates": 8,
-      "median": 47.375,
-      "p25": 42.262499999999996,
-      "p75": 130.2375
-    },
-    {
-      "slug": "mico",
-      "label": "Mico",
-      "path": "/artists/mico",
-      "tourName": "",
-      "dates": 10,
-      "median": 44.5,
-      "p25": 39.025,
-      "p75": 49.75
+      "slug": "stella-lefty",
+      "label": "Stella Lefty",
+      "path": "/artists/stella-lefty",
+      "tourName": "Long Way Home Tour",
+      "dates": 19,
+      "median": 50.59,
+      "p25": 33.925,
+      "p75": 62.1
     },
     {
       "slug": "gracie-abrams",
       "label": "Gracie Abrams",
       "path": "/artists/gracie-abrams",
       "tourName": "The Look at My Life Tour",
-      "dates": 33,
-      "median": 39.36,
-      "p25": 28.8,
-      "p75": 68.31
+      "dates": 28,
+      "median": 50.41,
+      "p25": 32.332499999999996,
+      "p75": 75.36749999999999
     },
     {
-      "slug": "victoria-monet",
-      "label": "Victoria Monet",
-      "path": "/artists/victoria-monet",
+      "slug": "mico",
+      "label": "Mico",
+      "path": "/artists/mico",
+      "tourName": "IN:BETWEEN TOUR",
+      "dates": 14,
+      "median": 50.3,
+      "p25": 47.4375,
+      "p75": 55.8
+    },
+    {
+      "slug": "chris-tomlin",
+      "label": "Chris Tomlin",
+      "path": "/artists/chris-tomlin",
       "tourName": "",
+      "dates": 6,
+      "median": 50.025,
+      "p25": 40.575,
+      "p75": 58.6875
+    },
+    {
+      "slug": "megadeth",
+      "label": "Megadeth",
+      "path": "/artists/megadeth",
+      "tourName": "Vaccination Of The Nations Tour",
+      "dates": 39,
+      "median": 50,
+      "p25": 40.405,
+      "p75": 60.975
+    },
+    {
+      "slug": "missio",
+      "label": "Missio",
+      "path": "/artists/missio",
+      "tourName": "",
+      "dates": 16,
+      "median": 48.375,
+      "p25": 42.025,
+      "p75": 53
+    },
+    {
+      "slug": "lukas-graham",
+      "label": "Lukas Graham",
+      "path": "/artists/lukas-graham",
+      "tourName": "",
+      "dates": 12,
+      "median": 48.045,
+      "p25": 42.3125,
+      "p75": 52.089999999999996
+    },
+    {
+      "slug": "haiden-henderson",
+      "label": "Haiden Henderson",
+      "path": "/artists/haiden-henderson",
+      "tourName": "The dumblond Tour",
       "dates": 17,
-      "median": 39,
-      "p25": 31.35,
-      "p75": 50.6
+      "median": 47,
+      "p25": 39.1,
+      "p75": 55
+    },
+    {
+      "slug": "valley",
+      "label": "Valley",
+      "path": "/artists/valley",
+      "tourName": "Do You Need To Be Entertained? The Tour",
+      "dates": 17,
+      "median": 47,
+      "p25": 43,
+      "p75": 56
+    },
+    {
+      "slug": "pentatonix",
+      "label": "Pentatonix",
+      "path": "/artists/pentatonix",
+      "tourName": "Christmas in the City Tour",
+      "dates": 8,
+      "median": 46.575,
+      "p25": 46,
+      "p75": 68.94500000000001
+    },
+    {
+      "slug": "kings-of-leon",
+      "label": "Kings Of Leon",
+      "path": "/artists/kings-of-leon",
+      "tourName": "",
+      "dates": 28,
+      "median": 43.75,
+      "p25": 34.025,
+      "p75": 65.72749999999999
+    },
+    {
+      "slug": "mercyme",
+      "label": "MercyMe",
+      "path": "/artists/mercyme",
+      "tourName": "",
+      "dates": 28,
+      "median": 34.5,
+      "p25": 31,
+      "p75": 37.2375
     },
     {
       "slug": "tobymac",
       "label": "TobyMac",
       "path": "/artists/tobymac",
       "tourName": "Hits Deep Tour",
-      "dates": 28,
-      "median": 36.265,
-      "p25": 32.2,
-      "p75": 39.325
+      "dates": 31,
+      "median": 33.35,
+      "p25": 31.525,
+      "p75": 37.975
     }
   ]
 }

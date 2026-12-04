@@ -558,11 +558,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107141314",
-        "url": "https://www.stubhub.ie/rawayana-orlando-tickets-12-3-2026/event/107141314",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_kGkUQmJ8a",
@@ -570,7 +570,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/rawayana-orlando-tickets-12-3-2026/event/107141314",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -643,7 +643,7 @@
         "event_id": "107672941",
         "url": "https://www.stubhub.ie/rawayana-miami-tickets-12-4-2026/event/107672941",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -724,7 +724,7 @@
         "event_id": "107140392",
         "url": "https://www.stubhub.ie/rawayana-miami-tickets-12-5-2026/event/107140392",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -806,7 +806,7 @@
         "event_id": "107141315",
         "url": "https://www.stubhub.ie/rawayana-miami-tickets-12-6-2026/event/107141315",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },

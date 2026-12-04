@@ -459,6 +459,7 @@ async function run(options, deps = {}) {
   let fetched = 0;
   let deferred = 0;
   let consecutiveRateLimited = 0;
+  let rateLimited = false;
   const clock = deps.clock || Date.now;
   const startedAt = clock();
   const deadlineMs = deps.fetchDeadlineMs ?? FETCH_DEADLINE_MS;
@@ -475,6 +476,7 @@ async function run(options, deps = {}) {
     }
     if (consecutiveRateLimited >= RATE_LIMIT_BREAKER) {
       deferred = selected.length - index;
+      rateLimited = true;
       console.error(`::warning::${config.slug}: Impact rate limit (HTTP 429) on ${consecutiveRateLimited} lookups in a row; stopping after ${index} of ${selected.length} events, ${deferred} deferred to the next run`);
       break;
     }
@@ -509,6 +511,7 @@ async function run(options, deps = {}) {
     : { recorded: 0 };
   return {
     provider: config.slug, mode: options.apply ? "apply" : "dry-run", eligible: selected.length,
+    ...(rateLimited ? { rate_limited: true } : {}),
     fetched, usable: rows.length, written, skipped: selected.length - rows.length - deferred, deferred, failed: errors.length,
     checks: checks.length, checks_recorded: checkResult.recorded, ...(checkResult.error ? { checks_error: checkResult.error } : {}),
     timing_attempts: timingObservations.length, timing_capture_status: options.apply ? (checkResult.error ? "failed" : "imported") : "dry-run",
@@ -600,6 +603,7 @@ async function selfTest() {
     assert.ok(calls <= 10 + FETCH_CONCURRENCY, `breaker must stop early, made ${calls} calls`);
     assert.equal(limited.deferred, 40 - calls);
     assert.equal(limited.failed, calls);
+    assert.equal(limited.rate_limited, true);
   }
 
   const noSleep = async () => {};
@@ -804,6 +808,7 @@ async function selfTest() {
   assert.equal(failuresAreUnhealthy({ eligible: 40, usable: 30, failed: 5 }), true, "more than 5% failing fails the run");
   assert.equal(failuresAreUnhealthy({ eligible: 10, usable: 0, failed: 1 }), true, "failure with nothing usable fails the run");
   assert.equal(failuresAreUnhealthy({ eligible: 10, usable: 10, failed: 0 }), false);
+  assert.equal(failuresAreUnhealthy({ eligible: 400, usable: 1, failed: 14, rate_limited: true }), true, "a rate-limited lane is unhealthy even with deferred events diluting the share");
   return 88;
 }
 

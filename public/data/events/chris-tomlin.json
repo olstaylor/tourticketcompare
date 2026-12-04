@@ -203,25 +203,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8238946",
-        "url": "https://www.ticketnetwork.com/en/p/8238946",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8238946",
-        "url": "https://www.ticketliquidator.com/tickets/8238946/Chris-Tomlin-tickets-Wed-Dec-2-2026-Peabody-Auditorium",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv44A",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238946",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238946/Chris-Tomlin-tickets-Wed-Dec-2-2026-Peabody-Auditorium",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
     "genre": "Pop"
   },
   {
@@ -262,7 +262,7 @@
         "event_id": 7490974,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-north-charleston-north-charleston-performing-arts-center-12-3-2026/production/7490974",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -276,14 +276,14 @@
         "event_id": "8238834",
         "url": "https://www.ticketnetwork.com/en/p/8238834",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238834",
         "url": "https://www.ticketliquidator.com/tickets/8238834/Chris-Tomlin-tickets-Thu-Dec-3-2026-North-Charleston-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -333,7 +333,7 @@
         "event_id": 7490715,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-pensacola-saenger-theatre-fl-12-4-2026/production/7490715",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -347,14 +347,14 @@
         "event_id": "8238836",
         "url": "https://www.ticketnetwork.com/en/p/8238836",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238836",
         "url": "https://www.ticketliquidator.com/tickets/8238836/Chris-Tomlin-tickets-Fri-Dec-4-2026-Saenger-Theatre-FL",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -403,7 +403,7 @@
         "event_id": 7491149,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-knoxville-civic-auditorium-12-8-2026/production/7491149",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -417,14 +417,14 @@
         "event_id": "8238838",
         "url": "https://www.ticketnetwork.com/en/p/8238838",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238838",
         "url": "https://www.ticketliquidator.com/tickets/8238838/Chris-Tomlin-tickets-Tue-Dec-8-2026-Knoxville-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -476,7 +476,7 @@
         "event_id": 7493159,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-newport-news-ferguson-center-for-the-arts-concert-hall-12-9-2026/production/7493159",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -490,14 +490,14 @@
         "event_id": "8238947",
         "url": "https://www.ticketnetwork.com/en/p/8238947",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238947",
         "url": "https://www.ticketliquidator.com/tickets/8238947/Chris-Tomlin-tickets-Wed-Dec-9-2026-Diamonstein-Concert-Hall-CNU-Ferguson-Center-for-the-Arts",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -560,14 +560,14 @@
         "event_id": "8238839",
         "url": "https://www.ticketnetwork.com/en/p/8238839",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238839",
         "url": "https://www.ticketliquidator.com/tickets/8238839/Chris-Tomlin-tickets-Thu-Dec-10-2026-Loews-Jersey-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -630,14 +630,14 @@
         "event_id": "8238948",
         "url": "https://www.ticketnetwork.com/en/p/8238948",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238948",
         "url": "https://www.ticketliquidator.com/tickets/8238948/Chris-Tomlin-tickets-Tue-Dec-15-2026-Fisher-Theatre-MI",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -686,7 +686,7 @@
         "event_id": 7491170,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-indianapolis-murat-theatre-at-old-national-centre-12-16-2026/production/7491170",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -700,14 +700,14 @@
         "event_id": "8238843",
         "url": "https://www.ticketnetwork.com/en/p/8238843",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238843",
         "url": "https://www.ticketliquidator.com/tickets/8238843/Chris-Tomlin-tickets-Wed-Dec-16-2026-Murat-Theatre-at-Old-National-Centre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -760,7 +760,7 @@
         "event_id": 7492597,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-milwaukee-riverside-theater---wi-12-17-2026--concerts-adult-contemporary/production/7492597",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -774,14 +774,14 @@
         "event_id": "8238949",
         "url": "https://www.ticketnetwork.com/en/p/8238949",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238949",
         "url": "https://www.ticketliquidator.com/tickets/8238949/Chris-Tomlin-tickets-Thu-Dec-17-2026-Riverside-Theater-WI",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -808,7 +808,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-18-2026/production/7491172",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-18-2026/event/1600651A9EC85CB7",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -830,7 +830,7 @@
         "event_id": 7491172,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-18-2026/production/7491172",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -844,14 +844,14 @@
         "event_id": "8238845",
         "url": "https://www.ticketnetwork.com/en/p/8238845",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8238845",
         "url": "https://www.ticketliquidator.com/tickets/8238845/Chris-Tomlin-tickets-Fri-Dec-18-2026-Taft-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -867,6 +867,11 @@
         "name": "Preferred Seating",
         "start": "2026-09-04T14:00:00Z",
         "end": "2026-12-19T00:30:00Z"
+      },
+      {
+        "name": "Give the Gift of Cleese",
+        "start": "2026-12-07T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
       }
     ]
   },
@@ -908,7 +913,7 @@
         "event_id": 6861558,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-nashville-bridgestone-arena-3-26-2027/production/6861558",
         "verified": true,
-        "last_verified_at": "2026-11-29",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -922,14 +927,14 @@
         "event_id": "7850295",
         "url": "https://www.ticketnetwork.com/en/p/7850295",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7850295",
         "url": "https://www.ticketliquidator.com/tickets/7850295/Chris-Tomlin-tickets-Fri-Mar-26-2027-Bridgestone-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -995,21 +1000,21 @@
         "event_id": "8379101",
         "url": "https://www.ticketnetwork.com/en/p/8379101",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8379101",
         "url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686389",
         "url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-03",
         "availability_status": "listed"
       }
     },
@@ -1023,5 +1028,60 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8379101",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
     "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-birmingham-1aezz_9gkmp83ru",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "event_name": "Christmas with Chris Tomlin",
+    "city": "Birmingham",
+    "country": "United States Of America",
+    "venue": "Alabama Theatre",
+    "datetime_iso": "2027-12-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2000657BA5412BF6",
+    "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2000657BA5412BF6",
+        "discovery_event_id": "1AeZZ_9GkmP83RU",
+        "url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AeZZ_9GkmP83RU",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Religious"
   }
 ]

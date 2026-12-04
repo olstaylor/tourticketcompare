@@ -22,6 +22,7 @@
 
 export const STEPS = [
   { id: "report:scorecard:self-test", lane: "units", run: "node scripts/report-scorecard.mjs --self-test" },
+  { id: "report:recovery:self-test", lane: "units", run: "node scripts/search-recovery-tracker.mjs --self-test" },
   { id: "test:reading-layout", lane: "quick", run: "node scripts/reading-layout.test.mjs" },
   { id: "test:event-metadata", lane: "units", run: "node scripts/event-metadata.test.mjs" },
   { id: "automation:identity:self-test", lane: "units", run: "node scripts/configure-automation-identity.mjs --self-test" },
@@ -29,6 +30,7 @@ export const STEPS = [
   { id: "docs:check",                             lane: "quick",  run: "npm run docs:check" },
   { id: "schema:properties:self-test",            lane: "units",  run: "node scripts/schema-properties.test.mjs" },
   { id: "test:price-timing",                       lane: "units",  run: "npm run test:price-timing" },
+  { id: "test:tour-price-history",                lane: "units",  run: "npm run test:tour-price-history" },
   { id: "price-snapshot-cron:self-test",           lane: "units",  run: "node scripts/price-snapshot-cron.test.mjs" },
   { id: "blog:self-test",                         lane: "units",  run: "npm run blog:self-test" },
   { id: "blog:check",                             lane: "quick",  run: "npm run blog:check" },

@@ -179,7 +179,7 @@ const HISTORY_ROWS = [
   { event_id: "pg-lon-1", provider: "ticketnetwork", currency: "GBP", low_price: 350, observed_at: "2026-07-30T09:00:00Z" }
 ];
 
-function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false } = {}) {
+function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false, tourRows = [] } = {}) {
   return {
     prepare(sql) {
       return {
@@ -189,6 +189,11 @@ function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFai
               const wanted = new Set(bindings.map(String));
               if (/provider_pricing_cache/.test(sql)) return { results: priceRows.filter((row) => wanted.has(row.event_id)) };
               if (historyFails) throw new Error("History unavailable");
+              // The tour price history read (functions/_tour-price-history.js): ids arrive as one JSON array.
+              if (/json_each/.test(sql)) {
+                const ids = new Set(JSON.parse(String(bindings[0] || "[]")));
+                return { results: ids.size ? tourRows : [] };
+              }
               // The move query (ROW_NUMBER over the window): newest rows per series.
               if (/ROW_NUMBER\(\)/.test(sql)) {
                 const windowStart = String(bindings.at(-1));
@@ -539,6 +544,25 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(body.includes("Prices couldn't be loaded just now"), "failed reads are explained near the top without implying zero coverage");
 }
 
+// Tour price history: one chart per site in its own currency, near the top,
+// only with 7+ recorded days, and no "cheapest/save" wording.
+{
+  const day = (n) => new Date(Date.parse("2026-07-20T00:00:00Z") + n * 86400000).toISOString().slice(0, 10);
+  const tourRows = [];
+  for (let n = 0; n < 12; n += 1) tourRows.push({ provider: "vivid-seats", currency: "GBP", observed_date: day(n), low: 180 + n, shows: 2 });
+  for (let n = 0; n < 3; n += 1) tourRows.push({ provider: "ticketnetwork", currency: "GBP", observed_date: day(n), low: 300, shows: 1 });
+  const page = await render(GUIDE_PATH, { withDb: true, dbOptions: { tourRows } });
+  const section = page.main.match(/<section[^>]*priceGuideHistoryTitle[^]*?<\/section>/)?.[0] || "";
+  assert(section.includes("Oasis ticket prices over time"), "the price guide shows the tour price history section");
+  assert((section.match(/<svg class="price-history-spark price-chart"/g) || []).length === 1, "one chart, only for the site with 7+ recorded days");
+  assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
+  assert(text(section).includes("may not include all fees") && text(section).includes("final total") && !text(section).includes("before fees") && text(section).includes("sites are not compared"), "the section states the price basis");
+  assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
+  assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
+  const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });
+  assert(!none.main.includes("priceGuideHistoryTitle"), "no recorded history, no section");
+}
+
 for (const dbOptions of [{ historyRows: [] }, { historyFails: true }]) {
   const page = await render(GUIDE_PATH, { withDb: true, dbOptions });
   const body = text(page.main);
@@ -737,6 +761,25 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     delete globalThis.caches;
     Date.now = realNow;
   }
+}
+
+// ─── part 4: comparison-guide reading order (owner review 2026-12-04) ──────
+// Rendered through the middleware with priced dates: on each of the three
+// guides with a buy path, the guide's own editorial sections come first and
+// the "Compare prices for a real show" panel follows them, with its artist
+// headings as h3 so they stay out of the "On this page" list.
+for (const guidePath of router.GUIDE_BUY_PATHS) {
+  const page = await render(guidePath);
+  assert(page.status === 200, `${guidePath} renders`);
+  const panelAt = page.main.indexOf('class="section-grid guide-buy-path"');
+  assert(panelAt > 0, `${guidePath} shows the buy path when two sellers are priced`);
+  const editorial = [...page.main.matchAll(/class="nested-panel editorial-section"/g)].map((m) => m.index);
+  assert(editorial.length >= 2, `${guidePath} renders its editorial sections`);
+  assert(editorial.every((index) => index < panelAt), `${guidePath}: every editorial section precedes the buy path`);
+  const panel = page.main.slice(panelAt);
+  assert((panel.match(/<h2\b/g) || []).length >= 1 && /<h3 id="guideBuy0">/.test(panel), `${guidePath}: artist headings in the panel are h3`);
+  const contents = (page.main.match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/) || [])[1] || "";
+  assert(contents && !contents.includes(`${ARTIST.name}: next date`), `${guidePath}: artist headings stay out of the contents list`);
 }
 
 console.log(`price-guides: ${passed} assertions passed.`);

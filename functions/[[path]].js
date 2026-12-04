@@ -78,6 +78,7 @@ import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, 
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
 import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg } from "./_event-price-range.js";
+import { deriveTourPriceHistory, fetchTourPriceHistory } from "./_tour-price-history.js";
 import { venueFactsFor } from "./_venue-facts.js";
 import { EVENT_INDEXED_COHORT_KEYS, deriveEventIndexingPilot, eventPagesIndexingEnabled } from "./_event-indexability.js";
 import { organizerNames, eventEndDate, validTicketLimit } from "./_event-metadata.js";
@@ -2692,6 +2693,7 @@ export function renderGuideBuyPath(route, picks, availability) {
       caption: `Ticket options for the next ${artist.name} date`,
       titleId: `guideBuy${panels.length}`,
       ctaLocation: "guide_answer",
+      headingLevel: 3,
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (panel) panels.push(panel);
@@ -3929,9 +3931,11 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions
     ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` "Sites priced" counts the sites with a price for that date. ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
-  return `<section class="nested-panel artist-city-price-answer" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
+  // A panel nested under another section's heading (the guide buy path) uses h3.
+  const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
+  return `<section class="nested-panel artist-city-price-answer" aria-labelledby="${escapeAttr(titleId)}"><${headingTag} id="${escapeAttr(titleId)}">${escapeHtml(
     heading
-  )}</h2>${summary ? `<p>${escapeHtml(summary)}</p>` : ""}${
+  )}</${headingTag}>${summary ? `<p>${escapeHtml(summary)}</p>` : ""}${
     surface || !artistCity?.slug ? "" : faceValueLineHtml(artist.slug, artistCity.slug, escapeHtml)
   }<div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(caption)}</caption><thead><tr><th scope="col">Date</th>${
     singleVenue ? "" : '<th scope="col">Venue</th>'
@@ -4417,7 +4421,7 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${glanceHtml}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${glanceHtml}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
@@ -5056,9 +5060,9 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
   }
   if (shows.length < TOURS_HUB_NEXT_MIN) return "";
   const asOf = formatVerificationDate(new Date(clock).toISOString().slice(0, 10));
-  return `<section id="next-on-sale" class="nested-panel" data-nosnippet><h2>Next on sale${
+  return `<section id="next-on-sale" class="nested-panel" data-nosnippet><h2>Upcoming shows${
     asOf ? `, as of ${escapeHtml(asOf)}` : ""
-  }</h2><p>${escapeHtml(`The soonest ${year} date for each of these artists with a checked ticket link. Open the artist for every date.`)}</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
+  }</h2><p>${escapeHtml(`The soonest ${year} concert date with a checked ticket link for each artist shown. Open the artist page for all tracked dates.`)}</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
     .map((show) =>
       renderShowCardServerHtml(show, seatGeekAvailable, true, vividSeatsAvailable, show.artist_name, marketplaceAvailability, show.artist_slug, {}, {
         includeCopyLink: false,
@@ -6356,7 +6360,8 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     }])),
     placeFor: (row) => placeById.get(row.showId) || row.venue,
     cardHrefFor: surface.cardHrefFor,
-    ctaLocation: surface.ctaLocation
+    ctaLocation: surface.ctaLocation,
+    headingLevel: surface.headingLevel
   });
 }
 
@@ -6607,6 +6612,8 @@ function toursHubArtistMeta(artist) {
     .join(" · ");
 }
 
+const TOURS_HUB_LEAD_NAMES = 8;
+
 export function renderToursHubBody(route) {
   const hub = route.hub || { artists: [], artistCount: 0, showCount: 0, countryCount: 0, year: TOURS_HUB_YEAR };
   const plural = (count, one, many) => `${count.toLocaleString("en-US")} ${count === 1 ? one : many}`;
@@ -6617,6 +6624,16 @@ export function renderToursHubBody(route) {
         "countries"
       )}.`
     : `No tracked artist has upcoming dates in ${hub.year} yet. Dates are added as tours are announced.`;
+  // Searchers land here asking who is touring (Search Console, Nov 2026: "world
+  // tours 2027", "which artists are touring in 2027"). Name the biggest tours by
+  // date count straight under the lead, and jump to the full list, so the answer
+  // is not three sections down. Same counts as the list itself.
+  const topArtists = hub.artists.slice(0, TOURS_HUB_LEAD_NAMES);
+  const topHtml = topArtists.length >= 3
+    ? `<p class="tours-hub-top">${escapeHtml(`Most ${hub.year} dates: `)}${topArtists
+        .map((artist) => `${anchor(artist.artistName, artist.path, "text-link")} (${escapeHtml(plural(artist.showCount, "date", "dates"))})`)
+        .join(", ")}. ${anchor(`See all ${plural(hub.artistCount, "artist", "artists")}`, "#toursHubArtistsTitle", "text-link")}</p>`
+    : "";
   const listHtml = hub.artists.length
     ? `${renderTileFilterHtml("Filter artists by name", "Find an artist")}${renderTileListHtml(
         hub.artists.map((artist) => ({
@@ -6647,8 +6664,7 @@ export function renderToursHubBody(route) {
           meta: [`${run.showCount} dates`, run.venueCount === 1 ? "1 venue" : `${run.venueCount} venues`, run.country].join(" · "),
           attrs: `data-run-country="${escapeAttr(run.country)}"`
         }));
-        // Phones: the artist list below is what most visitors came for, so only
-        // the first runs sit above it. The rest stay as plain links in the page.
+        // Keep city runs compact on phones; show additional runs on demand.
         if (tiles.length <= TOURS_HUB_RUNS_SHOWN) return renderTileListHtml(tiles);
         return `${renderTileListHtml(tiles.slice(0, TOURS_HUB_RUNS_SHOWN))}<details class="guide-more-events"><summary>${escapeHtml(
           `Show ${tiles.length - TOURS_HUB_RUNS_SHOWN} more city runs`
@@ -6659,9 +6675,9 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
+  )}</p>${topHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
     `Artists with ${hub.year} dates`
-  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${collapsedGroupHtml(
+  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}${collapsedGroupHtml(
     "About this list",
     `<section class="nested-panel"><h2>How this list works</h2><div class="card-grid"><article class="info-card"><h3>The same checked dates</h3><p>Each count comes from the same checked dates on each artist page. Nothing is estimated, and a tour only shows up once its dates are confirmed.</p></article><article class="info-card"><h3>Upcoming dates only</h3><p>Cancelled and postponed shows are left out, and a date drops off once it has passed.</p></article><article class="info-card"><h3>Coverage</h3><p>Coverage is strongest in the United States, with selected UK, Europe and Canada dates. If an artist is missing, they may not be on the site yet.</p></article></div></section>`
   )}<div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor(
@@ -8292,6 +8308,36 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
   )}</p></section>`;
 }
 
+// Artist and price-guide section: each site's lowest listed price across the
+// artist's upcoming dates, one chart per site in its own currency, from recorded
+// days only (functions/_tour-price-history.js). Sites are never merged or ranked
+// against each other here; no trend call or buying advice.
+function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0 } = {}) {
+  const sites = deriveTourPriceHistory(series, APPROVED_MARKETPLACE_PRICE_LANES);
+  if (!sites.length) return "";
+  const fmt = (amount, currency) => formatServerPrice(amount, currency);
+  const items = sites
+    .map((site) => {
+      const pts = site.points;
+      const chart = renderPriceChartSvg(pts, `${site.name} lowest listed price across ${artist.name} dates by day, ${site.firstDay} to ${site.lastDay}, ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)}`);
+      if (!chart) return "";
+      const first = pts[0];
+      const last = pts[pts.length - 1];
+      const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
+      const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
+      return `<li>${escapeHtml(text)}<figure class="price-chart-figure">${chart}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure></li>`;
+    })
+    .filter(Boolean)
+    .join("");
+  if (!items) return "";
+  const scope = upcomingCount > 0 ? `${artist.name}'s ${upcomingCount} upcoming ${upcomingCount === 1 ? "date" : "dates"}` : `${artist.name}'s upcoming dates`;
+  return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
+    `${artist.name} ticket prices over time`
+  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+    "Each site's lowest listed price at its last check of the day. Listed prices may not include all fees, so check the seller's final total before you pay. Only dates still upcoming are included. A price far below another site's price for the same date that day is left out as a likely feed error. Gaps are days without a check, not price changes. Each site is charted in its own currency and sites are not compared here."
+  )}</p></section>`;
+}
+
 // Event section: the venue's own entry rules, from the venue's page (see
 // functions/_venue-facts.js). Nothing renders for a venue without a record.
 function renderVenueFactsHtml(show) {
@@ -8741,7 +8787,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // Just under the date board and "Where to buy", outside the closed
     // dropdown (owner request 2026-11-22). Wrapped so the client transplants it.
     const artistPriceDataHtml = renderArtistPriceMovementHtml(artist, cheapestRows, artistMoves, priceGuideLive ? priceGuidePath(artist.slug) : "");
-    const artistPriceDataBlock = artistPriceDataHtml ? `<div data-artist-price-data>${artistPriceDataHtml}</div>` : "";
+    const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length });
+    const artistPriceDataBlock = artistPriceDataHtml || artistTourHistoryHtml ? `<div data-artist-price-data>${artistPriceDataHtml}${artistTourHistoryHtml}</div>` : "";
     const cheapestPanelHtml = cheapestRows.length
       ? renderCheapestAcrossDatesHtml(
           artist,
@@ -8992,7 +9039,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       route
     )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | TourTicketCompare", ""))}</h1><p class="lead">${escapeHtml(
       route.description
-    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${route.guideBuyHtml || ""}${contentHtml}${providerPairHtml}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
+    )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${contentHtml}${providerPairHtml}${route.guideBuyHtml || ""}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
       guideContent[route.path]?.sources
     )}<div class="action-row">${
       route.path === "/guides/how-to-compare-concert-ticket-prices"
@@ -10047,6 +10094,7 @@ async function renderRequest(context) {
   let edgeValidUntil = null;
   let priceWeekSeries = new Map();
   let eventPriceRange = new Map();
+  let tourPriceHistory = new Map();
   let renderEvents = events;
   let homePickSlugs = null;
   let homeCityRuns = null;
@@ -10155,6 +10203,11 @@ async function renderRequest(context) {
     const priceRangePromise = route.type === "event" && route.event?.id
       ? fetchEventPriceRange(env?.DEMAND_DB || env?.DB, String(route.event.id), APPROVED_MARKETPLACE_PRICE_LANES).catch(() => new Map())
       : null;
+    // Artist and price-guide pages: each site's lowest listed price across the
+    // artist's upcoming dates, by day (functions/_tour-price-history.js).
+    const tourHistoryPromise = (route.type === "price-guide" || route.type === "artist") && candidateIds.length
+      ? fetchTourPriceHistory(env?.DEMAND_DB || env?.DB, candidateIds, APPROVED_MARKETPLACE_PRICE_LANES).catch(() => new Map())
+      : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
     if (route.type === "price-guide" || route.type === "artist") edgeValidUntil = edgeValidUntilFor(pricedShows);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
@@ -10169,6 +10222,7 @@ async function renderRequest(context) {
     if (priceMovePromise) priceMoveSeries = await priceMovePromise;
     if (priceWeekPromise) priceWeekSeries = await priceWeekPromise;
     if (priceRangePromise) eventPriceRange = await priceRangePromise;
+    if (tourHistoryPromise) tourPriceHistory = await tourHistoryPromise;
   }
   timer.mark("prices");
   const guideContent = route.type === "guide" ? await loadGuideContent(env) : {};
@@ -10249,6 +10303,7 @@ async function renderRequest(context) {
   if (priceMoveSeries.size) renderRoute = { ...renderRoute, priceMoveSeries };
   if (priceWeekSeries.size) renderRoute = { ...renderRoute, priceWeekSeries };
   if (eventPriceRange.size) renderRoute = { ...renderRoute, eventPriceRange };
+  if (tourPriceHistory.size) renderRoute = { ...renderRoute, tourPriceHistory };
   // The event-indexing pilot: an event page renders index,follow only as an
   // active pilot member, and a parent board identifies an active pilot
   // performance by that page's url and @id. Every other route, and every

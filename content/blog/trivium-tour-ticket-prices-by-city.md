@@ -4,7 +4,7 @@ seo_title: "Trivium tour ticket prices by city"
 description: "Trivium tour: the next date in 11 cities, $31.05 in Phoenix at the low end, $95.45 in Charlotte at the high end."
 summary: "TicketNetwork's lowest listed price for the next Trivium date in each of 11 cities, each figure with the time it was captured. Snapshots 2 December 2026."
 date: 2026-10-26
-updated: 2026-12-02
+updated: 2026-12-03
 status: published
 tags:
   - tour-data
@@ -21,7 +21,7 @@ Trivium's Crown In The Grave World Tour has 13 dates that TourTicketCompare trac
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
 | [Phoenix](/artists/trivium/tickets/phoenix-united-states) | 2 December 2026 | Arizona Financial Theatre | $31.05 | TicketNetwork | 2 December, 11:02 UTC |
-| [Las Vegas](/artists/trivium/tickets/las-vegas-united-states) | 3 December 2026 | Pearl Concert Theater at Palms Casino Resort | $40.25 | TicketNetwork | 2 December, 00:19 UTC |
+| [Las Vegas](/artists/trivium/tickets/las-vegas-united-states) | 3 December 2026 (has passed) | Pearl Concert Theater at Palms Casino Resort | $40.25 | TicketNetwork | 2 December, 00:19 UTC |
 | [San Francisco](/artists/trivium/tickets/san-francisco-united-states) | 5 December 2026 | The Masonic | $42.55 | TicketNetwork | 2 December, 11:02 UTC |
 | [Inglewood](/artists/trivium/tickets/inglewood-united-states) | 4 December 2026 | YouTube Theater | $56.35 | TicketNetwork | 2 December, 11:02 UTC |
 | [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 | Mission Ballroom | $59.05 | TicketNetwork | 2 December, 11:02 UTC |
@@ -41,7 +41,7 @@ Vivid Seats also had a recent listed price for the next date in 8 of these citie
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
 | [Phoenix](/artists/trivium/tickets/phoenix-united-states) | 2 December 2026 | Arizona Financial Theatre | $40 | Vivid Seats | 2 December, 11:01 UTC |
-| [Las Vegas](/artists/trivium/tickets/las-vegas-united-states) | 3 December 2026 | Pearl Concert Theater at Palms Casino Resort | $39 | Vivid Seats | 2 December, 11:01 UTC |
+| [Las Vegas](/artists/trivium/tickets/las-vegas-united-states) | 3 December 2026 (has passed) | Pearl Concert Theater at Palms Casino Resort | $39 | Vivid Seats | 2 December, 11:01 UTC |
 | [Inglewood](/artists/trivium/tickets/inglewood-united-states) | 4 December 2026 | YouTube Theater | $35 | Vivid Seats | 2 December, 11:01 UTC |
 | [Seattle](/artists/trivium/tickets/seattle-united-states) | 9 December 2026 | Paramount Theatre | $101 | Vivid Seats | 2 December, 11:01 UTC |
 | [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 | Mission Ballroom | $50 | Vivid Seats | 2 December, 11:01 UTC |

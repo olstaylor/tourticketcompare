@@ -1,10 +1,10 @@
 ---
 title: "Lizzy McAlpine tour tickets: listed prices city by city"
 seo_title: "Lizzy McAlpine ticket prices by city"
-description: "Lizzy McAlpine tour: the next date in 25 cities, $56.35 in Columbia at the low end, $308.20 in Kansas City at the high end."
+description: "Lizzy McAlpine tour: the next date in 25 cities, $57.50 in Columbia at the low end, $308.20 in Kansas City at the high end."
 summary: "TicketNetwork's lowest listed price for the next Lizzy McAlpine date in each of 25 cities, each figure with the time it was captured. Snapshots 2 December 2026."
 date: 2026-10-26
-updated: 2026-12-02
+updated: 2026-12-03
 status: published
 tags:
   - tour-data
@@ -14,37 +14,37 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Lizzy McAlpine's The Over Country Tour has 40 dates that TourTicketCompare tracks. In the United States, 25 cities had a recent listed price on TicketNetwork. The next date in Columbia was listed at $56.35 at the low end, and the next date in Kansas City at $308.20 at the high end, 5.4 times as much. The median city was listed at $118.45.
+Lizzy McAlpine's The Over Country Tour has 40 dates that TourTicketCompare tracks. In the United States, 25 cities had a recent listed price on TicketNetwork. The next date in Columbia was listed at $57.50 at the low end, and the next date in Kansas City at $308.20 at the high end, 5.3 times as much. The median city was listed at $118.45.
 
 ## Lizzy McAlpine ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Columbia](/artists/lizzy-mcalpine/tickets/columbia-united-states) | 25 June 2027 | Merriweather Post Pavilion | $56.35 | TicketNetwork | 2 December, 00:19 UTC |
-| [Seattle](/artists/lizzy-mcalpine/tickets/seattle-united-states) | 17 July 2027 | Climate Pledge Arena | $64.40 | TicketNetwork | 2 December, 00:19 UTC |
-| [Nashville](/artists/lizzy-mcalpine/tickets/nashville-united-states) | 16 June 2027 | Bridgestone Arena | $65.55 | TicketNetwork | 2 December, 00:19 UTC |
-| [San Diego](/artists/lizzy-mcalpine/tickets/san-diego-united-states) | 9 July 2027 | The Rady Shell at Jacobs Park | $67.85 | TicketNetwork | 2 December, 00:19 UTC |
-| [San Francisco](/artists/lizzy-mcalpine/tickets/san-francisco-united-states) | 13 July 2027 | Chase Center | $70.15 | TicketNetwork | 2 December, 00:19 UTC |
-| [Austin](/artists/lizzy-mcalpine/tickets/austin-united-states) | 2 July 2027 | Moody Center ATX | $80.50 | TicketNetwork | 2 December, 00:19 UTC |
-| [Inglewood](/artists/lizzy-mcalpine/tickets/inglewood-united-states) | 10 July 2027 | Kia Forum | $87.40 | TicketNetwork | 2 December, 00:19 UTC |
-| [Portland](/artists/lizzy-mcalpine/tickets/portland-united-states) | 15 July 2027 | Moda Center | $94.30 | TicketNetwork | 2 December, 00:19 UTC |
-| [New York](/artists/lizzy-mcalpine/tickets/new-york-united-states) | 24 June 2027 | Madison Square Garden | $96.60 | TicketNetwork | 2 December, 00:19 UTC |
-| [Chicago](/artists/lizzy-mcalpine/tickets/chicago-united-states) | 29 June 2027 | United Center | $101.20 | TicketNetwork | 2 December, 00:19 UTC |
-| [Morrison](/artists/lizzy-mcalpine/tickets/morrison-united-states) | 6 July 2027 | Red Rocks Amphitheatre | $101.20 | TicketNetwork | 2 December, 00:19 UTC |
-| [Philadelphia](/artists/lizzy-mcalpine/tickets/philadelphia-united-states) | 18 June 2027 | Xfinity Mobile Arena | $110.40 | TicketNetwork | 2 December, 00:19 UTC |
-| [Saint Louis](/artists/lizzy-mcalpine/tickets/saint-louis-united-states) | 15 May 2027 | Stifel Theatre | $118.45 | TicketNetwork | 2 December, 00:19 UTC |
-| [Boston](/artists/lizzy-mcalpine/tickets/boston-united-states) | 20 June 2027 | Agganis Arena | $139.15 | TicketNetwork | 2 December, 00:19 UTC |
-| [Dallas](/artists/lizzy-mcalpine/tickets/dallas-united-states) | 30 April 2027 | The Bomb Factory | $140.30 | TicketNetwork | 2 December, 00:19 UTC |
-| [Houston](/artists/lizzy-mcalpine/tickets/houston-united-states) | 1 May 2027 | 713 Music Hall | $142.60 | TicketNetwork | 2 December, 00:19 UTC |
-| [Durham](/artists/lizzy-mcalpine/tickets/durham-united-states) | 4 May 2027 | DPAC | $151.80 | TicketNetwork | 2 December, 00:19 UTC |
-| [Milwaukee](/artists/lizzy-mcalpine/tickets/milwaukee-united-states) | 10 May 2027 | Riverside Theater - WI | $169.05 | TicketNetwork | 2 December, 00:19 UTC |
-| [Minneapolis](/artists/lizzy-mcalpine/tickets/minneapolis-united-states) | 12 May 2027 | State Theatre | $170.20 | TicketNetwork | 2 December, 00:19 UTC |
-| [Detroit](/artists/lizzy-mcalpine/tickets/detroit-united-states) | 7 May 2027 | Fox Theatre Detroit | $173.65 | TicketNetwork | 2 December, 00:19 UTC |
-| [Atlanta](/artists/lizzy-mcalpine/tickets/atlanta-united-states) | 3 May 2027 | Fox Theatre - Atlanta | $179.40 | TicketNetwork | 2 December, 00:19 UTC |
-| [Indianapolis](/artists/lizzy-mcalpine/tickets/indianapolis-united-states) | 9 May 2027 | Clowes Memorial Hall | $186.30 | TicketNetwork | 2 December, 00:19 UTC |
-| [Columbus](/artists/lizzy-mcalpine/tickets/columbus-united-states) | 6 May 2027 | Palace Theatre Columbus | $278.30 | TicketNetwork | 2 December, 00:19 UTC |
-| [Oklahoma City](/artists/lizzy-mcalpine/tickets/oklahoma-city-united-states) | 18 May 2027 | Thelma Gaylord Performing Arts Theatre | $288.65 | TicketNetwork | 2 December, 00:19 UTC |
-| [Kansas City](/artists/lizzy-mcalpine/tickets/kansas-city-united-states) | 17 May 2027 | The Midland Theatre - MO | $308.20 | TicketNetwork | 2 December, 00:19 UTC |
+| [Columbia](/artists/lizzy-mcalpine/tickets/columbia-united-states) | 25 June 2027 | Merriweather Post Pavilion | $57.50 | TicketNetwork | 2 December, 16:09 UTC |
+| [Seattle](/artists/lizzy-mcalpine/tickets/seattle-united-states) | 17 July 2027 | Climate Pledge Arena | $64.40 | TicketNetwork | 2 December, 16:09 UTC |
+| [Nashville](/artists/lizzy-mcalpine/tickets/nashville-united-states) | 16 June 2027 | Bridgestone Arena | $65.55 | TicketNetwork | 2 December, 16:09 UTC |
+| [San Diego](/artists/lizzy-mcalpine/tickets/san-diego-united-states) | 9 July 2027 | The Rady Shell at Jacobs Park | $67.85 | TicketNetwork | 2 December, 16:09 UTC |
+| [San Francisco](/artists/lizzy-mcalpine/tickets/san-francisco-united-states) | 13 July 2027 | Chase Center | $70.15 | TicketNetwork | 2 December, 16:09 UTC |
+| [Austin](/artists/lizzy-mcalpine/tickets/austin-united-states) | 2 July 2027 | Moody Center ATX | $80.50 | TicketNetwork | 2 December, 16:09 UTC |
+| [Portland](/artists/lizzy-mcalpine/tickets/portland-united-states) | 15 July 2027 | Moda Center | $94.30 | TicketNetwork | 2 December, 16:09 UTC |
+| [New York](/artists/lizzy-mcalpine/tickets/new-york-united-states) | 24 June 2027 | Madison Square Garden | $96.60 | TicketNetwork | 2 December, 16:09 UTC |
+| [Inglewood](/artists/lizzy-mcalpine/tickets/inglewood-united-states) | 10 July 2027 | Kia Forum | $98.90 | TicketNetwork | 2 December, 16:09 UTC |
+| [Chicago](/artists/lizzy-mcalpine/tickets/chicago-united-states) | 29 June 2027 | United Center | $101.20 | TicketNetwork | 2 December, 16:09 UTC |
+| [Morrison](/artists/lizzy-mcalpine/tickets/morrison-united-states) | 6 July 2027 | Red Rocks Amphitheatre | $101.20 | TicketNetwork | 2 December, 21:59 UTC |
+| [Philadelphia](/artists/lizzy-mcalpine/tickets/philadelphia-united-states) | 18 June 2027 | Xfinity Mobile Arena | $110.40 | TicketNetwork | 2 December, 16:09 UTC |
+| [Saint Louis](/artists/lizzy-mcalpine/tickets/saint-louis-united-states) | 15 May 2027 | Stifel Theatre | $118.45 | TicketNetwork | 2 December, 16:09 UTC |
+| [Boston](/artists/lizzy-mcalpine/tickets/boston-united-states) | 20 June 2027 | Agganis Arena | $139.15 | TicketNetwork | 2 December, 16:09 UTC |
+| [Dallas](/artists/lizzy-mcalpine/tickets/dallas-united-states) | 30 April 2027 | The Bomb Factory | $139.15 | TicketNetwork | 2 December, 21:59 UTC |
+| [Houston](/artists/lizzy-mcalpine/tickets/houston-united-states) | 1 May 2027 | 713 Music Hall | $142.60 | TicketNetwork | 2 December, 16:08 UTC |
+| [Durham](/artists/lizzy-mcalpine/tickets/durham-united-states) | 4 May 2027 | DPAC | $151.80 | TicketNetwork | 2 December, 16:08 UTC |
+| [Milwaukee](/artists/lizzy-mcalpine/tickets/milwaukee-united-states) | 10 May 2027 | Riverside Theater - WI | $169.05 | TicketNetwork | 2 December, 21:59 UTC |
+| [Minneapolis](/artists/lizzy-mcalpine/tickets/minneapolis-united-states) | 12 May 2027 | State Theatre | $170.20 | TicketNetwork | 2 December, 16:09 UTC |
+| [Detroit](/artists/lizzy-mcalpine/tickets/detroit-united-states) | 7 May 2027 | Fox Theatre Detroit | $173.65 | TicketNetwork | 2 December, 16:08 UTC |
+| [Atlanta](/artists/lizzy-mcalpine/tickets/atlanta-united-states) | 3 May 2027 | Fox Theatre - Atlanta | $179.40 | TicketNetwork | 2 December, 21:59 UTC |
+| [Indianapolis](/artists/lizzy-mcalpine/tickets/indianapolis-united-states) | 9 May 2027 | Clowes Memorial Hall | $186.30 | TicketNetwork | 2 December, 16:09 UTC |
+| [Columbus](/artists/lizzy-mcalpine/tickets/columbus-united-states) | 6 May 2027 | Palace Theatre Columbus | $278.30 | TicketNetwork | 2 December, 21:59 UTC |
+| [Oklahoma City](/artists/lizzy-mcalpine/tickets/oklahoma-city-united-states) | 18 May 2027 | Thelma Gaylord Performing Arts Theatre | $288.65 | TicketNetwork | 2 December, 21:59 UTC |
+| [Kansas City](/artists/lizzy-mcalpine/tickets/kansas-city-united-states) | 17 May 2027 | The Midland Theatre - MO | $308.20 | TicketNetwork | 2 December, 21:59 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -54,28 +54,28 @@ Vivid Seats also had a recent listed price for the next date in 22 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Dallas](/artists/lizzy-mcalpine/tickets/dallas-united-states) | 30 April 2027 | The Bomb Factory | $192 | Vivid Seats | 2 December, 11:02 UTC |
-| [Houston](/artists/lizzy-mcalpine/tickets/houston-united-states) | 1 May 2027 | 713 Music Hall | $118 | Vivid Seats | 2 December, 11:02 UTC |
-| [Atlanta](/artists/lizzy-mcalpine/tickets/atlanta-united-states) | 3 May 2027 | Fox Theatre - Atlanta | $256 | Vivid Seats | 2 December, 11:02 UTC |
-| [Columbus](/artists/lizzy-mcalpine/tickets/columbus-united-states) | 6 May 2027 | Palace Theatre Columbus | $322 | Vivid Seats | 2 December, 11:02 UTC |
-| [Detroit](/artists/lizzy-mcalpine/tickets/detroit-united-states) | 7 May 2027 | Fox Theatre Detroit | $163 | Vivid Seats | 2 December, 11:02 UTC |
-| [Indianapolis](/artists/lizzy-mcalpine/tickets/indianapolis-united-states) | 9 May 2027 | Clowes Memorial Hall | $187 | Vivid Seats | 2 December, 11:02 UTC |
-| [Milwaukee](/artists/lizzy-mcalpine/tickets/milwaukee-united-states) | 10 May 2027 | Riverside Theater - WI | $233 | Vivid Seats | 2 December, 11:02 UTC |
-| [Minneapolis](/artists/lizzy-mcalpine/tickets/minneapolis-united-states) | 12 May 2027 | State Theatre | $222 | Vivid Seats | 2 December, 11:02 UTC |
-| [Kansas City](/artists/lizzy-mcalpine/tickets/kansas-city-united-states) | 17 May 2027 | The Midland Theatre - MO | $370 | Vivid Seats | 2 December, 11:02 UTC |
-| [Nashville](/artists/lizzy-mcalpine/tickets/nashville-united-states) | 16 June 2027 | Bridgestone Arena | $72 | Vivid Seats | 2 December, 11:02 UTC |
-| [Philadelphia](/artists/lizzy-mcalpine/tickets/philadelphia-united-states) | 18 June 2027 | Xfinity Mobile Arena | $95 | Vivid Seats | 2 December, 11:02 UTC |
-| [Boston](/artists/lizzy-mcalpine/tickets/boston-united-states) | 20 June 2027 | Agganis Arena | $167 | Vivid Seats | 2 December, 11:02 UTC |
-| [New York](/artists/lizzy-mcalpine/tickets/new-york-united-states) | 24 June 2027 | Madison Square Garden | $157 | Vivid Seats | 2 December, 11:02 UTC |
-| [Columbia](/artists/lizzy-mcalpine/tickets/columbia-united-states) | 25 June 2027 | Merriweather Post Pavilion | $81 | Vivid Seats | 2 December, 11:02 UTC |
-| [Chicago](/artists/lizzy-mcalpine/tickets/chicago-united-states) | 29 June 2027 | United Center | $82 | Vivid Seats | 2 December, 11:02 UTC |
-| [Austin](/artists/lizzy-mcalpine/tickets/austin-united-states) | 2 July 2027 | Moody Center ATX | $66 | Vivid Seats | 2 December, 11:02 UTC |
-| [Morrison](/artists/lizzy-mcalpine/tickets/morrison-united-states) | 6 July 2027 | Red Rocks Amphitheatre | $118 | Vivid Seats | 2 December, 11:02 UTC |
-| [San Diego](/artists/lizzy-mcalpine/tickets/san-diego-united-states) | 9 July 2027 | The Rady Shell at Jacobs Park | $60 | Vivid Seats | 2 December, 11:02 UTC |
-| [Inglewood](/artists/lizzy-mcalpine/tickets/inglewood-united-states) | 10 July 2027 | Kia Forum | $84 | Vivid Seats | 2 December, 11:02 UTC |
-| [San Francisco](/artists/lizzy-mcalpine/tickets/san-francisco-united-states) | 13 July 2027 | Chase Center | $58 | Vivid Seats | 2 December, 11:02 UTC |
-| [Portland](/artists/lizzy-mcalpine/tickets/portland-united-states) | 15 July 2027 | Moda Center | $76 | Vivid Seats | 2 December, 11:02 UTC |
-| [Seattle](/artists/lizzy-mcalpine/tickets/seattle-united-states) | 17 July 2027 | Climate Pledge Arena | $65 | Vivid Seats | 2 December, 11:02 UTC |
+| [Dallas](/artists/lizzy-mcalpine/tickets/dallas-united-states) | 30 April 2027 | The Bomb Factory | $192 | Vivid Seats | 2 December, 22:07 UTC |
+| [Houston](/artists/lizzy-mcalpine/tickets/houston-united-states) | 1 May 2027 | 713 Music Hall | $118 | Vivid Seats | 2 December, 22:07 UTC |
+| [Atlanta](/artists/lizzy-mcalpine/tickets/atlanta-united-states) | 3 May 2027 | Fox Theatre - Atlanta | $256 | Vivid Seats | 2 December, 22:07 UTC |
+| [Columbus](/artists/lizzy-mcalpine/tickets/columbus-united-states) | 6 May 2027 | Palace Theatre Columbus | $322 | Vivid Seats | 2 December, 22:07 UTC |
+| [Detroit](/artists/lizzy-mcalpine/tickets/detroit-united-states) | 7 May 2027 | Fox Theatre Detroit | $163 | Vivid Seats | 2 December, 22:07 UTC |
+| [Indianapolis](/artists/lizzy-mcalpine/tickets/indianapolis-united-states) | 9 May 2027 | Clowes Memorial Hall | $187 | Vivid Seats | 2 December, 22:07 UTC |
+| [Milwaukee](/artists/lizzy-mcalpine/tickets/milwaukee-united-states) | 10 May 2027 | Riverside Theater - WI | $233 | Vivid Seats | 2 December, 22:07 UTC |
+| [Minneapolis](/artists/lizzy-mcalpine/tickets/minneapolis-united-states) | 12 May 2027 | State Theatre | $222 | Vivid Seats | 2 December, 22:07 UTC |
+| [Kansas City](/artists/lizzy-mcalpine/tickets/kansas-city-united-states) | 17 May 2027 | The Midland Theatre - MO | $345 | Vivid Seats | 2 December, 22:07 UTC |
+| [Nashville](/artists/lizzy-mcalpine/tickets/nashville-united-states) | 16 June 2027 | Bridgestone Arena | $72 | Vivid Seats | 2 December, 22:07 UTC |
+| [Philadelphia](/artists/lizzy-mcalpine/tickets/philadelphia-united-states) | 18 June 2027 | Xfinity Mobile Arena | $95 | Vivid Seats | 2 December, 22:07 UTC |
+| [Boston](/artists/lizzy-mcalpine/tickets/boston-united-states) | 20 June 2027 | Agganis Arena | $167 | Vivid Seats | 2 December, 22:07 UTC |
+| [New York](/artists/lizzy-mcalpine/tickets/new-york-united-states) | 24 June 2027 | Madison Square Garden | $157 | Vivid Seats | 2 December, 22:07 UTC |
+| [Columbia](/artists/lizzy-mcalpine/tickets/columbia-united-states) | 25 June 2027 | Merriweather Post Pavilion | $81 | Vivid Seats | 2 December, 22:07 UTC |
+| [Chicago](/artists/lizzy-mcalpine/tickets/chicago-united-states) | 29 June 2027 | United Center | $82 | Vivid Seats | 2 December, 22:07 UTC |
+| [Austin](/artists/lizzy-mcalpine/tickets/austin-united-states) | 2 July 2027 | Moody Center ATX | $66 | Vivid Seats | 2 December, 22:07 UTC |
+| [Morrison](/artists/lizzy-mcalpine/tickets/morrison-united-states) | 6 July 2027 | Red Rocks Amphitheatre | $118 | Vivid Seats | 2 December, 22:07 UTC |
+| [San Diego](/artists/lizzy-mcalpine/tickets/san-diego-united-states) | 9 July 2027 | The Rady Shell at Jacobs Park | $57 | Vivid Seats | 2 December, 22:07 UTC |
+| [Inglewood](/artists/lizzy-mcalpine/tickets/inglewood-united-states) | 10 July 2027 | Kia Forum | $74 | Vivid Seats | 2 December, 22:07 UTC |
+| [San Francisco](/artists/lizzy-mcalpine/tickets/san-francisco-united-states) | 13 July 2027 | Chase Center | $58 | Vivid Seats | 2 December, 22:07 UTC |
+| [Portland](/artists/lizzy-mcalpine/tickets/portland-united-states) | 15 July 2027 | Moda Center | $76 | Vivid Seats | 2 December, 22:07 UTC |
+| [Seattle](/artists/lizzy-mcalpine/tickets/seattle-united-states) | 17 July 2027 | Climate Pledge Arena | $65 | Vivid Seats | 2 December, 22:07 UTC |
 
 ## How this was worked out
 

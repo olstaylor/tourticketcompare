@@ -145,5 +145,64 @@
     "genre": "Country",
     "ticketnetwork_url": "",
     "ticketliquidator_url": ""
+  },
+  {
+    "id": "tm-chris-stapleton-2027-milwaukee-vv1a6zk4zgkdeok0f",
+    "artist_slug": "chris-stapleton",
+    "artist_name": "Chris Stapleton",
+    "event_name": "Chris Stapleton",
+    "city": "Milwaukee",
+    "country": "United States Of America",
+    "venue": "American Family Insurance Amphitheater - Summerfest Grounds",
+    "datetime_iso": "2027-07-03T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "07006578E7446908",
+    "ticketmaster_url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
+    "last_verified_at": "2026-12-04",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "07006578E7446908",
+        "discovery_event_id": "vv1A6Zk4zGkdEok0F",
+        "url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A6Zk4zGkdEok0F",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "organizer_names": [
+      "SUMMERFEST PRODUCTIONS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   }
 ]

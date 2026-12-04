@@ -402,7 +402,6 @@ export const OG_CARDS = {
   "/artists/john-summit/tickets/los-angeles-united-states": {"url":"/og/artists-john-summit-tickets-los-angeles-united-states.png","alt":"Tickets: John Summit in Los Angeles"},
   "/artists/john-summit/tickets/oakland-united-states": {"url":"/og/artists-john-summit-tickets-oakland-united-states.png","alt":"Tickets: John Summit in Oakland"},
   "/artists/jon-pardi": {"url":"/og/artists-jon-pardi.png","alt":"Tickets & tour dates: Jon Pardi"},
-  "/artists/jon-pardi/presale": {"url":"/og/artists-jon-pardi-presale.png","alt":"Presale: Jon Pardi"},
   "/artists/jon-pardi/ticket-prices": {"url":"/og/artists-jon-pardi-ticket-prices.png","alt":"Ticket prices: Jon Pardi"},
   "/artists/jonas-brothers": {"url":"/og/artists-jonas-brothers.png","alt":"Tickets & tour dates: Jonas Brothers"},
   "/artists/jonas-brothers/ticket-prices": {"url":"/og/artists-jonas-brothers-ticket-prices.png","alt":"Ticket prices: Jonas Brothers"},

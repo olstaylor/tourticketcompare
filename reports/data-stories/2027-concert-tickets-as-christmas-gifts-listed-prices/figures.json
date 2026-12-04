@@ -1,0 +1,256 @@
+{
+  "storyType": "price-bands",
+  "asOf": "2026-12-04",
+  "readings": "2026-12-02 to 2026-12-04",
+  "bands": [
+    "<75",
+    "75-149",
+    "150-249",
+    "250+"
+  ],
+  "vividSeats": [
+    {
+      "slug": "olivia-rodrigo",
+      "shows": 20,
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b4": 20
+    },
+    {
+      "slug": "noah-kahan",
+      "shows": 20,
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b4": 20
+    },
+    {
+      "slug": "metallica",
+      "shows": 22,
+      "b1": 0,
+      "b2": 7,
+      "b3": 1,
+      "b4": 14
+    },
+    {
+      "slug": "calvin-harris",
+      "shows": 26,
+      "b1": 0,
+      "b2": 5,
+      "b3": 11,
+      "b4": 10
+    },
+    {
+      "slug": "u2",
+      "shows": 8,
+      "b1": 0,
+      "b2": 6,
+      "b3": 2,
+      "b4": 0
+    },
+    {
+      "slug": "def-leppard",
+      "shows": 38,
+      "b1": 0,
+      "b2": 35,
+      "b3": 3,
+      "b4": 0
+    },
+    {
+      "slug": "morgan-wallen",
+      "shows": 10,
+      "b1": 0,
+      "b2": 6,
+      "b3": 4,
+      "b4": 0
+    },
+    {
+      "slug": "luke-combs",
+      "shows": 8,
+      "b1": 0,
+      "b2": 5,
+      "b3": 3,
+      "b4": 0
+    },
+    {
+      "slug": "zach-bryan",
+      "shows": 15,
+      "b1": 1,
+      "b2": 13,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "nickelback",
+      "shows": 29,
+      "b1": 2,
+      "b2": 26,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "niall-horan",
+      "shows": 21,
+      "b1": 11,
+      "b2": 10,
+      "b3": 0,
+      "b4": 0
+    },
+    {
+      "slug": "harry-styles",
+      "shows": 13,
+      "b1": 3,
+      "b2": 10,
+      "b3": 0,
+      "b4": 0
+    },
+    {
+      "slug": "gracie-abrams",
+      "shows": 24,
+      "b1": 14,
+      "b2": 9,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "kings-of-leon",
+      "shows": 27,
+      "b1": 16,
+      "b2": 10,
+      "b3": 0,
+      "b4": 1
+    },
+    {
+      "slug": "megadeth",
+      "shows": 37,
+      "b1": 33,
+      "b2": 4,
+      "b3": 0,
+      "b4": 0
+    }
+  ],
+  "ticketNetwork": [
+    {
+      "slug": "olivia-rodrigo",
+      "shows": 20,
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b4": 20
+    },
+    {
+      "slug": "noah-kahan",
+      "shows": 21,
+      "b1": 0,
+      "b2": 0,
+      "b3": 3,
+      "b4": 18
+    },
+    {
+      "slug": "metallica",
+      "shows": 23,
+      "b1": 1,
+      "b2": 6,
+      "b3": 3,
+      "b4": 13
+    },
+    {
+      "slug": "calvin-harris",
+      "shows": 31,
+      "b1": 0,
+      "b2": 4,
+      "b3": 14,
+      "b4": 13
+    },
+    {
+      "slug": "u2",
+      "shows": 10,
+      "b1": 0,
+      "b2": 9,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "def-leppard",
+      "shows": 40,
+      "b1": 0,
+      "b2": 32,
+      "b3": 8,
+      "b4": 0
+    },
+    {
+      "slug": "morgan-wallen",
+      "shows": 14,
+      "b1": 0,
+      "b2": 6,
+      "b3": 8,
+      "b4": 0
+    },
+    {
+      "slug": "luke-combs",
+      "shows": 10,
+      "b1": 0,
+      "b2": 7,
+      "b3": 3,
+      "b4": 0
+    },
+    {
+      "slug": "zach-bryan",
+      "shows": 16,
+      "b1": 4,
+      "b2": 10,
+      "b3": 2,
+      "b4": 0
+    },
+    {
+      "slug": "nickelback",
+      "shows": 30,
+      "b1": 3,
+      "b2": 26,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "niall-horan",
+      "shows": 23,
+      "b1": 7,
+      "b2": 16,
+      "b3": 0,
+      "b4": 0
+    },
+    {
+      "slug": "harry-styles",
+      "shows": 18,
+      "b1": 6,
+      "b2": 12,
+      "b3": 0,
+      "b4": 0
+    },
+    {
+      "slug": "gracie-abrams",
+      "shows": 24,
+      "b1": 14,
+      "b2": 7,
+      "b3": 3,
+      "b4": 0
+    },
+    {
+      "slug": "kings-of-leon",
+      "shows": 27,
+      "b1": 21,
+      "b2": 5,
+      "b3": 1,
+      "b4": 0
+    },
+    {
+      "slug": "megadeth",
+      "shows": 38,
+      "b1": 33,
+      "b2": 5,
+      "b3": 0,
+      "b4": 0
+    }
+  ],
+  "readingRows": 1318
+}

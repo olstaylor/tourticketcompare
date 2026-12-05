@@ -1,10 +1,10 @@
 ---
 title: "Niall Horan tour tickets: listed prices city by city"
 seo_title: "Niall Horan tour ticket prices by city"
-description: "Niall Horan tour: the next date in 23 cities, $52.90 in Phoenix at the low end, $136.85 in Houston at the high end."
-summary: "TicketNetwork's lowest listed price for the next Niall Horan date in each of 23 cities, each figure with the time it was captured. Snapshots 4 December 2026."
+description: "Niall Horan tour: the next date in 23 cities, $47.15 in Columbus at the low end, $136.85 in Houston at the high end."
+summary: "TicketNetwork's lowest listed price for the next Niall Horan date in each of 23 cities, each figure with the time it was captured. Snapshots 5 December 2026."
 date: 2026-10-24
-updated: 2026-12-04
+updated: 2026-12-05
 status: published
 tags:
   - tour-data
@@ -14,35 +14,35 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Niall Horan's Dinner Party Live On Tour has 26 dates that TourTicketCompare tracks. In the United States, 23 cities had a recent listed price on TicketNetwork. The next date in Phoenix was listed at $52.90 at the low end, and the next date in Houston at $136.85 at the high end, 2.5 times as much. The median city was listed at $87.40.
+Niall Horan's Dinner Party Live On Tour has 26 dates that TourTicketCompare tracks. In the United States, 23 cities had a recent listed price on TicketNetwork. The next date in Columbus was listed at $47.15 at the low end, and the next date in Houston at $136.85 at the high end, 2.9 times as much. The median city was listed at $86.25.
 
 ## Niall Horan ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Phoenix](/artists/niall-horan/tickets/phoenix-united-states) | 20 May 2027 | Mortgage Matchup Center | $52.90 | TicketNetwork | 4 December, 16:26 UTC |
-| [Detroit](/artists/niall-horan/tickets/detroit-united-states) | 19 March 2027 | Little Caesars Arena | $60.95 | TicketNetwork | 4 December, 16:26 UTC |
-| [Chicago](/artists/niall-horan/tickets/chicago-united-states) | 23 March 2027 | United Center | $62.10 | TicketNetwork | 4 December, 16:26 UTC |
-| [Columbus](/artists/niall-horan/tickets/columbus-united-states) | 20 March 2027 | Nationwide Arena | $63.25 | TicketNetwork | 4 December, 16:26 UTC |
-| [Orlando](/artists/niall-horan/tickets/orlando-united-states) | 17 April 2027 | Kia Center | $64.40 | TicketNetwork | 4 December, 16:26 UTC |
-| [Baltimore](/artists/niall-horan/tickets/baltimore-united-states) | 8 April 2027 | CFG Bank Arena | $70.15 | TicketNetwork | 4 December, 16:26 UTC |
-| [Seattle](/artists/niall-horan/tickets/seattle-united-states) | 27 May 2027 | Climate Pledge Arena | $71.30 | TicketNetwork | 4 December, 16:26 UTC |
-| [Fort Worth](/artists/niall-horan/tickets/fort-worth-united-states) | 2 May 2027 | Ariat Arena | $80.50 | TicketNetwork | 4 December, 16:26 UTC |
-| [Austin](/artists/niall-horan/tickets/austin-united-states) | 14 May 2027 | Moody Center ATX | $81.65 | TicketNetwork | 4 December, 16:26 UTC |
-| [Indianapolis](/artists/niall-horan/tickets/indianapolis-united-states) | 26 March 2027 | Gainbridge Fieldhouse | $82.80 | TicketNetwork | 4 December, 16:26 UTC |
-| [Saint Paul](/artists/niall-horan/tickets/saint-paul-united-states) | 17 March 2027 | Grand Casino Arena | $86.25 | TicketNetwork | 4 December, 16:26 UTC |
-| [Atlanta](/artists/niall-horan/tickets/atlanta-united-states) | 28 April 2027 | State Farm Arena | $87.40 | TicketNetwork | 4 December, 16:26 UTC |
-| [Boston](/artists/niall-horan/tickets/boston-united-states) | 12 April 2027 | TD Garden | $90.85 | TicketNetwork | 4 December, 16:26 UTC |
-| [Saint Louis](/artists/niall-horan/tickets/saint-louis-united-states) | 27 March 2027 | Enterprise Center | $92 | TicketNetwork | 4 December, 16:26 UTC |
-| [New Orleans](/artists/niall-horan/tickets/new-orleans-united-states) | 29 April 2027 | Smoothie King Center | $93.15 | TicketNetwork | 4 December, 16:26 UTC |
-| [Raleigh](/artists/niall-horan/tickets/raleigh-united-states) | 15 April 2027 | Lenovo Center | $93.15 | TicketNetwork | 4 December, 16:26 UTC |
-| [Inglewood](/artists/niall-horan/tickets/inglewood-united-states) | 22 May 2027 | Kia Forum | $94.30 | TicketNetwork | 4 December, 16:26 UTC |
-| [West Valley City](/artists/niall-horan/tickets/west-valley-city-united-states) | 18 May 2027 | Canyon View Credit Union Stage at Maverik Center | $94.30 | TicketNetwork | 4 December, 16:26 UTC |
-| [Denver](/artists/niall-horan/tickets/denver-united-states) | 16 May 2027 | Ball Arena | $97.75 | TicketNetwork | 4 December, 16:26 UTC |
-| [Brooklyn](/artists/niall-horan/tickets/brooklyn-united-states) | 4 April 2027 | Barclays Center | $100.05 | TicketNetwork | 4 December, 16:26 UTC |
-| [San Francisco](/artists/niall-horan/tickets/san-francisco-united-states) | 25 May 2027 | Chase Center | $104.65 | TicketNetwork | 4 December, 16:26 UTC |
-| [Hartford](/artists/niall-horan/tickets/hartford-united-states) | 13 April 2027 | PeoplesBank Arena | $108.10 | TicketNetwork | 4 December, 18:26 UTC |
-| [Houston](/artists/niall-horan/tickets/houston-united-states) | 1 May 2027 | Toyota Center - TX | $136.85 | TicketNetwork | 4 December, 16:26 UTC |
+| [Columbus](/artists/niall-horan/tickets/columbus-united-states) | 20 March 2027 | Nationwide Arena | $47.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [Phoenix](/artists/niall-horan/tickets/phoenix-united-states) | 20 May 2027 | Mortgage Matchup Center | $52.90 | TicketNetwork | 5 December, 19:16 UTC |
+| [Detroit](/artists/niall-horan/tickets/detroit-united-states) | 19 March 2027 | Little Caesars Arena | $60.95 | TicketNetwork | 5 December, 19:16 UTC |
+| [Chicago](/artists/niall-horan/tickets/chicago-united-states) | 23 March 2027 | United Center | $62.10 | TicketNetwork | 5 December, 19:16 UTC |
+| [Orlando](/artists/niall-horan/tickets/orlando-united-states) | 17 April 2027 | Kia Center | $64.40 | TicketNetwork | 5 December, 19:16 UTC |
+| [Baltimore](/artists/niall-horan/tickets/baltimore-united-states) | 8 April 2027 | CFG Bank Arena | $70.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [Seattle](/artists/niall-horan/tickets/seattle-united-states) | 27 May 2027 | Climate Pledge Arena | $71.30 | TicketNetwork | 5 December, 19:16 UTC |
+| [Austin](/artists/niall-horan/tickets/austin-united-states) | 14 May 2027 | Moody Center ATX | $72.45 | TicketNetwork | 5 December, 19:16 UTC |
+| [Fort Worth](/artists/niall-horan/tickets/fort-worth-united-states) | 2 May 2027 | Ariat Arena | $80.50 | TicketNetwork | 5 December, 19:16 UTC |
+| [Indianapolis](/artists/niall-horan/tickets/indianapolis-united-states) | 26 March 2027 | Gainbridge Fieldhouse | $82.80 | TicketNetwork | 5 December, 19:16 UTC |
+| [Hartford](/artists/niall-horan/tickets/hartford-united-states) | 13 April 2027 | PeoplesBank Arena | $83.95 | TicketNetwork | 5 December, 20:53 UTC |
+| [Saint Paul](/artists/niall-horan/tickets/saint-paul-united-states) | 17 March 2027 | Grand Casino Arena | $86.25 | TicketNetwork | 5 December, 19:16 UTC |
+| [Atlanta](/artists/niall-horan/tickets/atlanta-united-states) | 28 April 2027 | State Farm Arena | $87.40 | TicketNetwork | 5 December, 19:16 UTC |
+| [Boston](/artists/niall-horan/tickets/boston-united-states) | 12 April 2027 | TD Garden | $90.85 | TicketNetwork | 5 December, 19:16 UTC |
+| [Saint Louis](/artists/niall-horan/tickets/saint-louis-united-states) | 27 March 2027 | Enterprise Center | $92 | TicketNetwork | 5 December, 19:16 UTC |
+| [Brooklyn](/artists/niall-horan/tickets/brooklyn-united-states) | 4 April 2027 | Barclays Center | $93.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [New Orleans](/artists/niall-horan/tickets/new-orleans-united-states) | 29 April 2027 | Smoothie King Center | $93.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [Raleigh](/artists/niall-horan/tickets/raleigh-united-states) | 15 April 2027 | Lenovo Center | $93.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [Inglewood](/artists/niall-horan/tickets/inglewood-united-states) | 22 May 2027 | Kia Forum | $94.30 | TicketNetwork | 5 December, 19:16 UTC |
+| [West Valley City](/artists/niall-horan/tickets/west-valley-city-united-states) | 18 May 2027 | Canyon View Credit Union Stage at Maverik Center | $94.30 | TicketNetwork | 5 December, 19:16 UTC |
+| [Denver](/artists/niall-horan/tickets/denver-united-states) | 16 May 2027 | Ball Arena | $97.75 | TicketNetwork | 5 December, 19:16 UTC |
+| [San Francisco](/artists/niall-horan/tickets/san-francisco-united-states) | 25 May 2027 | Chase Center | $104.65 | TicketNetwork | 5 December, 19:16 UTC |
+| [Houston](/artists/niall-horan/tickets/houston-united-states) | 1 May 2027 | Toyota Center - TX | $136.85 | TicketNetwork | 5 December, 19:16 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -52,26 +52,26 @@ Vivid Seats also had a recent listed price for the next date in 20 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Saint Paul](/artists/niall-horan/tickets/saint-paul-united-states) | 17 March 2027 | Grand Casino Arena | $61 | Vivid Seats | 4 December, 19:55 UTC |
-| [Detroit](/artists/niall-horan/tickets/detroit-united-states) | 19 March 2027 | Little Caesars Arena | $63 | Vivid Seats | 4 December, 19:55 UTC |
-| [Columbus](/artists/niall-horan/tickets/columbus-united-states) | 20 March 2027 | Nationwide Arena | $63 | Vivid Seats | 4 December, 19:55 UTC |
-| [Chicago](/artists/niall-horan/tickets/chicago-united-states) | 23 March 2027 | United Center | $64 | Vivid Seats | 4 December, 19:55 UTC |
-| [Indianapolis](/artists/niall-horan/tickets/indianapolis-united-states) | 26 March 2027 | Gainbridge Fieldhouse | $79 | Vivid Seats | 4 December, 19:55 UTC |
-| [Brooklyn](/artists/niall-horan/tickets/brooklyn-united-states) | 4 April 2027 | Barclays Center | $82 | Vivid Seats | 4 December, 19:55 UTC |
-| [Baltimore](/artists/niall-horan/tickets/baltimore-united-states) | 8 April 2027 | CFG Bank Arena | $57 | Vivid Seats | 4 December, 19:55 UTC |
-| [Boston](/artists/niall-horan/tickets/boston-united-states) | 12 April 2027 | TD Garden | $85 | Vivid Seats | 4 December, 19:55 UTC |
-| [Hartford](/artists/niall-horan/tickets/hartford-united-states) | 13 April 2027 | PeoplesBank Arena | $86 | Vivid Seats | 4 December, 19:55 UTC |
-| [Raleigh](/artists/niall-horan/tickets/raleigh-united-states) | 15 April 2027 | Lenovo Center | $81 | Vivid Seats | 4 December, 19:55 UTC |
-| [Orlando](/artists/niall-horan/tickets/orlando-united-states) | 17 April 2027 | Kia Center | $66 | Vivid Seats | 4 December, 19:55 UTC |
-| [Atlanta](/artists/niall-horan/tickets/atlanta-united-states) | 28 April 2027 | State Farm Arena | $73 | Vivid Seats | 4 December, 19:55 UTC |
-| [New Orleans](/artists/niall-horan/tickets/new-orleans-united-states) | 29 April 2027 | Smoothie King Center | $105 | Vivid Seats | 4 December, 19:55 UTC |
-| [Houston](/artists/niall-horan/tickets/houston-united-states) | 1 May 2027 | Toyota Center - TX | $108 | Vivid Seats | 4 December, 19:55 UTC |
-| [Austin](/artists/niall-horan/tickets/austin-united-states) | 14 May 2027 | Moody Center ATX | $64 | Vivid Seats | 4 December, 19:55 UTC |
-| [Denver](/artists/niall-horan/tickets/denver-united-states) | 16 May 2027 | Ball Arena | $87 | Vivid Seats | 4 December, 19:55 UTC |
-| [Phoenix](/artists/niall-horan/tickets/phoenix-united-states) | 20 May 2027 | Mortgage Matchup Center | $59 | Vivid Seats | 4 December, 19:55 UTC |
-| [Inglewood](/artists/niall-horan/tickets/inglewood-united-states) | 22 May 2027 | Kia Forum | $79 | Vivid Seats | 4 December, 19:55 UTC |
-| [San Francisco](/artists/niall-horan/tickets/san-francisco-united-states) | 25 May 2027 | Chase Center | $87 | Vivid Seats | 4 December, 19:55 UTC |
-| [Seattle](/artists/niall-horan/tickets/seattle-united-states) | 27 May 2027 | Climate Pledge Arena | $57 | Vivid Seats | 4 December, 19:55 UTC |
+| [Saint Paul](/artists/niall-horan/tickets/saint-paul-united-states) | 17 March 2027 | Grand Casino Arena | $60 | Vivid Seats | 5 December, 19:32 UTC |
+| [Detroit](/artists/niall-horan/tickets/detroit-united-states) | 19 March 2027 | Little Caesars Arena | $63 | Vivid Seats | 5 December, 19:32 UTC |
+| [Columbus](/artists/niall-horan/tickets/columbus-united-states) | 20 March 2027 | Nationwide Arena | $63 | Vivid Seats | 5 December, 19:32 UTC |
+| [Chicago](/artists/niall-horan/tickets/chicago-united-states) | 23 March 2027 | United Center | $64 | Vivid Seats | 5 December, 19:32 UTC |
+| [Indianapolis](/artists/niall-horan/tickets/indianapolis-united-states) | 26 March 2027 | Gainbridge Fieldhouse | $78 | Vivid Seats | 5 December, 19:32 UTC |
+| [Brooklyn](/artists/niall-horan/tickets/brooklyn-united-states) | 4 April 2027 | Barclays Center | $77 | Vivid Seats | 5 December, 19:32 UTC |
+| [Baltimore](/artists/niall-horan/tickets/baltimore-united-states) | 8 April 2027 | CFG Bank Arena | $63 | Vivid Seats | 5 December, 19:32 UTC |
+| [Boston](/artists/niall-horan/tickets/boston-united-states) | 12 April 2027 | TD Garden | $85 | Vivid Seats | 5 December, 19:32 UTC |
+| [Hartford](/artists/niall-horan/tickets/hartford-united-states) | 13 April 2027 | PeoplesBank Arena | $86 | Vivid Seats | 5 December, 19:32 UTC |
+| [Raleigh](/artists/niall-horan/tickets/raleigh-united-states) | 15 April 2027 | Lenovo Center | $81 | Vivid Seats | 5 December, 19:32 UTC |
+| [Orlando](/artists/niall-horan/tickets/orlando-united-states) | 17 April 2027 | Kia Center | $66 | Vivid Seats | 5 December, 19:32 UTC |
+| [Atlanta](/artists/niall-horan/tickets/atlanta-united-states) | 28 April 2027 | State Farm Arena | $73 | Vivid Seats | 5 December, 19:32 UTC |
+| [New Orleans](/artists/niall-horan/tickets/new-orleans-united-states) | 29 April 2027 | Smoothie King Center | $97 | Vivid Seats | 5 December, 19:32 UTC |
+| [Houston](/artists/niall-horan/tickets/houston-united-states) | 1 May 2027 | Toyota Center - TX | $108 | Vivid Seats | 5 December, 19:32 UTC |
+| [Austin](/artists/niall-horan/tickets/austin-united-states) | 14 May 2027 | Moody Center ATX | $60 | Vivid Seats | 5 December, 19:32 UTC |
+| [Denver](/artists/niall-horan/tickets/denver-united-states) | 16 May 2027 | Ball Arena | $87 | Vivid Seats | 5 December, 19:32 UTC |
+| [Phoenix](/artists/niall-horan/tickets/phoenix-united-states) | 20 May 2027 | Mortgage Matchup Center | $59 | Vivid Seats | 5 December, 19:32 UTC |
+| [Inglewood](/artists/niall-horan/tickets/inglewood-united-states) | 22 May 2027 | Kia Forum | $79 | Vivid Seats | 5 December, 19:32 UTC |
+| [San Francisco](/artists/niall-horan/tickets/san-francisco-united-states) | 25 May 2027 | Chase Center | $87 | Vivid Seats | 5 December, 19:32 UTC |
+| [Seattle](/artists/niall-horan/tickets/seattle-united-states) | 27 May 2027 | Climate Pledge Arena | $57 | Vivid Seats | 5 December, 19:32 UTC |
 
 ## How this was worked out
 

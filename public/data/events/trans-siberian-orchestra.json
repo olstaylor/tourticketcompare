@@ -1186,7 +1186,7 @@
     "ticketmaster_event_id": "1C006512EF98DC6F",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-fresno-california-12-03-2026/event/1C006512EF98DC6F",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/fresno-california-save-mart-center-2026-12-03-7-pm/concert/18573408",
-    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-fresno-save-mart-center-12-3-2026/production/7536621",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-fresno-california-12-03-2026/event/1C006512EF98DC6F",
     "last_verified_at": "2026-11-07",
@@ -1208,11 +1208,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7536621,
-        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-fresno-save-mart-center-12-3-2026/production/7536621",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1260,7 +1260,7 @@
     "ticketmaster_event_id": "080065059ECB5292",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-toledo-ohio-12-04-2026/event/080065059ECB5292",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/toledo-ohio-huntington-center-2026-12-04-3-pm/concert/18573409",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-toledo-huntington-center-12-4-2026/production/7536611",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-toledo-ohio-12-04-2026/event/080065059ECB5292",
     "last_verified_at": "2026-11-07",
@@ -1282,11 +1282,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536611,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-toledo-huntington-center-12-4-2026/production/7536611",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1649,7 +1649,7 @@
         "event_id": 7536797,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-allentown-ppl-center-12-9-2026/production/7536797",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1723,7 +1723,7 @@
         "event_id": 7536643,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-austin-moody-center-atx-12-9-2026/production/7536643",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1804,7 +1804,7 @@
         "event_id": 7536791,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-raleigh-lenovo-center-12-10-2026--concerts-world-music/production/7536791",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1886,7 +1886,7 @@
         "event_id": 7536807,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-bossier-city-brookshire-grocery-arena-12-10-2026--concerts-world-music/production/7536807",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2410,7 +2410,7 @@
         "event_id": 7536731,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-charlottesville-john-paul-jones-arena-12-16-2026--concerts-world-music/production/7536731",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2490,7 +2490,7 @@
         "event_id": 7536607,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-birmingham-legacy-arena-at-the-bjcc-12-16-2026/production/7536607",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2573,7 +2573,7 @@
         "event_id": 7536615,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-jacksonville-vystar-veterans-memorial-arena-12-17-2026/production/7536615",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2647,7 +2647,7 @@
         "event_id": 7536715,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-albany-mvp-arena-12-17-2026--concerts-world-music/production/7536715",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2804,7 +2804,7 @@
         "event_id": 7536583,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-sunrise-amerant-bank-arena-12-18-2026/production/7536583",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3891,7 +3891,7 @@
         "event_id": 7536729,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-12-4-2026/production/7536729",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {

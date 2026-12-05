@@ -222,7 +222,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZgaV",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZgaV",
     "seatgeek_url": "https://seatgeek.com/los-tucanes-de-tijuana-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2026-12-03-8-pm/concert/18786937",
-    "vividseats_url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-austin-austin-city-limits-live-at-the-moody-theater-12-3-2026/production/7447111",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZgaV",
     "last_verified_at": "2026-11-07",
@@ -244,11 +244,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7447111,
-        "url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-austin-austin-city-limits-live-at-the-moody-theater-12-3-2026/production/7447111",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -301,7 +301,7 @@
         "event_id": 7348008,
         "url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-12-4-2026/production/7348008",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -441,7 +441,7 @@
         "event_id": 7349666,
         "url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-glendale-desert-diamond-arena-2-12-2027/production/7349666",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -519,7 +519,7 @@
         "event_id": 7254774,
         "url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-inglewood-intuit-dome-2-13-2027/production/7254774",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -597,7 +597,7 @@
         "event_id": 7412457,
         "url": "https://www.vividseats.com/los-tucanes-de-tijuana-tickets-rosemont-rosemont-theatre-2-20-2027--concerts-latin-music/production/7412457",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {

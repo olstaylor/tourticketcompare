@@ -1611,7 +1611,7 @@
     "ticketmaster_event_id": "3500656CF5E882AC",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-halifax-piece-hall-6-28-2027/production/7950793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
     "last_verified_at": "2026-12-04",
@@ -1633,11 +1633,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7950793,
+        "url": "https://www.vividseats.com/dermot-kennedy-tickets-halifax-piece-hall-6-28-2027/production/7950793",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1710,7 +1710,7 @@
     "ticketmaster_event_id": "35006577A77C41E4",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-6-29-2027/production/7950835",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
     "last_verified_at": "2026-12-04",
@@ -1732,11 +1732,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7950835,
+        "url": "https://www.vividseats.com/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-6-29-2027/production/7950835",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1804,7 +1804,7 @@
     "ticketmaster_event_id": "1F0065652D74C52B",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-cardiff-cardiff-castle-7-1-2027/production/7950658",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
     "last_verified_at": "2026-12-04",
@@ -1826,11 +1826,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7950658,
+        "url": "https://www.vividseats.com/dermot-kennedy-tickets-cardiff-cardiff-castle-7-1-2027/production/7950658",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1904,7 +1904,7 @@
     "ticketmaster_event_id": "37006573C4539612",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-london-crystal-palace-park-7-2-2027/production/7950620",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
     "last_verified_at": "2026-12-04",
@@ -1926,11 +1926,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7950620,
+        "url": "https://www.vividseats.com/dermot-kennedy-tickets-london-crystal-palace-park-7-2-2027/production/7950620",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

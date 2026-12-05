@@ -655,7 +655,7 @@
         "event_id": 7767695,
         "url": "https://www.vividseats.com/garth-brooks-tickets-hamilton-td-coliseum-12-5-2026--concerts-country-and-folk/production/7767695",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -713,7 +713,7 @@
         "event_id": 7802677,
         "url": "https://www.vividseats.com/garth-brooks-tickets-hamilton-td-coliseum-12-6-2026--concerts-country-and-folk/production/7802677",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1417,7 +1417,7 @@
         "event_id": 7827961,
         "url": "https://www.vividseats.com/garth-brooks-tickets-minneapolis-target-center-12-12-2026/production/7827961",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1487,7 +1487,7 @@
         "event_id": 7851801,
         "url": "https://www.vividseats.com/garth-brooks-tickets-north-little-rock-simmons-bank-arena-2-5-2027--concerts-country-and-folk/production/7851801",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1561,7 +1561,7 @@
         "event_id": 7851803,
         "url": "https://www.vividseats.com/garth-brooks-tickets-north-little-rock-simmons-bank-arena-2-6-2027--concerts-country-and-folk/production/7851803",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1693,7 +1693,7 @@
         "event_id": 7828343,
         "url": "https://www.vividseats.com/garth-brooks-tickets-minneapolis-target-center-12-11-2026/production/7828343",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1763,7 +1763,7 @@
         "event_id": 7921639,
         "url": "https://www.vividseats.com/garth-brooks-tickets-lexington-rupp-arena-2-12-2027/production/7921639",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1838,7 +1838,7 @@
         "event_id": 7921641,
         "url": "https://www.vividseats.com/garth-brooks-tickets-lexington-rupp-arena-2-13-2027/production/7921641",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2038,7 +2038,7 @@
     "ticketmaster_event_id": "0600657ED237BE71",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-26-2027--concerts-country-and-folk/production/7951935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
     "last_verified_at": "2026-12-04",
@@ -2060,11 +2060,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7951935,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-26-2027--concerts-country-and-folk/production/7951935",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2112,7 +2112,7 @@
     "ticketmaster_event_id": "0600657ED0D5BB9F",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-27-2027--concerts-country-and-folk/production/7951937",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
     "last_verified_at": "2026-12-04",
@@ -2134,11 +2134,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7951937,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-27-2027--concerts-country-and-folk/production/7951937",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2186,7 +2186,7 @@
     "ticketmaster_event_id": "1E006581E1988716",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-12-2027--concerts-country-and-folk/production/7961975",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
     "last_verified_at": "2026-12-04",
@@ -2208,11 +2208,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7961975,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-12-2027--concerts-country-and-folk/production/7961975",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2260,7 +2260,7 @@
     "ticketmaster_event_id": "1E006581E258885F",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-13-2027--concerts-country-and-folk/production/7961977",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
     "last_verified_at": "2026-12-04",
@@ -2282,11 +2282,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7961977,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-13-2027--concerts-country-and-folk/production/7961977",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

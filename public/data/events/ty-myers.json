@@ -375,7 +375,7 @@
     "ticketmaster_event_id": "11006577A47A666E",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
     "last_verified_at": "2026-12-04",
@@ -397,11 +397,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945401,
+        "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -460,7 +460,7 @@
     "ticketmaster_event_id": "11006582BBE783A7",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
     "last_verified_at": "2026-12-04",
@@ -482,11 +482,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7971507,
+        "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -537,7 +537,7 @@
     "ticketmaster_event_id": "31006574B5D7BD85",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-montreal-quebec-04-21-2027/event/31006574B5D7BD85",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-montreal-quebec-04-21-2027/event/31006574B5D7BD85",
     "last_verified_at": "2026-12-04",
@@ -559,11 +559,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945431,
+        "url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -615,7 +615,7 @@
     "ticketmaster_event_id": "1000656E0E6642AE",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
     "last_verified_at": "2026-12-04",
@@ -637,11 +637,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945459,
+        "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -677,7 +677,7 @@
     "ticketmaster_event_id": "1000657D05E0DE72",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
     "last_verified_at": "2026-12-04",
@@ -699,11 +699,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7972512,
+        "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -739,7 +739,7 @@
     "ticketmaster_event_id": "3100656E0C88CD58",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
     "last_verified_at": "2026-12-04",
@@ -761,11 +761,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945423,
+        "url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

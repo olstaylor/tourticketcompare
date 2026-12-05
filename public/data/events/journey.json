@@ -1923,7 +1923,7 @@
         "event_id": 7850919,
         "url": "https://www.vividseats.com/journey---rock-band-tickets-stateline-tahoe-blue-event-center-4-21-2027--concerts-rock/production/7850919",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1997,7 +1997,7 @@
         "event_id": 7850921,
         "url": "https://www.vividseats.com/journey---rock-band-tickets-stateline-tahoe-blue-event-center-4-23-2027--concerts-rock/production/7850921",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2046,7 +2046,7 @@
     "ticketmaster_event_id": "17006579B06CCDF8",
     "ticketmaster_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/journey---rock-band-tickets-las-vegas-cosmopolitan-of-las-vegas-12-31-2026--concerts-rock/production/7953722",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
     "last_verified_at": "2026-12-04",
@@ -2068,11 +2068,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7953722,
+        "url": "https://www.vividseats.com/journey---rock-band-tickets-las-vegas-cosmopolitan-of-las-vegas-12-31-2026--concerts-rock/production/7953722",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

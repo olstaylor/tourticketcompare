@@ -1206,11 +1206,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "8090583",
-        "url": "https://www.ticketliquidator.com/tickets/8090583/Bryson-Tiller-tickets-Sat-Dec-5-2026-Cardiff-International-Arena",
-        "verified": true,
-        "last_verified_at": "2026-12-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G65m7uPZx",
@@ -1225,7 +1225,7 @@
     "ticket_limit": 6,
     "genre": "Hip-Hop/Rap",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090583",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090583/Bryson-Tiller-tickets-Sat-Dec-5-2026-Cardiff-International-Arena"
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-bryson-tiller-2026-london-17u8v0g6gkcb7og",
@@ -1293,7 +1293,7 @@
         "event_id": "8018102",
         "url": "https://www.ticketliquidator.com/tickets/8018102/Bryson-Tiller-tickets-Mon-Dec-7-2026-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       }
     },
@@ -1361,7 +1361,7 @@
         "event_id": "8090582",
         "url": "https://www.ticketliquidator.com/tickets/8090582/Bryson-Tiller-tickets-Wed-Dec-9-2026-bp-pulse-LIVE",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1501,7 +1501,7 @@
         "event_id": "8173262",
         "url": "https://www.ticketliquidator.com/tickets/8173262/Bryson-Tiller-tickets-Wed-Jan-27-2027-Spark-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticketnetwork": {

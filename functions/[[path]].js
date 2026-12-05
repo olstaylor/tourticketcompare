@@ -8315,7 +8315,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
 
 // Finished-tour recap for an artist page with no upcoming date: the lowest
 // listed price at the last check on or before each recent past date
-// (fetchFinalListedPrices). Listed prices only: the heading and note never
+// (fetchFinalListedPrices), from UTC days that ended before the show began. Listed prices only: the heading and note never
 // claim what anyone paid. Needs two or more priced dates, so a single stray
 // reading never stands as a tour summary.
 const PAST_SHOW_PRICES_MIN = 2;
@@ -8340,8 +8340,8 @@ function renderPastShowPricesHtml(artist, pastShows, finalPrices, lanes = APPROV
   if (rows.length < PAST_SHOW_PRICES_MIN) return "";
   return `<section class="nested-panel" aria-labelledby="artistPastPricesTitle"><h2 id="artistPastPricesTitle">${escapeHtml(
     `${artist.name} ticket prices before recent shows`
-  )}</h2><p>${escapeHtml(`The lowest listed price at the last check before each of ${artist.name}'s recent dates, from the ticket sites this page tracked.`)}</p><div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(`Lowest listed price before each recent ${artist.name} date`)}</caption><thead><tr><th scope="col">Date</th><th scope="col">City and venue</th><th scope="col">Lowest listed at last check</th><th scope="col">Last checked</th></tr></thead><tbody>${rows.join("")}</tbody></table></div><p class="disclosure-note">${escapeHtml(
-    "Listed prices, not what anyone paid. Each figure is one site's lowest listed price at its last check of the day, on or before the show date; it may not include all fees. A price far below another site's price for the same date that day is left out as a likely feed error. Sites are shown in their own currency and nothing is converted."
+  )}</h2><p>${escapeHtml(`The lowest listed price at the last check before each of ${artist.name}'s recent dates started, from the ticket sites this page tracked.`)}</p><div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(`Lowest listed price before each recent ${artist.name} date`)}</caption><thead><tr><th scope="col">Date</th><th scope="col">City and venue</th><th scope="col">Lowest listed at last check</th><th scope="col">Last checked</th></tr></thead><tbody>${rows.join("")}</tbody></table></div><p class="disclosure-note">${escapeHtml(
+    "Listed prices, not what anyone paid. Each figure is one site's lowest listed price at its last check on the last full day (UTC) before the show started; it may not include all fees. A price far below another site's price for the same date that day is left out as a likely feed error. Sites are shown in their own currency and nothing is converted."
   )}</p></section>`;
 }
 
@@ -10224,7 +10224,9 @@ async function renderRequest(context) {
     const finalPricesPromise = recapShows.length
       ? fetchFinalListedPrices(
           env?.DEMAND_DB || env?.DB,
-          recapShows.map((show) => ({ id: String(show.id || ""), day: String(show.dateTimeISO || "").slice(0, 10) })),
+          recapShows
+            .filter((show) => Number.isFinite(showStartMs(show)))
+            .map((show) => ({ id: String(show.id || ""), day: new Date(showStartMs(show)).toISOString().slice(0, 10) })),
           displayableMarketplacePriceLanes(env)
         ).catch(() => new Map())
       : null;

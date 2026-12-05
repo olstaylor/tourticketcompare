@@ -811,7 +811,7 @@ for (const guidePath of router.GUIDE_BUY_PATHS) {
   const page = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows, onFinal: (pairs, lanes) => { asked = { pairs, lanes }; } } });
   const section = page.html.match(/<section[^>]*aria-labelledby="artistPastPricesTitle"[\s\S]*?<\/section>/)?.[0] || "";
   assert(asked && asked.pairs.length === 3, "an artist with no upcoming date asks for its recent past dates");
-  assert(asked.pairs.some(([id, day]) => id === "pg-past-2" && day === "2026-07-25"), "each past date is bounded by its own show date");
+  assert(asked.pairs.some(([id, day]) => id === "pg-past-2" && day === "2026-07-25"), "each past date is bounded by the UTC date its show started");
   assert(!asked.lanes.includes("seatgeek"), "a lane whose price display is off is never read");
   assert(section.includes("ticket prices before recent shows"), "the recap renders on the empty artist page");
   assert(text(section).includes("GBP 61 on Vivid Seats") && !text(section).includes("75.5"), "each date shows its lowest listed price per currency, with the site");

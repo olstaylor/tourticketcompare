@@ -65,9 +65,9 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
 
 // Finished-tour recap: the last check on or before each show date.
 {
-  // Date "a" is bounded at day(3): later days must not count, so its last
-  // check is day(3), where StubHub's 190 is the lowest of 190, 203 and 210.
-  const finals = await fetchFinalListedPrices(db, [{ id: "a", day: day(3) }, { id: "b", day: day(0) }, { id: "x", day: "not-a-date" }], lanes);
+  // Date "a" started on day(2) (UTC): that day and later must not count, so its
+  // last check is day(3), where StubHub's 190 is the lowest of 190, 203 and 210.
+  const finals = await fetchFinalListedPrices(db, [{ id: "a", day: day(2) }, { id: "b", day: day(-1) }, { id: "x", day: "not-a-date" }], lanes);
   const a = finals.get("a");
   assert.equal(a.length, 1, "one entry per currency");
   assert.deepEqual({ day: a[0].day, provider: a[0].provider, price: a[0].price }, { day: day(3), provider: "stubhub-international", price: 190 }, "the lowest listed price on the last check on or before the show date");
@@ -76,9 +76,10 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
   assert.equal(b.price, 180);
   assert.equal(b.sites, 3);
   assert.ok(!finals.has("x"), "a date without a valid show day is never read");
+  assert.ok(!(await fetchFinalListedPrices(db, [{ id: "b", day: day(9) }], lanes)).has("b"), "a check on the UTC day the show started never counts");
   assert.equal((await fetchFinalListedPrices(db, [], lanes)).size, 0, "no dates, no read");
   assert.equal((await fetchFinalListedPrices(null, [{ id: "a", day: day(0) }], lanes)).size, 0, "no database, nothing");
-  const gbp = await fetchFinalListedPrices(db, [{ id: "c", day: day(0) }], lanes);
+  const gbp = await fetchFinalListedPrices(db, [{ id: "c", day: day(-1) }], lanes);
   assert.deepEqual(gbp.get("c").map((e) => `${e.currency} ${e.price}`), ["GBP 150"], "each currency is kept in its own currency");
 }
 console.log("tour-price-history tests passed");

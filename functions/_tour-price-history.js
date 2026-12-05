@@ -122,7 +122,8 @@ export function deriveTourPriceHistory(series, lanes) {
 
 // Finished-tour recap (coordinator go 2026-12-05 under the owner's standing
 // mandate, Google recovery plan step 3): for each of an artist's recent past
-// dates, the lowest listed price at the last check on or before the show date.
+// dates, the lowest listed price at the last check on a day (UTC) that ended
+// before the show started, so no reading taken after doors counts.
 // These are listed prices, never what anyone paid. Same rules as above: approved
 // numeric lanes only, plausibility floor, isolated-spike rule per site, and on
 // that final day a site's price is dropped when it sits below half the lowest
@@ -140,7 +141,8 @@ export function deriveTourPriceHistory(series, lanes) {
 
 /**
  * @param {any} db D1 binding.
- * @param {Array<{id: string, day: string}>} shows past dates with their show date (YYYY-MM-DD).
+ * @param {Array<{id: string, day: string}>} shows past dates with the UTC date (YYYY-MM-DD) the show started;
+ *   only checks from earlier UTC days count.
  * @param {Array<{dbKey: string, approvedSource: string}>} lanes approved numeric lanes.
  * @returns {Promise<Map<string, FinalListedPrice[]>>} event id -> lowest per currency, cheapest first.
  */
@@ -159,7 +161,7 @@ export async function fetchFinalListedPrices(db, shows, lanes) {
                base AS (
                  SELECT p.event_id, p.provider, p.currency, p.observed_date, p.low_price_last,
                         LAG(p.low_price_last) OVER s AS prev_price, LEAD(p.low_price_last) OVER s AS next_price
-                 FROM provider_pricing_daily p JOIN shows ON p.event_id = shows.id AND p.observed_date <= shows.day
+                 FROM provider_pricing_daily p JOIN shows ON p.event_id = shows.id AND p.observed_date < shows.day
                  WHERE p.low_price_last >= ${MIN_PLAUSIBLE_LISTED_PRICE} AND (${laneSql})
                  WINDOW s AS (PARTITION BY p.event_id, p.provider, p.source, p.currency ORDER BY p.observed_date)
                ),

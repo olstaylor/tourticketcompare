@@ -144,11 +144,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107669131",
-        "url": "https://www.stubhub.ie/brent-faiyaz-brooklyn-tickets-12-3-2026/event/107669131",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdZZ_3GkXkYvWj",
@@ -156,7 +156,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/brent-faiyaz-brooklyn-tickets-12-3-2026/event/107669131",
+    "stubhub_international_url": "",
     "organizer_names": [
       "ENCORE LIVE"
     ],
@@ -229,7 +229,7 @@
         "event_id": "107670403",
         "url": "https://www.stubhub.ie/brent-faiyaz-los-angeles-tickets-12-11-2026/event/107670403",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },

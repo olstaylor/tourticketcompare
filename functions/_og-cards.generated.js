@@ -1162,6 +1162,7 @@ export const OG_CARDS = {
   "/venues/eaglebank-arena-fairfax": {"url":"/og/venues-eaglebank-arena-fairfax.png","alt":"Concerts at: EagleBank Arena"},
   "/venues/encore-theater-at-wynn-las-vegas-las-vegas": {"url":"/og/venues-encore-theater-at-wynn-las-vegas-las-vegas.png","alt":"Concerts at: Encore Theater at Wynn Las Vegas"},
   "/venues/enmarket-arena-savannah": {"url":"/og/venues-enmarket-arena-savannah.png","alt":"Concerts at: Enmarket Arena"},
+  "/venues/ernst-happel-stadion-vienna": {"url":"/og/venues-ernst-happel-stadion-vienna.png","alt":"Concerts at: Ernst-Happel-Stadion"},
   "/venues/estadi-ol-mpic-lluis-companys-barcelona": {"url":"/og/venues-estadi-ol-mpic-lluis-companys-barcelona.png","alt":"Concerts at: Estadi Olímpic Lluis Companys"},
   "/venues/estadio-gnp-seguros-ciudad-de-m-xico": {"url":"/og/venues-estadio-gnp-seguros-ciudad-de-m-xico.png","alt":"Concerts at: Estadio GNP Seguros"},
   "/venues/estadio-la-cartuja-de-sevilla-sevilla": {"url":"/og/venues-estadio-la-cartuja-de-sevilla-sevilla.png","alt":"Concerts at: Estadio La Cartuja de Sevilla"},

@@ -4069,9 +4069,14 @@ function findArtistCityReport(posts, artistSlug) {
   return (posts || []).find((post) => post.path === `/blog/${artistSlug}-tour-ticket-prices-by-city` && blogPostIndexable(post)) || null;
 }
 
-function renderCityReportLinkHtml(artist, report) {
+// With no upcoming dates the report describes a tour that has finished, so the
+// link must not ask which city is cheapest now.
+function renderCityReportLinkHtml(artist, report, upcomingCount = null) {
   if (!report) return "";
-  return `<p class="artist-city-report-link">${anchor(`Which ${artist.name} city has the lowest listed price? Compare the tour city by city`, report.path, "text-link")}</p>`;
+  const text = upcomingCount === 0
+    ? `How ${artist.name} ticket prices compared city by city on the last tour`
+    : `Which ${artist.name} city has the lowest listed price? Compare the tour city by city`;
+  return `<p class="artist-city-report-link">${anchor(text, report.path, "text-link")}</p>`;
 }
 
 function renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, indexableCitySlugs) {
@@ -8783,7 +8788,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const nextDatesHtml = `${shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : ""}${nextDatesTableHtml}`;
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,

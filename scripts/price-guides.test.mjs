@@ -357,6 +357,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(artist.html.includes(reportHref) && artist.html.indexOf(reportHref) < artist.html.indexOf('id="artistShowBoard"'), "the artist page links its city-by-city report before the date board");
   assert(guide.main.includes(reportHref) && guide.main.indexOf(reportHref) < guide.main.indexOf('id="priceGuideDatesTitle"'), "the price guide links the city report above the tables");
   assert(!answerLine.includes("GBP 50") && !text(artist.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1]).match(/[$£]\s?\d/), "the city report link carries no price");
+  assert(text(artist.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1]).startsWith("Which Lizzy McAlpine city has the lowest listed price?"), "with upcoming dates the report link asks which city is cheapest");
   for (const [withDb, dbOptions, expected] of [
     [true, { priceRows: [] }, "No listed resale price is showing"],
     [true, { priceRows: priceRows.map((row) => ({ ...row, expires_at: "2026-08-08T09:00:00Z" })) }, "No listed resale price is showing"],
@@ -589,6 +590,11 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
   assert(text(page.main).includes("Lizzy McAlpine ticket prices for 2027"), "Lizzy's H1 retains the clear price intent");
   const artist = await render("/artists/lizzy-mcalpine", { withDb: false, events });
   assert(artist.main.includes(`href="${guidePath}"`), "Lizzy's artist page naturally links into the guide");
+  // Once every date has passed, the report describes the last tour, not a
+  // choice the reader can still make.
+  const finished = await render("/artists/lizzy-mcalpine", { withDb: false, events: events.filter((e) => !JSON.stringify(e).includes("lizzy-mcalpine")) });
+  const finishedLink = text(finished.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1] || "");
+  assert(finishedLink === "How Lizzy McAlpine ticket prices compared city by city on the last tour", "with no upcoming dates the report link is past tense");
   const city = await render("/artists/lizzy-mcalpine/tickets/glasgow-united-kingdom", { withDb: false, events });
   assert(city.main.includes(`href="${guidePath}"`), "Lizzy's single-date city page also links into the guide");
 }

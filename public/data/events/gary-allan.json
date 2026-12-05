@@ -331,11 +331,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8246442",
-        "url": "https://www.ticketnetwork.com/en/p/8246442",
-        "verified": true,
-        "last_verified_at": "2026-12-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8246442",
@@ -355,7 +355,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvf1F",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8246442",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8246442/Gary-Allan-tickets-Fri-Dec-4-2026-The-Theatre-at-Resorts-World-Las-Vegas",
     "stubhub_international_url": "https://www.stubhub.ie/gary-allan-las-vegas-tickets-12-4-2026/event/107678761",
     "genre": "Country"
@@ -412,7 +412,7 @@
         "event_id": "8268101",
         "url": "https://www.ticketnetwork.com/en/p/8268101",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -483,7 +483,7 @@
         "event_id": "8298182",
         "url": "https://www.ticketnetwork.com/en/p/8298182",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -553,7 +553,7 @@
         "event_id": "8181666",
         "url": "https://www.ticketnetwork.com/en/p/8181666",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -625,7 +625,7 @@
         "event_id": "8187734",
         "url": "https://www.ticketnetwork.com/en/p/8187734",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -696,7 +696,7 @@
         "event_id": "8187724",
         "url": "https://www.ticketnetwork.com/en/p/8187724",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -766,7 +766,7 @@
         "event_id": "8135902",
         "url": "https://www.ticketnetwork.com/en/p/8135902",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -215,7 +215,6 @@ export const OG_CARDS = {
   "/artists/eagles/presale": {"url":"/og/artists-eagles-presale.png","alt":"Presale: Eagles"},
   "/artists/eagles/ticket-prices": {"url":"/og/artists-eagles-ticket-prices.png","alt":"Ticket prices: Eagles"},
   "/artists/earth-wind-fire": {"url":"/og/artists-earth-wind-fire.png","alt":"Tickets & tour dates: Earth, Wind & Fire"},
-  "/artists/earth-wind-fire/presale": {"url":"/og/artists-earth-wind-fire-presale.png","alt":"Presale: Earth, Wind & Fire"},
   "/artists/earth-wind-fire/ticket-prices": {"url":"/og/artists-earth-wind-fire-ticket-prices.png","alt":"Ticket prices: Earth, Wind & Fire"},
   "/artists/earth-wind-fire/tickets/atlantic-city-united-states": {"url":"/og/artists-earth-wind-fire-tickets-atlantic-city-united-states.png","alt":"Tickets: Earth, Wind & Fire in Atlantic City"},
   "/artists/ed-sheeran": {"url":"/og/artists-ed-sheeran.png","alt":"Tickets & tour dates: Ed Sheeran"},

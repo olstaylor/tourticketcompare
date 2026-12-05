@@ -1395,7 +1395,7 @@
     "vividseats_url": "https://www.vividseats.com/greta-van-fleet-tickets-knoxville-thompson-boling-arena-at-food-city-center-3-13-2027/production/7642114",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-knoxville-tennessee-03-13-2027/event/1B006541692E4585",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1452,6 +1452,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-15T14:00:00Z",
         "end": "2027-03-06T04:55:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "organizer_names": [

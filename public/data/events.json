@@ -54582,7 +54582,7 @@
     "city": "Salt Lake City",
     "country": "United States Of America",
     "venue": "Delta Center",
-    "datetime_iso": "2026-11-14T03:00:00Z",
+    "datetime_iso": "2027-03-23T02:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A70EfV",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EfV",
@@ -54590,7 +54590,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EfV",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-05",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -54642,7 +54642,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7976501",
     "ticketliquidator_url": "",
-    "ticketmaster_status_code": "postponed",
+    "ticketmaster_status_code": "rescheduled",
     "genre": "World"
   },
   {
@@ -65858,7 +65858,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-austin-moody-center-atx-12-11-2026--concerts-pop/production/7347458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -65919,11 +65919,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164672/Tyla-tickets-Fri-Dec-11-2026-Moody-Center-ATX",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-austin-tickets-12-11-2026/event/107460140",
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T15:00:00Z",
-        "end": "2026-12-05T04:00:00Z"
-      },
       {
         "name": "2 for 1 Tickets Offer",
         "start": "2026-11-27T06:00:00Z",
@@ -70144,7 +70139,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-reno-nevada-12-11-2026/event/170064E8C9A01BF9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70194,18 +70189,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G6CNaIvRy",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "In Flames VIP Packages Onsale",
-        "start": "2026-07-24T17:00:00Z",
-        "end": "2026-12-05T07:55:00Z"
-      },
-      {
-        "name": "Trivium VIP Packages Onsale",
-        "start": "2026-07-24T17:00:00Z",
-        "end": "2026-12-05T07:55:00Z"
-      }
-    ],
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151267",
@@ -71361,7 +71344,7 @@
     "vividseats_url": "https://www.vividseats.com/sabaton-tickets-orlando-hard-rock-live---orlando-12-11-2026/production/6752109",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sabaton-legends-on-tour-orlando-florida-12-11-2026/event/2200645500EFAA8A",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -71421,13 +71404,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7784220",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7784220/Sabaton-tickets-Fri-Dec-11-2026-Hard-Rock-Live-Orlando",
     "stubhub_international_url": "https://www.stubhub.ie/sabaton-orlando-tickets-12-11-2026/event/107142116",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-03-05T16:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -77566,7 +77542,7 @@
     "vividseats_url": "https://www.vividseats.com/stella-lefty-tickets-montreal-mtelus-1-15-2027--concerts-pop/production/7473897",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/stella-lefty-long-way-home-tour-montreal-quebec-01-15-2027/event/310065139B293F7D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -77626,7 +77602,7 @@
       },
       {
         "name": "Offre Assise / Seated Offer",
-        "start": "2026-12-07T18:00:00Z",
+        "start": "2026-12-10T18:00:00Z",
         "end": "2027-01-16T03:00:00Z"
       }
     ],
@@ -81403,7 +81379,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-new-york-madison-square-garden-12-16-2026--theater-opera/production/6594354",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-new-york-new-york-12-16-2026/event/3B00643BDECD9556",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -81464,11 +81440,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/andrea-bocelli-new-york-tickets-12-16-2026/event/107083033",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7711523",
     "presales": [
-      {
-        "name": "VIP Packages",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-04T22:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-02-06T15:00:00Z",
@@ -99048,7 +99019,7 @@
     "vividseats_url": "https://www.vividseats.com/yuridia-tickets-reno-grand-theatre-at-grand-sierra-resort-2-6-2027/production/7531082",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-reno-nevada-02-06-2027/event/17006524E5C523D5",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -99111,7 +99082,8 @@
       }
     ],
     "organizer_names": [
-      "LIVE NATION MUSIC"
+      "LIVE NATION MUSIC",
+      "C3 FESTIVALS"
     ],
     "ticket_limit": 6,
     "genre": "Latin",
@@ -106182,7 +106154,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-hershey-pennsylvania-12-18-2026/event/020065188D2D8218",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -106233,11 +106205,6 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "T-Mobile Offer",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      },
       {
         "name": "$10 Off Trans-Siberian Orchestra Limited",
         "start": "2026-10-05T16:00:00Z",
@@ -162425,7 +162392,7 @@
     "city": "Brisbane",
     "country": "Australia",
     "venue": "Riverstage",
-    "datetime_iso": "2026-12-08T07:45:00Z",
+    "datetime_iso": "2026-12-08T07:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1300646AD48F6807",
     "ticketmaster_url": "https://www.ticketmaster.com.au/a-perfect-circle-brisbane-08-12-2026/event/1300646AD48F6807",
@@ -162433,7 +162400,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/a-perfect-circle-brisbane-08-12-2026/event/1300646AD48F6807",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -177899,7 +177866,7 @@
     "vividseats_url": "https://www.vividseats.com/greta-van-fleet-tickets-knoxville-thompson-boling-arena-at-food-city-center-3-13-2027/production/7642114",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-knoxville-tennessee-03-13-2027/event/1B006541692E4585",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -177956,6 +177923,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-15T14:00:00Z",
         "end": "2027-03-06T04:55:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -292064,7 +292036,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-birmingham-bjcc-concert-hall-12-5-2026--concerts-latin-music/production/6711178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-birmingham-alabama-12-05-2026/event/20006458C68AEF1B",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -292124,13 +292096,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-birmingham-tickets-12-5-2026/event/107162968",
     "organizer_names": [
       "ZAMORA LIVE"
-    ],
-    "presales": [
-      {
-        "name": "VIP Onsale",
-        "start": "2026-02-27T17:00:00Z",
-        "end": "2026-12-04T23:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Latin",
@@ -304750,7 +304715,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8259472",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8259472/Luke-Bryan-tickets-Sat-Dec-5-2026-Inn-Of-The-Mountain-Gods-Resort-Casino",
-    "genre": "Country"
+    "genre": "Country",
+    "ticketmaster_status_code": "postponed"
   },
   {
     "id": "tm-luke-bryan-2026-las-vegas-1avjz_agkws6gfv",
@@ -320733,7 +320699,7 @@
     "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-01-01-2027/event/1C00653D9D023EF4",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -320787,13 +320753,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "Mastercard Preferred Tickets",
-        "start": "2026-10-29T17:00:00Z",
-        "end": "2026-12-05T06:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Dance/Electronic"
@@ -328501,7 +328460,7 @@
     "vividseats_url": "https://www.vividseats.com/the-neighbourhood-tickets-montreal-bell-centre-4-27-2027--concerts-rock/production/7767734",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-montreal-quebec-04-27-2027/event/3100655A98812ADA",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -328564,6 +328523,11 @@
         "name": "Forfaits VIP Packages",
         "start": "2026-10-30T14:00:00Z",
         "end": "2027-04-21T02:00:00Z"
+      },
+      {
+        "name": "Offre Vue de Côté - Side View Offer",
+        "start": "2026-12-04T17:30:00Z",
+        "end": "2027-04-28T01:00:00Z"
       }
     ],
     "ticket_limit": 6,
@@ -328821,7 +328785,7 @@
     "vividseats_url": "https://www.vividseats.com/the-neighbourhood-tickets-raleigh-lenovo-center-5-4-2027--concerts-rock/production/7767726",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-neighbourhood-wourld-tour-ii-raleigh-north-carolina-05-04-2027/event/2D00655AC457A3B0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -328882,6 +328846,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-30T14:00:00Z",
         "end": "2027-04-28T02:00:00Z"
+      },
+      {
+        "name": "Side View Seating",
+        "start": "2026-12-04T16:30:00Z",
+        "end": "2027-05-05T00:00:00Z"
       }
     ],
     "ticket_limit": 6,
@@ -334041,7 +334010,7 @@
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-london-crystal-palace-park-7-3-2027/production/7620071",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/alex-warren-london-03-07-2027/event/37006523D82C9DCB",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -334102,9 +334071,9 @@
     "stubhub_international_url": "https://www.stubhub.ie/alex-warren-tickets-london-crystal-palace-park-3-7-2027/event/107671362",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294337/Alex-Warren-tickets-Sat-Jul-3-2027-Crystal-Palace-Park",
     "organizer_names": [
+      "LIVE NATION ON BEHALF OF CRYSTAL PALACE PARK LIVE",
       "FESTIVAL REPUBLIC LTD",
-      "LNM - VIP NATION UK",
-      "LIVE NATION ON BEHALF OF CRYSTAL PALACE PARK LIVE"
+      "LNM - VIP NATION UK"
     ],
     "ticket_limit": 6,
     "genre": "Pop"
@@ -345704,7 +345673,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-albany-new-york-12-11-2026/event/000064FEC7BC4C83",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345754,13 +345723,6 @@
     "ticketmaster_discovery_event_id": "k7vGF_2D6R7wd",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180371",
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180371/Lord-Huron-tickets-Fri-Dec-11-2026-Palace-Theatre-Albany"
@@ -346691,7 +346653,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-7-2027--concerts-country-and-folk/production/7382476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-07-2027/event/0F0064FFE1D63B4B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -346748,6 +346710,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-01T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-08T03:00:00Z"
       }
     ],
     "ticket_limit": 4,
@@ -346769,7 +346736,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-8-2027--concerts-country-and-folk/production/7382486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-08-2027/event/0F0064FFE1DB3B5C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -346826,6 +346793,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-02T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "ticket_limit": 4,
@@ -358350,7 +358322,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lady-a-this-winters-night-tour-gary-indiana-12-11-2026/event/050064BAC93EA4E7",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -358402,13 +358374,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8034630",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8034630/Lady-A-Country-Group-tickets-Fri-Dec-11-2026-Hard-Rock-Live-Northern-Indiana",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-12T15:00:00Z",
-        "end": "2026-12-04T23:00:00Z"
-      }
-    ],
     "ticket_limit": 8,
     "legal_age_enforced": true,
     "genre": "Country"
@@ -369721,7 +369686,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-columbia-township-auditorium-12-11-2026/production/7353364",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-columbia-south-carolina-12-11-2026/event/2D0064F6E351BAA9",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -369777,11 +369742,6 @@
       "LIVE NATION MUSIC"
     ],
     "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-07-31T14:00:00Z",
-        "end": "2026-12-05T04:55:00Z"
-      },
       {
         "name": "Ticket Deals Offer",
         "start": "2026-11-16T15:00:00Z",
@@ -429068,7 +429028,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-new-york-madison-square-garden-6-15-2027/production/7880091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -429130,11 +429090,6 @@
     ],
     "genre": "Metal",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-11-20T15:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      },
       {
         "name": "Citi® Strata Elite Preferred Tickets",
         "start": "2026-11-20T15:00:00Z",
@@ -446411,7 +446366,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-lexington-rupp-arena-2-12-2027/production/7921639",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-lexington-kentucky-02-12-2027/event/160065741626F4A3",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -446460,8 +446415,7 @@
     },
     "ticketmaster_discovery_event_id": "1FAOvPqvbJZ78A57",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -446486,7 +446440,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-lexington-rupp-arena-2-13-2027/production/7921641",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-lexington-kentucky-02-13-2027/event/16006574162BF4A7",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -446535,8 +446489,7 @@
     },
     "ticketmaster_discovery_event_id": "16pZk4VAxZAG8A5F",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -450949,7 +450902,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-19-2027--concerts-country-and-folk/production/7926372",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-birmingham-alabama-02-19-2027/event/20006577A3C826A8",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -450998,8 +450951,7 @@
     },
     "ticketmaster_discovery_event_id": "1AOZk4MGkeNweQI",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -451024,7 +450976,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-20-2027--concerts-country-and-folk/production/7926374",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-birmingham-alabama-02-20-2027/event/20006577A42626C4",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451073,8 +451025,7 @@
     },
     "ticketmaster_discovery_event_id": "1AOZk4MGke0axh7",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -451288,7 +451239,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-13-2027/production/7926437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-miami-florida-08-13-2027/event/0D0065716A581A54",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451344,8 +451295,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9Anpvtf",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451378,7 +451328,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-atlanta-mercedes-benz-stadium-8-17-2027/production/7926434",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-atlanta-georgia-08-17-2027/event/0E006574428E1D0E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451434,8 +451384,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9oeN-VC",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451468,7 +451417,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-26-2027/production/7926442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-26-2027/event/00006574EDE1A895",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451524,8 +451473,7 @@
     },
     "ticketmaster_discovery_event_id": "k7vGF_9KczQx4",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451557,7 +451505,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-28-2027/production/7926444",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-28-2027/event/00006577DE8DB9E3",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451613,8 +451561,7 @@
     },
     "ticketmaster_discovery_event_id": "k7vGF_9LrNhEN",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451646,7 +451593,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-chicago-soldier-field-9-3-2027/production/7926436",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-03-2027/event/04006574E5C2F911",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451702,8 +451649,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4VGkdPYR0o",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451736,7 +451682,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-7-2027--concerts-rock/production/7926466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-07-2027/event/10006577D4D6A6EF",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451771,8 +451717,7 @@
     },
     "ticketmaster_discovery_event_id": "1A8Zk4MGkdfgnhR",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC"
@@ -451803,7 +451748,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-9-2027--concerts-rock/production/7926470",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-09-2027/event/10006577D87CABC5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451838,8 +451783,7 @@
     },
     "ticketmaster_discovery_event_id": "1A8Zk4MGkdbL1RA",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC"
@@ -451870,7 +451814,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-14-2027/production/7926440",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-14-2027/event/01006572BD3F9C10",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -451926,8 +451870,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4wGkeW2yY8",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -451960,7 +451903,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-1-2027/production/7926432",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-01-2027/event/0A006573FEDD5364",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452016,8 +451959,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_92XM4u0",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -452050,7 +451992,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-2-2027/production/7926454",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-02-2027/event/0A0065733620A37C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452106,8 +452048,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_9GUF1uH",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -452140,7 +452081,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-las-vegas-nevada-10-09-2027/event/1700657477465F71",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452196,8 +452137,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_9oMoPZd8Fe",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -452230,7 +452170,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-santa-clara-california-10-15-2027/event/1C006573B3AF245A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452286,8 +452226,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9CSlwoQ",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -452320,7 +452259,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-vancouver-bc-place-stadium-10-18-2027/production/7926458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-vancouver-british-columbia-10-18-2027/event/11006574E577E70A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -452376,8 +452315,7 @@
     },
     "ticketmaster_discovery_event_id": "1AoZk4VGkdPqXj1",
     "timezone": "America/Vancouver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC"
@@ -456985,7 +456923,7 @@
     "vividseats_url": "https://www.vividseats.com/phoebe-bridgers-tickets-edinburgh-royal-highland-centre-8-25-2027/production/7938741",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/edinburgh-summer-sessions-phoebe-bridgers-edinburgh-25-08-2027/event/36006578F09CBC14",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -457020,37 +456958,14 @@
     },
     "ticketmaster_discovery_event_id": "1AUZk4zGkdYE5Yf",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "DF CONCERTS LIMITED",
       "GIGS IN SCOTLAND",
       "SUMMER SESSIONS"
     ],
     "ticket_limit": 6,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Gigs in Scotland Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Summer Sessions Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-illenium-2026-vail-z7r9jz1aaapj3",
@@ -458066,7 +457981,7 @@
     "city": "Bath",
     "country": "Great Britain",
     "venue": "Bath Forum",
-    "datetime_iso": "2027-03-12T19:00:00Z",
+    "datetime_iso": "2027-03-12T18:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "370064F0B49C1FD7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
@@ -458074,7 +457989,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461135,7 +461050,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-glasgow-14-04-2027/event/360064F8DF478A46",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461177,45 +461092,12 @@
     },
     "ticketmaster_discovery_event_id": "17uOv0G62NLoztk",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SCOTTISH EVENT CAMPUS LIMITED"
     ],
     "ticket_limit": 6,
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "OVO Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Priority from O2",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Gigs in Scotland Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Metropolis Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/teddy-swims-tickets-glasgow-ovo-hydro-arena-glasgow-14-4-2027/event/107686504"
   },
   {
@@ -461313,7 +461195,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-8-2027/production/7939391",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-06-2027/event/3500657ABBC28A30",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461369,16 +461251,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GknDYIIY",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8392537",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8392537/Backstreet-Boys-tickets-Tue-Jun-8-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-8-6-2027/event/107685199"
@@ -461399,7 +461273,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-9-2027--concerts-pop/production/7942981",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-09-06-2027/event/3500657ADCB6A92F",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461455,16 +461329,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkljcn0R",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8392538",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8392538/Backstreet-Boys-tickets-Wed-Jun-9-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-9-6-2027/event/107685200"
@@ -461485,7 +461351,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-11-2027--concerts-pop/production/7942983",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-11-06-2027/event/3500657AD7B2A59A",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461541,16 +461407,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl9inpQ",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8392539",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8392539/Backstreet-Boys-tickets-Fri-Jun-11-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-11-6-2027/event/107685201"
@@ -461571,7 +461429,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-12-2027--concerts-pop/production/7942985",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-12-06-2027/event/3500657ADA35A78F",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461627,16 +461485,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklQuQr2",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8392540",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8392540/Backstreet-Boys-tickets-Sat-Jun-12-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-12-6-2027/event/107685202"
@@ -461657,7 +461507,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/927203068?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461713,24 +461563,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1k0EFdvI",
     "timezone": "Europe/Vienna",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation Austria GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397280",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-vienna-ernst-happel-stadium-24-6-2027/event/107685206",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397280/Backstreet-Boys-tickets-Thu-Jun-24-2027-Ernst-Happel-Stadium"
@@ -461751,7 +461588,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1473672244?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461807,24 +461644,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16voS_wa7",
     "timezone": "Europe/Vienna",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation Austria GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397281",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-vienna-ernst-happel-stadium-25-6-2027/event/107686439",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397281/Backstreet-Boys-tickets-Fri-Jun-25-2027-Ernst-Happel-Stadium"
@@ -461845,7 +461669,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/backstreet-boys-into-the-millennium-homecoming-tickets/812937467?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461901,29 +461725,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kO30MoE",
     "timezone": "Europe/Amsterdam",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Mojo Concerts"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "MOJO Presale",
-        "start": "2026-12-03T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397285",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-2-7-2027/event/107685209",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397285/Backstreet-Boys-tickets-Fri-Jul-2-2027-Johan-Cruijff-Arena"
@@ -461944,7 +461750,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1569592047?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -461986,39 +461792,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZu3Z16v4tp3v6",
     "timezone": "Europe/Zurich",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation Schweiz AG"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Sunrise Priority Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Supercard/Scoop Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "TWINT Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-zurich-stadion-letzigrund-16-7-2027/event/107685207"
   },
   {
@@ -462037,7 +461815,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-23-2027/production/7945567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1275342546?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462093,34 +461871,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vague4k",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397291",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-hamburg-volksparkstadion-hamburg-23-7-2027/event/107685208",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397291/Backstreet-Boys-tickets-Fri-Jul-23-2027-Volksparkstadion"
@@ -462141,7 +461896,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-30-2027/production/7945632",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1333288702?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462197,34 +461952,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vGS1Fje",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397292",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-30-7-2027/event/107686441",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397292/Backstreet-Boys-tickets-Fri-Jul-30-2027-Allianz-Arena"
@@ -462245,7 +461977,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-31-2027/production/7945634",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/303960957?language=en-us",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462301,34 +462033,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kGdPOP9",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T09:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-01T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397294",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-31-7-2027/event/107685210",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397294/Backstreet-Boys-tickets-Sat-Jul-31-2027-Allianz-Arena"
@@ -462635,7 +462344,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-salt-lake-city-utah-04-10-2027/event/1E0065578CAE2FE4",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462707,16 +462416,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T16:00:00Z",
         "end": "2027-04-03T05:55:00Z"
-      },
-      {
-        "name": "2 For 1 Tickets",
-        "start": "2026-11-30T19:00:00Z",
-        "end": "2026-12-05T06:59:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-12-01T21:00:00Z",
-        "end": "2026-12-05T06:59:00Z"
       }
     ]
   },
@@ -462978,7 +462677,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-francisco-california-04-16-2027/event/1C006555C9F651AC",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -463045,11 +462744,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-04-09T06:55:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-26T01:00:00Z",
-        "end": "2026-12-05T07:59:00Z"
       }
     ]
   },
@@ -469166,7 +468860,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-scarborough-26-05-2027/event/350065699A03242D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469208,8 +468902,7 @@
     },
     "ticketmaster_discovery_event_id": "1ku8vPQ_GA1Zw8c",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "CUFFE & TAYLOR (NEW)"
     ],
@@ -469233,7 +468926,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-nottingham-28-05-2027/event/3500657BDD4CD2BC",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469275,20 +468968,12 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqKu1H",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
     "ticket_limit": 6,
-    "presales": [
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-nottingham-motorpoint-arena-nottingham-28-5-2027/event/107689508"
   },
   {
@@ -469307,7 +468992,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-london-29-05-2027/event/3500657BDDB0D31F",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469349,21 +469034,13 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkRqiuGL",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-london-the-o2-arena-29-5-2027/event/107689541",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
-    "ticket_limit": 6,
-    "presales": [
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ]
+    "ticket_limit": 6
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -469381,7 +469058,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-manchester-31-05-2027/event/37006564AF884003",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469423,35 +469100,12 @@
     },
     "ticketmaster_discovery_event_id": "1AMZk40GkeRx7Zd",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Co-op Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Fan Club Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-manchester-co-op-live-31-5-2027/event/107689570"
   },
   {
@@ -469470,7 +469124,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-the-rats-in-cardiff-01-06-2027/event/1F00656599093045",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469512,51 +469166,13 @@
     },
     "ticketmaster_discovery_event_id": "G5vHZ_pp_eKvA",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "CUFFE & TAYLOR (NEW)",
       "DEPOT MARKETING LIMITED"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Artist ViZ Fanclub Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Priority from O2",
-        "start": "2026-12-02T12:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Cuffe & Taylor Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Depot Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-cardiff-cardiff-castle-1-6-2027/event/107689598"
   },
   {
@@ -469575,7 +469191,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-smashing-pumpkins-glasgow-03-06-2027/event/3600657BBBF9ADA1",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469617,41 +469233,13 @@
     },
     "ticketmaster_discovery_event_id": "1AdbZ_9GkmDXQU-",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "DF CONCERTS LIMITED",
       "SCOTTISH EVENT CAMPUS LIMITED"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Presale",
-        "start": "2026-12-01T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "OVO Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Priority from O2",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "ViZ Fanclub Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Gigs in Scotland Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/the-smashing-pumpkins-tickets-glasgow-ovo-hydro-arena-glasgow-3-6-2027/event/107689599"
   },
   {
@@ -469670,7 +469258,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/the-smashing-pumpkins-belfast-05-06-2027/event/38006579DCE62D5E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469712,8 +469300,7 @@
     },
     "ticketmaster_discovery_event_id": "1AzZk4yGkdjyxgr",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "BELSONIC LTD"
     ],
@@ -469737,7 +469324,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/the-smashing-pumpkins--the-rats-in-a-cage-tour-tickets/1563051953",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469772,8 +469359,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZG2Z16v4NvoPK",
     "timezone": "Europe/Brussels",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation"
     ],
@@ -469795,7 +469381,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-tickets/395286804?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -469837,8 +469423,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kC41kO7",
     "timezone": "Europe/Amsterdam",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Mojo Concerts"
     ],
@@ -472763,7 +472348,7 @@
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-kansas-city-kauffman-stadium-5-14-2027--concerts-rock/production/7962195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-kansas-city-missouri-05-14-2027/event/0600657E970A5CC9",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472829,6 +472414,11 @@
     "presales": [
       {
         "name": "Foo Fighters Newsletter Artist Presale",
+        "start": "2026-12-08T16:00:00Z",
+        "end": "2026-12-09T04:00:00Z"
+      },
+      {
+        "name": "Foo Fighters Newsletter Presale",
         "start": "2026-12-08T16:00:00Z",
         "end": "2026-12-09T04:00:00Z"
       },
@@ -474329,7 +473919,7 @@
     "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-columbus-ohio-expo-center-and-state-fair-8-2-2027/production/7951661",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -474378,8 +473968,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_9OgG7l_qG",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398007",
@@ -475071,7 +474660,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-13-2027--concerts-pop/production/7951997",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-06-2027/event/3500657AE180AE34",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475127,16 +474716,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl-O1zV",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T13:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397361",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397361/Backstreet-Boys-tickets-Sun-Jun-13-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-6-2027/event/107690336"
@@ -475157,7 +474738,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-15-2027/production/7951895",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-06-2027/event/3500657AE44AB0C0",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475213,16 +474794,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkl03ldZ",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T13:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397362",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397362/Backstreet-Boys-tickets-Tue-Jun-15-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-15-6-2027/event/107690337"
@@ -475243,7 +474816,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-16-2027--concerts-pop/production/7951999",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-16-06-2027/event/3500657AE6B9B3F1",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475299,16 +474872,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklJmh2s",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T13:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397363",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397363/Backstreet-Boys-tickets-Wed-Jun-16-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-16-6-2027/event/107690338"
@@ -475329,7 +474894,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-18-2027--concerts-pop/production/7952001",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-18-06-2027/event/3500657AE953B706",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475385,16 +474950,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkltfDjk",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-01T13:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397364",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397364/Backstreet-Boys-tickets-Fri-Jun-18-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-18-6-2027/event/107690339"
@@ -475415,7 +474972,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-19-2027--concerts-pop/production/7979371",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-19-06-2027/event/3500657AEB37B8BA",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475464,16 +475021,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklluDxB",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-04T10:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404104/Backstreet-Boys-tickets-Sat-Jun-19-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-19-6-2027/event/107689814"
   },
@@ -475493,7 +475042,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-20-2027--concerts-pop/production/7979375",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-20-06-2027/event/3500657AED14BA34",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475542,16 +475091,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklcA5IV",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T12:00:00Z",
+    "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-04T10:00:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404105/Backstreet-Boys-tickets-Sun-Jun-20-2027-O2-Arena-London",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-20-6-2027/event/107690879"
   },
@@ -475571,7 +475112,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/backstreet-boys-into-the-millennium-homecoming-tickets/635409892?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475613,29 +475154,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kbg8ax3",
     "timezone": "Europe/Amsterdam",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Mojo Concerts"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-03T09:15:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-03T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "MOJO Presale",
-        "start": "2026-12-03T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-3-7-2027/event/107690870"
   },
   {
@@ -475654,7 +475177,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/backstreet-boys-into-the-millennium-homecoming-tickets/1591910772?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475696,39 +475219,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZu3Z16vpo08qw",
     "timezone": "Europe/Zurich",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation Schweiz AG"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Sunrise Priority Tickets",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Supercard/Scoop Prio Tickets",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      },
-      {
-        "name": "TWINT Prio Tickets",
-        "start": "2026-12-02T11:00:00Z",
-        "end": "2026-12-04T10:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-zurich-stadion-letzigrund-17-7-2027/event/107690657"
   },
   {
@@ -475747,7 +475242,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-24-2027/production/7961923",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/821163454?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475803,34 +475298,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kO-ANof",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399661",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399661/Backstreet-Boys-tickets-Sat-Jul-24-2027-Volksparkstadion",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-hamburg-volksparkstadion-hamburg-24-7-2027/event/107690660"
@@ -475851,7 +475323,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-8-1-2027/production/7961925",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1967088331?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -475907,34 +475379,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vPEeFGs",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-02T11:30:00Z",
-        "end": "2026-12-04T11:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399699",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399699/Backstreet-Boys-tickets-Sun-Aug-1-2027-Allianz-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-1-8-2027/event/107690661"
@@ -476216,7 +475665,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ella-langley-the-dandelion-tour-vancouver-british-columbia-03-18-2027/event/11006582C3B48CEE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -476269,7 +475718,11 @@
     "public_onsale_at": "2026-12-10T19:00:00Z",
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402533",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402533/Ella-Langley-tickets-Thu-Mar-18-2027-Rogers-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402533/Ella-Langley-tickets-Thu-Mar-18-2027-Rogers-Arena",
+    "organizer_names": [
+      "AEG LIVE (CANADA)"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-ella-langley-2027-portland-vvg1hz_b6duuvf",
@@ -476287,7 +475740,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-portland-moda-center-3-19-2027--concerts-country-and-folk/production/7973535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-portland-oregon-03-19-2027/event/0F006581C3DB6054",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -476348,6 +475801,16 @@
         "name": "VIP Packages Onsale",
         "start": "2026-12-10T19:00:00Z",
         "end": "2027-03-13T06:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-03-20T03:00:00Z"
+      },
+      {
+        "name": "Registration Onsale Preferred Seating",
+        "start": "2026-12-10T19:00:00Z",
+        "end": "2027-03-20T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402503",
@@ -476369,7 +475832,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-tacoma-tacoma-dome-3-20-2027--concerts-country-and-folk/production/7973542",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tacoma-washington-03-20-2027/event/0F006582ADA27CD2",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -476426,7 +475889,19 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402504",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402504/Ella-Langley-tickets-Sat-Mar-20-2027-Tacoma-Dome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402504/Ella-Langley-tickets-Sat-Mar-20-2027-Tacoma-Dome",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-14T06:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-21T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-sacramento-g5vyz_b52esfm",
@@ -476444,7 +475919,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-sacramento-golden-1-center-3-25-2027--concerts-country-and-folk/production/7973546",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-sacramento-california-03-25-2027/event/1C006582CF0B122E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -476501,7 +475976,29 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402506",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402506/Ella-Langley-tickets-Thu-Mar-25-2027-Golden-1-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402506/Ella-Langley-tickets-Thu-Mar-25-2027-Golden-1-Center",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-19T05:00:00Z"
+      },
+      {
+        "name": "Preferred Seating Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-26T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-26T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale Preferred Seating",
+        "start": "2026-12-10T21:00:00Z",
+        "end": "2027-03-26T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv",
@@ -476993,7 +476490,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-milwaukee-fiserv-forum-4-24-2027--concerts-country-and-folk/production/7973568",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-milwaukee-wisconsin-04-24-2027/event/07006582B4645D8D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477050,7 +476547,29 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402519",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402519/Ella-Langley-tickets-Sat-Apr-24-2027-Fiserv-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402519/Ella-Langley-tickets-Sat-Apr-24-2027-Fiserv-Forum",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-18T03:00:00Z"
+      },
+      {
+        "name": "Preferred Seating",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-25T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-25T02:00:00Z"
+      },
+      {
+        "name": "Regristration Onsale Preferred Seating",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-25T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -477390,7 +476909,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-indianapolis-gainbridge-fieldhouse-6-11-2027--concerts-country-and-folk/production/7973588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-indianapolis-indiana-06-11-2027/event/05006581C24314B3",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477447,7 +476966,19 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402530",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402530/Ella-Langley-tickets-Fri-Jun-11-2027-Gainbridge-Fieldhouse"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402530/Ella-Langley-tickets-Fri-Jun-11-2027-Gainbridge-Fieldhouse",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-06-05T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-06-12T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -477540,7 +477071,7 @@
     "vividseats_url": "https://www.vividseats.com/chris-stapleton-tickets-milwaukee-henry-maier-festival-park---american-family-insurance-amphitheater-7-2-2027/production/7945207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477575,8 +477106,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1A6Zk4zGkdEok0F",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SUMMERFEST PRODUCTIONS"
     ],
@@ -477895,7 +477425,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-edmonton-alberta-04-07-2027/event/1100656C9FE55E42",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477944,8 +477474,7 @@
     },
     "ticketmaster_discovery_event_id": "1Av7Z_pGkwLy4ye",
     "timezone": "America/Edmonton",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -477973,7 +477502,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478022,8 +477551,7 @@
     },
     "ticketmaster_discovery_event_id": "1AoZk4MGke0rJ_m",
     "timezone": "America/Winnipeg",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "AEG LIVE (CANADA)",
@@ -478058,7 +477586,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478100,8 +477628,7 @@
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkeDyzCE",
     "timezone": "America/Winnipeg",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "AEG LIVE (CANADA)",
@@ -478135,7 +477662,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-montreal-quebec-04-21-2027/event/31006574B5D7BD85",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478184,8 +477711,7 @@
     },
     "ticketmaster_discovery_event_id": "1AsZk4VGkeggDUA",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "EVENKO CO-PRO WITH LIVE NATION",
       "LIVE NATION CANADA (LN)",
@@ -478213,7 +477739,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478248,8 +477774,7 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_pGkzC_01m",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -478275,7 +477800,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478310,8 +477835,7 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_9GkVAzuyw",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -478337,7 +477861,7 @@
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478372,8 +477896,7 @@
     },
     "ticketmaster_discovery_event_id": "1Ad7Z_pGkzGxGgb",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -478399,7 +477922,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-chicago-soldier-field-9-4-2027/production/7969400",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-04-2027/event/04006579B8A25B00",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478448,8 +477971,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkezIPiZ",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -478481,7 +478003,7 @@
     "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-halifax-piece-hall-6-28-2027/production/7950793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-halifax-28-06-2027/event/3500656CF5E882AC",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478523,45 +478045,12 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_pGkSgBF1i",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "CUFFE & TAYLOR (NEW)"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Club 1779 Members Presale",
-        "start": "2026-12-02T08:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Cuffe & Taylor Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/dermot-kennedy-tickets-halifax-piece-hall-halifax-28-6-2027/event/107690351"
   },
   {
@@ -478580,7 +478069,7 @@
     "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-6-29-2027/production/7950835",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-scarborough-29-06-2027/event/35006577A77C41E4",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478622,40 +478111,12 @@
     },
     "ticketmaster_discovery_event_id": "1AgZk4MGkeEL760",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "CUFFE & TAYLOR (NEW)"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Cuffe & Taylor Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-29-6-2027/event/107690354"
   },
   {
@@ -478674,7 +478135,7 @@
     "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-cardiff-cardiff-castle-7-1-2027/production/7950658",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-with-special-guest-aaron-cardiff-01-07-2027/event/1F0065652D74C52B",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478716,46 +478177,13 @@
     },
     "ticketmaster_discovery_event_id": "G5vHZ_pfcqGfl",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "CUFFE & TAYLOR (NEW)",
       "DEPOT MARKETING LIMITED"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Cuffe & Taylor Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Depot Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/dermot-kennedy-tickets-cardiff-cardiff-castle-1-7-2027/event/107690356"
   },
   {
@@ -478774,7 +478202,7 @@
     "vividseats_url": "https://www.vividseats.com/dermot-kennedy-tickets-london-crystal-palace-park-7-2-2027/production/7950620",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478816,41 +478244,14 @@
     },
     "ticketmaster_discovery_event_id": "1AMZk4SGkd7fyb3",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
+      "LIVE NATION ON BEHALF OF CRYSTAL PALACE PARK LIVE",
       "FESTIVAL REPUBLIC LTD",
       "PINK MOON LTD"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Priority from O2",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Festival Republic Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Live Nation Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/dermot-kennedy-tickets-london-crystal-palace-park-2-7-2027/event/107690358"
   },
   {
@@ -478869,7 +478270,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/bon-jovi-forever-tour-tickets/649527008?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -478925,34 +478326,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1k_afEZF",
     "timezone": "Europe/Amsterdam",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Mojo Concerts"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Fanclub Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "MOJO Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397571",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397571/Bon-Jovi-tickets-Tue-Jun-1-2027-Goffertpark",
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-nijmegen-goffertpark-1-6-2027/event/107689663"
@@ -478973,7 +478351,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -479029,29 +478407,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kfvuUba",
     "timezone": "Europe/Vienna",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation Austria GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Fan Club Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397569",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397569/Bon-Jovi-tickets-Fri-Jun-11-2027-Ernst-Happel-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-vienna-ernst-happel-stadium-11-6-2027/event/107690362"
@@ -479072,7 +478432,7 @@
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-16-2027--concerts-rock/production/7952019",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -479128,39 +478488,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1k4M_JOp",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Fanclub Presale",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "PayPal Prio Tickets",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Telekom Prio Tickets",
-        "start": "2026-12-02T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T09:00:00Z",
-        "end": "2026-12-04T08:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397567",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397567/Bon-Jovi-tickets-Wed-Jun-16-2027-Allianz-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-munich-allianz-arena-16-6-2027/event/107690361"
@@ -479181,7 +478513,7 @@
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-18-2027/production/7978495",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -479223,8 +478555,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kpF4b79",
     "timezone": "Europe/Berlin",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T09:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Live Nation GmbH"
     ],
@@ -479697,7 +479028,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -479761,7 +479092,11 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AEG LIVE (CANADA)"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on",
@@ -480085,7 +479420,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -480165,7 +479500,10 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP",
+    "organizer_names": [
+      "AEG LIVE"
+    ]
   },
   {
     "id": "tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun",
@@ -480387,7 +479725,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-george-gorge-amphitheatre-6-11-2027/production/7962518",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -480431,9 +479769,19 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-05-15T05:00:00Z"
       }
     ]
   },
@@ -481427,7 +480775,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481462,8 +480810,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906obZdC1C",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481483,7 +480830,7 @@
     "vividseats_url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-5-7-2027/production/7956059",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481518,8 +480865,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvVZAGaCG6",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481539,7 +480885,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481574,8 +480920,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906fFZdCuF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481595,7 +480940,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481630,8 +480975,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_9064IZdCCF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481651,7 +480995,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481686,8 +481030,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvgZAGaC82",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481707,7 +481050,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481742,8 +481085,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906bFZd2Ad",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481763,7 +481105,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481798,8 +481140,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906_bZd2A2",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481819,7 +481160,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481854,8 +481195,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA5a26u",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481875,7 +481215,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481910,8 +481250,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA8a2FC",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481931,7 +481270,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481966,8 +481305,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906qbZd215",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -481987,7 +481325,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482022,8 +481360,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA5a25k",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -482043,7 +481380,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482078,8 +481415,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA8a2GG",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -482099,7 +481435,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/interpol-sesto-san-giovanni-07-07-2027/event/kn7oqdofy6ft",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482134,8 +481470,7 @@
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1ddA",
     "timezone": "Europe/Rome",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T11:00:00Z",
+    "status": "on-sale",
     "genre": "Rock"
   },
   {
@@ -482154,7 +481489,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-windsor-the-colosseum-at-caesars-windsor-7-3-2027/production/7945407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482189,24 +481524,13 @@
     },
     "ticketmaster_discovery_event_id": "1avZZ_9O6uvZd56e",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Social Presale",
-        "start": "2026-12-03T15:00:00Z",
-        "end": "2026-12-04T14:45:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T15:00:00Z",
-        "end": "2026-12-04T14:45:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-12-04T15:00:00Z",
@@ -482230,7 +481554,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-johnson-tickets-wichita-intrust-bank-arena-4-16-2027/production/7953572",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482290,6 +481614,11 @@
         "end": "2026-12-11T04:00:00Z"
       },
       {
+        "name": "CEN Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
         "name": "Radio Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
@@ -482319,7 +481648,7 @@
     "vividseats_url": "https://www.vividseats.com/yg---keenon-jackson-tickets-inglewood-intuit-dome-2-11-2027/production/7969420",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482368,29 +481697,13 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpvGkdSAiq2",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
     "genre": "Hip-Hop/Rap",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-03T18:00:00Z",
-        "end": "2026-12-04T07:59:00Z"
-      },
-      {
-        "name": "Intuit Dome Presale",
-        "start": "2026-12-03T18:00:00Z",
-        "end": "2026-12-04T07:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-03T18:00:00Z",
-        "end": "2026-12-04T07:59:00Z"
-      },
       {
         "name": "VIP Packages Onsale",
         "start": "2026-12-04T18:00:00Z",
@@ -482416,7 +481729,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.no/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna--vildhjarta-tickets/307301958?language=en-us",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482451,29 +481764,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZb_Z1kG6GvPb",
     "timezone": "Europe/Oslo",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Luger Norway AS (i OS)"
     ],
-    "genre": "Alternative",
-    "presales": [
-      {
-        "name": "Artist Presale (Third Party)",
-        "start": "2026-12-01T13:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-02T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      },
-      {
-        "name": "Luger Presale",
-        "start": "2026-12-03T10:00:00Z",
-        "end": "2026-12-04T09:00:00Z"
-      }
-    ]
+    "genre": "Alternative"
   },
   {
     "id": "tm-mat-kearney-2027-greenville-z7r9jz1aaap0o",

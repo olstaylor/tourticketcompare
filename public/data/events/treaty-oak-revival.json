@@ -658,7 +658,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -722,7 +722,11 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AEG LIVE (CANADA)"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on",
@@ -1046,7 +1050,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1126,7 +1130,10 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP",
+    "organizer_names": [
+      "AEG LIVE"
+    ]
   },
   {
     "id": "tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun",
@@ -1348,7 +1355,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-george-gorge-amphitheatre-6-11-2027/production/7962518",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1392,9 +1399,19 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-05-15T05:00:00Z"
       }
     ]
   },

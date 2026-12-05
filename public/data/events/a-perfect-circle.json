@@ -81,7 +81,7 @@
     "city": "Brisbane",
     "country": "Australia",
     "venue": "Riverstage",
-    "datetime_iso": "2026-12-08T07:45:00Z",
+    "datetime_iso": "2026-12-08T07:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1300646AD48F6807",
     "ticketmaster_url": "https://www.ticketmaster.com.au/a-perfect-circle-brisbane-08-12-2026/event/1300646AD48F6807",
@@ -89,7 +89,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/a-perfect-circle-brisbane-08-12-2026/event/1300646AD48F6807",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

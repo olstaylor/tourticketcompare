@@ -768,7 +768,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-new-york-madison-square-garden-12-16-2026--theater-opera/production/6594354",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-new-york-new-york-12-16-2026/event/3B00643BDECD9556",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -829,11 +829,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/andrea-bocelli-new-york-tickets-12-16-2026/event/107083033",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7711523",
     "presales": [
-      {
-        "name": "VIP Packages",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-04T22:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-02-06T15:00:00Z",

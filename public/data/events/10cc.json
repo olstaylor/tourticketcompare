@@ -595,7 +595,7 @@
     "city": "Bath",
     "country": "Great Britain",
     "venue": "Bath Forum",
-    "datetime_iso": "2027-03-12T19:00:00Z",
+    "datetime_iso": "2027-03-12T18:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "370064F0B49C1FD7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
@@ -603,7 +603,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

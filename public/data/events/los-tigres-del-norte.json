@@ -649,7 +649,7 @@
     "vividseats_url": "https://www.vividseats.com/los-tigres-del-norte-tickets-birmingham-bjcc-concert-hall-12-5-2026--concerts-latin-music/production/6711178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/los-tigres-del-norte-birmingham-alabama-12-05-2026/event/20006458C68AEF1B",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -709,13 +709,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-birmingham-tickets-12-5-2026/event/107162968",
     "organizer_names": [
       "ZAMORA LIVE"
-    ],
-    "presales": [
-      {
-        "name": "VIP Onsale",
-        "start": "2026-02-27T17:00:00Z",
-        "end": "2026-12-04T23:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Latin",

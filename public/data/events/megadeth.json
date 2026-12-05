@@ -2402,7 +2402,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-new-york-madison-square-garden-6-15-2027/production/7880091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2464,11 +2464,6 @@
     ],
     "genre": "Metal",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-11-20T15:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      },
       {
         "name": "Citi® Strata Elite Preferred Tickets",
         "start": "2026-11-20T15:00:00Z",

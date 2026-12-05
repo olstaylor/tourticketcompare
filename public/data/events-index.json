@@ -9074,7 +9074,7 @@
     "country": "United States Of America",
     "city": "Salt Lake City",
     "venue": "Delta Center",
-    "datetime_iso": "2026-11-14T03:00:00Z",
+    "datetime_iso": "2027-03-23T02:00:00Z",
     "timezone": "America/Denver",
     "tour_name": "",
     "status": "on-sale"
@@ -26318,7 +26318,7 @@
     "country": "Australia",
     "city": "Brisbane",
     "venue": "Riverstage",
-    "datetime_iso": "2026-12-08T07:45:00Z",
+    "datetime_iso": "2026-12-08T07:30:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "",
     "status": "on-sale"
@@ -71465,7 +71465,7 @@
     "datetime_iso": "2027-02-13T01:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-lexington-16pzk4vaxzag8a5f",
@@ -71477,7 +71477,7 @@
     "datetime_iso": "2027-02-14T01:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-tom-jones-2027-tramore-rd-cork-1abzk4ygkdk8vmb",
@@ -72305,7 +72305,7 @@
     "datetime_iso": "2027-02-20T02:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-birmingham-1aozk4mgke0axh7",
@@ -72317,7 +72317,7 @@
     "datetime_iso": "2027-02-21T02:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-elevation-worship-2027-portland-vvg1hz_3xxsikj",
@@ -72365,7 +72365,7 @@
     "datetime_iso": "2027-08-13T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-atlanta-vvg1zz_9oen-vc",
@@ -72377,7 +72377,7 @@
     "datetime_iso": "2027-08-17T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-east-rutherford-k7vgf_9kczqx4",
@@ -72389,7 +72389,7 @@
     "datetime_iso": "2027-08-26T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-east-rutherford-k7vgf_9lrnhen",
@@ -72401,7 +72401,7 @@
     "datetime_iso": "2027-08-28T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-chicago-vv1a7zk4vgkdpyr0o",
@@ -72413,7 +72413,7 @@
     "datetime_iso": "2027-09-04T00:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-toronto-1a8zk4mgkdfgnhr",
@@ -72425,7 +72425,7 @@
     "datetime_iso": "2027-09-07T23:30:00Z",
     "timezone": "America/Toronto",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-toronto-1a8zk4mgkdbl1ra",
@@ -72437,7 +72437,7 @@
     "datetime_iso": "2027-09-09T23:30:00Z",
     "timezone": "America/Toronto",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-foxborough-vv1avzk4wgkew2yy8",
@@ -72449,7 +72449,7 @@
     "datetime_iso": "2027-09-14T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-inglewood-vvg1iz_92xm4u0",
@@ -72461,7 +72461,7 @@
     "datetime_iso": "2027-10-02T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-inglewood-vvg1iz_9guf1uh",
@@ -72473,7 +72473,7 @@
     "datetime_iso": "2027-10-03T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-las-vegas-1avjz_9omopzd8fe",
@@ -72485,7 +72485,7 @@
     "datetime_iso": "2027-10-10T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-santa-clara-g5vyz_9cslwoq",
@@ -72497,7 +72497,7 @@
     "datetime_iso": "2027-10-16T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-vancouver-1aozk4vgkdpqxj1",
@@ -72509,7 +72509,7 @@
     "datetime_iso": "2027-10-19T02:30:00Z",
     "timezone": "America/Vancouver",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dermot-kennedy-2027-tampa-vvg1vz_6l1oil8",
@@ -73205,7 +73205,7 @@
     "datetime_iso": "2027-08-25T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-illenium-2026-vail-z7r9jz1aaapj3",
@@ -73406,7 +73406,7 @@
     "country": "Great Britain",
     "city": "Bath",
     "venue": "Bath Forum",
-    "datetime_iso": "2027-03-12T19:00:00Z",
+    "datetime_iso": "2027-03-12T18:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -73937,7 +73937,7 @@
     "datetime_iso": "2027-04-14T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "The UGLY Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-steve-lacy-2027-london-1ku8vpqdgagp_zi",
@@ -73961,7 +73961,7 @@
     "datetime_iso": "2027-06-08T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkljcn0r",
@@ -73973,7 +73973,7 @@
     "datetime_iso": "2027-06-09T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkl9inpq",
@@ -73985,7 +73985,7 @@
     "datetime_iso": "2027-06-11T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklquqr2",
@@ -73997,7 +73997,7 @@
     "datetime_iso": "2027-06-12T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-vienna-z698xz5rz1k0efdvi",
@@ -74009,7 +74009,7 @@
     "datetime_iso": "2027-06-24T18:00:00Z",
     "timezone": "Europe/Vienna",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-vienna-z698xz5rz16vos_wa7",
@@ -74021,7 +74021,7 @@
     "datetime_iso": "2027-06-25T18:00:00Z",
     "timezone": "Europe/Vienna",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-amsterdam-z698xzbpz1ko30moe",
@@ -74033,7 +74033,7 @@
     "datetime_iso": "2027-07-02T18:00:00Z",
     "timezone": "Europe/Amsterdam",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-zurich-z698xzu3z16v4tp3v6",
@@ -74045,7 +74045,7 @@
     "datetime_iso": "2027-07-16T18:00:00Z",
     "timezone": "Europe/Zurich",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-hamburg-z698xzc2z16vague4k",
@@ -74057,7 +74057,7 @@
     "datetime_iso": "2027-07-23T18:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-munich-z698xzc2z16vgs1fje",
@@ -74069,7 +74069,7 @@
     "datetime_iso": "2027-07-30T18:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-munich-z698xzc2z1kgdpop9",
@@ -74081,7 +74081,7 @@
     "datetime_iso": "2027-07-31T18:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-jesse-joy-2026-ciudad-de-mexico-g5dvz_k3fnvkj",
@@ -75185,7 +75185,7 @@
     "datetime_iso": "2027-05-26T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Rats in a Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-nottingham-1adfz_9gkrqku1h",
@@ -75197,7 +75197,7 @@
     "datetime_iso": "2027-05-28T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Rats In A Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl",
@@ -75209,7 +75209,7 @@
     "datetime_iso": "2027-05-29T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Rats In A Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd",
@@ -75221,7 +75221,7 @@
     "datetime_iso": "2027-05-31T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva",
@@ -75233,7 +75233,7 @@
     "datetime_iso": "2027-06-01T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Rats In A Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu-",
@@ -75245,7 +75245,7 @@
     "datetime_iso": "2027-06-03T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr",
@@ -75257,7 +75257,7 @@
     "datetime_iso": "2027-06-05T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-forest-brussels-z698xzg2z16v4nvopk",
@@ -75269,7 +75269,7 @@
     "datetime_iso": "2027-06-16T16:30:00Z",
     "timezone": "Europe/Brussels",
     "tour_name": "The Rats in a Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7",
@@ -75281,7 +75281,7 @@
     "datetime_iso": "2027-06-18T17:00:00Z",
     "timezone": "Europe/Amsterdam",
     "tour_name": "The Rats In A Cage Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-tom-jones-2027-abu-dhabi-z698xz52z16vzso4qd",
@@ -76013,7 +76013,7 @@
     "datetime_iso": "2027-08-02T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dinosaur-jr-2027-kansas-city-z7r9jz1aaas--",
@@ -76121,7 +76121,7 @@
     "datetime_iso": "2027-06-13T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkl03ldz",
@@ -76133,7 +76133,7 @@
     "datetime_iso": "2027-06-15T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkljmh2s",
@@ -76145,7 +76145,7 @@
     "datetime_iso": "2027-06-16T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkltfdjk",
@@ -76157,7 +76157,7 @@
     "datetime_iso": "2027-06-18T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklludxb",
@@ -76169,7 +76169,7 @@
     "datetime_iso": "2027-06-19T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklca5iv",
@@ -76181,7 +76181,7 @@
     "datetime_iso": "2027-06-20T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-amsterdam-z698xzbpz1kbg8ax3",
@@ -76193,7 +76193,7 @@
     "datetime_iso": "2027-07-03T18:00:00Z",
     "timezone": "Europe/Amsterdam",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-zurich-z698xzu3z16vpo08qw",
@@ -76205,7 +76205,7 @@
     "datetime_iso": "2027-07-17T18:00:00Z",
     "timezone": "Europe/Zurich",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-hamburg-z698xzc2z1ko-anof",
@@ -76217,7 +76217,7 @@
     "datetime_iso": "2027-07-24T18:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-munich-z698xzc2z16vpeefgs",
@@ -76229,7 +76229,7 @@
     "datetime_iso": "2027-08-01T18:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwmfh8",
@@ -76481,7 +76481,7 @@
     "datetime_iso": "2027-07-03T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-omaha-vv17bz_9gkd3udys",
@@ -76541,7 +76541,7 @@
     "datetime_iso": "2027-04-08T01:00:00Z",
     "timezone": "America/Edmonton",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m",
@@ -76553,7 +76553,7 @@
     "datetime_iso": "2027-04-10T01:00:00Z",
     "timezone": "America/Winnipeg",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozkpegkedyzce",
@@ -76565,7 +76565,7 @@
     "datetime_iso": "2027-04-11T01:00:00Z",
     "timezone": "America/Winnipeg",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-montreal-1aszk4vgkeggdua",
@@ -76577,7 +76577,7 @@
     "datetime_iso": "2027-04-22T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-toronto-1avzz_pgkzc_01m",
@@ -76589,7 +76589,7 @@
     "datetime_iso": "2027-04-22T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-toronto-1avzz_9gkvazuyw",
@@ -76601,7 +76601,7 @@
     "datetime_iso": "2027-04-23T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ty-myers-2027-ottawa-1ad7z_pgkzgxggb",
@@ -76613,7 +76613,7 @@
     "datetime_iso": "2027-04-24T23:00:00Z",
     "timezone": "America/Toronto",
     "tour_name": "The Legal Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-chicago-vv1a7zk4ygkezipiz",
@@ -76625,7 +76625,7 @@
     "datetime_iso": "2027-09-05T00:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dermot-kennedy-2027-halifax-1adfz_pgksgbf1i",
@@ -76637,7 +76637,7 @@
     "datetime_iso": "2027-06-28T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dermot-kennedy-2027-scarborough-1agzk4mgkeel760",
@@ -76649,7 +76649,7 @@
     "datetime_iso": "2027-06-29T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dermot-kennedy-2027-cardiff-g5vhz_pfcqgfl",
@@ -76661,7 +76661,7 @@
     "datetime_iso": "2027-07-01T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dermot-kennedy-2027-london-1amzk4sgkd7fyb3",
@@ -76673,7 +76673,7 @@
     "datetime_iso": "2027-07-02T12:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bon-jovi-2027-nijmegen-z698xzbpz1k_afezf",
@@ -76685,7 +76685,7 @@
     "datetime_iso": "2027-06-01T17:00:00Z",
     "timezone": "Europe/Amsterdam",
     "tour_name": "Forever Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kfvuuba",
@@ -76697,7 +76697,7 @@
     "datetime_iso": "2027-06-11T17:00:00Z",
     "timezone": "Europe/Vienna",
     "tour_name": "Forever Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1k4m_jop",
@@ -76709,7 +76709,7 @@
     "datetime_iso": "2027-06-16T17:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "Forever Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1kpf4b79",
@@ -76721,7 +76721,7 @@
     "datetime_iso": "2027-06-18T17:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "Forever Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bon-jovi-2027-washington-1avfz_9gkdxyda6",
@@ -77021,7 +77021,7 @@
     "datetime_iso": "2027-05-07T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6",
@@ -77033,7 +77033,7 @@
     "datetime_iso": "2027-05-08T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906ffzdcuf",
@@ -77045,7 +77045,7 @@
     "datetime_iso": "2027-05-09T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_9064izdccf",
@@ -77057,7 +77057,7 @@
     "datetime_iso": "2027-05-14T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvgzagac82",
@@ -77069,7 +77069,7 @@
     "datetime_iso": "2027-05-15T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906bfzd2ad",
@@ -77081,7 +77081,7 @@
     "datetime_iso": "2027-05-16T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906_bzd2a2",
@@ -77093,7 +77093,7 @@
     "datetime_iso": "2027-06-11T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza5a26u",
@@ -77105,7 +77105,7 @@
     "datetime_iso": "2027-06-12T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza8a2fc",
@@ -77117,7 +77117,7 @@
     "datetime_iso": "2027-06-13T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906qbzd215",
@@ -77129,7 +77129,7 @@
     "datetime_iso": "2027-06-18T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza5a25k",
@@ -77141,7 +77141,7 @@
     "datetime_iso": "2027-06-19T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza8a2gg",
@@ -77153,7 +77153,7 @@
     "datetime_iso": "2027-06-20T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-interpol-2027-sesto-san-giovanni-zg9rmiynyz1dda",
@@ -77165,7 +77165,7 @@
     "datetime_iso": "2027-07-07T19:00:00Z",
     "timezone": "Europe/Rome",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-windsor-1avzz_9o6uvzd56e",
@@ -77177,7 +77177,7 @@
     "datetime_iso": "2027-07-04T00:00:00Z",
     "timezone": "America/Toronto",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-cody-johnson-2027-wichita-vv17bz_9gkyhowkl",
@@ -77201,7 +77201,7 @@
     "datetime_iso": "2027-02-12T04:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "THE GENTLEMEN'S CLUB TOUR",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-meshuggah-2027-oslo-z698xzb_z1kg6gvpb",
@@ -77213,7 +77213,7 @@
     "datetime_iso": "2027-08-27T17:30:00Z",
     "timezone": "Europe/Oslo",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-mat-kearney-2027-greenville-z7r9jz1aaap0o",

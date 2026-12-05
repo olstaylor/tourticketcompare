@@ -1776,7 +1776,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-austin-moody-center-atx-12-11-2026--concerts-pop/production/7347458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1837,11 +1837,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164672/Tyla-tickets-Fri-Dec-11-2026-Moody-Center-ATX",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-austin-tickets-12-11-2026/event/107460140",
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T15:00:00Z",
-        "end": "2026-12-05T04:00:00Z"
-      },
       {
         "name": "2 for 1 Tickets Offer",
         "start": "2026-11-27T06:00:00Z",

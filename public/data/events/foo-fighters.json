@@ -1034,7 +1034,7 @@
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-kansas-city-kauffman-stadium-5-14-2027--concerts-rock/production/7962195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-kansas-city-missouri-05-14-2027/event/0600657E970A5CC9",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1100,6 +1100,11 @@
     "presales": [
       {
         "name": "Foo Fighters Newsletter Artist Presale",
+        "start": "2026-12-08T16:00:00Z",
+        "end": "2026-12-09T04:00:00Z"
+      },
+      {
+        "name": "Foo Fighters Newsletter Presale",
         "start": "2026-12-08T16:00:00Z",
         "end": "2026-12-09T04:00:00Z"
       },

@@ -1151,5 +1151,59 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397564",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397564/Bon-Jovi-tickets-Sat-Jul-17-2027-Nationals-Park",
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-washington-tickets-7-17-2027/event/107690365"
+  },
+  {
+    "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kqb7-zk",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Vienna",
+    "country": "Austria",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-06-13T17:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "698121013",
+    "ticketmaster_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "698121013",
+        "discovery_event_id": "Z698xZ5rZ1kQb7-ZK",
+        "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ5rZ1kQb7-ZK",
+    "timezone": "Europe/Vienna",
+    "status": "announced",
+    "public_onsale_at": "2026-12-07T09:00:00Z"
   }
 ]

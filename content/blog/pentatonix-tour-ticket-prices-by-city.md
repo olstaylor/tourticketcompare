@@ -2,9 +2,9 @@
 title: "Pentatonix tour tickets: listed prices city by city"
 seo_title: "Pentatonix tour ticket prices by city"
 description: "Pentatonix tour: the next date in 13 cities, $25.30 in North Little Rock at the low end, $117.30 in Lubbock at the high end."
-summary: "TicketNetwork's lowest listed price for the next Pentatonix date in each of 13 cities, each figure with the time it was captured. Snapshots 4 December 2026."
+summary: "TicketNetwork's lowest listed price for the next Pentatonix date in each of 13 cities, each figure with the time it was captured. Snapshots 5 December 2026."
 date: 2026-10-24
-updated: 2026-12-04
+updated: 2026-12-05
 status: published
 tags:
   - tour-data
@@ -14,25 +14,25 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Pentatonix's Christmas in the City Tour has 13 dates that TourTicketCompare tracks. In the United States, 13 cities had a recent listed price on TicketNetwork. The next date in North Little Rock was listed at $25.30 at the low end, and the next date in Lubbock at $117.30 at the high end, 4.6 times as much. The median city was listed at $64.40.
+Pentatonix's Christmas in the City Tour has 13 dates that TourTicketCompare tracks. In the United States, 13 cities had a recent listed price on TicketNetwork. The next date in North Little Rock was listed at $25.30 at the low end, and the next date in Lubbock at $117.30 at the high end, 4.6 times as much. The median city was listed at $70.15.
 
 ## Pentatonix ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $25.30 | TicketNetwork | 4 December, 16:26 UTC |
-| [Columbia](/artists/pentatonix/tickets/columbia-united-states) | 5 December 2026 | Colonial Life Arena | $42.55 | TicketNetwork | 4 December, 19:55 UTC |
-| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 | Moody Center ATX | $43.70 | TicketNetwork | 4 December, 16:26 UTC |
-| [Nashville](/artists/pentatonix/tickets/nashville-united-states) | 9 December 2026 | Bridgestone Arena | $43.70 | TicketNetwork | 4 December, 16:26 UTC |
-| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 | Desert Diamond Arena | $46 | TicketNetwork | 4 December, 16:26 UTC |
-| [Atlanta](/artists/pentatonix/tickets/atlanta-united-states) | 10 December 2026 | State Farm Arena | $47.15 | TicketNetwork | 4 December, 16:26 UTC |
-| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 | Viejas Arena at Aztec Bowl San Diego State University | $64.40 | TicketNetwork | 4 December, 16:26 UTC |
-| [Raleigh](/artists/pentatonix/tickets/raleigh-united-states) | 7 December 2026 | Lenovo Center | $67.85 | TicketNetwork | 4 December, 16:26 UTC |
-| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 | Brookshire Grocery Arena | $70.15 | TicketNetwork | 4 December, 16:26 UTC |
-| [Greenville](/artists/pentatonix/tickets/greenville-united-states) | 6 December 2026 | Bon Secours Wellness Arena | $81.65 | TicketNetwork | 4 December, 16:26 UTC |
-| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 4 December, 16:26 UTC |
-| [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 | Ariat Arena | $113.85 | TicketNetwork | 4 December, 16:26 UTC |
-| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $117.30 | TicketNetwork | 4 December, 16:26 UTC |
+| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $25.30 | TicketNetwork | 5 December, 19:16 UTC |
+| [Atlanta](/artists/pentatonix/tickets/atlanta-united-states) | 10 December 2026 | State Farm Arena | $42.55 | TicketNetwork | 5 December, 19:16 UTC |
+| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 | Moody Center ATX | $43.70 | TicketNetwork | 5 December, 19:16 UTC |
+| [Nashville](/artists/pentatonix/tickets/nashville-united-states) | 9 December 2026 | Bridgestone Arena | $43.70 | TicketNetwork | 5 December, 19:16 UTC |
+| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 | Desert Diamond Arena | $46 | TicketNetwork | 5 December, 19:16 UTC |
+| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 | Viejas Arena at Aztec Bowl San Diego State University | $60.95 | TicketNetwork | 5 December, 19:16 UTC |
+| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 | Brookshire Grocery Arena | $70.15 | TicketNetwork | 5 December, 19:16 UTC |
+| [Raleigh](/artists/pentatonix/tickets/raleigh-united-states) | 7 December 2026 | Lenovo Center | $71.30 | TicketNetwork | 5 December, 19:16 UTC |
+| [Columbia](/artists/pentatonix/tickets/columbia-united-states) | 5 December 2026 | Colonial Life Arena | $75.90 | TicketNetwork | 5 December, 19:33 UTC |
+| [Greenville](/artists/pentatonix/tickets/greenville-united-states) | 6 December 2026 | Bon Secours Wellness Arena | $78.20 | TicketNetwork | 5 December, 19:33 UTC |
+| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 5 December, 19:16 UTC |
+| [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 | Ariat Arena | $113.85 | TicketNetwork | 5 December, 19:16 UTC |
+| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $117.30 | TicketNetwork | 5 December, 19:16 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -42,17 +42,17 @@ Vivid Seats also had a recent listed price for the next date in 11 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Columbia](/artists/pentatonix/tickets/columbia-united-states) | 5 December 2026 | Colonial Life Arena | $50 | Vivid Seats | 4 December, 19:55 UTC |
-| [Greenville](/artists/pentatonix/tickets/greenville-united-states) | 6 December 2026 | Bon Secours Wellness Arena | $56 | Vivid Seats | 4 December, 19:55 UTC |
-| [Raleigh](/artists/pentatonix/tickets/raleigh-united-states) | 7 December 2026 | Lenovo Center | $69 | Vivid Seats | 4 December, 19:55 UTC |
-| [Nashville](/artists/pentatonix/tickets/nashville-united-states) | 9 December 2026 | Bridgestone Arena | $48 | Vivid Seats | 4 December, 19:55 UTC |
-| [Atlanta](/artists/pentatonix/tickets/atlanta-united-states) | 10 December 2026 | State Farm Arena | $55 | Vivid Seats | 4 December, 19:55 UTC |
-| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $29 | Vivid Seats | 4 December, 19:55 UTC |
-| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 | Brookshire Grocery Arena | $72 | Vivid Seats | 4 December, 19:55 UTC |
-| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 | Moody Center ATX | $54 | Vivid Seats | 4 December, 19:55 UTC |
-| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $94 | Vivid Seats | 4 December, 19:55 UTC |
-| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 | Desert Diamond Arena | $55 | Vivid Seats | 4 December, 19:55 UTC |
-| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $69 | Vivid Seats | 4 December, 19:55 UTC |
+| [Columbia](/artists/pentatonix/tickets/columbia-united-states) | 5 December 2026 | Colonial Life Arena | $70 | Vivid Seats | 5 December, 19:32 UTC |
+| [Greenville](/artists/pentatonix/tickets/greenville-united-states) | 6 December 2026 | Bon Secours Wellness Arena | $63 | Vivid Seats | 5 December, 19:32 UTC |
+| [Raleigh](/artists/pentatonix/tickets/raleigh-united-states) | 7 December 2026 | Lenovo Center | $69 | Vivid Seats | 5 December, 19:32 UTC |
+| [Nashville](/artists/pentatonix/tickets/nashville-united-states) | 9 December 2026 | Bridgestone Arena | $48 | Vivid Seats | 5 December, 19:32 UTC |
+| [Atlanta](/artists/pentatonix/tickets/atlanta-united-states) | 10 December 2026 | State Farm Arena | $49 | Vivid Seats | 5 December, 19:32 UTC |
+| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $29 | Vivid Seats | 5 December, 19:32 UTC |
+| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 | Brookshire Grocery Arena | $72 | Vivid Seats | 5 December, 19:32 UTC |
+| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 | Moody Center ATX | $54 | Vivid Seats | 5 December, 19:32 UTC |
+| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $94 | Vivid Seats | 5 December, 19:32 UTC |
+| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 | Desert Diamond Arena | $55 | Vivid Seats | 5 December, 19:32 UTC |
+| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $69 | Vivid Seats | 5 December, 19:32 UTC |
 
 ## How this was worked out
 

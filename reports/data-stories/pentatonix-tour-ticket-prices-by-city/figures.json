@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "artistSlug": "pentatonix",
   "artist": "Pentatonix",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-04T16:26:50.565Z",
-  "capturedTo": "2026-12-04T19:55:38.026Z",
+  "capturedFrom": "2026-12-05T19:16:16.920Z",
+  "capturedTo": "2026-12-05T19:33:30.111Z",
   "tourDates": 13,
   "coverage": {
     "marketCities": 13,
@@ -29,7 +29,7 @@
     "localDate": "2026-12-12",
     "price": 25.3,
     "currency": "USD",
-    "capturedAt": "2026-12-04T16:26:50.825Z"
+    "capturedAt": "2026-12-05T19:16:17.285Z"
   },
   "high": {
     "city": "Lubbock",
@@ -39,9 +39,9 @@
     "localDate": "2026-12-17",
     "price": 117.3,
     "currency": "USD",
-    "capturedAt": "2026-12-04T16:26:51.065Z"
+    "capturedAt": "2026-12-05T19:16:17.285Z"
   },
-  "median": 64.4,
+  "median": 70.15,
   "ratio": 4.6,
   "cities": [
     {
@@ -52,19 +52,19 @@
       "localDate": "2026-12-12",
       "price": 25.3,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.825Z",
+      "capturedAt": "2026-12-05T19:16:17.285Z",
       "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
     },
     {
-      "city": "Columbia",
+      "city": "Atlanta",
       "country": "United States",
-      "venue": "Colonial Life Arena",
-      "eventId": "tm-pentatonix-2026-columbia-g5evz_2t_yqom",
-      "localDate": "2026-12-05",
+      "venue": "State Farm Arena",
+      "eventId": "tm-pentatonix-2026-atlanta-vvg1zz_8pzyi3r",
+      "localDate": "2026-12-10",
       "price": 42.55,
       "currency": "USD",
-      "capturedAt": "2026-12-04T19:55:38.026Z",
-      "path": "/artists/pentatonix/tickets/columbia-united-states"
+      "capturedAt": "2026-12-05T19:16:16.920Z",
+      "path": "/artists/pentatonix/tickets/atlanta-united-states"
     },
     {
       "city": "Austin",
@@ -74,7 +74,7 @@
       "localDate": "2026-12-15",
       "price": 43.7,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.825Z",
+      "capturedAt": "2026-12-05T19:16:17.285Z",
       "path": "/artists/pentatonix/tickets/austin-united-states"
     },
     {
@@ -85,7 +85,7 @@
       "localDate": "2026-12-09",
       "price": 43.7,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.825Z",
+      "capturedAt": "2026-12-05T19:16:16.920Z",
       "path": "/artists/pentatonix/tickets/nashville-united-states"
     },
     {
@@ -96,19 +96,8 @@
       "localDate": "2026-12-19",
       "price": 46,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:51.066Z",
+      "capturedAt": "2026-12-05T19:16:17.569Z",
       "path": "/artists/pentatonix/tickets/glendale-united-states"
-    },
-    {
-      "city": "Atlanta",
-      "country": "United States",
-      "venue": "State Farm Arena",
-      "eventId": "tm-pentatonix-2026-atlanta-vvg1zz_8pzyi3r",
-      "localDate": "2026-12-10",
-      "price": 47.15,
-      "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.825Z",
-      "path": "/artists/pentatonix/tickets/atlanta-united-states"
     },
     {
       "city": "San Diego",
@@ -116,21 +105,10 @@
       "venue": "Viejas Arena at Aztec Bowl San Diego State University",
       "eventId": "tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb",
       "localDate": "2026-12-20",
-      "price": 64.4,
+      "price": 60.95,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:51.066Z",
+      "capturedAt": "2026-12-05T19:16:17.569Z",
       "path": "/artists/pentatonix/tickets/san-diego-united-states"
-    },
-    {
-      "city": "Raleigh",
-      "country": "United States",
-      "venue": "Lenovo Center",
-      "eventId": "tm-pentatonix-2026-raleigh-g5evz_2xkfyfh",
-      "localDate": "2026-12-07",
-      "price": 67.85,
-      "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.565Z",
-      "path": "/artists/pentatonix/tickets/raleigh-united-states"
     },
     {
       "city": "Bossier City",
@@ -140,8 +118,30 @@
       "localDate": "2026-12-13",
       "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.825Z",
+      "capturedAt": "2026-12-05T19:16:17.285Z",
       "path": "/artists/pentatonix/tickets/bossier-city-united-states"
+    },
+    {
+      "city": "Raleigh",
+      "country": "United States",
+      "venue": "Lenovo Center",
+      "eventId": "tm-pentatonix-2026-raleigh-g5evz_2xkfyfh",
+      "localDate": "2026-12-07",
+      "price": 71.3,
+      "currency": "USD",
+      "capturedAt": "2026-12-05T19:16:16.920Z",
+      "path": "/artists/pentatonix/tickets/raleigh-united-states"
+    },
+    {
+      "city": "Columbia",
+      "country": "United States",
+      "venue": "Colonial Life Arena",
+      "eventId": "tm-pentatonix-2026-columbia-g5evz_2t_yqom",
+      "localDate": "2026-12-05",
+      "price": 75.9,
+      "currency": "USD",
+      "capturedAt": "2026-12-05T19:33:29.161Z",
+      "path": "/artists/pentatonix/tickets/columbia-united-states"
     },
     {
       "city": "Greenville",
@@ -149,9 +149,9 @@
       "venue": "Bon Secours Wellness Arena",
       "eventId": "tm-pentatonix-2026-greenville-g5evz_2tznjd_",
       "localDate": "2026-12-06",
-      "price": 81.65,
+      "price": 78.2,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:50.565Z",
+      "capturedAt": "2026-12-05T19:33:30.111Z",
       "path": "/artists/pentatonix/tickets/greenville-united-states"
     },
     {
@@ -162,7 +162,7 @@
       "localDate": "2026-12-22",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:51.066Z",
+      "capturedAt": "2026-12-05T19:16:17.569Z",
       "path": "/artists/pentatonix/tickets/inglewood-united-states"
     },
     {
@@ -173,7 +173,7 @@
       "localDate": "2026-12-16",
       "price": 113.85,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:51.065Z",
+      "capturedAt": "2026-12-05T19:16:17.285Z",
       "path": "/artists/pentatonix/tickets/fort-worth-united-states"
     },
     {
@@ -184,7 +184,7 @@
       "localDate": "2026-12-17",
       "price": 117.3,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:26:51.065Z",
+      "capturedAt": "2026-12-05T19:16:17.285Z",
       "path": "/artists/pentatonix/tickets/lubbock-united-states"
     }
   ],
@@ -198,9 +198,9 @@
         "venue": "Colonial Life Arena",
         "eventId": "tm-pentatonix-2026-columbia-g5evz_2t_yqom",
         "localDate": "2026-12-05",
-        "price": 50,
+        "price": 70,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/columbia-united-states"
       },
       {
@@ -209,9 +209,9 @@
         "venue": "Bon Secours Wellness Arena",
         "eventId": "tm-pentatonix-2026-greenville-g5evz_2tznjd_",
         "localDate": "2026-12-06",
-        "price": 56,
+        "price": 63,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/greenville-united-states"
       },
       {
@@ -222,7 +222,7 @@
         "localDate": "2026-12-07",
         "price": 69,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/raleigh-united-states"
       },
       {
@@ -233,7 +233,7 @@
         "localDate": "2026-12-09",
         "price": 48,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/nashville-united-states"
       },
       {
@@ -242,9 +242,9 @@
         "venue": "State Farm Arena",
         "eventId": "tm-pentatonix-2026-atlanta-vvg1zz_8pzyi3r",
         "localDate": "2026-12-10",
-        "price": 55,
+        "price": 49,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/atlanta-united-states"
       },
       {
@@ -255,7 +255,7 @@
         "localDate": "2026-12-12",
         "price": 29,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
       },
       {
@@ -266,7 +266,7 @@
         "localDate": "2026-12-13",
         "price": 72,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/bossier-city-united-states"
       },
       {
@@ -277,7 +277,7 @@
         "localDate": "2026-12-15",
         "price": 54,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/austin-united-states"
       },
       {
@@ -288,7 +288,7 @@
         "localDate": "2026-12-17",
         "price": 94,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/lubbock-united-states"
       },
       {
@@ -299,7 +299,7 @@
         "localDate": "2026-12-19",
         "price": 55,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/glendale-united-states"
       },
       {
@@ -310,7 +310,7 @@
         "localDate": "2026-12-22",
         "price": 69,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:55:41.714Z",
+        "capturedAt": "2026-12-05T19:32:53.006Z",
         "path": "/artists/pentatonix/tickets/inglewood-united-states"
       }
     ]

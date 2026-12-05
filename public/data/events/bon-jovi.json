@@ -116,7 +116,7 @@
         "event_id": 7720574,
         "url": "https://www.vividseats.com/bon-jovi-tickets-east-rutherford-metlife-stadium-7-15-2027/production/7720574",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -209,7 +209,7 @@
         "event_id": 7720572,
         "url": "https://www.vividseats.com/bon-jovi-tickets-chicago-soldier-field-7-21-2027/production/7720572",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -303,7 +303,7 @@
         "event_id": 7720570,
         "url": "https://www.vividseats.com/bon-jovi-tickets-foxborough-gillette-stadium-7-28-2027/production/7720570",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -397,7 +397,7 @@
         "event_id": 7720693,
         "url": "https://www.vividseats.com/bon-jovi-tickets-toronto-rogers-stadium---toronto-8-4-2027/production/7720693",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -470,7 +470,7 @@
         "event_id": 7816771,
         "url": "https://www.vividseats.com/bon-jovi-tickets-toronto-rogers-stadium---toronto-8-7-2027--concerts-rock/production/7816771",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -543,7 +543,7 @@
         "event_id": 7816464,
         "url": "https://www.vividseats.com/bon-jovi-tickets-south-bend-notre-dame-stadium-10-2-2027--concerts-rock/production/7816464",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -624,7 +624,7 @@
         "event_id": 7720485,
         "url": "https://www.vividseats.com/bon-jovi-tickets-london-hyde-park-6-24-2027/production/7720485",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -885,7 +885,7 @@
     "ticketmaster_event_id": "577666816",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-16-2027--concerts-rock/production/7952019",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
     "last_verified_at": "2026-12-04",
@@ -907,11 +907,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7952019,
+        "url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-16-2027--concerts-rock/production/7952019",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -994,7 +994,7 @@
     "ticketmaster_event_id": "588558117",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-18-2027/production/7978495",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
     "last_verified_at": "2026-12-04",
@@ -1016,11 +1016,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7978495,
+        "url": "https://www.vividseats.com/bon-jovi-tickets-munich-allianz-arena-6-18-2027/production/7978495",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1060,7 +1060,7 @@
     "ticketmaster_event_id": "1500657EFEC3B247",
     "ticketmaster_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-washington-dc-nationals-park-7-17-2027/production/7951667",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
     "last_verified_at": "2026-12-04",
@@ -1082,11 +1082,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7951667,
+        "url": "https://www.vividseats.com/bon-jovi-tickets-washington-dc-nationals-park-7-17-2027/production/7951667",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

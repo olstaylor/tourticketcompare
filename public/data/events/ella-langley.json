@@ -246,7 +246,7 @@
     "ticketmaster_event_id": "0C006581BDB94F10",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-05-2027/event/0C006581BDB94F10",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-dallas-american-airlines-center---tx-3-5-2027--concerts-country-and-folk/production/7973529",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-05-2027/event/0C006581BDB94F10",
     "last_verified_at": "2026-12-04",
@@ -268,11 +268,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973529,
+        "url": "https://www.vividseats.com/ella-langley-tickets-dallas-american-airlines-center---tx-3-5-2027--concerts-country-and-folk/production/7973529",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -333,7 +333,7 @@
     "ticketmaster_event_id": "0C006581BDAB4F04",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-dallas-american-airlines-center---tx-3-6-2027--concerts-country-and-folk/production/7973531",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
     "last_verified_at": "2026-12-04",
@@ -355,11 +355,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973531,
+        "url": "https://www.vividseats.com/ella-langley-tickets-dallas-american-airlines-center---tx-3-6-2027--concerts-country-and-folk/production/7973531",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -420,7 +420,7 @@
     "ticketmaster_event_id": "19006582BB2F5993",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-phoenix-mortgage-matchup-center-3-11-2027--concerts-country-and-folk/production/7973533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993",
     "last_verified_at": "2026-12-04",
@@ -442,11 +442,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973533,
+        "url": "https://www.vividseats.com/ella-langley-tickets-phoenix-mortgage-matchup-center-3-11-2027--concerts-country-and-folk/production/7973533",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -578,7 +578,7 @@
     "ticketmaster_event_id": "0F006581C3DB6054",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-portland-oregon-03-19-2027/event/0F006581C3DB6054",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-portland-moda-center-3-19-2027--concerts-country-and-folk/production/7973535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-portland-oregon-03-19-2027/event/0F006581C3DB6054",
     "last_verified_at": "2026-12-04",
@@ -600,11 +600,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973535,
+        "url": "https://www.vividseats.com/ella-langley-tickets-portland-moda-center-3-19-2027--concerts-country-and-folk/production/7973535",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -660,7 +660,7 @@
     "ticketmaster_event_id": "0F006582ADA27CD2",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tacoma-washington-03-20-2027/event/0F006582ADA27CD2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-tacoma-tacoma-dome-3-20-2027--concerts-country-and-folk/production/7973542",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tacoma-washington-03-20-2027/event/0F006582ADA27CD2",
     "last_verified_at": "2026-12-04",
@@ -682,11 +682,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973542,
+        "url": "https://www.vividseats.com/ella-langley-tickets-tacoma-tacoma-dome-3-20-2027--concerts-country-and-folk/production/7973542",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -735,7 +735,7 @@
     "ticketmaster_event_id": "1C006582CF0B122E",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-sacramento-california-03-25-2027/event/1C006582CF0B122E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-sacramento-golden-1-center-3-25-2027--concerts-country-and-folk/production/7973546",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-sacramento-california-03-25-2027/event/1C006582CF0B122E",
     "last_verified_at": "2026-12-04",
@@ -757,11 +757,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973546,
+        "url": "https://www.vividseats.com/ella-langley-tickets-sacramento-golden-1-center-3-25-2027--concerts-country-and-folk/production/7973546",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -810,7 +810,7 @@
     "ticketmaster_event_id": "09006582B0838E41",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-26-2027--concerts-country-and-folk/production/7973548",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41",
     "last_verified_at": "2026-12-04",
@@ -832,11 +832,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973548,
+        "url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-26-2027--concerts-country-and-folk/production/7973548",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -892,7 +892,7 @@
     "ticketmaster_event_id": "09006582B08B8E53",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-27-2027/event/09006582B08B8E53",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-27-2027--concerts-country-and-folk/production/7973550",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-27-2027/event/09006582B08B8E53",
     "last_verified_at": "2026-12-04",
@@ -914,11 +914,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973550,
+        "url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-27-2027--concerts-country-and-folk/production/7973550",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -974,7 +974,7 @@
     "ticketmaster_event_id": "1600658298F74A32",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-pittsburgh-pennsylvania-04-08-2027/event/1600658298F74A32",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-pittsburgh-ppg-paints-arena-4-8-2027--concerts-country-and-folk/production/7973560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-pittsburgh-pennsylvania-04-08-2027/event/1600658298F74A32",
     "last_verified_at": "2026-12-04",
@@ -996,11 +996,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973560,
+        "url": "https://www.vividseats.com/ella-langley-tickets-pittsburgh-ppg-paints-arena-4-8-2027--concerts-country-and-folk/production/7973560",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1048,7 +1048,7 @@
     "ticketmaster_event_id": "3000658203FB9008",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-philadelphia-pennsylvania-04-09-2027/event/3000658203FB9008",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-philadelphia-xfinity-mobile-arena-4-9-2027--concerts-country-and-folk/production/7973562",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-philadelphia-pennsylvania-04-09-2027/event/3000658203FB9008",
     "last_verified_at": "2026-12-04",
@@ -1070,11 +1070,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973562,
+        "url": "https://www.vividseats.com/ella-langley-tickets-philadelphia-xfinity-mobile-arena-4-9-2027--concerts-country-and-folk/production/7973562",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1129,7 +1129,7 @@
     "ticketmaster_event_id": "0100658194F764DE",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-boston-massachusetts-04-10-2027/event/0100658194F764DE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-boston-td-garden-4-10-2027--concerts-country-and-folk/production/7973564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-boston-massachusetts-04-10-2027/event/0100658194F764DE",
     "last_verified_at": "2026-12-04",
@@ -1151,11 +1151,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973564,
+        "url": "https://www.vividseats.com/ella-langley-tickets-boston-td-garden-4-10-2027--concerts-country-and-folk/production/7973564",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1210,7 +1210,7 @@
     "ticketmaster_event_id": "2D006581DE00F872",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-charlotte-north-carolina-04-22-2027/event/2D006581DE00F872",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-charlotte-spectrum-center-4-22-2027--concerts-country-and-folk/production/7973566",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-charlotte-north-carolina-04-22-2027/event/2D006581DE00F872",
     "last_verified_at": "2026-12-04",
@@ -1232,11 +1232,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973566,
+        "url": "https://www.vividseats.com/ella-langley-tickets-charlotte-spectrum-center-4-22-2027--concerts-country-and-folk/production/7973566",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1284,7 +1284,7 @@
     "ticketmaster_event_id": "07006582B4645D8D",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-milwaukee-wisconsin-04-24-2027/event/07006582B4645D8D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-milwaukee-fiserv-forum-4-24-2027--concerts-country-and-folk/production/7973568",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-milwaukee-wisconsin-04-24-2027/event/07006582B4645D8D",
     "last_verified_at": "2026-12-04",
@@ -1306,11 +1306,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973568,
+        "url": "https://www.vividseats.com/ella-langley-tickets-milwaukee-fiserv-forum-4-24-2027--concerts-country-and-folk/production/7973568",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1359,7 +1359,7 @@
     "ticketmaster_event_id": "1B006582098E7870",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-06-2027/event/1B006582098E7870",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-nashville-bridgestone-arena-5-6-2027--concerts-country-and-folk/production/7973570",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-06-2027/event/1B006582098E7870",
     "last_verified_at": "2026-12-04",
@@ -1381,11 +1381,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973570,
+        "url": "https://www.vividseats.com/ella-langley-tickets-nashville-bridgestone-arena-5-6-2027--concerts-country-and-folk/production/7973570",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1434,7 +1434,7 @@
     "ticketmaster_event_id": "1B00658209FA7A66",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-07-2027/event/1B00658209FA7A66",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-nashville-bridgestone-arena-5-7-2027--concerts-country-and-folk/production/7973574",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-07-2027/event/1B00658209FA7A66",
     "last_verified_at": "2026-12-04",
@@ -1456,11 +1456,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973574,
+        "url": "https://www.vividseats.com/ella-langley-tickets-nashville-bridgestone-arena-5-7-2027--concerts-country-and-folk/production/7973574",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1509,7 +1509,7 @@
     "ticketmaster_event_id": "20006582CCD35389",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-20-2027/event/20006582CCD35389",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-birmingham-legacy-arena-at-the-bjcc-5-20-2027--concerts-country-and-folk/production/7973578",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-20-2027/event/20006582CCD35389",
     "last_verified_at": "2026-12-04",
@@ -1531,11 +1531,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973578,
+        "url": "https://www.vividseats.com/ella-langley-tickets-birmingham-legacy-arena-at-the-bjcc-5-20-2027--concerts-country-and-folk/production/7973578",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1595,7 +1595,7 @@
     "ticketmaster_event_id": "20006582CCD8539B",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-21-2027/event/20006582CCD8539B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-birmingham-legacy-arena-at-the-bjcc-5-21-2027--concerts-country-and-folk/production/7973580",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-21-2027/event/20006582CCD8539B",
     "last_verified_at": "2026-12-04",
@@ -1617,11 +1617,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973580,
+        "url": "https://www.vividseats.com/ella-langley-tickets-birmingham-legacy-arena-at-the-bjcc-5-21-2027--concerts-country-and-folk/production/7973580",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1681,7 +1681,7 @@
     "ticketmaster_event_id": "05006581C24314B3",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-indianapolis-indiana-06-11-2027/event/05006581C24314B3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-indianapolis-gainbridge-fieldhouse-6-11-2027--concerts-country-and-folk/production/7973588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-indianapolis-indiana-06-11-2027/event/05006581C24314B3",
     "last_verified_at": "2026-12-04",
@@ -1703,11 +1703,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973588,
+        "url": "https://www.vividseats.com/ella-langley-tickets-indianapolis-gainbridge-fieldhouse-6-11-2027--concerts-country-and-folk/production/7973588",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1756,7 +1756,7 @@
     "ticketmaster_event_id": "08006581B96347D6",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-detroit-michigan-06-12-2027/event/08006581B96347D6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-detroit-little-caesars-arena-6-12-2027--concerts-country-and-folk/production/7973590",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-detroit-michigan-06-12-2027/event/08006581B96347D6",
     "last_verified_at": "2026-12-04",
@@ -1778,11 +1778,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973590,
+        "url": "https://www.vividseats.com/ella-langley-tickets-detroit-little-caesars-arena-6-12-2027--concerts-country-and-folk/production/7973590",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

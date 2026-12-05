@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "artistSlug": "hilary-duff",
   "artist": "Hilary Duff",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-04T16:27:16.128Z",
-  "capturedTo": "2026-12-04T18:27:12.050Z",
+  "capturedFrom": "2026-12-05T16:26:30.020Z",
+  "capturedTo": "2026-12-05T20:53:11.476Z",
   "tourDates": 37,
   "coverage": {
     "marketCities": 19,
@@ -60,7 +60,7 @@
     "localDate": "2027-10-01",
     "price": 54.05,
     "currency": "USD",
-    "capturedAt": "2026-12-04T18:27:11.756Z"
+    "capturedAt": "2026-12-05T16:26:30.020Z"
   },
   "high": {
     "city": "Uncasville",
@@ -70,9 +70,9 @@
     "localDate": "2027-10-08",
     "price": 200.1,
     "currency": "USD",
-    "capturedAt": "2026-12-04T16:27:16.128Z"
+    "capturedAt": "2026-12-05T20:53:10.952Z"
   },
-  "median": 81.65,
+  "median": 80.5,
   "ratio": 3.7,
   "cities": [
     {
@@ -83,7 +83,7 @@
       "localDate": "2027-10-01",
       "price": 54.05,
       "currency": "USD",
-      "capturedAt": "2026-12-04T18:27:11.756Z",
+      "capturedAt": "2026-12-05T16:26:30.020Z",
       "path": "/artists/hilary-duff/tickets/sunrise-united-states"
     },
     {
@@ -94,7 +94,7 @@
       "localDate": "2027-11-08",
       "price": 60.95,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.519Z",
+      "capturedAt": "2026-12-05T20:53:11.211Z",
       "path": "/artists/hilary-duff/tickets/tulsa-united-states"
     },
     {
@@ -105,7 +105,7 @@
       "localDate": "2027-10-13",
       "price": 67.85,
       "currency": "USD",
-      "capturedAt": "2026-12-04T18:27:12.050Z",
+      "capturedAt": "2026-12-05T16:26:30.020Z",
       "path": "/artists/hilary-duff/tickets/cleveland-united-states"
     },
     {
@@ -116,7 +116,7 @@
       "localDate": "2027-11-05",
       "price": 67.85,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.342Z",
+      "capturedAt": "2026-12-05T20:53:11.211Z",
       "path": "/artists/hilary-duff/tickets/san-antonio-united-states"
     },
     {
@@ -127,7 +127,7 @@
       "localDate": "2027-10-16",
       "price": 73.6,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.342Z",
+      "capturedAt": "2026-12-05T20:53:10.952Z",
       "path": "/artists/hilary-duff/tickets/pittsburgh-united-states"
     },
     {
@@ -136,10 +136,21 @@
       "venue": "KeyBank Center",
       "eventId": "tm-hilary-duff-2027-buffalo-k7vgf_k9lboi8",
       "localDate": "2027-10-11",
-      "price": 75.9,
+      "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.342Z",
+      "capturedAt": "2026-12-05T20:53:10.952Z",
       "path": "/artists/hilary-duff/tickets/buffalo-united-states"
+    },
+    {
+      "city": "Denver",
+      "country": "United States",
+      "venue": "Ball Arena",
+      "eventId": "tm-hilary-duff-2027-denver-g5vzz_kkrpbyy",
+      "localDate": "2027-11-17",
+      "price": 78.2,
+      "currency": "USD",
+      "capturedAt": "2026-12-05T20:53:11.476Z",
+      "path": "/artists/hilary-duff/tickets/denver-united-states"
     },
     {
       "city": "Orlando",
@@ -149,7 +160,7 @@
       "localDate": "2027-10-02",
       "price": 79.35,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.128Z",
+      "capturedAt": "2026-12-05T20:53:10.608Z",
       "path": "/artists/hilary-duff/tickets/orlando-united-states"
     },
     {
@@ -160,7 +171,7 @@
       "localDate": "2027-10-06",
       "price": 80.5,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.128Z",
+      "capturedAt": "2026-12-05T20:53:10.608Z",
       "path": "/artists/hilary-duff/tickets/baltimore-united-states"
     },
     {
@@ -171,19 +182,8 @@
       "localDate": "2027-11-10",
       "price": 80.5,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.519Z",
+      "capturedAt": "2026-12-05T20:53:11.211Z",
       "path": "/artists/hilary-duff/tickets/omaha-united-states"
-    },
-    {
-      "city": "Denver",
-      "country": "United States",
-      "venue": "Ball Arena",
-      "eventId": "tm-hilary-duff-2027-denver-g5vzz_kkrpbyy",
-      "localDate": "2027-11-17",
-      "price": 81.65,
-      "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.788Z",
-      "path": "/artists/hilary-duff/tickets/denver-united-states"
     },
     {
       "city": "Columbus",
@@ -193,7 +193,7 @@
       "localDate": "2027-10-15",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.342Z",
+      "capturedAt": "2026-12-05T20:53:10.952Z",
       "path": "/artists/hilary-duff/tickets/columbus-united-states"
     },
     {
@@ -202,9 +202,9 @@
       "venue": "Honda Center",
       "eventId": "tm-hilary-duff-2027-anaheim-vv110z_kqbpjub",
       "localDate": "2027-11-20",
-      "price": 92,
+      "price": 90.85,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.788Z",
+      "capturedAt": "2026-12-05T20:53:11.476Z",
       "path": "/artists/hilary-duff/tickets/anaheim-united-states"
     },
     {
@@ -215,7 +215,7 @@
       "localDate": "2027-11-12",
       "price": 92,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.519Z",
+      "capturedAt": "2026-12-05T20:53:11.211Z",
       "path": "/artists/hilary-duff/tickets/milwaukee-united-states"
     },
     {
@@ -226,7 +226,7 @@
       "localDate": "2027-10-04",
       "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.128Z",
+      "capturedAt": "2026-12-05T20:53:10.608Z",
       "path": "/artists/hilary-duff/tickets/raleigh-united-states"
     },
     {
@@ -237,7 +237,7 @@
       "localDate": "2027-11-14",
       "price": 96.6,
       "currency": "USD",
-      "capturedAt": "2026-12-04T18:27:12.050Z",
+      "capturedAt": "2026-12-05T16:26:30.149Z",
       "path": "/artists/hilary-duff/tickets/des-moines-united-states"
     },
     {
@@ -248,7 +248,7 @@
       "localDate": "2027-11-15",
       "price": 101.2,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.519Z",
+      "capturedAt": "2026-12-05T20:53:11.476Z",
       "path": "/artists/hilary-duff/tickets/kansas-city-united-states"
     },
     {
@@ -259,7 +259,7 @@
       "localDate": "2027-11-06",
       "price": 103.5,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.519Z",
+      "capturedAt": "2026-12-05T20:53:11.211Z",
       "path": "/artists/hilary-duff/tickets/fort-worth-united-states"
     },
     {
@@ -270,7 +270,7 @@
       "localDate": "2027-10-09",
       "price": 156.4,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.342Z",
+      "capturedAt": "2026-12-05T20:53:10.952Z",
       "path": "/artists/hilary-duff/tickets/hershey-united-states"
     },
     {
@@ -281,7 +281,7 @@
       "localDate": "2027-10-08",
       "price": 200.1,
       "currency": "USD",
-      "capturedAt": "2026-12-04T16:27:16.128Z",
+      "capturedAt": "2026-12-05T20:53:10.952Z",
       "path": "/artists/hilary-duff/tickets/uncasville-united-states"
     }
   ],
@@ -297,7 +297,7 @@
         "localDate": "2027-10-01",
         "price": 37.44,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:45.304Z",
+        "capturedAt": "2026-12-05T18:26:27.112Z",
         "path": "/artists/hilary-duff/tickets/sunrise-united-states"
       },
       {
@@ -306,9 +306,9 @@
         "venue": "Kia Center",
         "eventId": "tm-hilary-duff-2027-orlando-1axzkfugkdwff3y",
         "localDate": "2027-10-02",
-        "price": 63.36,
+        "price": 62.38,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:44.966Z",
+        "capturedAt": "2026-12-05T19:16:27.997Z",
         "path": "/artists/hilary-duff/tickets/orlando-united-states"
       },
       {
@@ -319,7 +319,7 @@
         "localDate": "2027-10-04",
         "price": 66.64,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:44.966Z",
+        "capturedAt": "2026-12-05T19:16:27.997Z",
         "path": "/artists/hilary-duff/tickets/raleigh-united-states"
       },
       {
@@ -330,7 +330,7 @@
         "localDate": "2027-10-06",
         "price": 68.31,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:44.966Z",
+        "capturedAt": "2026-12-05T19:16:28.229Z",
         "path": "/artists/hilary-duff/tickets/baltimore-united-states"
       },
       {
@@ -341,7 +341,7 @@
         "localDate": "2027-10-08",
         "price": 201.33,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.303Z",
+        "capturedAt": "2026-12-05T19:16:28.229Z",
         "path": "/artists/hilary-duff/tickets/uncasville-united-states"
       },
       {
@@ -352,7 +352,7 @@
         "localDate": "2027-10-09",
         "price": 112.72,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.303Z",
+        "capturedAt": "2026-12-05T19:16:28.229Z",
         "path": "/artists/hilary-duff/tickets/hershey-united-states"
       },
       {
@@ -363,7 +363,7 @@
         "localDate": "2027-10-11",
         "price": 52.47,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.303Z",
+        "capturedAt": "2026-12-05T19:16:28.229Z",
         "path": "/artists/hilary-duff/tickets/buffalo-united-states"
       },
       {
@@ -374,7 +374,7 @@
         "localDate": "2027-10-13",
         "price": 47.96,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:45.304Z",
+        "capturedAt": "2026-12-05T18:26:27.112Z",
         "path": "/artists/hilary-duff/tickets/cleveland-united-states"
       },
       {
@@ -385,7 +385,7 @@
         "localDate": "2027-10-15",
         "price": 74.22,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.303Z",
+        "capturedAt": "2026-12-05T19:16:28.229Z",
         "path": "/artists/hilary-duff/tickets/columbus-united-states"
       },
       {
@@ -396,7 +396,7 @@
         "localDate": "2027-10-16",
         "price": 66.64,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.303Z",
+        "capturedAt": "2026-12-05T19:16:28.450Z",
         "path": "/artists/hilary-duff/tickets/pittsburgh-united-states"
       },
       {
@@ -407,7 +407,7 @@
         "localDate": "2027-11-05",
         "price": 46,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.525Z",
+        "capturedAt": "2026-12-05T19:16:28.450Z",
         "path": "/artists/hilary-duff/tickets/san-antonio-united-states"
       },
       {
@@ -418,7 +418,7 @@
         "localDate": "2027-11-06",
         "price": 72.63,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.525Z",
+        "capturedAt": "2026-12-05T19:16:28.450Z",
         "path": "/artists/hilary-duff/tickets/fort-worth-united-states"
       },
       {
@@ -429,7 +429,7 @@
         "localDate": "2027-11-08",
         "price": 60.52,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.525Z",
+        "capturedAt": "2026-12-05T19:16:28.450Z",
         "path": "/artists/hilary-duff/tickets/tulsa-united-states"
       },
       {
@@ -440,7 +440,7 @@
         "localDate": "2027-11-10",
         "price": 67.11,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.525Z",
+        "capturedAt": "2026-12-05T19:16:28.450Z",
         "path": "/artists/hilary-duff/tickets/omaha-united-states"
       },
       {
@@ -451,7 +451,7 @@
         "localDate": "2027-11-12",
         "price": 96,
         "currency": "USD",
-        "capturedAt": "2026-12-04T21:26:45.525Z",
+        "capturedAt": "2026-12-05T19:16:28.643Z",
         "path": "/artists/hilary-duff/tickets/milwaukee-united-states"
       },
       {
@@ -462,7 +462,7 @@
         "localDate": "2027-11-14",
         "price": 67.87,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:45.304Z",
+        "capturedAt": "2026-12-05T18:26:27.112Z",
         "path": "/artists/hilary-duff/tickets/des-moines-united-states"
       },
       {
@@ -473,7 +473,7 @@
         "localDate": "2027-11-15",
         "price": 72.18,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:36.826Z",
+        "capturedAt": "2026-12-05T18:26:21.884Z",
         "path": "/artists/hilary-duff/tickets/kansas-city-united-states"
       },
       {
@@ -482,9 +482,9 @@
         "venue": "Ball Arena",
         "eventId": "tm-hilary-duff-2027-denver-g5vzz_kkrpbyy",
         "localDate": "2027-11-17",
-        "price": 79.68,
+        "price": 77.97,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:36.826Z",
+        "capturedAt": "2026-12-05T18:26:21.884Z",
         "path": "/artists/hilary-duff/tickets/denver-united-states"
       },
       {
@@ -493,9 +493,9 @@
         "venue": "Honda Center",
         "eventId": "tm-hilary-duff-2027-anaheim-vv110z_kqbpjub",
         "localDate": "2027-11-20",
-        "price": 88.36,
+        "price": 87.41,
         "currency": "USD",
-        "capturedAt": "2026-12-04T19:05:36.826Z",
+        "capturedAt": "2026-12-05T18:26:21.884Z",
         "path": "/artists/hilary-duff/tickets/anaheim-united-states"
       }
     ]

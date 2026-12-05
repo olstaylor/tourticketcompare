@@ -51,7 +51,7 @@
         "event_id": "107679179",
         "url": "https://www.stubhub.ie/bon-jovi-tickets-melbourne-marvel-stadium-docklands-4-3-2027/event/107679179",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -144,7 +144,7 @@
         "event_id": "107675286",
         "url": "https://www.stubhub.ie/bon-jovi-east-rutherford-tickets-7-15-2027/event/107675286",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -237,7 +237,7 @@
         "event_id": "107675287",
         "url": "https://www.stubhub.ie/bon-jovi-chicago-tickets-7-21-2027/event/107675287",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -331,7 +331,7 @@
         "event_id": "107675288",
         "url": "https://www.stubhub.ie/bon-jovi-foxborough-tickets-7-28-2027/event/107675288",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -652,7 +652,7 @@
         "event_id": "107675356",
         "url": "https://www.stubhub.ie/bon-jovi-tickets-london-hyde-park-24-6-2027/event/107675356",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -730,6 +730,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689663",
+        "url": "https://www.stubhub.ie/bon-jovi-tickets-nijmegen-goffertpark-1-6-2027/event/107689663",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1k_afEZF",
@@ -763,7 +770,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397571",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397571/Bon-Jovi-tickets-Tue-Jun-1-2027-Goffertpark"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397571/Bon-Jovi-tickets-Tue-Jun-1-2027-Goffertpark",
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-nijmegen-goffertpark-1-6-2027/event/107689663"
   },
   {
     "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kfvuuba",
@@ -826,6 +834,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690362",
+        "url": "https://www.stubhub.ie/bon-jovi-tickets-vienna-ernst-happel-stadium-11-6-2027/event/107690362",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kfvuUba",
@@ -854,7 +869,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397569",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397569/Bon-Jovi-tickets-Fri-Jun-11-2027-Ernst-Happel-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397569/Bon-Jovi-tickets-Fri-Jun-11-2027-Ernst-Happel-Stadium",
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-vienna-ernst-happel-stadium-11-6-2027/event/107690362"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1k4m_jop",
@@ -917,6 +933,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690361",
+        "url": "https://www.stubhub.ie/bon-jovi-tickets-munich-allianz-arena-16-6-2027/event/107690361",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1k4M_JOp",
@@ -955,7 +978,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397567",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397567/Bon-Jovi-tickets-Wed-Jun-16-2027-Allianz-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397567/Bon-Jovi-tickets-Wed-Jun-16-2027-Allianz-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-munich-allianz-arena-16-6-2027/event/107690361"
   },
   {
     "id": "tm-bon-jovi-2027-munich-z698xzc2z1kpf4b79",
@@ -1084,6 +1108,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690365",
+        "url": "https://www.stubhub.ie/bon-jovi-washington-tickets-7-17-2027/event/107690365",
+        "verified": true,
+        "last_verified_at": "2026-12-04",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_9GkDXYDa6",
@@ -1118,6 +1149,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397564",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397564/Bon-Jovi-tickets-Sat-Jul-17-2027-Nationals-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397564/Bon-Jovi-tickets-Sat-Jul-17-2027-Nationals-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-washington-tickets-7-17-2027/event/107690365"
   }
 ]

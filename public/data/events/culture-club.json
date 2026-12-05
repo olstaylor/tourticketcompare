@@ -62,11 +62,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107189082",
-        "url": "https://www.stubhub.ie/culture-club-tickets-bournemouth-bournemouth-international-centre-7-12-2026/event/107189082",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G659y_XJ3",
@@ -74,7 +74,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090645",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090645/Boy-George-tickets-Mon-Dec-7-2026-Windsor-Hall-At-Bournemouth-International-Centre",
-    "stubhub_international_url": "https://www.stubhub.ie/culture-club-tickets-bournemouth-bournemouth-international-centre-7-12-2026/event/107189082",
+    "stubhub_international_url": "",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
@@ -147,7 +147,7 @@
         "event_id": "107456092",
         "url": "https://www.stubhub.ie/culture-club-tickets-cardiff-utilita-arena-cardiff-8-12-2026/event/107456092",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -231,7 +231,7 @@
         "event_id": "107189083",
         "url": "https://www.stubhub.ie/culture-club-tickets-manchester-manchester-ao-arena-10-12-2026/event/107189083",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -586,7 +586,7 @@
         "event_id": "107189085",
         "url": "https://www.stubhub.ie/culture-club-tickets-sheffield-utilita-arena-sheffield-17-12-2026/event/107189085",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -744,7 +744,7 @@
         "event_id": "107189086",
         "url": "https://www.stubhub.ie/culture-club-tickets-london-the-o2-arena-19-12-2026/event/107189086",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },

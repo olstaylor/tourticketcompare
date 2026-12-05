@@ -1154,7 +1154,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-johnson-tickets-wichita-intrust-bank-arena-4-16-2027/production/7953572",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1211,6 +1211,11 @@
       {
         "name": "COJO Fan Club Presale",
         "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "CEN Presale",
+        "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       },
       {

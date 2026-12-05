@@ -1300,7 +1300,7 @@
     "city": "Salt Lake City",
     "country": "United States Of America",
     "venue": "Delta Center",
-    "datetime_iso": "2026-11-14T03:00:00Z",
+    "datetime_iso": "2027-03-23T02:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A70EfV",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EfV",
@@ -1308,7 +1308,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EfV",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-05",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1360,7 +1360,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7976501",
     "ticketliquidator_url": "",
-    "ticketmaster_status_code": "postponed",
+    "ticketmaster_status_code": "rescheduled",
     "genre": "World"
   },
   {

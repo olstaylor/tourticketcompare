@@ -474,7 +474,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-albany-new-york-12-11-2026/event/000064FEC7BC4C83",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -524,13 +524,6 @@
     "ticketmaster_discovery_event_id": "k7vGF_2D6R7wd",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180371",
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180371/Lord-Huron-tickets-Fri-Dec-11-2026-Palace-Theatre-Albany"
@@ -1461,7 +1454,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-7-2027--concerts-country-and-folk/production/7382476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-07-2027/event/0F0064FFE1D63B4B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1518,6 +1511,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-01T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-08T03:00:00Z"
       }
     ],
     "ticket_limit": 4,
@@ -1539,7 +1537,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-8-2027--concerts-country-and-folk/production/7382486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-08-2027/event/0F0064FFE1DB3B5C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1596,6 +1594,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-02T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "ticket_limit": 4,

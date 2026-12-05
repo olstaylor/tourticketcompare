@@ -2459,7 +2459,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2494,8 +2494,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906obZdC1C",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2515,7 +2514,7 @@
     "vividseats_url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-5-7-2027/production/7956059",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2550,8 +2549,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvVZAGaCG6",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2571,7 +2569,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2606,8 +2604,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906fFZdCuF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2627,7 +2624,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2662,8 +2659,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_9064IZdCCF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2683,7 +2679,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2718,8 +2714,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvgZAGaC82",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2739,7 +2734,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2774,8 +2769,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906bFZd2Ad",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2795,7 +2789,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2830,8 +2824,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906_bZd2A2",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2851,7 +2844,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2886,8 +2879,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA5a26u",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2907,7 +2899,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2942,8 +2934,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA8a2FC",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2963,7 +2954,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2998,8 +2989,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_906qbZd215",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -3019,7 +3009,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3054,8 +3044,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA5a25k",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -3075,7 +3064,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3110,8 +3099,7 @@
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA8a2GG",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   }

@@ -336,7 +336,7 @@
         "event_id": "8396287",
         "url": "https://www.ticketnetwork.com/en/p/8396287",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -413,7 +413,7 @@
         "event_id": "8396288",
         "url": "https://www.ticketnetwork.com/en/p/8396288",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -499,6 +499,13 @@
         "verified": true,
         "last_verified_at": "2026-12-04",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8404374",
+        "url": "https://www.ticketnetwork.com/en/p/8404374",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkeDyzCE",
@@ -519,7 +526,8 @@
         "end": "2027-03-27T03:00:00Z"
       }
     ],
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404374"
   },
   {
     "id": "tm-ty-myers-2027-montreal-1aszk4vgkeggdua",
@@ -573,7 +581,7 @@
         "event_id": "8396289",
         "url": "https://www.ticketnetwork.com/en/p/8396289",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -745,7 +745,7 @@
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-london-crystal-palace-park-7-3-2027/production/7620071",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/alex-warren-london-03-07-2027/event/37006523D82C9DCB",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -806,9 +806,9 @@
     "stubhub_international_url": "https://www.stubhub.ie/alex-warren-tickets-london-crystal-palace-park-3-7-2027/event/107671362",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294337/Alex-Warren-tickets-Sat-Jul-3-2027-Crystal-Palace-Park",
     "organizer_names": [
+      "LIVE NATION ON BEHALF OF CRYSTAL PALACE PARK LIVE",
       "FESTIVAL REPUBLIC LTD",
-      "LNM - VIP NATION UK",
-      "LIVE NATION ON BEHALF OF CRYSTAL PALACE PARK LIVE"
+      "LNM - VIP NATION UK"
     ],
     "ticket_limit": 6,
     "genre": "Pop"

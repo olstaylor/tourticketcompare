@@ -101,7 +101,7 @@
     "vividseats_url": "https://www.vividseats.com/yuridia-tickets-reno-grand-theatre-at-grand-sierra-resort-2-6-2027/production/7531082",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-reno-nevada-02-06-2027/event/17006524E5C523D5",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -164,7 +164,8 @@
       }
     ],
     "organizer_names": [
-      "LIVE NATION MUSIC"
+      "LIVE NATION MUSIC",
+      "C3 FESTIVALS"
     ],
     "ticket_limit": 6,
     "genre": "Latin",

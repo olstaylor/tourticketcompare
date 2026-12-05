@@ -2042,7 +2042,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-windsor-the-colosseum-at-caesars-windsor-7-3-2027/production/7945407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2077,24 +2077,13 @@
     },
     "ticketmaster_discovery_event_id": "1avZZ_9O6uvZd56e",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)"
     ],
     "ticket_limit": 6,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Social Presale",
-        "start": "2026-12-03T15:00:00Z",
-        "end": "2026-12-04T14:45:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-03T15:00:00Z",
-        "end": "2026-12-04T14:45:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-12-04T15:00:00Z",

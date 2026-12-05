@@ -301,7 +301,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-salt-lake-city-utah-04-10-2027/event/1E0065578CAE2FE4",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -373,16 +373,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T16:00:00Z",
         "end": "2027-04-03T05:55:00Z"
-      },
-      {
-        "name": "2 For 1 Tickets",
-        "start": "2026-11-30T19:00:00Z",
-        "end": "2026-12-05T06:59:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-12-01T21:00:00Z",
-        "end": "2026-12-05T06:59:00Z"
       }
     ]
   },
@@ -644,7 +634,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-francisco-california-04-16-2027/event/1C006555C9F651AC",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -711,11 +701,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-04-09T06:55:00Z"
-      },
-      {
-        "name": "Black Friday Deal",
-        "start": "2026-11-26T01:00:00Z",
-        "end": "2026-12-05T07:59:00Z"
       }
     ]
   },

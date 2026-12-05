@@ -1317,7 +1317,7 @@
     "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-columbus-ohio-expo-center-and-state-fair-8-2-2027/production/7951661",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1366,8 +1366,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_9OgG7l_qG",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398007",

@@ -1821,5 +1821,58 @@
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8383124/Brandi-Carlile-tickets-Wed-Apr-14-2027-Eventim-Apollo",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383124"
+  },
+  {
+    "id": "tm-brandi-carlile-2027-amsterdam-z698xzbpz1kas-kos",
+    "artist_slug": "brandi-carlile",
+    "artist_name": "Brandi Carlile",
+    "event_name": "Brandi Carlile | Sky Lounge",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "AFAS Live Sky Lounge",
+    "datetime_iso": "2027-04-02T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "171846831",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/brandi-carlile-%7C-sky-lounge-tickets/171846831?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/brandi-carlile-%7C-sky-lounge-tickets/171846831?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "171846831",
+        "discovery_event_id": "Z698xZbpZ1kAs-kOs",
+        "url": "https://www.ticketmaster.nl/event/brandi-carlile-%7C-sky-lounge-tickets/171846831?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1kAs-kOs",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale"
   }
 ]

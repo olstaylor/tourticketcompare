@@ -1083,5 +1083,58 @@
     "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Religious"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-pensacola-g5viz_b1u9jze",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "event_name": "Christmas with Chris Tomlin",
+    "city": "Pensacola",
+    "country": "United States Of America",
+    "venue": "Pensacola Saenger Theatre",
+    "datetime_iso": "2027-12-01T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006582B65DC002",
+    "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006582B65DC002",
+        "discovery_event_id": "G5viZ_b1U9jZe",
+        "url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_b1U9jZe",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

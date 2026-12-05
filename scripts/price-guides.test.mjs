@@ -179,7 +179,7 @@ const HISTORY_ROWS = [
   { event_id: "pg-lon-1", provider: "ticketnetwork", currency: "GBP", low_price: 350, observed_at: "2026-07-30T09:00:00Z" }
 ];
 
-function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false, tourRows = [] } = {}) {
+function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false, tourRows = [], finalRows = [], onFinal = null } = {}) {
   return {
     prepare(sql) {
       return {
@@ -189,6 +189,11 @@ function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFai
               const wanted = new Set(bindings.map(String));
               if (/provider_pricing_cache/.test(sql)) return { results: priceRows.filter((row) => wanted.has(row.event_id)) };
               if (historyFails) throw new Error("History unavailable");
+              // The finished-tour recap (fetchFinalListedPrices): [id, show date] pairs.
+              if (/last_day AS/.test(sql)) {
+                if (onFinal) onFinal(JSON.parse(String(bindings[0] || "[]")), bindings.slice(1).map(String));
+                return { results: finalRows };
+              }
               // The tour price history read (functions/_tour-price-history.js): ids arrive as one JSON array.
               if (/json_each/.test(sql)) {
                 const ids = new Set(JSON.parse(String(bindings[0] || "[]")));
@@ -786,6 +791,39 @@ for (const guidePath of router.GUIDE_BUY_PATHS) {
   assert((panel.match(/<h2\b/g) || []).length >= 1 && /<h3 id="guideBuy0">/.test(panel), `${guidePath}: artist headings in the panel are h3`);
   const contents = (page.main.match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/) || [])[1] || "";
   assert(contents && !contents.includes(`${ARTIST.name}: next date`), `${guidePath}: artist headings stay out of the contents list`);
+}
+
+
+// ─── finished-tour recap: last listed prices before recent past dates ───────
+{
+  const past = [
+    fixtureEvent({ id: "pg-past-1", city: "Leeds", venue: "First Direct Arena", iso: "2026-07-20T18:00:00Z" }),
+    fixtureEvent({ id: "pg-past-2", city: "Glasgow", venue: "OVO Hydro", iso: "2026-07-25T18:00:00Z" }),
+    fixtureEvent({ id: "pg-past-3", city: "Cardiff", venue: "Utilita Arena", iso: "2026-07-28T18:00:00Z" })
+  ];
+  let asked = null;
+  const finalRows = [
+    { event_id: "pg-past-1", provider: "vivid-seats", currency: "GBP", observed_date: "2026-07-20", price: 61, sites: 2 },
+    { event_id: "pg-past-1", provider: "ticketnetwork", currency: "GBP", observed_date: "2026-07-20", price: 75.5, sites: 2 },
+    { event_id: "pg-past-2", provider: "ticketnetwork", currency: "GBP", observed_date: "2026-07-24", price: 88, sites: 1 },
+    { event_id: "pg-past-3", provider: "seatgeek", currency: "USD", observed_date: "2026-07-28", price: 40, sites: 1 }
+  ];
+  const page = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows, onFinal: (pairs, lanes) => { asked = { pairs, lanes }; } } });
+  const section = page.html.match(/<section[^>]*aria-labelledby="artistPastPricesTitle"[\s\S]*?<\/section>/)?.[0] || "";
+  assert(asked && asked.pairs.length === 3, "an artist with no upcoming date asks for its recent past dates");
+  assert(asked.pairs.some(([id, day]) => id === "pg-past-2" && day === "2026-07-25"), "each past date is bounded by its own show date");
+  assert(!asked.lanes.includes("seatgeek"), "a lane whose price display is off is never read");
+  assert(section.includes("ticket prices before recent shows"), "the recap renders on the empty artist page");
+  assert(text(section).includes("GBP 61 on Vivid Seats") && !text(section).includes("75.5"), "each date shows its lowest listed price per currency, with the site");
+  assert(text(section).includes("Glasgow, OVO Hydro") && text(section).includes("GBP 88 on TicketNetwork"), "each row names the city, venue and site");
+  assert(!text(section).includes("SeatGeek") && !text(section).includes("Cardiff"), "a site whose price display is off never prints, even if a row comes back");
+  assert(text(section).includes("Listed prices, not what anyone paid"), "the note never claims what fans paid");
+  assert(!/cheapest|save|deal/i.test(text(section)), "no unsupported buying claims");
+  let readOnPopulated = false;
+  const upcoming = await render("/artists/oasis", { withDb: true, dbOptions: { finalRows, onFinal: () => { readOnPopulated = true; } } });
+  assert(!readOnPopulated && !upcoming.html.includes("artistPastPricesTitle"), "a page with upcoming dates neither reads nor renders the recap");
+  const one = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows: finalRows.slice(0, 1) } });
+  assert(!one.html.includes("artistPastPricesTitle"), "a single priced date is not a tour recap");
 }
 
 console.log(`price-guides: ${passed} assertions passed.`);

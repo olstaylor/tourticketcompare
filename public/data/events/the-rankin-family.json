@@ -729,7 +729,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAA73Z",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA73Z",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-rankin-family-tickets/victoria-canada-royal-theatre-victoria-bc-2027-03-08-7-30-pm/concert/18761491",
     "vividseats_url": "https://www.vividseats.com/the-rankin-family-tickets-victoria-royal-theatre-bc-3-8-2027/production/7836060",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAA73Z",
@@ -745,11 +745,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18761491,
+        "url": "https://seatgeek.com/the-rankin-family-tickets/victoria-canada-royal-theatre-victoria-bc-2027-03-08-7-30-pm/concert/18761491",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7836060,

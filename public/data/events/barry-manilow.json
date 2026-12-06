@@ -1525,7 +1525,7 @@
         "event_id": 17637107,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-18-7-pm/concert/17637107",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1605,7 +1605,7 @@
         "event_id": 17637109,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-19-8-pm/concert/17637109",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1685,7 +1685,7 @@
         "event_id": 17637108,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-20-7-pm/concert/17637108",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1757,7 +1757,7 @@
         "event_id": 17637120,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-25-7-pm/concert/17637120",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1837,7 +1837,7 @@
         "event_id": 17637121,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-26-8-pm/concert/17637121",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1917,7 +1917,7 @@
         "event_id": 17637122,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-27-7-pm/concert/17637122",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2455,7 +2455,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907458D9D",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-06-7-pm/concert/18998962",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
@@ -2471,11 +2471,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998962,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-06-7-pm/concert/18998962",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2565,7 +2565,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907508DC7",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-08-7-pm/concert/18998961",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
@@ -2581,11 +2581,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998961,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-08-7-pm/concert/18998961",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2620,7 +2620,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907568DD7",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-13-7-pm/concert/18998964",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
@@ -2636,11 +2636,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998964,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-13-7-pm/concert/18998964",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2675,7 +2675,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579075B8DFE",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-14-8-pm/concert/18998963",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
@@ -2691,11 +2691,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998963,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-14-8-pm/concert/18998963",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2730,7 +2730,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907608E42",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-15-7-pm/concert/18998966",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
@@ -2746,11 +2746,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998966,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-15-7-pm/concert/18998966",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2785,7 +2785,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907658E4E",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-10-7-pm/concert/18998973",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
@@ -2801,11 +2801,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998973,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-10-7-pm/concert/18998973",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2840,7 +2840,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579076A8E6C",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-11-8-pm/concert/18998974",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
@@ -2856,11 +2856,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998974,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-11-8-pm/concert/18998974",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2895,7 +2895,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579076F8E7D",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-12-7-pm/concert/18998977",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
@@ -2911,11 +2911,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998977,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-12-7-pm/concert/18998977",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2950,7 +2950,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907758E9A",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-17-7-pm/concert/18998978",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
@@ -2966,11 +2966,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998978,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-17-7-pm/concert/18998978",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3005,7 +3005,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579077A8EA5",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-18-8-pm/concert/18998982",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
@@ -3021,11 +3021,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998982,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-18-8-pm/concert/18998982",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3060,7 +3060,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579077F8EBB",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-19-7-pm/concert/18998981",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
@@ -3076,11 +3076,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998981,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-19-7-pm/concert/18998981",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

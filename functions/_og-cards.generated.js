@@ -280,7 +280,6 @@ export const OG_CARDS = {
   "/artists/garth-brooks/tickets/belfast-united-kingdom": {"url":"/og/artists-garth-brooks-tickets-belfast-united-kingdom.png","alt":"Tickets: Garth Brooks in Belfast"},
   "/artists/garth-brooks/tickets/birmingham-united-states": {"url":"/og/artists-garth-brooks-tickets-birmingham-united-states.png","alt":"Tickets: Garth Brooks in Birmingham"},
   "/artists/garth-brooks/tickets/boise-united-states": {"url":"/og/artists-garth-brooks-tickets-boise-united-states.png","alt":"Tickets: Garth Brooks in Boise"},
-  "/artists/garth-brooks/tickets/hamilton-canada": {"url":"/og/artists-garth-brooks-tickets-hamilton-canada.png","alt":"Tickets: Garth Brooks in Hamilton"},
   "/artists/garth-brooks/tickets/lexington-united-states": {"url":"/og/artists-garth-brooks-tickets-lexington-united-states.png","alt":"Tickets: Garth Brooks in Lexington"},
   "/artists/garth-brooks/tickets/minneapolis-united-states": {"url":"/og/artists-garth-brooks-tickets-minneapolis-united-states.png","alt":"Tickets: Garth Brooks in Minneapolis"},
   "/artists/garth-brooks/tickets/north-little-rock-united-states": {"url":"/og/artists-garth-brooks-tickets-north-little-rock-united-states.png","alt":"Tickets: Garth Brooks in North Little Rock"},

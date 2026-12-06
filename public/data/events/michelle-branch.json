@@ -1302,6 +1302,13 @@
         "verified": true,
         "last_verified_at": "2026-12-06",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691078",
+        "url": "https://www.stubhub.ie/michelle-branch-dallas-tickets-3-6-2027/event/107691078",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_8By9itm",
@@ -1325,7 +1332,8 @@
       "HOUSE OF BLUES CONCERTS (HOB)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/michelle-branch-dallas-tickets-3-6-2027/event/107691078"
   },
   {
     "id": "tm-michelle-branch-2027-houston-g5diz_8jaig6j",
@@ -1386,7 +1394,7 @@
         "event_id": "107667195",
         "url": "https://www.stubhub.ie/michelle-branch-houston-tickets-3-7-2027/event/107667195",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -2096,7 +2104,7 @@
         "event_id": "107667196",
         "url": "https://www.stubhub.ie/michelle-branch-new-york-tickets-3-25-2027/event/107667196",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticketnetwork": {

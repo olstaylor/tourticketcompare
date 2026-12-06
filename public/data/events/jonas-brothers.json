@@ -2084,11 +2084,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107524089",
-        "url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
-        "verified": true,
-        "last_verified_at": "2026-12-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_8UqqUNb",
@@ -2096,7 +2096,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2242,7 +2242,7 @@
         "event_id": "107686302",
         "url": "https://www.stubhub.ie/jonas-brothers-denver-tickets-12-9-2026/event/107686302",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2581,7 +2581,7 @@
         "event_id": "107482396",
         "url": "https://www.stubhub.ie/jonas-brothers-elmont-tickets-12-19-2026/event/107482396",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2670,7 +2670,7 @@
         "event_id": "107482397",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-21-2026/event/107482397",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2759,7 +2759,7 @@
         "event_id": "107625116",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

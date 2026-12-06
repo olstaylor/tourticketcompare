@@ -1465,18 +1465,18 @@
         "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8167887",
-        "url": "https://www.ticketliquidator.com/tickets/8167887/Jodeci-tickets-Sat-Dec-5-2026-Lake-Charles-Event-Center",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2mnhtB3",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167887/Jodeci-tickets-Sat-Dec-5-2026-Lake-Charles-Event-Center",
+    "ticketliquidator_url": "",
     "genre": "R&B"
   },
   {
@@ -1538,7 +1538,7 @@
         "event_id": "8167879",
         "url": "https://www.ticketliquidator.com/tickets/8167879/Jodeci-tickets-Sun-Dec-6-2026-Saenger-Theatre-Mobile",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1677,7 +1677,7 @@
         "event_id": "8167881",
         "url": "https://www.ticketliquidator.com/tickets/8167881/Jodeci-tickets-Thu-Dec-10-2026-The-Truth",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1758,7 +1758,7 @@
         "event_id": "8167882",
         "url": "https://www.ticketliquidator.com/tickets/8167882/Jodeci-tickets-Fri-Dec-11-2026-Township-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1838,7 +1838,7 @@
         "event_id": "8167883",
         "url": "https://www.ticketliquidator.com/tickets/8167883/Jodeci-tickets-Sun-Dec-13-2026-Mahaffey-Theater-At-The-Duke-Energy-Center-for-the-Arts",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1918,7 +1918,7 @@
         "event_id": "8173206",
         "url": "https://www.ticketliquidator.com/tickets/8173206/Jodeci-tickets-Tue-Dec-15-2026-Florida-Theatre-Jacksonville",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1991,7 +1991,7 @@
         "event_id": "8167884",
         "url": "https://www.ticketliquidator.com/tickets/8167884/Jodeci-tickets-Wed-Dec-16-2026-The-Fillmore-Miami-Beach-At-Jackie-Gleason-Theater",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2072,7 +2072,7 @@
         "event_id": "8167885",
         "url": "https://www.ticketliquidator.com/tickets/8167885/Jodeci-tickets-Sat-Dec-19-2026-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2153,7 +2153,7 @@
         "event_id": "8231624",
         "url": "https://www.ticketliquidator.com/tickets/8231624/Jodeci-tickets-Sun-Dec-20-2026-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2234,7 +2234,7 @@
         "event_id": "8167859",
         "url": "https://www.ticketliquidator.com/tickets/8167859/Jodeci-tickets-Fri-Jan-8-2027-The-Masonic-San-Francisco",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2316,7 +2316,7 @@
         "event_id": "8167860",
         "url": "https://www.ticketliquidator.com/tickets/8167860/Jodeci-tickets-Sat-Jan-9-2027-YouTube-Theater-at-Hollywood-Park",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2391,7 +2391,7 @@
         "event_id": "8167863",
         "url": "https://www.ticketliquidator.com/tickets/8167863/Jodeci-tickets-Sun-Jan-10-2027-The-Magnolia-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2473,7 +2473,7 @@
         "event_id": "8165300",
         "url": "https://www.ticketliquidator.com/tickets/8165300/Jodeci-tickets-Fri-Jan-15-2027-Arizona-Financial-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2560,7 +2560,7 @@
         "event_id": "8167861",
         "url": "https://www.ticketliquidator.com/tickets/8167861/Jodeci-tickets-Sat-Jan-16-2027-Toyota-Arena-Ontario",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

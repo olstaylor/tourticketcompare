@@ -28680,7 +28680,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-glendale-desert-diamond-arena-12-9-2026--concerts-alternative/production/7091529",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-glendale-arizona-12-09-2026/event/190064B3F3DEA73D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -28740,13 +28740,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002239",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-glendale-tickets-12-9-2026/event/107198461",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002239/Gracie-Abrams-tickets-Wed-Dec-9-2026-Desert-Diamond-Arena",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-05T16:00:00Z",
-        "end": "2026-12-05T19:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -63174,7 +63167,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-raleigh-lenovo-center-12-7-2026/production/7394057",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-raleigh-north-carolina-12-07-2026/event/2D0064FF8623951B",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63226,13 +63219,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184430",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184430/Pentatonix-tickets-Mon-Dec-7-2026-Lenovo-Center",
-    "presales": [
-      {
-        "name": "TMNME3 4pack Offer",
-        "start": "2026-11-16T15:00:00Z",
-        "end": "2026-12-06T05:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -63418,7 +63404,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-north-little-rock-simmons-bank-arena-12-12-2026/production/7394110",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-north-little-rock-arkansas-12-12-2026/event/1B0064F7A490B570",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63470,13 +63456,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184433",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184433/Pentatonix-tickets-Sat-Dec-12-2026-Simmons-Bank-Arena",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-08-14T15:00:00Z",
-        "end": "2026-12-06T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -81560,7 +81539,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-hamilton-td-coliseum-12-19-2026--theater-opera/production/6594386",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/andrea-bocelli-romanza-30th-anniversary-world-hamilton-ontario-12-19-2026/event/10006434AB92D4B7",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -81597,11 +81576,6 @@
     "timezone": "America/Toronto",
     "status": "on-sale",
     "presales": [
-      {
-        "name": "Amex Reserved Tickets",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-06T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-02-06T15:00:00Z",
@@ -269044,7 +269018,7 @@
     "vividseats_url": "https://www.vividseats.com/jonas-brothers-tickets-denver-ball-arena-12-9-2026--concerts-pop/production/7446340",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-denver-colorado-12-09-2026/event/1E00650D99D85C06",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -269105,13 +269079,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214376/Jonas-Brothers-tickets-Wed-Dec-9-2026-Ball-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-08-21T16:00:00Z",
-        "end": "2026-12-05T19:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Pop",
@@ -283742,7 +283709,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307423",
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticketmaster_status_code": "postponed"
   },
   {
     "id": "tm-lil-wayne-2027-reading-vv17fz_kgkwwyiai",
@@ -313098,7 +313066,7 @@
     "vividseats_url": "https://www.vividseats.com/victoria-monet-tickets-vancouver-doug-mitchell-thunderbird-sports-centre-12-12-2026/production/7540317",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/victoria-monet-frequency-of-love-tour-vancouver-british-columbia-12-12-2026/event/11006524EE2CF2AD",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -313157,11 +313125,6 @@
       "LIVE NATION CANADA-ROGERS"
     ],
     "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-09-16T17:00:00Z",
-        "end": "2026-12-06T05:00:00Z"
-      },
       {
         "name": "2 for $50 all-in (tax will be on top)",
         "start": "2026-10-23T17:00:00Z",
@@ -345751,7 +345714,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-philadelphia-pennsylvania-12-12-2026/event/020064FBB561F75F",
-    "last_verified_at": "2026-11-15",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345805,13 +345768,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180372/Lord-Huron-tickets-Sat-Dec-12-2026-The-Met-Presented-by-Highmark",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-06T03:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Rock"
@@ -480318,7 +480274,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -480387,6 +480343,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -480410,6 +480371,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-18T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-04T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993",
@@ -482141,7 +482107,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/stella-lefty-london-23-03-2027/event/3E00657AD83378B7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482176,7 +482142,13 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_9lbGMxM",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "ACADEMY MUSIC GROUP (O2 FORUM KENTISH TOWN)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-stella-lefty-2027-london-g5dzz_b5su6yg",
@@ -482194,7 +482166,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/stella-lefty-london-24-03-2027/event/3E006582F3347E75",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482229,7 +482201,13 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_b5Su6yg",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "ACADEMY MUSIC GROUP (O2 FORUM KENTISH TOWN)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-backstreet-boys-2027-amsterdam-z698xzbpz16vvdv943",
@@ -482247,8 +482225,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/backstreet-boys-into-the-millennium-homecoming-tickets/1043057552?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1043057552",
@@ -482283,7 +482261,28 @@
     "ticketmaster_discovery_event_id": "Z698xZbpZ16vvdv943",
     "timezone": "Europe/Amsterdam",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T11:00:00Z"
+    "public_onsale_at": "2026-12-11T11:00:00Z",
+    "organizer_names": [
+      "Mojo Concerts"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-09T09:00:00Z",
+        "end": "2026-12-11T10:00:00Z"
+      },
+      {
+        "name": "Mastercard Presale",
+        "start": "2026-12-09T11:00:00Z",
+        "end": "2026-12-11T10:00:00Z"
+      },
+      {
+        "name": "MOJO Presale",
+        "start": "2026-12-10T11:00:00Z",
+        "end": "2026-12-11T10:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-hamburg-z698xzc2z16v8vf7pg",
@@ -482301,8 +482300,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1434504975?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1434504975",
@@ -482336,7 +482335,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16v8Vf7Pg",
     "timezone": "Europe/Berlin",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklsehuq",
@@ -482354,7 +482357,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-04-08-2027/event/3500657AF109BD9A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482389,7 +482392,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklsehUQ",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklscgzh",
@@ -482407,7 +482411,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-06-08-2027/event/3500657AF3B4C03C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482442,7 +482446,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklScGZH",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklzqh22",
@@ -482460,7 +482465,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-07-08-2027/event/3500657AF877C3CF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482495,7 +482500,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklzqH22",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklbtg9y",
@@ -482513,7 +482519,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-08-2027/event/3500657AFAA4C5F9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482548,7 +482554,8 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklBtG9y",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklhjjlv",
@@ -482566,7 +482573,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-10-08-2027/event/3500657AFC99C7C1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482601,7 +482608,15 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GklHJjLv",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-04T17:15:00Z",
+        "end": "2026-12-06T17:15:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkmcppoz",
@@ -482619,7 +482634,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-11-08-2027/event/3500657B8E596440",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482654,7 +482669,15 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9GkmCppoZ",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-04T17:15:00Z",
+        "end": "2026-12-06T17:15:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkm8iu02",
@@ -482672,7 +482695,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-08-2027/event/3500657B90A3690F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482707,7 +482730,15 @@
     },
     "ticketmaster_discovery_event_id": "1AdfZ_9Gkm8IU02",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-04T17:15:00Z",
+        "end": "2026-12-06T17:15:00Z"
+      }
+    ]
   },
   {
     "id": "tm-bon-jovi-2027-vienna-z698xz5rz1kqb7-zk",
@@ -482725,8 +482756,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "698121013",
@@ -482761,7 +482792,11 @@
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kQb7-ZK",
     "timezone": "Europe/Vienna",
     "status": "announced",
-    "public_onsale_at": "2026-12-07T09:00:00Z"
+    "public_onsale_at": "2026-12-07T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Austria GmbH"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-brandi-carlile-2027-amsterdam-z698xzbpz1kas-kos",
@@ -482779,8 +482814,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/brandi-carlile-%7C-sky-lounge-tickets/171846831?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "171846831",
@@ -482814,7 +482849,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kAs-kOs",
     "timezone": "Europe/Amsterdam",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation Venues Netherlands BV Afas Live"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-megadeth-2027-amsterdam-z698xzbpz1kf9p_-z",
@@ -482832,8 +482871,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/megadeth-%7C-sky-lounge-tickets/217959840?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "217959840",
@@ -482867,7 +482906,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kF9P_-Z",
     "timezone": "Europe/Amsterdam",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation Venues Netherlands BV Afas Live"
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-chris-tomlin-2027-pensacola-g5viz_b1u9jze",
@@ -482885,7 +482928,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482920,6 +482963,7 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_b1U9jZe",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   }
 ]

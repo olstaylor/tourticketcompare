@@ -2883,7 +2883,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/stella-lefty-london-23-03-2027/event/3E00657AD83378B7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2918,7 +2918,13 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_9lbGMxM",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "ACADEMY MUSIC GROUP (O2 FORUM KENTISH TOWN)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-stella-lefty-2027-london-g5dzz_b5su6yg",
@@ -2936,7 +2942,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/stella-lefty-london-24-03-2027/event/3E006582F3347E75",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2971,6 +2977,12 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_b5Su6yg",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "ACADEMY MUSIC GROUP (O2 FORUM KENTISH TOWN)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   }
 ]

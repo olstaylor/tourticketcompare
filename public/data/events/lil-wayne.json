@@ -285,7 +285,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307423",
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticketmaster_status_code": "postponed"
   },
   {
     "id": "tm-lil-wayne-2027-reading-vv17fz_kgkwwyiai",

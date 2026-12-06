@@ -144,6 +144,21 @@ const withReport = renderToursHubBody({
   breadcrumb: []
 });
 assert(withReport.includes("Prices were lower at 54% of comparisons.") && withReport.includes("not a forecast") && withReport.includes("Dec 1, 2026"), "the price box quotes the published report with its date and caveat");
+assert(withReport.indexOf('id="toursHubPriceTitle"') < withReport.indexOf("Filter artists by name"), "the research appears before the long artist list");
+assert(withReport.includes('href="/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed"'), "the original report stays directly linked");
+assert(!withReport.includes('href="#toursHubCityRuns"'), "no city comparison link when there are no runs");
+const withReportAndRuns = renderToursHubBody({
+  path: TOURS_HUB_PATH,
+  hub: {
+    ...hub,
+    countryChoices: [{ country: "United Kingdom", artistCount: 5 }],
+    priceReport: { path: "/blog/report", summary: "A published comparison.", dateModified: "2026-12-01" },
+    cityRuns: [{ artistSlug: first.artistSlug, city: "London", country: "United Kingdom", path: first.path + "/london", showCount: 3, venueCount: 1 }]
+  },
+  breadcrumb: []
+});
+assert(withReportAndRuns.indexOf("data-country-chooser") < withReportAndRuns.indexOf('id="toursHubPriceTitle"'), "country controls remain ahead of the research");
+assert(withReportAndRuns.includes('href="#toursHubCityRuns"') && withReportAndRuns.includes('id="toursHubCityRuns"') && withReportAndRuns.includes('href="' + first.path + '/london"'), "research jumps to real city comparison links when available");
 assert(!withChips.includes("toursHubPriceTitle") && !empty.includes("toursHubPriceTitle"), "no price box without a published report");
 
 // "Next on sale" strip (/tours/2027): same gating as the artist-page cards.

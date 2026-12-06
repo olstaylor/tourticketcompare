@@ -1341,18 +1341,18 @@
     "datetime_iso": "2027-04-10T03:00:00Z",
     "tour_name": "La Voz Favorita Tour",
     "ticketmaster_event_id": "0A00654405517B6A",
-    "ticketmaster_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
+    "ticketmaster_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-09-2027/event/0A00654405517B6A",
     "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
+    "source_url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-09-2027/event/0A00654405517B6A",
     "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "0A00654405517B6A",
         "discovery_event_id": "vvG1IZ_f8Af9cn",
-        "url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-10-2027/event/0A00654405517B6A",
+        "url": "https://www.ticketmaster.com/jay-wheeler-la-voz-favorita-tour-inglewood-california-04-09-2027/event/0A00654405517B6A",
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"

@@ -865,7 +865,6 @@ export const OG_CARDS = {
   "/artists/valley/presale": {"url":"/og/artists-valley-presale.png","alt":"Presale: Valley"},
   "/artists/valley/ticket-prices": {"url":"/og/artists-valley-ticket-prices.png","alt":"Ticket prices: Valley"},
   "/artists/victoria-monet": {"url":"/og/artists-victoria-monet.png","alt":"Tickets & tour dates: Victoria Monet"},
-  "/artists/victoria-monet/presale": {"url":"/og/artists-victoria-monet-presale.png","alt":"Presale: Victoria Monet"},
   "/artists/victoria-monet/ticket-prices": {"url":"/og/artists-victoria-monet-ticket-prices.png","alt":"Ticket prices: Victoria Monet"},
   "/artists/vnv-nation": {"url":"/og/artists-vnv-nation.png","alt":"Tickets & tour dates: VNV Nation"},
   "/artists/vnv-nation/ticket-prices": {"url":"/og/artists-vnv-nation-ticket-prices.png","alt":"Ticket prices: VNV Nation"},

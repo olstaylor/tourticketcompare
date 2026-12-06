@@ -248,7 +248,10 @@ for (const city of cities) {
   const page = pages.get(path);
   // Independently re-derived from the published policy constants, so a change
   // to deriveCities() that silently drops a gate still fails here.
+  // The owner-reviewed search holdout (2026-12-06) keeps these cities noindex
+  // whatever their data says.
   const expectedIndexable =
+    !policyModule.CITY_SEARCH_HOLDOUT_SLUGS.has(city.slug) &&
     city.showCount >= policyModule.CITY_MIN_SHOWS &&
     city.artistCount >= policyModule.CITY_MIN_ARTISTS &&
     city.venueCount >= policyModule.CITY_MIN_VENUES &&

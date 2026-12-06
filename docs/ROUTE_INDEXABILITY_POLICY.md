@@ -163,6 +163,14 @@ of `needs_recheck` rows carrying verified SeatGeek links, and every one rendered
 a working CTA. Testing the row status alone would have de-indexed those pages
 while their buttons still worked.
 
+**Owner search holdout (2026-12-06).** After the 29 Nov Google drop the owner
+approved keeping 33 city pages `noindex,follow` and out of the sitemap whatever
+their data gates say (`CITY_SEARCH_HOLDOUT_SLUGS`, reason
+`owner_search_holdout`). They had no Search Console impressions from September
+to December in any held export and no seller clicks since 1 Sep. The pages stay
+reachable. The list is frozen: adding or releasing a city needs the owner's OK
+in a reviewed PR. Venue pages are not in it; a venue batch needs a separate OK.
+
 Which pages the requirement currently excludes moves with the calendar and is
 not recorded here — see `PROJECT_STATUS.md` for the live route surface and
 `reports/indexable-surface/` for per-route exclusion reasons.

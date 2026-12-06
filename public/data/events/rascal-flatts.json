@@ -55,11 +55,11 @@
         "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8112214",
-        "url": "https://www.ticketliquidator.com/tickets/8112214/Rascal-Flatts-tickets-Sat-Dec-5-2026-The-Colosseum-At-Caesars-Palace",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107457438",
@@ -73,7 +73,7 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8112214/Rascal-Flatts-tickets-Sat-Dec-5-2026-The-Colosseum-At-Caesars-Palace",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/rascal-flatts-las-vegas-tickets-12-5-2026/event/107457438",
     "ticket_limit": 10,
     "genre": "Country",
@@ -144,7 +144,7 @@
         "event_id": "8381500",
         "url": "https://www.ticketliquidator.com/tickets/8381500/Rascal-Flatts-tickets-Sat-Mar-20-2027-BYU-Idaho-Center",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

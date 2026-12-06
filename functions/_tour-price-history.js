@@ -119,3 +119,86 @@ export function deriveTourPriceHistory(series, lanes) {
   }
   return out.sort((a, b) => a.name.localeCompare(b.name) || a.currency.localeCompare(b.currency));
 }
+
+// Finished-tour recap (coordinator go 2026-12-05 under the owner's standing
+// mandate, Google recovery plan step 3): for each of an artist's recent past
+// dates, the lowest listed price at the last check on a day (UTC) that ended
+// before the show started, so no reading taken after doors counts.
+// These are listed prices, never what anyone paid. Same rules as above: approved
+// numeric lanes only, plausibility floor, isolated-spike rule per site, and on
+// that final day a site's price is dropped when it sits below half the lowest
+// OTHER site's price for the same date and currency. Prices are compared only
+// within one currency; nothing is converted.
+
+/**
+ * @typedef {Object} FinalListedPrice
+ * @property {string} day observed_date of the last check (UTC date)
+ * @property {string} provider db key
+ * @property {string} currency
+ * @property {number} price
+ * @property {number} sites sites with a price that day, in this currency
+ */
+
+/**
+ * @param {any} db D1 binding.
+ * @param {Array<{id: string, day: string}>} shows past dates with the UTC date (YYYY-MM-DD) the show started;
+ *   only checks from earlier UTC days count.
+ * @param {Array<{dbKey: string, approvedSource: string}>} lanes approved numeric lanes.
+ * @returns {Promise<Map<string, FinalListedPrice[]>>} event id -> lowest per currency, cheapest first.
+ */
+export async function fetchFinalListedPrices(db, shows, lanes) {
+  const index = new Map();
+  const pairs = (shows || [])
+    .map((show) => [String(show?.id || "").trim(), String(show?.day || "").trim()])
+    .filter(([id, day]) => id && /^\d{4}-\d{2}-\d{2}$/.test(day));
+  const laneList = (lanes || []).filter((lane) => lane?.dbKey && lane?.approvedSource);
+  if (!db || typeof db.prepare !== "function" || !pairs.length || !laneList.length) return index;
+  const laneSql = laneList.map((_, i) => `(p.provider = ?${i * 2 + 2} AND p.source = ?${i * 2 + 3})`).join(" OR ");
+  const bindings = [JSON.stringify(pairs), ...laneList.flatMap((lane) => [lane.dbKey, lane.approvedSource])];
+  const sql = `WITH shows AS (
+                 SELECT json_extract(value, '$[0]') AS id, json_extract(value, '$[1]') AS day FROM json_each(?1)
+               ),
+               base AS (
+                 SELECT p.event_id, p.provider, p.currency, p.observed_date, p.low_price_last,
+                        LAG(p.low_price_last) OVER s AS prev_price, LEAD(p.low_price_last) OVER s AS next_price
+                 FROM provider_pricing_daily p JOIN shows ON p.event_id = shows.id AND p.observed_date < shows.day
+                 WHERE p.low_price_last >= ${MIN_PLAUSIBLE_LISTED_PRICE} AND (${laneSql})
+                 WINDOW s AS (PARTITION BY p.event_id, p.provider, p.source, p.currency ORDER BY p.observed_date)
+               ),
+               clean AS (
+                 SELECT * FROM base WHERE ${keepNonSpikeSql("low_price_last", "prev_price", "next_price")}
+               ),
+               last_day AS (
+                 SELECT event_id, MAX(observed_date) AS day FROM clean GROUP BY event_id
+               ),
+               final AS (
+                 SELECT c.event_id, c.provider, c.currency, c.observed_date, c.low_price_last AS price
+                 FROM clean c JOIN last_day l ON c.event_id = l.event_id AND c.observed_date = l.day
+               ),
+               ranked AS (
+                 SELECT *, COUNT(*) OVER d AS sites,
+                        MIN(price) OVER d AS first_low,
+                        NTH_VALUE(price, 2) OVER d2 AS second_low
+                 FROM final
+                 WINDOW d AS (PARTITION BY event_id, currency),
+                        d2 AS (PARTITION BY event_id, currency ORDER BY price
+                               ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING)
+               )
+               SELECT event_id, provider, currency, observed_date, price, sites
+               FROM ranked
+               WHERE NOT (sites > 1 AND price < ${STRICT_LOW_RATIO} * (CASE WHEN price = first_low THEN second_low ELSE first_low END))
+               ORDER BY event_id, currency, price`;
+  const result = await db.prepare(sql).bind(...bindings).all();
+  for (const row of Array.isArray(result?.results) ? result.results : []) {
+    const id = String(row?.event_id || "").trim();
+    const currency = String(row?.currency || "").trim().toUpperCase();
+    const day = String(row?.observed_date || "").trim();
+    const price = Number(row?.price);
+    if (!id || !/^[A-Z]{3}$/.test(currency) || !/^\d{4}-\d{2}-\d{2}$/.test(day) || !Number.isFinite(price) || price <= 0) continue;
+    const list = index.get(id) || [];
+    if (list.some((entry) => entry.currency === currency)) continue; // rows arrive cheapest first per currency
+    list.push({ day, provider: String(row?.provider || ""), currency, price: Number(price.toFixed(2)), sites: Number(row?.sites) || 0 });
+    index.set(id, list);
+  }
+  return index;
+}

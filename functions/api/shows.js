@@ -1168,6 +1168,15 @@ async function fetchProviderPriceChecks(db, showIds) {
 // flag, valid verified provider event URL, approved source, and unexpired
 // timestamped cache row. Trend lookups are intentionally skipped in bulk mode
 // (trend is internal-only and never rendered).
+// The approved numeric lanes whose prices may be displayed under this env:
+// the same per-lane display (and public) flags the bulk attach applies.
+export function displayableMarketplacePriceLanes(env) {
+  return APPROVED_MARKETPLACE_PRICE_LANES.filter((lane) => (lane.runtimeProvider
+    ? impactMarketplacePriceDisplayEnabled(env, lane.runtimeProvider)
+    : getEnvBoolean(env?.[lane.displayFlagKey], false) &&
+      (!lane.publicFlagKey || getEnvBoolean(env?.[lane.publicFlagKey], false))));
+}
+
 export async function attachApprovedMarketplacePrices(shows, env) {
   const laneStates = APPROVED_MARKETPLACE_PRICE_LANES.map((lane) => ({
     lane,

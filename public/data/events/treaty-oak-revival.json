@@ -1908,7 +1908,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1977,6 +1977,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -2000,6 +2005,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-18T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-04T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993",

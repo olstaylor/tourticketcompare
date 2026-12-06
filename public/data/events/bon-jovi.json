@@ -1106,8 +1106,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-06",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "698121013",
@@ -1142,6 +1142,10 @@
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kQb7-ZK",
     "timezone": "Europe/Vienna",
     "status": "announced",
-    "public_onsale_at": "2026-12-07T09:00:00Z"
+    "public_onsale_at": "2026-12-07T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Austria GmbH"
+    ],
+    "genre": "Rock"
   }
 ]

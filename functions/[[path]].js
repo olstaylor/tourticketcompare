@@ -6590,14 +6590,16 @@ const TOURS_HUB_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"
 
 const TOURS_HUB_PRICE_REPORT_SLUG = "have-2027-concert-ticket-prices-gone-down-since-first-listed";
 
-function renderToursHubPriceReport(report) {
+function renderToursHubPriceReport(report, hasCityRuns) {
   if (!report?.summary) return "";
   const dated = formatVerificationDate(report.dateModified);
   return `<section class="nested-panel" aria-labelledby="toursHubPriceTitle"><h2 id="toursHubPriceTitle">Have 2027 ticket prices moved?</h2><p>${escapeHtml(
     report.summary
   )}</p><p class="muted">Resale listed prices, each site compared only with itself; not a forecast${
     dated ? `. Report updated ${escapeHtml(dated)}` : ""
-  }. ${anchor("Read the full report", report.path, "text-link")}</p></section>`;
+  }. ${anchor("Read the full report", report.path, "text-link")}${
+    hasCityRuns ? ` · ${anchor("Compare dates by artist and city", "#toursHubCityRuns", "text-link")}` : ""
+  }</p></section>`;
 }
 
 function toursHubArtistMeta(artist) {
@@ -6660,7 +6662,7 @@ export function renderToursHubBody(route) {
   const nameBySlug = new Map(hub.artists.map((artist) => [artist.artistSlug, artist.artistName]));
   const runs = (hub.cityRuns || []).filter((run) => nameBySlug.has(run.artistSlug));
   const runsHtml = runs.length
-    ? `<section class="section-grid"><div class="section-intro"><h2>${escapeHtml(
+    ? `<section class="section-grid" aria-labelledby="toursHubCityRuns"><div class="section-intro"><h2 id="toursHubCityRuns">${escapeHtml(
         `Longest ${hub.year} city runs`
       )}</h2><p>Artists with several dates in one city.</p></div>${(() => {
         const tiles = runs.map((run) => ({
@@ -6682,7 +6684,7 @@ export function renderToursHubBody(route) {
     lead
   )}</p>${topHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
     `Artists with ${hub.year} dates`
-  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${listHtml}</section>${hub.nextOnSaleHtml || ""}${renderToursHubPriceReport(hub.priceReport)}${runsHtml}${collapsedGroupHtml(
+  )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${renderToursHubPriceReport(hub.priceReport, runs.length > 0)}${listHtml}</section>${hub.nextOnSaleHtml || ""}${runsHtml}${collapsedGroupHtml(
     "About this list",
     `<section class="nested-panel"><h2>How this list works</h2><div class="card-grid"><article class="info-card"><h3>The same checked dates</h3><p>Each count comes from the same checked dates on each artist page. Nothing is estimated, and a tour only shows up once its dates are confirmed.</p></article><article class="info-card"><h3>Upcoming dates only</h3><p>Cancelled and postponed shows are left out, and a date drops off once it has passed.</p></article><article class="info-card"><h3>Coverage</h3><p>Coverage is strongest in the United States, with selected UK, Europe and Canada dates. If an artist is missing, they may not be on the site yet.</p></article></div></section>`
   )}<div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor(

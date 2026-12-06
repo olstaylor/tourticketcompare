@@ -99,7 +99,9 @@ const SAFE_METADATA_KEYS = new Set([
   // the badged lane was clicked, "other" for another lane on that date.
   "lowestListed",
   // Seller-order test (2026-11-20): which order the date's buttons used.
-  "orderArm"
+  "orderArm",
+  // Cheapest-first pilot (2026-11-27): "cheapest_first" or "control" on eligible date cards.
+  "ctaVariant"
 ]);
 
 export function sanitizeMetadata(value) {

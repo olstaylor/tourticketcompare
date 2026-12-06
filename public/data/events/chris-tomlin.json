@@ -1100,7 +1100,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1135,6 +1135,7 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_b1U9jZe",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   }
 ]

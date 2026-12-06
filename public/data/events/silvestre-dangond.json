@@ -206,11 +206,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107665799",
-        "url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799",
-        "verified": true,
-        "last_verified_at": "2026-12-04",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8KGqJDg",
@@ -218,7 +218,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-hollywood-tickets-12-5-2026/event/107665799",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LOUD AND LIVE"
     ],
@@ -365,7 +365,7 @@
         "event_id": "107666766",
         "url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -516,7 +516,7 @@
         "event_id": "107666767",
         "url": "https://www.stubhub.ie/silvestre-dangond-san-jose-tickets-12-13-2026/event/107666767",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

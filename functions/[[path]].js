@@ -7668,6 +7668,19 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
   return `<a class="text-link show-details-link" href="${escapeAttr(eventPagePath)}" data-event-page-link>Compare ticket options<span class="sr-only">: ${escapeHtml(label)}</span></a>`;
 }
 
+// Shorter-board trial (owner decision 2026-12-06, Google recovery plan step 2).
+// On these artists, a board with SHORT_BOARD_MIN_DATES or more dates opens
+// with the first SHORT_BOARD_LIMIT dates and one "Show all" button, instead of
+// the usual first 15. Every card stays in the HTML. public/artist-board.js
+// reads data-board-limit. Review against seller clicks before widening.
+const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
+const SHORT_BOARD_LIMIT = 10;
+const SHORT_BOARD_MIN_DATES = 20;
+function shortBoardLimitAttr(shows, artistSlug) {
+  return SHORT_BOARD_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
+    ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
+    : "";
+}
 function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = []) {
   const venueRuns = venueRunIndex(shows);
   const gridContent = shows.length
@@ -7693,7 +7706,7 @@ function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexable
   // Empty boards (2026-10-06): no intro either. The empty box directly under
   // it already says there are no dates, and the line repeated the page lead.
   const boardIntro = "";
-  return `<section class="section-grid show-board" aria-labelledby="artistShowBoard"${artistChecks.length ? ` data-artist-checks="${escapeAttr(JSON.stringify(artistChecks))}"` : ""}><div class="section-intro"><h2 id="artistShowBoard">Upcoming dates</h2>${boardIntro}${shows.length ? renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot) }) : ""}</div>${filterIntro}<div class="card-grid show-card-grid" data-show-grid="true">${gridContent}</div></section>`;
+  return `<section class="section-grid show-board" aria-labelledby="artistShowBoard"${shortBoardLimitAttr(shows, artistSlug)}${artistChecks.length ? ` data-artist-checks="${escapeAttr(JSON.stringify(artistChecks))}"` : ""}><div class="section-intro"><h2 id="artistShowBoard">Upcoming dates</h2>${boardIntro}${shows.length ? renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot) }) : ""}</div>${filterIntro}<div class="card-grid show-card-grid" data-show-grid="true">${gridContent}</div></section>`;
 }
 
 function safeTicketmasterGuideEventUrl(event) {
@@ -9594,7 +9607,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     route.type === "tours-hub" ||
     route.path === "/artists"
   ) {
-    next = next.replace("</body>", '<script src="/artist-board.js?v=20261124e" defer></script></body>');
+    next = next.replace("</body>", '<script src="/artist-board.js?v=20261206a" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.

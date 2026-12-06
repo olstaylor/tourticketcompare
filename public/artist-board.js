@@ -257,9 +257,12 @@
     // Grouped boards cap each group instead (GROUP_LIMIT dates per venue or
     // artist), so every group stays on screen rather than the first one or two
     // filling the whole allowance.
-    var BOARD_LIMIT = 15;
+    // A server-set data-board-limit (shorter-board trial, 2026-12-06) opens
+    // the board at that many dates; the server only sets it on long boards.
+    var boardLimitAttr = parseInt(section.getAttribute("data-board-limit") || "", 10);
+    var BOARD_LIMIT = boardLimitAttr > 0 ? boardLimitAttr : 15;
     var GROUP_LIMIT = 3;
-    var expanded = entries.length <= BOARD_LIMIT + 5;
+    var expanded = boardLimitAttr > 0 ? entries.length <= BOARD_LIMIT : entries.length <= BOARD_LIMIT + 5;
     var more = document.createElement("button");
     more.type = "button";
     more.className = "button button-secondary show-board-more";

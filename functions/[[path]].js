@@ -6435,10 +6435,23 @@ function renderPresaleNextDates(route, events, env) {
   );
 }
 
+// Source-checked UK/IE guidance, separate from ingested Ticketmaster windows.
+function renderEllaLangleyRegistration(slug, now = Date.now()) {
+  if (slug !== "ella-langley" || now < Date.parse("2026-12-03T15:00:00Z") || now >= Date.parse("2026-12-11T00:00:00Z")) return "";
+  const signupOpen = now < Date.parse("2026-12-07T23:59:00Z");
+  const saleStarted = now >= Date.parse("2026-12-10T09:00:00Z");
+  const signupHtml = signupOpen
+    ? `<p>Register by <strong>11:59pm GMT on Monday 7 December</strong>. Select each show you want and look for the confirmation screen. Signing up doesn't guarantee tickets.</p><p>${anchor("Register for the UK and Ireland sale", "https://signup.ticketmaster.co.uk/ellalangley", "button button-primary")}</p>`
+    : "<p>Registration has closed. If you signed up, use the link in your email for the night you selected. Tickets are subject to availability.</p>";
+  const saleHtml = saleStarted ? "The registered sale opened at" : "The registered sale opens at";
+  return `<section class="nested-panel" aria-labelledby="ellaUkSaleTitle"><h2 id="ellaUkSaleTitle">Ella Langley UK and Ireland ticket sale</h2>${signupHtml}<p>${saleHtml} <strong>9am GMT on Thursday 10 December</strong>. Ticketmaster says no general sale is currently planned.</p><p>August 2027 shows:</p><ul class="venue-show-list"><li>19 and 20 August: 3Arena, Dublin</li><li>22 August: OVO Hydro, Glasgow</li><li>24 August: AO Arena, Manchester</li><li>27 and 28 August: The O2, London</li></ul><p>For London, The O2 names AXS as its official ticketing partner and lists 6:30pm as doors, not show time. For the registered sale, follow your emailed link for the night you chose.</p><p>${anchor("Ticketmaster registration and dates", "https://help.ticketmaster.co.uk/hc/en-us/articles/53647528404753-Ella-Langley-The-Dandelion-Tour")} · ${anchor("The O2 venue guidance", "https://www.theo2.co.uk/events/detail/ella-langley")}</p></section>`;
+}
+
 export function renderPresalePageBody(route, events = [], env = {}) {
   const artist = route.artist;
   const presales = route.presales;
   const artistHref = `/artists/${artist.slug}`;
+  const ellaUkHtml = renderEllaLangleyRegistration(artist.slug);
   const open = presales.windows.filter((window) => window.open);
   const upcoming = presales.windows.filter((window) => !window.open);
   let lead;
@@ -6526,9 +6539,7 @@ export function renderPresalePageBody(route, events = [], env = {}) {
   )}${anchor("Primary vs resale concert tickets", "/guides/primary-vs-resale-concert-tickets", "mini-link")}</div></section>`;
   return `<main id="mainContent"><section class="content-page presale-page" aria-labelledby="presaleTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="presaleTitle">${escapeHtml(`${artist.name} presale times and ticket on-sale dates`)}</h1><p class="lead">${escapeHtml(
-    lead
-  )}</p><p class="disclosure-note">Presale names and times are Ticketmaster's, for each exact date. Nothing is estimated, and no presale code is shown.</p>${nextDatesHtml}${openHtml}${upcomingHtml}${onsaleHtml}${resaleHtml}${emptyHtml}${cityRunsHtml}${howHtml}<div class="action-row">${anchor(
+  )}<h1 id="presaleTitle">${escapeHtml(`${artist.name} presale times and ticket on-sale dates`)}</h1><p class="lead">${escapeHtml(ellaUkHtml ? "Find the official UK and Ireland sale details first, then browse other tracked shows below." : lead)}</p><p class="disclosure-note">Presale names and times are Ticketmaster's, for each exact date. Nothing is estimated, and no presale code is shown.</p>${ellaUkHtml}${ellaUkHtml && presales.windowCount ? `<p class="disclosure-note">Other tracked sales: ${escapeHtml(lead)}</p>` : ""}${nextDatesHtml}${openHtml}${upcomingHtml}${onsaleHtml}${resaleHtml}${ellaUkHtml ? "" : emptyHtml}${cityRunsHtml}${howHtml}<div class="action-row">${anchor(
     `${artist.name} tickets and dates`,
     artistHref,
     "button button-primary"

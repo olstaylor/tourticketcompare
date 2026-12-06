@@ -1483,11 +1483,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8164840",
-        "url": "https://www.ticketnetwork.com/en/p/8164840",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8164840",
@@ -1507,7 +1507,7 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_2xEqp5J",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164840",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164840/Tyla-tickets-Sat-Dec-5-2026-The-Yuengling-Center",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-tampa-tickets-12-5-2026/event/107460130",
     "organizer_names": [
@@ -1568,7 +1568,7 @@
         "event_id": "8164845",
         "url": "https://www.ticketnetwork.com/en/p/8164845",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1650,7 +1650,7 @@
         "event_id": "8164850",
         "url": "https://www.ticketnetwork.com/en/p/8164850",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1731,7 +1731,7 @@
         "event_id": "8164851",
         "url": "https://www.ticketnetwork.com/en/p/8164851",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1812,7 +1812,7 @@
         "event_id": "8164672",
         "url": "https://www.ticketnetwork.com/en/p/8164672",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1901,7 +1901,7 @@
         "event_id": "8164852",
         "url": "https://www.ticketnetwork.com/en/p/8164852",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1995,7 +1995,7 @@
         "event_id": "8164857",
         "url": "https://www.ticketnetwork.com/en/p/8164857",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2076,7 +2076,7 @@
         "event_id": "8164858",
         "url": "https://www.ticketnetwork.com/en/p/8164858",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2165,7 +2165,7 @@
         "event_id": "8164859",
         "url": "https://www.ticketnetwork.com/en/p/8164859",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2326,7 +2326,7 @@
         "event_id": "8324825",
         "url": "https://www.ticketnetwork.com/en/p/8324825",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2399,7 +2399,7 @@
         "event_id": "8324827",
         "url": "https://www.ticketnetwork.com/en/p/8324827",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -2070,11 +2070,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214373",
-        "url": "https://www.ticketnetwork.com/en/p/8214373",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214373",
@@ -2094,7 +2094,7 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_8UqqUNb",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214373",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214373/Jonas-Brothers-tickets-Sat-Dec-5-2026-Climate-Pledge-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
     "organizer_names": [
@@ -2155,7 +2155,7 @@
         "event_id": "8214374",
         "url": "https://www.ticketnetwork.com/en/p/8214374",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2228,7 +2228,7 @@
         "event_id": "8214376",
         "url": "https://www.ticketnetwork.com/en/p/8214376",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2310,7 +2310,7 @@
         "event_id": "8214378",
         "url": "https://www.ticketnetwork.com/en/p/8214378",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2405,7 +2405,7 @@
         "event_id": "8214380",
         "url": "https://www.ticketnetwork.com/en/p/8214380",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2486,7 +2486,7 @@
         "event_id": "8214382",
         "url": "https://www.ticketnetwork.com/en/p/8214382",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2567,7 +2567,7 @@
         "event_id": "8214384",
         "url": "https://www.ticketnetwork.com/en/p/8214384",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2656,7 +2656,7 @@
         "event_id": "8214386",
         "url": "https://www.ticketnetwork.com/en/p/8214386",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2745,7 +2745,7 @@
         "event_id": "8235385",
         "url": "https://www.ticketnetwork.com/en/p/8235385",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

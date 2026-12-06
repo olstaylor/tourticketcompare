@@ -1716,11 +1716,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8005513",
-        "url": "https://www.ticketnetwork.com/en/p/8005513",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107289083",
@@ -1740,7 +1740,7 @@
     "ticketmaster_discovery_event_id": "G5vYZ_5925f5N",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8005513",
+    "ticketnetwork_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/john-summit-oakland-tickets-12-5-2026/event/107289083",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8005513/John-Summit-tickets-Sat-Dec-5-2026-Oakland-Arena",
     "organizer_names": [
@@ -1801,7 +1801,7 @@
         "event_id": "8204658",
         "url": "https://www.ticketnetwork.com/en/p/8204658",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2018,7 +2018,7 @@
         "event_id": "8310401",
         "url": "https://www.ticketnetwork.com/en/p/8310401",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2091,7 +2091,7 @@
         "event_id": "8310402",
         "url": "https://www.ticketnetwork.com/en/p/8310402",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2171,7 +2171,7 @@
         "event_id": "8310259",
         "url": "https://www.ticketnetwork.com/en/p/8310259",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2252,7 +2252,7 @@
         "event_id": "8310113",
         "url": "https://www.ticketnetwork.com/en/p/8310113",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2324,7 +2324,7 @@
         "event_id": "8310405",
         "url": "https://www.ticketnetwork.com/en/p/8310405",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2459,7 +2459,7 @@
         "event_id": "8386725",
         "url": "https://www.ticketnetwork.com/en/p/8386725",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

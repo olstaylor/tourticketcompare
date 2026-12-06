@@ -11,7 +11,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAZpfI",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpfI",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/mat-kearney-tickets/kalispell-montana-wachholz-college-center-2027-02-05-7-30-pm/concert/18975129",
     "vividseats_url": "https://www.vividseats.com/mat-kearney-tickets-kalispell-wachholz-college-center-2-5-2027/production/7374940",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpfI",
@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18975129,
+        "url": "https://seatgeek.com/mat-kearney-tickets/kalispell-montana-wachholz-college-center-2027-02-05-7-30-pm/concert/18975129",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7374940,
@@ -771,7 +771,7 @@
         "event_id": 18747385,
         "url": "https://seatgeek.com/mat-kearney-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-08-13-8-pm/concert/18747385",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -901,7 +901,7 @@
         "event_id": 18725982,
         "url": "https://seatgeek.com/mat-kearney-tickets/denver-colorado-paramount-theatre-co-2027-08-17-7-30-pm/concert/18725982",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1065,7 +1065,7 @@
         "event_id": 18726046,
         "url": "https://seatgeek.com/mat-kearney-tickets/san-diego-california-humphreys-concerts-by-the-bay-2027-08-20-7-30-pm/concert/18726046",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1142,7 +1142,7 @@
         "event_id": 18725672,
         "url": "https://seatgeek.com/mat-kearney-tickets/cerritos-california-cerritos-center-2027-08-21-7-30-pm/concert/18725672",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1212,7 +1212,7 @@
         "event_id": 18725973,
         "url": "https://seatgeek.com/mat-kearney-tickets/sacramento-california-ace-of-spades-2027-08-24-6-30-pm/concert/18725973",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1285,7 +1285,7 @@
         "event_id": 18725860,
         "url": "https://seatgeek.com/mat-kearney-tickets/spokane-washington-knitting-factory-spokane-2027-08-31-7-30-pm/concert/18725860",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1431,7 +1431,7 @@
         "event_id": 18726031,
         "url": "https://seatgeek.com/mat-kearney-tickets/grand-junction-colorado-avalon-theatre-co-2027-09-03-7-30-pm/concert/18726031",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1597,7 +1597,7 @@
         "event_id": 18857823,
         "url": "https://seatgeek.com/mat-kearney-tickets/shipshewana-indiana-blue-gate-performing-arts-center-2027-11-08-7-30-pm/concert/18857823",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1666,7 +1666,7 @@
         "event_id": 18725705,
         "url": "https://seatgeek.com/mat-kearney-tickets/cleveland-ohio-house-of-blues-cleveland-2027-11-10-6-30-pm/concert/18725705",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1757,7 +1757,7 @@
         "event_id": 18726697,
         "url": "https://seatgeek.com/mat-kearney-tickets/omaha-nebraska-steelhouse-omaha-2027-11-12-7-30-pm/concert/18726697",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1905,7 +1905,7 @@
         "event_id": 18725655,
         "url": "https://seatgeek.com/mat-kearney-tickets/atlanta-georgia-the-tabernacle-atlanta-2027-11-19-7-30-pm/concert/18725655",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1991,7 +1991,7 @@
         "event_id": 18848387,
         "url": "https://seatgeek.com/mat-kearney-tickets/carmel-indiana-the-palladium-at-allied-solutions-center-for-the-performing-arts-2027-11-14-7-30-pm/concert/18848387",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2113,7 +2113,7 @@
         "event_id": 18856717,
         "url": "https://seatgeek.com/mat-kearney-tickets/pelham-tennessee-the-caverns-2027-11-20-8-pm/concert/18856717",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2232,7 +2232,7 @@
     "tour_name": "Hanging by a Heartstring Tour",
     "ticketmaster_event_id": "Z7r9jZ1AAAp0o",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp0o",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/mat-kearney-tickets/greenville-south-carolina-peace-concert-hall-at-the-peace-center-2027-04-14-7-30-pm/concert/18847933",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp0o",
@@ -2248,11 +2248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18847933,
+        "url": "https://seatgeek.com/mat-kearney-tickets/greenville-south-carolina-peace-concert-hall-at-the-peace-center-2027-04-14-7-30-pm/concert/18847933",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2285,7 +2285,7 @@
     "tour_name": "Hanging By A Heartstring Tour",
     "ticketmaster_event_id": "Z7r9jZ1AAAJ7V",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJ7V",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/mat-kearney-tickets/charlottesville-virginia-paramount-theater-charlottesville-2027-04-20-7-30-pm/concert/18728252",
     "vividseats_url": "https://www.vividseats.com/mat-kearney-tickets-charlottesville-paramount-theater-charlottesville-4-20-2027/production/7763294",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJ7V",
@@ -2301,11 +2301,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18728252,
+        "url": "https://seatgeek.com/mat-kearney-tickets/charlottesville-virginia-paramount-theater-charlottesville-2027-04-20-7-30-pm/concert/18728252",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7763294,

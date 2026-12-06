@@ -2,8 +2,8 @@
 title: Which Ticket Sites Are Listed Here and What They Guarantee
 h1: Which ticket sites are linked here, and what each one promises
 description: The ticket sites linked from TourTicketCompare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.
-status: draft
-date_published: 2026-12-02
+status: published
+date_published: 2026-12-01
 sources:
   - name: SeatGeek Buyer Guarantee (Can I trust tickets sold on SeatGeek?)
     publisher: SeatGeek Help Center
@@ -61,6 +61,24 @@ Some ticket links earn TourTicketCompare a commission if you buy, at no extra co
 ## Spotted a mistake?
 
 If a link goes to the wrong show or a price looks wrong, use the [contact page](/contact) with the page and the ticket site.
+
+## FAQ
+
+**Does TourTicketCompare check the sellers on these sites?**
+
+No. The site checks that a ticket button goes to the right event page. The seller, the order and the guarantee are the ticket site's to handle.
+
+**Does a guarantee cover a change of plans?**
+
+None of the guarantees summarised here is described as covering a change of plans, the wrong date, or paying more than face value. Read the ticket site's own terms before you buy.
+
+**Why does one show have a StubHub International link and another does not?**
+
+Not every ticket site lists every show. A button appears only when its destination has been confirmed for that artist, date and venue.
+
+**Do the links earn the site money?**
+
+Some do, at no extra cost to you. Links that earn commission appear before the unpaid Ticketmaster link, and that order is not a price ranking.
 
 ## Related guides
 

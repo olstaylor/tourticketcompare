@@ -654,7 +654,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1000657BE306CF99",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/hamilton-canada-td-coliseum-2027-04-16-8-pm/concert/19007640",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
@@ -670,11 +670,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007640,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/hamilton-canada-td-coliseum-2027-04-16-8-pm/concert/19007640",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7964560,
@@ -1351,7 +1351,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "0F00657EDB277602",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/george-washington-gorge-amphitheatre-2027-06-11-7-pm/concert/19007653",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-george-gorge-amphitheatre-6-11-2027/production/7962518",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
@@ -1367,11 +1367,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007653,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/george-washington-gorge-amphitheatre-2027-06-11-7-pm/concert/19007653",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962518,
@@ -1605,7 +1605,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "310065738B1336C9",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/kanata-canada-canadian-tire-centre-2027-08-07-7-pm/concert/19007661",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
@@ -1621,11 +1621,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007661,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/kanata-canada-canadian-tire-centre-2027-08-07-7-pm/concert/19007661",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

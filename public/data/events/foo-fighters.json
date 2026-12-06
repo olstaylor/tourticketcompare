@@ -2420,7 +2420,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAI_z",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_z",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-portland-providence-park-8-27-2027--concerts-rock/production/7962341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_z",
@@ -2436,11 +2436,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778332,
+        "url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962341,

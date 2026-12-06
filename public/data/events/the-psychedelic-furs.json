@@ -2032,6 +2032,13 @@
         "verified": true,
         "last_verified_at": "2026-12-06",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691117",
+        "url": "https://www.stubhub.ie/psychedelic-furs-houston-tickets-3-27-2027/event/107691117",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_A5ghu6H",
@@ -2056,7 +2063,8 @@
       "HOUSE OF BLUES CONCERTS (HOB)"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/psychedelic-furs-houston-tickets-3-27-2027/event/107691117"
   },
   {
     "id": "tm-the-psychedelic-furs-2027-dallas-vvg1yz_a29lq69",
@@ -2119,6 +2127,13 @@
         "verified": true,
         "last_verified_at": "2026-12-06",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691120",
+        "url": "https://www.stubhub.ie/psychedelic-furs-dallas-tickets-3-28-2027/event/107691120",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_A29Lq69",
@@ -2138,7 +2153,8 @@
       "HOUSE OF BLUES CONCERTS (HOB)"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/psychedelic-furs-dallas-tickets-3-28-2027/event/107691120"
   },
   {
     "id": "tm-the-psychedelic-furs-2027-new-orleans-g5viz_ad68eh6",
@@ -2288,7 +2304,7 @@
         "event_id": "107689578",
         "url": "https://www.stubhub.ie/psychedelic-furs-orlando-tickets-4-11-2027/event/107689578",
         "verified": true,
-        "last_verified_at": "2026-12-04",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

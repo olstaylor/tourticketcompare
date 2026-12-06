@@ -30,6 +30,7 @@ import {
   eventPublishable,
   eventStatusPublishable,
   cityGate,
+  CITY_SEARCH_HOLDOUT_SLUGS,
   venueGate,
   artistCityGate
 } from "../functions/_route-indexability.js";
@@ -195,6 +196,13 @@ const priced = {
 {
   const city = { showCount: CITY_MIN_SHOWS, artistCount: CITY_MIN_ARTISTS, venueCount: CITY_MIN_VENUES, publishableCount: CITY_MIN_COMPARABLE_SHOWS, comparableCount: CITY_MIN_COMPARABLE_SHOWS };
   assert(cityGate(city).indexable, "a city exactly on every threshold is indexable");
+  assert(CITY_SEARCH_HOLDOUT_SLUGS.size === 33, "the owner-reviewed city search holdout is the 33 cities approved on 2026-12-06");
+  const held = cityGate({ ...city, slug: "minneapolis-united-states", showCount: 40, comparableCount: 40, publishableCount: 40 });
+  assert(
+    !held.indexable && held.reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT),
+    "a holdout city stays noindex and out of the sitemap even when it clears every data gate"
+  );
+  assert(cityGate({ ...city, slug: "london-united-kingdom" }).indexable, "a city outside the holdout keeps the data gates only");
   assert(
     cityGate({ ...city, comparableCount: 0 }).reasons.includes(EXCLUSION_REASONS.NO_PRICE_COMPARISON),
     "a city with no date carrying two price lanes reports no_price_comparison, whatever its date count"

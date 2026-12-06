@@ -1951,7 +1951,18 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261124e"), "artist routes must load only the artist-board route module");
+assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
+// Shorter-board trial (2026-12-06): trial artists with 20+ dates open at 10
+// dates; every other artist keeps the default board. Every card stays in the HTML.
+{
+  const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
+  const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
+  assert(
+    olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
+    "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
+  );
+  assert(!serverMorganWithSeatGeek.text.includes("data-board-limit="), "artists outside the shorter-board trial keep the default board");
+}
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
 const converterAssets = await routeResponse("/currency-converter");
 assert(converterAssets.text.includes("/currency-converter.js?v=20260821a"), "currency converter must load its route module");

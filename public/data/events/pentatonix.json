@@ -1190,11 +1190,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184426",
-        "url": "https://www.ticketnetwork.com/en/p/8184426",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8184426",
@@ -1207,7 +1207,7 @@
     "ticketmaster_discovery_event_id": "G5eVZ_2T_Yqom",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184426",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184426/Pentatonix-tickets-Sat-Dec-5-2026-Colonial-Life-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1266,7 +1266,7 @@
         "event_id": "8184428",
         "url": "https://www.ticketnetwork.com/en/p/8184428",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1340,7 +1340,7 @@
         "event_id": "8184430",
         "url": "https://www.ticketnetwork.com/en/p/8184430",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1414,7 +1414,7 @@
         "event_id": "8184431",
         "url": "https://www.ticketnetwork.com/en/p/8184431",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1495,7 +1495,7 @@
         "event_id": "8184432",
         "url": "https://www.ticketnetwork.com/en/p/8184432",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1577,7 +1577,7 @@
         "event_id": "8184433",
         "url": "https://www.ticketnetwork.com/en/p/8184433",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1651,7 +1651,7 @@
         "event_id": "8184435",
         "url": "https://www.ticketnetwork.com/en/p/8184435",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1733,7 +1733,7 @@
         "event_id": "8184790",
         "url": "https://www.ticketnetwork.com/en/p/8184790",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1827,7 +1827,7 @@
         "event_id": "8184443",
         "url": "https://www.ticketnetwork.com/en/p/8184443",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1916,7 +1916,7 @@
         "event_id": "8193304",
         "url": "https://www.ticketnetwork.com/en/p/8193304",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1985,7 +1985,7 @@
         "event_id": "8184445",
         "url": "https://www.ticketnetwork.com/en/p/8184445",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2074,7 +2074,7 @@
         "event_id": "8184448",
         "url": "https://www.ticketnetwork.com/en/p/8184448",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2160,7 +2160,7 @@
         "event_id": "8184452",
         "url": "https://www.ticketnetwork.com/en/p/8184452",
         "verified": true,
-        "last_verified_at": "2026-12-05",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

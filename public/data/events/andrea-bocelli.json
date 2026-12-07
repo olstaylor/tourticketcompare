@@ -1014,7 +1014,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-pittsburgh-ppg-paints-arena-12-21-2026--theater-opera/production/6594362",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-pittsburgh-pennsylvania-12-21-2026/event/16006434C643809E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-07",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1075,11 +1075,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/andrea-bocelli-pittsburgh-tickets-12-21-2026/event/107083034",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7711525",
     "presales": [
-      {
-        "name": "Amex Reserved Tickets®",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-07T03:00:00Z"
-      },
       {
         "name": "VIP Packages Onsale",
         "start": "2026-02-06T15:00:00Z",

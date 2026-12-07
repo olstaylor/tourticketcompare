@@ -3656,7 +3656,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-10-08-2027/event/3500657AFC99C7C1",
-    "last_verified_at": "2026-12-06",
+    "last_verified_at": "2026-12-07",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3700,13 +3700,6 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-04T17:15:00Z",
-        "end": "2026-12-06T17:15:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-10-8-2027/event/107689836"
   },
   {
@@ -3725,7 +3718,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-11-08-2027/event/3500657B8E596440",
-    "last_verified_at": "2026-12-06",
+    "last_verified_at": "2026-12-07",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3769,13 +3762,6 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-04T17:15:00Z",
-        "end": "2026-12-06T17:15:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-11-8-2027/event/107691250"
   },
   {
@@ -3794,7 +3780,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-08-2027/event/3500657B90A3690F",
-    "last_verified_at": "2026-12-06",
+    "last_verified_at": "2026-12-07",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3838,13 +3824,6 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "genre": "Pop",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-04T17:15:00Z",
-        "end": "2026-12-06T17:15:00Z"
-      }
-    ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-8-2027/event/107691251"
   }
 ]

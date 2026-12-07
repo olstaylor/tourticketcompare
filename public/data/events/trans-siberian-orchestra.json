@@ -1551,7 +1551,7 @@
     "ticketmaster_event_id": "1900650CCFD932FF",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-phoenix-arizona-12-06-2026/event/1900650CCFD932FF",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/phoenix-arizona-mortgage-matchup-center-2026-12-06-3-pm/concert/18573424",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-phoenix-mortgage-matchup-center-12-6-2026/production/7536645",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-phoenix-arizona-12-06-2026/event/1900650CCFD932FF",
     "last_verified_at": "2026-11-09",
@@ -1573,11 +1573,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536645,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-phoenix-mortgage-matchup-center-12-6-2026/production/7536645",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

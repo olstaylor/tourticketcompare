@@ -83748,7 +83748,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZIvf",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvf",
     "seatgeek_url": "https://seatgeek.com/missio-tickets/boise-idaho-knitting-factory-concert-house-boise-2026-12-15-7-pm/concert/18794564",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/missio-tickets-boise-knitting-factory-concert-house-boise-12-15-2026--concerts-dance-electronica/production/7425939",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvf",
     "last_verified_at": null,
@@ -83770,11 +83770,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7425939,
+        "url": "https://www.vividseats.com/missio-tickets-boise-knitting-factory-concert-house-boise-12-15-2026--concerts-dance-electronica/production/7425939",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -84024,7 +84024,7 @@
     "ticketmaster_event_id": "0500650AC74ADF45",
     "ticketmaster_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
     "seatgeek_url": "https://seatgeek.com/missio-tickets/cleveland-ohio-cambridge-room-at-house-of-blues-cleveland-1-2027-01-17-7-pm/concert/18492738",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/missio-tickets-cleveland-cambridge-room-at-house-of-blues-cleveland-1-17-2027/production/7424860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
     "last_verified_at": "2026-11-07",
@@ -84046,11 +84046,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7424860,
+        "url": "https://www.vividseats.com/missio-tickets-cleveland-cambridge-room-at-house-of-blues-cleveland-1-17-2027/production/7424860",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -105007,7 +105007,7 @@
     "ticketmaster_event_id": "1900650CCFD932FF",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-phoenix-arizona-12-06-2026/event/1900650CCFD932FF",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/phoenix-arizona-mortgage-matchup-center-2026-12-06-3-pm/concert/18573424",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-phoenix-mortgage-matchup-center-12-6-2026/production/7536645",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-phoenix-arizona-12-06-2026/event/1900650CCFD932FF",
     "last_verified_at": "2026-11-09",
@@ -105029,11 +105029,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536645,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-phoenix-mortgage-matchup-center-12-6-2026/production/7536645",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -326163,7 +326163,7 @@
     "ticketmaster_event_id": "10006545A9698FDC",
     "ticketmaster_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-kitchener-ontario-02-06-2027/event/10006545A9698FDC",
     "seatgeek_url": "https://seatgeek.com/simple-plan-tickets/kitchener-canada-kitchener-memorial-auditorium-complex-2027-02-06-7-pm/concert/18655730",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-kitchener-kitchener-memorial-auditorium-complex-2-6-2027/production/7658577",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-kitchener-ontario-02-06-2027/event/10006545A9698FDC",
     "last_verified_at": "2026-11-07",
@@ -326185,11 +326185,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7658577,
+        "url": "https://www.vividseats.com/simple-plan-tickets-kitchener-kitchener-memorial-auditorium-complex-2-6-2027/production/7658577",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -426340,7 +426340,7 @@
     "ticketmaster_event_id": "1F006566B7485A9D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/on-the-waterfront-presents-tom-jones-liverpool-20-06-2027/event/1F006566B7485A9D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-liverpool-liverpool-pier-head-6-20-2027/production/7883828",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/on-the-waterfront-presents-tom-jones-liverpool-20-06-2027/event/1F006566B7485A9D",
     "last_verified_at": "2026-11-20",
@@ -426362,11 +426362,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7883828,
+        "url": "https://www.vividseats.com/tom-jones-tickets-liverpool-liverpool-pier-head-6-20-2027/production/7883828",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482553,7 +482553,7 @@
     "ticketmaster_event_id": "1434504975",
     "ticketmaster_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1434504975?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-25-2027/production/7979139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/backstreet-boys-into-the-millennium-homecoming-tickets/1434504975?language=en-us",
     "last_verified_at": "2026-12-06",
@@ -482575,11 +482575,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979139,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-25-2027/production/7979139",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482634,7 +482634,7 @@
     "ticketmaster_event_id": "3500657AF109BD9A",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-04-08-2027/event/3500657AF109BD9A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-4-2027--concerts-pop/production/7979401",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-04-08-2027/event/3500657AF109BD9A",
     "last_verified_at": "2026-12-06",
@@ -482656,11 +482656,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979401,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-4-2027--concerts-pop/production/7979401",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482696,7 +482696,7 @@
     "ticketmaster_event_id": "3500657AF3B4C03C",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-06-08-2027/event/3500657AF3B4C03C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-6-2027--concerts-pop/production/7979405",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-06-08-2027/event/3500657AF3B4C03C",
     "last_verified_at": "2026-12-06",
@@ -482718,11 +482718,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979405,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-6-2027--concerts-pop/production/7979405",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482750,7 +482750,7 @@
     "ticketmaster_event_id": "3500657AF877C3CF",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-07-08-2027/event/3500657AF877C3CF",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-7-2027--concerts-pop/production/7979407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-07-08-2027/event/3500657AF877C3CF",
     "last_verified_at": "2026-12-06",
@@ -482772,11 +482772,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979407,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-7-2027--concerts-pop/production/7979407",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482812,7 +482812,7 @@
     "ticketmaster_event_id": "3500657AFAA4C5F9",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-08-2027/event/3500657AFAA4C5F9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-8-2027--concerts-pop/production/7979395",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-08-08-2027/event/3500657AFAA4C5F9",
     "last_verified_at": "2026-12-06",
@@ -482834,11 +482834,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979395,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-8-2027--concerts-pop/production/7979395",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -482890,7 +482890,7 @@
     "ticketmaster_event_id": "3500657AFC99C7C1",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-10-08-2027/event/3500657AFC99C7C1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-10-08-2027/event/3500657AFC99C7C1",
     "last_verified_at": "2026-12-06",
@@ -482912,11 +482912,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7980670,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -483028,7 +483028,7 @@
     "ticketmaster_event_id": "3500657B90A3690F",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-08-2027/event/3500657B90A3690F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-13-08-2027/event/3500657B90A3690F",
     "last_verified_at": "2026-12-06",
@@ -483050,11 +483050,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7983867,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
+        "verified": true,
+        "last_verified_at": "2026-12-07",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

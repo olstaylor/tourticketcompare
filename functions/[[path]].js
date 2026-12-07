@@ -7694,6 +7694,17 @@ function shortBoardLimitAttr(shows, artistSlug) {
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
     : "";
 }
+// Seller-prominence trial (owner decision 2026-12-07). On these artists the
+// price history and a price-alert interest form sit ABOVE the date board and
+// "Where to buy", so the seller buttons are less dominant at first sight. Pure
+// reorder: no seller, link, label or order changes. Rollback = empty this set.
+// Kept apart from SHORT_BOARD_TRIAL_ARTISTS so the two trials never mix.
+const SELLER_PROMINENCE_TRIAL_ARTISTS = new Set(["phil-wickham", "jhene-aiko", "the-neighbourhood", "john-summit"]);
+function renderArtistPriceAlertInterestHtml(artist) {
+  const slug = escapeAttr(artist.slug);
+  const name = escapeHtml(artist.name);
+  return `<section class="nested-panel artist-price-alert-interest" aria-labelledby="artistAlertTitle-${slug}"><h2 id="artistAlertTitle-${slug}">Price-drop emails for ${name}</h2><form class="watchlist-signup" method="post" action="/api/signup"><p class="muted">Interested in ${name} price-drop emails? Leave your email to register interest. It is only used for price alerts, once they launch.</p><input type="hidden" name="intent" value="price_alert" /><input type="hidden" name="artistSlug" value="${slug}" /><input type="hidden" name="sourcePath" value="/artists/${slug}" /><div class="watchlist-signup-row"><label class="sr-only" for="artist-alert-email-${slug}">Email address</label><input type="email" id="artist-alert-email-${slug}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Register interest</button></div></form></section>`;
+}
 function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = []) {
   const venueRuns = venueRunIndex(shows);
   const gridContent = shows.length
@@ -8877,8 +8888,9 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // for word but start closed (2026-09-24, owner request): visitors come for
     // the dates and buttons, and these sections stacked ~6,000px under them on
     // a phone. They stay in the HTML, so their content is still on the page.
+    const sellerTrial = shows.length > 0 && SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artist.slug || ""));
     const commercialHtml = shows.length
-      ? `${showBoardHtml}${providerPanelHtml}${artistPriceDataBlock}${collapsedGroupHtml(
+      ? `${sellerTrial ? `${artistPriceDataBlock}${renderArtistPriceAlertInterestHtml(artist)}` : ""}${showBoardHtml}${providerPanelHtml}${sellerTrial ? "" : artistPriceDataBlock}${collapsedGroupHtml(
           "How prices and checks work",
           `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}`
         )}`

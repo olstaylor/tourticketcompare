@@ -2059,7 +2059,7 @@
         "event_id": 7446334,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-seattle-climate-pledge-arena-12-5-2026--concerts-pop/production/7446334",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2070,33 +2070,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214373",
-        "url": "https://www.ticketnetwork.com/en/p/8214373",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8214373",
-        "url": "https://www.ticketliquidator.com/tickets/8214373/Jonas-Brothers-tickets-Sat-Dec-5-2026-Climate-Pledge-Arena",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107524089",
-        "url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_8UqqUNb",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214373",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214373/Jonas-Brothers-tickets-Sat-Dec-5-2026-Climate-Pledge-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-seattle-tickets-12-5-2026/event/107524089",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2141,7 +2141,7 @@
         "event_id": 7446338,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-salt-lake-city-delta-center-12-7-2026--concerts-pop/production/7446338",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2155,14 +2155,14 @@
         "event_id": "8214374",
         "url": "https://www.ticketnetwork.com/en/p/8214374",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214374",
         "url": "https://www.ticketliquidator.com/tickets/8214374/Jonas-Brothers-tickets-Mon-Dec-7-2026-Delta-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2192,7 +2192,7 @@
     "vividseats_url": "https://www.vividseats.com/jonas-brothers-tickets-denver-ball-arena-12-9-2026--concerts-pop/production/7446340",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-denver-colorado-12-09-2026/event/1E00650D99D85C06",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2214,7 +2214,7 @@
         "event_id": 7446340,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-denver-ball-arena-12-9-2026--concerts-pop/production/7446340",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2228,21 +2228,21 @@
         "event_id": "8214376",
         "url": "https://www.ticketnetwork.com/en/p/8214376",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214376",
         "url": "https://www.ticketliquidator.com/tickets/8214376/Jonas-Brothers-tickets-Wed-Dec-9-2026-Ball-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686302",
         "url": "https://www.stubhub.ie/jonas-brothers-denver-tickets-12-9-2026/event/107686302",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2253,13 +2253,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214376/Jonas-Brothers-tickets-Wed-Dec-9-2026-Ball-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-08-21T16:00:00Z",
-        "end": "2026-12-05T19:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Pop",
@@ -2303,7 +2296,7 @@
         "event_id": 7446344,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-lincoln-pinnacle-bank-arena-12-10-2026--concerts-pop/production/7446344",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2317,14 +2310,14 @@
         "event_id": "8214378",
         "url": "https://www.ticketnetwork.com/en/p/8214378",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214378",
         "url": "https://www.ticketliquidator.com/tickets/8214378/Jonas-Brothers-tickets-Thu-Dec-10-2026-Pinnacle-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2398,7 +2391,7 @@
         "event_id": 7446348,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-sioux-falls-denny-sanford-premier-center-12-12-2026--concerts-pop/production/7446348",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2412,14 +2405,14 @@
         "event_id": "8214380",
         "url": "https://www.ticketnetwork.com/en/p/8214380",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214380",
         "url": "https://www.ticketliquidator.com/tickets/8214380/Jonas-Brothers-tickets-Sat-Dec-12-2026-Denny-Sanford-Premier-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2479,7 +2472,7 @@
         "event_id": 7446350,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-grand-rapids-van-andel-arena-12-15-2026--concerts-pop/production/7446350",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2493,14 +2486,14 @@
         "event_id": "8214382",
         "url": "https://www.ticketnetwork.com/en/p/8214382",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214382",
         "url": "https://www.ticketliquidator.com/tickets/8214382/Jonas-Brothers-tickets-Tue-Dec-15-2026-Van-Andel-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2560,7 +2553,7 @@
         "event_id": 7446354,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-elmont-ubs-arena-12-19-2026--concerts-pop/production/7446354",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2574,21 +2567,21 @@
         "event_id": "8214384",
         "url": "https://www.ticketnetwork.com/en/p/8214384",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214384",
         "url": "https://www.ticketliquidator.com/tickets/8214384/Jonas-Brothers-tickets-Sat-Dec-19-2026-UBS-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107482396",
         "url": "https://www.stubhub.ie/jonas-brothers-elmont-tickets-12-19-2026/event/107482396",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2649,7 +2642,7 @@
         "event_id": 7446356,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-newark-prudential-center-12-21-2026--concerts-pop/production/7446356",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2663,21 +2656,21 @@
         "event_id": "8214386",
         "url": "https://www.ticketnetwork.com/en/p/8214386",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8214386",
         "url": "https://www.ticketliquidator.com/tickets/8214386/Jonas-Brothers-tickets-Mon-Dec-21-2026-Prudential-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107482397",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-21-2026/event/107482397",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2738,7 +2731,7 @@
         "event_id": 7480311,
         "url": "https://www.vividseats.com/jonas-brothers-tickets-newark-prudential-center-12-22-2026/production/7480311",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2752,21 +2745,21 @@
         "event_id": "8235385",
         "url": "https://www.ticketnetwork.com/en/p/8235385",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8235385",
         "url": "https://www.ticketliquidator.com/tickets/8235385/Jonas-Brothers-tickets-Tue-Dec-22-2026-Prudential-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107625116",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

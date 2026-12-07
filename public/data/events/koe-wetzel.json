@@ -236,7 +236,7 @@
         "event_id": 7654020,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-corpus-christi-concrete-street-amphitheater-12-4-2026--concerts-country-and-folk/production/7654020",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -247,25 +247,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8307858",
-        "url": "https://www.ticketnetwork.com/en/p/8307858",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8307858",
-        "url": "https://www.ticketliquidator.com/tickets/8307858/Koe-Wetzel-tickets-Fri-Dec-4-2026-Concrete-Street-Amphitheater",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAebqk",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307858",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307858/Koe-Wetzel-tickets-Fri-Dec-4-2026-Concrete-Street-Amphitheater"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-koe-wetzel-2026-round-rock-z7r9jz1aaeb-n",
@@ -305,7 +305,7 @@
         "event_id": 7654036,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-round-rock-round-rock-amp-12-5-2026--concerts-country-and-folk/production/7654036",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -316,25 +316,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8307859",
-        "url": "https://www.ticketnetwork.com/en/p/8307859",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8307859",
-        "url": "https://www.ticketliquidator.com/tickets/8307859/Koe-Wetzel-tickets-Sat-Dec-5-2026-Round-Rock-Amp",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeb-N",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307859",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307859/Koe-Wetzel-tickets-Sat-Dec-5-2026-Round-Rock-Amp"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-koe-wetzel-2026-fort-worth-z7r9jz1aa7evf",
@@ -388,14 +388,14 @@
         "event_id": "8310872",
         "url": "https://www.ticketnetwork.com/en/p/8310872",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310872",
         "url": "https://www.ticketliquidator.com/tickets/8310872/Koe-Wetzel-tickets-Wed-Dec-9-2026-Billy-Bobs",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -457,14 +457,14 @@
         "event_id": "8307148",
         "url": "https://www.ticketnetwork.com/en/p/8307148",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8307148",
         "url": "https://www.ticketliquidator.com/tickets/8307148/Koe-Wetzel-tickets-Thu-Dec-10-2026-Billy-Bobs",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -512,7 +512,7 @@
         "event_id": 7410841,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-las-vegas-ph-live-at-planet-hollywood-12-11-2026/production/7410841",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -526,21 +526,21 @@
         "event_id": "8194341",
         "url": "https://www.ticketnetwork.com/en/p/8194341",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8194341",
         "url": "https://www.ticketliquidator.com/tickets/8194341/Koe-Wetzel-tickets-Fri-Dec-11-2026-PH-Live-At-Planet-Hollywood",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107469903",
         "url": "https://www.stubhub.ie/koe-wetzel-las-vegas-tickets-12-11-2026/event/107469903",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -598,7 +598,7 @@
         "event_id": 7794068,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-durant-choctaw-grand-theater-1-29-2027/production/7794068",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -612,14 +612,14 @@
         "event_id": "8353314",
         "url": "https://www.ticketliquidator.com/tickets/8353314/Koe-Wetzel-tickets-Fri-Jan-29-2027-Choctaw-Casino-Resort-Durant",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8353314",
         "url": "https://www.ticketnetwork.com/en/p/8353314",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -668,7 +668,7 @@
         "event_id": 7763777,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-rohnert-park-the-event-at-graton-resort-and-casino-1-8-2027--concerts-country-and-folk/production/7763777",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub": {

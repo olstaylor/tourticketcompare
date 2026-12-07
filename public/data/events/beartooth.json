@@ -1190,18 +1190,18 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980225",
-        "url": "https://www.ticketnetwork.com/en/p/7980225",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7980225",
-        "url": "https://www.ticketliquidator.com/tickets/7980225/Beartooth-tickets-Fri-Dec-4-2026-St-Augustine-Amphitheatre",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A70IGM",
@@ -1211,8 +1211,8 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980225",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980225/Beartooth-tickets-Fri-Dec-4-2026-St-Augustine-Amphitheatre"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-beartooth-2026-fort-lauderdale-z7r9jz1a70igy",
@@ -1252,7 +1252,7 @@
         "event_id": 7052870,
         "url": "https://www.vividseats.com/beartooth-tickets-fort-lauderdale-war-memorial-auditorium-fl-12-5-2026--concerts-hard-rock/production/7052870",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1263,18 +1263,18 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980227",
-        "url": "https://www.ticketnetwork.com/en/p/7980227",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7980227",
-        "url": "https://www.ticketliquidator.com/tickets/7980227/Beartooth-tickets-Sat-Dec-5-2026-FTL-War-Memorial-Auditorium",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A70IGy",
@@ -1283,9 +1283,9 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980227",
+    "ticketnetwork_url": "",
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980227/Beartooth-tickets-Sat-Dec-5-2026-FTL-War-Memorial-Auditorium"
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-beartooth-2026-new-orleans-g5viz_1lu2gm0",
@@ -1325,7 +1325,7 @@
         "event_id": 7052872,
         "url": "https://www.vividseats.com/beartooth-tickets-new-orleans-fillmore-new-orleans-12-7-2026--concerts-hard-rock/production/7052872",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1399,7 +1399,7 @@
         "event_id": 7052880,
         "url": "https://www.vividseats.com/beartooth-tickets-dallas-south-side-ballroom-12-10-2026--concerts-hard-rock/production/7052880",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1413,21 +1413,21 @@
         "event_id": "7980234",
         "url": "https://www.ticketnetwork.com/en/p/7980234",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980234",
         "url": "https://www.ticketliquidator.com/tickets/7980234/Beartooth-tickets-Thu-Dec-10-2026-South-Side-Ballroom-at-Gilleys",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107417485",
         "url": "https://www.stubhub.ie/beartooth-dallas-tickets-12-10-2026/event/107417485",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1480,7 +1480,7 @@
         "event_id": 7052882,
         "url": "https://www.vividseats.com/beartooth-tickets-denver-fillmore-auditorium-denver-12-12-2026--concerts-hard-rock/production/7052882",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1494,14 +1494,14 @@
         "event_id": "7980235",
         "url": "https://www.ticketnetwork.com/en/p/7980235",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980235",
         "url": "https://www.ticketliquidator.com/tickets/7980235/Beartooth-tickets-Sat-Dec-12-2026-Fillmore-Auditorium-Colorado",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1554,7 +1554,7 @@
         "event_id": 7052886,
         "url": "https://www.vividseats.com/beartooth-tickets-salt-lake-city-the-union-event-center---salt-lake-city-12-13-2026--concerts-hard-rock/production/7052886",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1568,14 +1568,14 @@
         "event_id": "7980237",
         "url": "https://www.ticketnetwork.com/en/p/7980237",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980237",
         "url": "https://www.ticketliquidator.com/tickets/7980237/Beartooth-tickets-Sun-Dec-13-2026-The-Union-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1649,14 +1649,14 @@
         "event_id": "7980239",
         "url": "https://www.ticketnetwork.com/en/p/7980239",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980239",
         "url": "https://www.ticketliquidator.com/tickets/7980239/Beartooth-tickets-Wed-Dec-16-2026-The-Van-Buren",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1709,7 +1709,7 @@
         "event_id": 7052895,
         "url": "https://www.vividseats.com/beartooth-tickets-los-angeles-hollywood-palladium-12-18-2026--concerts-hard-rock/production/7052895",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1723,21 +1723,21 @@
         "event_id": "7980240",
         "url": "https://www.ticketnetwork.com/en/p/7980240",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980240",
         "url": "https://www.ticketliquidator.com/tickets/7980240/Beartooth-tickets-Fri-Dec-18-2026-Hollywood-Palladium",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107417486",
         "url": "https://www.stubhub.ie/beartooth-hollywood-tickets-12-18-2026/event/107417486",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1805,14 +1805,14 @@
         "event_id": "7980241",
         "url": "https://www.ticketnetwork.com/en/p/7980241",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980241",
         "url": "https://www.ticketliquidator.com/tickets/7980241/Beartooth-tickets-Sat-Dec-19-2026-Hard-Rock-Live-Sacramento",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2092,7 +2092,7 @@
         "event_id": 7052862,
         "url": "https://www.vividseats.com/beartooth-tickets-austin-austin-city-limits-live-at-the-moody-theater-12-9-2026--concerts-hard-rock/production/7052862",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2157,7 +2157,7 @@
         "event_id": 7052893,
         "url": "https://www.vividseats.com/beartooth-tickets-albuquerque-revel-entertainment-center-12-15-2026--concerts-hard-rock/production/7052893",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2171,14 +2171,14 @@
         "event_id": "7980238",
         "url": "https://www.ticketnetwork.com/en/p/7980238",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7980238",
         "url": "https://www.ticketliquidator.com/tickets/7980238/Beartooth-tickets-Tue-Dec-15-2026-Revel-Entertainment-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

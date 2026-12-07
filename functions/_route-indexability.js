@@ -47,6 +47,48 @@ export const CITY_MIN_VENUES = 2;
 // Search Console showed city pages at average position 41 with one click in
 // three months).
 export const CITY_MIN_COMPARABLE_SHOWS = 5;
+// Owner-reviewed search holdout (owner decision 2026-12-06, after the 29 Nov
+// Google drop). These city pages had no Search Console impressions from
+// September to December in any held export and no seller clicks since 1 Sep,
+// so they are kept `noindex,follow` and out of the sitemap whatever their
+// data gates say. They stay reachable for visitors. This is the one
+// maintained list in this module: it is frozen, and changing it (adding a
+// city or releasing one) needs the owner's OK in a reviewed PR.
+export const CITY_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "albuquerque-united-states",
+  "arlington-united-states",
+  "boise-united-states",
+  "des-moines-united-states",
+  "eugene-united-states",
+  "grand-rapids-united-states",
+  "greensboro-united-states",
+  "halifax-canada",
+  "hamburg-germany",
+  "hartford-united-states",
+  "hershey-united-states",
+  "huntington-united-states",
+  "huntsville-united-states",
+  "lincoln-united-states",
+  "madison-united-states",
+  "melbourne-australia",
+  "minneapolis-united-states",
+  "mobile-united-states",
+  "munich-germany",
+  "newcastle-upon-tyne-united-kingdom",
+  "pittsburgh-united-states",
+  "praha-9-czech-republic",
+  "quebec-canada",
+  "reading-united-states",
+  "rockford-united-states",
+  "saint-paul-united-states",
+  "saskatoon-canada",
+  "scarborough-united-kingdom",
+  "sevilla-spain",
+  "tampa-united-states",
+  "tucson-united-states",
+  "winnipeg-canada",
+  "z-rich-switzerland",
+]));
 
 // A venue page answers "what is on at <venue>". Venues turn over faster than
 // cities and a venue query is narrower, so the bar is a little lower.
@@ -351,7 +393,8 @@ export const EXCLUSION_REASONS = Object.freeze({
   NO_LISTED_PRICE: "no_listed_price",
   BELOW_VENUE_THRESHOLD: "below_venue_threshold",
   DUPLICATES_ARTIST_PAGE: "duplicates_artist_page",
-  NO_PRESALE_WINDOW: "no_presale_window"
+  NO_PRESALE_WINDOW: "no_presale_window",
+  OWNER_SEARCH_HOLDOUT: "owner_search_holdout"
 });
 
 /**
@@ -363,11 +406,12 @@ export const EXCLUSION_REASONS = Object.freeze({
 /**
  * City-page gate.
  *
- * @param {{ showCount: number, artistCount: number, venueCount: number, publishableCount: number, comparableCount: number }} city
+ * @param {{ slug?: string, showCount: number, artistCount: number, venueCount: number, publishableCount: number, comparableCount: number }} city
  * @returns {GateDecision}
  */
 export function cityGate(city) {
   const reasons = [];
+  if (CITY_SEARCH_HOLDOUT_SLUGS.has(String(city?.slug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   if (!city?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   else if (city.showCount < CITY_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   if ((city?.artistCount || 0) < CITY_MIN_ARTISTS) reasons.push(EXCLUSION_REASONS.BELOW_ARTIST_THRESHOLD);

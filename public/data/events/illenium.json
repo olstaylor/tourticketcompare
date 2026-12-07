@@ -104,21 +104,21 @@
         "event_id": "107672455",
         "url": "https://www.stubhub.ie/illenium-las-vegas-tickets-12-19-2026/event/107672455",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8176744",
         "url": "https://www.ticketnetwork.com/en/p/8176744",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8176744",
         "url": "https://www.ticketliquidator.com/tickets/8176744/Illenium-tickets-Sat-Dec-19-2026-Omnia-Nightclub-Las-Vegas-at-Caesars-Palace",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -167,7 +167,7 @@
         "event_id": 7609174,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-30-2026/production/7609174",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -181,21 +181,21 @@
         "event_id": "8294523",
         "url": "https://www.ticketnetwork.com/en/p/8294523",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8294523",
         "url": "https://www.ticketliquidator.com/tickets/8294523/Illenium-tickets-Wed-Dec-30-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672778",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -249,7 +249,7 @@
         "event_id": 7609172,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-31-2026/production/7609172",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -263,21 +263,21 @@
         "event_id": "8294522",
         "url": "https://www.ticketnetwork.com/en/p/8294522",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8294522",
         "url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672779",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -309,7 +309,7 @@
     "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-01-01-2027/event/1C00653D9D023EF4",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -331,7 +331,7 @@
         "event_id": 7757695,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -345,14 +345,14 @@
         "event_id": "8342892",
         "url": "https://www.ticketnetwork.com/en/p/8342892",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8342892",
         "url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -363,13 +363,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "Mastercard Preferred Tickets",
-        "start": "2026-10-29T17:00:00Z",
-        "end": "2026-12-05T06:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Dance/Electronic"
@@ -412,7 +405,7 @@
         "event_id": 7672540,
         "url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -426,14 +419,14 @@
         "event_id": "8306709",
         "url": "https://www.ticketnetwork.com/en/p/8306709",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8306709",
         "url": "https://www.ticketliquidator.com/tickets/8306709/Illenium-tickets-Fri-Dec-11-2026-Dobson-Ice-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },

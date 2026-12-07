@@ -300,7 +300,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-edmonton-alberta-04-07-2027/event/1100656C9FE55E42",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -331,12 +331,25 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396287",
+        "url": "https://www.ticketnetwork.com/en/p/8396287",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396287",
+        "url": "https://www.ticketliquidator.com/tickets/8396287/Ty-Myers-tickets-Wed-Apr-7-2027-Midway-Edmonton",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_pGkwLy4ye",
     "timezone": "America/Edmonton",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -344,7 +357,9 @@
       "LIVE NATION CANADA-RBC"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396287",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396287/Ty-Myers-tickets-Wed-Apr-7-2027-Midway-Edmonton"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m",
@@ -359,10 +374,10 @@
     "ticketmaster_event_id": "11006577A47A666E",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-09-2027/event/11006577A47A666E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -381,11 +396,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945401,
+        "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -393,12 +408,25 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396288",
+        "url": "https://www.ticketnetwork.com/en/p/8396288",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396288",
+        "url": "https://www.ticketliquidator.com/tickets/8396288/Ty-Myers-tickets-Fri-Apr-9-2027-Burton-Cummings-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4MGke0rJ_m",
     "timezone": "America/Winnipeg",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "AEG LIVE (CANADA)",
@@ -413,7 +441,9 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-03-27T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396288",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396288/Ty-Myers-tickets-Fri-Apr-9-2027-Burton-Cummings-Theatre"
   },
   {
     "id": "tm-ty-myers-2027-winnipeg-1aozkpegkedyzce",
@@ -428,10 +458,10 @@
     "ticketmaster_event_id": "11006582BBE783A7",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-winnipeg-manitoba-04-10-2027/event/11006582BBE783A7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -450,11 +480,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7971507,
+        "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -462,12 +492,25 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404374",
+        "url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8404374",
+        "url": "https://www.ticketnetwork.com/en/p/8404374",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkeDyzCE",
     "timezone": "America/Winnipeg",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "AEG LIVE (CANADA)",
@@ -482,7 +525,9 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-03-27T03:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404374/Ty-Myers-tickets-Sat-Apr-10-2027-Burton-Cummings-Theatre",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404374"
   },
   {
     "id": "tm-ty-myers-2027-montreal-1aszk4vgkeggdua",
@@ -497,10 +542,10 @@
     "ticketmaster_event_id": "31006574B5D7BD85",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-montreal-quebec-04-21-2027/event/31006574B5D7BD85",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-montreal-quebec-04-21-2027/event/31006574B5D7BD85",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -519,11 +564,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945431,
+        "url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -531,12 +576,25 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8396289",
+        "url": "https://www.ticketnetwork.com/en/p/8396289",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8396289",
+        "url": "https://www.ticketliquidator.com/tickets/8396289/Ty-Myers-tickets-Wed-Apr-21-2027-MTelus",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk4VGkeggDUA",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "EVENKO CO-PRO WITH LIVE NATION",
       "LIVE NATION CANADA (LN)",
@@ -544,7 +602,9 @@
       "AEG LIVE (CANADA)"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396289",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396289/Ty-Myers-tickets-Wed-Apr-21-2027-MTelus"
   },
   {
     "id": "tm-ty-myers-2027-toronto-1avzz_pgkzc_01m",
@@ -559,10 +619,10 @@
     "ticketmaster_event_id": "1000656E0E6642AE",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -581,11 +641,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945459,
+        "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -597,8 +657,7 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_pGkzC_01m",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -621,10 +680,10 @@
     "ticketmaster_event_id": "1000657D05E0DE72",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -643,11 +702,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7972512,
+        "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -659,8 +718,7 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_9GkVAzuyw",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -683,10 +741,10 @@
     "ticketmaster_event_id": "3100656E0C88CD58",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -705,11 +763,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945423,
+        "url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -721,8 +779,7 @@
     },
     "ticketmaster_discovery_event_id": "1Ad7Z_pGkzGxGgb",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",

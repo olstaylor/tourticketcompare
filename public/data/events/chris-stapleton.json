@@ -159,10 +159,10 @@
     "ticketmaster_event_id": "07006578E7446908",
     "ticketmaster_url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/chris-stapleton-tickets-milwaukee-henry-maier-festival-park---american-family-insurance-amphitheater-7-2-2027/production/7945207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chris-stapleton-milwaukee-wisconsin-07-02-2027/event/07006578E7446908",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -181,11 +181,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945207,
+        "url": "https://www.vividseats.com/chris-stapleton-tickets-milwaukee-henry-maier-festival-park---american-family-insurance-amphitheater-7-2-2027/production/7945207",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -197,8 +197,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1A6Zk4zGkdEok0F",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SUMMERFEST PRODUCTIONS"
     ],

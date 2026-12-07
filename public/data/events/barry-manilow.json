@@ -410,25 +410,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7275346",
-        "url": "https://www.ticketnetwork.com/en/p/7275346",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7275346",
-        "url": "https://www.ticketliquidator.com/tickets/7275346/Barry-Manilow-tickets-Thu-Dec-3-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "106928360",
-        "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-3-2026/event/106928360",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AYvxG62dW_pus",
@@ -443,9 +443,9 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7275346",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7275346/Barry-Manilow-tickets-Thu-Dec-3-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
-    "stubhub_international_url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-3-2026/event/106928360"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwqkuv",
@@ -496,24 +496,24 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7275347",
-        "url": "https://www.ticketnetwork.com/en/p/7275347",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7275347",
-        "url": "https://www.ticketliquidator.com/tickets/7275347/Barry-Manilow-tickets-Fri-Dec-4-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "106928361",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-4-2026/event/106928361",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-04",
         "availability_status": "listed"
       }
     },
@@ -522,8 +522,8 @@
     "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7275347",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7275347/Barry-Manilow-tickets-Fri-Dec-4-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-4-2026/event/106928361"
   },
   {
@@ -575,25 +575,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7275348",
-        "url": "https://www.ticketnetwork.com/en/p/7275348",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "7275348",
-        "url": "https://www.ticketliquidator.com/tickets/7275348/Barry-Manilow-tickets-Sat-Dec-5-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "106928362",
-        "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-5-2026/event/106928362",
-        "verified": true,
-        "last_verified_at": "2026-12-03",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AYvxG62dWQJuU",
@@ -608,9 +608,9 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7275348",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7275348/Barry-Manilow-tickets-Sat-Dec-5-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
-    "stubhub_international_url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-5-2026/event/106928362"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwhpuz",
@@ -664,21 +664,21 @@
         "event_id": "7275350",
         "url": "https://www.ticketnetwork.com/en/p/7275350",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275350",
         "url": "https://www.ticketliquidator.com/tickets/7275350/Barry-Manilow-tickets-Thu-Dec-10-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106928363",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-10-2026/event/106928363",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -750,21 +750,21 @@
         "event_id": "7275351",
         "url": "https://www.ticketnetwork.com/en/p/7275351",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275351",
         "url": "https://www.ticketliquidator.com/tickets/7275351/Barry-Manilow-tickets-Fri-Dec-11-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106928364",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-11-2026/event/106928364",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -836,21 +836,21 @@
         "event_id": "7275352",
         "url": "https://www.ticketnetwork.com/en/p/7275352",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275352",
         "url": "https://www.ticketliquidator.com/tickets/7275352/Barry-Manilow-tickets-Sat-Dec-12-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106928365",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-12-12-2026/event/106928365",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -922,14 +922,14 @@
         "event_id": "7275353",
         "url": "https://www.ticketnetwork.com/en/p/7275353",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275353",
         "url": "https://www.ticketliquidator.com/tickets/7275353/Barry-Manilow-tickets-Thu-Dec-17-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1001,14 +1001,14 @@
         "event_id": "7275354",
         "url": "https://www.ticketnetwork.com/en/p/7275354",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275354",
         "url": "https://www.ticketliquidator.com/tickets/7275354/Barry-Manilow-tickets-Fri-Dec-18-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1080,14 +1080,14 @@
         "event_id": "7275355",
         "url": "https://www.ticketnetwork.com/en/p/7275355",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275355",
         "url": "https://www.ticketliquidator.com/tickets/7275355/Barry-Manilow-tickets-Sat-Dec-19-2026-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1159,21 +1159,21 @@
         "event_id": "7425008",
         "url": "https://www.ticketnetwork.com/en/p/7425008",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7425008",
         "url": "https://www.ticketliquidator.com/tickets/7425008/Barry-Manilow-tickets-Fri-Jan-15-2027-Amerant-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107189127",
         "url": "https://www.stubhub.ie/barry-manilow-sunrise-tickets-1-15-2027/event/107189127",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1238,14 +1238,14 @@
         "event_id": "7425011",
         "url": "https://www.ticketnetwork.com/en/p/7425011",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7425011",
         "url": "https://www.ticketliquidator.com/tickets/7425011/Barry-Manilow-tickets-Sat-Jan-16-2027-Hertz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1309,14 +1309,14 @@
         "event_id": "7425012",
         "url": "https://www.ticketnetwork.com/en/p/7425012",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7425012",
         "url": "https://www.ticketliquidator.com/tickets/7425012/Barry-Manilow-tickets-Sun-Jan-17-2027-Hertz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1380,21 +1380,21 @@
         "event_id": "7425010",
         "url": "https://www.ticketnetwork.com/en/p/7425010",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7425010",
         "url": "https://www.ticketliquidator.com/tickets/7425010/Barry-Manilow-tickets-Wed-Jan-20-2027-Benchmark-International-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107185225",
         "url": "https://www.stubhub.ie/barry-manilow-tampa-tickets-1-20-2027/event/107185225",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1463,21 +1463,21 @@
         "event_id": "7425009",
         "url": "https://www.ticketnetwork.com/en/p/7425009",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7425009",
         "url": "https://www.ticketliquidator.com/tickets/7425009/Barry-Manilow-tickets-Thu-Jan-21-2027-Kia-Center",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107189128",
         "url": "https://www.stubhub.ie/barry-manilow-orlando-tickets-1-21-2027/event/107189128",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1525,7 +1525,7 @@
         "event_id": 17637107,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-18-7-pm/concert/17637107",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1546,21 +1546,21 @@
         "event_id": "8266249",
         "url": "https://www.ticketnetwork.com/en/p/8266249",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266249",
         "url": "https://www.ticketliquidator.com/tickets/8266249/Barry-Manilow-tickets-Thu-Feb-18-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668646",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-2-18-2027/event/107668646",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1605,7 +1605,7 @@
         "event_id": 17637109,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-19-8-pm/concert/17637109",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1626,21 +1626,21 @@
         "event_id": "8266250",
         "url": "https://www.ticketnetwork.com/en/p/8266250",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266250",
         "url": "https://www.ticketliquidator.com/tickets/8266250/Barry-Manilow-tickets-Fri-Feb-19-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107669464",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-2-19-2027/event/107669464",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1685,7 +1685,7 @@
         "event_id": 17637108,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-20-7-pm/concert/17637108",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1706,14 +1706,14 @@
         "event_id": "7275329",
         "url": "https://www.ticketnetwork.com/en/p/7275329",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275329",
         "url": "https://www.ticketliquidator.com/tickets/7275329/Barry-Manilow-tickets-Sat-Feb-20-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1757,7 +1757,7 @@
         "event_id": 17637120,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-25-7-pm/concert/17637120",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1778,21 +1778,21 @@
         "event_id": "8266251",
         "url": "https://www.ticketnetwork.com/en/p/8266251",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266251",
         "url": "https://www.ticketliquidator.com/tickets/8266251/Barry-Manilow-tickets-Thu-Feb-25-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668648",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-2-25-2027/event/107668648",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1837,7 +1837,7 @@
         "event_id": 17637121,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-26-8-pm/concert/17637121",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1858,21 +1858,21 @@
         "event_id": "8266252",
         "url": "https://www.ticketnetwork.com/en/p/8266252",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266252",
         "url": "https://www.ticketliquidator.com/tickets/8266252/Barry-Manilow-tickets-Fri-Feb-26-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668649",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-2-26-2027/event/107668649",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -1917,7 +1917,7 @@
         "event_id": 17637122,
         "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-02-27-7-pm/concert/17637122",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1938,21 +1938,21 @@
         "event_id": "7275332",
         "url": "https://www.ticketnetwork.com/en/p/7275332",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275332",
         "url": "https://www.ticketliquidator.com/tickets/7275332/Barry-Manilow-tickets-Sat-Feb-27-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106928299",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-2-27-2027/event/106928299",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2018,21 +2018,21 @@
         "event_id": "7275333",
         "url": "https://www.ticketnetwork.com/en/p/7275333",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "7275333",
         "url": "https://www.ticketliquidator.com/tickets/7275333/Barry-Manilow-tickets-Thu-Mar-25-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106929280",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-3-25-2027/event/106929280",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2098,21 +2098,21 @@
         "event_id": "8266256",
         "url": "https://www.ticketnetwork.com/en/p/8266256",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266256",
         "url": "https://www.ticketliquidator.com/tickets/8266256/Barry-Manilow-tickets-Fri-Mar-26-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107669474",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-3-26-2027/event/107669474",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2178,21 +2178,21 @@
         "event_id": "8266255",
         "url": "https://www.ticketnetwork.com/en/p/8266255",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266255",
         "url": "https://www.ticketliquidator.com/tickets/8266255/Barry-Manilow-tickets-Sat-Mar-27-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "106928301",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-3-27-2027/event/106928301",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2244,7 +2244,7 @@
         "event_id": 7555638,
         "url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-4-1-2027/production/7555638",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2258,21 +2258,21 @@
         "event_id": "8266257",
         "url": "https://www.ticketnetwork.com/en/p/8266257",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266257",
         "url": "https://www.ticketliquidator.com/tickets/8266257/Barry-Manilow-tickets-Thu-Apr-1-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107669475",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-4-1-2027/event/107669475",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2323,7 +2323,7 @@
         "event_id": 7551989,
         "url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-4-2-2027/production/7551989",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2337,21 +2337,21 @@
         "event_id": "8266259",
         "url": "https://www.ticketnetwork.com/en/p/8266259",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266259",
         "url": "https://www.ticketliquidator.com/tickets/8266259/Barry-Manilow-tickets-Fri-Apr-2-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668938",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-4-2-2027/event/107668938",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2402,7 +2402,7 @@
         "event_id": 7551993,
         "url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-4-3-2027/production/7551993",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2416,21 +2416,21 @@
         "event_id": "8266258",
         "url": "https://www.ticketnetwork.com/en/p/8266258",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8266258",
         "url": "https://www.ticketliquidator.com/tickets/8266258/Barry-Manilow-tickets-Sat-Apr-3-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668653",
         "url": "https://www.stubhub.ie/barry-manilow-las-vegas-tickets-4-3-2027/event/107668653",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -2455,11 +2455,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907458D9D",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-06-7-pm/concert/18998962",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-06-2027/event/1700657907458D9D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2471,11 +2471,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998962,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-06-7-pm/concert/18998962",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2490,14 +2490,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405664",
+        "url": "https://www.ticketnetwork.com/en/p/8405664",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405664",
+        "url": "https://www.ticketliquidator.com/tickets/8405664/Barry-Manilow-tickets-Thu-May-6-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_906obZdC1C",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405664",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405664/Barry-Manilow-tickets-Thu-May-6-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6",
@@ -2512,10 +2527,10 @@
     "ticketmaster_event_id": "17006579074B8DB6",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-5-7-2027/production/7956059",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-07-2027/event/17006579074B8DB6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2534,11 +2549,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956059,
+        "url": "https://www.vividseats.com/barry-manilow-tickets-las-vegas-westgate-las-vegas-casino-and-resort-5-7-2027/production/7956059",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2546,14 +2561,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405665",
+        "url": "https://www.ticketnetwork.com/en/p/8405665",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405665",
+        "url": "https://www.ticketliquidator.com/tickets/8405665/Barry-Manilow-tickets-Fri-May-7-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvVZAGaCG6",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405665",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405665/Barry-Manilow-tickets-Fri-May-7-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906ffzdcuf",
@@ -2567,11 +2597,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907508DC7",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-08-7-pm/concert/18998961",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-08-2027/event/1700657907508DC7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2583,11 +2613,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998961,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-08-7-pm/concert/18998961",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2602,14 +2632,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405611",
+        "url": "https://www.ticketnetwork.com/en/p/8405611",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405611",
+        "url": "https://www.ticketliquidator.com/tickets/8405611/Barry-Manilow-tickets-Sat-May-8-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_906fFZdCuF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405611",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405611/Barry-Manilow-tickets-Sat-May-8-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_9064izdccf",
@@ -2623,11 +2668,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907568DD7",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-13-7-pm/concert/18998964",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-13-2027/event/1700657907568DD7",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2639,11 +2684,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998964,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-13-7-pm/concert/18998964",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2662,8 +2707,7 @@
     },
     "ticketmaster_discovery_event_id": "1avjZ_9064IZdCCF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop"
   },
@@ -2679,11 +2723,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579075B8DFE",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-14-8-pm/concert/18998963",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-14-2027/event/17006579075B8DFE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2695,11 +2739,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998963,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-14-8-pm/concert/18998963",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2714,14 +2758,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405592",
+        "url": "https://www.ticketnetwork.com/en/p/8405592",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405592",
+        "url": "https://www.ticketliquidator.com/tickets/8405592/Barry-Manilow-tickets-Fri-May-14-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvgZAGaC82",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405592",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405592/Barry-Manilow-tickets-Fri-May-14-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906bfzd2ad",
@@ -2735,11 +2794,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907608E42",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-15-7-pm/concert/18998966",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-05-15-2027/event/1700657907608E42",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2751,11 +2810,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998966,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-15-7-pm/concert/18998966",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2770,14 +2829,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405652",
+        "url": "https://www.ticketnetwork.com/en/p/8405652",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405652",
+        "url": "https://www.ticketliquidator.com/tickets/8405652/Barry-Manilow-tickets-Sat-May-15-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_906bFZd2Ad",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405652",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405652/Barry-Manilow-tickets-Sat-May-15-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906_bzd2a2",
@@ -2791,11 +2865,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907658E4E",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-10-7-pm/concert/18998973",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-10-2027/event/1700657907658E4E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2807,11 +2881,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998973,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-10-7-pm/concert/18998973",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2826,14 +2900,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405593",
+        "url": "https://www.ticketnetwork.com/en/p/8405593",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405593",
+        "url": "https://www.ticketliquidator.com/tickets/8405593/Barry-Manilow-tickets-Thu-Jun-10-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_906_bZd2A2",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405593",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405593/Barry-Manilow-tickets-Thu-Jun-10-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza5a26u",
@@ -2847,11 +2936,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579076A8E6C",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-11-8-pm/concert/18998974",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-11-2027/event/17006579076A8E6C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2863,11 +2952,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998974,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-11-8-pm/concert/18998974",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2882,14 +2971,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405633",
+        "url": "https://www.ticketnetwork.com/en/p/8405633",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405633",
+        "url": "https://www.ticketliquidator.com/tickets/8405633/Barry-Manilow-tickets-Fri-Jun-11-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA5a26u",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405633",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405633/Barry-Manilow-tickets-Fri-Jun-11-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvuza8a2fc",
@@ -2903,11 +3007,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579076F8E7D",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-12-7-pm/concert/18998977",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-12-2027/event/17006579076F8E7D",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2919,11 +3023,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998977,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-12-7-pm/concert/18998977",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2938,14 +3042,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405663",
+        "url": "https://www.ticketnetwork.com/en/p/8405663",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405663",
+        "url": "https://www.ticketliquidator.com/tickets/8405663/Barry-Manilow-tickets-Sat-Jun-12-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvUZA8a2FC",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405663",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405663/Barry-Manilow-tickets-Sat-Jun-12-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-1avjz_906qbzd215",
@@ -2959,11 +3078,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700657907758E9A",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-17-7-pm/concert/18998978",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-17-2027/event/1700657907758E9A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2975,11 +3094,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998978,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-17-7-pm/concert/18998978",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2994,14 +3113,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405671",
+        "url": "https://www.ticketnetwork.com/en/p/8405671",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405671",
+        "url": "https://www.ticketliquidator.com/tickets/8405671/Barry-Manilow-tickets-Thu-Jun-17-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_906qbZd215",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405671",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405671/Barry-Manilow-tickets-Thu-Jun-17-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza5a25k",
@@ -3015,11 +3149,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579077A8EA5",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-18-8-pm/concert/18998982",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-18-2027/event/17006579077A8EA5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3031,11 +3165,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998982,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-18-8-pm/concert/18998982",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3050,14 +3184,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405644",
+        "url": "https://www.ticketnetwork.com/en/p/8405644",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405644",
+        "url": "https://www.ticketliquidator.com/tickets/8405644/Barry-Manilow-tickets-Fri-Jun-18-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA5a25k",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405644",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405644/Barry-Manilow-tickets-Fri-Jun-18-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-169zk4yvmza8a2gg",
@@ -3071,11 +3220,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579077F8EBB",
     "ticketmaster_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-19-7-pm/concert/18998981",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-06-19-2027/event/17006579077F8EBB",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3087,11 +3236,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998981,
+        "url": "https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-06-19-7-pm/concert/18998981",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3106,13 +3255,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8405645",
+        "url": "https://www.ticketnetwork.com/en/p/8405645",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8405645",
+        "url": "https://www.ticketliquidator.com/tickets/8405645/Barry-Manilow-tickets-Sat-Jun-19-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "169Zk4yvMZA8a2GG",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-04T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8405645",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8405645/Barry-Manilow-tickets-Sat-Jun-19-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
   }
 ]

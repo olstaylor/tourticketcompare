@@ -310,7 +310,7 @@
     "ticketmaster_event_id": "02006581E4CDE680",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-newark-prudential-center-2-19-2027/production/7962333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
     "last_verified_at": "2026-12-04",
@@ -332,11 +332,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962333,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-newark-prudential-center-2-19-2027/production/7962333",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -344,6 +344,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399976",
+        "url": "https://www.ticketnetwork.com/en/p/8399976",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399976",
+        "url": "https://www.ticketliquidator.com/tickets/8399976/Treaty-Oak-Revival-tickets-Fri-Feb-19-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkd0SrQZ",
@@ -372,7 +386,9 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399976",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399976/Treaty-Oak-Revival-tickets-Fri-Feb-19-2027-Prudential-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5",
@@ -387,7 +403,7 @@
     "ticketmaster_event_id": "1B006581ECDFF60B",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-biloxi-mississippi-coast-coliseum-3-5-2027/production/7964158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
     "last_verified_at": "2026-12-04",
@@ -409,11 +425,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964158,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-biloxi-mississippi-coast-coliseum-3-5-2027/production/7964158",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -421,6 +437,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400078",
+        "url": "https://www.ticketnetwork.com/en/p/8400078",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400078",
+        "url": "https://www.ticketliquidator.com/tickets/8400078/Treaty-Oak-Revival-tickets-Fri-Mar-5-2027-Mississippi-Coast-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b6iMTb5",
@@ -444,7 +474,9 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400078",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400078/Treaty-Oak-Revival-tickets-Fri-Mar-5-2027-Mississippi-Coast-Coliseum"
   },
   {
     "id": "tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz",
@@ -459,7 +491,7 @@
     "ticketmaster_event_id": "07006581A7BA2C38",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-milwaukee-fiserv-forum-4-9-2027/production/7962365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
     "last_verified_at": "2026-12-04",
@@ -481,11 +513,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962365,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-milwaukee-fiserv-forum-4-9-2027/production/7962365",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -493,6 +525,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399977",
+        "url": "https://www.ticketnetwork.com/en/p/8399977",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399977",
+        "url": "https://www.ticketliquidator.com/tickets/8399977/Treaty-Oak-Revival-tickets-Fri-Apr-9-2027-Fiserv-Forum",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpvGkeEmxYz",
@@ -520,7 +566,9 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399977",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399977/Treaty-Oak-Revival-tickets-Fri-Apr-9-2027-Fiserv-Forum"
   },
   {
     "id": "tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz",
@@ -535,7 +583,7 @@
     "ticketmaster_event_id": "31006581E95B96C0",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-laval-place-bell-4-15-2027--concerts-country-and-folk/production/7964558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
     "last_verified_at": "2026-12-04",
@@ -557,11 +605,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964558,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-laval-place-bell-4-15-2027--concerts-country-and-folk/production/7964558",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -569,6 +617,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400001",
+        "url": "https://www.ticketnetwork.com/en/p/8400001",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400001",
+        "url": "https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZkpvGkdtpyhZ",
@@ -576,7 +638,9 @@
     "status": "announced",
     "public_onsale_at": "2026-12-11T15:00:00Z",
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400001",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell"
   },
   {
     "id": "tm-treaty-oak-revival-2027-hamilton-1avzz_9gkrnvix_",
@@ -590,11 +654,11 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1000657BE306CF99",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "seatgeek_url": "",
-    "vividseats_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/hamilton-canada-td-coliseum-2027-04-16-8-pm/concert/19007640",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -606,18 +670,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007640,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/hamilton-canada-td-coliseum-2027-04-16-8-pm/concert/19007640",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964560,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -658,7 +722,11 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AEG LIVE (CANADA)"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on",
@@ -707,6 +775,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399978",
+        "url": "https://www.ticketnetwork.com/en/p/8399978",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399978",
+        "url": "https://www.ticketliquidator.com/tickets/8399978/Treaty-Oak-Revival-tickets-Thu-May-6-2027-Hollywood-Casino-Amphitheatre-MO",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkBMW_ON",
@@ -749,7 +831,9 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-09T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399978",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399978/Treaty-Oak-Revival-tickets-Thu-May-6-2027-Hollywood-Casino-Amphitheatre-MO"
   },
   {
     "id": "tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe",
@@ -764,7 +848,7 @@
     "ticketmaster_event_id": "0500657EA2C33467",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-noblesville-ruoff-music-center-5-7-2027/production/7962476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
     "last_verified_at": "2026-12-04",
@@ -786,11 +870,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962476,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-noblesville-ruoff-music-center-5-7-2027/production/7962476",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -798,6 +882,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399979",
+        "url": "https://www.ticketnetwork.com/en/p/8399979",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399979",
+        "url": "https://www.ticketliquidator.com/tickets/8399979/Treaty-Oak-Revival-tickets-Fri-May-7-2027-Ruoff-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_9GkBxYSoE",
@@ -840,7 +938,9 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-10T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399979",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399979/Treaty-Oak-Revival-tickets-Fri-May-7-2027-Ruoff-Music-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns",
@@ -855,7 +955,7 @@
     "ticketmaster_event_id": "1B006579920168F1",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-jonesboro-first-national-bank-arena-5-13-2027--concerts-country-and-folk/production/7964564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
     "last_verified_at": "2026-12-04",
@@ -877,11 +977,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964564,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-jonesboro-first-national-bank-arena-5-13-2027--concerts-country-and-folk/production/7964564",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -889,6 +989,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399980",
+        "url": "https://www.ticketnetwork.com/en/p/8399980",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399980",
+        "url": "https://www.ticketliquidator.com/tickets/8399980/Treaty-Oak-Revival-tickets-Thu-May-13-2027-First-National-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9J3ZpNs",
@@ -916,7 +1030,9 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399980",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399980/Treaty-Oak-Revival-tickets-Thu-May-13-2027-First-National-Bank-Arena"
   },
   {
     "id": "tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep",
@@ -931,10 +1047,10 @@
     "ticketmaster_event_id": "1B00658195DF69D6",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -953,11 +1069,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962490,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -965,6 +1081,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399981",
+        "url": "https://www.ticketnetwork.com/en/p/8399981",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399981",
+        "url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bk4MUEp",
@@ -998,6 +1128,11 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399981/Treaty-Oak-Revival-tickets-Fri-May-14-2027-Walmart-AMP",
+    "organizer_names": [
+      "AEG LIVE"
     ]
   },
   {
@@ -1013,7 +1148,7 @@
     "ticketmaster_event_id": "11006581A7C3736A",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-saskatoon-sasktel-centre-5-28-2027--concerts-country-and-folk/production/7964566",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
     "last_verified_at": "2026-12-04",
@@ -1035,11 +1170,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964566,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-saskatoon-sasktel-centre-5-28-2027--concerts-country-and-folk/production/7964566",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1047,6 +1182,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400005",
+        "url": "https://www.ticketnetwork.com/en/p/8400005",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8400005",
+        "url": "https://www.ticketliquidator.com/tickets/8400005/Treaty-Oak-Revival-tickets-Fri-May-28-2027-SaskTel-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpvGkeEYMun",
@@ -1084,7 +1233,9 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400005",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400005/Treaty-Oak-Revival-tickets-Fri-May-28-2027-SaskTel-Centre"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr",
@@ -1099,7 +1250,7 @@
     "ticketmaster_event_id": "0F00657EFA9A87DE",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bend-hayden-homes-amphitheater-6-10-2027/production/7962492",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
     "last_verified_at": "2026-12-04",
@@ -1121,11 +1272,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962492,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-bend-hayden-homes-amphitheater-6-10-2027/production/7962492",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1133,6 +1284,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399983",
+        "url": "https://www.ticketnetwork.com/en/p/8399983",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399983",
+        "url": "https://www.ticketliquidator.com/tickets/8399983/Treaty-Oak-Revival-tickets-Thu-Jun-10-2027-Hayden-Homes-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9DBJILr",
@@ -1170,7 +1335,9 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-05-14T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399983",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399983/Treaty-Oak-Revival-tickets-Thu-Jun-10-2027-Hayden-Homes-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-george-vvg1hz_9dhambe",
@@ -1184,11 +1351,11 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "0F00657EDB277602",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
-    "seatgeek_url": "",
-    "vividseats_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/george-washington-gorge-amphitheatre-2027-06-11-7-pm/concert/19007653",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-george-gorge-amphitheatre-6-11-2027/production/7962518",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-george-washington-06-11-2027/event/0F00657EDB277602",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1200,18 +1367,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007653,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/george-washington-gorge-amphitheatre-2027-06-11-7-pm/concert/19007653",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962518,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-george-gorge-amphitheatre-6-11-2027/production/7962518",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1232,9 +1399,19 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-05-15T05:00:00Z"
       }
     ]
   },
@@ -1251,7 +1428,7 @@
     "ticketmaster_event_id": "1700657802A3F8B3",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-stateline-lake-tahoe-amphitheatre-at-caesars-republic-6-24-2027/production/7962572",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
     "last_verified_at": "2026-12-04",
@@ -1273,11 +1450,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962572,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-stateline-lake-tahoe-amphitheatre-at-caesars-republic-6-24-2027/production/7962572",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1285,6 +1462,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399986",
+        "url": "https://www.ticketnetwork.com/en/p/8399986",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399986",
+        "url": "https://www.ticketliquidator.com/tickets/8399986/Treaty-Oak-Revival-tickets-Thu-Jun-24-2027-Lake-Tahoe-Amphitheatre-at-Caesars-Republic",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vjZ_9OeG7ITxS",
@@ -1317,7 +1508,9 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399986",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399986/Treaty-Oak-Revival-tickets-Thu-Jun-24-2027-Lake-Tahoe-Amphitheatre-at-Caesars-Republic"
   },
   {
     "id": "tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8",
@@ -1332,7 +1525,7 @@
     "ticketmaster_event_id": "06006581BBC79ED0",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-grand-forks-alerus-center-7-30-2027/production/7962351",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
     "last_verified_at": "2026-12-04",
@@ -1354,11 +1547,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962351,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-grand-forks-alerus-center-7-30-2027/production/7962351",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1366,6 +1559,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399988",
+        "url": "https://www.ticketnetwork.com/en/p/8399988",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399988",
+        "url": "https://www.ticketliquidator.com/tickets/8399988/Treaty-Oak-Revival-tickets-Fri-Jul-30-2027-Alerus-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpvGkeDsyD8",
@@ -1382,7 +1589,9 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399988",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399988/Treaty-Oak-Revival-tickets-Fri-Jul-30-2027-Alerus-Center"
   },
   {
     "id": "tm-treaty-oak-revival-2027-kanata-1kg8vpjzga57sha",
@@ -1396,7 +1605,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "310065738B1336C9",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/kanata-canada-canadian-tire-centre-2027-08-07-7-pm/concert/19007661",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
@@ -1412,11 +1621,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007661,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/kanata-canada-canadian-tire-centre-2027-08-07-7-pm/concert/19007661",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1477,7 +1686,7 @@
     "ticketmaster_event_id": "1D006581D17F3D6C",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hartford-the-meadows-music-theatre-8-12-2027/production/7966473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
     "last_verified_at": "2026-12-04",
@@ -1499,11 +1708,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7966473,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-hartford-the-meadows-music-theatre-8-12-2027/production/7966473",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1511,6 +1720,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399989",
+        "url": "https://www.ticketnetwork.com/en/p/8399989",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399989",
+        "url": "https://www.ticketliquidator.com/tickets/8399989/Treaty-Oak-Revival-tickets-Thu-Aug-12-2027-The-Meadows-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b6oLSgi",
@@ -1543,7 +1766,9 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-06T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399989",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399989/Treaty-Oak-Revival-tickets-Thu-Aug-12-2027-The-Meadows-Music-Theatre"
   },
   {
     "id": "tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur",
@@ -1558,7 +1783,7 @@
     "ticketmaster_event_id": "01006581DE08ED9E",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-gilford-banknh-pavilion-8-13-2027/production/7963589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
     "last_verified_at": "2026-12-04",
@@ -1580,11 +1805,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7963589,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-gilford-banknh-pavilion-8-13-2027/production/7963589",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1592,6 +1817,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399992",
+        "url": "https://www.ticketnetwork.com/en/p/8399992",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399992",
+        "url": "https://www.ticketliquidator.com/tickets/8399992/Treaty-Oak-Revival-tickets-Fri-Aug-13-2027-Bank-of-New-Hampshire-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdreCUr",
@@ -1649,7 +1888,9 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-17T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399992",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399992/Treaty-Oak-Revival-tickets-Fri-Aug-13-2027-Bank-of-New-Hampshire-Pavilion"
   },
   {
     "id": "tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi",
@@ -1664,10 +1905,10 @@
     "ticketmaster_event_id": "01006581D7BCE32C",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1686,11 +1927,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962762,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1698,6 +1939,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399993",
+        "url": "https://www.ticketnetwork.com/en/p/8399993",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399993",
+        "url": "https://www.ticketliquidator.com/tickets/8399993/Treaty-Oak-Revival-tickets-Sat-Aug-14-2027-Maine-Savings-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkd9RCGi",
@@ -1718,6 +1973,11 @@
       },
       {
         "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
         "start": "2026-12-09T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       },
@@ -1745,8 +2005,15 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-18T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-04T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399993/Treaty-Oak-Revival-tickets-Sat-Aug-14-2027-Maine-Savings-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa",
@@ -1761,7 +2028,7 @@
     "ticketmaster_event_id": "2D006581E41B1889",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-9-16-2027/production/7962588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
     "last_verified_at": "2026-12-04",
@@ -1783,11 +2050,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962588,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-9-16-2027/production/7962588",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1795,6 +2062,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399996",
+        "url": "https://www.ticketnetwork.com/en/p/8399996",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399996",
+        "url": "https://www.ticketliquidator.com/tickets/8399996/Treaty-Oak-Revival-tickets-Thu-Sep-16-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b60ksxa",
@@ -1808,7 +2089,9 @@
         "start": "2026-12-09T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399996",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399996/Treaty-Oak-Revival-tickets-Thu-Sep-16-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9",
@@ -1823,7 +2106,7 @@
     "ticketmaster_event_id": "2D006581A4398857",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-charleston-credit-one-stadium-9-23-2027/production/7962584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
     "last_verified_at": "2026-12-04",
@@ -1845,11 +2128,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962584,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-charleston-credit-one-stadium-9-23-2027/production/7962584",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1857,6 +2140,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399997",
+        "url": "https://www.ticketnetwork.com/en/p/8399997",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399997",
+        "url": "https://www.ticketliquidator.com/tickets/8399997/Treaty-Oak-Revival-tickets-Thu-Sep-23-2027-Credit-One-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bk0Cb-9",
@@ -1888,7 +2185,9 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399997",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399997/Treaty-Oak-Revival-tickets-Thu-Sep-23-2027-Credit-One-Stadium"
   },
   {
     "id": "tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h",
@@ -1903,7 +2202,7 @@
     "ticketmaster_event_id": "1E006581BD50691B",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-albuquerque-first-financial-credit-union-amphitheater-10-2-2027/production/7962590",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
     "last_verified_at": "2026-12-04",
@@ -1925,11 +2224,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962590,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-albuquerque-first-financial-credit-union-amphitheater-10-2-2027/production/7962590",
+        "verified": true,
+        "last_verified_at": "2026-12-05",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1937,6 +2236,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399998",
+        "url": "https://www.ticketnetwork.com/en/p/8399998",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8399998",
+        "url": "https://www.ticketliquidator.com/tickets/8399998/Treaty-Oak-Revival-tickets-Sat-Oct-2-2027-First-Financial-Credit-Union-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-06",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bkWfk0h",
@@ -1954,7 +2267,9 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2026-12-11T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399998",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399998/Treaty-Oak-Revival-tickets-Sat-Oct-2-2027-First-Financial-Credit-Union-Amphitheater"
   },
   {
     "id": "tm-treaty-oak-revival-2027-belfast-1azzkpvpof8ze8k",

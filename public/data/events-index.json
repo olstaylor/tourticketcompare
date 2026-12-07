@@ -77454,5 +77454,29 @@
     "timezone": "America/Chicago",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-teddy-swims-2027-fornebu-z698xzb_z1ko4pa1v",
+    "artist_slug": "teddy-swims",
+    "artist_name": "Teddy Swims",
+    "country": "Norway",
+    "city": "Fornebu",
+    "venue": "Unity Arena",
+    "datetime_iso": "2027-03-01T17:00:00Z",
+    "timezone": "Europe/Oslo",
+    "tour_name": "The UGLY Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-santana-2027-dublin-16voz_brag7gik9",
+    "artist_slug": "santana",
+    "artist_name": "Santana",
+    "country": "Ireland",
+    "city": "Dublin",
+    "venue": "3Arena",
+    "datetime_iso": "2027-06-27T17:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "Planet of Free World Tour",
+    "status": "announced"
   }
 ]

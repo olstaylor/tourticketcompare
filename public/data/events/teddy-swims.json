@@ -4161,5 +4161,59 @@
     "ticket_limit": 6,
     "genre": "Pop",
     "stubhub_international_url": "https://www.stubhub.ie/teddy-swims-tickets-glasgow-ovo-hydro-arena-glasgow-14-4-2027/event/107686504"
+  },
+  {
+    "id": "tm-teddy-swims-2027-fornebu-z698xzb_z1ko4pa1v",
+    "artist_slug": "teddy-swims",
+    "artist_name": "Teddy Swims",
+    "event_name": "Teddy Swims: The UGLY Tour",
+    "city": "Fornebu",
+    "country": "Norway",
+    "venue": "Unity Arena",
+    "datetime_iso": "2027-03-01T17:00:00Z",
+    "tour_name": "The UGLY Tour",
+    "ticketmaster_event_id": "815585281",
+    "ticketmaster_url": "https://www.ticketmaster.no/event/teddy-swims-the-ugly-tour-tickets/815585281?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.no/event/teddy-swims-the-ugly-tour-tickets/815585281?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "815585281",
+        "discovery_event_id": "Z698xZb_Z1kO4pA1v",
+        "url": "https://www.ticketmaster.no/event/teddy-swims-the-ugly-tour-tickets/815585281?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZb_Z1kO4pA1v",
+    "timezone": "Europe/Oslo",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
   }
 ]

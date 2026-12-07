@@ -3508,5 +3508,59 @@
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376062/Santana-tickets-Wed-Apr-7-2027-American-Music-Theatre",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376062"
+  },
+  {
+    "id": "tm-santana-2027-dublin-16voz_brag7gik9",
+    "artist_slug": "santana",
+    "artist_name": "Santana",
+    "event_name": "Santana - Planet of Free World Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "3Arena",
+    "datetime_iso": "2027-06-27T17:30:00Z",
+    "tour_name": "Planet of Free World Tour",
+    "ticketmaster_event_id": "1800658785D68197",
+    "ticketmaster_url": "https://www.ticketmaster.ie/santana-planet-of-free-world-tour-dublin-27-06-2027/event/1800658785D68197",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/santana-planet-of-free-world-tour-dublin-27-06-2027/event/1800658785D68197",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1800658785D68197",
+        "discovery_event_id": "16vOZ_brAG7gIk9",
+        "url": "https://www.ticketmaster.ie/santana-planet-of-free-world-tour-dublin-27-06-2027/event/1800658785D68197",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16vOZ_brAG7gIk9",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
   }
 ]

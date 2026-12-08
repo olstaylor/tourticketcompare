@@ -2324,5 +2324,113 @@
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399934",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399934/Garth-Brooks-tickets-Sat-Mar-13-2027-ExtraMile-Arena"
+  },
+  {
+    "id": "tm-garth-brooks-2027-raleigh-g5evz_blo1vgd",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Raleigh",
+    "country": "United States Of America",
+    "venue": "Lenovo Center",
+    "datetime_iso": "2027-03-20T00:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "2D006587E0281D7B",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006587E0281D7B",
+        "discovery_event_id": "G5eVZ_bLO1vgD",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bLO1vgD",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T15:00:00Z"
+  },
+  {
+    "id": "tm-garth-brooks-2027-raleigh-g5evz_blo5sup",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Raleigh",
+    "country": "United States Of America",
+    "venue": "Lenovo Center",
+    "datetime_iso": "2027-03-21T00:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "2D006587E02F1DA5",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006587E02F1DA5",
+        "discovery_event_id": "G5eVZ_bLO5sUP",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bLO5sUP",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T15:00:00Z"
   }
 ]

@@ -51,5 +51,59 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7xFoU",
     "status": "on-sale",
     "timezone": "America/Denver"
+  },
+  {
+    "id": "tm-jelly-roll-2027-sparks-1a9zkpvgkdokobr",
+    "artist_slug": "jelly-roll",
+    "artist_name": "Jelly Roll",
+    "event_name": "Jelly Roll",
+    "city": "Sparks",
+    "country": "United States Of America",
+    "venue": "Nugget Event Center",
+    "datetime_iso": "2027-05-08T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006581E019162F",
+    "ticketmaster_url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006581E019162F",
+        "discovery_event_id": "1A9ZkpvGkdOkobR",
+        "url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9ZkpvGkdOkobR",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
   }
 ]

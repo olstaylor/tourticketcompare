@@ -2650,5 +2650,59 @@
     "status": "on-sale",
     "ticket_limit": 10,
     "genre": "Pop"
+  },
+  {
+    "id": "tm-air-supply-2027-auburn-vvg1hz_brz9emm",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply: A Matter of Time Tour",
+    "city": "Auburn",
+    "country": "United States Of America",
+    "venue": "Muckleshoot Casino Events Center",
+    "datetime_iso": "2027-07-17T03:00:00Z",
+    "tour_name": "A Matter of Time Tour",
+    "ticketmaster_event_id": "0F006587805C2DEE",
+    "ticketmaster_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F006587805C2DEE",
+        "discovery_event_id": "vvG1HZ_brZ9eMm",
+        "url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_brZ9eMm",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-12T18:00:00Z"
   }
 ]

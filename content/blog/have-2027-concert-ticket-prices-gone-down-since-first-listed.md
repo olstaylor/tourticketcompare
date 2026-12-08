@@ -67,3 +67,9 @@ Falls were more common than rises, but the biggest single move was a rise: at 94
 - **Sample:** 1,039 shows listed by 3 October; shows added later are not included.
 
 To see where any single tour stands now, with the time the price was checked, open its artist page. The [final-week](/blog/do-concert-ticket-prices-drop-in-the-last-week) and [first-fortnight](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale) posts cover how prices moved close to a show and just after a tour was first listed, and [why ticket prices change](/guides/why-ticket-prices-change) explains what moves them.
+
+## Figures and how to cite
+
+The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.
+
+To cite: TourTicketCompare, "Have 2027 concert ticket prices gone down since they were listed?", tourticketcompare.com/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed.

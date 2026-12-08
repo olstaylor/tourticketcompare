@@ -1103,7 +1103,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-park-city-kansas-02-20-2027/event/0600652BAAEAA01F",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1154,7 +1154,8 @@
     "organizer_names": [
       "PEPPER ENTERTAINMENT INC"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "ticketmaster_status_code": "cancelled"
   },
   {
     "id": "tm-dylan-scott-2027-albuquerque-g5vzz_3mo5e82",
@@ -1172,7 +1173,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-albuquerque-new-mexico-02-25-2027/event/1E00652BA02E740F",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1213,11 +1214,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T16:00:00Z",
         "end": "2027-02-19T05:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T07:01:00Z",
-        "end": "2026-12-08T06:59:00Z"
       },
       {
         "name": "TMNTXO",

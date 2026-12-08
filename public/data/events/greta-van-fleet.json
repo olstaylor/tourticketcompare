@@ -719,7 +719,7 @@
     "vividseats_url": "https://www.vividseats.com/greta-van-fleet-tickets-louisville-kfc-yum-center-2-19-2027/production/7642122",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-louisville-kentucky-02-19-2027/event/1600653EB0DD82DB",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -776,11 +776,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-15T14:00:00Z",
         "end": "2027-02-12T04:55:00Z"
-      },
-      {
-        "name": "Black Friday",
-        "start": "2026-11-23T15:00:00Z",
-        "end": "2026-12-08T03:00:00Z"
       }
     ],
     "organizer_names": [

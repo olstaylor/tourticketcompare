@@ -3101,7 +3101,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3137,7 +3137,26 @@
     "ticketmaster_discovery_event_id": "1A-Zk4zGkdqCvr2",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z"
+    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-08T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-leon-bridges-2027-pittsburgh-16pzk4sapza286a2",
@@ -3155,7 +3174,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wyep-presents-leon-bridges-the-happiness-pittsburgh-pennsylvania-04-29-2027/event/16006573256EF64E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3191,6 +3210,28 @@
     "ticketmaster_discovery_event_id": "16pZk4SapZA286A2",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z"
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-10T03:00:00Z"
+      },
+      {
+        "name": "Citizens Bank Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ]
   }
 ]

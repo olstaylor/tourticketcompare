@@ -3356,7 +3356,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-22T17:30:00Z",
+    "datetime_iso": "2027-04-22T17:00:00Z",
     "tour_name": "The Look at My Life Tour",
     "ticketmaster_event_id": "370064BBD8963014",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-22-04-2027/event/370064BBD8963014",
@@ -3364,7 +3364,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-manchester-co-op-live-4-22-2027--concerts-alternative/production/7091736",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-22-04-2027/event/370064BBD8963014",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3439,7 +3439,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-24T17:30:00Z",
+    "datetime_iso": "2027-04-24T17:00:00Z",
     "tour_name": "The Look at My Life Tour",
     "ticketmaster_event_id": "370064C199D13F1F",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-24-04-2027/event/370064C199D13F1F",
@@ -3447,7 +3447,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-manchester-co-op-live-4-24-2027--concerts-alternative/production/7091740",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-24-04-2027/event/370064C199D13F1F",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3522,7 +3522,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-25T17:30:00Z",
+    "datetime_iso": "2027-04-25T17:00:00Z",
     "tour_name": "The Look at My Life Tour",
     "ticketmaster_event_id": "370064C1A51F4B4B",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-25-04-2027/event/370064C1A51F4B4B",
@@ -3530,7 +3530,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-manchester-co-op-live-4-25-2027--concerts-alternative/production/7091742",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/gracie-abrams-the-look-at-my-manchester-25-04-2027/event/370064C1A51F4B4B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

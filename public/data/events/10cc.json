@@ -305,7 +305,7 @@
     "city": "Torquay",
     "country": "Great Britain",
     "venue": "Princess Theatre - Torquay",
-    "datetime_iso": "2027-03-06T18:00:00Z",
+    "datetime_iso": "2027-03-06T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "360064F08F8C2BCF",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-torquay-06-03-2027/event/360064F08F8C2BCF",
@@ -313,7 +313,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-torquay-06-03-2027/event/360064F08F8C2BCF",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1133,7 +1133,7 @@
     "city": "Perth",
     "country": "Great Britain",
     "venue": "Perth Concert Hall",
-    "datetime_iso": "2027-03-23T19:00:00Z",
+    "datetime_iso": "2027-03-23T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "360064EFF9709AAA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
@@ -1141,7 +1141,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

@@ -81,3 +81,9 @@ Olivia Rodrigo's 28 US dates, from December 2026 to March 2027, rose on Vivid Se
 Each reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out, and so were comparisons where either reading was $1,000 or more, which are treated as placeholders. TourTicketCompare repeats this comparison each month.
 
 For the current listed price of any date, with the time it was captured, open the artist's page. The [guide to why ticket prices change](/guides/why-ticket-prices-change) explains what moves them.
+
+## Figures and how to cite
+
+The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.
+
+To cite: TourTicketCompare, "Which US tours got cheaper on resale this month? December 2026", tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026.

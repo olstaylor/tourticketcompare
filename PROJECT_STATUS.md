@@ -12,18 +12,18 @@ Current-state snapshot: data counts, per-artist status and the generated route s
 
 - `public/data/artists.json`: **301 records — 295 `indexable_with_substantial_content` + 6 `review_required` shells** — the 7 held from earlier batches (sabrina-carpenter, lady-gaga, coldplay, rush, muse, system-of-a-down, laura-pausini), with the 15 created by the 2026-09-09 roster batch and the 10 created by the 2026-09-22 batch (oasis, hans-zimmer, trans-siberian-orchestra, kenny-chesney, death-cab-for-cutie, alan-walker, the-psychedelic-furs, eros-ramazzotti, atmosphere, the-warning) all now promoted after owner confirmation of their API-captured destinations, plus the 5 auto-promoted on 2026-09-24 by the first `auto-promote.yml` run (#1117: hilary-duff, josiah-queen, ha-ash, lukas-graham, passenger — each ingested its dates in the same job). The indexable artists (275 as of 2026-11-21; 98 when this paragraph was written) carry `verified_providers: ["ticketmaster","seatgeek"]`; the 7 shells carry `verified_providers: []` and render no CTA. 14 of the 98 indexable carry 0 events — beyonce, raye, tate-mcrae, the-weeknd (fact corrected 2026-09-24 by agent: oasis, hans-zimmer, kenny-chesney and atmosphere, eventless after the 2026-09-22 promote because their Ticketmaster dates were withheld, landed dates through the automated Ticketmaster lane in #1110; event ingestion remains a separate phase after promotion is merged and deployed; the 2026-09-10 Ticketmaster run landed dates for 14 of the 15 artists promoted on 2026-09-09, and yuridia's 17 have since landed as well, so all fifteen now carry dates — fact corrected 2026-09-13). A promoted artist with 0 events renders the empty-state watchlist board with its artist-level ticket button (fact corrected 2026-09-23 by agent: since #1092 the empty board carries exactly one artist-level `/api/out` link; event buttons still appear only once dates land). Separately, indexable artists with 0 _upcoming_ events are listed in the generated empty-boards block below, which `daily-audit.yml` refreshes and is the only authority for that count, the list and each page's indexing state; that is the indexable-surface decay BACKLOG item 3 tracks. (The zero-event figure **is** machine-pinned — `SCALAR_ASSERTIONS` matches "N of the M indexable carry 0 events", so `status:validate` fails if N drifts (the denominator M is not pinned) — but the slug list beside it is not. The zero-_upcoming_ figure is pinned by nothing, so recount it from `public/data/` whenever the calendar or an ingestion run moves it; the generated empty-boards block below is its authority and is rewritten by `status:surface:write`.)
 - `public/data/catalog.json`: 301 artist records; 0 tour records; **596 ticket_links rows** (301 ticketmaster + 295 seatgeek artist pages; 589 `verified` + `public_enabled`, plus 5 unverified/hidden shell ticketmaster rows for the 7 `review_required` artists); the `seatgeek` provider entry has `public_enabled: true`.
-- `public/data/events.json`: **6440 events** — 285 `human_verified`, 5071 `machine_high_confidence`, 1084 `needs_recheck`. Verified event-level provider provenance is pinned one provider per line below, each separated by a blank line. Keep both properties: git needs an unchanged line between two edits to merge them as separate hunks, so without the blank lines two lanes editing adjacent providers still conflict. This makes any two provider lanes merge cleanly, except on the shared no-resale figure at the end of the list.
-  - SeatGeek 3854 (3917 rows carry a stored `seatgeek_url`); 846 `needs_recheck` rows retain a standalone SeatGeek CTA.
+- `public/data/events.json`: **6479 events** — 285 `human_verified`, 5109 `machine_high_confidence`, 1085 `needs_recheck`. Verified event-level provider provenance is pinned one provider per line below, each separated by a blank line. Keep both properties: git needs an unchanged line between two edits to merge them as separate hunks, so without the blank lines two lanes editing adjacent providers still conflict. This makes any two provider lanes merge cleanly, except on the shared no-resale figure at the end of the list.
+  - SeatGeek 3896 (3959 rows carry a stored `seatgeek_url`); 854 `needs_recheck` rows retain a standalone SeatGeek CTA.
 
-  - Vivid Seats 3892; 612 `needs_recheck` rows retain a standalone Vivid Seats CTA.
+  - Vivid Seats 3901; 611 `needs_recheck` rows retain a standalone Vivid Seats CTA.
 
-  - TicketNetwork 4225.
+  - TicketNetwork 4182.
 
-  - Ticket Liquidator 4127.
+  - Ticket Liquidator 4077.
 
-  - StubHub International 2049.
+  - StubHub International 2045.
 
-  - Across all lanes, 99 `needs_recheck` rows have no independently verified resale provider. Every lane recomputes this, so two lanes running the same night still conflict here and no layout can fix that — the two values genuinely disagree. It is now the only such line; regenerate it with `npm run status:validate:write` instead of hand-merging.
+  - Across all lanes, 103 `needs_recheck` rows have no independently verified resale provider. Every lane recomputes this, so two lanes running the same night still conflict here and no layout can fix that — the two values genuinely disagree. It is now the only such line; regenerate it with `npm run status:validate:write` instead of hand-merging.
 
   Of those 89, 17 are past and **72 are upcoming** (recounted 2026-10-05 with the bullet's own `RESALE_KEYS` test and `datetime_iso`). Once past its public on-sale, each upcoming one is **not** CTA-less: it carries a Ticketmaster or `source_url` destination, so `eventLinkPublishable` passes and it renders its plain, unmonetized Ticketmaster button. Before its public on-sale a date shows no link (`publicOnsalePending`); `npm run report:link-coverage` lists those as awaiting the on-sale. What they lack is any verified resale lane — none of the 72 carries a stored `seatgeek_url` either — so the date offers one official link and no resale alternative, and no affiliate lane. Outside those on-sale holds, only **4** recheck rows publish no lane at all, and all four are past: ed-sheeran Nashville 6/20, bts Madrid 6/26 and 6/27, bad-bunny Marseille 7/1 (re-verified 2026-10-05 against `eventLinkPublishable`/`providerEventPublishable`). A failing `eventLinkPublishable` is not that test on its own — 10 recheck rows fail it while still publishing verified SeatGeek, Vivid Seats or marketplace lanes. The step change came with the 2026-09-10 ingestion runs — 251 Ticketmaster dates across 16 artists, then 21 more for Harry Styles: ingestion lands dates far faster than resale provenance is verified for them, so this figure tracks ingestion volume rather than the calendar and keeps climbing after each large run until the CTA syncs catch up. Only the counts in the bullets above are machine-pinned; the past/upcoming split is not, and a "no CTA" claim must be computed with the runtime predicates in `functions/[[path]].js` (`eventLinkPublishable`, `providerEventPublishable`) across **all** providers including Ticketmaster, never from the validator's resale-only test. See BACKLOG item 4.
 - `public/data/events/<artist>.json`: per-artist partitions used at runtime.
@@ -32,7 +32,7 @@ Current-state snapshot: data counts, per-artist status and the generated route s
 - `functions/_guide-routes.generated.js`: **28 guide routes** (published guides only), re-exported by `functions/_route-metadata.js`, which still owns the trust/static route metadata and `OLD_GUIDE_REDIRECTS`.
 - Route surface — **generated, do not hand-edit.** `npm run status:surface:write` refreshes this line from the audit's own render of every route (robots meta as served, not as inferred), and `npm run audit:indexable-surface:check` — which runs in `test:mvp` — warns when it goes stale. Exclusion reasons, expiry horizon and the stored baseline live in `reports/indexable-surface/`.
   <!-- generated:route-surface -->
-  Generated 2026-12-05: **6556 rendered / 1316 indexable**. By type (rendered/indexable): home 1/1 · index 6/6 · static 14/14 · guide 28/28 · blog-post 67/67 · blog-tag 5/5 · artist 301/238 · city 594/118 · venue 1369/245 · artist-city 3807/332 · price-guide 203/199 · presale 161/63.
+  Generated 2026-12-08: **6477 rendered / 1274 indexable**. By type (rendered/indexable): home 1/1 · index 6/6 · static 14/14 · guide 28/28 · blog-post 69/69 · blog-tag 5/5 · artist 301/238 · city 589/84 · venue 1357/244 · artist-city 3746/329 · price-guide 203/199 · presale 158/57.
   <!-- /generated:route-surface -->
 - `functions/api/out.js` `VERIFIED_TICKET_LINKS`: **591 artist-level entries** — one plain `<slug>:ticketmaster` and one Impact-wrapped `<slug>:seatgeek` per indexable artist (103 artists). There are no artist-level Vivid Seats entries; live event-level Vivid redirects resolve from verified event data.
 - `data/provider-identities.json`: all **296 entries** verified with `ticketmaster_attraction_id`, `ticketmaster_artist_url`, `seatgeek_performer_id`, and `seatgeek_artist_url` (the 7 remaining `review_required` shells have no registry entry yet — added at Promote). The onboarding manifest lives in gitignored `artifacts/` and does not survive environment recycling; regenerate it with `npm run artists:onboard:propose -- --names <names> --allow-existing-shells`.
@@ -43,314 +43,314 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 
 | Slug | `last_verified_at` | Events | With `seatgeek_url` | SG verified | `needs_recheck` | Tour name | Notes |
 |---|---|---|---|---|---|---|---|
-| beyonce | 2026-12-05 | 0 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
-| harry-styles | 2026-12-05 | 76 | 43 | 43 | **7** | Together, Together | 21 dates added 2026-09-10 from the newly announced run (6 on-sale Australian, 15 pre-on-sale `announced`). All 21 now carry the verified `tour_name` (backfilled 2026-10-06). The 2 recheck rows are the Madrid short-form `ticketmaster.es` URLs. |
-| bts | 2026-12-05 | 30 | 15 | 8 | **4** | BTS WORLD TOUR 'ARIRANG' | Recheck rows: Madrid 6/26 & 6/27 (no-link), Arlington 8/16 & 8/17 (standalone SeatGeek CTA). |
-| ariana-grande | 2026-12-05 | 41 | 17 | 5 | 0 | The Eternal Sunshine Tour | 3 Sunrise rows are owner-verified "page loads, not on sale via TM" and render plain "Check Ticketmaster" links. |
-| bad-bunny | 2026-12-05 | 28 | 0 | 0 | **4** | DeBÍ TiRAR MáS FOToS World Tour | No SeatGeek URLs (EU legs not listed on SeatGeek). Recheck rows: Marseille 7/1 and the re-added Brussels `.com` row — both CTA-suppressed. |
-| morgan-wallen | 2026-12-05 | 32 | 28 | 18 | **6** | Still the Problem Tour | — |
-| jay-z | 2026-12-05 | 7 | 3 | 3 | 0 | JAY-Z Yankee Stadium 2026 | Inglewood/London rows have blank `tour_name`, owner-accepted. |
-| olivia-rodrigo | 2026-12-05 | 80 | 51 | 51 | **6** | The Unraveled Tour | All 6 recheck rows retain a standalone SeatGeek CTA via verified provenance. |
-| bruno-mars | 2026-12-05 | 86 | 19 | 19 | 0 | The Romantic Tour | Four Mexico City events intentionally excluded (`ticketmaster.com.mx` not in the allowlist). |
-| ed-sheeran | 2026-12-05 | 27 | 23 | 18 | **2** | The Loop Tour | Recheck rows: Nashville (no-link), Arlington (standalone SeatGeek CTA). |
-| shakira | 2026-12-05 | 31 | 16 | 5 | **1** | Las Mujeres Ya No Lloran | No recheck rows: the re-added "Shakira Stadium" Madrid duplicate of 2026-10-03 was removed and tombstoned on 2026-09-27 (pre-pilot event integrity cleanup). |
-| raye | 2026-12-05 | 5 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
-| charli-xcx | 2026-12-05 | 18 | 6 | 6 | **1** | Music, Fashion, Film Tour | — |
-| tate-mcrae | 2026-12-05 | 0 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
-| summer-walker | 2026-12-05 | 13 | 7 | 1 | 0 | Still Finally Over It | Houston 6/21 renders a plain "Check Ticketmaster" link (owner-verified). |
-| rosalia | 2026-12-05 | 6 | 1 | 0 | 0 | LUX TOUR 2026 | Houston 6/23 renders a plain "Check Ticketmaster" link (owner-verified). |
-| post-malone | 2026-12-05 | 6 | 1 | 1 | **1** | — | `tour_name` blank pending human verification. Vivid Seats covers 3 events. |
-| zach-bryan | 2026-12-05 | 35 | 19 | 19 | **9** | With Heaven On Tour | Arlington, Glendale and Dover ×2 remain recheck rows with standalone verified resale CTAs. Vivid Seats covers 10 events. |
-| jelly-roll | 2026-12-05 | 1 | 0 | 0 | **1** | — | `tour_name` blank pending human verification. |
-| tame-impala | 2026-12-05 | 33 | 2 | 2 | **3** | The Deadbeat Tour | 3 recheck rows each publish a standalone verified SeatGeek CTA. |
+| beyonce | 2026-12-08 | 0 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
+| harry-styles | 2026-12-08 | 76 | 43 | 43 | **7** | Together, Together | 21 dates added 2026-09-10 from the newly announced run (6 on-sale Australian, 15 pre-on-sale `announced`). All 21 now carry the verified `tour_name` (backfilled 2026-10-06). The 2 recheck rows are the Madrid short-form `ticketmaster.es` URLs. |
+| bts | 2026-12-08 | 30 | 15 | 8 | **4** | BTS WORLD TOUR 'ARIRANG' | Recheck rows: Madrid 6/26 & 6/27 (no-link), Arlington 8/16 & 8/17 (standalone SeatGeek CTA). |
+| ariana-grande | 2026-12-08 | 41 | 17 | 5 | 0 | The Eternal Sunshine Tour | 3 Sunrise rows are owner-verified "page loads, not on sale via TM" and render plain "Check Ticketmaster" links. |
+| bad-bunny | 2026-12-08 | 28 | 0 | 0 | **4** | DeBÍ TiRAR MáS FOToS World Tour | No SeatGeek URLs (EU legs not listed on SeatGeek). Recheck rows: Marseille 7/1 and the re-added Brussels `.com` row — both CTA-suppressed. |
+| morgan-wallen | 2026-12-08 | 32 | 28 | 18 | **6** | Still the Problem Tour | — |
+| jay-z | 2026-12-08 | 7 | 3 | 3 | 0 | JAY-Z Yankee Stadium 2026 | Inglewood/London rows have blank `tour_name`, owner-accepted. |
+| olivia-rodrigo | 2026-12-08 | 80 | 51 | 51 | **6** | The Unraveled Tour | All 6 recheck rows retain a standalone SeatGeek CTA via verified provenance. |
+| bruno-mars | 2026-12-08 | 86 | 19 | 19 | 0 | The Romantic Tour | Four Mexico City events intentionally excluded (`ticketmaster.com.mx` not in the allowlist). |
+| ed-sheeran | 2026-12-08 | 27 | 23 | 18 | **2** | The Loop Tour | Recheck rows: Nashville (no-link), Arlington (standalone SeatGeek CTA). |
+| shakira | 2026-12-08 | 31 | 16 | 5 | **1** | Las Mujeres Ya No Lloran | No recheck rows: the re-added "Shakira Stadium" Madrid duplicate of 2026-10-03 was removed and tombstoned on 2026-09-27 (pre-pilot event integrity cleanup). |
+| raye | 2026-12-08 | 5 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
+| charli-xcx | 2026-12-08 | 18 | 6 | 6 | **1** | Music, Fashion, Film Tour | — |
+| tate-mcrae | 2026-12-08 | 0 | 0 | 0 | 0 | — | No event records; artist-level CTA only. |
+| summer-walker | 2026-12-08 | 13 | 7 | 1 | 0 | Still Finally Over It | Houston 6/21 renders a plain "Check Ticketmaster" link (owner-verified). |
+| rosalia | 2026-12-08 | 6 | 1 | 0 | 0 | LUX TOUR 2026 | Houston 6/23 renders a plain "Check Ticketmaster" link (owner-verified). |
+| post-malone | 2026-12-08 | 6 | 1 | 1 | **1** | — | `tour_name` blank pending human verification. Vivid Seats covers 3 events. |
+| zach-bryan | 2026-12-08 | 35 | 19 | 19 | **9** | With Heaven On Tour | Arlington, Glendale and Dover ×2 remain recheck rows with standalone verified resale CTAs. Vivid Seats covers 10 events. |
+| jelly-roll | 2026-12-08 | 2 | 0 | 0 | **1** | — | `tour_name` blank pending human verification. |
+| tame-impala | 2026-12-08 | 33 | 2 | 2 | **3** | The Deadbeat Tour | 3 recheck rows each publish a standalone verified SeatGeek CTA. |
 | sabrina-carpenter | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry. Held pending live dates. |
 | lady-gaga | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry. Held pending live dates. |
-| the-weeknd | 2026-12-05 | 0 | 0 | 0 | 0 | — | Promoted 2026-09-08 after verified provider checks. No event records yet: the empty board carries its artist-level ticket button, and the page is `noindex,follow` until a first date lands. |
+| the-weeknd | 2026-12-08 | 0 | 0 | 0 | 0 | — | Promoted 2026-09-08 after verified provider checks. No event records yet: the empty board carries its artist-level ticket button, and the page is `noindex,follow` until a first date lands. |
 | coldplay | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry. |
-| karol-g | 2026-12-05 | 32 | 1 | 1 | **1** | Viajando Por El Mundo Tropitour | Promoted 2026-08-21. |
-| foo-fighters | 2026-12-05 | 30 | 0 | 0 | **1** | — | Promoted 2026-08-21. |
-| metallica | 2026-12-05 | 38 | 32 | 32 | **2** | Life Burns Faster | Promoted 2026-08-21. |
-| rush | 2026-12-05 | 29 | 6 | 6 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
-| muse | 2026-12-05 | 11 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
-| my-chemical-romance | 2026-12-05 | 11 | 0 | 0 | **1** | The Black Parade 2026 | Promoted 2026-08-21. |
-| teddy-swims | 2026-12-05 | 54 | 9 | 9 | **9** | The Ugly Tour | Promoted 2026-08-21. |
-| five-finger-death-punch | 2026-12-05 | 36 | 0 | 0 | **1** | 20th Anniversary World Tour | Promoted 2026-08-21. |
+| karol-g | 2026-12-08 | 32 | 1 | 1 | **1** | Viajando Por El Mundo Tropitour | Promoted 2026-08-21. |
+| foo-fighters | 2026-12-08 | 30 | 8 | 8 | **1** | — | Promoted 2026-08-21. |
+| metallica | 2026-12-08 | 38 | 32 | 32 | **2** | Life Burns Faster | Promoted 2026-08-21. |
+| rush | 2026-12-08 | 29 | 16 | 16 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
+| muse | 2026-12-08 | 11 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
+| my-chemical-romance | 2026-12-08 | 11 | 0 | 0 | **1** | The Black Parade 2026 | Promoted 2026-08-21. |
+| teddy-swims | 2026-12-08 | 55 | 9 | 9 | **9** | The Ugly Tour | Promoted 2026-08-21. |
+| five-finger-death-punch | 2026-12-08 | 36 | 0 | 0 | **1** | 20th Anniversary World Tour | Promoted 2026-08-21. |
 | system-of-a-down | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
 | laura-pausini | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
-| gracie-abrams | 2026-12-05 | 58 | 38 | 38 | 0 | The Look at My Life Tour | Both Antwerp dates restored on official TM links. |
-| niall-horan | 2026-12-05 | 52 | 26 | 26 | **11** | Dinner Party Live On Tour | Kraków and Antwerp restored on official TM links. |
-| doja-cat | 2026-12-05 | 31 | 14 | 14 | **2** | Tour Ma Vie World Tour | Recheck row retains independent verified SeatGeek coverage. |
-| sombr | 2026-12-05 | 59 | 18 | 18 | **6** | You Are The Reason Tour | All 6 recheck rows retain independent verified SeatGeek coverage. |
-| latto | 2026-12-05 | 4 | 2 | 2 | **1** | — | Promoted 2026-07-29. |
-| john-summit | 2026-12-05 | 33 | 17 | 17 | **4** | CTRL ESCAPE ARENA TOUR | Separate Lollapalooza aftershow stays blank and fully CTA-suppressed. |
-| don-omar | 2026-12-01 | 38 | 21 | 21 | **5** | The Last King World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| luke-combs | 2026-12-05 | 12 | 12 | 12 | **2** | My Kinda Saturday Night Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| blue-october | 2026-12-05 | 70 | 60 | 60 | **26** | The Foiled 20th Anniversary World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| pentatonix | 2026-12-05 | 28 | 24 | 24 | **3** | Christmas in the City Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| tyla | 2026-12-05 | 30 | 20 | 20 | **4** | The A*POP World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| gracie-abrams | 2026-12-08 | 58 | 38 | 38 | 0 | The Look at My Life Tour | Both Antwerp dates restored on official TM links. |
+| niall-horan | 2026-12-08 | 52 | 26 | 26 | **11** | Dinner Party Live On Tour | Kraków and Antwerp restored on official TM links. |
+| doja-cat | 2026-12-08 | 31 | 14 | 14 | **2** | Tour Ma Vie World Tour | Recheck row retains independent verified SeatGeek coverage. |
+| sombr | 2026-12-08 | 59 | 18 | 18 | **6** | You Are The Reason Tour | All 6 recheck rows retain independent verified SeatGeek coverage. |
+| latto | 2026-12-08 | 4 | 2 | 2 | **1** | — | Promoted 2026-07-29. |
+| john-summit | 2026-12-08 | 33 | 17 | 17 | **4** | CTRL ESCAPE ARENA TOUR | Separate Lollapalooza aftershow stays blank and fully CTA-suppressed. |
+| don-omar | 2026-12-08 | 38 | 21 | 21 | **5** | The Last King World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| luke-combs | 2026-12-08 | 12 | 12 | 12 | **2** | My Kinda Saturday Night Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| blue-october | 2026-12-08 | 70 | 60 | 60 | **26** | The Foiled 20th Anniversary World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| pentatonix | 2026-12-08 | 28 | 24 | 24 | **3** | Christmas in the City Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| tyla | 2026-12-08 | 30 | 20 | 20 | **4** | The A*POP World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
 | nothing-but-thieves | 2026-12-05 | 29 | 15 | 15 | **2** | The Stray Dogs World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| trivium | 2026-12-05 | 37 | 28 | 28 | **13** | Crown In The Grave World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| sabaton | 2026-12-05 | 35 | 18 | 18 | **4** | Legends On Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| in-flames | 2026-12-05 | 1 | 0 | 0 | 0 | — | Promoted 2026-08-26; owner browser-checked both destinations. |
-| beartooth | 2026-12-05 | 34 | 17 | 17 | **12** | Pure Ecstasy World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
-| polyphia | 2026-12-05 | 41 | 26 | 26 | **1** | BE NOT AFRAID World Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| stella-lefty | 2026-12-05 | 39 | 29 | 29 | **10** | Long Way Home Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| tobymac | 2026-12-05 | 36 | 33 | 33 | **6** | Hits Deep Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| saint-levant | 2026-12-05 | 43 | 29 | 29 | 0 | AFANDI World Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| the-airborne-toxic-event | 2026-12-05 | 21 | 20 | 20 | **8** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| andrea-bocelli | 2026-12-05 | 34 | 17 | 17 | **3** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| morat | 2026-12-05 | 29 | 13 | 13 | **9** | YEM: Ya Es Mañana World Tour 2027 | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| missio | 2026-12-05 | 28 | 23 | 23 | **20** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| vnv-nation | 2026-12-05 | 24 | 18 | 18 | **8** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| michelle-branch | 2026-12-05 | 38 | 23 | 23 | **17** | Everywhere and Back Again Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| yuridia | 2026-12-05 | 22 | 20 | 20 | **4** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| fkj | 2026-12-05 | 24 | 18 | 18 | **8** | Tyber Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| sylvan-esso | 2026-12-05 | 35 | 20 | 20 | **13** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| blondshell | 2026-12-05 | 25 | 18 | 18 | **6** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| pink-martini | 2026-12-05 | 31 | 21 | 21 | **17** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
-| oasis | 2026-12-05 | 37 | 6 | 6 | **7** | Oasis Live '27 | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. **Ticketmaster showed 0 upcoming events at capture** (SeatGeek 6); owner confirmed the TM artist page resolves and chose to publish both lanes. The TM link is plain and unmonetized. Ticketmaster dates have since landed through the automated lane (#1110). |
-| hans-zimmer | 2026-12-05 | 31 | 30 | 30 | **5** | Hans Zimmer Live – The Next Level | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
-| trans-siberian-orchestra | 2026-12-05 | 56 | 52 | 52 | **8** | The Ghosts of Christmas Eve – 30th Anniversary Winter Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 50 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| kenny-chesney | 2026-12-05 | 20 | 18 | 18 | **3** | The Original Vibe Room Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
-| death-cab-for-cutie | 2026-12-05 | 35 | 31 | 31 | **11** | I Built You A Tower World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 5 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| alan-walker | 2026-12-05 | 28 | 26 | 26 | **9** | Legend of Atlantis Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 23 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| the-psychedelic-furs | 2026-12-05 | 34 | 28 | 28 | **13** | — | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 14 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| eros-ramazzotti | 2026-12-05 | 8 | 7 | 7 | **1** | Una Storia Importante World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 1 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| atmosphere | 2026-12-05 | 18 | 16 | 16 | **7** | The Winter Carnival Tour 2027 | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
-| the-warning | 2026-12-05 | 25 | 17 | 17 | **7** | Everything's Falling World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 22 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
-| hilary-duff | 2026-12-05 | 38 | 30 | 30 | **3** | the lucky me tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
-| josiah-queen | 2026-12-05 | 19 | 15 | 15 | **2** | — | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
-| ha-ash | 2026-12-05 | 17 | 17 | 17 | **2** | No Me Hablen de Amor Tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
-| lukas-graham | 2026-12-05 | 13 | 13 | 13 | 0 | — | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
-| passenger | 2026-12-05 | 17 | 0 | 0 | 0 | Wild Love Tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
-| sienna-spiro | 2026-12-05 | 51 | 27 | 27 | **12** | My House Tour |  |
-| malcolm-todd | 2026-12-05 | 37 | 8 | 8 | **4** | Do That Again Tour |  |
-| lizzy-mcalpine | 2026-12-05 | 40 | 26 | 26 | **7** | The Over Country Tour |  |
-| the-interrupters | 2026-12-05 | 26 | 20 | 20 | 0 | — |  |
-| dinosaur-jr | 2026-12-05 | 34 | 18 | 18 | **17** | — |  |
-| needtobreathe | 2026-12-05 | 22 | 22 | 22 | **2** | The Long Surrender Tour |  |
-| foy-vance | 2026-12-05 | 30 | 19 | 19 | **10** | The Wake World Tour |  |
-| the-lemonheads | 2026-12-05 | 23 | 20 | 20 | **6** | The Love Chant Tour |  |
-| tommy-emmanuel | 2026-12-05 | 35 | 30 | 30 | **20** | Living In The Light Tour |  |
-| haiden-henderson | 2026-12-05 | 27 | 19 | 19 | **8** | The dumblond Tour |  |
+| trivium | 2026-12-08 | 37 | 28 | 28 | **13** | Crown In The Grave World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| sabaton | 2026-12-08 | 35 | 18 | 18 | **4** | Legends On Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| in-flames | 2026-12-08 | 1 | 0 | 0 | 0 | — | Promoted 2026-08-26; owner browser-checked both destinations. |
+| beartooth | 2026-12-08 | 34 | 17 | 17 | **12** | Pure Ecstasy World Tour | Promoted 2026-08-26; owner browser-checked both destinations. |
+| polyphia | 2026-12-08 | 41 | 26 | 26 | **1** | BE NOT AFRAID World Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| stella-lefty | 2026-12-08 | 41 | 29 | 29 | **10** | Long Way Home Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| tobymac | 2026-12-08 | 36 | 33 | 33 | **6** | Hits Deep Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| saint-levant | 2026-12-08 | 43 | 29 | 29 | 0 | AFANDI World Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| the-airborne-toxic-event | 2026-12-08 | 21 | 20 | 20 | **8** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| andrea-bocelli | 2026-12-08 | 34 | 17 | 17 | **3** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| morat | 2026-12-08 | 29 | 13 | 13 | **9** | YEM: Ya Es Mañana World Tour 2027 | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| missio | 2026-12-08 | 28 | 23 | 23 | **20** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| vnv-nation | 2026-12-08 | 24 | 18 | 18 | **8** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| michelle-branch | 2026-12-08 | 38 | 23 | 23 | **17** | Everywhere and Back Again Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| yuridia | 2026-12-08 | 22 | 20 | 20 | **4** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| fkj | 2026-12-08 | 24 | 18 | 18 | **8** | Tyber Tour | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| sylvan-esso | 2026-12-08 | 35 | 20 | 20 | **13** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| blondshell | 2026-12-08 | 25 | 18 | 18 | **6** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| pink-martini | 2026-12-08 | 31 | 21 | 21 | **17** | — | Promoted 2026-09-09 after owner confirmation of both API-captured provider destinations (workflow run 34371114685). Verified registry and artist links; dates landed through the Ticketmaster discovery lane. |
+| oasis | 2026-12-08 | 37 | 6 | 6 | **7** | Oasis Live '27 | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. **Ticketmaster showed 0 upcoming events at capture** (SeatGeek 6); owner confirmed the TM artist page resolves and chose to publish both lanes. The TM link is plain and unmonetized. Ticketmaster dates have since landed through the automated lane (#1110). |
+| hans-zimmer | 2026-12-08 | 31 | 30 | 30 | **5** | Hans Zimmer Live – The Next Level | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
+| trans-siberian-orchestra | 2026-12-08 | 56 | 52 | 52 | **8** | The Ghosts of Christmas Eve – 30th Anniversary Winter Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 50 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| kenny-chesney | 2026-12-08 | 20 | 18 | 18 | **3** | The Original Vibe Room Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
+| death-cab-for-cutie | 2026-12-08 | 35 | 31 | 31 | **11** | I Built You A Tower World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 5 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| alan-walker | 2026-12-08 | 28 | 26 | 26 | **9** | Legend of Atlantis Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 23 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| the-psychedelic-furs | 2026-12-08 | 34 | 28 | 28 | **13** | — | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 14 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| eros-ramazzotti | 2026-12-08 | 8 | 7 | 7 | **1** | Una Storia Importante World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 1 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| atmosphere | 2026-12-08 | 18 | 16 | 16 | **7** | The Winter Carnival Tour 2027 | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Dates withheld as `status_not_onsale` at promotion have since landed through the automated Ticketmaster lane (#1110). |
+| the-warning | 2026-12-08 | 25 | 17 | 17 | **7** | Everything's Falling World Tour | Promoted 2026-09-22 after owner confirmation of both API-captured provider destinations. Verified registry entry and both artist-level links. Ticketmaster 22 dates ingested the same day via the sanctioned discovery lane; provider links land `verified:false` until a human checks them. |
+| hilary-duff | 2026-12-08 | 38 | 30 | 30 | **3** | the lucky me tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
+| josiah-queen | 2026-12-08 | 19 | 16 | 16 | **2** | — | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
+| ha-ash | 2026-12-08 | 17 | 17 | 17 | **2** | No Me Hablen de Amor Tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
+| lukas-graham | 2026-12-08 | 13 | 13 | 13 | 0 | — | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
+| passenger | 2026-12-08 | 17 | 0 | 0 | 0 | Wild Love Tour | Auto-promoted 2026-09-24 (#1117); dates ingested in the same job. |
+| sienna-spiro | 2026-12-08 | 51 | 27 | 27 | **12** | My House Tour |  |
+| malcolm-todd | 2026-12-08 | 37 | 8 | 8 | **4** | Do That Again Tour |  |
+| lizzy-mcalpine | 2026-12-08 | 40 | 26 | 26 | **7** | The Over Country Tour |  |
+| the-interrupters | 2026-12-08 | 26 | 20 | 20 | 0 | — |  |
+| dinosaur-jr | 2026-12-08 | 34 | 19 | 19 | **17** | — |  |
+| needtobreathe | 2026-12-08 | 22 | 22 | 22 | **2** | The Long Surrender Tour |  |
+| foy-vance | 2026-12-08 | 30 | 19 | 19 | **10** | The Wake World Tour |  |
+| the-lemonheads | 2026-12-08 | 23 | 20 | 20 | **6** | The Love Chant Tour |  |
+| tommy-emmanuel | 2026-12-08 | 35 | 30 | 30 | **20** | Living In The Light Tour |  |
+| haiden-henderson | 2026-12-08 | 27 | 19 | 19 | **8** | The dumblond Tour |  |
 | dylan-scott | 2026-12-05 | 21 | 18 | 18 | **6** | Dear Big City Tour |  |
-| valley | 2026-12-05 | 35 | 25 | 25 | **11** | Do You Need To Be Entertained? The Tour |  |
-| yacht-rock-revue | 2026-12-05 | 19 | 13 | 13 | **7** | — |  |
-| too-many-zooz | 2026-12-05 | 16 | 12 | 12 | **6** | — |  |
-| amble | 2026-12-05 | 42 | 12 | 12 | **3** | — |  |
-| fantasia | 2026-12-05 | 24 | 23 | 23 | **2** | The Love of Soul Tour |  |
-| a-perfect-circle | 2026-12-05 | 36 | 31 | 31 | **2** | — |  |
-| chelsea-cutler | 2026-12-05 | 26 | 18 | 18 | **11** | IS THIS THE END? Tour |  |
-| the-red-clay-strays | 2026-12-05 | 55 | 46 | 46 | **15** | Grateful Tour |  |
-| daughtry | 2026-12-05 | 50 | 36 | 36 | **14** | 20 Years Unplugged Tour |  |
-| greta-van-fleet | 2026-12-05 | 57 | 44 | 44 | **3** | Into The Beginning Tour |  |
-| fontaines-d-c | 2026-12-05 | 46 | 23 | 23 | **11** | D.C. EU & UK Tour 2026 |  |
+| valley | 2026-12-08 | 35 | 25 | 25 | **11** | Do You Need To Be Entertained? The Tour |  |
+| yacht-rock-revue | 2026-12-08 | 19 | 13 | 13 | **7** | — |  |
+| too-many-zooz | 2026-12-08 | 16 | 12 | 12 | **6** | — |  |
+| amble | 2026-12-08 | 42 | 12 | 12 | **3** | — |  |
+| fantasia | 2026-12-08 | 24 | 23 | 23 | **2** | The Love of Soul Tour |  |
+| a-perfect-circle | 2026-12-08 | 36 | 31 | 31 | **2** | — |  |
+| chelsea-cutler | 2026-12-08 | 26 | 18 | 18 | **11** | IS THIS THE END? Tour |  |
+| the-red-clay-strays | 2026-12-08 | 55 | 47 | 47 | **15** | Grateful Tour |  |
+| daughtry | 2026-12-08 | 50 | 36 | 36 | **14** | 20 Years Unplugged Tour |  |
+| greta-van-fleet | 2026-12-08 | 57 | 44 | 44 | **3** | Into The Beginning Tour |  |
+| fontaines-d-c | 2026-12-08 | 46 | 23 | 23 | **11** | D.C. EU & UK Tour 2026 |  |
 | riley-green | 2026-12-05 | 39 | 37 | 37 | **5** | That's Just Me Tour |  |
-| hazlett | 2026-12-05 | 28 | 21 | 21 | **8** | — |  |
-| carly-rae-jepsen | 2026-12-05 | 27 | 27 | 27 | **3** | Day and Night Tour |  |
-| the-neighbourhood | 2026-12-05 | 32 | 28 | 27 | **1** | — |  |
-| staind | 2026-12-05 | 39 | 29 | 29 | **3** | — |  |
-| dylan-gossett | 2026-12-05 | 39 | 22 | 22 | **8** | — |  |
-| flans | 2026-12-05 | 14 | 14 | 14 | **3** | — |  |
-| warren-zeiders | 2026-12-05 | 23 | 13 | 13 | **7** | — |  |
+| hazlett | 2026-12-08 | 28 | 21 | 21 | **8** | — |  |
+| carly-rae-jepsen | 2026-12-08 | 27 | 27 | 27 | **3** | Day and Night Tour |  |
+| the-neighbourhood | 2026-12-08 | 32 | 28 | 27 | **1** | — |  |
+| staind | 2026-12-08 | 39 | 29 | 29 | **3** | — |  |
+| dylan-gossett | 2026-12-08 | 39 | 22 | 22 | **8** | — |  |
+| flans | 2026-12-08 | 14 | 14 | 14 | **3** | — |  |
+| warren-zeiders | 2026-12-08 | 23 | 13 | 13 | **7** | — |  |
 | dancing-with-the-stars | 2026-10-09 | 52 | 0 | 0 | 0 | — |  |
-| def-leppard | 2026-12-05 | 48 | 45 | 45 | **6** | — |  |
-| nickelback | 2026-12-05 | 59 | 38 | 38 | **5** | — |  |
+| def-leppard | 2026-12-08 | 48 | 45 | 45 | **6** | — |  |
+| nickelback | 2026-12-08 | 59 | 38 | 38 | **5** | — |  |
 | jay-wheeler | 2026-12-05 | 22 | 15 | 15 | 0 | — |  |
-| mico | 2026-12-05 | 44 | 25 | 25 | **15** | — |  |
-| rod-wave | 2026-12-05 | 19 | 9 | 9 | **2** | — |  |
-| uicideboy | 2026-12-05 | 7 | 4 | 4 | **1** | — |  |
-| steve-lacy | 2026-12-05 | 26 | 15 | 15 | **2** | — |  |
-| the-smashing-pumpkins | 2026-12-05 | 29 | 10 | 10 | **4** | — |  |
-| fuerza-regida | 2026-12-05 | 21 | 6 | 6 | **4** | — |  |
-| mei-semones | 2026-12-05 | 22 | 21 | 21 | **15** | — |  |
-| slipknot | 2026-12-05 | 14 | 11 | 11 | **2** | — |  |
-| noah-kahan | 2026-12-05 | 41 | 22 | 22 | **10** | — |  |
-| eagles | 2026-12-05 | 16 | 13 | 13 | 0 | — |  |
-| journey | 2026-12-05 | 28 | 23 | 21 | **6** | — |  |
-| john-mayer | 2026-12-05 | 21 | 21 | 21 | 0 | — |  |
-| backstreet-boys | 2026-12-05 | 41 | 18 | 18 | 0 | — |  |
-| twenty-one-pilots | 2026-12-05 | 1 | 0 | 0 | 0 | — |  |
-| rod-stewart | 2026-12-05 | 34 | 12 | 12 | **3** | — |  |
-| guns-n-roses | 2026-12-05 | 7 | 0 | 0 | 0 | — |  |
-| bring-me-the-horizon | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| leon-bridges | 2026-12-05 | 42 | 30 | 30 | **6** | — |  |
-| lionel-richie | 2026-12-05 | 6 | 5 | 5 | **1** | — |  |
-| earth-wind-fire | 2026-12-05 | 24 | 12 | 11 | **5** | — |  |
-| santana | 2026-12-05 | 42 | 35 | 35 | **3** | — |  |
-| simple-minds | 2026-12-05 | 18 | 0 | 0 | 0 | — |  |
-| thirty-seconds-to-mars | 2026-12-05 | 15 | 0 | 0 | 0 | — |  |
-| stray-kids | 2026-12-05 | 21 | 15 | 15 | **2** | — |  |
-| kylie-minogue | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| lewis-capaldi | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| mumford-sons | 2026-12-05 | 3 | 0 | 0 | **1** | — |  |
-| hayley-williams | 2026-12-05 | 7 | 0 | 0 | 0 | — |  |
-| blink-182 | 2026-12-05 | 1 | 0 | 0 | 0 | — |  |
-| janet-jackson | 2026-12-05 | 1 | 1 | 1 | **1** | — |  |
-| gorillaz | 2026-12-05 | 12 | 9 | 7 | **1** | — |  |
-| weezer | 2026-12-05 | 18 | 4 | 4 | **2** | — |  |
-| ella-langley | 2026-12-05 | 23 | 3 | 3 | **2** | — |  |
-| aerosmith | 2026-12-05 | 2 | 0 | 0 | 0 | — |  |
-| mana | 2026-12-05 | 14 | 10 | 9 | **7** | — |  |
-| jonas-brothers | 2026-12-05 | 36 | 23 | 23 | **5** | — |  |
-| brent-faiyaz | 2026-12-05 | 3 | 3 | 3 | **1** | — |  |
-| ye | 2026-12-05 | 3 | 3 | 3 | **2** | — |  |
-| chris-brown | 2026-12-05 | 1 | 0 | 0 | 0 | — |  |
-| kevin-gates | 2026-12-05 | 2 | 2 | 2 | **1** | — |  |
-| brand-new | 2026-12-05 | 12 | 8 | 8 | **7** | — |  |
-| kacey-musgraves | 2026-12-05 | 10 | 4 | 4 | **3** | — |  |
-| knocked-loose | 2026-12-05 | 11 | 6 | 6 | **3** | — |  |
-| chris-stapleton | 2026-12-05 | 3 | 1 | 1 | 0 | — |  |
-| chevelle | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| phoebe-bridgers | 2026-12-05 | 44 | 24 | 24 | **7** | — |  |
-| bryson-tiller | 2026-12-05 | 21 | 1 | 1 | 0 | — |  |
-| arcangel | 2026-12-05 | 12 | 9 | 9 | 0 | — |  |
-| garth-brooks | 2026-12-05 | 34 | 18 | 18 | **2** | — |  |
-| elevation-worship | 2026-12-05 | 9 | 9 | 9 | **1** | — |  |
-| stevie-wonder | 2026-12-05 | 15 | 4 | 4 | **4** | — |  |
-| lil-wayne | 2026-12-05 | 5 | 5 | 5 | 0 | — |  |
-| tom-jones | 2026-12-05 | 21 | 5 | 4 | **1** | — |  |
-| a-boogie-wit-da-hoodie | 2026-12-05 | 15 | 9 | 9 | **2** | — |  |
-| zach-top | 2026-12-05 | 6 | 6 | 6 | **1** | — |  |
-| katseye | 2026-12-05 | 22 | 12 | 12 | **1** | — |  |
-| ricky-martin | 2026-12-05 | 5 | 4 | 4 | **1** | — |  |
-| ty-myers | 2026-12-05 | 11 | 3 | 3 | 0 | — |  |
-| dan-shay | 2026-12-05 | 8 | 6 | 6 | **1** | — |  |
-| beabadoobee | 2026-12-05 | 14 | 5 | 5 | **1** | — |  |
-| dave-matthews-band | 2026-12-05 | 7 | 3 | 3 | **1** | — |  |
-| los-tigres-del-norte | 2026-12-05 | 25 | 24 | 24 | **6** | — |  |
-| the-chicks | 2026-12-05 | 7 | 4 | 4 | 0 | — |  |
-| young-miko | 2026-12-05 | 8 | 8 | 8 | **1** | — |  |
-| zac-brown-band | 2026-12-05 | 9 | 7 | 7 | **3** | — |  |
-| sleeping-with-sirens | 2026-12-05 | 22 | 10 | 10 | **4** | — |  |
-| chayanne | 2026-12-05 | 3 | 3 | 3 | 0 | — |  |
-| cece-winans | 2026-12-05 | 13 | 13 | 13 | **4** | — |  |
-| role-model | 2026-12-05 | 6 | 0 | 0 | 0 | — |  |
-| karan-aujla | 2026-12-05 | 7 | 7 | 7 | 0 | — |  |
-| jack-johnson | 2026-12-05 | 18 | 2 | 2 | 0 | — |  |
-| phil-wickham | 2026-12-05 | 5 | 4 | 4 | **1** | — |  |
-| gavin-adcock | 2026-12-05 | 24 | 18 | 18 | **12** | — |  |
-| u2 | 2026-12-05 | 34 | 13 | 13 | 0 | — |  |
-| beck | 2026-12-05 | 9 | 8 | 8 | **2** | — |  |
-| dermot-kennedy | 2026-12-05 | 27 | 15 | 15 | **3** | — |  |
-| turnpike-troubadours | 2026-12-05 | 5 | 5 | 5 | **4** | — |  |
-| sam-fender | 2026-12-05 | 21 | 9 | 9 | **2** | — |  |
-| bon-jovi | 2026-12-05 | 13 | 5 | 5 | 0 | — |  |
-| logic | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| anuel-aa | 2026-12-05 | 3 | 0 | 0 | 0 | — |  |
-| luke-bryan | 2026-12-04 | 2 | 1 | 1 | 0 | — |  |
-| billy-strings | 2026-12-05 | 31 | 23 | 23 | **6** | — |  |
-| cristian-castro | 2026-12-05 | 12 | 9 | 9 | **3** | — |  |
-| treaty-oak-revival | 2026-12-05 | 27 | 3 | 3 | **1** | — |  |
-| boyz-ii-men | 2026-12-05 | 15 | 10 | 10 | **2** | — |  |
-| barry-manilow | 2026-12-05 | 44 | 27 | 27 | **1** | — |  |
-| koe-wetzel | 2026-12-05 | 10 | 9 | 9 | **8** | — |  |
-| victoria-monet | 2026-12-05 | 25 | 19 | 19 | **3** | — |  |
-| jon-pardi | 2026-12-05 | 14 | 10 | 10 | **4** | — |  |
-| brandi-carlile | 2026-12-05 | 25 | 12 | 12 | **3** | — |  |
-| keith-urban | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| interpol | 2026-12-05 | 16 | 10 | 10 | **3** | — |  |
-| little-big-town | 2026-12-05 | 15 | 9 | 9 | **4** | — |  |
-| shaboozey | 2026-12-05 | 1 | 1 | 0 | **1** | — |  |
-| carin-leon | 2026-12-05 | 5 | 5 | 5 | 0 | — |  |
-| phish | 2026-12-05 | 4 | 3 | 3 | 0 | — |  |
-| imagine-dragons | 2026-12-05 | 1 | 0 | 0 | 0 | — |  |
-| rufus-du-sol | 2026-12-05 | 2 | 1 | 1 | **2** | — |  |
-| usher | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| illenium | 2026-12-05 | 6 | 3 | 3 | **3** | — |  |
-| lola-young | 2026-12-05 | 19 | 17 | 17 | **5** | — |  |
-| james-blunt | 2026-12-05 | 22 | 0 | 0 | 0 | — |  |
-| bryan-adams | 2026-12-05 | 26 | 4 | 4 | 0 | — |  |
-| megadeth | 2026-12-05 | 52 | 38 | 38 | **4** | — |  |
-| simple-plan | 2026-12-05 | 17 | 15 | 15 | **1** | — |  |
-| simply-red | 2026-12-05 | 20 | 0 | 0 | 0 | — |  |
-| dropkick-murphys | 2026-12-05 | 30 | 29 | 29 | **5** | — |  |
-| kaleo | 2026-12-05 | 20 | 0 | 0 | 0 | — |  |
-| alex-warren | 2026-12-05 | 38 | 27 | 27 | **2** | — |  |
-| marc-anthony | 2026-12-05 | 25 | 25 | 25 | **1** | — |  |
-| calvin-harris | 2026-12-05 | 49 | 37 | 37 | **6** | — |  |
-| aespa | 2026-12-05 | 6 | 0 | 0 | 0 | — |  |
-| cage-the-elephant | 2026-12-05 | 8 | 0 | 0 | 0 | — |  |
-| two-door-cinema-club | 2026-12-05 | 26 | 10 | 10 | **5** | — |  |
-| bullet-for-my-valentine | 2026-12-05 | 6 | 0 | 0 | 0 | — |  |
-| jake-bugg | 2026-12-05 | 17 | 0 | 0 | 0 | — |  |
-| hollywood-undead | 2026-12-05 | 10 | 0 | 0 | **1** | — |  |
-| goo-goo-dolls | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| lord-huron | 2026-12-05 | 23 | 22 | 22 | **5** | — |  |
-| remi-wolf | 2026-12-05 | 30 | 27 | 27 | **6** | — |  |
-| air-supply | 2026-12-05 | 38 | 26 | 26 | **11** | — |  |
-| foreigner | 2026-12-05 | 27 | 19 | 18 | **4** | — |  |
-| tash-sultana | 2026-12-05 | 7 | 0 | 0 | 0 | — |  |
-| erasure | 2026-12-05 | 12 | 0 | 0 | 0 | — |  |
-| theory-of-a-deadman | 2026-12-05 | 20 | 13 | 13 | **3** | — |  |
-| black-stone-cherry | 2026-12-05 | 22 | 4 | 4 | **5** | — |  |
-| the-avett-brothers | 2026-12-05 | 3 | 3 | 3 | 0 | — |  |
-| kings-of-leon | 2026-12-05 | 38 | 29 | 29 | **2** | — |  |
-| grupo-frontera | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| lady-a | 2026-12-05 | 7 | 7 | 7 | **3** | — |  |
-| jason-aldean | 2026-12-05 | 2 | 2 | 2 | 0 | — |  |
-| mariah-carey | 2026-12-05 | 6 | 0 | 0 | 0 | — |  |
-| sting | 2026-12-05 | 39 | 21 | 20 | 0 | — |  |
-| queens-of-the-stone-age | 2026-12-05 | 21 | 16 | 16 | **3** | — |  |
-| daniel-caesar | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| three-days-grace | 2026-12-05 | 14 | 8 | 8 | **2** | — |  |
-| cody-johnson | 2026-12-05 | 16 | 11 | 11 | **1** | — |  |
-| hardy | 2026-12-05 | 4 | 0 | 0 | 0 | — |  |
-| shania-twain | 2026-12-05 | 7 | 0 | 0 | 0 | — |  |
-| dom-dolla | 2026-12-05 | 2 | 2 | 2 | **2** | — |  |
-| motionless-in-white | 2026-12-05 | 13 | 3 | 3 | 0 | — |  |
-| yg | 2026-12-05 | 4 | 3 | 3 | **2** | — |  |
-| rawayana | 2026-12-05 | 10 | 9 | 9 | 0 | — |  |
-| jodeci | 2026-12-05 | 35 | 28 | 28 | **6** | — |  |
-| mercyme | 2026-12-05 | 36 | 33 | 33 | **9** | — |  |
-| omer-adam | 2026-12-05 | 1 | 1 | 1 | 0 | — |  |
-| chris-stassy | 2026-12-05 | 2 | 0 | 0 | 0 | — |  |
-| gary-allan | 2026-12-05 | 13 | 10 | 10 | **6** | — |  |
-| mon-laferte | 2026-12-05 | 11 | 3 | 3 | **2** | — |  |
-| meshuggah | 2026-12-05 | 37 | 29 | 29 | **8** | — |  |
-| kodak-black | 2026-12-05 | 0 | 0 | 0 | 0 | — |  |
-| lenny-pearce | 2026-12-05 | 17 | 9 | 9 | **6** | — |  |
-| los-tucanes-de-tijuana | 2026-12-05 | 9 | 8 | 8 | **4** | — |  |
-| mat-kearney | 2026-12-05 | 32 | 25 | 25 | **13** | — |  |
-| breaking-benjamin | 2026-12-05 | 16 | 16 | 16 | **1** | — |  |
-| feid | 2026-12-05 | 36 | 32 | 32 | **4** | — |  |
+| mico | 2026-12-08 | 44 | 26 | 26 | **15** | — |  |
+| rod-wave | 2026-12-08 | 19 | 9 | 9 | **2** | — |  |
+| uicideboy | 2026-12-08 | 7 | 4 | 4 | **1** | — |  |
+| steve-lacy | 2026-12-08 | 26 | 15 | 15 | **2** | — |  |
+| the-smashing-pumpkins | 2026-12-08 | 29 | 10 | 10 | **4** | — |  |
+| fuerza-regida | 2026-12-08 | 21 | 6 | 6 | **4** | — |  |
+| mei-semones | 2026-12-08 | 22 | 21 | 21 | **15** | — |  |
+| slipknot | 2026-12-08 | 14 | 11 | 11 | **2** | — |  |
+| noah-kahan | 2026-12-08 | 41 | 22 | 22 | **10** | — |  |
+| eagles | 2026-12-08 | 16 | 13 | 13 | 0 | — |  |
+| journey | 2026-12-08 | 28 | 23 | 21 | **6** | — |  |
+| john-mayer | 2026-12-08 | 21 | 21 | 21 | 0 | — |  |
+| backstreet-boys | 2026-12-08 | 50 | 18 | 18 | 0 | — |  |
+| twenty-one-pilots | 2026-12-08 | 1 | 0 | 0 | 0 | — |  |
+| rod-stewart | 2026-12-08 | 35 | 12 | 12 | **3** | — |  |
+| guns-n-roses | 2026-12-08 | 7 | 0 | 0 | 0 | — |  |
+| bring-me-the-horizon | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| leon-bridges | 2026-12-08 | 44 | 30 | 30 | **6** | — |  |
+| lionel-richie | 2026-12-08 | 6 | 5 | 5 | **1** | — |  |
+| earth-wind-fire | 2026-12-08 | 24 | 12 | 11 | **5** | — |  |
+| santana | 2026-12-08 | 43 | 35 | 35 | **3** | — |  |
+| simple-minds | 2026-12-08 | 18 | 0 | 0 | 0 | — |  |
+| thirty-seconds-to-mars | 2026-12-08 | 15 | 0 | 0 | 0 | — |  |
+| stray-kids | 2026-12-08 | 21 | 15 | 15 | **2** | — |  |
+| kylie-minogue | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| lewis-capaldi | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| mumford-sons | 2026-12-08 | 3 | 1 | 1 | **1** | — |  |
+| hayley-williams | 2026-12-08 | 7 | 0 | 0 | 0 | — |  |
+| blink-182 | 2026-12-08 | 1 | 0 | 0 | 0 | — |  |
+| janet-jackson | 2026-12-08 | 1 | 1 | 1 | **1** | — |  |
+| gorillaz | 2026-12-08 | 12 | 9 | 7 | **1** | — |  |
+| weezer | 2026-12-08 | 18 | 4 | 4 | **2** | — |  |
+| ella-langley | 2026-12-08 | 25 | 3 | 3 | **2** | — |  |
+| aerosmith | 2026-12-08 | 2 | 0 | 0 | 0 | — |  |
+| mana | 2026-12-08 | 14 | 10 | 9 | **7** | — |  |
+| jonas-brothers | 2026-12-08 | 36 | 23 | 23 | **5** | — |  |
+| brent-faiyaz | 2026-12-08 | 3 | 3 | 3 | **1** | — |  |
+| ye | 2026-12-08 | 3 | 3 | 3 | **2** | — |  |
+| chris-brown | 2026-12-08 | 1 | 1 | 1 | 0 | — |  |
+| kevin-gates | 2026-12-08 | 2 | 2 | 2 | **1** | — |  |
+| brand-new | 2026-12-08 | 12 | 8 | 8 | **7** | — |  |
+| kacey-musgraves | 2026-12-08 | 10 | 4 | 4 | **3** | — |  |
+| knocked-loose | 2026-12-08 | 11 | 6 | 6 | **3** | — |  |
+| chris-stapleton | 2026-12-08 | 3 | 1 | 1 | 0 | — |  |
+| chevelle | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| phoebe-bridgers | 2026-12-08 | 44 | 24 | 24 | **7** | — |  |
+| bryson-tiller | 2026-12-08 | 21 | 1 | 1 | 0 | — |  |
+| arcangel | 2026-12-08 | 12 | 9 | 9 | 0 | — |  |
+| garth-brooks | 2026-12-08 | 36 | 18 | 18 | **2** | — |  |
+| elevation-worship | 2026-12-08 | 9 | 9 | 9 | **1** | — |  |
+| stevie-wonder | 2026-12-08 | 15 | 3 | 3 | **4** | — |  |
+| lil-wayne | 2026-12-08 | 5 | 5 | 5 | 0 | — |  |
+| tom-jones | 2026-12-08 | 21 | 5 | 4 | **1** | — |  |
+| a-boogie-wit-da-hoodie | 2026-12-08 | 15 | 9 | 9 | **2** | — |  |
+| zach-top | 2026-12-08 | 6 | 6 | 6 | **1** | — |  |
+| katseye | 2026-12-08 | 23 | 12 | 12 | **2** | — |  |
+| ricky-martin | 2026-12-08 | 5 | 4 | 4 | **1** | — |  |
+| ty-myers | 2026-12-08 | 11 | 3 | 3 | 0 | — |  |
+| dan-shay | 2026-12-08 | 8 | 6 | 6 | **1** | — |  |
+| beabadoobee | 2026-12-08 | 14 | 5 | 5 | **1** | — |  |
+| dave-matthews-band | 2026-12-08 | 7 | 3 | 3 | **1** | — |  |
+| los-tigres-del-norte | 2026-12-08 | 25 | 24 | 24 | **6** | — |  |
+| the-chicks | 2026-12-08 | 7 | 4 | 4 | 0 | — |  |
+| young-miko | 2026-12-08 | 8 | 8 | 8 | **1** | — |  |
+| zac-brown-band | 2026-12-08 | 9 | 7 | 7 | **3** | — |  |
+| sleeping-with-sirens | 2026-12-08 | 22 | 10 | 10 | **4** | — |  |
+| chayanne | 2026-12-08 | 3 | 3 | 3 | 0 | — |  |
+| cece-winans | 2026-12-08 | 13 | 13 | 13 | **4** | — |  |
+| role-model | 2026-12-08 | 6 | 0 | 0 | 0 | — |  |
+| karan-aujla | 2026-12-08 | 7 | 7 | 7 | 0 | — |  |
+| jack-johnson | 2026-12-08 | 18 | 2 | 2 | 0 | — |  |
+| phil-wickham | 2026-12-08 | 5 | 4 | 4 | **1** | — |  |
+| gavin-adcock | 2026-12-08 | 24 | 18 | 18 | **12** | — |  |
+| u2 | 2026-12-08 | 34 | 14 | 14 | 0 | — |  |
+| beck | 2026-12-08 | 9 | 8 | 8 | **2** | — |  |
+| dermot-kennedy | 2026-12-08 | 27 | 15 | 15 | **3** | — |  |
+| turnpike-troubadours | 2026-12-08 | 5 | 5 | 5 | **4** | — |  |
+| sam-fender | 2026-12-08 | 21 | 9 | 9 | **2** | — |  |
+| bon-jovi | 2026-12-08 | 14 | 6 | 6 | 0 | — |  |
+| logic | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| anuel-aa | 2026-12-08 | 3 | 0 | 0 | 0 | — |  |
+| luke-bryan | 2026-12-04 | 3 | 1 | 1 | 0 | — |  |
+| billy-strings | 2026-12-08 | 31 | 23 | 23 | **6** | — |  |
+| cristian-castro | 2026-12-08 | 12 | 9 | 9 | **3** | — |  |
+| treaty-oak-revival | 2026-12-08 | 28 | 6 | 6 | **1** | — |  |
+| boyz-ii-men | 2026-12-08 | 17 | 10 | 10 | **2** | — |  |
+| barry-manilow | 2026-12-08 | 44 | 38 | 38 | **1** | — |  |
+| koe-wetzel | 2026-12-08 | 10 | 9 | 9 | **8** | — |  |
+| victoria-monet | 2026-12-08 | 25 | 19 | 19 | **3** | — |  |
+| jon-pardi | 2026-12-08 | 19 | 10 | 10 | **4** | — |  |
+| brandi-carlile | 2026-12-08 | 26 | 12 | 12 | **3** | — |  |
+| keith-urban | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| interpol | 2026-12-08 | 16 | 10 | 10 | **3** | — |  |
+| little-big-town | 2026-12-08 | 15 | 9 | 9 | **4** | — |  |
+| shaboozey | 2026-12-08 | 1 | 1 | 0 | **1** | — |  |
+| carin-leon | 2026-12-08 | 5 | 5 | 5 | 0 | — |  |
+| phish | 2026-12-08 | 4 | 3 | 3 | 0 | — |  |
+| imagine-dragons | 2026-12-08 | 1 | 0 | 0 | 0 | — |  |
+| rufus-du-sol | 2026-12-08 | 2 | 1 | 1 | **2** | — |  |
+| usher | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| illenium | 2026-12-08 | 7 | 3 | 3 | **3** | — |  |
+| lola-young | 2026-12-08 | 19 | 17 | 17 | **5** | — |  |
+| james-blunt | 2026-12-08 | 22 | 0 | 0 | 0 | — |  |
+| bryan-adams | 2026-12-08 | 26 | 4 | 4 | 0 | — |  |
+| megadeth | 2026-12-08 | 53 | 38 | 38 | **4** | — |  |
+| simple-plan | 2026-12-08 | 17 | 15 | 15 | **1** | — |  |
+| simply-red | 2026-12-08 | 20 | 0 | 0 | 0 | — |  |
+| dropkick-murphys | 2026-12-08 | 30 | 29 | 29 | **5** | — |  |
+| kaleo | 2026-12-08 | 20 | 0 | 0 | 0 | — |  |
+| alex-warren | 2026-12-08 | 38 | 27 | 27 | **2** | — |  |
+| marc-anthony | 2026-12-08 | 25 | 25 | 25 | **1** | — |  |
+| calvin-harris | 2026-12-08 | 49 | 37 | 37 | **6** | — |  |
+| aespa | 2026-12-08 | 6 | 0 | 0 | 0 | — |  |
+| cage-the-elephant | 2026-12-08 | 8 | 0 | 0 | 0 | — |  |
+| two-door-cinema-club | 2026-12-08 | 26 | 10 | 10 | **5** | — |  |
+| bullet-for-my-valentine | 2026-12-08 | 6 | 0 | 0 | 0 | — |  |
+| jake-bugg | 2026-12-08 | 17 | 0 | 0 | 0 | — |  |
+| hollywood-undead | 2026-12-08 | 10 | 0 | 0 | **1** | — |  |
+| goo-goo-dolls | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| lord-huron | 2026-12-08 | 23 | 22 | 22 | **5** | — |  |
+| remi-wolf | 2026-12-08 | 30 | 27 | 27 | **6** | — |  |
+| air-supply | 2026-12-08 | 39 | 26 | 26 | **11** | — |  |
+| foreigner | 2026-12-08 | 27 | 19 | 18 | **4** | — |  |
+| tash-sultana | 2026-12-08 | 7 | 0 | 0 | 0 | — |  |
+| erasure | 2026-12-08 | 12 | 0 | 0 | 0 | — |  |
+| theory-of-a-deadman | 2026-12-08 | 20 | 13 | 13 | **3** | — |  |
+| black-stone-cherry | 2026-12-08 | 22 | 4 | 4 | **5** | — |  |
+| the-avett-brothers | 2026-12-08 | 3 | 3 | 3 | 0 | — |  |
+| kings-of-leon | 2026-12-08 | 38 | 29 | 29 | **2** | — |  |
+| grupo-frontera | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| lady-a | 2026-12-08 | 7 | 7 | 7 | **3** | — |  |
+| jason-aldean | 2026-12-08 | 2 | 2 | 2 | 0 | — |  |
+| mariah-carey | 2026-12-08 | 6 | 0 | 0 | 0 | — |  |
+| sting | 2026-12-08 | 39 | 21 | 20 | 0 | — |  |
+| queens-of-the-stone-age | 2026-12-08 | 21 | 16 | 16 | **3** | — |  |
+| daniel-caesar | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| three-days-grace | 2026-12-08 | 14 | 8 | 8 | **2** | — |  |
+| cody-johnson | 2026-12-08 | 16 | 11 | 11 | **1** | — |  |
+| hardy | 2026-12-08 | 4 | 0 | 0 | 0 | — |  |
+| shania-twain | 2026-12-08 | 7 | 0 | 0 | 0 | — |  |
+| dom-dolla | 2026-12-08 | 2 | 2 | 2 | **2** | — |  |
+| motionless-in-white | 2026-12-08 | 13 | 3 | 3 | 0 | — |  |
+| yg | 2026-12-08 | 4 | 3 | 3 | **2** | — |  |
+| rawayana | 2026-12-08 | 10 | 9 | 9 | 0 | — |  |
+| jodeci | 2026-12-08 | 35 | 28 | 28 | **6** | — |  |
+| mercyme | 2026-12-08 | 36 | 33 | 33 | **9** | — |  |
+| omer-adam | 2026-12-08 | 1 | 1 | 1 | 0 | — |  |
+| chris-stassy | 2026-12-08 | 2 | 0 | 0 | 0 | — |  |
+| gary-allan | 2026-12-08 | 13 | 10 | 10 | **6** | — |  |
+| mon-laferte | 2026-12-08 | 11 | 3 | 3 | **2** | — |  |
+| meshuggah | 2026-12-08 | 37 | 29 | 29 | **8** | — |  |
+| kodak-black | 2026-12-08 | 0 | 0 | 0 | 0 | — |  |
+| lenny-pearce | 2026-12-08 | 17 | 9 | 9 | **6** | — |  |
+| los-tucanes-de-tijuana | 2026-12-08 | 9 | 8 | 8 | **4** | — |  |
+| mat-kearney | 2026-12-08 | 32 | 28 | 28 | **13** | — |  |
+| breaking-benjamin | 2026-12-08 | 16 | 16 | 16 | **1** | — |  |
+| feid | 2026-12-08 | 36 | 32 | 32 | **4** | — |  |
 | fall-out-boy | 2026-12-05 | 32 | 18 | 18 | **4** | — |  |
-| the-dead-south | 2026-12-05 | 31 | 23 | 23 | **11** | — |  |
-| kpop-demon-hunters | 2026-12-05 | 36 | 17 | 17 | **7** | — |  |
-| the-rankin-family | 2026-12-05 | 11 | 9 | 9 | **1** | — |  |
-| cody-jinks | 2026-12-05 | 13 | 12 | 12 | **6** | — |  |
-| melissa-etheridge | 2026-12-05 | 25 | 23 | 23 | **13** | — |  |
-| two-friends | 2026-12-05 | 31 | 30 | 30 | **8** | — |  |
-| intocable | 2026-12-05 | 13 | 12 | 12 | **3** | — |  |
-| jhene-aiko | 2026-12-05 | 38 | 38 | 38 | **3** | — |  |
-| travis-tritt | 2026-12-05 | 19 | 18 | 18 | **7** | — |  |
-| grace-potter | 2026-12-05 | 49 | 45 | 45 | **25** | — |  |
-| hannah-harper | 2026-12-05 | 12 | 12 | 12 | **1** | — |  |
-| tori-kelly | 2026-12-05 | 39 | 30 | 30 | **8** | — |  |
-| chris-tomlin | 2026-12-05 | 15 | 12 | 12 | **5** | — |  |
-| rascal-flatts | 2026-12-05 | 2 | 2 | 2 | **1** | — |  |
-| powderfinger | 2026-12-05 | 36 | 0 | 0 | 0 | — |  |
-| slash | 2026-12-05 | 6 | 0 | 0 | 0 | — |  |
-| culture-club | 2026-12-05 | 10 | 0 | 0 | 0 | — |  |
-| 10cc | 2026-12-05 | 32 | 0 | 0 | 0 | — |  |
-| the-doobie-brothers | 2026-12-05 | 17 | 17 | 17 | 0 | — |  |
-| jorja-smith | 2026-12-05 | 5 | 0 | 0 | 0 | — |  |
-| jesse-joy | 2026-12-05 | 25 | 18 | 18 | **6** | — |  |
-| banda-ms | 2026-12-05 | 10 | 10 | 10 | **3** | — |  |
-| enjambre | 2026-12-05 | 20 | 17 | 17 | **8** | — |  |
-| fonseca | 2026-12-05 | 16 | 13 | 13 | **3** | — |  |
-| julieta-venegas | 2026-12-05 | 11 | 10 | 10 | **4** | — |  |
-| yuri | 2026-12-05 | 10 | 9 | 9 | 0 | — |  |
-| sin-bandera | 2026-12-05 | 8 | 6 | 6 | **1** | — |  |
-| pancho-barraza | 2026-12-05 | 9 | 9 | 9 | **2** | — |  |
-| silvestre-dangond | 2026-12-05 | 7 | 7 | 7 | **1** | — |  |
+| the-dead-south | 2026-12-08 | 31 | 23 | 23 | **11** | — |  |
+| kpop-demon-hunters | 2026-12-08 | 36 | 17 | 17 | **7** | — |  |
+| the-rankin-family | 2026-12-08 | 11 | 10 | 10 | **1** | — |  |
+| cody-jinks | 2026-12-08 | 14 | 12 | 12 | **6** | — |  |
+| melissa-etheridge | 2026-12-08 | 25 | 23 | 23 | **13** | — |  |
+| two-friends | 2026-12-08 | 31 | 29 | 29 | **8** | — |  |
+| intocable | 2026-12-08 | 13 | 12 | 12 | **3** | — |  |
+| jhene-aiko | 2026-12-08 | 38 | 38 | 38 | **3** | — |  |
+| travis-tritt | 2026-12-08 | 19 | 18 | 18 | **7** | — |  |
+| grace-potter | 2026-12-08 | 49 | 45 | 45 | **25** | — |  |
+| hannah-harper | 2026-12-08 | 12 | 12 | 12 | **1** | — |  |
+| tori-kelly | 2026-12-08 | 39 | 30 | 30 | **8** | — |  |
+| chris-tomlin | 2026-12-08 | 16 | 12 | 12 | **5** | — |  |
+| rascal-flatts | 2026-12-08 | 2 | 1 | 1 | **1** | — |  |
+| powderfinger | 2026-12-08 | 36 | 0 | 0 | 0 | — |  |
+| slash | 2026-12-08 | 6 | 0 | 0 | 0 | — |  |
+| culture-club | 2026-12-08 | 10 | 0 | 0 | 0 | — |  |
+| 10cc | 2026-12-08 | 32 | 0 | 0 | 0 | — |  |
+| the-doobie-brothers | 2026-12-08 | 17 | 17 | 17 | 0 | — |  |
+| jorja-smith | 2026-12-08 | 5 | 0 | 0 | 0 | — |  |
+| jesse-joy | 2026-12-08 | 26 | 19 | 19 | **6** | — |  |
+| banda-ms | 2026-12-08 | 10 | 10 | 10 | **3** | — |  |
+| enjambre | 2026-12-08 | 20 | 17 | 17 | **8** | — |  |
+| fonseca | 2026-12-08 | 16 | 13 | 13 | **3** | — |  |
+| julieta-venegas | 2026-12-08 | 11 | 10 | 10 | **4** | — |  |
+| yuri | 2026-12-08 | 10 | 9 | 9 | 0 | — |  |
+| sin-bandera | 2026-12-08 | 8 | 6 | 6 | **1** | — |  |
+| pancho-barraza | 2026-12-08 | 9 | 9 | 9 | **2** | — |  |
+| silvestre-dangond | 2026-12-08 | 7 | 7 | 7 | **1** | — |  |
 
 Event CTAs publish independently per provider (`providerEventPublishable`; see `docs/ARCHITECTURE.md`). Across the 507 recheck rows, 234 publish SeatGeek, 279 publish Vivid Seats, 418 have at least one independently verified resale provider, and 4 (all past events) are fully CTA-suppressed, not counting dates held until their public on-sale. (Recounted 2026-10-05 from `public/data/events.json` through `scripts/lib/event-link-coverage.mjs`. The four suppressed rows: ed-sheeran Nashville, bts Madrid ×2, bad-bunny Marseille.)
 
 **Empty boards move daily** — generated by the same `npm run status:surface:write` pass, from `artistHasUpcomingShow` in `functions/_artist-indexability.js`. An empty board is not a noindex: the artist URL is a durable destination that stays `index,follow` and renders an explicit empty state.
 
 <!-- generated:empty-boards -->
-Generated 2026-12-05: 43 of the 295 editorially-indexable artists have no upcoming date and render an empty board (ended tours still `index,follow`) — beyonce, ariana-grande, bad-bunny, jay-z, ed-sheeran, shakira, tate-mcrae, summer-walker, rosalia, the-weeknd, jelly-roll, doja-cat, latto, my-chemical-romance, in-flames, rod-wave, uicideboy, twenty-one-pilots, bring-me-the-horizon, kylie-minogue, lewis-capaldi, aerosmith, ye, brand-new, chevelle, arcangel, ricky-martin, dan-shay, dave-matthews-band, the-chicks, young-miko, chayanne, beck, logic, keith-urban, shaboozey, usher, goo-goo-dolls, grupo-frontera, daniel-caesar, three-days-grace, omer-adam, kodak-black — leaving **252 artist pages with upcoming dates**; 14 of them (beyonce, tate-mcrae, the-weeknd, bring-me-the-horizon, kylie-minogue, lewis-capaldi, chevelle, logic, keith-urban, usher, goo-goo-dolls, grupo-frontera, daniel-caesar, kodak-black) have never had an event record and are `noindex,follow` until one lands; 54 auto-promoted artist(s) (rod-wave, uicideboy, steve-lacy, twenty-one-pilots, bring-me-the-horizon, kylie-minogue, lewis-capaldi, blink-182, janet-jackson, gorillaz, aerosmith, brent-faiyaz, ye, chris-brown, kevin-gates, brand-new, knocked-loose, chris-stapleton, chevelle, arcangel, stevie-wonder, lil-wayne, zach-top, ricky-martin, dan-shay, beabadoobee, dave-matthews-band, the-chicks, young-miko, zac-brown-band, chayanne, phil-wickham, beck, logic, anuel-aa, luke-bryan, keith-urban, shaboozey, imagine-dragons, rufus-du-sol, usher, goo-goo-dolls, grupo-frontera, jason-aldean, daniel-caesar, three-days-grace, dom-dolla, motionless-in-white, yg, rawayana, omer-adam, chris-stassy, kodak-black, rascal-flatts) are `noindex,follow` until they have 3 upcoming dates.
+Generated 2026-12-08: 47 of the 295 editorially-indexable artists have no upcoming date and render an empty board (ended tours still `index,follow`) — beyonce, ariana-grande, bad-bunny, jay-z, ed-sheeran, shakira, tate-mcrae, summer-walker, rosalia, the-weeknd, doja-cat, latto, my-chemical-romance, in-flames, rod-wave, uicideboy, twenty-one-pilots, bring-me-the-horizon, kylie-minogue, lewis-capaldi, aerosmith, ye, chris-brown, brand-new, chevelle, arcangel, ricky-martin, dan-shay, beabadoobee, dave-matthews-band, the-chicks, young-miko, chayanne, phil-wickham, beck, logic, keith-urban, shaboozey, imagine-dragons, usher, goo-goo-dolls, grupo-frontera, daniel-caesar, three-days-grace, rawayana, omer-adam, kodak-black — leaving **248 artist pages with upcoming dates**; 14 of them (beyonce, tate-mcrae, the-weeknd, bring-me-the-horizon, kylie-minogue, lewis-capaldi, chevelle, logic, keith-urban, usher, goo-goo-dolls, grupo-frontera, daniel-caesar, kodak-black) have never had an event record and are `noindex,follow` until one lands; 54 auto-promoted artist(s) (rod-wave, uicideboy, steve-lacy, twenty-one-pilots, bring-me-the-horizon, kylie-minogue, lewis-capaldi, blink-182, janet-jackson, gorillaz, aerosmith, brent-faiyaz, ye, chris-brown, kevin-gates, brand-new, knocked-loose, chris-stapleton, chevelle, arcangel, stevie-wonder, lil-wayne, zach-top, ricky-martin, dan-shay, beabadoobee, dave-matthews-band, the-chicks, young-miko, zac-brown-band, chayanne, phil-wickham, beck, logic, anuel-aa, luke-bryan, keith-urban, shaboozey, imagine-dragons, rufus-du-sol, usher, goo-goo-dolls, grupo-frontera, jason-aldean, daniel-caesar, three-days-grace, dom-dolla, motionless-in-white, yg, rawayana, omer-adam, chris-stassy, kodak-black, rascal-flatts) are `noindex,follow` until they have 3 upcoming dates.
 <!-- /generated:empty-boards -->
 
 ## What's true right now

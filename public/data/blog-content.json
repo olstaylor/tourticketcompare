@@ -134,7 +134,7 @@
         "olivia-rodrigo",
         "oasis"
       ],
-      "wordCount": 549,
+      "wordCount": 611,
       "sections": [
         {
           "type": "intro",
@@ -154,6 +154,11 @@
           "type": "section",
           "title": "What this does and doesn't say",
           "content": "- **It is the lowest listed price, not every seat.** One cheap listing can set it, and a different listing becoming the cheapest can move it.\n- **It is not a checkout total.** Fees and delivery differ between sites and listings. Check the full total before you pay.\n- **Prices are in US dollars as listed.** Figures are compared with themselves, so currency and fees cancel, but levels are not compared between countries.\n- **It is not a rule.** Prices rose at a third of comparisons, and a tour that fell in autumn may not keep falling.\n- **Sample:** 1,039 shows listed by 3 October; shows added later are not included.\n\nTo see where any single tour stands now, with the time the price was checked, open its artist page. The [final-week](/blog/do-concert-ticket-prices-drop-in-the-last-week) and [first-fortnight](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale) posts cover how prices moved close to a show and just after a tour was first listed, and [why ticket prices change](/guides/why-ticket-prices-change) explains what moves them."
+        },
+        {
+          "type": "section",
+          "title": "Figures and how to cite",
+          "content": "The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.\n\nTo cite: TourTicketCompare, \"Have 2027 concert ticket prices gone down since they were listed?\", tourticketcompare.com/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed."
         }
       ],
       "review": "automated"
@@ -380,7 +385,7 @@
         "olivia-rodrigo",
         "gracie-abrams"
       ],
-      "wordCount": 874,
+      "wordCount": 934,
       "sections": [
         {
           "type": "intro",
@@ -410,6 +415,11 @@
           "type": "section",
           "title": "What this does and doesn't say",
           "content": "- **It is a record of one month, not a forecast.** A tour that fell this month can rise next month. Every date was a month closer to the show at the second reading, which is part of what this measures.\n- **It is the lowest listed price, not every seat.** A big move can be one cheap listing appearing or selling.\n- **It is US dates only,** in US dollars, and only dates still more than a week away on 20 November 2026. Cities that share a name with a non-US city were left out.\n- **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.\n- **The readings end on 19 November.** The comparison was made on 20 November 2026, so prices have moved since.\n\nEach reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out, and so were comparisons where either reading was $1,000 or more, which are treated as placeholders. TourTicketCompare repeats this comparison each month.\n\nFor the current listed price of any date, with the time it was captured, open the artist's page. The [guide to why ticket prices change](/guides/why-ticket-prices-change) explains what moves them."
+        },
+        {
+          "type": "section",
+          "title": "Figures and how to cite",
+          "content": "The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.\n\nTo cite: TourTicketCompare, \"Which US tours got cheaper on resale this month? December 2026\", tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026."
         }
       ]
     },
@@ -2695,7 +2705,7 @@
       "description": "Olivia Rodrigo tour: the next date in 8 cities, $312 in Seattle at the low end, $518 in Sunrise at the high end.",
       "summary": "Vivid Seats' lowest listed price for the next Olivia Rodrigo date in each of 8 cities, each figure with the time it was captured. Snapshots 20 November 2026.",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-08",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -2707,7 +2717,7 @@
       "relatedArtists": [
         "olivia-rodrigo"
       ],
-      "wordCount": 666,
+      "wordCount": 670,
       "sections": [
         {
           "type": "intro",
@@ -2716,12 +2726,12 @@
         {
           "type": "section",
           "title": "Olivia Rodrigo ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "TicketNetwork, same cities (not ranked)",
-          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
+          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
         },
         {
           "type": "section",

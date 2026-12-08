@@ -147,7 +147,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -205,11 +205,6 @@
         "name": "Platinum Onsale",
         "start": "2026-11-05T18:00:00Z",
         "end": "2027-04-03T05:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T08:01:00Z",
-        "end": "2026-12-08T07:59:00Z"
       }
     ]
   },
@@ -1720,7 +1715,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1756,19 +1751,7 @@
     "ticketmaster_discovery_event_id": "G5vzZ_p3wvSzt",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T07:01:00Z",
-        "end": "2026-12-08T06:59:00Z"
-      },
-      {
-        "name": "Black Friday Offers",
-        "start": "2026-11-23T07:01:00Z",
-        "end": "2026-12-08T06:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",
@@ -1909,7 +1892,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1945,6 +1928,53 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_b64lJa0",
     "timezone": "America/Denver",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T17:00:00Z"
+    "public_onsale_at": "2026-12-10T17:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-08T17:00:00Z",
+        "end": "2026-12-10T06:59:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T17:00:00Z",
+        "end": "2026-12-10T06:59:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-08T17:00:00Z",
+        "end": "2026-12-10T06:59:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-10T06:59:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-10T06:59:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-03-29T05:59:00Z"
+      },
+      {
+        "name": "Global Citizen",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-18T15:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-04-25T05:59:00Z"
+      }
+    ]
   }
 ]

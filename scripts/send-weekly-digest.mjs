@@ -221,7 +221,7 @@ export function buildDigest({ items, token, postalAddress, weekKey }) {
   const shown = items.slice(0, ARTISTS_SHOWN).map((item) => ({ item, ...itemLines(item) }));
   const more = items.length - shown.length;
   const names = shown.slice(0, 2).map(({ item }) => item.name);
-  const subject = `${items.length} presale and on-sale ${items.length === 1 ? "date" : "dates"} this week: ${names.join(", ")}${items.length > names.length ? ` and ${items.length - names.length} more` : ""}`;
+  const subject = `${items.length} ${items.length === 1 ? "artist" : "artists"} with presales or on-sales this week: ${names.join(", ")}${items.length > names.length ? ` and ${items.length - names.length} more` : ""}`;
   const intro = `Presale windows and Ticketmaster public on-sales opening in the next seven days, for artists TourTicketCompare tracks. Times are as Ticketmaster lists them.`;
   const calendar = tagged("/on-sale");
   const unsubscribe = unsubscribeUrl(token);
@@ -232,7 +232,7 @@ export function buildDigest({ items, token, postalAddress, weekKey }) {
     subject,
     preheader: `${shown.slice(0, 3).map(({ item }) => item.name).join(", ")}${items.length > 3 ? " and more" : ""}. Times as Ticketmaster lists them.`,
     kicker: `This week · ${weekKey}`,
-    headline: `${items.length} on-sale ${items.length === 1 ? "date" : "dates"} to watch`,
+    headline: `${items.length} ${items.length === 1 ? "artist" : "artists"} to watch this week`,
     sub: "Presales and public on-sales, next seven days",
     lines: [intro],
     items: shown.map(({ item, text: line, href }) => ({ title: item.name, detail: line.slice(item.name.length + 2), href, textLine: line })),
@@ -430,7 +430,7 @@ function selfTest() {
 
   const token = "b".repeat(48);
   const email = buildDigest({ items, token, postalAddress: "1 Test Street", weekKey: "2026-W41" });
-  assert.equal(email.subject, "2 presale and on-sale dates this week: Lady <Gaga>, Olivia Rodrigo");
+  assert.equal(email.subject, "2 artists with presales or on-sales this week: Lady <Gaga>, Olivia Rodrigo");
   assert.ok(email.html.includes("Lady &lt;Gaga&gt;") && !email.html.includes("Lady <Gaga>"), "names are escaped in HTML");
   assert.ok(email.text.includes(`${SITE_URL}/api/unsubscribe?t=${token}`) && email.html.includes(`/api/unsubscribe?t=${token}`), "unsubscribe link in both parts");
   assert.equal(email.headers["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");

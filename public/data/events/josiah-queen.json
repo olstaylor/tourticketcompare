@@ -30,7 +30,7 @@
         "event_id": 18574499,
         "url": "https://seatgeek.com/josiah-queen-tickets/tulsa-oklahoma-bok-center-2027-04-08-7-pm/concert/18574499",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -183,7 +183,7 @@
         "event_id": 18574501,
         "url": "https://seatgeek.com/josiah-queen-tickets/indianapolis-indiana-gainbridge-fieldhouse-2027-04-10-7-pm/concert/18574501",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -265,7 +265,7 @@
         "event_id": 18574503,
         "url": "https://seatgeek.com/josiah-queen-tickets/grand-rapids-michigan-van-andel-arena-2027-04-11-7-pm/concert/18574503",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -909,7 +909,7 @@
         "event_id": 18574526,
         "url": "https://seatgeek.com/josiah-queen-tickets/glendale-arizona-desert-diamond-arena-2027-05-01-7-pm/concert/18574526",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1313,7 +1313,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0500657835AD974C",
     "ticketmaster_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/columbus-ohio-ohio-expo-center-state-fair-celeste-center-2027-08-02-7-pm/concert/19000592",
     "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-columbus-ohio-expo-center-and-state-fair-8-2-2027/production/7951661",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/josiah-queen-columbus-ohio-08-02-2027/event/0500657835AD974C",
@@ -1329,11 +1329,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19000592,
+        "url": "https://seatgeek.com/josiah-queen-tickets/columbus-ohio-ohio-expo-center-state-fair-celeste-center-2027-08-02-7-pm/concert/19000592",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951661,

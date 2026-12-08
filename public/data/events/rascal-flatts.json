@@ -97,7 +97,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAA-Fg",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA-Fg",
-    "seatgeek_url": "https://seatgeek.com/rascal-flatts-tickets/rexburg-idaho-byu-idaho-center-2027-03-20-7-30-pm/concert/18839964",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/rascal-flatts-tickets-rexburg-byu-idaho-center-3-20-2027/production/7905457",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA-Fg",
@@ -113,11 +113,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18839964,
-        "url": "https://seatgeek.com/rascal-flatts-tickets/rexburg-idaho-byu-idaho-center-2027-03-20-7-30-pm/concert/18839964",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7905457,

@@ -308,7 +308,7 @@
         "event_id": 18683907,
         "url": "https://seatgeek.com/two-friends-tickets/morrison-colorado-red-rocks-amphitheatre-2027-04-30-7-pm/concert/18683907",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -449,7 +449,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006564D04BAD97",
     "ticketmaster_url": "https://www.ticketmaster.com/two-friends-big-bootie-world-indianapolis-indiana-05-06-2027/event/05006564D04BAD97",
-    "seatgeek_url": "https://seatgeek.com/two-friends-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-06-7-pm/concert/18756186",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-6-2027--concerts-dance-electronica/production/7841649",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-friends-big-bootie-world-indianapolis-indiana-05-06-2027/event/05006564D04BAD97",
@@ -465,11 +465,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18756186,
-        "url": "https://seatgeek.com/two-friends-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-06-7-pm/concert/18756186",
-        "verified": true,
-        "last_verified_at": "2026-11-30",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7841649,

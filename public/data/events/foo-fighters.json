@@ -1487,7 +1487,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "16006579C1CD87AF",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-pittsburgh-pennsylvania-07-18-2027/event/16006579C1CD87AF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/pittsburgh-pennsylvania-pnc-park-2027-07-18-5-30-pm/concert/19007299",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-pittsburgh-pnc-park-7-18-2027--concerts-rock/production/7962227",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-pittsburgh-pennsylvania-07-18-2027/event/16006579C1CD87AF",
@@ -1503,11 +1503,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007299,
+        "url": "https://seatgeek.com/foo-fighters-tickets/pittsburgh-pennsylvania-pnc-park-2027-07-18-5-30-pm/concert/19007299",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962227,
@@ -1758,7 +1758,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "31006556E6EBECFC",
     "ticketmaster_url": "https://www.ticketmaster.ca/foo-fighters-take-cover-tour-2027-montreal-quebec-07-24-2027/event/31006556E6EBECFC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/montreal-canada-parc-jean-drapeau-2027-07-24-7-pm/concert/19007309",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-montreal-parc-jean-drapeau-7-24-2027/production/7962357",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/foo-fighters-take-cover-tour-2027-montreal-quebec-07-24-2027/event/31006556E6EBECFC",
@@ -1774,11 +1774,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007309,
+        "url": "https://seatgeek.com/foo-fighters-tickets/montreal-canada-parc-jean-drapeau-2027-07-24-7-pm/concert/19007309",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962357,
@@ -1855,7 +1855,7 @@
     "tour_name": "TAKE COVER TOUR 2027 - Platinum Tickets",
     "ticketmaster_event_id": "01006577BC59A7B4",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-boston-massachusetts-07-27-2027/event/01006577BC59A7B4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/boston-massachusetts-fenway-park-2027-07-27-5-pm/concert/19007303",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-boston-fenway-park-7-27-2027--concerts-rock/production/7962241",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-boston-massachusetts-07-27-2027/event/01006577BC59A7B4",
@@ -1871,11 +1871,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007303,
+        "url": "https://seatgeek.com/foo-fighters-tickets/boston-massachusetts-fenway-park-2027-07-27-5-pm/concert/19007303",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962241,
@@ -2042,7 +2042,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C006578DB67F728",
     "ticketmaster_url": "https://www.ticketmaster.com/live-105-presents-foo-fighters-take-mountain-view-california-08-16-2027/event/1C006578DB67F728",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/mountain-view-california-shoreline-amphitheatre-2027-08-16-5-30-pm/concert/19007312",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-mountain-view-shoreline-amphitheatre---ca-8-16-2027--concerts-rock/production/7962297",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/live-105-presents-foo-fighters-take-mountain-view-california-08-16-2027/event/1C006578DB67F728",
@@ -2058,11 +2058,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007312,
+        "url": "https://seatgeek.com/foo-fighters-tickets/mountain-view-california-shoreline-amphitheatre-2027-08-16-5-30-pm/concert/19007312",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962297,
@@ -2137,7 +2137,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C006578DD06F9D1",
     "ticketmaster_url": "https://www.ticketmaster.com/live-105-presents-foo-fighters-take-mountain-view-california-08-18-2027/event/1C006578DD06F9D1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/mountain-view-california-shoreline-amphitheatre-2027-08-18-5-30-pm/concert/19007314",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-mountain-view-shoreline-amphitheatre---ca-8-18-2027--concerts-rock/production/7962299",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/live-105-presents-foo-fighters-take-mountain-view-california-08-18-2027/event/1C006578DD06F9D1",
@@ -2153,11 +2153,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007314,
+        "url": "https://seatgeek.com/foo-fighters-tickets/mountain-view-california-shoreline-amphitheatre-2027-08-18-5-30-pm/concert/19007314",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962299,
@@ -2232,7 +2232,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "1900657EBE7F6885",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-phoenix-arizona-08-20-2027/event/1900657EBE7F6885",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/phoenix-arizona-chase-field-2027-08-20-5-30-pm/concert/19007316",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-phoenix-chase-field-8-20-2027--concerts-rock/production/7962311",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-phoenix-arizona-08-20-2027/event/1900657EBE7F6885",
@@ -2248,11 +2248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007316,
+        "url": "https://seatgeek.com/foo-fighters-tickets/phoenix-arizona-chase-field-2027-08-20-5-30-pm/concert/19007316",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962311,
@@ -2326,7 +2326,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "0F006573B37CA4B7",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-seattle-washington-08-25-2027/event/0F006573B37CA4B7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/seattle-washington-t-mobile-park-2027-08-25-5-30-pm/concert/19007319",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-seattle-t-mobile-park-8-25-2027--concerts-rock/production/7962325",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-seattle-washington-08-25-2027/event/0F006573B37CA4B7",
@@ -2342,11 +2342,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007319,
+        "url": "https://seatgeek.com/foo-fighters-tickets/seattle-washington-t-mobile-park-2027-08-25-5-30-pm/concert/19007319",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962325,

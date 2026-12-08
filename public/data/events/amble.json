@@ -2282,7 +2282,7 @@
     "city": "London",
     "country": "Great Britain",
     "venue": "Alexandra Palace Park",
-    "datetime_iso": "2027-07-09T16:00:00Z",
+    "datetime_iso": "2027-07-09T16:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00650CC87F51A8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-london-09-07-2027/event/1F00650CC87F51A8",
@@ -2290,7 +2290,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-london-09-07-2027/event/1F00650CC87F51A8",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

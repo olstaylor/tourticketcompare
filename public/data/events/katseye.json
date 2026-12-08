@@ -1668,8 +1668,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/katseye-tickets/1966221594?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-08",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1966221594",
@@ -1704,6 +1704,32 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vPJF-pf",
     "timezone": "Europe/Berlin",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-08T09:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      },
+      {
+        "name": "PayPal Prio Tickets",
+        "start": "2026-12-09T09:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      },
+      {
+        "name": "Telekom Prio Tickets",
+        "start": "2026-12-09T09:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-10T09:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      }
+    ]
   }
 ]

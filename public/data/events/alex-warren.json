@@ -1343,7 +1343,7 @@
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-knoxville-thompson-boling-arena-at-food-city-center-4-15-2027--concerts-pop/production/7870969",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-knoxville-tennessee-04-15-2027/event/1B00656B6EEC3580",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1402,6 +1402,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-04-08T21:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-07T16:00:00Z",
+        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369850/Alex-Warren-tickets-Thu-Apr-15-2027-Thompson-Boling-Arena-at-Food-City-Center",

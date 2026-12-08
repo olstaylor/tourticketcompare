@@ -3513,7 +3513,7 @@
     "id": "tm-santana-2027-dublin-16voz_brag7gik9",
     "artist_slug": "santana",
     "artist_name": "Santana",
-    "event_name": "Santana - Planet of Free World Tour",
+    "event_name": "Santana - Planet of Free Will Global Tour 2027",
     "city": "Dublin",
     "country": "Ireland",
     "venue": "3Arena",
@@ -3525,7 +3525,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/santana-planet-of-free-world-tour-dublin-27-06-2027/event/1800658785D68197",
-    "last_verified_at": "2026-12-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

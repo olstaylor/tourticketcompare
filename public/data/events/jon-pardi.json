@@ -426,7 +426,7 @@
     "id": "tm-jon-pardi-2026-peoria-vvg1jz_cjyd3ia",
     "artist_slug": "jon-pardi",
     "artist_name": "Jon Pardi",
-    "event_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
     "city": "Peoria",
     "country": "United States Of America",
     "venue": "Peoria Civic Center",
@@ -438,7 +438,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2026-peoria-illinois-11-13-2026/event/070064E9B90D2B09",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -843,7 +843,7 @@
     "id": "tm-jon-pardi-2027-west-valley-city-g5vzz_2evjpcf",
     "artist_slug": "jon-pardi",
     "artist_name": "Jon Pardi",
-    "event_name": "Jon Pardi: Gamblin' Man Tour 2026",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
     "city": "West Valley City",
     "country": "United States Of America",
     "venue": "Canyon View Credit Union Stage at Maverik Center",
@@ -855,7 +855,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2026-west-valley-city-utah-05-20-2027/event/1E0064F081725388",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1008,7 +1008,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1044,7 +1044,31 @@
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkdOqqDH",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z"
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Jon Pardi Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Support Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "BJC Insiders Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jon-pardi-2027-portland-vv1avzkpvgkdk_ulu",
@@ -1062,7 +1086,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1098,7 +1122,30 @@
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdK_ulU",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z"
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Jon Pardi Artist Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Support Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jon-pardi-2027-eugene-vvg1hz_bkqxkix",
@@ -1116,7 +1163,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1152,7 +1199,36 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_bkQxKix",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z"
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Jon Pardi Presale",
+        "start": "2026-12-08T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Alexandra Kay Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Sadie Bass Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Local Presale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jon-pardi-2027-estero-vvg1vz_b6mom_a",
@@ -1170,7 +1246,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1206,7 +1282,25 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_b6MOm_A",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z"
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Jon Pardi Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Support Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Local Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jon-pardi-2027-hollywood-vvg1vz_bctwnsx",
@@ -1224,7 +1318,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1260,6 +1354,30 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_bCtwnsX",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z"
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Casino Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Social Media Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ]
   }
 ]

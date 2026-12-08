@@ -2806,7 +2806,7 @@
     "vividseats_url": "https://www.vividseats.com/def-leppard-tickets-louisville-kfc-yum-center-6-9-2027--concerts-rock/production/7672127",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-louisville-kentucky-06-09-2027/event/160065468AA335AD",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2873,11 +2873,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-16T14:00:00Z",
         "end": "2027-06-03T02:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T07:00:00Z",
-        "end": "2026-12-08T04:59:00Z"
       }
     ],
     "organizer_names": [

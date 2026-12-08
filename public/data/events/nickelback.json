@@ -1061,7 +1061,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-raleigh-lenovo-center-3-4-2027/production/7678897",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-raleigh-north-carolina-03-04-2027/event/2D006546CB80322C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1130,6 +1130,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-16T14:00:00Z",
         "end": "2027-02-28T17:00:00Z"
+      },
+      {
+        "name": "Side View Seating",
+        "start": "2026-12-07T19:00:00Z",
+        "end": "2027-03-05T00:00:00Z"
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/nickelback-raleigh-tickets-3-4-2027/event/107673021",

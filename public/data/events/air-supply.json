@@ -2667,7 +2667,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2703,6 +2703,9 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_brZ9eMm",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-12T18:00:00Z"
+    "public_onsale_at": "2026-12-12T18:00:00Z",
+    "ticket_limit": 8,
+    "legal_age_enforced": true,
+    "genre": "Pop"
   }
 ]

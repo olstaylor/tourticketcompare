@@ -2314,7 +2314,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-17-04-2027/event/1400657E97953869",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2378,16 +2378,6 @@
     "genre": "Pop",
     "presales": [
       {
-        "name": "Venta Backstreet Army Fan Club",
-        "start": "2026-12-07T15:00:00Z",
-        "end": "2026-12-08T05:00:00Z"
-      },
-      {
-        "name": "Venta Backstreet Army Fan Club Paq VIP",
-        "start": "2026-12-07T15:00:00Z",
-        "end": "2026-12-08T05:00:00Z"
-      },
-      {
         "name": "Preventa Banamex",
         "start": "2026-12-09T20:00:00Z",
         "end": "2026-12-10T05:00:00Z"
@@ -2423,7 +2413,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-18-04-2027/event/1400657E98B539E5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2486,16 +2476,6 @@
     ],
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Venta Backstreet Army Fan Club",
-        "start": "2026-12-07T15:00:00Z",
-        "end": "2026-12-08T05:00:00Z"
-      },
-      {
-        "name": "Venta Backstreet Army Fan Club Paq VIP",
-        "start": "2026-12-07T15:00:00Z",
-        "end": "2026-12-08T05:00:00Z"
-      },
       {
         "name": "Preventa Banamex",
         "start": "2026-12-09T20:00:00Z",

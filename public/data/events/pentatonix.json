@@ -1615,7 +1615,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-bossier-city-brookshire-grocery-arena-12-13-2026/production/7394179",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-bossier-city-louisiana-12-13-2026/event/1B0064FD70E4366E",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1667,18 +1667,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184435",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184435/Pentatonix-tickets-Sun-Dec-13-2026-Brookshire-Grocery-Arena",
-    "presales": [
-      {
-        "name": "Ticket Deals Offer",
-        "start": "2026-11-23T06:01:00Z",
-        "end": "2026-12-08T05:59:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-23T16:00:00Z",
-        "end": "2026-12-08T05:59:00Z"
-      }
-    ],
     "genre": "Rock"
   },
   {

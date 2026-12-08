@@ -335,18 +335,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8324870",
-        "url": "https://www.ticketnetwork.com/en/p/8324870",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "rZ7HnEZ1Afu7xf",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324870/Phil-Wickham-tickets-Sun-Dec-6-2026-Calvary-Chapel-Downey",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324870",
+    "ticketnetwork_url": "",
     "genre": "Religious"
   }
 ]

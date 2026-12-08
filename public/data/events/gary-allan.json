@@ -480,11 +480,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8298182",
-        "url": "https://www.ticketnetwork.com/en/p/8298182",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8298182",
@@ -497,7 +497,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe3j4",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8298182",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8298182/Gary-Allan-tickets-Sun-Dec-6-2026-The-Historic-Bakersfield-Fox-Theater",
     "genre": "Country"
   },
@@ -553,7 +553,7 @@
         "event_id": "8181666",
         "url": "https://www.ticketnetwork.com/en/p/8181666",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -625,7 +625,7 @@
         "event_id": "8187734",
         "url": "https://www.ticketnetwork.com/en/p/8187734",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -696,7 +696,7 @@
         "event_id": "8187724",
         "url": "https://www.ticketnetwork.com/en/p/8187724",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -766,7 +766,7 @@
         "event_id": "8135902",
         "url": "https://www.ticketnetwork.com/en/p/8135902",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

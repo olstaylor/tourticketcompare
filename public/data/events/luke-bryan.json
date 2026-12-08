@@ -7,15 +7,15 @@
     "city": "Mescalero",
     "country": "United States Of America",
     "venue": "Inn of the Mountain Gods Resort and Casino",
-    "datetime_iso": "2026-12-06T03:00:00Z",
+    "datetime_iso": "2027-02-07T03:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "0C0064CC87E94AF0",
     "ticketmaster_url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-12-05-2026/event/0C0064CC87E94AF0",
-    "seatgeek_url": "https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2026-12-05-8-pm/concert/18571831",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-12-05-2026/event/0C0064CC87E94AF0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18571831,
-        "url": "https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2026-12-05-8-pm/concert/18571831",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": null,
@@ -68,7 +68,9 @@
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
     "genre": "Country",
-    "ticketmaster_status_code": "postponed"
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2026-12-06T03:00:00Z",
+    "previous_start_timezone": "America/Denver"
   },
   {
     "id": "tm-luke-bryan-2026-las-vegas-1avjz_agkws6gfv",
@@ -78,7 +80,7 @@
     "city": "Las Vegas",
     "country": "United States Of America",
     "venue": "Allegiant Stadium",
-    "datetime_iso": "2026-12-12T00:00:00Z",
+    "datetime_iso": "2026-12-12T02:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1700649CB11CC234",
     "ticketmaster_url": "https://www.ticketmaster.com/luke-bryan-jason-aldean-double-down-las-vegas-nevada-12-11-2026/event/1700649CB11CC234",
@@ -86,7 +88,7 @@
     "vividseats_url": "https://www.vividseats.com/jason-aldean-tickets-las-vegas-allegiant-stadium-12-11-2026--concerts-country-and-folk/production/6969561",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/luke-bryan-jason-aldean-double-down-las-vegas-nevada-12-11-2026/event/1700649CB11CC234",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -143,11 +145,6 @@
     ],
     "presales": [
       {
-        "name": "VIP Packages Onsale",
-        "start": "2026-05-08T17:00:00Z",
-        "end": "2026-12-08T06:00:00Z"
-      },
-      {
         "name": "Preferred Seating Onsale",
         "start": "2026-05-08T17:00:00Z",
         "end": "2026-12-12T06:00:00Z"
@@ -176,7 +173,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-02-06-2027/event/0C006528DC0EBD5E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -211,6 +208,8 @@
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_3Njdlgr",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketmaster_status_code": "rescheduled",
+    "genre": "Country"
   }
 ]

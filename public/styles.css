@@ -3266,7 +3266,7 @@ code {
      seller note, SeatGeek's ticket-type note and any "not this date". Cuts
      a 6-site date card from ~700px to ~600px on a phone. */
   .show-card .provider-cta { min-height: 44px; padding: 8px 12px; gap: 0 12px; align-items: center; }
-  .show-card .provider-cta:not(.provider-cta-primary):not(.provider-cta-general):not([data-cta-provider="seatgeek"]) .provider-cta-role { display: none; }
+  .show-card .provider-cta:not(.provider-cta-primary):not(.provider-cta-general):not(.provider-cta-pick):not([data-cta-provider="seatgeek"]) .provider-cta-role { display: none; }
   .show-card .provider-cta-group { gap: 6px; }
   .show-card .show-card-actions { gap: 8px 14px; }
   .event-page .show-card { padding: 12px; }

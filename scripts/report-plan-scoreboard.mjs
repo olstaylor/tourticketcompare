@@ -185,7 +185,7 @@ export function buildStatements({ since, until, starts = [] }) {
       sql: `SELECT COALESCE(provider, 'unknown') AS provider, COUNT(DISTINCT request_key || '|' || substr(created_at, 1, 10)) AS clickers, COUNT(*) AS clicks FROM analytics_events WHERE event_name = 'provider_click' AND request_key IS NOT NULL AND ${lastWeek} GROUP BY 1`,
     },
     // Durable order ledger (nightly funnel-daily import). Small table, so no window.
-    { key: "ledger", sql: "SELECT provider, state, attribution, currency, payout, lock_date FROM impact_action_ledger" },
+    { key: "ledger", sql: "SELECT provider, state, attribution, currency, payout, lock_date, event_date FROM impact_action_ledger" },
   ];
   for (const s of statements) {
     assertReadOnlySql(s.sql);
@@ -259,6 +259,44 @@ export function summariseLedger(rows) {
   return out;
 }
 
+// Commission per page-backed click, by action week (Monday-Sunday UTC, the same
+// weeks as the traffic columns). Numerator: ticket-marketplace ledger orders
+// that are not reversed, GBP only, never mixing currencies. "Attested" is every
+// such order (owner statement, 24 Nov 2026); "matched" is the Sub-ID-proven
+// subset, so it is the floor. Denominator: page-backed redirects for the same
+// week, which exclude bots, forged sources and unproven redirects, so both
+// rates are per counted click, not per visitor. Pooled over up to the last four
+// complete weeks, because one week holds only a handful of orders. Orders are
+// dated by action date and clicks by click date, so a week can be off by an
+// order or two near its edges.
+export const MONTHLY_TARGET_GBP = 500;
+export function revenuePerClick(rows, weeks, pool = 4) {
+  if (!Array.isArray(rows)) return null;
+  const mondayOf = (d) => (d ? weekStart(new Date(`${String(d).slice(0, 10)}T00:00:00Z`)).toISOString().slice(0, 10) : null);
+  const perWeek = new Map(weeks.map((w) => [w.week, { week: w.week, clicks: w.realClicks, orders: 0, payout: 0, matchedOrders: 0, matchedPayout: 0 }]));
+  let otherCurrency = 0;
+  for (const r of rows) {
+    if (!r.provider || String(r.state).toUpperCase() === "REVERSED") continue;
+    const cell = perWeek.get(mondayOf(r.event_date));
+    if (!cell) continue;
+    if ((r.currency || "").toUpperCase() !== "GBP") { otherCurrency += 1; continue; }
+    const payout = r.payout !== null && Number.isFinite(Number(r.payout)) ? Number(r.payout) : 0;
+    cell.orders += 1; cell.payout += payout;
+    if (r.attribution === "matched") { cell.matchedOrders += 1; cell.matchedPayout += payout; }
+  }
+  const list = [...perWeek.values()];
+  const used = list.slice(-pool);
+  const sum = (key) => used.reduce((a, w) => a + w[key], 0);
+  const clicks = sum("clicks");
+  const rate = (payout) => (clicks > 0 ? payout / clicks : null);
+  const weeklyNeed = (MONTHLY_TARGET_GBP * 12) / 52;
+  const need = (r) => (r && r > 0 ? Math.ceil(weeklyNeed / r) : null);
+  const attested = rate(sum("payout")), matched = rate(sum("matchedPayout"));
+  return { weeks: list, pooledWeeks: used.length, clicks, orders: sum("orders"), attestedRate: attested, matchedRate: matched,
+    weeklyNeed, clicksNeededAttested: need(attested), clicksNeededMatched: need(matched),
+    avgWeeklyClicks: used.length ? clicks / used.length : 0, otherCurrency };
+}
+
 export function buildScoreboard(results, { starts }, now = new Date(), catalog = null, extras = {}) {
   const byWeek = (rows) => new Map((rows || []).map((r) => [r.week, Number(r.n) || 0]));
   const search = byWeek(results.search);
@@ -292,7 +330,7 @@ export function buildScoreboard(results, { starts }, now = new Date(), catalog =
   const coverage = catalog ? nearTermCoverage(catalog.events, now) : null;
   const opportunities = catalog ? buildOpportunities({ coverage, today }) : [];
   return { generatedAt: today, weeks, latest: weeks.at(-1) || null, previous: weeks.length > 1 ? weeks.at(-2) : null, next, funnel, providerWeeks, landing, batches,
-    impact: extras.impact || null, orders: summariseLedger(results.ledger), failures: extras.failures === undefined ? null : extras.failures, opportunities };
+    impact: extras.impact || null, orders: summariseLedger(results.ledger), revenue: revenuePerClick(results.ledger, weeks), failures: extras.failures === undefined ? null : extras.failures, opportunities };
 }
 
 function band(value, key) {
@@ -413,6 +451,30 @@ export function renderScoreboard(board) {
         `Owner-attested: the owner stated (24 Nov 2026) that all show and tour orders in Impact are TTC, so every order on a ticket-marketplace campaign is counted. Sub-ID matched is the subset the click join proves. ${board.orders.other} on other campaigns (not ticket marketplaces) are excluded and not summed. Statuses are never summed together. ${board.orders.nextLock ? `Next pending commission locks ${board.orders.nextLock}. ` : ""}Payment status is unavailable (Impact gives no order-level payment data); "approved" means locked, not paid.`
       );
     }
+  }
+  if (board.revenue) {
+    const rv = board.revenue;
+    const gbp = (n) => (n === null ? "n/a" : `£${n.toFixed(3)}`);
+    lines.push(
+      "", "## Commission per page-backed click, and what £500/month needs", "",
+      "| Week of | Page-backed redirects | Orders (not reversed, GBP) | Commission | Of which Sub-ID matched | Commission per click (attested) |",
+      "|---|---:|---:|---:|---:|---:|",
+      ...rv.weeks.map((w) => `| ${w.week} | ${fmt(w.clicks)} | ${fmt(w.orders)} | £${w.payout.toFixed(2)} | ${fmt(w.matchedOrders)} (£${w.matchedPayout.toFixed(2)}) | ${w.clicks ? gbp(w.payout / w.clicks) : "n/a"} |`),
+      ""
+    );
+    if (rv.attestedRate === null) lines.push("Not enough page-backed clicks in the window to state a rate.");
+    else {
+      const x = (n) => (n && rv.avgWeeklyClicks ? `${(n / rv.avgWeeklyClicks).toFixed(1)}x` : "n/a");
+      lines.push(
+        `**Last ${rv.pooledWeeks} complete weeks pooled** (${fmt(rv.clicks)} page-backed redirects, ${fmt(rv.orders)} orders): ${gbp(rv.attestedRate)} per click attested, ${gbp(rv.matchedRate)} per click Sub-ID matched (the floor).`,
+        "",
+        `**£${MONTHLY_TARGET_GBP}/month is £${rv.weeklyNeed.toFixed(0)} a week.** At the attested rate that needs about ${rv.clicksNeededAttested ? fmt(rv.clicksNeededAttested) : "n/a"} page-backed redirects a week (${x(rv.clicksNeededAttested)} the recent average of ${fmt(Math.round(rv.avgWeeklyClicks))}); at the matched floor, about ${rv.clicksNeededMatched ? fmt(rv.clicksNeededMatched) : "n/a"} (${x(rv.clicksNeededMatched)}). This replaces the unverified October redirect target; the search-visit targets above are unchanged.`
+      );
+    }
+    lines.push(
+      "",
+      `Read with care: commission is pending or locked, not paid, and pending orders can still reverse (reversed orders are excluded). Orders are dated by action date and clicks by click date. Weeks hold only a handful of orders, so use the pooled figure and treat it as a range, not a forecast.${rv.otherCurrency ? ` ${rv.otherCurrency} non-GBP orders are excluded, not converted.` : ""}`
+    );
   }
   const impact = board.impact;
   if (impact) {
@@ -669,6 +731,22 @@ function selfTest() {
   assert.ok(ledgerMd.includes("| approved | 1 | GBP 121.73 | 0 | none |"), "approved attested but not matched");
   assert.ok(ledgerMd.includes("1 on other campaigns") && !ledgerMd.includes("161.73"), "other campaigns are excluded, never summed");
   assert.ok(ledgerMd.includes("Next pending commission locks 2999-01-08"), "next lock date shown");
+  // Revenue per click: pooled, reversed and non-GBP excluded, matched is the floor.
+  const rpcWeeks = [{ week: "2026-11-23", realClicks: 100 }, { week: "2026-11-30", realClicks: 100 }];
+  const rpc = revenuePerClick([
+    { provider: "vivid-seats", state: "PENDING", attribution: "matched", currency: "GBP", payout: 10, event_date: "2026-11-24T10:00:00Z" },
+    { provider: "seatgeek", state: "APPROVED", attribution: "no_sub_id", currency: "GBP", payout: 30, event_date: "2026-12-02" },
+    { provider: "seatgeek", state: "REVERSED", attribution: "matched", currency: "GBP", payout: 99, event_date: "2026-12-02" },
+    { provider: "ticketnetwork", state: "PENDING", attribution: "matched", currency: "USD", payout: 50, event_date: "2026-12-02" },
+    { provider: null, state: "APPROVED", attribution: "no_sub_id", currency: "GBP", payout: 70, event_date: "2026-12-02" },
+    { provider: "vivid-seats", state: "PENDING", attribution: "matched", currency: "GBP", payout: 5, event_date: "2026-10-01" },
+  ], rpcWeeks);
+  assert.equal(rpc.orders, 2); assert.equal(rpc.attestedRate, 0.2); assert.equal(rpc.matchedRate, 0.05);
+  assert.equal(rpc.otherCurrency, 1); assert.equal(rpc.clicksNeededAttested, Math.ceil((500 * 12 / 52) / 0.2));
+  assert.equal(revenuePerClick(null, rpcWeeks), null, "unreadable ledger gives no rate");
+  assert.equal(revenuePerClick([], rpcWeeks).clicksNeededAttested, null, "no orders: no invented rate");
+  const rpcMd = renderScoreboard({ ...buildScoreboard({}, range, new Date("2026-11-21T12:00:00Z")), revenue: rpc });
+  assert.ok(rpcMd.includes("£0.200 per click attested") && rpcMd.includes("£0.050 per click Sub-ID matched"), "rates rendered");
   assert.ok(renderScoreboard(buildScoreboard({}, range, new Date("2026-11-21T12:00:00Z"))).includes("not zero orders"), "unreadable ledger says unavailable, not zero");
   assert.ok(buildStatements(range).find((x) => x.key === "ledger").sql.startsWith("SELECT"), "ledger statement is read-only");
 

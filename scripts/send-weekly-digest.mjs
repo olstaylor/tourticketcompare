@@ -45,6 +45,7 @@ import {
 } from "../functions/_email-alerts.js";
 import { deriveUpcomingPresales, presalePath } from "../functions/_presales.js";
 import { deriveOnsaleCalendar } from "../functions/_onsale-calendar.js";
+import { renderEmail } from "../functions/_email-layout.js";
 import { readSendConfig, runD1, sendEmail, sqlString, unsubscribeUrl } from "./send-date-alerts.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -187,15 +188,6 @@ export function planDigest({ consents = [], unsubscribes = [], sends = [], kind 
 
 // ── The email ──────────────────────────────────────────────────────────────
 
-function escapeHtml(value) {
-  return String(value ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
 function formatInZone(iso, timeZone) {
   const options = { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" };
   try {
@@ -229,35 +221,35 @@ export function buildDigest({ items, token, postalAddress, weekKey }) {
   const shown = items.slice(0, ARTISTS_SHOWN).map((item) => ({ item, ...itemLines(item) }));
   const more = items.length - shown.length;
   const names = shown.slice(0, 2).map(({ item }) => item.name);
-  const subject = `Presales and on-sales this week: ${names.join(", ")}${items.length > names.length ? ` and ${items.length - names.length} more` : ""}`;
+  const subject = `${items.length} ${items.length === 1 ? "artist" : "artists"} with presales or on-sales this week: ${names.join(", ")}${items.length > names.length ? ` and ${items.length - names.length} more` : ""}`;
   const intro = `Presale windows and Ticketmaster public on-sales opening in the next seven days, for artists TourTicketCompare tracks. Times are as Ticketmaster lists them.`;
   const calendar = tagged("/on-sale");
   const unsubscribe = unsubscribeUrl(token);
   const sellerNote = "Each ticket link on the site goes to the seller's own page, which shows current prices, fees and availability.";
   const why = `You got this because you ticked "weekly email of presales and on-sales" when signing up on tourticketcompare.com (week ${weekKey}).`;
   const independence = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
-
-  const text = [
-    intro,
-    "",
-    ...shown.map(({ text: line, href }) => `- ${line}\n  ${href}`),
-    ...(more > 0 ? [`- and ${more} more: ${calendar}`] : []),
-    "",
-    `Full on-sale calendar: ${calendar}`,
-    "",
-    sellerNote,
-    "",
-    "--",
-    why,
-    `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`,
-    independence,
-    postalAddress
-  ].join("\n");
-
-  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>${escapeHtml(subject)}</title></head><body style="margin:0;padding:24px;background:#f6f6f4;font-family:Arial,Helvetica,sans-serif;color:#1d1d1b;line-height:1.5"><div style="max-width:560px;margin:0 auto;background:#ffffff;padding:24px;border-radius:8px"><p style="margin:0 0 16px">${escapeHtml(intro)}</p><ul style="margin:0 0 16px;padding-left:20px">${shown
-    .map(({ text: line, href }) => `<li style="margin:0 0 8px"><a href="${escapeHtml(href)}" style="color:#1d1d1b">${escapeHtml(line)}</a></li>`)
-    .join("")}${more > 0 ? `<li>and ${more} more</li>` : ""}</ul><p style="margin:0 0 16px"><a href="${escapeHtml(calendar)}" style="display:inline-block;background:#1d1d1b;color:#ffffff;padding:10px 16px;border-radius:6px;text-decoration:none">See the full on-sale calendar</a></p><p style="margin:0 0 16px;font-size:14px">${escapeHtml(sellerNote)}</p><hr style="border:none;border-top:1px solid #ddd;margin:24px 0 16px" /><p style="margin:0 0 8px;font-size:12px;color:#555">${escapeHtml(why)} <a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a>.</p><p style="margin:0 0 8px;font-size:12px;color:#555">${escapeHtml(independence)}</p><p style="margin:0;font-size:12px;color:#555">${escapeHtml(postalAddress)}</p></div></body></html>`;
-
+  const { html, text } = renderEmail({
+    subject,
+    preheader: `${shown.slice(0, 3).map(({ item }) => item.name).join(", ")}${items.length > 3 ? " and more" : ""}. Times as Ticketmaster lists them.`,
+    kicker: `This week · ${weekKey}`,
+    headline: `${items.length} ${items.length === 1 ? "artist" : "artists"} to watch this week`,
+    sub: "Presales and public on-sales, next seven days",
+    lines: [intro],
+    items: shown.map(({ item, text: line, href }) => ({ title: item.name, detail: line.slice(item.name.length + 2), href, textLine: line })),
+    moreLine: more > 0 ? `and ${more} more on the calendar` : "",
+    moreText: more > 0 ? `and ${more} more: ${calendar}` : "",
+    cta: { label: "See the full on-sale calendar", href: calendar },
+    notes: [sellerNote],
+    footer: {
+      why,
+      links: [
+        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribe },
+        { label: "Delete my data", textLabel: "Delete the information we hold about you", href: `${SITE_URL}/api/my-data?t=${token}` }
+      ],
+      independence,
+      postal: postalAddress
+    }
+  });
   return {
     subject,
     text,
@@ -438,7 +430,7 @@ function selfTest() {
 
   const token = "b".repeat(48);
   const email = buildDigest({ items, token, postalAddress: "1 Test Street", weekKey: "2026-W41" });
-  assert.equal(email.subject, "Presales and on-sales this week: Lady <Gaga>, Olivia Rodrigo");
+  assert.equal(email.subject, "2 artists with presales or on-sales this week: Lady <Gaga>, Olivia Rodrigo");
   assert.ok(email.html.includes("Lady &lt;Gaga&gt;") && !email.html.includes("Lady <Gaga>"), "names are escaped in HTML");
   assert.ok(email.text.includes(`${SITE_URL}/api/unsubscribe?t=${token}`) && email.html.includes(`/api/unsubscribe?t=${token}`), "unsubscribe link in both parts");
   assert.equal(email.headers["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");

@@ -589,7 +589,6 @@ export const OG_CARDS = {
   "/artists/olivia-rodrigo/tickets/munich-germany": {"url":"/og/artists-olivia-rodrigo-tickets-munich-germany.png","alt":"Tickets: Olivia Rodrigo in Munich"},
   "/artists/olivia-rodrigo/tickets/oakland-united-states": {"url":"/og/artists-olivia-rodrigo-tickets-oakland-united-states.png","alt":"Tickets: Olivia Rodrigo in Oakland"},
   "/artists/olivia-rodrigo/tickets/sacramento-united-states": {"url":"/og/artists-olivia-rodrigo-tickets-sacramento-united-states.png","alt":"Tickets: Olivia Rodrigo in Sacramento"},
-  "/artists/olivia-rodrigo/tickets/seattle-united-states": {"url":"/og/artists-olivia-rodrigo-tickets-seattle-united-states.png","alt":"Tickets: Olivia Rodrigo in Seattle"},
   "/artists/omer-adam": {"url":"/og/artists-omer-adam.png","alt":"Tickets & tour dates: Omer Adam"},
   "/artists/pancho-barraza": {"url":"/og/artists-pancho-barraza.png","alt":"Tickets & tour dates: Pancho Barraza"},
   "/artists/pancho-barraza/ticket-prices": {"url":"/og/artists-pancho-barraza-ticket-prices.png","alt":"Ticket prices: Pancho Barraza"},

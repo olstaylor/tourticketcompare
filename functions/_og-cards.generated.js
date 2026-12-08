@@ -120,6 +120,7 @@ export const OG_CARDS = {
   "/artists/bruno-mars/tickets/auckland-new-zealand": {"url":"/og/artists-bruno-mars-tickets-auckland-new-zealand.png","alt":"Tickets: Bruno Mars in Auckland"},
   "/artists/bruno-mars/tickets/brisbane-australia": {"url":"/og/artists-bruno-mars-tickets-brisbane-australia.png","alt":"Tickets: Bruno Mars in Brisbane"},
   "/artists/bruno-mars/tickets/ciudad-de-m-xico-mexico": {"url":"/og/artists-bruno-mars-tickets-ciudad-de-m-xico-mexico.png","alt":"Tickets: Bruno Mars in Ciudad de México"},
+  "/artists/bruno-mars/tickets/manchester-united-kingdom": {"url":"/og/artists-bruno-mars-tickets-manchester-united-kingdom.png","alt":"Tickets: Bruno Mars in Manchester"},
   "/artists/bruno-mars/tickets/melbourne-australia": {"url":"/og/artists-bruno-mars-tickets-melbourne-australia.png","alt":"Tickets: Bruno Mars in Melbourne"},
   "/artists/bruno-mars/tickets/perth-australia": {"url":"/og/artists-bruno-mars-tickets-perth-australia.png","alt":"Tickets: Bruno Mars in Perth"},
   "/artists/bruno-mars/tickets/sydney-australia": {"url":"/og/artists-bruno-mars-tickets-sydney-australia.png","alt":"Tickets: Bruno Mars in Sydney"},

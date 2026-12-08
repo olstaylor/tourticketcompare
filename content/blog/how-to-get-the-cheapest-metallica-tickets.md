@@ -31,7 +31,7 @@ TourTicketCompare tracks 24 upcoming Metallica dates. 24 had a recent price on V
 
 Each figure is that site's lowest listed price for that one date, in US dollars, captured between 8 December, 03:26 UTC and 8 December, 07:43 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 
-Vivid Seats had a price for 23 of these dates and TicketNetwork for 24. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 4, so the cheaper site changes from date to date.
+Vivid Seats had a price for 23 of these dates and TicketNetwork for 24. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 4, so the same site is lower on every date in the table where both list a price.
 
 ## How prices moved before shows that have played
 

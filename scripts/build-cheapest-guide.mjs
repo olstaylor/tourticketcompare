@@ -84,7 +84,7 @@ export function renderGuide(figures) {
     const vividLower = both.filter(({ entry }) => entry.vividSeats < entry.ticketNetwork).length;
     const networkLower = both.filter(({ entry }) => entry.ticketNetwork < entry.vividSeats).length;
     lines.push(
-      `Vivid Seats had a price for ${current.vividSeatsDates} of these dates and TicketNetwork for ${current.ticketNetworkDates}. In the table, Vivid Seats is lower on ${vividLower} date${vividLower === 1 ? "" : "s"} and TicketNetwork on ${networkLower}, so the cheaper site changes from date to date.`
+      `Vivid Seats had a price for ${current.vividSeatsDates} of these dates and TicketNetwork for ${current.ticketNetworkDates}. In the table, Vivid Seats is lower on ${vividLower} date${vividLower === 1 ? "" : "s"} and TicketNetwork on ${networkLower}${vividLower > 0 && networkLower > 0 ? ", so the cheaper site changes from date to date." : vividLower + networkLower > 0 ? ", so the same site is lower on every date in the table where both list a price." : "."}`
     );
   }
 

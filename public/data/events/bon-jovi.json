@@ -1005,7 +1005,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1500657EFEC3B247",
     "ticketmaster_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/bon-jovi-tickets/washington-district-of-columbia-nationals-park-2027-07-17-6-pm/concert/18998255",
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-washington-dc-nationals-park-7-17-2027/production/7951667",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
@@ -1021,11 +1021,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998255,
+        "url": "https://seatgeek.com/bon-jovi-tickets/washington-district-of-columbia-nationals-park-2027-07-17-6-pm/concert/18998255",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951667,

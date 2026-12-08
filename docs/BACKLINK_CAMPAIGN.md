@@ -64,3 +64,15 @@ Use one row per contact with these fields:
 | Notes | Short factual context; no personal or sensitive data |
 
 Review the tracker weekly. Count a referring domain only after the editorial link is live and crawlable. Recheck placements at day 30, day 60, and day 90.
+
+## News-moment pitches from the TTC data desk (owner approval 2026-12-08)
+
+The owner approved automatic pitches sent by `scripts/send-press-pitches.mjs` through Resend, from the TourTicketCompare address on a Resend-verified domain, signed "TTC data desk" and never in the owner's name. The rules are enforced in `scripts/lib/press-pitch-rules.mjs` and tested:
+
+- Only to a named writer who has covered that tour or announcement, with the article URL recorded. At most 10 sent in any rolling 7 days.
+- Pitch text of at most 120 words, headline number in the first line, a "Cite as:" line, plain text with a short signature. Every figure real, dated ("as of") and drawn from stored listed prices, each site against itself. No cheapest, savings, forecast or cause claims.
+- Every email carries the line "Not relevant? Reply STOP and we will not email you again." An opt-out list is honoured, and anyone on the do-not-contact list is blocked by outlet, name or domain.
+- One email per address, ever: no follow-up chasers. One recipient per outlet per kit.
+- Replies go to the owner's inbox (`PITCH_REPLY_TO`). Every attempt is appended to a send log.
+- Dry run by default. It sends only with `--send` and `RESEND_API_KEY`. The first real send is a single pitch (`--max 1`), checked by hand before any more.
+- The queue, lists and log stay in the project folder, not the repository, because they hold journalists' addresses.

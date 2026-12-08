@@ -141,8 +141,24 @@
     box.hidden = false;
   }
 
+  // replaceChildren() detaches the sign-up form, which drops focus from the
+  // email box if the visitor is already typing. Remember the focused field and
+  // caret and restore them once the form is back in the panel.
+  function keepFocus(form) {
+    var active = document.activeElement;
+    if (!form || !active || !form.contains(active)) return function () {};
+    var start = null;
+    var end = null;
+    try { start = active.selectionStart; end = active.selectionEnd; } catch (error) { /* not a text field */ }
+    return function () {
+      try { active.focus({ preventScroll: true }); } catch (error) { active.focus(); }
+      if (start !== null) { try { active.setSelectionRange(start, end); } catch (error) { /* ignore */ } }
+    };
+  }
+
   function renderPriceHistory(panel, wrap, data) {
     var interest = panel.querySelector("form[data-price-alert-interest]");
+    var restoreFocus = keepFocus(interest);
     offerTarget(interest, data);
     panel.replaceChildren();
     var rendered = 0;
@@ -175,6 +191,7 @@
     if (interest) {
       interest.hidden = false;
       panel.appendChild(interest);
+      restoreFocus();
     }
   }
 
@@ -206,11 +223,13 @@
       .then(function (response) { if (!response.ok) throw new Error("history_unavailable"); return response.json(); })
       .then(function (data) { renderPriceHistory(panel, wrap, data); })
       .catch(function () {
+        var restoreFocus = keepFocus(interest);
         panel.replaceChildren();
         appendText(panel, "p", "Price history isn't available right now.", "disclosure-note");
         if (interest) {
           interest.hidden = false;
           panel.appendChild(interest);
+          restoreFocus();
         }
         wrap.dataset.priceHistoryLoaded = "";
       });

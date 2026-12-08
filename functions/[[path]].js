@@ -7359,6 +7359,16 @@ const ctaCountLineHtml = (ctaSpecs, show = null) => {
 
 const pricedCount = (ctaSpecs) => ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf).length;
 
+// A visible "email me if it drops" button next to the history toggle. The form
+// itself still lives in the history panel (double opt-in, optional target in
+// the show's own currency); this just stops visitors having to find it behind
+// "Show price history". Left off the seller-button trial artists until their
+// 21 Dec review (#2761).
+function priceHistoryAlertButtonHtml(safeArtist) {
+  if (SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(safeArtist))) return "";
+  return ` <button type="button" class="price-history-toggle price-history-alert" data-price-history-alert>Email me if it drops</button>`;
+}
+
 function renderPriceHistoryPanelHtml(artistSlug, showId) {
   const safeArtist = escapeAttr(String(artistSlug || "").trim());
   const safeShowId = escapeAttr(String(showId || "").trim());
@@ -7369,7 +7379,7 @@ function renderPriceHistoryPanelHtml(artistSlug, showId) {
   // (PRICE_ALERT_INTEREST_TEMPLATE). It cannot open without JavaScript.
   return `<div class="price-history" data-price-history="${safeShowId}" data-price-history-artist="${safeArtist}"><button type="button" class="price-history-toggle" data-price-history-toggle aria-expanded="false" aria-controls="${escapeAttr(
     panelId
-  )}">${escapeHtml(PRICE_HISTORY_LABEL)}</button><div class="price-history-panel" id="${escapeAttr(panelId)}" data-price-history-panel hidden></div></div>`;
+  )}">${escapeHtml(PRICE_HISTORY_LABEL)}</button>${priceHistoryAlertButtonHtml(safeArtist)}<div class="price-history-panel" id="${escapeAttr(panelId)}" data-price-history-panel hidden></div></div>`;
 }
 
 // One copy of the price-drop interest form per page, cloned into a card's
@@ -7599,7 +7609,7 @@ function renderShowBoardEmptyStateHtml(artistName = "", providerCta = null, arti
     : anchor("Read ticket buying guide", "/guides/how-to-compare-concert-ticket-prices", "button button-secondary");
   const recentHtml = renderRecentShowsHtml(safeName, pastShows);
   const signupHtml = artistSlug
-    ? `<form class="watchlist-signup" method="post" action="/api/signup" data-watchlist-shell="${escapeAttr(artistSlug)}"><h4>Get ${safeName} date alerts</h4><p class="muted">Leave your email to hear when confirmed ${safeName} dates are listed.</p><input type="hidden" name="artistSlug" value="${escapeAttr(artistSlug)}" /><input type="hidden" name="sourcePath" value="/artists/${escapeAttr(artistSlug)}" /><div class="watchlist-signup-row"><label class="sr-only" for="watchlist-email-${escapeAttr(artistSlug)}">Email address</label><input type="email" id="watchlist-email-${escapeAttr(artistSlug)}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Notify me</button></div><div class="name-fields"><label class="sr-only" for="watchlist-name-${escapeAttr(artistSlug)}-first">First name (optional)</label><input type="text" id="watchlist-name-${escapeAttr(artistSlug)}-first" name="firstName" maxlength="60" autocomplete="given-name" placeholder="First name (optional)" /><label class="sr-only" for="watchlist-name-${escapeAttr(artistSlug)}-last">Last name (optional)</label><input type="text" id="watchlist-name-${escapeAttr(artistSlug)}-last" name="lastName" maxlength="60" autocomplete="family-name" placeholder="Last name (optional)" /></div><p class="muted"><label><input type="checkbox" name="updates" value="yes" /> ${escapeHtml(UPDATES_CONSENT_TEXT)}</label></p><p class="disclosure-note" data-signup-status aria-live="polite"></p></form>`
+    ? `<form class="watchlist-signup" method="post" action="/api/signup" data-watchlist-shell="${escapeAttr(artistSlug)}"><h4>Email me when ${safeName} dates are announced</h4><p class="muted">Leave your email to hear when confirmed ${safeName} dates are listed.</p><input type="hidden" name="artistSlug" value="${escapeAttr(artistSlug)}" /><input type="hidden" name="sourcePath" value="/artists/${escapeAttr(artistSlug)}" /><div class="watchlist-signup-row"><label class="sr-only" for="watchlist-email-${escapeAttr(artistSlug)}">Email address</label><input type="email" id="watchlist-email-${escapeAttr(artistSlug)}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Notify me</button></div><div class="name-fields"><label class="sr-only" for="watchlist-name-${escapeAttr(artistSlug)}-first">First name (optional)</label><input type="text" id="watchlist-name-${escapeAttr(artistSlug)}-first" name="firstName" maxlength="60" autocomplete="given-name" placeholder="First name (optional)" /><label class="sr-only" for="watchlist-name-${escapeAttr(artistSlug)}-last">Last name (optional)</label><input type="text" id="watchlist-name-${escapeAttr(artistSlug)}-last" name="lastName" maxlength="60" autocomplete="family-name" placeholder="Last name (optional)" /></div><p class="muted"><label><input type="checkbox" name="updates" value="yes" /> ${escapeHtml(UPDATES_CONSENT_TEXT)}</label></p><p class="disclosure-note" data-signup-status aria-live="polite"></p></form>`
     : "";
   const nextHtml = copy.next ? `<p class="muted">${escapeHtml(copy.next)}</p>` : "";
   const explainerHtml = `<p class="muted">TTC’s coverage may be incomplete. ${anchor("About TTC’s event coverage", EMPTY_BOARD_EXPLAINER_PATH)}.</p>`;
@@ -9637,7 +9647,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
   if (next.includes("data-price-history=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261202a" defer></script></body>`);
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261208a" defer></script></body>`);
   }
   if (route.path === "/currency-converter") {
     next = next.replace("</body>", '<script src="/currency-converter.js?v=20260821a" defer></script></body>');

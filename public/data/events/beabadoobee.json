@@ -1003,11 +1003,11 @@
         "availability_status": "not_checked"
       },
       "ticket-liquidator": {
-        "event_id": "8094856",
-        "url": "https://www.ticketliquidator.com/tickets/8094856/beabadoobee-tickets-Mon-Dec-7-2026-Mitsubishi-Electric-Halle",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107417970",
@@ -1027,7 +1027,7 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z1k09qY83",
     "timezone": "Europe/Berlin",
     "status": "on-sale",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8094856/beabadoobee-tickets-Mon-Dec-7-2026-Mitsubishi-Electric-Halle",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/beabadoobee-tickets-dusseldorf-mitsubishi-electric-halle-7-12-2026/event/107417970",
     "organizer_names": [
       "prime entertainment GmbH"

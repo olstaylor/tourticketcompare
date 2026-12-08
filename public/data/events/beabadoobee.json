@@ -1017,11 +1017,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8094856",
-        "url": "https://www.ticketnetwork.com/en/p/8094856",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1k09qY83",
@@ -1032,7 +1032,7 @@
     "organizer_names": [
       "prime entertainment GmbH"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8094856",
+    "ticketnetwork_url": "",
     "genre": "Rock"
   }
 ]

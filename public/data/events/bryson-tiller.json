@@ -1283,11 +1283,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8018102",
-        "url": "https://www.ticketnetwork.com/en/p/8018102",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8018102",
@@ -1306,7 +1306,7 @@
     ],
     "ticket_limit": 6,
     "genre": "Hip-Hop/Rap",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8018102",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8018102/Bryson-Tiller-tickets-Mon-Dec-7-2026-O2-Arena-London"
   },
   {
@@ -1375,7 +1375,7 @@
         "event_id": "8090582",
         "url": "https://www.ticketnetwork.com/en/p/8090582",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       }
     },
@@ -1508,7 +1508,7 @@
         "event_id": "8173262",
         "url": "https://www.ticketnetwork.com/en/p/8173262",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       }
     },

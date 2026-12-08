@@ -1230,6 +1230,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408065",
+        "url": "https://www.ticketnetwork.com/en/p/8408065",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G6CHF_1IZ",
@@ -1239,7 +1246,8 @@
       "KENNEDY STREET ENTS LTD"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408065"
   },
   {
     "id": "tm-10cc-2027-stockton-on-tees-g5vhz_2zfodiq",

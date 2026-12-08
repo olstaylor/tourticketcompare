@@ -435,5 +435,59 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8306709",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8306709/Illenium-tickets-Fri-Dec-11-2026-Dobson-Ice-Arena"
+  },
+  {
+    "id": "tm-illenium-2027-stateline-11ayvpotu_ozvu",
+    "artist_slug": "illenium",
+    "artist_name": "ILLENIUM",
+    "event_name": "Elevation Festival: Tahoe - 2 Day Ticket",
+    "city": "Stateline",
+    "country": "United States Of America",
+    "venue": "Tahoe Blue Event Center",
+    "datetime_iso": "2027-03-13T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "170065829359838C",
+    "ticketmaster_url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065829359838C",
+        "discovery_event_id": "11AYvPOtu_Ozvu",
+        "url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "11AYvPOtu_Ozvu",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
   }
 ]

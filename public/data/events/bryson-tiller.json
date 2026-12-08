@@ -1276,11 +1276,11 @@
         "availability_status": "not_checked"
       },
       "stubhub-international": {
-        "event_id": "107258138",
-        "url": "https://www.stubhub.ie/bryson-tiller-tickets-london-the-o2-arena-7-12-2026/event/107258138",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
         "event_id": null,
@@ -1300,7 +1300,7 @@
     "ticketmaster_discovery_event_id": "17u8v0G6GkCB7Og",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/bryson-tiller-tickets-london-the-o2-arena-7-12-2026/event/107258138",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LNM - VIP NATION UK"
     ],
@@ -1368,7 +1368,7 @@
         "event_id": "107265080",
         "url": "https://www.stubhub.ie/bryson-tiller-tickets-birmingham-bp-pulse-live-9-12-2026/event/107265080",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticketnetwork": {

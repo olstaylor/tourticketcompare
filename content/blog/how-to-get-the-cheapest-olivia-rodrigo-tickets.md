@@ -31,7 +31,7 @@ TourTicketCompare tracks 50 upcoming Olivia Rodrigo dates. 29 had a recent price
 
 Each figure is that site's lowest listed price for that one date, in US dollars, captured between 1 December, 05:01 UTC and 1 December, 05:13 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 
-Vivid Seats had a price for 29 of these dates and TicketNetwork for 29. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 5, so the cheaper site changes from date to date.
+Vivid Seats had a price for 29 of these dates and TicketNetwork for 29. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 5, so the same site is lower on every date in the table where both list a price.
 
 ## How prices moved before shows that have played
 

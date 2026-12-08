@@ -1,0 +1,62 @@
+name: Price history weekly backup
+
+# Weekly off-platform copy of the price history (owner brief 2026-12-08).
+#
+# D1 Time Travel only restores about 30 days, and provider_pricing_daily cannot
+# be re-collected. Once a week this reads (SELECT only) the price history tables
+# and keeps gzipped NDJSON + a manifest with row counts and checksums as a
+# GitHub release asset (kept indefinitely) and a workflow artifact. Changes,
+# prunes and deletes nothing in D1, and writes nothing to the repository.
+
+on:
+  schedule:
+    - cron: '23 6 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-history-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    if: github.repository == 'olstaylor/tourticketcompare'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Self-test
+        run: node scripts/export-price-history.mjs --self-test
+
+      - name: Export price history tables
+        run: node scripts/export-price-history.mjs --out "$RUNNER_TEMP/price-history-backup"
+
+      - name: Keep as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: price-history-backup
+          path: ${{ runner.temp }}/price-history-backup
+          retention-days: 90
+
+      - name: Keep as release assets
+        run: |
+          TAG="price-history-backup-$(date -u +%Y-%m-%d)"
+          cd "$RUNNER_TEMP/price-history-backup"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "Price history backup $(date -u +%Y-%m-%d)" --notes "Weekly export of the D1 price history tables. See manifest.json for row counts and checksums." 
+          gh release upload "$TAG" ./*.gz manifest.json --clobber
+          cat manifest.json

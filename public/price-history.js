@@ -216,6 +216,30 @@
       });
   });
 
+  // "Email me if it drops": opens the same panel (which holds the sign-up
+  // form) and puts the cursor in the email box, so the ask is one tap away
+  // instead of behind "Show price history".
+  document.addEventListener("click", function (event) {
+    var button = event.target && event.target.closest ? event.target.closest("[data-price-history-alert]") : null;
+    if (!button) return;
+    var wrap = button.closest("[data-price-history]");
+    var toggle = wrap && wrap.querySelector("[data-price-history-toggle]");
+    if (!toggle) return;
+    if (toggle.getAttribute("aria-expanded") !== "true") toggle.click();
+    var form = wrap.querySelector("form[data-price-alert-interest]");
+    if (!form) return;
+    form.hidden = false;
+    var email = form.querySelector('input[name="email"]');
+    if (email) {
+      try { email.focus({ preventScroll: false }); } catch (error) { email.focus(); }
+    }
+    if (window.ttcAnalytics) window.ttcAnalytics.send("event_expand", {
+      artistSlug: String(wrap.dataset.priceHistoryArtist || ""),
+      showId: String(wrap.dataset.priceHistory || ""),
+      panel: "price_alert_button"
+    });
+  });
+
   document.addEventListener("submit", function (event) {
     var form = event.target && event.target.closest ? event.target.closest("form[data-price-alert-interest]") : null;
     if (!form) return;

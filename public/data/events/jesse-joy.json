@@ -1892,5 +1892,59 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370609",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8370609/Jesse-Joy-tickets-Fri-Sep-17-2027-The-Theater-at-Virgin-Hotels-Las-Vegas"
+  },
+  {
+    "id": "tm-jesse-joy-2027-el-paso-vvg1yz_b64lja0",
+    "artist_slug": "jesse-joy",
+    "artist_name": "Jesse & Joy",
+    "event_name": "Jesse & Joy - El Amor De Mexico",
+    "city": "El Paso",
+    "country": "United States Of America",
+    "venue": "Abraham Chavez Theatre",
+    "datetime_iso": "2027-04-26T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C006581D5AE6264",
+    "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006581D5AE6264",
+        "discovery_event_id": "vvG1YZ_b64lJa0",
+        "url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_b64lJa0",
+    "timezone": "America/Denver",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T17:00:00Z"
   }
 ]

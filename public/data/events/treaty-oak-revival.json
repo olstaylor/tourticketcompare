@@ -2398,5 +2398,59 @@
         "end": "2026-12-11T09:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-glasgow-g5dzz_b6nafit",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "O2 Academy Glasgow",
+    "datetime_iso": "2027-11-09T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3E006581EA148A29",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006581EA148A29",
+        "discovery_event_id": "G5dzZ_b6nAFIt",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_b6nAFIt",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
   }
 ]

@@ -159,5 +159,58 @@
       }
     ],
     "genre": "Country"
+  },
+  {
+    "id": "tm-luke-bryan-2027-mescalero-vvg1yz_3njdlgr",
+    "artist_slug": "luke-bryan",
+    "artist_name": "Luke Bryan",
+    "event_name": "Luke Bryan",
+    "city": "Mescalero",
+    "country": "United States Of America",
+    "venue": "Inn of the Mountain Gods Resort and Casino",
+    "datetime_iso": "2027-02-07T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C006528DC0EBD5E",
+    "ticketmaster_url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-02-06-2027/event/0C006528DC0EBD5E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-02-06-2027/event/0C006528DC0EBD5E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006528DC0EBD5E",
+        "discovery_event_id": "vvG1YZ_3Njdlgr",
+        "url": "https://www.ticketmaster.com/luke-bryan-mescalero-new-mexico-02-06-2027/event/0C006528DC0EBD5E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_3Njdlgr",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

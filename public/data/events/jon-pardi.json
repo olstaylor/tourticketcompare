@@ -991,5 +991,275 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8382468",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8382468/Jon-Pardi-tickets-Thu-Dec-17-2026-The-Truth"
+  },
+  {
+    "id": "tm-jon-pardi-2027-university-park-vv1aezkpvgkdoqqdh",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
+    "city": "University Park",
+    "country": "United States Of America",
+    "venue": "Bryce Jordan Center",
+    "datetime_iso": "2027-04-16T23:00:00Z",
+    "tour_name": "Gamblin' Man Tour 2027",
+    "ticketmaster_event_id": "02006581E075DEFC",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006581E075DEFC",
+        "discovery_event_id": "vv1AeZkpvGkdOqqDH",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZkpvGkdOqqDH",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-jon-pardi-2027-portland-vv1avzkpvgkdk_ulu",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Cross Insurance Arena",
+    "datetime_iso": "2027-04-29T23:00:00Z",
+    "tour_name": "Gamblin' Man Tour 2027",
+    "ticketmaster_event_id": "01006581D364DAF6",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006581D364DAF6",
+        "discovery_event_id": "vv1AvZkpvGkdK_ulU",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZkpvGkdK_ulU",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-jon-pardi-2027-eugene-vvg1hz_bkqxkix",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
+    "city": "Eugene",
+    "country": "United States Of America",
+    "venue": "Matthew Knight Arena",
+    "datetime_iso": "2027-05-08T02:00:00Z",
+    "tour_name": "Gamblin' Man Tour 2027",
+    "ticketmaster_event_id": "0F0065819A893B22",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F0065819A893B22",
+        "discovery_event_id": "vvG1HZ_bkQxKix",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_bkQxKix",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-jon-pardi-2027-estero-vvg1vz_b6mom_a",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour",
+    "city": "Estero",
+    "country": "United States Of America",
+    "venue": "Hertz Arena",
+    "datetime_iso": "2027-06-05T23:00:00Z",
+    "tour_name": "Gamblin' Man Tour",
+    "ticketmaster_event_id": "0D006581F782E645",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006581F782E645",
+        "discovery_event_id": "vvG1VZ_b6MOm_A",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_b6MOm_A",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-jon-pardi-2027-hollywood-vvg1vz_bctwnsx",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour",
+    "city": "Hollywood",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live",
+    "datetime_iso": "2027-06-07T00:00:00Z",
+    "tour_name": "Gamblin' Man Tour",
+    "ticketmaster_event_id": "0D006583A9CAAC7E",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006583A9CAAC7E",
+        "discovery_event_id": "vvG1VZ_bCtwnsX",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_bCtwnsX",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
   }
 ]

@@ -2485,5 +2485,59 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373810",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373810/Rod-Stewart-tickets-Sun-Mar-21-2027-Rupp-Arena-At-Central-Bank-Center"
+  },
+  {
+    "id": "tm-rod-stewart-2027-paso-robles-vv1aazkpegkeybzdr",
+    "artist_slug": "rod-stewart",
+    "artist_name": "Rod Stewart",
+    "event_name": "Rod Stewart",
+    "city": "Paso Robles",
+    "country": "United States Of America",
+    "venue": "Vina Robles Amphitheatre",
+    "datetime_iso": "2027-08-16T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "09006582B0EB8EDE",
+    "ticketmaster_url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006582B0EB8EDE",
+        "discovery_event_id": "vv1AaZkpeGkeYBzDr",
+        "url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYBzDr",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
   }
 ]

@@ -1899,5 +1899,111 @@
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402531",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402531/Ella-Langley-tickets-Sat-Jun-12-2027-Little-Caesars-Arena"
+  },
+  {
+    "id": "tm-ella-langley-2027-dublin-1kkzvpotga27tzg",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley: The Dandelion Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "3Arena",
+    "datetime_iso": "2027-08-19T17:30:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "180065829F13F00C",
+    "ticketmaster_url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-19-08-2027/event/180065829F13F00C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-19-08-2027/event/180065829F13F00C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "180065829F13F00C",
+        "discovery_event_id": "1kkZvPOtGA27TZG",
+        "url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-19-08-2027/event/180065829F13F00C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kkZvPOtGA27TZG",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-dublin-1abzkpegkewch4m",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley: The Dandelion Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "3Arena",
+    "datetime_iso": "2027-08-20T17:30:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "18006582BD39B56E",
+    "ticketmaster_url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-20-08-2027/event/18006582BD39B56E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-20-08-2027/event/18006582BD39B56E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "18006582BD39B56E",
+        "discovery_event_id": "1AbZkpeGkeWCh4m",
+        "url": "https://www.ticketmaster.ie/ella-langley-the-dandelion-tour-dublin-20-08-2027/event/18006582BD39B56E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AbZkpeGkeWCh4m",
+    "timezone": "Europe/London",
+    "status": "on-sale"
   }
 ]

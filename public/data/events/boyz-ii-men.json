@@ -1094,5 +1094,113 @@
     ],
     "ticket_limit": 8,
     "genre": "R&B"
+  },
+  {
+    "id": "tm-boyz-ii-men-2027-chandler-1a_zk4zgkeyqcj0",
+    "artist_slug": "boyz-ii-men",
+    "artist_name": "Boyz II Men",
+    "event_name": "Boyz II Men",
+    "city": "Chandler",
+    "country": "United States Of America",
+    "venue": "The Showroom at Wild Horse Pass",
+    "datetime_iso": "2027-03-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "19006578B074E724",
+    "ticketmaster_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-05-2027/event/19006578B074E724",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-05-2027/event/19006578B074E724",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006578B074E724",
+        "discovery_event_id": "1A_Zk4zGkeYqCj0",
+        "url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-05-2027/event/19006578B074E724",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4zGkeYqCj0",
+    "timezone": "America/Phoenix",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T17:00:00Z"
+  },
+  {
+    "id": "tm-boyz-ii-men-2027-chandler-1a_zk4zgkeylxq1",
+    "artist_slug": "boyz-ii-men",
+    "artist_name": "Boyz II Men",
+    "event_name": "Boyz II Men",
+    "city": "Chandler",
+    "country": "United States Of America",
+    "venue": "The Showroom at Wild Horse Pass",
+    "datetime_iso": "2027-03-07T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "19006578B07FE74A",
+    "ticketmaster_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-06-2027/event/19006578B07FE74A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-06-2027/event/19006578B07FE74A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006578B07FE74A",
+        "discovery_event_id": "1A_Zk4zGkeYLXq1",
+        "url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-06-2027/event/19006578B07FE74A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4zGkeYLXq1",
+    "timezone": "America/Phoenix",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T17:00:00Z"
   }
 ]

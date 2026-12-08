@@ -217,6 +217,7 @@
     "prices:rollup:daily:apply": "node scripts/rollup-provider-pricing-daily.mjs --apply",
     "prices:rollup:daily:self-test": "node scripts/rollup-provider-pricing-daily.mjs --self-test",
     "test:prices-rollup": "node --no-warnings scripts/rollup-provider-pricing-daily.test.mjs",
+    "prices:export:self-test": "node scripts/export-price-history.mjs --self-test",
     "prices:event-dates:backfill": "node scripts/backfill-pricing-event-dates.mjs",
     "prices:event-dates:backfill:self-test": "node scripts/backfill-pricing-event-dates.mjs --self-test",
     "prices:freshness:check": "node scripts/check-price-snapshot-freshness.mjs",

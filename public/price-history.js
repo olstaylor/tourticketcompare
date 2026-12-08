@@ -141,8 +141,24 @@
     box.hidden = false;
   }
 
+  // replaceChildren() detaches the sign-up form, which drops focus from the
+  // email box if the visitor is already typing. Remember the focused field and
+  // caret and restore them once the form is back in the panel.
+  function keepFocus(form) {
+    var active = document.activeElement;
+    if (!form || !active || !form.contains(active)) return function () {};
+    var start = null;
+    var end = null;
+    try { start = active.selectionStart; end = active.selectionEnd; } catch (error) { /* not a text field */ }
+    return function () {
+      try { active.focus({ preventScroll: true }); } catch (error) { active.focus(); }
+      if (start !== null) { try { active.setSelectionRange(start, end); } catch (error) { /* ignore */ } }
+    };
+  }
+
   function renderPriceHistory(panel, wrap, data) {
     var interest = panel.querySelector("form[data-price-alert-interest]");
+    var restoreFocus = keepFocus(interest);
     offerTarget(interest, data);
     panel.replaceChildren();
     var rendered = 0;
@@ -175,6 +191,7 @@
     if (interest) {
       interest.hidden = false;
       panel.appendChild(interest);
+      restoreFocus();
     }
   }
 
@@ -206,14 +223,40 @@
       .then(function (response) { if (!response.ok) throw new Error("history_unavailable"); return response.json(); })
       .then(function (data) { renderPriceHistory(panel, wrap, data); })
       .catch(function () {
+        var restoreFocus = keepFocus(interest);
         panel.replaceChildren();
         appendText(panel, "p", "Price history isn't available right now.", "disclosure-note");
         if (interest) {
           interest.hidden = false;
           panel.appendChild(interest);
+          restoreFocus();
         }
         wrap.dataset.priceHistoryLoaded = "";
       });
+  });
+
+  // "Email me if it drops": opens the same panel (which holds the sign-up
+  // form) and puts the cursor in the email box, so the ask is one tap away
+  // instead of behind "Show price history".
+  document.addEventListener("click", function (event) {
+    var button = event.target && event.target.closest ? event.target.closest("[data-price-history-alert]") : null;
+    if (!button) return;
+    var wrap = button.closest("[data-price-history]");
+    var toggle = wrap && wrap.querySelector("[data-price-history-toggle]");
+    if (!toggle) return;
+    if (toggle.getAttribute("aria-expanded") !== "true") toggle.click();
+    var form = wrap.querySelector("form[data-price-alert-interest]");
+    if (!form) return;
+    form.hidden = false;
+    var email = form.querySelector('input[name="email"]');
+    if (email) {
+      try { email.focus({ preventScroll: false }); } catch (error) { email.focus(); }
+    }
+    if (window.ttcAnalytics) window.ttcAnalytics.send("event_expand", {
+      artistSlug: String(wrap.dataset.priceHistoryArtist || ""),
+      showId: String(wrap.dataset.priceHistory || ""),
+      panel: "price_alert_button"
+    });
   });
 
   document.addEventListener("submit", function (event) {

@@ -4,6 +4,7 @@ seo_title: "How often do ticket prices change?"
 description: "For about 1,200 US shows, the lowest resale listing jumped or fell by a fifth overnight at least once at about half of them."
 summary: "Across about 1,200 US concerts tracked daily from September to early November 2026, the lowest listed resale price was unchanged on most days, but at 47% to 68% of shows (depending on the site) it moved by a fifth or more overnight at least once. At 18% to 28% of shows the highest daily low was at least double the lowest."
 date: 2026-11-06
+updated: 2026-12-08
 status: published
 tags:
   - tour-data
@@ -36,7 +37,7 @@ No single artist made up more than about 10% of any site's shows. Sites list dif
 Vivid Seats, lowest listed price at the last check of the day (days in UTC):
 
 - **Gracie Abrams, Inglewood, 19 December 2026.** About $90 on 1 September 2026, down to $32 on 23 October.
-- **Gracie Abrams, Oakland, 6 December 2026.** About $99 on 2 September 2026, down to $33 on 31 October.
+- **Gracie Abrams, Oakland (show held 6 December 2026).** It was about $99 on 2 September 2026, down to $33 on 31 October.
 
 Those two fell, but big moves went both ways. A price that drops overnight can come back the next day.
 

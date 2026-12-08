@@ -55,6 +55,7 @@
     "test:edge-cache": "node scripts/edge-cache.test.mjs",
     "test:data-stories": "node scripts/data-stories.test.mjs",
     "test:onsale-snapshot": "node scripts/onsale-snapshot.test.mjs",
+    "test:press-pitch-rules": "node scripts/press-pitch-rules.test.mjs",
     "test:price-drops": "node scripts/price-drop-posts.test.mjs",
     "test:cheapest-guide": "node scripts/cheapest-guide.test.mjs",
     "cheapest-guide:build": "node scripts/build-cheapest-guide.mjs",

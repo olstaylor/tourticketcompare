@@ -68,6 +68,7 @@ export const STEPS = [
   { id: "prices:rollup:daily:self-test",          lane: "units",  run: "npm run prices:rollup:daily:self-test" },
   { id: "test:prices-rollup",                     lane: "units",  run: "npm run test:prices-rollup" },
   { id: "prices:event-dates:backfill:self-test",  lane: "units",  run: "npm run prices:event-dates:backfill:self-test" },
+  { id: "prices:export:self-test",                lane: "units",  run: "npm run prices:export:self-test" },
   { id: "prices:freshness:self-test",             lane: "units",  run: "node scripts/check-price-snapshot-freshness.mjs --self-test" },
   { id: "automation:health:self-test",            lane: "units",  run: "npm run automation:health:self-test" },
   { id: "audit-window:self-test",                 lane: "units",  run: "node scripts/audit-window-status.mjs --self-test" },

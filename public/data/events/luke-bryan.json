@@ -48,11 +48,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "8259472",
+        "url": "https://www.ticketnetwork.com/en/p/8259472",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -65,7 +65,7 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_Gw6BflY",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8259472",
     "ticketliquidator_url": "",
     "genre": "Country",
     "ticketmaster_status_code": "rescheduled",
@@ -204,12 +204,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8385129",
+        "url": "https://www.ticketnetwork.com/en/p/8385129",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_3Njdlgr",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8385129"
   }
 ]

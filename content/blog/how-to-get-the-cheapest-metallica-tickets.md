@@ -1,10 +1,10 @@
 ---
 title: "How to get the cheapest Metallica tickets"
 seo_title: "Cheapest Metallica tickets"
-description: "The lowest listed Metallica prices on 1 December 2026, which sellers list each date, and how prices moved before 5 shows that have already played."
-summary: "Metallica ticket prices by date and site on 1 December 2026, and what prices did before 5 shows that have already played."
-date: 2026-12-01
-status: draft
+description: "The lowest listed Metallica prices on 8 December 2026, which sellers list each date, and how prices moved before 5 shows that have already played."
+summary: "Metallica ticket prices by date and site on 8 December 2026, and what prices did before 5 shows that have already played."
+date: 2026-12-08
+status: published
 tags:
   - tour-data
   - ticket-prices
@@ -15,23 +15,23 @@ related_guides:
   - when-is-the-best-time-to-buy-concert-tickets
 ---
 
-On 1 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for Metallica was $69 on TicketNetwork, for Fayetteville on 26 May 2027. Before 5 Metallica shows that have already played, a site's lowest price two days out was lower than a month out in 7 of 8 comparisons and higher in 1. This page sets out both.
+On 8 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for Metallica was $64.40 on TicketNetwork, for Fayetteville on 26 May 2027. Before 5 Metallica shows that have already played, a site's lowest price two days out was lower than a month out in 7 of 8 comparisons and higher in 1. This page sets out both.
 
-## Cheapest dates on 1 December 2026
+## Cheapest dates on 8 December 2026
 
-TourTicketCompare tracks 24 upcoming Metallica dates. 24 had a recent price on Vivid Seats or TicketNetwork on 1 December 2026. The five with the lowest figure on either site:
+TourTicketCompare tracks 24 upcoming Metallica dates. 24 had a recent price on Vivid Seats or TicketNetwork on 8 December 2026. The five with the lowest figure on either site:
 
 | Date | City | Venue | Vivid Seats | TicketNetwork |
 |---|---|---|---|---|
-| 26 May 2027 | [Fayetteville](/artists/metallica/tickets/fayetteville-united-states) | Donald W. Reynolds Razorback Stadium | none listed | $69 |
-| 29 May 2027 | [Kansas City](/artists/metallica/tickets/kansas-city-united-states) | Arrowhead Stadium | $87 | $80.50 |
-| 8 June 2027 | [Orchard Park](/artists/metallica/tickets/orchard-park-united-states) | Highmark Stadium | $97 | $88.55 |
-| 15 June 2027 | [Cleveland](/artists/metallica/tickets/cleveland-united-states) | Huntington Bank Field | $90 | $98.90 |
-| 5 June 2027 | [Indianapolis](/artists/metallica/tickets/indianapolis-united-states) | Lucas Oil Stadium | $123 | $113.85 |
+| 26 May 2027 | [Fayetteville](/artists/metallica/tickets/fayetteville-united-states) | Donald W. Reynolds Razorback Stadium | none listed | $64.40 |
+| 29 May 2027 | [Kansas City](/artists/metallica/tickets/kansas-city-united-states) | Arrowhead Stadium | $87 | $78.20 |
+| 8 June 2027 | [Orchard Park](/artists/metallica/tickets/orchard-park-united-states) | Highmark Stadium | $95 | $86.25 |
+| 15 June 2027 | [Cleveland](/artists/metallica/tickets/cleveland-united-states) | Huntington Bank Field | $97 | $88.55 |
+| 5 June 2027 | [Indianapolis](/artists/metallica/tickets/indianapolis-united-states) | Lucas Oil Stadium | $123 | $103.50 |
 
-Each figure is that site's lowest listed price for that one date, in US dollars, captured between 1 December, 05:01 UTC and 1 December, 05:13 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
+Each figure is that site's lowest listed price for that one date, in US dollars, captured between 8 December, 03:26 UTC and 8 December, 07:43 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 
-Vivid Seats had a price for 23 of these dates and TicketNetwork for 24. In the table, Vivid Seats is lower on 1 date and TicketNetwork on 3, so the cheaper site changes from date to date.
+Vivid Seats had a price for 23 of these dates and TicketNetwork for 24. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 4, so the cheaper site changes from date to date.
 
 ## How prices moved before shows that have played
 

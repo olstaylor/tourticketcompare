@@ -1,10 +1,10 @@
 {
   "artistSlug": "metallica",
   "artist": "Metallica",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-08",
   "currency": "USD",
-  "capturedFrom": "2026-12-01T05:01:00Z",
-  "capturedTo": "2026-12-01T05:13:00Z",
+  "capturedFrom": "2026-12-08T03:26:00Z",
+  "capturedTo": "2026-12-08T07:43:00Z",
   "pricePath": "/artists/metallica/ticket-prices",
   "current": {
     "pricedDates": 24,
@@ -14,7 +14,7 @@
       {
         "eventId": "tm-metallica-2027-fayetteville-g5viz_om30atl",
         "vividSeats": null,
-        "ticketNetwork": 69,
+        "ticketNetwork": 64.4,
         "city": "Fayetteville",
         "country": "United States Of America",
         "venue": "Donald W. Reynolds Razorback Stadium",
@@ -23,7 +23,7 @@
       {
         "eventId": "tm-metallica-2027-kansas-city-vv17bz_3gkwemfok",
         "vividSeats": 87,
-        "ticketNetwork": 80.5,
+        "ticketNetwork": 78.2,
         "city": "Kansas City",
         "country": "United States Of America",
         "venue": "Arrowhead Stadium",
@@ -31,8 +31,8 @@
       },
       {
         "eventId": "tm-metallica-2027-orchard-park-vv17gz_3gktmreup",
-        "vividSeats": 97,
-        "ticketNetwork": 88.55,
+        "vividSeats": 95,
+        "ticketNetwork": 86.25,
         "city": "Orchard Park",
         "country": "United States Of America",
         "venue": "Highmark Stadium",
@@ -40,8 +40,8 @@
       },
       {
         "eventId": "tm-metallica-2027-cleveland-vv17fz_3gkdywngg",
-        "vividSeats": 90,
-        "ticketNetwork": 98.9,
+        "vividSeats": 97,
+        "ticketNetwork": 88.55,
         "city": "Cleveland",
         "country": "United States Of America",
         "venue": "Huntington Bank Field",
@@ -50,7 +50,7 @@
       {
         "eventId": "tm-metallica-2027-indianapolis-vv17fz_3gktr8lni",
         "vividSeats": 123,
-        "ticketNetwork": 113.85,
+        "ticketNetwork": 103.5,
         "city": "Indianapolis",
         "country": "United States Of America",
         "venue": "Lucas Oil Stadium",
@@ -90,8 +90,7 @@
     "note": "The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
   },
   "sql": {
-    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-11-30T00:00Z (all rows read were verified 1 Dec 2026 05:00-05:14 UTC), shows after 2026-12-01 only, low_price >= 10 (MIN_PLAUSIBLE_LISTED_PRICE); Vivid Seats and TicketNetwork only; read 1 Dec 2026",
+    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-12-08T00:00Z minus one day, shows after 2026-12-08 only (venue-local), low_price >= 10; Vivid Seats and TicketNetwork only; read 2026-12-08",
     "runUp": "provider_pricing_daily (low_price_last): Vivid Seats + TicketNetwork, USD, shows before 2026-11-21; isolated spikes dropped (functions/_price-outliers.js rule); reading nearest 30 days out within 21-40 days vs nearest 2 days out within 0-4 days; same show, same site"
-  },
-  "status": "draft"
+  }
 }

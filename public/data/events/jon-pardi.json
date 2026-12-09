@@ -1459,5 +1459,59 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407758",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407758/Jon-Pardi-tickets-Sun-Jun-6-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood"
+  },
+  {
+    "id": "tm-jon-pardi-2027-wilkes-barre-vv1aezkpegkdtnoxr",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi: Gamblin' Man Tour 2027",
+    "city": "Wilkes Barre",
+    "country": "United States Of America",
+    "venue": "Mohegan Arena at Casey Plaza",
+    "datetime_iso": "2027-04-30T23:00:00Z",
+    "tour_name": "Gamblin' Man Tour 2027",
+    "ticketmaster_event_id": "02006582E98D189E",
+    "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006582E98D189E",
+        "discovery_event_id": "vv1AeZkpeGkdtNoxr",
+        "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZkpeGkdtNoxr",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
   }
 ]

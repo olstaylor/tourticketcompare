@@ -1915,5 +1915,59 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "stubhub_international_url": "https://www.stubhub.ie/two-door-cinema-club-tickets-halifax-piece-hall-halifax-7-8-2027/event/107685887"
+  },
+  {
+    "id": "tm-two-door-cinema-club-2027-portland-z7r9jz1aaaz7x",
+    "artist_slug": "two-door-cinema-club",
+    "artist_name": "Two Door Cinema Club",
+    "event_name": "Two Door Cinema Club",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-17T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAz7x",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAz7x",
+        "discovery_event_id": "Z7r9jZ1AAAz7x",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAz7x",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T20:00:00Z"
   }
 ]

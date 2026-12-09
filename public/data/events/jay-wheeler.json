@@ -105,11 +105,11 @@
         "availability_status": "not_checked"
       },
       "stubhub-international": {
-        "event_id": "107671915",
-        "url": "https://www.stubhub.ie/jay-wheeler-tickets-valencia-roig-arena-8-12-2026/event/107671915",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
         "event_id": "8387801",
@@ -129,7 +129,7 @@
     "ticketmaster_discovery_event_id": "Z698xZ2qZ16v4e4U-v",
     "timezone": "Europe/Madrid",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/jay-wheeler-tickets-valencia-roig-arena-8-12-2026/event/107671915",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION ESPAÑA ETERNAL WAVES SL"
     ],
@@ -189,7 +189,7 @@
         "event_id": "107671917",
         "url": "https://www.stubhub.ie/jay-wheeler-tickets-bilbao-bilbao-arena-miribilla-10-12-2026/event/107671917",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -254,7 +254,7 @@
         "event_id": "107671918",
         "url": "https://www.stubhub.ie/jay-wheeler-tickets-madrid-movistar-arena-palacio-de-los-deportes-13-12-2026/event/107671918",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -319,7 +319,7 @@
         "event_id": "107670995",
         "url": "https://www.stubhub.ie/jay-wheeler-tickets-barcelona-palau-sant-jordi-19-12-2026/event/107670995",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -398,7 +398,7 @@
         "event_id": "107671870",
         "url": "https://www.stubhub.ie/jay-wheeler-miami-tickets-3-11-2027/event/107671870",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -830,7 +830,7 @@
         "event_id": "107671874",
         "url": "https://www.stubhub.ie/jay-wheeler-brooklyn-tickets-3-24-2027/event/107671874",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1000,7 +1000,7 @@
         "event_id": "107672213",
         "url": "https://www.stubhub.ie/jay-wheeler-boston-tickets-3-27-2027/event/107672213",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1314,7 +1314,7 @@
         "event_id": "107671877",
         "url": "https://www.stubhub.ie/jay-wheeler-houston-tickets-4-7-2027/event/107671877",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1481,7 +1481,7 @@
         "event_id": "107671880",
         "url": "https://www.stubhub.ie/jay-wheeler-orlando-tickets-4-15-2027/event/107671880",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1627,7 +1627,7 @@
         "event_id": "107672154",
         "url": "https://www.stubhub.ie/jay-wheeler-tickets-mexico-city-pepsi-center-wtc-16-5-2027/event/107672154",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },

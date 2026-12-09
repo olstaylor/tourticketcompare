@@ -476,6 +476,13 @@
         "verified": true,
         "last_verified_at": "2026-12-09",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691121",
+        "url": "https://www.stubhub.ie/the-interrupters-orlando-tickets-3-28-2027/event/107691121",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_3GkDWDk5A",
@@ -495,7 +502,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/the-interrupters-orlando-tickets-3-28-2027/event/107691121"
   },
   {
     "id": "tm-the-interrupters-2027-atlanta-vvg1zz_3dh5hjb",
@@ -721,7 +729,7 @@
         "event_id": "107669193",
         "url": "https://www.stubhub.ie/the-interrupters-brooklyn-tickets-4-4-2027/event/107669193",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1361,7 +1369,7 @@
         "event_id": "107691143",
         "url": "https://www.stubhub.ie/the-interrupters-chicago-tickets-4-17-2027/event/107691143",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1780,6 +1788,13 @@
         "verified": true,
         "last_verified_at": "2026-12-09",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691158",
+        "url": "https://www.stubhub.ie/the-interrupters-anaheim-tickets-5-2-2027/event/107691158",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1Fe8vPG33pZ72Fk7",
@@ -1803,7 +1818,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/the-interrupters-anaheim-tickets-5-2-2027/event/107691158"
   },
   {
     "id": "tm-the-interrupters-2027-san-diego-vvg1iz_4zg9ez5",
@@ -1938,7 +1954,7 @@
         "event_id": "107679853",
         "url": "https://www.stubhub.ie/the-interrupters-tickets-london-the-roundhouse-1-6-2027/event/107679853",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "ticketnetwork": {

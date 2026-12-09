@@ -358,6 +358,13 @@
         "verified": true,
         "last_verified_at": "2026-12-09",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691043",
+        "url": "https://www.stubhub.ie/treaty-oak-revival-newark-tickets-2-19-2027/event/107691043",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkd0SrQZ",
@@ -392,7 +399,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "stubhub_international_url": "https://www.stubhub.ie/treaty-oak-revival-newark-tickets-2-19-2027/event/107691043"
   },
   {
     "id": "tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5",

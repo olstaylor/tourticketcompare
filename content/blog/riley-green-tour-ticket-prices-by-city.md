@@ -1,10 +1,10 @@
 ---
 title: "Riley Green tour tickets: listed prices city by city"
 seo_title: "Riley Green tour ticket prices by city"
-description: "Riley Green tour: the next date in 25 cities, $57.50 in Clarkston at the low end, $173.65 in Brandon at the high end."
-summary: "TicketNetwork's lowest listed price for the next Riley Green date in each of 25 cities, each figure with the time it was captured. Snapshots 7 December 2026."
+description: "Riley Green tour: the next date in 25 cities, $60.95 in Dallas at the low end, $180.55 in Brandon at the high end."
+summary: "TicketNetwork's lowest listed price for the next Riley Green date in each of 25 cities, each figure with the time it was captured. Snapshots 8 December 2026."
 date: 2026-10-26
-updated: 2026-12-08
+updated: 2026-12-09
 status: published
 tags:
   - tour-data
@@ -14,37 +14,37 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Riley Green's That's Just Me Tour has 34 dates that TourTicketCompare tracks. In the United States, 25 cities had a recent listed price on TicketNetwork. The next date in Clarkston was listed at $57.50 at the low end, and the next date in Brandon at $173.65 at the high end, 3 times as much. The median city was listed at $80.50.
+Riley Green's That's Just Me Tour has 34 dates that TourTicketCompare tracks. In the United States, 25 cities had a recent listed price on TicketNetwork. The next date in Dallas was listed at $60.95 at the low end, and the next date in Brandon at $180.55 at the high end, 2.9 times as much. The median city was listed at $81.65.
 
 ## Riley Green ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Clarkston](/artists/riley-green/tickets/clarkston-united-states) | 25 June 2027 | Pine Knob Music Theatre | $57.50 | TicketNetwork | 7 December, 22:54 UTC |
-| [Dallas](/artists/riley-green/tickets/dallas-united-states) | 21 May 2027 | Dos Equis Pavilion | $60.95 | TicketNetwork | 7 December, 22:54 UTC |
-| [Tulsa](/artists/riley-green/tickets/tulsa-united-states) | 20 May 2027 | BOK Center | $62.10 | TicketNetwork | 7 December, 22:54 UTC |
-| [Evansville](/artists/riley-green/tickets/evansville-united-states) | 29 July 2027 | Ford Center | $67.85 | TicketNetwork | 7 December, 22:54 UTC |
-| [Maryland Heights](/artists/riley-green/tickets/maryland-heights-united-states) | 30 July 2027 | Hollywood Casino Amphitheater | $71.30 | TicketNetwork | 7 December, 22:54 UTC |
-| [Mansfield](/artists/riley-green/tickets/mansfield-united-states) | 24 July 2027 | Xfinity Center | $75.90 | TicketNetwork | 7 December, 22:54 UTC |
-| [Cincinnati](/artists/riley-green/tickets/cincinnati-united-states) | 24 June 2027 | The Farmer Music Center | $77.05 | TicketNetwork | 7 December, 17:26 UTC |
-| [Knoxville](/artists/riley-green/tickets/knoxville-united-states) | 30 April 2027 | Food City Center | $77.05 | TicketNetwork | 7 December, 22:54 UTC |
-| [Gilford](/artists/riley-green/tickets/gilford-united-states) | 18 June 2027 | BankNH Pavilion | $78.20 | TicketNetwork | 7 December, 22:54 UTC |
-| [Wichita](/artists/riley-green/tickets/wichita-united-states) | 7 May 2027 | INTRUST Bank Arena | $78.20 | TicketNetwork | 7 December, 22:54 UTC |
-| [Seattle](/artists/riley-green/tickets/seattle-united-states) | 2 April 2027 | Climate Pledge Arena | $79.35 | TicketNetwork | 7 December, 22:54 UTC |
-| [Spokane](/artists/riley-green/tickets/spokane-united-states) | 1 April 2027 | Numerica Veterans Arena | $79.35 | TicketNetwork | 7 December, 22:54 UTC |
-| [Raleigh](/artists/riley-green/tickets/raleigh-united-states) | 29 April 2027 | Coastal Credit Union Music Park at Walnut Creek | $80.50 | TicketNetwork | 7 December, 22:54 UTC |
-| [Rogers](/artists/riley-green/tickets/rogers-united-states) | 8 May 2027 | Walmart AMP | $81.65 | TicketNetwork | 7 December, 22:54 UTC |
-| [Allentown](/artists/riley-green/tickets/allentown-united-states) | 16 July 2027 | PPL Center | $83.95 | TicketNetwork | 7 December, 22:54 UTC |
-| [Lafayette](/artists/riley-green/tickets/lafayette-united-states) | 22 May 2027 | Lafayette Cajundome | $86.25 | TicketNetwork | 7 December, 22:54 UTC |
-| [Mount Pleasant](/artists/riley-green/tickets/mount-pleasant-united-states) | 10 June 2027 | Soaring Eagle Casino & Resort | $90.85 | TicketNetwork | 7 December, 22:54 UTC |
-| [Orange Beach](/artists/riley-green/tickets/orange-beach-united-states) | 4 June 2027 | The Wharf Amphitheater | $93.15 | TicketNetwork | 7 December, 22:54 UTC |
-| [Syracuse](/artists/riley-green/tickets/syracuse-united-states) | 15 July 2027 | Empower Federal Credit Union Amphitheater at Lakeview | $100.05 | TicketNetwork | 7 December, 22:54 UTC |
-| [Columbia](/artists/riley-green/tickets/columbia-united-states) | 22 July 2027 | Merriweather Post Pavilion | $102.35 | TicketNetwork | 7 December, 22:54 UTC |
-| [Fort Worth](/artists/riley-green/tickets/fort-worth-united-states) | 6 May 2027 | Ariat Arena | $102.35 | TicketNetwork | 7 December, 22:54 UTC |
-| [Eugene](/artists/riley-green/tickets/eugene-united-states) | 3 April 2027 | Matthew Knight Arena | $105.80 | TicketNetwork | 7 December, 22:54 UTC |
-| [Bethel](/artists/riley-green/tickets/bethel-united-states) | 23 July 2027 | Bethel Woods Center for the Arts | $108.10 | TicketNetwork | 7 December, 22:54 UTC |
-| [Greenville](/artists/riley-green/tickets/greenville-united-states) | 1 May 2027 | Bon Secours Wellness Arena | $128.80 | TicketNetwork | 7 December, 22:54 UTC |
-| [Brandon](/artists/riley-green/tickets/brandon-united-states) | 3 June 2027 | Brandon Amphitheater | $173.65 | TicketNetwork | 7 December, 22:54 UTC |
+| [Dallas](/artists/riley-green/tickets/dallas-united-states) | 21 May 2027 | Dos Equis Pavilion | $60.95 | TicketNetwork | 8 December, 20:30 UTC |
+| [Tulsa](/artists/riley-green/tickets/tulsa-united-states) | 20 May 2027 | BOK Center | $62.10 | TicketNetwork | 8 December, 20:30 UTC |
+| [Evansville](/artists/riley-green/tickets/evansville-united-states) | 29 July 2027 | Ford Center | $67.85 | TicketNetwork | 8 December, 20:30 UTC |
+| [Maryland Heights](/artists/riley-green/tickets/maryland-heights-united-states) | 30 July 2027 | Hollywood Casino Amphitheater | $71.30 | TicketNetwork | 8 December, 20:30 UTC |
+| [Mansfield](/artists/riley-green/tickets/mansfield-united-states) | 24 July 2027 | Xfinity Center | $72.45 | TicketNetwork | 8 December, 20:30 UTC |
+| [Cincinnati](/artists/riley-green/tickets/cincinnati-united-states) | 24 June 2027 | The Farmer Music Center | $77.05 | TicketNetwork | 8 December, 19:26 UTC |
+| [Knoxville](/artists/riley-green/tickets/knoxville-united-states) | 30 April 2027 | Food City Center | $77.05 | TicketNetwork | 8 December, 20:30 UTC |
+| [Gilford](/artists/riley-green/tickets/gilford-united-states) | 18 June 2027 | BankNH Pavilion | $78.20 | TicketNetwork | 8 December, 20:30 UTC |
+| [Wichita](/artists/riley-green/tickets/wichita-united-states) | 7 May 2027 | INTRUST Bank Arena | $78.20 | TicketNetwork | 8 December, 20:30 UTC |
+| [Seattle](/artists/riley-green/tickets/seattle-united-states) | 2 April 2027 | Climate Pledge Arena | $79.35 | TicketNetwork | 8 December, 20:30 UTC |
+| [Spokane](/artists/riley-green/tickets/spokane-united-states) | 1 April 2027 | Numerica Veterans Arena | $79.35 | TicketNetwork | 8 December, 20:30 UTC |
+| [Raleigh](/artists/riley-green/tickets/raleigh-united-states) | 29 April 2027 | Coastal Credit Union Music Park at Walnut Creek | $80.50 | TicketNetwork | 8 December, 20:30 UTC |
+| [Rogers](/artists/riley-green/tickets/rogers-united-states) | 8 May 2027 | Walmart AMP | $81.65 | TicketNetwork | 8 December, 20:30 UTC |
+| [Clarkston](/artists/riley-green/tickets/clarkston-united-states) | 25 June 2027 | Pine Knob Music Theatre | $82.80 | TicketNetwork | 8 December, 20:30 UTC |
+| [Allentown](/artists/riley-green/tickets/allentown-united-states) | 16 July 2027 | PPL Center | $83.95 | TicketNetwork | 8 December, 20:30 UTC |
+| [Lafayette](/artists/riley-green/tickets/lafayette-united-states) | 22 May 2027 | Lafayette Cajundome | $86.25 | TicketNetwork | 8 December, 20:30 UTC |
+| [Mount Pleasant](/artists/riley-green/tickets/mount-pleasant-united-states) | 10 June 2027 | Soaring Eagle Casino & Resort | $90.85 | TicketNetwork | 8 December, 20:30 UTC |
+| [Orange Beach](/artists/riley-green/tickets/orange-beach-united-states) | 4 June 2027 | The Wharf Amphitheater | $93.15 | TicketNetwork | 8 December, 20:30 UTC |
+| [Syracuse](/artists/riley-green/tickets/syracuse-united-states) | 15 July 2027 | Empower Federal Credit Union Amphitheater at Lakeview | $100.05 | TicketNetwork | 8 December, 20:30 UTC |
+| [Columbia](/artists/riley-green/tickets/columbia-united-states) | 22 July 2027 | Merriweather Post Pavilion | $102.35 | TicketNetwork | 8 December, 20:30 UTC |
+| [Fort Worth](/artists/riley-green/tickets/fort-worth-united-states) | 6 May 2027 | Ariat Arena | $102.35 | TicketNetwork | 8 December, 20:30 UTC |
+| [Eugene](/artists/riley-green/tickets/eugene-united-states) | 3 April 2027 | Matthew Knight Arena | $105.80 | TicketNetwork | 8 December, 20:30 UTC |
+| [Bethel](/artists/riley-green/tickets/bethel-united-states) | 23 July 2027 | Bethel Woods Center for the Arts | $108.10 | TicketNetwork | 8 December, 20:30 UTC |
+| [Greenville](/artists/riley-green/tickets/greenville-united-states) | 1 May 2027 | Bon Secours Wellness Arena | $128.80 | TicketNetwork | 8 December, 20:30 UTC |
+| [Brandon](/artists/riley-green/tickets/brandon-united-states) | 3 June 2027 | Brandon Amphitheater | $180.55 | TicketNetwork | 8 December, 20:30 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -54,28 +54,28 @@ Vivid Seats also had a recent listed price for the next date in 22 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Spokane](/artists/riley-green/tickets/spokane-united-states) | 1 April 2027 | Numerica Veterans Arena | $84 | Vivid Seats | 8 December, 01:27 UTC |
-| [Seattle](/artists/riley-green/tickets/seattle-united-states) | 2 April 2027 | Climate Pledge Arena | $96 | Vivid Seats | 8 December, 01:27 UTC |
-| [Eugene](/artists/riley-green/tickets/eugene-united-states) | 3 April 2027 | Matthew Knight Arena | $126 | Vivid Seats | 8 December, 01:27 UTC |
-| [Raleigh](/artists/riley-green/tickets/raleigh-united-states) | 29 April 2027 | Coastal Credit Union Music Park at Walnut Creek | $96 | Vivid Seats | 8 December, 01:27 UTC |
-| [Knoxville](/artists/riley-green/tickets/knoxville-united-states) | 30 April 2027 | Food City Center | $88 | Vivid Seats | 8 December, 01:27 UTC |
-| [Greenville](/artists/riley-green/tickets/greenville-united-states) | 1 May 2027 | Bon Secours Wellness Arena | $147 | Vivid Seats | 8 December, 01:27 UTC |
-| [Wichita](/artists/riley-green/tickets/wichita-united-states) | 7 May 2027 | INTRUST Bank Arena | $79 | Vivid Seats | 8 December, 01:27 UTC |
-| [Rogers](/artists/riley-green/tickets/rogers-united-states) | 8 May 2027 | Walmart AMP | $100 | Vivid Seats | 8 December, 01:27 UTC |
-| [Tulsa](/artists/riley-green/tickets/tulsa-united-states) | 20 May 2027 | BOK Center | $66 | Vivid Seats | 8 December, 01:27 UTC |
-| [Dallas](/artists/riley-green/tickets/dallas-united-states) | 21 May 2027 | Dos Equis Pavilion | $74 | Vivid Seats | 8 December, 01:27 UTC |
-| [Brandon](/artists/riley-green/tickets/brandon-united-states) | 3 June 2027 | Brandon Amphitheater | $143 | Vivid Seats | 8 December, 01:27 UTC |
-| [Orange Beach](/artists/riley-green/tickets/orange-beach-united-states) | 4 June 2027 | The Wharf Amphitheater | $101 | Vivid Seats | 8 December, 01:27 UTC |
-| [Mount Pleasant](/artists/riley-green/tickets/mount-pleasant-united-states) | 10 June 2027 | Soaring Eagle Casino & Resort | $114 | Vivid Seats | 8 December, 01:27 UTC |
-| [Gilford](/artists/riley-green/tickets/gilford-united-states) | 18 June 2027 | BankNH Pavilion | $94 | Vivid Seats | 8 December, 01:27 UTC |
-| [Cincinnati](/artists/riley-green/tickets/cincinnati-united-states) | 24 June 2027 | The Farmer Music Center | $101 | Vivid Seats | 8 December, 01:27 UTC |
-| [Clarkston](/artists/riley-green/tickets/clarkston-united-states) | 25 June 2027 | Pine Knob Music Theatre | $70 | Vivid Seats | 8 December, 01:27 UTC |
-| [Syracuse](/artists/riley-green/tickets/syracuse-united-states) | 15 July 2027 | Empower Federal Credit Union Amphitheater at Lakeview | $78 | Vivid Seats | 8 December, 01:27 UTC |
-| [Allentown](/artists/riley-green/tickets/allentown-united-states) | 16 July 2027 | PPL Center | $105 | Vivid Seats | 8 December, 01:27 UTC |
-| [Columbia](/artists/riley-green/tickets/columbia-united-states) | 22 July 2027 | Merriweather Post Pavilion | $87 | Vivid Seats | 8 December, 01:27 UTC |
-| [Bethel](/artists/riley-green/tickets/bethel-united-states) | 23 July 2027 | Bethel Woods Center for the Arts | $84 | Vivid Seats | 8 December, 01:27 UTC |
-| [Mansfield](/artists/riley-green/tickets/mansfield-united-states) | 24 July 2027 | Xfinity Center | $78 | Vivid Seats | 8 December, 01:27 UTC |
-| [Evansville](/artists/riley-green/tickets/evansville-united-states) | 29 July 2027 | Ford Center | $81 | Vivid Seats | 8 December, 01:27 UTC |
+| [Spokane](/artists/riley-green/tickets/spokane-united-states) | 1 April 2027 | Numerica Veterans Arena | $83 | Vivid Seats | 8 December, 22:27 UTC |
+| [Seattle](/artists/riley-green/tickets/seattle-united-states) | 2 April 2027 | Climate Pledge Arena | $96 | Vivid Seats | 8 December, 22:27 UTC |
+| [Eugene](/artists/riley-green/tickets/eugene-united-states) | 3 April 2027 | Matthew Knight Arena | $126 | Vivid Seats | 8 December, 22:27 UTC |
+| [Raleigh](/artists/riley-green/tickets/raleigh-united-states) | 29 April 2027 | Coastal Credit Union Music Park at Walnut Creek | $95 | Vivid Seats | 8 December, 22:27 UTC |
+| [Knoxville](/artists/riley-green/tickets/knoxville-united-states) | 30 April 2027 | Food City Center | $88 | Vivid Seats | 8 December, 22:27 UTC |
+| [Greenville](/artists/riley-green/tickets/greenville-united-states) | 1 May 2027 | Bon Secours Wellness Arena | $149 | Vivid Seats | 8 December, 22:27 UTC |
+| [Wichita](/artists/riley-green/tickets/wichita-united-states) | 7 May 2027 | INTRUST Bank Arena | $79 | Vivid Seats | 8 December, 22:27 UTC |
+| [Rogers](/artists/riley-green/tickets/rogers-united-states) | 8 May 2027 | Walmart AMP | $97 | Vivid Seats | 8 December, 22:27 UTC |
+| [Tulsa](/artists/riley-green/tickets/tulsa-united-states) | 20 May 2027 | BOK Center | $66 | Vivid Seats | 8 December, 22:27 UTC |
+| [Dallas](/artists/riley-green/tickets/dallas-united-states) | 21 May 2027 | Dos Equis Pavilion | $74 | Vivid Seats | 8 December, 22:27 UTC |
+| [Brandon](/artists/riley-green/tickets/brandon-united-states) | 3 June 2027 | Brandon Amphitheater | $151 | Vivid Seats | 8 December, 22:27 UTC |
+| [Orange Beach](/artists/riley-green/tickets/orange-beach-united-states) | 4 June 2027 | The Wharf Amphitheater | $101 | Vivid Seats | 8 December, 22:27 UTC |
+| [Mount Pleasant](/artists/riley-green/tickets/mount-pleasant-united-states) | 10 June 2027 | Soaring Eagle Casino & Resort | $114 | Vivid Seats | 8 December, 22:27 UTC |
+| [Gilford](/artists/riley-green/tickets/gilford-united-states) | 18 June 2027 | BankNH Pavilion | $94 | Vivid Seats | 8 December, 22:27 UTC |
+| [Cincinnati](/artists/riley-green/tickets/cincinnati-united-states) | 24 June 2027 | The Farmer Music Center | $101 | Vivid Seats | 8 December, 22:27 UTC |
+| [Clarkston](/artists/riley-green/tickets/clarkston-united-states) | 25 June 2027 | Pine Knob Music Theatre | $70 | Vivid Seats | 8 December, 22:27 UTC |
+| [Syracuse](/artists/riley-green/tickets/syracuse-united-states) | 15 July 2027 | Empower Federal Credit Union Amphitheater at Lakeview | $78 | Vivid Seats | 8 December, 22:27 UTC |
+| [Allentown](/artists/riley-green/tickets/allentown-united-states) | 16 July 2027 | PPL Center | $105 | Vivid Seats | 8 December, 22:27 UTC |
+| [Columbia](/artists/riley-green/tickets/columbia-united-states) | 22 July 2027 | Merriweather Post Pavilion | $87 | Vivid Seats | 8 December, 22:27 UTC |
+| [Bethel](/artists/riley-green/tickets/bethel-united-states) | 23 July 2027 | Bethel Woods Center for the Arts | $84 | Vivid Seats | 8 December, 22:27 UTC |
+| [Mansfield](/artists/riley-green/tickets/mansfield-united-states) | 24 July 2027 | Xfinity Center | $78 | Vivid Seats | 8 December, 22:27 UTC |
+| [Evansville](/artists/riley-green/tickets/evansville-united-states) | 29 July 2027 | Ford Center | $79 | Vivid Seats | 8 December, 22:27 UTC |
 
 ## How this was worked out
 

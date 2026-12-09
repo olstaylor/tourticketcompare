@@ -245,7 +245,6 @@ export const OG_CARDS = {
   "/artists/fantasia": {"url":"/og/artists-fantasia.png","alt":"Tickets & tour dates: Fantasia"},
   "/artists/fantasia/ticket-prices": {"url":"/og/artists-fantasia-ticket-prices.png","alt":"Ticket prices: Fantasia"},
   "/artists/feid": {"url":"/og/artists-feid.png","alt":"Tickets & tour dates: FEID"},
-  "/artists/feid/presale": {"url":"/og/artists-feid-presale.png","alt":"Presale: FEID"},
   "/artists/feid/ticket-prices": {"url":"/og/artists-feid-ticket-prices.png","alt":"Ticket prices: FEID"},
   "/artists/feid/tickets/brooklyn-united-states": {"url":"/og/artists-feid-tickets-brooklyn-united-states.png","alt":"Tickets: FEID in Brooklyn"},
   "/artists/feid/tickets/chicago-united-states": {"url":"/og/artists-feid-tickets-chicago-united-states.png","alt":"Tickets: FEID in Chicago"},

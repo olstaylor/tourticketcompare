@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "artistSlug": "pentatonix",
   "artist": "Pentatonix",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-07T17:26:21.647Z",
-  "capturedTo": "2026-12-07T17:26:21.817Z",
+  "capturedFrom": "2026-12-08T17:26:48.996Z",
+  "capturedTo": "2026-12-08T20:55:54.016Z",
   "tourDates": 10,
   "coverage": {
     "marketCities": 10,
@@ -29,7 +29,7 @@
     "localDate": "2026-12-12",
     "price": 25.3,
     "currency": "USD",
-    "capturedAt": "2026-12-07T17:26:21.647Z"
+    "capturedAt": "2026-12-08T17:26:48.996Z"
   },
   "high": {
     "city": "Lubbock",
@@ -39,9 +39,9 @@
     "localDate": "2026-12-17",
     "price": 117.3,
     "currency": "USD",
-    "capturedAt": "2026-12-07T17:26:21.817Z"
+    "capturedAt": "2026-12-08T17:26:49.403Z"
   },
-  "median": 63.825,
+  "median": 64.4,
   "ratio": 4.6,
   "cities": [
     {
@@ -52,19 +52,8 @@
       "localDate": "2026-12-12",
       "price": 25.3,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.647Z",
+      "capturedAt": "2026-12-08T17:26:48.996Z",
       "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
-    },
-    {
-      "city": "Austin",
-      "country": "United States",
-      "venue": "Moody Center ATX",
-      "eventId": "tm-pentatonix-2026-austin-g5diz_8kmjslp",
-      "localDate": "2026-12-15",
-      "price": 43.7,
-      "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.647Z",
-      "path": "/artists/pentatonix/tickets/austin-united-states"
     },
     {
       "city": "Glendale",
@@ -74,19 +63,19 @@
       "localDate": "2026-12-19",
       "price": 46,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.817Z",
+      "capturedAt": "2026-12-08T17:26:49.403Z",
       "path": "/artists/pentatonix/tickets/glendale-united-states"
     },
     {
-      "city": "Nashville",
+      "city": "Austin",
       "country": "United States",
-      "venue": "Bridgestone Arena",
-      "eventId": "tm-pentatonix-2026-nashville-g5viz_8pdi7wi",
-      "localDate": "2026-12-09",
-      "price": 49.45,
+      "venue": "Moody Center ATX",
+      "eventId": "tm-pentatonix-2026-austin-g5diz_8kmjslp",
+      "localDate": "2026-12-15",
+      "price": 52.9,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.647Z",
-      "path": "/artists/pentatonix/tickets/nashville-united-states"
+      "capturedAt": "2026-12-08T17:26:48.996Z",
+      "path": "/artists/pentatonix/tickets/austin-united-states"
     },
     {
       "city": "San Diego",
@@ -94,10 +83,21 @@
       "venue": "Viejas Arena at Aztec Bowl San Diego State University",
       "eventId": "tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb",
       "localDate": "2026-12-20",
-      "price": 57.5,
+      "price": 56.35,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.817Z",
+      "capturedAt": "2026-12-08T17:26:49.403Z",
       "path": "/artists/pentatonix/tickets/san-diego-united-states"
+    },
+    {
+      "city": "Nashville",
+      "country": "United States",
+      "venue": "Bridgestone Arena",
+      "eventId": "tm-pentatonix-2026-nashville-g5viz_8pdi7wi",
+      "localDate": "2026-12-09",
+      "price": 58.65,
+      "currency": "USD",
+      "capturedAt": "2026-12-08T20:55:54.016Z",
+      "path": "/artists/pentatonix/tickets/nashville-united-states"
     },
     {
       "city": "Bossier City",
@@ -107,7 +107,7 @@
       "localDate": "2026-12-13",
       "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.647Z",
+      "capturedAt": "2026-12-08T17:26:48.996Z",
       "path": "/artists/pentatonix/tickets/bossier-city-united-states"
     },
     {
@@ -116,9 +116,9 @@
       "venue": "State Farm Arena",
       "eventId": "tm-pentatonix-2026-atlanta-vvg1zz_8pzyi3r",
       "localDate": "2026-12-10",
-      "price": 78.2,
+      "price": 83.95,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.647Z",
+      "capturedAt": "2026-12-08T17:26:48.996Z",
       "path": "/artists/pentatonix/tickets/atlanta-united-states"
     },
     {
@@ -127,9 +127,9 @@
       "venue": "Kia Forum",
       "eventId": "tm-pentatonix-2026-inglewood-vv1aazkf7gkdi1gsn",
       "localDate": "2026-12-22",
-      "price": 88.55,
+      "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.817Z",
+      "capturedAt": "2026-12-08T17:26:49.403Z",
       "path": "/artists/pentatonix/tickets/inglewood-united-states"
     },
     {
@@ -140,7 +140,7 @@
       "localDate": "2026-12-16",
       "price": 113.85,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.817Z",
+      "capturedAt": "2026-12-08T17:26:49.403Z",
       "path": "/artists/pentatonix/tickets/fort-worth-united-states"
     },
     {
@@ -151,7 +151,7 @@
       "localDate": "2026-12-17",
       "price": 117.3,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:21.817Z",
+      "capturedAt": "2026-12-08T17:26:49.403Z",
       "path": "/artists/pentatonix/tickets/lubbock-united-states"
     }
   ],
@@ -167,7 +167,7 @@
         "localDate": "2026-12-09",
         "price": 48,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/nashville-united-states"
       },
       {
@@ -176,9 +176,9 @@
         "venue": "State Farm Arena",
         "eventId": "tm-pentatonix-2026-atlanta-vvg1zz_8pzyi3r",
         "localDate": "2026-12-10",
-        "price": 67,
+        "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/atlanta-united-states"
       },
       {
@@ -189,7 +189,7 @@
         "localDate": "2026-12-12",
         "price": 29,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
       },
       {
@@ -198,9 +198,9 @@
         "venue": "Brookshire Grocery Arena",
         "eventId": "tm-pentatonix-2026-bossier-city-g5viz_2gyyd_m",
         "localDate": "2026-12-13",
-        "price": 72,
+        "price": 71,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/bossier-city-united-states"
       },
       {
@@ -209,9 +209,9 @@
         "venue": "Moody Center ATX",
         "eventId": "tm-pentatonix-2026-austin-g5diz_8kmjslp",
         "localDate": "2026-12-15",
-        "price": 54,
+        "price": 74,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/austin-united-states"
       },
       {
@@ -222,7 +222,7 @@
         "localDate": "2026-12-17",
         "price": 94,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/lubbock-united-states"
       },
       {
@@ -231,9 +231,9 @@
         "venue": "Desert Diamond Arena",
         "eventId": "tm-pentatonix-2026-glendale-16_zkfdauzauuafa",
         "localDate": "2026-12-19",
-        "price": 53,
+        "price": 55,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/glendale-united-states"
       },
       {
@@ -242,9 +242,9 @@
         "venue": "Kia Forum",
         "eventId": "tm-pentatonix-2026-inglewood-vv1aazkf7gkdi1gsn",
         "localDate": "2026-12-22",
-        "price": 68,
+        "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:38.599Z",
+        "capturedAt": "2026-12-08T22:26:20.459Z",
         "path": "/artists/pentatonix/tickets/inglewood-united-states"
       }
     ]

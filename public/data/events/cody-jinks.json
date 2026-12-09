@@ -974,7 +974,7 @@
     "ticketmaster_event_id": "070065822E8CA43C",
     "ticketmaster_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/cody-jinks-tickets-springfield-illinois-state-fairgrounds-8-17-2027/production/8000058",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
     "last_verified_at": "2026-12-08",
@@ -996,11 +996,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000058,
+        "url": "https://www.vividseats.com/cody-jinks-tickets-springfield-illinois-state-fairgrounds-8-17-2027/production/8000058",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

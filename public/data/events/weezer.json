@@ -954,7 +954,7 @@
     "ticketmaster_event_id": "1F006504BDA453B8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/weezer-london-22-05-2027/event/1F006504BDA453B8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/weezer-london-22-05-2027/event/1F006504BDA453B8",
     "last_verified_at": "2026-11-07",
@@ -976,11 +976,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7387551,
+        "url": "https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

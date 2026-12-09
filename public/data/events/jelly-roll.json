@@ -99,6 +99,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408310",
+        "url": "https://www.ticketnetwork.com/en/p/8408310",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpvGkdOkobR",
@@ -113,6 +120,7 @@
         "start": "2026-12-08T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408310"
   }
 ]

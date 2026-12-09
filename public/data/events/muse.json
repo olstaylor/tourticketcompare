@@ -291,11 +291,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090470",
-        "url": "https://www.ticketnetwork.com/en/p/8090470",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090470",
@@ -319,7 +319,7 @@
       "Live Nation Schweiz AG"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090470",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090470/Muse-tickets-Tue-Dec-8-2026-Hallenstadion-Zurich",
     "stubhub_international_url": "https://www.stubhub.ie/muse-tickets-zurich-hallenstadion-zurich-8-12-2026/event/107431078"
   },

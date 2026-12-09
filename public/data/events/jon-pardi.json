@@ -1039,6 +1039,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407746",
+        "url": "https://www.ticketnetwork.com/en/p/8407746",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkdOqqDH",
@@ -1068,7 +1075,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407746"
   },
   {
     "id": "tm-jon-pardi-2027-portland-vv1avzkpvgkdk_ulu",
@@ -1117,6 +1125,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407747",
+        "url": "https://www.ticketnetwork.com/en/p/8407747",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdK_ulU",
@@ -1145,7 +1160,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407747"
   },
   {
     "id": "tm-jon-pardi-2027-eugene-vvg1hz_bkqxkix",
@@ -1194,6 +1210,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407754",
+        "url": "https://www.ticketnetwork.com/en/p/8407754",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bkQxKix",
@@ -1228,7 +1251,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407754"
   },
   {
     "id": "tm-jon-pardi-2027-estero-vvg1vz_b6mom_a",
@@ -1277,6 +1301,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407756",
+        "url": "https://www.ticketnetwork.com/en/p/8407756",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b6MOm_A",
@@ -1300,7 +1331,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407756"
   },
   {
     "id": "tm-jon-pardi-2027-hollywood-vvg1vz_bctwnsx",
@@ -1349,6 +1381,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407758",
+        "url": "https://www.ticketnetwork.com/en/p/8407758",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCtwnsX",
@@ -1378,6 +1417,7 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407758"
   }
 ]

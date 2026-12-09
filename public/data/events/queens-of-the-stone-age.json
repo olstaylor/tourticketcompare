@@ -55,11 +55,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8370389",
-        "url": "https://www.ticketnetwork.com/en/p/8370389",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17a8v0G6CJ0fP2t",
@@ -71,7 +71,7 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8370389/Queens-of-the-Stone-Age-tickets-Tue-Dec-8-2026-The-Drive-Adelaide",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370389"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-queens-of-the-stone-age-2026-glenorchy-177yv0g6cla9khl",

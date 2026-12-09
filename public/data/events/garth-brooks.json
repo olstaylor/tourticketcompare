@@ -2372,6 +2372,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409967",
+        "url": "https://www.ticketnetwork.com/en/p/8409967",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO1vgD",
@@ -2382,7 +2389,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409967"
   },
   {
     "id": "tm-garth-brooks-2027-raleigh-g5evz_blo5sup",
@@ -2431,6 +2439,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409968",
+        "url": "https://www.ticketnetwork.com/en/p/8409968",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO5sUP",
@@ -2441,6 +2456,7 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409968"
   }
 ]

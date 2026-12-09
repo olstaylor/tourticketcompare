@@ -428,11 +428,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8369706",
-        "url": "https://www.ticketnetwork.com/en/p/8369706",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8369706",
@@ -450,7 +450,7 @@
     ],
     "ticket_limit": 10,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369706",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369706/Dylan-Gossett-tickets-Tue-Dec-8-2026-Festival-Hall-Melbourne"
   },
   {

@@ -10678,11 +10678,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7921671",
-        "url": "https://www.ticketnetwork.com/en/p/7921671",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7921671",
@@ -10703,7 +10703,7 @@
     "status": "on-sale",
     "verification_status": "human_verified",
     "ticketmaster_discovery_event_id": "vvG1HZ_aMovxTY",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7921671",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7921671/Olivia-Rodrigo-tickets-Mon-Dec-7-2026-Climate-Pledge-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/olivia-rodrigo-seattle-tickets-12-7-2026/event/107164282",
     "organizer_names": [
@@ -28631,11 +28631,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8002238",
-        "url": "https://www.ticketnetwork.com/en/p/8002238",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107198460",
@@ -28655,7 +28655,7 @@
     "ticketmaster_discovery_event_id": "G5vYZ_5mq0w7N",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002238",
+    "ticketnetwork_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-oakland-tickets-12-7-2026/event/107198460",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002238/Gracie-Abrams-tickets-Mon-Dec-7-2026-Oakland-Arena",
     "organizer_names": [
@@ -63193,11 +63193,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184430",
-        "url": "https://www.ticketnetwork.com/en/p/8184430",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -63210,7 +63210,7 @@
     "ticketmaster_discovery_event_id": "G5eVZ_2XkFyfh",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184430",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -69915,11 +69915,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8151283",
-        "url": "https://www.ticketnetwork.com/en/p/8151283",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8151283",
@@ -69932,7 +69932,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZdbz",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151283",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8151283/Trivium-tickets-Mon-Dec-7-2026-Penticton-Trade-Convention-Centre",
     "genre": "Rock"
   },
@@ -149951,11 +149951,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7942283",
-        "url": "https://www.ticketnetwork.com/en/p/7942283",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7942283",
@@ -149969,7 +149969,7 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7942283",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7942283/Tommy-Emmanuel-tickets-Mon-Dec-7-2026-Knight-Theatre-at-Levine-Center-for-the-Arts"
   },
   {
@@ -193313,11 +193313,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8369706",
-        "url": "https://www.ticketnetwork.com/en/p/8369706",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8369706",
@@ -193335,7 +193335,7 @@
     ],
     "ticket_limit": 10,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369706",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369706/Dylan-Gossett-tickets-Tue-Dec-8-2026-Festival-Hall-Melbourne"
   },
   {
@@ -217015,11 +217015,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7798135",
-        "url": "https://www.ticketnetwork.com/en/p/7798135",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7798135",
@@ -217039,7 +217039,7 @@
     "ticketmaster_discovery_event_id": "1AfZkoKGkeHFWxy",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7798135",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7798135/Bruno-Mars-tickets-Mon-Dec-7-2026-Estadio-GNP-Seguros-Mexico-City",
     "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-mexico-city-estadio-gnp-seguros-7-12-2026/event/107133106",
     "organizer_names": [
@@ -268984,11 +268984,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214374",
-        "url": "https://www.ticketnetwork.com/en/p/8214374",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214374",
@@ -269001,7 +269001,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZwb9",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214374",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214374/Jonas-Brothers-tickets-Mon-Dec-7-2026-Delta-Center",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -304673,11 +304673,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "8259472",
+        "url": "https://www.ticketnetwork.com/en/p/8259472",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -304690,7 +304690,7 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_Gw6BflY",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8259472",
     "ticketliquidator_url": "",
     "genre": "Country",
     "ticketmaster_status_code": "rescheduled",
@@ -361959,11 +361959,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8370389",
-        "url": "https://www.ticketnetwork.com/en/p/8370389",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17a8v0G6CJ0fP2t",
@@ -361975,7 +361975,7 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8370389/Queens-of-the-Stone-Age-tickets-Tue-Dec-8-2026-The-Drive-Adelaide",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370389"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-queens-of-the-stone-age-2026-glenorchy-177yv0g6cla9khl",
@@ -419742,6 +419742,13 @@
         "verified": true,
         "last_verified_at": "2026-12-08",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8409565",
+        "url": "https://www.ticketnetwork.com/en/p/8409565",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdbZ_pGkgzQvYV",
@@ -419753,7 +419760,8 @@
     ],
     "ticket_limit": 6,
     "genre": "R&B",
-    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-17-6-2027/event/107682843"
+    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-17-6-2027/event/107682843",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409565"
   },
   {
     "id": "tm-leon-bridges-2027-london-1adbz_pgkgzqsyx",
@@ -449894,11 +449902,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090642",
-        "url": "https://www.ticketnetwork.com/en/p/8090642",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090642",
@@ -449918,7 +449926,7 @@
     "ticketmaster_discovery_event_id": "17uOv0G65QatJh8",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090642",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090642/Boy-George-tickets-Tue-Dec-8-2026-Cardiff-International-Arena",
     "organizer_names": [
       "SJM LIMITED (NEW)",
@@ -456187,11 +456195,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090470",
-        "url": "https://www.ticketnetwork.com/en/p/8090470",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090470",
@@ -456215,7 +456223,7 @@
       "Live Nation Schweiz AG"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090470",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090470/Muse-tickets-Tue-Dec-8-2026-Hallenstadion-Zurich",
     "stubhub_international_url": "https://www.stubhub.ie/muse-tickets-zurich-hallenstadion-zurich-8-12-2026/event/107431078"
   },
@@ -483648,6 +483656,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408310",
+        "url": "https://www.ticketnetwork.com/en/p/8408310",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpvGkdOkobR",
@@ -483662,7 +483677,8 @@
         "start": "2026-12-08T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408310"
   },
   {
     "id": "tm-rod-stewart-2027-paso-robles-vv1aazkpegkeybzdr",
@@ -483792,6 +483808,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408304",
+        "url": "https://www.ticketnetwork.com/en/p/8408304",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A-Zk4zGkdqCvr2",
@@ -483816,7 +483839,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408304"
   },
   {
     "id": "tm-leon-bridges-2027-pittsburgh-16pzk4sapza286a2",
@@ -483865,6 +483889,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408813",
+        "url": "https://www.ticketnetwork.com/en/p/8408813",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16pZk4SapZA286A2",
@@ -483892,7 +483923,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408813"
   },
   {
     "id": "tm-ella-langley-2027-dublin-1kkzvpotga27tzg",
@@ -484083,6 +484115,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409967",
+        "url": "https://www.ticketnetwork.com/en/p/8409967",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO1vgD",
@@ -484093,7 +484132,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409967"
   },
   {
     "id": "tm-garth-brooks-2027-raleigh-g5evz_blo5sup",
@@ -484142,6 +484182,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409968",
+        "url": "https://www.ticketnetwork.com/en/p/8409968",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO5sUP",
@@ -484152,7 +484199,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409968"
   },
   {
     "id": "tm-katseye-2027-hamburg-z698xzc2z16vpjf-pf",
@@ -484281,13 +484329,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8385129",
+        "url": "https://www.ticketnetwork.com/en/p/8385129",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_3Njdlgr",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
-    "genre": "Country"
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8385129"
   },
   {
     "id": "tm-treaty-oak-revival-2027-glasgow-g5dzz_b6nafit",
@@ -484544,6 +484600,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407746",
+        "url": "https://www.ticketnetwork.com/en/p/8407746",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkdOqqDH",
@@ -484573,7 +484636,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407746"
   },
   {
     "id": "tm-jon-pardi-2027-portland-vv1avzkpvgkdk_ulu",
@@ -484622,6 +484686,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407747",
+        "url": "https://www.ticketnetwork.com/en/p/8407747",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdK_ulU",
@@ -484650,7 +484721,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407747"
   },
   {
     "id": "tm-jon-pardi-2027-eugene-vvg1hz_bkqxkix",
@@ -484699,6 +484771,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407754",
+        "url": "https://www.ticketnetwork.com/en/p/8407754",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bkQxKix",
@@ -484733,7 +484812,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407754"
   },
   {
     "id": "tm-jon-pardi-2027-estero-vvg1vz_b6mom_a",
@@ -484782,6 +484862,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407756",
+        "url": "https://www.ticketnetwork.com/en/p/8407756",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b6MOm_A",
@@ -484805,7 +484892,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407756"
   },
   {
     "id": "tm-jon-pardi-2027-hollywood-vvg1vz_bctwnsx",
@@ -484854,6 +484942,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407758",
+        "url": "https://www.ticketnetwork.com/en/p/8407758",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCtwnsX",
@@ -484883,7 +484978,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407758"
   },
   {
     "id": "tm-illenium-2027-stateline-11ayvpotu_ozvu",
@@ -485125,6 +485221,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408050",
+        "url": "https://www.ticketnetwork.com/en/p/8408050",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b64lJa0",
@@ -485177,6 +485280,7 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-04-25T05:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408050"
   }
 ]

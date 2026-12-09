@@ -377,7 +377,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B0065198DF86B78",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-08-2026/event/1B0065198DF86B78",
-    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/knoxville-tennessee-knoxville-civic-auditorium-and-coliseum-2026-12-08-7-pm/concert/18542727",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-knoxville-civic-auditorium-12-8-2026/production/7491149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-08-2026/event/1B0065198DF86B78",
@@ -393,11 +393,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18542727,
-        "url": "https://seatgeek.com/chris-tomlin-tickets/knoxville-tennessee-knoxville-civic-auditorium-and-coliseum-2026-12-08-7-pm/concert/18542727",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7491149,
@@ -469,7 +469,7 @@
         "event_id": 18549320,
         "url": "https://seatgeek.com/chris-tomlin-tickets/newport-news-virginia-ferguson-center-for-the-arts-concert-hall-2026-12-09-7-30-pm/concert/18549320",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -539,7 +539,7 @@
         "event_id": 18543039,
         "url": "https://seatgeek.com/chris-tomlin-tickets/jersey-city-new-jersey-loew-s-jersey-theatre-2026-12-10-5-30-pm/concert/18543039",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -609,7 +609,7 @@
         "event_id": 18745094,
         "url": "https://seatgeek.com/chris-tomlin-tickets/detroit-michigan-fisher-theatre-2026-12-15-7-pm/concert/18745094",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -679,7 +679,7 @@
         "event_id": 18543195,
         "url": "https://seatgeek.com/chris-tomlin-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2026-12-16-7-pm/concert/18543195",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -753,7 +753,7 @@
         "event_id": 18549322,
         "url": "https://seatgeek.com/chris-tomlin-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2026-12-17-7-pm/concert/18549322",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -823,7 +823,7 @@
         "event_id": 18542963,
         "url": "https://seatgeek.com/chris-tomlin-tickets/cincinnati-ohio-taft-theatre-2026-12-18-7-pm/concert/18542963",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -257,7 +257,7 @@
     "tour_name": "The Look at My Life Tour",
     "ticketmaster_event_id": "1C0064BB9D932123",
     "ticketmaster_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-07-2026/event/1C0064BB9D932123",
-    "seatgeek_url": "https://seatgeek.com/gracie-abrams-tickets/oakland-california-oakland-arena-2026-12-07-8-pm/concert/18270514",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-oakland-california-12-07-2026/event/1C0064BB9D932123",
@@ -273,11 +273,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18270514,
-        "url": "https://seatgeek.com/gracie-abrams-tickets/oakland-california-oakland-arena-2026-12-07-8-pm/concert/18270514",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -358,7 +358,7 @@
         "event_id": 18270517,
         "url": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-09-8-pm/concert/18270517",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -439,7 +439,7 @@
         "event_id": 18270515,
         "url": "https://seatgeek.com/gracie-abrams-tickets/glendale-arizona-desert-diamond-arena-2026-12-10-8-pm/concert/18270515",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -520,7 +520,7 @@
         "event_id": 18270525,
         "url": "https://seatgeek.com/gracie-abrams-tickets/inglewood-california-kia-forum-2026-12-14-8-pm/concert/18270525",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -609,7 +609,7 @@
         "event_id": 18270524,
         "url": "https://seatgeek.com/gracie-abrams-tickets/inglewood-california-kia-forum-2026-12-18-8-pm/concert/18270524",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -698,7 +698,7 @@
         "event_id": 18270527,
         "url": "https://seatgeek.com/gracie-abrams-tickets/inglewood-california-kia-forum-2026-12-19-8-pm/concert/18270527",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -787,7 +787,7 @@
         "event_id": 18270529,
         "url": "https://seatgeek.com/gracie-abrams-tickets/inglewood-california-kia-forum-2026-12-20-8-pm/concert/18270529",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {

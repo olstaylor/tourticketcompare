@@ -2013,7 +2013,7 @@
         "event_id": 18653998,
         "url": "https://seatgeek.com/air-supply-tickets/saint-louis-missouri-river-city-casino-2027-05-23-7-pm/concert/18653998",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2663,7 +2663,7 @@
     "tour_name": "A Matter of Time Tour",
     "ticketmaster_event_id": "0F006587805C2DEE",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/auburn-washington-muckleshoot-events-center-2027-07-16-8-pm/concert/19035917",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
@@ -2679,11 +2679,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19035917,
+        "url": "https://seatgeek.com/air-supply-tickets/auburn-washington-muckleshoot-events-center-2027-07-16-8-pm/concert/19035917",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

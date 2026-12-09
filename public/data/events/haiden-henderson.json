@@ -1230,7 +1230,7 @@
         "event_id": 7593326,
         "url": "https://www.vividseats.com/haiden-henderson-tickets-salt-lake-city-the-complex---the-grand-5-6-2027--concerts-pop/production/7593326",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1478,7 +1478,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAeexF",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeexF",
     "seatgeek_url": "https://seatgeek.com/haiden-henderson-tickets/west-hollywood-california-troubadour-2027-05-15-7-pm/concert/18669773",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/haiden-henderson-tickets-west-hollywood-troubadour---west-hollywood-5-15-2027/production/7596830",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeexF",
     "last_verified_at": "2026-11-07",
@@ -1500,11 +1500,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7596830,
+        "url": "https://www.vividseats.com/haiden-henderson-tickets-west-hollywood-troubadour---west-hollywood-5-15-2027/production/7596830",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

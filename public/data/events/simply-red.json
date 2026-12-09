@@ -784,7 +784,7 @@
     "ticketmaster_event_id": "35006528B9482F9C",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/simply-red-summer-funk-27-halifax-11-08-2027/event/35006528B9482F9C",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/simply-red-tickets-halifax-piece-hall-8-11-2027/production/7608278",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/simply-red-summer-funk-27-halifax-11-08-2027/event/35006528B9482F9C",
     "last_verified_at": "2026-11-07",
@@ -806,11 +806,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7608278,
-        "url": "https://www.vividseats.com/simply-red-tickets-halifax-piece-hall-8-11-2027/production/7608278",
-        "verified": true,
-        "last_verified_at": "2026-12-06",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

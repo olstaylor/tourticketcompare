@@ -2007,7 +2007,7 @@
         "event_id": 7453484,
         "url": "https://www.vividseats.com/belsonic-tickets-belfast-ormeau-park-6-23-2027/production/7453484",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2287,7 +2287,7 @@
     "ticketmaster_event_id": "1F00650CC87F51A8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-london-09-07-2027/event/1F00650CC87F51A8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/amble-tickets-london-alexandra-park-7-9-2027/production/7453490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-london-09-07-2027/event/1F00650CC87F51A8",
     "last_verified_at": "2026-12-08",
@@ -2309,11 +2309,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7453490,
+        "url": "https://www.vividseats.com/amble-tickets-london-alexandra-park-7-9-2027/production/7453490",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

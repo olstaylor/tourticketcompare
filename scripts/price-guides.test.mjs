@@ -726,6 +726,7 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     const expired = await serve(GUIDE_PATH);
     assert(expired.response.headers.get("x-ttc-edge-cache") === "MISS" && renders === rendersBeforeExpiry + 1, "past the stale window the visitor waits for a fresh render");
 
+    let locationChecked = 0;
     const otherRoute = await serve("/artists");
     assert(!otherRoute.response.headers.has("x-ttc-edge-cache") && !storedFor("/artists"), "other routes are never edge cached");
     const artistMiss = await serve("/artists/oasis");
@@ -741,6 +742,18 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     const artistExpired = await serve("/artists/oasis");
     assert(artistExpired.response.headers.get("x-ttc-edge-cache") === "MISS", "an artist page copy is never served past five stale minutes");
     assert(Number(storedFor("/artists/oasis").headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), "an artist page copy expires no later than its earliest price snapshot");
+    // City and venue pages (2026-12-09) use the artist windows and the same bound.
+    for (const locationPath of ["/cities/manchester-united-kingdom", "/venues/heaton-park-manchester"]) {
+      const locationMiss = await serve(locationPath);
+      if (locationMiss.response.status !== 200) continue;
+      assert(locationMiss.response.headers.get("x-ttc-edge-cache") === "MISS" && !locationMiss.response.headers.has("x-ttc-edge-valid-until"), `${locationPath} is rendered and stored on a miss`);
+      const locationRenders = renders;
+      now += 30 * 1000;
+      assert((await serve(locationPath)).response.headers.get("x-ttc-edge-cache") === "HIT" && renders === locationRenders, `${locationPath} serves a fresh copy without rendering`);
+      assert(Number(storedFor(locationPath).headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), `${locationPath} copy expires no later than its earliest price snapshot`);
+      locationChecked += 1;
+    }
+    assert(locationChecked > 0, "at least one location page was exercised by the edge-cache test");
     now = Date.parse("2026-08-09T09:00:00Z") + 0;
     const unknown = await serve("/artists/not-an-artist/ticket-prices");
     assert(unknown.response.status !== 200 && !storedFor("/artists/not-an-artist/ticket-prices"), "a non-200 guide response is never stored");

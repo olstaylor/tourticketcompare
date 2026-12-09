@@ -9953,6 +9953,10 @@ const PRICE_GUIDE_EDGE_PATH = /^\/artists\/[a-z0-9-]+\/ticket-prices$/;
 // only needs the render collapsed, so a copy is fresh for one minute and served
 // stale for at most five more.
 const ARTIST_PAGE_EDGE_PATH = /^\/artists\/[a-z0-9-]+$/;
+// City and venue pages (2026-12-09, Google recovery plan: London's city page
+// took 3-11 s to first byte) use the artist windows. They price every date they
+// list (priceCandidates), so the same validity bound covers them.
+const LOCATION_PAGE_EDGE_PATH = /^\/(?:cities|venues)\/[a-z0-9-]+$/;
 const ARTIST_PAGE_EDGE_FRESH_SECONDS = 60;
 const ARTIST_PAGE_EDGE_STALE_SECONDS = 300;
 const EDGE_RENDERED_AT_HEADER = "X-TTC-Rendered-At";
@@ -10012,14 +10016,14 @@ const EDGE_CACHE_CODE_VERSION = "2026-10-05";
 const EDGE_REFRESHES_IN_FLIGHT = new Map();
 
 function edgeWindowsFor(pathname) {
-  return ARTIST_PAGE_EDGE_PATH.test(pathname)
+  return ARTIST_PAGE_EDGE_PATH.test(pathname) || LOCATION_PAGE_EDGE_PATH.test(pathname)
     ? { fresh: ARTIST_PAGE_EDGE_FRESH_SECONDS, stale: ARTIST_PAGE_EDGE_STALE_SECONDS }
     : { fresh: PRICE_GUIDE_EDGE_FRESH_SECONDS, stale: PRICE_GUIDE_EDGE_STALE_SECONDS };
 }
 
 function edgeCacheFor(request, url) {
   if (request.method !== "GET") return null;
-  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname)) return null;
+  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname) && !LOCATION_PAGE_EDGE_PATH.test(url.pathname)) return null;
   const cache = globalThis.caches?.default;
   return cache ? cache : null;
 }
@@ -10279,7 +10283,7 @@ async function renderRequest(context) {
         ).catch(() => new Map())
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
-    if (route.type === "price-guide" || route.type === "artist") edgeValidUntil = edgeValidUntilFor(pricedShows);
+    if (route.type === "price-guide" || route.type === "artist" || route.type === "city" || route.type === "venue") edgeValidUntil = edgeValidUntilFor(pricedShows);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
     renderEvents = events.map((event) => {
       const priced = pricedById.get(String(event?.id || ""));

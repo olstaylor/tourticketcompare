@@ -423,7 +423,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-phoenix-mortgage-matchup-center-3-11-2027--concerts-country-and-folk/production/7973533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482,12 +482,22 @@
     "presales": [
       {
         "name": "VIP Package Onsale",
-        "start": "2026-12-10T17:00:00Z",
+        "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-05T05:00:00Z"
       },
       {
+        "name": "Preferred Seating",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-03-12T04:00:00Z"
+      },
+      {
         "name": "Registration Onsale",
-        "start": "2026-12-10T17:00:00Z",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-03-12T04:00:00Z"
+      },
+      {
+        "name": "Registration Onsale Preferred Seating",
+        "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-12T04:00:00Z"
       }
     ],
@@ -510,7 +520,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ella-langley-the-dandelion-tour-vancouver-british-columbia-03-18-2027/event/11006582C3B48CEE",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -571,12 +581,12 @@
     "presales": [
       {
         "name": "VIP Packages Onsale",
-        "start": "2026-12-10T22:00:00Z",
+        "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-12T05:00:00Z"
       },
       {
         "name": "Registration Onsale",
-        "start": "2026-12-10T22:00:00Z",
+        "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-19T02:00:00Z"
       }
     ]
@@ -1214,7 +1224,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-boston-td-garden-4-10-2027--concerts-country-and-folk/production/7973564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-boston-massachusetts-04-10-2027/event/0100658194F764DE",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1264,15 +1274,30 @@
     "ticketmaster_discovery_event_id": "vv1k7Z_bkfG7WUKr",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-10T15:00:00Z",
+    "public_onsale_at": "2026-12-10T16:00:00Z",
     "organizer_names": [
       "AEG LIVE"
     ],
     "genre": "Country",
     "presales": [
       {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2027-04-04T02:00:00Z"
+      },
+      {
+        "name": "Preferred Seating",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2027-04-11T00:00:00Z"
+      },
+      {
         "name": "Registration Onsale",
-        "start": "2026-12-10T15:00:00Z",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2027-04-11T00:00:00Z"
+      },
+      {
+        "name": "Registration Onsale Preferred Seating",
+        "start": "2026-12-10T16:00:00Z",
         "end": "2027-04-11T00:00:00Z"
       }
     ],
@@ -1391,7 +1416,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-milwaukee-fiserv-forum-4-24-2027--concerts-country-and-folk/production/7973568",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-milwaukee-wisconsin-04-24-2027/event/07006582B4645D8D",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1456,17 +1481,7 @@
         "end": "2027-04-18T03:00:00Z"
       },
       {
-        "name": "Preferred Seating",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2027-04-25T02:00:00Z"
-      },
-      {
         "name": "Registration Onsale",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2027-04-25T02:00:00Z"
-      },
-      {
-        "name": "Regristration Onsale Preferred Seating",
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-04-25T02:00:00Z"
       }
@@ -1488,7 +1503,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-nashville-bridgestone-arena-5-6-2027--concerts-country-and-folk/production/7973570",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-06-2027/event/1B006582098E7870",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1545,7 +1560,19 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402521",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402521/Ella-Langley-tickets-Thu-May-6-2027-Bridgestone-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402521/Ella-Langley-tickets-Thu-May-6-2027-Bridgestone-Arena",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2027-04-30T03:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2027-05-07T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",

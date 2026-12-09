@@ -589,7 +589,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-vancouver-rogers-arena-12-15-2026--concerts-rock/production/6164894",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/rush-fifty-something-vancouver-british-columbia-12-15-2026/event/1100635144054746",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -654,13 +654,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2025-10-31T19:00:00Z",
-        "end": "2026-12-09T05:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7503539",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7503539/Rush-tickets-Tue-Dec-15-2026-Rogers-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/rush-tickets-vancouver-rogers-arena-12-15-2026/event/106997150"

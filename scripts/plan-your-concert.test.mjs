@@ -14,7 +14,7 @@ const show = {
   timezone: "America/Los_Angeles"
 };
 const env = { PLAN_HOTELS_ENABLED: "true", STAY22_AID: "ttc-test" };
-const base = { show, artistSlug: "metallica", env, now };
+const base = { show, artistSlug: "metallica", eventKey: "5e3215d7a36ec741", env, now };
 
 // Flag and affiliate id both required.
 assert.equal(hotelsEnabled(env), true);
@@ -31,7 +31,7 @@ assert.equal(url.searchParams.get("aid"), "ttc-test");
 assert.equal(url.searchParams.get("checkin"), "2027-01-29");
 assert.equal(url.searchParams.get("checkout"), "2027-01-30");
 assert.equal(url.searchParams.get("address"), "Sphere, Las Vegas, United States");
-assert.match(url.searchParams.get("campaign"), /^ttc_hotels_metallica_[0-9a-f]+$/);
+assert.match(url.searchParams.get("campaign"), /^ttc_hotels_metallica_5e3215d7a36ec741$/);
 assert.ok(!url.searchParams.get("campaign").includes("-"));
 
 // Gates: held, other artist, excluded artist, past, too far off, missing venue.

@@ -16,7 +16,6 @@
 // STAY22_AID. Either way nothing renders and no script loads.
 
 import { eventLocalDateIso, shiftLocalDateIso } from "./_event-local-date.js";
-import { eventKey } from "./_event-pages.js";
 
 // Existing artists with real human event-page visits and upcoming dates
 // (D1, 11 Nov-9 Dec 2026). Metallica is the largest. The artists in the live
@@ -67,15 +66,10 @@ export function hotelsEnabled(env) {
 }
 
 // Stay22 splits the campaign label on "-", so ids use "_" only.
-function campaignLabel(artistSlug, show) {
+// The event key is passed in by the router, which owns the event identity.
+function campaignLabel(artistSlug, key) {
   const slug = clean(artistSlug).toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
-  let key = "";
-  try {
-    key = eventKey(show.id);
-  } catch {
-    key = "";
-  }
-  return ["ttc", "hotels", slug, key].filter(Boolean).join("_");
+  return ["ttc", "hotels", slug, clean(key).toLowerCase().replace(/[^a-z0-9]+/g, "_")].filter(Boolean).join("_");
 }
 
 /**
@@ -83,7 +77,7 @@ function campaignLabel(artistSlug, show) {
  * one (no venue, no city, no resolvable local date, held, past, too far off,
  * or an artist outside the cohort).
  */
-export function hotelSearchLink({ show, artistSlug, env, held = false, now = Date.now() }) {
+export function hotelSearchLink({ show, artistSlug, eventKey = "", env, held = false, now = Date.now() }) {
   const aid = stay22AffiliateId(env);
   if (!aid || held) return null;
   const slug = clean(artistSlug);
@@ -99,7 +93,7 @@ export function hotelSearchLink({ show, artistSlug, env, held = false, now = Dat
   const country = clean(show?.country).replace(/\s+Of\s+America$/i, "");
   const params = new URLSearchParams();
   params.set("aid", aid);
-  params.set("campaign", campaignLabel(slug, show));
+  params.set("campaign", campaignLabel(slug, eventKey));
   params.set("address", [venue, city, country].filter(Boolean).join(", "));
   params.set("checkin", checkin);
   params.set("checkout", checkout);

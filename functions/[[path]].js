@@ -8598,6 +8598,7 @@ function renderEventPageBody(route, events, env) {
     show,
     artistSlug: artist.slug,
     artistName: artist.name,
+    eventKey: eventKey(eventId),
     dateLabel,
     env,
     held,

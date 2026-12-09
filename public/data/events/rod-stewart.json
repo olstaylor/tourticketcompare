@@ -2498,7 +2498,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "09006582B0EB8EDE",
     "ticketmaster_url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rod-stewart-tickets/paso-robles-california-vina-robles-amphitheatre-2027-08-15-7-30-pm/concert/19034729",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
@@ -2514,11 +2514,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19034729,
+        "url": "https://seatgeek.com/rod-stewart-tickets/paso-robles-california-vina-robles-amphitheatre-2027-08-15-7-30-pm/concert/19034729",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

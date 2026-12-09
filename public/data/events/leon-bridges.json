@@ -2887,6 +2887,13 @@
         "verified": true,
         "last_verified_at": "2026-12-08",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8409565",
+        "url": "https://www.ticketnetwork.com/en/p/8409565",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdbZ_pGkgzQvYV",
@@ -2898,7 +2905,8 @@
     ],
     "ticket_limit": 6,
     "genre": "R&B",
-    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-17-6-2027/event/107682843"
+    "stubhub_international_url": "https://www.stubhub.ie/leon-bridges-tickets-london-eventim-apollo-17-6-2027/event/107682843",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409565"
   },
   {
     "id": "tm-leon-bridges-2027-london-1adbz_pgkgzqsyx",
@@ -3132,6 +3140,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408304",
+        "url": "https://www.ticketnetwork.com/en/p/8408304",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A-Zk4zGkdqCvr2",
@@ -3156,7 +3171,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408304"
   },
   {
     "id": "tm-leon-bridges-2027-pittsburgh-16pzk4sapza286a2",
@@ -3205,6 +3221,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408813",
+        "url": "https://www.ticketnetwork.com/en/p/8408813",
+        "verified": true,
+        "last_verified_at": "2026-12-08",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16pZk4SapZA286A2",
@@ -3232,6 +3255,7 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408813"
   }
 ]

@@ -1643,7 +1643,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-winnipeg-canada-life-centre-2-28-2027--concerts-pop/production/7559672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-a-matter-of-time-winnipeg-manitoba-02-28-2027/event/11006529C87392ED",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1700,6 +1700,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-18T15:00:00Z",
         "end": "2027-02-22T03:00:00Z"
+      },
+      {
+        "name": "Boxing Day Deals",
+        "start": "2026-12-26T15:00:00Z",
+        "end": "2027-01-05T03:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -2724,7 +2729,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-28-2027/event/17006583EB874FC4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2760,7 +2765,31 @@
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl-VT7",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z"
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Westgate Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-05-22T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdln7tw",
@@ -2778,7 +2807,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-29-2027/event/17006583EB8C4FF2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2814,7 +2843,31 @@
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlN7Tw",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z"
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Westgate Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-05-23T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdl04z2",
@@ -2832,7 +2885,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-03-2027/event/17006583EB91500F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2868,7 +2921,31 @@
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl04Z2",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z"
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Westgate Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-08-28T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdlj4vk",
@@ -2886,7 +2963,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-04-2027/event/17006583EB995046",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2922,6 +2999,30 @@
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlJ4vk",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z"
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Westgate Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-08-29T05:00:00Z"
+      }
+    ]
   }
 ]

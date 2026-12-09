@@ -1154,7 +1154,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1189,6 +1189,8 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_bK10z0r",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Religious"
   }
 ]

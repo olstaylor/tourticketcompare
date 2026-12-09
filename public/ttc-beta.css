@@ -1,0 +1,47 @@
+/* BETA SKIN (hidden preview of the redesign mock). Loaded after every other
+   stylesheet. Tokens and a few component skins only; no layout or markup change.
+   Not for production: gate behind a flag or remove before merging to main. */
+:root {
+  --bg: #f2eee5;
+  --paper: #fbfaf8;
+  --line: #ddd5c6;
+  --shadow: 0 1px 2px rgba(20, 18, 15, 0.05), 0 10px 28px -14px rgba(20, 18, 15, 0.16);
+  --beta-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+body { background: var(--bg); }
+h1 { letter-spacing: -0.035em; line-height: 1; text-wrap: balance; }
+h2, h3 { text-wrap: balance; }
+
+/* Cards: soft shadow instead of a hard outline, as in the mock. */
+.info-card, .show-card, .nested-panel, .card, .provider-card {
+  background: var(--paper);
+  border-color: transparent;
+  box-shadow: var(--shadow);
+}
+.nested-panel { box-shadow: none; border: 1px solid var(--line); }
+
+/* Prices and check times use the mono face; seller names stay in the body face. */
+.provider-cta-price, .price-answer-price, .provider-cta-check, .price-answer-asof,
+.provider-cta-lowest, .price-history-caption {
+  font-family: var(--beta-mono);
+  font-variant-numeric: tabular-nums;
+}
+.provider-cta-price { font-weight: 500; }
+.provider-cta-check { color: var(--muted); font-size: 0.8rem; }
+
+/* Seller buttons: 8px radius, green hover, 44px minimum height. */
+.provider-cta { border-radius: 8px; background: var(--paper); min-height: 52px; }
+.provider-cta:hover, .provider-cta:focus-visible { border-color: var(--green); }
+.provider-cta-primary { border-color: var(--green); }
+
+/* Primary actions use the brand green, terracotta stays for text links. */
+.button-primary { background: var(--green); border-radius: 8px; }
+.button-primary:hover, .button-primary:focus-visible { background: var(--accent-dark); }
+.button, .button-secondary, .button-ghost { border-radius: 8px; }
+
+/* Tables: dark rule under the head, transparent head cells. */
+table th { background: transparent; border-bottom: 2px solid var(--green); }
+
+/* Visible keyboard focus everywhere. */
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+@media (forced-colors: active) { .provider-cta, .button { border: 2px solid ButtonText; } }

@@ -495,7 +495,7 @@
         "event_id": "107665812",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-4-1-2027/event/107665812",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1674,7 +1674,7 @@
         "event_id": "107478085",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-3-30-2027/event/107478085",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1763,7 +1763,7 @@
         "event_id": "107478087",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-3-31-2027/event/107478087",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2643,6 +2643,13 @@
         "verified": true,
         "last_verified_at": "2026-12-09",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691154",
+        "url": "https://www.stubhub.ie/saint-levant-anaheim-tickets-4-29-2027/event/107691154",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_Cr0rPTV",
@@ -2662,7 +2669,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "stubhub_international_url": "https://www.stubhub.ie/saint-levant-anaheim-tickets-4-29-2027/event/107691154"
   },
   {
     "id": "tm-saint-levant-2027-los-angeles-vvg10z_cjir6zj",
@@ -3100,7 +3108,7 @@
         "event_id": "107677704",
         "url": "https://www.stubhub.ie/saint-levant-tickets-london-eventim-apollo-21-1-2027/event/107677704",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },

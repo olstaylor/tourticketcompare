@@ -313,7 +313,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-newark-prudential-center-2-19-2027/production/7962333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -379,6 +379,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "AEG Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -392,6 +397,11 @@
         "name": "Venue/Radio Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-02-09T22:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399976",
@@ -418,7 +428,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-biloxi-mississippi-coast-coliseum-3-5-2027/production/7964158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-biloxi-mississippi-03-05-2027/event/1B006581ECDFF60B",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477,6 +487,11 @@
         "end": "2026-12-11T04:00:00Z"
       },
       {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
         "name": "Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
@@ -485,6 +500,16 @@
         "name": "Ticketmaster Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-02-23T23:00:00Z"
+      },
+      {
+        "name": "Last Chance GA",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-06T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400078",
@@ -509,7 +534,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-milwaukee-fiserv-forum-4-9-2027/production/7962365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -572,6 +597,11 @@
         "end": "2026-12-11T04:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
         "name": "AEG Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
@@ -585,6 +615,11 @@
         "name": "Venue/Radio Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-30T22:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399977",
@@ -606,7 +641,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-laval-place-bell-4-15-2027--concerts-country-and-folk/production/7964558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -662,7 +697,25 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400001",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400001/Treaty-Oak-Revival-tickets-Thu-Apr-15-2027-Place-Bell",
     "organizer_names": [
-      "EVENKO CO-PRO NON-LN"
+      "EVENKO CO-PRO NON-LN",
+      "AEG LIVE (CANADA)"
+    ],
+    "presales": [
+      {
+        "name": "Prévente Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Prévente Forfait VIP Package Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Forfait VIP Package",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-05T21:00:00Z"
+      }
     ]
   },
   {
@@ -681,7 +734,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hamilton-td-coliseum-4-16-2027--concerts-country-and-folk/production/7964560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-hamilton-ontario-04-16-2027/event/1000657BE306CF99",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -726,6 +779,16 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "Artist Presale Debranded Platinum",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "AEG Presales",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -744,6 +807,11 @@
         "name": "Venue Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-06T21:00:00Z"
       }
     ],
     "organizer_names": [
@@ -767,7 +835,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -840,6 +908,11 @@
         "end": "2026-12-11T04:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
         "name": "Hollywood Casino Sponsor Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
@@ -853,6 +926,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-09T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-04-26T22:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399978",
@@ -874,7 +952,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-noblesville-ruoff-music-center-5-7-2027/production/7962476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -947,6 +1025,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -960,6 +1043,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-10T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-27T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399979",
@@ -1088,7 +1176,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1152,6 +1240,11 @@
         "end": "2026-12-11T04:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
         "name": "AEG",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
@@ -1170,6 +1263,11 @@
         "name": "Walmart AMP Venue Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-05-04T22:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399981",
@@ -1194,7 +1292,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-saskatoon-sasktel-centre-5-28-2027--concerts-country-and-folk/production/7964566",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1244,7 +1342,7 @@
     "ticketmaster_discovery_event_id": "1AoZkpvGkeEYMun",
     "timezone": "America/Swift_Current",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "public_onsale_at": "2026-12-11T16:00:00Z",
     "organizer_names": [
       "AEG LIVE (CANADA)"
     ],
@@ -1253,6 +1351,11 @@
     "presales": [
       {
         "name": "Artist Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
         "start": "2026-12-09T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
       },
@@ -1275,6 +1378,11 @@
         "name": "Venue Presale",
         "start": "2026-12-10T16:00:00Z",
         "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-05-18T23:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400005",
@@ -1496,7 +1604,7 @@
     "city": "Lake Tahoe",
     "country": "United States Of America",
     "venue": "Lake Tahoe Amphitheatre at Caesars Republic",
-    "datetime_iso": "2027-06-25T00:00:00Z",
+    "datetime_iso": "2027-06-25T01:30:00Z",
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1700657802A3F8B3",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
@@ -1504,7 +1612,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-stateline-lake-tahoe-amphitheatre-at-caesars-republic-6-24-2027/production/7962572",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-lake-tahoe-nevada-06-24-2027/event/1700657802A3F8B3",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1556,13 +1664,19 @@
     "status": "announced",
     "public_onsale_at": "2026-12-11T18:00:00Z",
     "organizer_names": [
-      "ANOTHER PLANET"
+      "ANOTHER PLANET",
+      "AEG LIVE"
     ],
     "ticket_limit": 6,
     "genre": "Country",
     "presales": [
       {
         "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
         "start": "2026-12-09T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
       },
@@ -1580,6 +1694,11 @@
         "name": "Ticketmaster Presale",
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-06-15T00:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399986",
@@ -1697,7 +1816,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-kanata-ontario-08-07-2027/event/310065738B1336C9",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1745,6 +1864,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "Canadian Tire Centre Insiders Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -1758,8 +1882,14 @@
         "name": "Ticketmaster Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-28T21:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-hartford-g5vvz_b6olsgi",
@@ -1889,7 +2019,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-gilford-banknh-pavilion-8-13-2027/production/7963589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1957,6 +2087,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "Bank of NH Cardholder Presale",
         "start": "2026-12-10T14:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -1990,6 +2125,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-17T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-03T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399992",
@@ -2134,7 +2274,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-9-16-2027/production/7962588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2193,6 +2333,11 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "Preferred Seating Presale",
         "start": "2026-12-09T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -2208,9 +2353,19 @@
         "end": "2026-12-11T03:00:00Z"
       },
       {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-20T02:00:00Z"
+      },
+      {
         "name": "VIP Packages Onsale",
         "start": "2026-12-11T15:00:00Z",
-        "end": "2027-09-10T02:00:00Z"
+        "end": "2027-09-06T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399996",
@@ -2236,7 +2391,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-charleston-credit-one-stadium-9-23-2027/production/7962584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2293,6 +2448,16 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
         "name": "AEG Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -2311,6 +2476,11 @@
         "name": "Venue Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-09-13T21:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399997",
@@ -2332,7 +2502,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-albuquerque-first-financial-credit-union-amphitheater-10-2-2027/production/7962590",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2390,9 +2560,34 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Artist Presale",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
         "name": "LIVE NATION PRESALE",
         "start": "2026-12-10T17:00:00Z",
         "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-09-05T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-09-22T23:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399998",
@@ -2414,7 +2609,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/treaty-oak-revival-belfast-20-11-2027/event/38006581960510F5",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2454,7 +2649,14 @@
     "organizer_names": [
       "AIKEN PROMOTIONS"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T10:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0tj7g",
@@ -2542,7 +2744,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2587,9 +2789,19 @@
     "genre": "Country",
     "presales": [
       {
+        "name": "Artist Presale",
+        "start": "2026-12-09T10:00:00Z",
+        "end": "2026-12-10T22:00:00Z"
+      },
+      {
         "name": "Priority from O2",
         "start": "2026-12-09T10:00:00Z",
         "end": "2026-12-11T09:00:00Z"
+      },
+      {
+        "name": "AEG Presale",
+        "start": "2026-12-10T10:00:00Z",
+        "end": "2026-12-10T22:00:00Z"
       },
       {
         "name": "Marshall Arts Presale",
@@ -2614,7 +2826,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-05-11-2027/event/1F006588D74651BB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2650,7 +2862,8 @@
     "ticketmaster_discovery_event_id": "G5vHZ_bN9oPkD",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpfgkdbg7pw",
@@ -2668,7 +2881,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2704,7 +2917,8 @@
     "ticketmaster_discovery_event_id": "1AMZkpFGkdbG7pw",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpagkevbkdk",
@@ -2722,7 +2936,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-14-11-2027/event/37006589B4613ED3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2758,7 +2972,8 @@
     "ticketmaster_discovery_event_id": "1AMZkpaGkeVbKDK",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0ih7a",
@@ -2776,7 +2991,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-21-11-2027/event/1800657EE4A3C105",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2812,6 +3027,22 @@
     "ticketmaster_discovery_event_id": "1AvOZ_9GkD0IH7A",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "organizer_names": [
+      "AIKEN PROMOTIONS"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T10:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-10T10:00:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      }
+    ]
   }
 ]

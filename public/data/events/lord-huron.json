@@ -699,7 +699,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-15-2026--concerts-country-and-folk/production/7382392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-montreal-quebec-12-15-2026/event/310064FCAF0F8481",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -761,13 +761,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-15-2026/event/107469577",
     "organizer_names": [
       "EVENKO CO-PRO NON-LN"
-    ],
-    "presales": [
-      {
-        "name": "Forfait VIP Package",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-09T03:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Rock"

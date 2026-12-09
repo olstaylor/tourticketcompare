@@ -460,7 +460,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -509,7 +509,7 @@
     "genre": "Dance/Electronic",
     "presales": [
       {
-        "name": "Venue Presale",
+        "name": "Festival & Venue Presale",
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T07:59:00Z"
       }

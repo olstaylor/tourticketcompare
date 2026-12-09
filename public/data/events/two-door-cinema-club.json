@@ -1932,7 +1932,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-09",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1968,6 +1968,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAz7x",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T20:00:00Z"
+    "public_onsale_at": "2026-12-11T20:00:00Z",
+    "genre": "Alternative"
   }
 ]

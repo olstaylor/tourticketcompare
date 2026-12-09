@@ -15614,7 +15614,7 @@
     "country": "Australia",
     "city": "Milton",
     "venue": "Suncorp Stadium",
-    "datetime_iso": "2027-02-28T07:00:00Z",
+    "datetime_iso": "2027-02-28T06:30:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "The Romantic Tour",
     "status": "on-sale"
@@ -15626,7 +15626,7 @@
     "country": "Australia",
     "city": "Milton",
     "venue": "Suncorp Stadium",
-    "datetime_iso": "2027-03-01T07:00:00Z",
+    "datetime_iso": "2027-03-01T06:30:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "The Romantic Tour",
     "status": "on-sale"
@@ -50222,7 +50222,7 @@
     "country": "United States Of America",
     "city": "Inglewood",
     "venue": "YouTube Theater",
-    "datetime_iso": "2026-12-09T05:00:00Z",
+    "datetime_iso": "2026-12-19T05:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
     "status": "on-sale"
@@ -73430,7 +73430,7 @@
     "country": "Great Britain",
     "city": "Eastbourne",
     "venue": "Congress Theatre",
-    "datetime_iso": "2027-03-14T19:00:00Z",
+    "datetime_iso": "2027-03-14T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -76886,7 +76886,7 @@
     "country": "United States Of America",
     "city": "Lake Tahoe",
     "venue": "Lake Tahoe Amphitheatre at Caesars Republic",
-    "datetime_iso": "2027-06-25T00:00:00Z",
+    "datetime_iso": "2027-06-25T01:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "Best Behavior World Tour",
     "status": "announced"

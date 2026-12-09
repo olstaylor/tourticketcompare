@@ -55,18 +55,18 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "8259472",
+        "url": "https://www.ticketliquidator.com/tickets/8259472/Luke-Bryan-tickets-Sat-Feb-6-2027-Inn-Of-The-Mountain-Gods-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_Gw6BflY",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8259472",
-    "ticketliquidator_url": "",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8259472/Luke-Bryan-tickets-Sat-Feb-6-2027-Inn-Of-The-Mountain-Gods-Resort-Casino",
     "genre": "Country",
     "ticketmaster_status_code": "rescheduled",
     "previous_start_date": "2026-12-06T03:00:00Z",
@@ -131,7 +131,7 @@
         "event_id": "7922101",
         "url": "https://www.ticketliquidator.com/tickets/7922101/Luke-Bryan-tickets-Fri-Dec-11-2026-Allegiant-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -211,6 +211,13 @@
         "verified": true,
         "last_verified_at": "2026-12-08",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8385129",
+        "url": "https://www.ticketliquidator.com/tickets/8385129/Luke-Bryan-tickets-Sat-Feb-6-2027-Inn-Of-The-Mountain-Gods-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_3Njdlgr",
@@ -218,6 +225,7 @@
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8385129"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8385129",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8385129/Luke-Bryan-tickets-Sat-Feb-6-2027-Inn-Of-The-Mountain-Gods-Resort-Casino"
   }
 ]

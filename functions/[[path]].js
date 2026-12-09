@@ -3043,6 +3043,12 @@ function cityShowsByVenue(city) {
   return order.map((slug) => byVenue.get(slug));
 }
 
+// City and venue boards (owner-approved 2026-12-09, Google recovery plan):
+// each venue or artist group shows its first dates as full cards with every
+// seller button; later dates render compact (lowest listed line plus a link
+// to the date's own page). public/artist-board.js shows 3 per group before
+// "Show all", so the full cards are exactly the ones on first screen.
+const LOCATION_FULL_CARDS_PER_GROUP = 3;
 function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(), indexableVenueSlugs = new Set(), options = {}) {
   const eventsById = new Map(
     (Array.isArray(events) ? events : [])
@@ -3056,7 +3062,7 @@ function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(
         ? anchor(group.name, `/venues/${group.slug}`)
         : escapeHtml(group.name);
       const cards = group.shows
-        .map((show) => {
+        .map((show, index) => {
           const sourceEvent = eventsById.get(show.id);
           const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], show.artist_slug, 1)[0] : null;
           if (!fullShow) return "";
@@ -3087,6 +3093,7 @@ function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(
             {
               includeCopyLink: false,
               titleArtist: true,
+              compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
               supplementalHtml: `${showDetailsLinkHtml(eventPagePath, fullShow, artistLabel)}${detailsLink}`
             }
           );
@@ -4536,9 +4543,10 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
   return venueShowsByArtist(venue)
     .map((group) => {
       const cards = group.shows
-        .map((show) => {
+        .map((show, index) => {
           const sourceEvent = eventsById.get(show.id);
           const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], group.slug, 1)[0] : null;
+          const eventPagePath = eventPageLinkFor ? eventPageLinkFor(show.id) : "";
           return fullShow
             ? renderShowCardServerHtml(
                 fullShow,
@@ -4549,7 +4557,11 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
                 marketplaceAvailability,
                 group.slug,
                 venueRuns,
-                { titleArtist: true, supplementalHtml: showDetailsLinkHtml(eventPageLinkFor ? eventPageLinkFor(show.id) : "", fullShow, group.name) }
+                {
+                  titleArtist: true,
+                  compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
+                  supplementalHtml: showDetailsLinkHtml(eventPagePath, fullShow, group.name)
+                }
               )
             : "";
         })
@@ -7467,7 +7479,13 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
       const historyHtml = hasApprovedServerPriceSnapshot(show)
         ? renderPriceHistoryPanelHtml(artistSlug, show.id)
         : "";
-      ctaHtml = `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
+      ctaHtml = presentation.compact
+        ? // Compact row (city and venue boards past the first dates, owner-approved
+          // 2026-12-09): the lowest listed line only. The card's own
+          // "Compare ticket options" link (supplementalHtml) leads to the
+          // date's page, which carries every seller button.
+          countHtml || `<p class="disclosure-note">Ticket options for this date are on its own page.</p>`
+        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
     } else if (checkButtonHtml) {
       ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p><div class="provider-cta-group">${checkButtonHtml}</div>${checkNoteHtml}`;
     }

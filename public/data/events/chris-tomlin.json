@@ -1137,5 +1137,58 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "genre": "Religious"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-knoxville-g5viz_bk10z0r",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "event_name": "Christmas with Chris Tomlin",
+    "city": "Knoxville",
+    "country": "United States Of America",
+    "venue": "Tennessee Theatre",
+    "datetime_iso": "2027-12-04T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006584CA93891E",
+    "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006584CA93891E",
+        "discovery_event_id": "G5viZ_bK10z0r",
+        "url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_bK10z0r",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

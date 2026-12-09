@@ -3627,5 +3627,59 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8363950"
+  },
+  {
+    "id": "tm-daughtry-2027-amsterdam-z698xzbpz16v083oof",
+    "artist_slug": "daughtry",
+    "artist_name": "Daughtry",
+    "event_name": "Daughtry",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "Melkweg",
+    "datetime_iso": "2027-06-27T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1910491814",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/daughtry-tickets/1910491814?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/daughtry-tickets/1910491814?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1910491814",
+        "discovery_event_id": "Z698xZbpZ16v083oOf",
+        "url": "https://www.ticketmaster.nl/event/daughtry-tickets/1910491814?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ16v083oOf",
+    "timezone": "Europe/Amsterdam",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
   }
 ]

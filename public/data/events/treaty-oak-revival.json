@@ -2597,5 +2597,221 @@
         "end": "2026-12-10T22:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-manchester-g5vhz_bn9opkd",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Manchester Academy",
+    "datetime_iso": "2027-11-05T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F006588D74651BB",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-05-11-2027/event/1F006588D74651BB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-05-11-2027/event/1F006588D74651BB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F006588D74651BB",
+        "discovery_event_id": "G5vHZ_bN9oPkD",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-05-11-2027/event/1F006588D74651BB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_bN9oPkD",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-london-1amzkpfgkdbg7pw",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "British Airways ARC",
+    "datetime_iso": "2027-11-13T18:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006588D83045B2",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006588D83045B2",
+        "discovery_event_id": "1AMZkpFGkdbG7pw",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZkpFGkdbG7pw",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-london-1amzkpagkevbkdk",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "British Airways ARC",
+    "datetime_iso": "2027-11-14T18:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006589B4613ED3",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-14-11-2027/event/37006589B4613ED3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-14-11-2027/event/37006589B4613ED3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006589B4613ED3",
+        "discovery_event_id": "1AMZkpaGkeVbKDK",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-14-11-2027/event/37006589B4613ED3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZkpaGkeVbKDK",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0ih7a",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "Vicar Street",
+    "datetime_iso": "2027-11-21T20:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "1800657EE4A3C105",
+    "ticketmaster_url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-21-11-2027/event/1800657EE4A3C105",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-21-11-2027/event/1800657EE4A3C105",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1800657EE4A3C105",
+        "discovery_event_id": "1AvOZ_9GkD0IH7A",
+        "url": "https://www.ticketmaster.ie/treaty-oak-revival-best-behavior-world-dublin-21-11-2027/event/1800657EE4A3C105",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvOZ_9GkD0IH7A",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
   }
 ]

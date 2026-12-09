@@ -1342,5 +1342,977 @@
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8312038/Yacht-Rock-Revue-tickets-Sat-Feb-27-2027-The-Eastern-GA",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8312038"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-alpharetta-vvg1zz_9bevaot",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue: 20th Anniversary Tour Presented by SXM, CANN, WSRV",
+    "city": "Alpharetta",
+    "country": "United States Of America",
+    "venue": "Ameris Bank Amphitheatre",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "20th Anniversary Tour Presented by SXM, CANN, WSRV",
+    "ticketmaster_event_id": "0E00657EA7D05829",
+    "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00657EA7D05829",
+        "discovery_event_id": "vvG1zZ_9BEVAOt",
+        "url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_9BEVAOt",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-san-antonio-g5diz_b5slnaw",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Aztec Theatre",
+    "datetime_iso": "2027-05-15T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006582F37EA172",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006582F37EA172",
+        "discovery_event_id": "G5dIZ_b5SLnAw",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_b5SLnAw",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-houston-g5diz_bfrgwhh",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "House of Blues Houston",
+    "datetime_iso": "2027-05-17T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A0065821E33D6DB",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A0065821E33D6DB",
+        "discovery_event_id": "G5dIZ_bFrGWhh",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_bFrGWhh",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-uncasville-g5vvz_b2xhuhx",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Uncasville",
+    "country": "United States Of America",
+    "venue": "Sun Patio at Mohegan Sun",
+    "datetime_iso": "2027-05-30T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1D006583FEF36F3E",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D006583FEF36F3E",
+        "discovery_event_id": "G5vVZ_b2XHUHX",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_b2XHUHX",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-lexington-1apzkpegke0xpv8",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Lexington",
+    "country": "United States Of America",
+    "venue": "Manchester Music Hall",
+    "datetime_iso": "2027-06-25T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006582A48A5D10",
+    "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006582A48A5D10",
+        "discovery_event_id": "1ApZkpeGke0xPV8",
+        "url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpeGke0xPV8",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-chicago-vv1k8z_b8zg7sqpb",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM Presents Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Chicago",
+    "country": "United States Of America",
+    "venue": "The Salt Shed Outdoors (Fairgrounds)",
+    "datetime_iso": "2027-06-27T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0400658400C5A598",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-presents-yacht-rock-revue-20th-chicago-illinois-06-26-2027/event/0400658400C5A598",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-presents-yacht-rock-revue-20th-chicago-illinois-06-26-2027/event/0400658400C5A598",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0400658400C5A598",
+        "discovery_event_id": "vv1k8Z_b8ZG7sQpb",
+        "url": "https://www.ticketmaster.com/siriusxm-presents-yacht-rock-revue-20th-chicago-illinois-06-26-2027/event/0400658400C5A598",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1k8Z_b8ZG7sQpb",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-boston-vv177z_9gkd1lh6b",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Leader Bank Pavilion",
+    "datetime_iso": "2027-07-23T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100657ECAADB1D8",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100657ECAADB1D8",
+        "discovery_event_id": "vv177Z_9GkD1lh6b",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_9GkD1lh6b",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-boston-vv177z_9gkd3zg1h",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Leader Bank Pavilion",
+    "datetime_iso": "2027-07-24T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100657ED2E0C2BC",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100657ED2E0C2BC",
+        "discovery_event_id": "vv177Z_9GkD3zG1H",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_9GkD3zG1H",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-lewiston-g5vvz_bcw_75j",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Lewiston",
+    "country": "United States Of America",
+    "venue": "Artpark Outdoor Amphitheater",
+    "datetime_iso": "2027-07-25T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1D006583BD6442E6",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D006583BD6442E6",
+        "discovery_event_id": "G5vVZ_bCW_75J",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_bCW_75J",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcoiykj",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Asbury Park",
+    "country": "United States Of America",
+    "venue": "Stone Pony Summer Stage",
+    "datetime_iso": "2027-07-31T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006583A0A394DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-07-31-2027/event/00006583A0A394DC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-07-31-2027/event/00006583A0A394DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006583A0A394DC",
+        "discovery_event_id": "k7vGF_bCOIyKj",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-07-31-2027/event/00006583A0A394DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_bCOIyKj",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcotykv",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Asbury Park",
+    "country": "United States Of America",
+    "venue": "Stone Pony Summer Stage",
+    "datetime_iso": "2027-08-01T22:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006583A0A794F4",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-08-01-2027/event/00006583A0A794F4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-08-01-2027/event/00006583A0A794F4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006583A0A794F4",
+        "discovery_event_id": "k7vGF_bCOtyKV",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-08-01-2027/event/00006583A0A794F4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_bCOtyKV",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-hampton-beach-vv16vzkpaj4za2d628",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Hampton Beach",
+    "country": "United States Of America",
+    "venue": "Hampton Beach Casino Ballroom",
+    "datetime_iso": "2027-08-04T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "01006585715E26EF",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006585715E26EF",
+        "discovery_event_id": "vv16vZkpAj4ZA2d628",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv16vZkpAj4ZA2d628",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-hampton-beach-vv1a8vp-9gv18vc",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Hampton Beach",
+    "country": "United States Of America",
+    "venue": "Hampton Beach Casino Ballroom",
+    "datetime_iso": "2027-08-05T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "010065857301290D",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "010065857301290D",
+        "discovery_event_id": "vv1a8vP-9Gv18vC",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1a8vP-9Gv18vC",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-wantagh-g5vvz_b3l8kks",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Wantagh",
+    "country": "United States Of America",
+    "venue": "Northwell at Jones Beach Theater",
+    "datetime_iso": "2027-08-08T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1D0065849F4131B1",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D0065849F4131B1",
+        "discovery_event_id": "G5vVZ_b3L8Kks",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_b3L8Kks",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-louisville-1apzkpegkduxtmd",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Louisville",
+    "country": "United States Of America",
+    "venue": "Iroquois Amphitheater",
+    "datetime_iso": "2027-08-14T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006582CDFA9DC3",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006582CDFA9DC3",
+        "discovery_event_id": "1ApZkpeGkduXtMd",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpeGkduXtMd",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-chesterfield-vv17bz_9gkdau1vk",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue: 20th Anniversary Tour Presented by SXM, CANN, WARH",
+    "city": "Chesterfield",
+    "country": "United States Of America",
+    "venue": "Chesterfield Amphitheater",
+    "datetime_iso": "2027-08-15T00:00:00Z",
+    "tour_name": "20th Anniversary Tour Presented by SXM, CANN, WARH",
+    "ticketmaster_event_id": "0600657EC534AD06",
+    "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600657EC534AD06",
+        "discovery_event_id": "vv17bZ_9GkDAu1Vk",
+        "url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_9GkDAu1Vk",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-san-diego-vvg1iz_b7g3yzy",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "San Diego",
+    "country": "United States Of America",
+    "venue": "Humphreys Concerts By the Bay",
+    "datetime_iso": "2027-08-20T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A0065810C4B9E39",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A0065810C4B9E39",
+        "discovery_event_id": "vvG1IZ_b7G3yzy",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_b7G3yzy",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-birmingham-1kfzvp-ega2aakz",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "city": "Birmingham",
+    "country": "United States Of America",
+    "venue": "Avondale Brewing Co.",
+    "datetime_iso": "2027-08-28T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "200065842F1494C0",
+    "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-birmingham-alabama-08-27-2027/event/200065842F1494C0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-birmingham-alabama-08-27-2027/event/200065842F1494C0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "200065842F1494C0",
+        "discovery_event_id": "1kFZvP-eGA2AaKZ",
+        "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-birmingham-alabama-08-27-2027/event/200065842F1494C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kFZvP-eGA2AaKZ",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
   }
 ]

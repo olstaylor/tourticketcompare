@@ -2591,5 +2591,59 @@
     "organizer_names": [
       "Ethara"
     ]
+  },
+  {
+    "id": "tm-hans-zimmer-2027-vancouver-1aozkpdgkd0rqv5",
+    "artist_slug": "hans-zimmer",
+    "artist_name": "Hans Zimmer",
+    "event_name": "HANS ZIMMER LIVE - THE NEXT LEVEL",
+    "city": "Vancouver",
+    "country": "Canada",
+    "venue": "Rogers Arena",
+    "datetime_iso": "2027-04-08T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "11006583E479A04B",
+    "ticketmaster_url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "11006583E479A04B",
+        "discovery_event_id": "1AoZkpdGkd0rQv5",
+        "url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AoZkpdGkd0rQv5",
+    "timezone": "America/Vancouver",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T17:00:00Z"
   }
 ]

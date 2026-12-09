@@ -104,7 +104,7 @@
         "event_id": "107672455",
         "url": "https://www.stubhub.ie/illenium-las-vegas-tickets-12-19-2026/event/107672455",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -195,7 +195,7 @@
         "event_id": "107672778",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -277,7 +277,7 @@
         "event_id": "107672779",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -354,6 +354,13 @@
         "verified": true,
         "last_verified_at": "2026-12-09",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690949",
+        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_KUqZNDV",
@@ -365,7 +372,8 @@
       "ANOTHER PLANET"
     ],
     "ticket_limit": 8,
-    "genre": "Dance/Electronic"
+    "genre": "Dance/Electronic",
+    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949"
   },
   {
     "id": "tm-illenium-2026-vail-z7r9jz1aaapj3",

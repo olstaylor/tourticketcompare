@@ -169,7 +169,7 @@ their data gates say (`CITY_SEARCH_HOLDOUT_SLUGS`, reason
 `owner_search_holdout`). They had no Search Console impressions from September
 to December in any held export and no seller clicks since 1 Sep. The pages stay
 reachable. The list is frozen: adding or releasing a city needs the owner's OK
-in a reviewed PR. Venue pages are not in it; a venue batch needs a separate OK.
+in a reviewed PR. A matching venue holdout of 98 pages (`VENUE_SEARCH_HOLDOUT_SLUGS`, owner decision 2026-12-09) follows the same rule; two venues with seller clicks after 5 Dec were left out.
 
 Which pages the requirement currently excludes moves with the calendar and is
 not recorded here — see `PROJECT_STATUS.md` for the live route surface and

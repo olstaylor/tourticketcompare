@@ -4085,6 +4085,23 @@ assert(
   extractCanonical(cityDetail.text) === `https://tourticketcompare.com/cities/${cityDetailSlug}`,
   "city detail canonical should point to the city route"
 );
+// Compact rows (2026-12-09): within each venue group only the first
+// LOCATION_FULL_CARDS_PER_GROUP dates carry seller buttons; later dates with
+// their own page carry the lowest-listed line and a link to that page.
+{
+  const groups = cityDetail.text.split("data-show-group").slice(1);
+  for (const group of groups) {
+    const cards = group.split('<article class="info-card show-card').slice(1);
+    cards.forEach((card, index) => {
+      if (index >= 3 && card.includes("data-event-page-link")) {
+        assert(!card.includes('class="provider-cta-group"'), "city board dates past the first three in a venue group render compact");
+      }
+    });
+    cards.slice(0, 3).forEach((card) => {
+      assert(!card.includes("Ticket options for this date are on its own page."), "the first three dates in a city venue group keep full cards");
+    });
+  }
+}
 const missingCity = await routeResponse("/cities/no-such-city-anywhere-xyz", cityEnv);
 assert(missingCity.response.status === 404, "unknown city slug should return 404");
 const citySitemap = await sitemapLocs(cityEnv);

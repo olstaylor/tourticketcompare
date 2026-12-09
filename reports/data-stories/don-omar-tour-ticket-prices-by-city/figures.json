@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "artistSlug": "don-omar",
   "artist": "Don Omar",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-07T17:26:19.172Z",
-  "capturedTo": "2026-12-07T17:26:19.774Z",
+  "capturedFrom": "2026-12-08T17:26:46.088Z",
+  "capturedTo": "2026-12-08T17:26:46.768Z",
   "tourDates": 18,
   "coverage": {
     "marketCities": 16,
@@ -33,9 +33,9 @@
     "venue": "Golden 1 Center",
     "eventId": "tm-don-omar-2027-sacramento-g5vyz_u1sfm0b",
     "localDate": "2027-02-05",
-    "price": 73.6,
+    "price": 69,
     "currency": "USD",
-    "capturedAt": "2026-12-07T17:26:19.172Z"
+    "capturedAt": "2026-12-08T17:26:46.088Z"
   },
   "high": {
     "city": "Fort Worth",
@@ -43,12 +43,12 @@
     "venue": "Ariat Arena",
     "eventId": "tm-don-omar-2027-fort-worth-vvg1yz_u1_ouro",
     "localDate": "2027-03-06",
-    "price": 146.05,
+    "price": 140.3,
     "currency": "USD",
-    "capturedAt": "2026-12-07T17:26:19.547Z"
+    "capturedAt": "2026-12-08T17:26:46.589Z"
   },
-  "median": 108.675,
-  "ratio": 1.9,
+  "median": 108.1,
+  "ratio": 2,
   "cities": [
     {
       "city": "Sacramento",
@@ -56,9 +56,9 @@
       "venue": "Golden 1 Center",
       "eventId": "tm-don-omar-2027-sacramento-g5vyz_u1sfm0b",
       "localDate": "2027-02-05",
-      "price": 73.6,
+      "price": 69,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.172Z",
+      "capturedAt": "2026-12-08T17:26:46.088Z",
       "path": "/artists/don-omar/tickets/sacramento-united-states"
     },
     {
@@ -67,9 +67,9 @@
       "venue": "Ball Arena",
       "eventId": "tm-don-omar-2027-denver-g5vzz_u2hqxbt",
       "localDate": "2027-02-03",
-      "price": 85.1,
+      "price": 82.8,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.172Z",
+      "capturedAt": "2026-12-08T17:26:46.088Z",
       "path": "/artists/don-omar/tickets/denver-united-states"
     },
     {
@@ -80,7 +80,7 @@
       "localDate": "2027-02-07",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.340Z",
+      "capturedAt": "2026-12-08T17:26:46.088Z",
       "path": "/artists/don-omar/tickets/seattle-united-states"
     },
     {
@@ -91,7 +91,7 @@
       "localDate": "2027-02-26",
       "price": 89.7,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.547Z",
+      "capturedAt": "2026-12-08T17:26:46.314Z",
       "path": "/artists/don-omar/tickets/rosemont-united-states"
     },
     {
@@ -102,7 +102,7 @@
       "localDate": "2027-02-28",
       "price": 96.6,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.547Z",
+      "capturedAt": "2026-12-08T17:26:46.314Z",
       "path": "/artists/don-omar/tickets/belmont-park-united-states"
     },
     {
@@ -113,7 +113,7 @@
       "localDate": "2027-03-10",
       "price": 105.8,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.774Z",
+      "capturedAt": "2026-12-08T17:26:46.589Z",
       "path": "/artists/don-omar/tickets/tampa-united-states"
     },
     {
@@ -124,7 +124,7 @@
       "localDate": "2027-03-17",
       "price": 106.95,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.172Z",
+      "capturedAt": "2026-12-08T17:26:46.088Z",
       "path": "/artists/don-omar/tickets/ontario-united-states"
     },
     {
@@ -135,8 +135,19 @@
       "localDate": "2027-03-03",
       "price": 108.1,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.547Z",
+      "capturedAt": "2026-12-08T17:26:46.589Z",
       "path": "/artists/don-omar/tickets/newark-united-states"
+    },
+    {
+      "city": "Orlando",
+      "country": "United States",
+      "venue": "Kia Center",
+      "eventId": "tm-don-omar-2027-orlando-17fov0g6u6m7kw6",
+      "localDate": "2027-03-14",
+      "price": 108.1,
+      "currency": "USD",
+      "capturedAt": "2026-12-08T17:26:46.768Z",
+      "path": "/artists/don-omar/tickets/orlando-united-states"
     },
     {
       "city": "Fresno",
@@ -146,7 +157,7 @@
       "localDate": "2027-02-11",
       "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.340Z",
+      "capturedAt": "2026-12-08T17:26:46.314Z",
       "path": "/artists/don-omar/tickets/fresno-united-states"
     },
     {
@@ -157,19 +168,8 @@
       "localDate": "2027-03-04",
       "price": 113.85,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.547Z",
+      "capturedAt": "2026-12-08T17:26:46.589Z",
       "path": "/artists/don-omar/tickets/baltimore-united-states"
-    },
-    {
-      "city": "Orlando",
-      "country": "United States",
-      "venue": "Kia Center",
-      "eventId": "tm-don-omar-2027-orlando-17fov0g6u6m7kw6",
-      "localDate": "2027-03-14",
-      "price": 113.85,
-      "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.774Z",
-      "path": "/artists/don-omar/tickets/orlando-united-states"
     },
     {
       "city": "San Diego",
@@ -179,7 +179,7 @@
       "localDate": "2027-02-10",
       "price": 115,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.340Z",
+      "capturedAt": "2026-12-08T17:26:46.088Z",
       "path": "/artists/don-omar/tickets/san-diego-united-states"
     },
     {
@@ -190,7 +190,7 @@
       "localDate": "2027-02-12",
       "price": 118.45,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.340Z",
+      "capturedAt": "2026-12-08T17:26:46.314Z",
       "path": "/artists/don-omar/tickets/inglewood-united-states"
     },
     {
@@ -201,7 +201,7 @@
       "localDate": "2027-03-12",
       "price": 132.25,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.774Z",
+      "capturedAt": "2026-12-08T17:26:46.767Z",
       "path": "/artists/don-omar/tickets/miami-united-states"
     },
     {
@@ -212,7 +212,7 @@
       "localDate": "2027-03-07",
       "price": 134.55,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.774Z",
+      "capturedAt": "2026-12-08T17:26:46.589Z",
       "path": "/artists/don-omar/tickets/austin-united-states"
     },
     {
@@ -221,9 +221,9 @@
       "venue": "Ariat Arena",
       "eventId": "tm-don-omar-2027-fort-worth-vvg1yz_u1_ouro",
       "localDate": "2027-03-06",
-      "price": 146.05,
+      "price": 140.3,
       "currency": "USD",
-      "capturedAt": "2026-12-07T17:26:19.547Z",
+      "capturedAt": "2026-12-08T17:26:46.589Z",
       "path": "/artists/don-omar/tickets/fort-worth-united-states"
     }
   ],
@@ -237,9 +237,9 @@
         "venue": "Ball Arena",
         "eventId": "tm-don-omar-2027-denver-g5vzz_u2hqxbt",
         "localDate": "2027-02-03",
-        "price": 99,
+        "price": 97,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.910Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/denver-united-states"
       },
       {
@@ -248,9 +248,9 @@
         "venue": "Golden 1 Center",
         "eventId": "tm-don-omar-2027-sacramento-g5vyz_u1sfm0b",
         "localDate": "2027-02-05",
-        "price": 87,
+        "price": 82,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/sacramento-united-states"
       },
       {
@@ -259,9 +259,9 @@
         "venue": "Climate Pledge Arena",
         "eventId": "tm-don-omar-2027-seattle-vvg1hz_u4jzxck",
         "localDate": "2027-02-07",
-        "price": 100,
+        "price": 89,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/seattle-united-states"
       },
       {
@@ -270,9 +270,9 @@
         "venue": "Pechanga Arena San Diego",
         "eventId": "tm-don-omar-2027-san-diego-z7r9jz1a7pggy",
         "localDate": "2027-02-10",
-        "price": 95,
+        "price": 94,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/san-diego-united-states"
       },
       {
@@ -283,7 +283,7 @@
         "localDate": "2027-02-11",
         "price": 105,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/fresno-united-states"
       },
       {
@@ -294,7 +294,7 @@
         "localDate": "2027-02-12",
         "price": 127,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/inglewood-united-states"
       },
       {
@@ -303,9 +303,9 @@
         "venue": "Allstate Arena",
         "eventId": "tm-don-omar-2027-rosemont-vvg18z_u5mkrgh",
         "localDate": "2027-02-26",
-        "price": 109,
+        "price": 101,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/rosemont-united-states"
       },
       {
@@ -316,7 +316,7 @@
         "localDate": "2027-02-28",
         "price": 112,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/belmont-park-united-states"
       },
       {
@@ -327,7 +327,7 @@
         "localDate": "2027-03-03",
         "price": 101,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/newark-united-states"
       },
       {
@@ -338,7 +338,7 @@
         "localDate": "2027-03-04",
         "price": 95,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/baltimore-united-states"
       },
       {
@@ -349,7 +349,7 @@
         "localDate": "2027-03-07",
         "price": 112,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/austin-united-states"
       },
       {
@@ -358,9 +358,9 @@
         "venue": "Benchmark International Arena",
         "eventId": "tm-don-omar-2027-tampa-vvg1vz_uc-buha",
         "localDate": "2027-03-10",
-        "price": 119,
+        "price": 113,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/tampa-united-states"
       },
       {
@@ -371,7 +371,7 @@
         "localDate": "2027-03-12",
         "price": 164,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/miami-united-states"
       },
       {
@@ -382,7 +382,7 @@
         "localDate": "2027-03-14",
         "price": 137,
         "currency": "USD",
-        "capturedAt": "2026-12-08T01:26:36.911Z",
+        "capturedAt": "2026-12-08T22:26:19.242Z",
         "path": "/artists/don-omar/tickets/orlando-united-states"
       }
     ]

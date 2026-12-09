@@ -118,7 +118,7 @@
         "event_id": "8176744",
         "url": "https://www.ticketliquidator.com/tickets/8176744/Illenium-tickets-Sat-Dec-19-2026-Omnia-Nightclub-Las-Vegas-at-Caesars-Palace",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -188,7 +188,7 @@
         "event_id": "8294523",
         "url": "https://www.ticketliquidator.com/tickets/8294523/Illenium-tickets-Wed-Dec-30-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -270,7 +270,7 @@
         "event_id": "8294522",
         "url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -352,7 +352,7 @@
         "event_id": "8342892",
         "url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -426,7 +426,7 @@
         "event_id": "8306709",
         "url": "https://www.ticketliquidator.com/tickets/8306709/Illenium-tickets-Fri-Dec-11-2026-Dobson-Ice-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -483,6 +483,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410803",
+        "url": "https://www.ticketliquidator.com/tickets/8410803/Elevation-Festival-Tahoe-tickets-Fri-Mar-12-2027-Tahoe-Blue-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "11AYvPOtu_Ozvu",
@@ -498,6 +505,7 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2026-12-11T07:59:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410803/Elevation-Festival-Tahoe-tickets-Fri-Mar-12-2027-Tahoe-Blue-Event-Center"
   }
 ]

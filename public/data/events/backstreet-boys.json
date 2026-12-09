@@ -3853,5 +3853,221 @@
     "status": "on-sale",
     "genre": "Pop",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-8-2027/event/107691251"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckee",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming: Live in Mexico City",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-21T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400657E98B539E7",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-20-04-2027/event/1400657E98B539E7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-20-04-2027/event/1400657E98B539E7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400657E98B539E7",
+        "discovery_event_id": "1Av8Z_9GkBbcKEE",
+        "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-20-04-2027/event/1400657E98B539E7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcKEE",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T20:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkm3epv1",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-14T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657B929D6D0A",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-14-08-2027/event/3500657B929D6D0A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-14-08-2027/event/3500657B929D6D0A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657B929D6D0A",
+        "discovery_event_id": "1AdfZ_9Gkm3EpV1",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-14-08-2027/event/3500657B929D6D0A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9Gkm3EpV1",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkm426ci",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-15T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657B953C73AC",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-08-2027/event/3500657B953C73AC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-08-2027/event/3500657B953C73AC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657B953C73AC",
+        "discovery_event_id": "1AdfZ_9Gkm426Ci",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-15-08-2027/event/3500657B953C73AC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9Gkm426Ci",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T12:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gklr65mn",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into the Millennium - Homecoming: Live in London",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-17T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3500657AEF1CBBAA",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-17-08-2027/event/3500657AEF1CBBAA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-17-08-2027/event/3500657AEF1CBBAA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3500657AEF1CBBAA",
+        "discovery_event_id": "1AdfZ_9GklR65mn",
+        "url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-17-08-2027/event/3500657AEF1CBBAA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdfZ_9GklR65mn",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T12:00:00Z"
   }
 ]

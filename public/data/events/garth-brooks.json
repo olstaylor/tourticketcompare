@@ -1919,7 +1919,7 @@
         "event_id": 7926372,
         "url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-19-2027--concerts-country-and-folk/production/7926372",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1993,7 +1993,7 @@
         "event_id": 7926374,
         "url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-20-2027--concerts-country-and-folk/production/7926374",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2338,7 +2338,7 @@
     "ticketmaster_event_id": "2D006587E0281D7B",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
     "last_verified_at": "2026-12-08",
@@ -2360,11 +2360,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998435,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2413,7 +2413,7 @@
     "ticketmaster_event_id": "2D006587E02F1DA5",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-20-2027/production/7998437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
     "last_verified_at": "2026-12-08",
@@ -2435,11 +2435,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998437,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-20-2027/production/7998437",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

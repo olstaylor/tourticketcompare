@@ -1005,7 +1005,7 @@
     "ticketmaster_event_id": "02006581E075DEFC",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-university-park-bryce-jordan-center-4-16-2027/production/7990832",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
     "last_verified_at": "2026-12-08",
@@ -1027,11 +1027,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990832,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-university-park-bryce-jordan-center-4-16-2027/production/7990832",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1099,7 +1099,7 @@
     "ticketmaster_event_id": "01006581D364DAF6",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-portland-cross-insurance-arena-4-29-2027--concerts-country-and-folk/production/7991145",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
     "last_verified_at": "2026-12-08",
@@ -1121,11 +1121,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991145,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-portland-cross-insurance-arena-4-29-2027--concerts-country-and-folk/production/7991145",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1192,7 +1192,7 @@
     "ticketmaster_event_id": "0F0065819A893B22",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-eugene-matthew-knight-arena-5-7-2027/production/7990882",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
     "last_verified_at": "2026-12-08",
@@ -1214,11 +1214,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990882,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-eugene-matthew-knight-arena-5-7-2027/production/7990882",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1291,7 +1291,7 @@
     "ticketmaster_event_id": "0D006581F782E645",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-estero-hertz-arena-6-5-2027/production/7990894",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
     "last_verified_at": "2026-12-08",
@@ -1313,11 +1313,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990894,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-estero-hertz-arena-6-5-2027/production/7990894",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1379,7 +1379,7 @@
     "ticketmaster_event_id": "0D006583A9CAAC7E",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-6-2027/production/7990916",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
     "last_verified_at": "2026-12-08",
@@ -1401,11 +1401,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990916,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-6-2027/production/7990916",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

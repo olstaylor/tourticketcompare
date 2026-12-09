@@ -9666,6 +9666,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');
   }
+  // BETA (redesign preview branch only): last stylesheet, never merged as-is.
+  next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-beta.css?v=20261209a" /></head>');
   return next;
 }
 

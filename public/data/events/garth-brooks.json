@@ -1446,7 +1446,7 @@
         "event_id": "8359855",
         "url": "https://www.ticketliquidator.com/tickets/8359855/Garth-Brooks-tickets-Sat-Dec-12-2026-Target-Center",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1516,7 +1516,7 @@
         "event_id": "8366616",
         "url": "https://www.ticketliquidator.com/tickets/8366616/Garth-Brooks-tickets-Fri-Feb-5-2027-Simmons-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1590,7 +1590,7 @@
         "event_id": "8366617",
         "url": "https://www.ticketliquidator.com/tickets/8366617/Garth-Brooks-tickets-Sat-Feb-6-2027-Simmons-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1722,7 +1722,7 @@
         "event_id": "8359854",
         "url": "https://www.ticketliquidator.com/tickets/8359854/Garth-Brooks-tickets-Fri-Dec-11-2026-Target-Center",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1792,7 +1792,7 @@
         "event_id": "8386279",
         "url": "https://www.ticketliquidator.com/tickets/8386279/Garth-Brooks-tickets-Fri-Feb-12-2027-Rupp-Arena-At-Central-Bank-Center",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1866,7 +1866,7 @@
         "event_id": "8386280",
         "url": "https://www.ticketliquidator.com/tickets/8386280/Garth-Brooks-tickets-Sat-Feb-13-2027-Rupp-Arena-At-Central-Bank-Center",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -1940,7 +1940,7 @@
         "event_id": "8387775",
         "url": "https://www.ticketliquidator.com/tickets/8387775/Garth-Brooks-tickets-Fri-Feb-19-2027-Legacy-Arena-at-The-BJCC",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2014,7 +2014,7 @@
         "event_id": "8387947",
         "url": "https://www.ticketliquidator.com/tickets/8387947/Garth-Brooks-tickets-Sat-Feb-20-2027-Legacy-Arena-at-The-BJCC",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2088,7 +2088,7 @@
         "event_id": "8397635",
         "url": "https://www.ticketliquidator.com/tickets/8397635/Garth-Brooks-tickets-Fri-Feb-26-2027-CHI-Health-Center-Omaha",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2162,7 +2162,7 @@
         "event_id": "8397636",
         "url": "https://www.ticketliquidator.com/tickets/8397636/Garth-Brooks-tickets-Sat-Feb-27-2027-CHI-Health-Center-Omaha",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2236,7 +2236,7 @@
         "event_id": "8399933",
         "url": "https://www.ticketliquidator.com/tickets/8399933/Garth-Brooks-tickets-Fri-Mar-12-2027-ExtraMile-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2310,7 +2310,7 @@
         "event_id": "8399934",
         "url": "https://www.ticketliquidator.com/tickets/8399934/Garth-Brooks-tickets-Sat-Mar-13-2027-ExtraMile-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -2379,6 +2379,13 @@
         "verified": true,
         "last_verified_at": "2026-12-08",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409967",
+        "url": "https://www.ticketliquidator.com/tickets/8409967/Garth-Brooks-tickets-Fri-Mar-19-2027-Lenovo-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO1vgD",
@@ -2390,7 +2397,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409967"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409967",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409967/Garth-Brooks-tickets-Fri-Mar-19-2027-Lenovo-Center"
   },
   {
     "id": "tm-garth-brooks-2027-raleigh-g5evz_blo5sup",
@@ -2446,6 +2454,13 @@
         "verified": true,
         "last_verified_at": "2026-12-08",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409968",
+        "url": "https://www.ticketliquidator.com/tickets/8409968/Garth-Brooks-tickets-Sat-Mar-20-2027-Lenovo-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-09",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO5sUP",
@@ -2457,6 +2472,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409968"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409968",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409968/Garth-Brooks-tickets-Sat-Mar-20-2027-Lenovo-Center"
   }
 ]

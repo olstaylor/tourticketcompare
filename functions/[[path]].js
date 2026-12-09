@@ -7415,6 +7415,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
   const location = showLocationServer(show);
   const anchorId = showAnchorId(show);
   let ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p>`;
+  let renderedCompact = false;
 
   if (!isIndexableArtist) {
     ctaHtml = `<p class="disclosure-note">Ticket links for this artist are still being checked. Buy buttons appear once they're ready.</p>`;
@@ -7479,6 +7480,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
       const historyHtml = hasApprovedServerPriceSnapshot(show)
         ? renderPriceHistoryPanelHtml(artistSlug, show.id)
         : "";
+      renderedCompact = Boolean(presentation.compact);
       ctaHtml = presentation.compact
         ? // Compact row (city and venue boards past the first dates, owner-approved
           // 2026-12-09): the lowest listed line only. The card's own
@@ -7574,7 +7576,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
   const rescheduledHtml = eventLifecycle(show) === EVENT_LIFECYCLE.RESCHEDULED
     ? `<p class="show-card-sub muted" data-event-lifecycle="rescheduled">Date changed: this is the new date.${previousDateHtml}</p>`
     : "";
-  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
+  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""}${renderedCompact ? " data-card-compact" : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
 }
 
 // Zero-event board state. The primary CTA is the artist-level page of the

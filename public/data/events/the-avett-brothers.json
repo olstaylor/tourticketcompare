@@ -140,6 +140,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691104",
+        "url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-19-2027/event/107691104",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AxZk4EGkeX8Si1",
@@ -152,7 +159,8 @@
     "ticket_limit": 8,
     "genre": "Folk",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8394877/The-Avett-Brothers-tickets-Fri-Mar-19-2027-House-Of-Blues-Orlando",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8394877"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8394877",
+    "stubhub_international_url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-19-2027/event/107691104"
   },
   {
     "id": "tm-the-avett-brothers-2027-orlando-1axzk4egkexosiu",
@@ -215,6 +223,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691107",
+        "url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-20-2027/event/107691107",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AxZk4EGkeXoSiu",
@@ -227,6 +242,7 @@
     "ticket_limit": 8,
     "genre": "Folk",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367246",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367246/The-Avett-Brothers-tickets-Sat-Mar-20-2027-House-Of-Blues-Orlando"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367246/The-Avett-Brothers-tickets-Sat-Mar-20-2027-House-Of-Blues-Orlando",
+    "stubhub_international_url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-20-2027/event/107691107"
   }
 ]

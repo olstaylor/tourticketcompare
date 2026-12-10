@@ -2239,11 +2239,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107686302",
-        "url": "https://www.stubhub.ie/jonas-brothers-denver-tickets-12-9-2026/event/107686302",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_8U_UAYk",
@@ -2256,7 +2256,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-denver-tickets-12-9-2026/event/107686302"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-jonas-brothers-2026-lincoln-vv17bz_8gkmchsxu",
@@ -2569,7 +2569,7 @@
         "event_id": "107482396",
         "url": "https://www.stubhub.ie/jonas-brothers-elmont-tickets-12-19-2026/event/107482396",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2658,7 +2658,7 @@
         "event_id": "107482397",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-21-2026/event/107482397",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2747,7 +2747,7 @@
         "event_id": "107625116",
         "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },

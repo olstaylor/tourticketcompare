@@ -487,11 +487,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8238947",
-        "url": "https://www.ticketnetwork.com/en/p/8238947",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8238947",
@@ -504,7 +504,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvoof",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238947",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238947/Chris-Tomlin-tickets-Wed-Dec-9-2026-Diamonstein-Concert-Hall-CNU-Ferguson-Center-for-the-Arts",
     "genre": "Pop"
   },
@@ -560,7 +560,7 @@
         "event_id": "8238839",
         "url": "https://www.ticketnetwork.com/en/p/8238839",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -630,7 +630,7 @@
         "event_id": "8238948",
         "url": "https://www.ticketnetwork.com/en/p/8238948",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -700,7 +700,7 @@
         "event_id": "8238843",
         "url": "https://www.ticketnetwork.com/en/p/8238843",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -774,7 +774,7 @@
         "event_id": "8238949",
         "url": "https://www.ticketnetwork.com/en/p/8238949",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -844,7 +844,7 @@
         "event_id": "8238845",
         "url": "https://www.ticketnetwork.com/en/p/8238845",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -927,7 +927,7 @@
         "event_id": "7850295",
         "url": "https://www.ticketnetwork.com/en/p/7850295",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1000,7 +1000,7 @@
         "event_id": "8379101",
         "url": "https://www.ticketnetwork.com/en/p/8379101",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1185,12 +1185,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410729",
+        "url": "https://www.ticketnetwork.com/en/p/8410729",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bK10z0r",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticket_limit": 8,
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410729"
   }
 ]

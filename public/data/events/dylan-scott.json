@@ -1609,5 +1609,59 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268854",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268854/Dylan-Scott-tickets-Sat-Mar-6-2027-Town-Toyota-Center"
+  },
+  {
+    "id": "tm-dylan-scott-2027-ottumwa-vv1akzkpagkdlrcmu",
+    "artist_slug": "dylan-scott",
+    "artist_name": "Dylan Scott",
+    "event_name": "Dylan Scott",
+    "city": "Ottumwa",
+    "country": "United States Of America",
+    "venue": "Bridge View Center",
+    "datetime_iso": "2027-02-21T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "06006589DFBEDBB6",
+    "ticketmaster_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006589DFBEDBB6",
+        "discovery_event_id": "vv1AkZkpaGkdLRcmU",
+        "url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkpaGkdLRcmU",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
   }
 ]

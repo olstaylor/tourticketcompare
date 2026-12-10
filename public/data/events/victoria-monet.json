@@ -1485,7 +1485,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0A006528B4649609",
     "ticketmaster_url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-inglewood-california-12-08-2026/event/0A006528B4649609",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/victoria-monet-tickets/inglewood-california-youtube-theater-2026-12-18-9-pm/concert/18579791",
     "vividseats_url": "https://www.vividseats.com/victoria-monet-tickets-inglewood-youtube-theater-12-8-2026--concerts-pop/production/7540377",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-inglewood-california-12-08-2026/event/0A006528B4649609",
@@ -1501,11 +1501,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18579791,
+        "url": "https://seatgeek.com/victoria-monet-tickets/inglewood-california-youtube-theater-2026-12-18-9-pm/concert/18579791",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7540377,

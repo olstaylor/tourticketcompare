@@ -222,7 +222,7 @@
         "event_id": 18570609,
         "url": "https://seatgeek.com/foreigner-tickets/pompano-beach-florida-pompano-beach-amphitheater-2027-02-19-8-pm/concert/18570609",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1501,7 +1501,7 @@
         "event_id": 18673558,
         "url": "https://seatgeek.com/foreigner-tickets/milwaukee-wisconsin-bmo-pavilion-2027-07-02-8-pm/concert/18673558",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1653,7 +1653,7 @@
         "event_id": 18778525,
         "url": "https://seatgeek.com/foreigner-tickets/bangor-maine-maine-savings-amphitheater-2027-07-16-7-pm/concert/18778525",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1745,7 +1745,7 @@
         "event_id": 18778524,
         "url": "https://seatgeek.com/foreigner-tickets/gilford-new-hampshire-banknh-pavilion-2027-07-17-7-pm/concert/18778524",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1831,7 +1831,7 @@
         "event_id": 18778526,
         "url": "https://seatgeek.com/foreigner-tickets/bethel-new-york-bethel-woods-center-for-the-arts-2027-07-18-7-pm/concert/18778526",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1987,7 +1987,7 @@
         "event_id": 18629078,
         "url": "https://seatgeek.com/foreigner-tickets/clearwater-florida-ruth-eckerd-hall-2027-02-16-8-pm/concert/18629078",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2038,7 +2038,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1000657807341A61",
     "ticketmaster_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foreigner-tickets/windsor-canada-the-colosseum-at-caesars-windsor-2027-07-03-8-pm/concert/18996070",
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-windsor-the-colosseum-at-caesars-windsor-7-3-2027/production/7945407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/foreigner-celebrating-fifty-years-windsor-ontario-07-03-2027/event/1000657807341A61",
@@ -2054,11 +2054,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18996070,
+        "url": "https://seatgeek.com/foreigner-tickets/windsor-canada-the-colosseum-at-caesars-windsor-2027-07-03-8-pm/concert/18996070",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7945407,

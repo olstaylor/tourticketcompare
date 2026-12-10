@@ -68390,7 +68390,7 @@
     "country": "Great Britain",
     "city": "Llangollen",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-28T15:00:00Z",
+    "datetime_iso": "2027-06-28T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -68522,7 +68522,7 @@
     "country": "Great Britain",
     "city": "Llangollen",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-24T15:00:00Z",
+    "datetime_iso": "2027-06-24T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -75785,7 +75785,7 @@
     "datetime_iso": "2027-05-11T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-kansas-city-vv17bz_9gkb9epsa",
@@ -75797,7 +75797,7 @@
     "datetime_iso": "2027-05-14T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-minneapolis-vv17bz_9gkdm2cky",
@@ -75809,7 +75809,7 @@
     "datetime_iso": "2027-05-19T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-houston-g5diz_9jcdpbs",
@@ -75821,7 +75821,7 @@
     "datetime_iso": "2027-05-22T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-atlanta-vvg1zz_90knpdz",
@@ -75833,7 +75833,7 @@
     "datetime_iso": "2027-05-24T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-queens-g5vvz_9di-ve0",
@@ -75845,7 +75845,7 @@
     "datetime_iso": "2027-07-16T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-pittsburgh-1apzk4ygkdvsbrr",
@@ -75857,7 +75857,7 @@
     "datetime_iso": "2027-07-18T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob",
@@ -75869,7 +75869,7 @@
     "datetime_iso": "2027-07-20T21:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv",
@@ -75881,7 +75881,7 @@
     "datetime_iso": "2027-07-22T20:30:00Z",
     "timezone": "America/Halifax",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-montreal-1aszk4pgkdjbxsh",
@@ -75893,7 +75893,7 @@
     "datetime_iso": "2027-07-24T20:30:00Z",
     "timezone": "America/Toronto",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-boston-vv1avzk4mgkehpqrv",
@@ -75905,7 +75905,7 @@
     "datetime_iso": "2027-07-27T21:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027 - Platinum Tickets",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-missoula-g5vzz_9dtry6o",
@@ -75917,7 +75917,7 @@
     "datetime_iso": "2027-08-12T23:30:00Z",
     "timezone": "America/Denver",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-mountain-view-g5vyz_9nh_tji",
@@ -75929,7 +75929,7 @@
     "datetime_iso": "2027-08-17T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-mountain-view-g5vyz_9nqvreo",
@@ -75941,7 +75941,7 @@
     "datetime_iso": "2027-08-19T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-phoenix-1av0z_9gkbxluxa",
@@ -75953,7 +75953,7 @@
     "datetime_iso": "2027-08-21T00:30:00Z",
     "timezone": "America/Phoenix",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-seattle-vvg1hz_9csl13m",
@@ -75965,7 +75965,7 @@
     "datetime_iso": "2027-08-26T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-portland-z7r9jz1aaai_z",
@@ -75977,7 +75977,7 @@
     "datetime_iso": "2027-08-28T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
@@ -76241,7 +76241,7 @@
     "datetime_iso": "2027-03-06T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -76349,7 +76349,7 @@
     "datetime_iso": "2027-04-08T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -76361,7 +76361,7 @@
     "datetime_iso": "2027-04-09T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -76373,7 +76373,7 @@
     "datetime_iso": "2027-04-10T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -76385,7 +76385,7 @@
     "datetime_iso": "2027-04-22T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -76397,7 +76397,7 @@
     "datetime_iso": "2027-04-25T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -76409,7 +76409,7 @@
     "datetime_iso": "2027-05-07T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -76421,7 +76421,7 @@
     "datetime_iso": "2027-05-08T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -76433,7 +76433,7 @@
     "datetime_iso": "2027-05-21T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -76457,7 +76457,7 @@
     "datetime_iso": "2027-06-11T23:00:00Z",
     "timezone": "America/Indiana/Indianapolis",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -76469,7 +76469,7 @@
     "datetime_iso": "2027-06-12T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-chris-stapleton-2027-milwaukee-vv1a6zk4zgkdeok0f",
@@ -77741,7 +77741,7 @@
     "datetime_iso": "2027-04-26T02:00:00Z",
     "timezone": "America/Denver",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-hans-zimmer-2027-vancouver-1aozkpdgkd0rqv5",
@@ -78005,7 +78005,7 @@
     "datetime_iso": "2027-08-14T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gkm426ci",
@@ -78017,7 +78017,7 @@
     "datetime_iso": "2027-08-15T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-backstreet-boys-2027-london-1adfz_9gklr65mn",
@@ -78029,7 +78029,7 @@
     "datetime_iso": "2027-08-17T17:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1hnzw",
@@ -78641,7 +78641,7 @@
     "datetime_iso": "2027-03-13T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-san-diego-z7r9jz1aaas_f",

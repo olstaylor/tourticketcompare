@@ -2028,7 +2028,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-inglewood-youtube-theater-12-16-2026--concerts-pop/production/7347466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-inglewood-california-12-16-2026/event/0A0064E99D9E6DC8",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2088,13 +2088,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164858",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164858/Tyla-tickets-Wed-Dec-16-2026-YouTube-Theater-at-Hollywood-Park",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-inglewood-tickets-12-16-2026/event/107460141",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T17:00:00Z",
-        "end": "2026-12-10T06:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2117,7 +2110,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-las-vegas-fontainebleau-las-vegas-12-19-2026--concerts-pop/production/7347468",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-las-vegas-nevada-12-19-2026/event/170064F5EA2217B2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2188,7 +2181,8 @@
     ],
     "ticket_limit": 4,
     "genre": "Pop",
-    "stubhub_international_url": "https://www.stubhub.ie/tyla-las-vegas-tickets-12-19-2026/event/107460142"
+    "stubhub_international_url": "https://www.stubhub.ie/tyla-las-vegas-tickets-12-19-2026/event/107460142",
+    "ticketmaster_status_code": "cancelled"
   },
   {
     "id": "tm-tyla-2026-oslo-z698xzb_z16v-8-pb8",

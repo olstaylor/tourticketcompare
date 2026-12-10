@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "artistSlug": "hans-zimmer",
   "artist": "Hans Zimmer",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-08T19:27:31.828Z",
-  "capturedTo": "2026-12-08T20:29:47.146Z",
+  "capturedFrom": "2026-12-10T01:26:39.491Z",
+  "capturedTo": "2026-12-10T01:27:22.326Z",
   "tourDates": 30,
   "coverage": {
     "marketCities": 26,
@@ -35,20 +35,20 @@
     "localDate": "2027-03-11",
     "price": 72.45,
     "currency": "USD",
-    "capturedAt": "2026-12-08T19:27:32.183Z"
+    "capturedAt": "2026-12-10T01:26:40.289Z"
   },
   "high": {
-    "city": "Salt Lake City",
+    "city": "Anaheim",
     "country": "United States",
-    "venue": "Delta Center",
-    "eventId": "tm-hans-zimmer-2027-salt-lake-city-z7r9jz1aavvqa",
-    "localDate": "2027-03-27",
-    "price": 272.55,
+    "venue": "Honda Center",
+    "eventId": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
+    "localDate": "2027-04-02",
+    "price": 242.65,
     "currency": "USD",
-    "capturedAt": "2026-12-08T20:29:47.146Z"
+    "capturedAt": "2026-12-10T01:26:40.593Z"
   },
-  "median": 146.05,
-  "ratio": 3.7,
+  "median": 145.47500000000002,
+  "ratio": 3.3,
   "cities": [
     {
       "city": "Orlando",
@@ -58,7 +58,7 @@
       "localDate": "2027-03-11",
       "price": 72.45,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.183Z",
+      "capturedAt": "2026-12-10T01:26:40.289Z",
       "path": "/artists/hans-zimmer/tickets/orlando-united-states"
     },
     {
@@ -69,7 +69,7 @@
       "localDate": "2027-04-11",
       "price": 93.15,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.468Z",
+      "capturedAt": "2026-12-10T01:26:41.062Z",
       "path": "/artists/hans-zimmer/tickets/portland-united-states"
     },
     {
@@ -80,7 +80,7 @@
       "localDate": "2027-03-21",
       "price": 101.2,
       "currency": "USD",
-      "capturedAt": "2026-12-08T20:29:47.146Z",
+      "capturedAt": "2026-12-10T01:27:21.984Z",
       "path": "/artists/hans-zimmer/tickets/oklahoma-city-united-states"
     },
     {
@@ -91,7 +91,7 @@
       "localDate": "2027-04-05",
       "price": 102.35,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.095Z",
+      "capturedAt": "2026-12-10T01:26:41.062Z",
       "path": "/artists/hans-zimmer/tickets/sacramento-united-states"
     },
     {
@@ -102,7 +102,7 @@
       "localDate": "2027-03-14",
       "price": 102.35,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.569Z",
+      "capturedAt": "2026-12-10T01:26:40.289Z",
       "path": "/artists/hans-zimmer/tickets/tampa-united-states"
     },
     {
@@ -113,7 +113,7 @@
       "localDate": "2027-03-07",
       "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.183Z",
+      "capturedAt": "2026-12-10T01:26:39.924Z",
       "path": "/artists/hans-zimmer/tickets/cincinnati-united-states"
     },
     {
@@ -124,7 +124,7 @@
       "localDate": "2027-02-17",
       "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-12-08T20:29:46.773Z",
+      "capturedAt": "2026-12-10T01:27:21.984Z",
       "path": "/artists/hans-zimmer/tickets/hartford-united-states"
     },
     {
@@ -135,7 +135,7 @@
       "localDate": "2027-03-17",
       "price": 109.25,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.569Z",
+      "capturedAt": "2026-12-10T01:26:40.289Z",
       "path": "/artists/hans-zimmer/tickets/nashville-united-states"
     },
     {
@@ -146,7 +146,7 @@
       "localDate": "2027-03-30",
       "price": 117.3,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.095Z",
+      "capturedAt": "2026-12-10T01:26:40.593Z",
       "path": "/artists/hans-zimmer/tickets/phoenix-united-states"
     },
     {
@@ -157,7 +157,7 @@
       "localDate": "2027-03-03",
       "price": 125.35,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.183Z",
+      "capturedAt": "2026-12-10T01:26:39.924Z",
       "path": "/artists/hans-zimmer/tickets/detroit-united-states"
     },
     {
@@ -168,7 +168,7 @@
       "localDate": "2027-03-09",
       "price": 131.1,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.183Z",
+      "capturedAt": "2026-12-10T01:26:39.925Z",
       "path": "/artists/hans-zimmer/tickets/charlotte-united-states"
     },
     {
@@ -179,7 +179,7 @@
       "localDate": "2027-02-19",
       "price": 135.7,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:31.828Z",
+      "capturedAt": "2026-12-10T01:26:39.491Z",
       "path": "/artists/hans-zimmer/tickets/belmont-park-united-states"
     },
     {
@@ -188,9 +188,9 @@
       "venue": "TD Garden",
       "eventId": "tm-hans-zimmer-2027-boston-vv1avzkftgkdjvzxr",
       "localDate": "2027-02-24",
-      "price": 146.05,
+      "price": 144.9,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:31.828Z",
+      "capturedAt": "2026-12-10T01:26:39.491Z",
       "path": "/artists/hans-zimmer/tickets/boston-united-states"
     },
     {
@@ -201,7 +201,7 @@
       "localDate": "2027-03-13",
       "price": 146.05,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.569Z",
+      "capturedAt": "2026-12-10T01:26:40.289Z",
       "path": "/artists/hans-zimmer/tickets/miami-united-states"
     },
     {
@@ -212,7 +212,7 @@
       "localDate": "2027-03-19",
       "price": 147.2,
       "currency": "USD",
-      "capturedAt": "2026-12-08T20:29:46.773Z",
+      "capturedAt": "2026-12-10T01:27:21.984Z",
       "path": "/artists/hans-zimmer/tickets/kansas-city-united-states"
     },
     {
@@ -223,7 +223,7 @@
       "localDate": "2027-03-16",
       "price": 148.35,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.569Z",
+      "capturedAt": "2026-12-10T01:26:40.289Z",
       "path": "/artists/hans-zimmer/tickets/atlanta-united-states"
     },
     {
@@ -232,21 +232,10 @@
       "venue": "Chase Center",
       "eventId": "tm-hans-zimmer-2027-san-francisco-g5vyz_32ucflk",
       "localDate": "2027-04-04",
-      "price": 157.55,
-      "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.095Z",
-      "path": "/artists/hans-zimmer/tickets/san-francisco-united-states"
-    },
-    {
-      "city": "Philadelphia",
-      "country": "United States",
-      "venue": "Xfinity Mobile Arena",
-      "eventId": "tm-hans-zimmer-2027-philadelphia-1kgzvpgaga1lecy",
-      "localDate": "2027-02-23",
       "price": 165.6,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:31.828Z",
-      "path": "/artists/hans-zimmer/tickets/philadelphia-united-states"
+      "capturedAt": "2026-12-10T01:26:40.593Z",
+      "path": "/artists/hans-zimmer/tickets/san-francisco-united-states"
     },
     {
       "city": "Denver",
@@ -254,10 +243,21 @@
       "venue": "Ball Arena",
       "eventId": "tm-hans-zimmer-2027-denver-g5vzz_keile5w",
       "localDate": "2027-03-25",
-      "price": 174.8,
+      "price": 171.35,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.095Z",
+      "capturedAt": "2026-12-10T01:26:40.593Z",
       "path": "/artists/hans-zimmer/tickets/denver-united-states"
+    },
+    {
+      "city": "Fort Worth",
+      "country": "United States",
+      "venue": "Ariat Arena",
+      "eventId": "tm-hans-zimmer-2027-fort-worth-vvg1yz_8uydbmt",
+      "localDate": "2027-03-22",
+      "price": 172.5,
+      "currency": "USD",
+      "capturedAt": "2026-12-10T01:26:40.593Z",
+      "path": "/artists/hans-zimmer/tickets/fort-worth-united-states"
     },
     {
       "city": "Newark",
@@ -267,8 +267,19 @@
       "localDate": "2027-02-21",
       "price": 174.8,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:31.828Z",
+      "capturedAt": "2026-12-10T01:26:39.491Z",
       "path": "/artists/hans-zimmer/tickets/newark-united-states"
+    },
+    {
+      "city": "Philadelphia",
+      "country": "United States",
+      "venue": "Xfinity Mobile Arena",
+      "eventId": "tm-hans-zimmer-2027-philadelphia-1kgzvpgaga1lecy",
+      "localDate": "2027-02-23",
+      "price": 174.8,
+      "currency": "USD",
+      "capturedAt": "2026-12-10T01:26:39.491Z",
+      "path": "/artists/hans-zimmer/tickets/philadelphia-united-states"
     },
     {
       "city": "Seattle",
@@ -278,19 +289,8 @@
       "localDate": "2027-04-09",
       "price": 185.15,
       "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.468Z",
+      "capturedAt": "2026-12-10T01:26:41.062Z",
       "path": "/artists/hans-zimmer/tickets/seattle-united-states"
-    },
-    {
-      "city": "Fort Worth",
-      "country": "United States",
-      "venue": "Ariat Arena",
-      "eventId": "tm-hans-zimmer-2027-fort-worth-vvg1yz_8uydbmt",
-      "localDate": "2027-03-22",
-      "price": 194.35,
-      "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.569Z",
-      "path": "/artists/hans-zimmer/tickets/fort-worth-united-states"
     },
     {
       "city": "Los Angeles",
@@ -300,30 +300,8 @@
       "localDate": "2027-04-01",
       "price": 210.45,
       "currency": "USD",
-      "capturedAt": "2026-12-08T20:29:47.146Z",
+      "capturedAt": "2026-12-10T01:27:22.326Z",
       "path": "/artists/hans-zimmer/tickets/los-angeles-united-states"
-    },
-    {
-      "city": "Anaheim",
-      "country": "United States",
-      "venue": "Honda Center",
-      "eventId": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
-      "localDate": "2027-04-02",
-      "price": 241.5,
-      "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:33.095Z",
-      "path": "/artists/hans-zimmer/tickets/anaheim-united-states"
-    },
-    {
-      "city": "Chicago",
-      "country": "United States",
-      "venue": "United Center",
-      "eventId": "tm-hans-zimmer-2027-chicago-vv178z_3gkta7u7g",
-      "localDate": "2027-03-05",
-      "price": 263.35,
-      "currency": "USD",
-      "capturedAt": "2026-12-08T19:27:32.183Z",
-      "path": "/artists/hans-zimmer/tickets/chicago-united-states"
     },
     {
       "city": "Salt Lake City",
@@ -331,10 +309,32 @@
       "venue": "Delta Center",
       "eventId": "tm-hans-zimmer-2027-salt-lake-city-z7r9jz1aavvqa",
       "localDate": "2027-03-27",
-      "price": 272.55,
+      "price": 224.25,
       "currency": "USD",
-      "capturedAt": "2026-12-08T20:29:47.146Z",
+      "capturedAt": "2026-12-10T01:27:21.984Z",
       "path": "/artists/hans-zimmer/tickets/salt-lake-city-united-states"
+    },
+    {
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "United Center",
+      "eventId": "tm-hans-zimmer-2027-chicago-vv178z_3gkta7u7g",
+      "localDate": "2027-03-05",
+      "price": 236.9,
+      "currency": "USD",
+      "capturedAt": "2026-12-10T01:26:39.924Z",
+      "path": "/artists/hans-zimmer/tickets/chicago-united-states"
+    },
+    {
+      "city": "Anaheim",
+      "country": "United States",
+      "venue": "Honda Center",
+      "eventId": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
+      "localDate": "2027-04-02",
+      "price": 242.65,
+      "currency": "USD",
+      "capturedAt": "2026-12-10T01:26:40.593Z",
+      "path": "/artists/hans-zimmer/tickets/anaheim-united-states"
     }
   ],
   "second": {
@@ -347,9 +347,9 @@
         "venue": "PeoplesBank Arena",
         "eventId": "tm-hans-zimmer-2027-hartford-z7r9jz1aavvqk",
         "localDate": "2027-02-17",
-        "price": 98,
+        "price": 96,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/hartford-united-states"
       },
       {
@@ -358,9 +358,9 @@
         "venue": "UBS Arena",
         "eventId": "tm-hans-zimmer-2027-belmont-park-1adzz_3gkmrvuzw",
         "localDate": "2027-02-19",
-        "price": 132,
+        "price": 133,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/belmont-park-united-states"
       },
       {
@@ -369,9 +369,9 @@
         "venue": "Prudential Center",
         "eventId": "tm-hans-zimmer-2027-newark-vv1aezkfygkepjhre",
         "localDate": "2027-02-21",
-        "price": 142,
+        "price": 140,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/newark-united-states"
       },
       {
@@ -382,7 +382,7 @@
         "localDate": "2027-02-23",
         "price": 140,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/philadelphia-united-states"
       },
       {
@@ -391,9 +391,9 @@
         "venue": "TD Garden",
         "eventId": "tm-hans-zimmer-2027-boston-vv1avzkftgkdjvzxr",
         "localDate": "2027-02-24",
-        "price": 170,
+        "price": 134,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/boston-united-states"
       },
       {
@@ -404,7 +404,7 @@
         "localDate": "2027-03-03",
         "price": 108,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/detroit-united-states"
       },
       {
@@ -413,9 +413,9 @@
         "venue": "United Center",
         "eventId": "tm-hans-zimmer-2027-chicago-vv178z_3gkta7u7g",
         "localDate": "2027-03-05",
-        "price": 210,
+        "price": 191,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/chicago-united-states"
       },
       {
@@ -424,9 +424,9 @@
         "venue": "Spectrum Center",
         "eventId": "tm-hans-zimmer-2027-charlotte-g5evz_3h3lwh3",
         "localDate": "2027-03-09",
-        "price": 122,
+        "price": 119,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/charlotte-united-states"
       },
       {
@@ -435,9 +435,9 @@
         "venue": "Kia Center",
         "eventId": "tm-hans-zimmer-2027-orlando-1axzkfygkexmgrx",
         "localDate": "2027-03-11",
-        "price": 133,
+        "price": 125,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/orlando-united-states"
       },
       {
@@ -448,7 +448,7 @@
         "localDate": "2027-03-13",
         "price": 119,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/miami-united-states"
       },
       {
@@ -457,9 +457,9 @@
         "venue": "Benchmark International Arena",
         "eventId": "tm-hans-zimmer-2027-tampa-vvg1vz_3xhwnhj",
         "localDate": "2027-03-14",
-        "price": 85,
+        "price": 90,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/tampa-united-states"
       },
       {
@@ -468,9 +468,9 @@
         "venue": "State Farm Arena",
         "eventId": "tm-hans-zimmer-2027-atlanta-vvg1zz_3ebknkc",
         "localDate": "2027-03-16",
-        "price": 159,
+        "price": 157,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/atlanta-united-states"
       },
       {
@@ -479,9 +479,9 @@
         "venue": "Bridgestone Arena",
         "eventId": "tm-hans-zimmer-2027-nashville-g5viz_3pzfvfc",
         "localDate": "2027-03-17",
-        "price": 107,
+        "price": 100,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/nashville-united-states"
       },
       {
@@ -490,9 +490,9 @@
         "venue": "T-Mobile Center",
         "eventId": "tm-hans-zimmer-2027-kansas-city-z7r9jz1aavvq6",
         "localDate": "2027-03-19",
-        "price": 121,
+        "price": 120,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/kansas-city-united-states"
       },
       {
@@ -503,7 +503,7 @@
         "localDate": "2027-03-21",
         "price": 89,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/oklahoma-city-united-states"
       },
       {
@@ -512,9 +512,9 @@
         "venue": "Ball Arena",
         "eventId": "tm-hans-zimmer-2027-denver-g5vzz_keile5w",
         "localDate": "2027-03-25",
-        "price": 142,
+        "price": 138,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/denver-united-states"
       },
       {
@@ -525,7 +525,7 @@
         "localDate": "2027-03-27",
         "price": 214,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/salt-lake-city-united-states"
       },
       {
@@ -536,7 +536,7 @@
         "localDate": "2027-03-30",
         "price": 101,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/phoenix-united-states"
       },
       {
@@ -545,9 +545,9 @@
         "venue": "Honda Center",
         "eventId": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
         "localDate": "2027-04-02",
-        "price": 195,
+        "price": 196,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.016Z",
         "path": "/artists/hans-zimmer/tickets/anaheim-united-states"
       },
       {
@@ -556,9 +556,9 @@
         "venue": "Chase Center",
         "eventId": "tm-hans-zimmer-2027-san-francisco-g5vyz_32ucflk",
         "localDate": "2027-04-04",
-        "price": 132,
+        "price": 138,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/san-francisco-united-states"
       },
       {
@@ -567,9 +567,9 @@
         "venue": "Golden 1 Center",
         "eventId": "tm-hans-zimmer-2027-sacramento-g5vyz_3nnpqvc",
         "localDate": "2027-04-05",
-        "price": 99,
+        "price": 96,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/sacramento-united-states"
       },
       {
@@ -578,9 +578,9 @@
         "venue": "Climate Pledge Arena",
         "eventId": "tm-hans-zimmer-2027-seattle-vvg1hz_3exntsl",
         "localDate": "2027-04-09",
-        "price": 148,
+        "price": 157,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/seattle-united-states"
       },
       {
@@ -589,9 +589,9 @@
         "venue": "Moda Center",
         "eventId": "tm-hans-zimmer-2027-portland-vvg1hz_3zbqmzv",
         "localDate": "2027-04-11",
-        "price": 95,
+        "price": 98,
         "currency": "USD",
-        "capturedAt": "2026-12-08T22:26:33.192Z",
+        "capturedAt": "2026-12-10T03:26:47.017Z",
         "path": "/artists/hans-zimmer/tickets/portland-united-states"
       }
     ]

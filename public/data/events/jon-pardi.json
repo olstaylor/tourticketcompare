@@ -1473,7 +1473,7 @@
     "ticketmaster_event_id": "02006582E98D189E",
     "ticketmaster_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
     "seatgeek_url": "https://seatgeek.com/jon-pardi-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-04-30-7-pm/concert/19031266",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-wilkes-barre-mohegan-arena-at-casey-plaza-4-30-2027/production/7990878",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
     "last_verified_at": "2026-12-09",
@@ -1495,11 +1495,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990878,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-wilkes-barre-mohegan-arena-at-casey-plaza-4-30-2027/production/7990878",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

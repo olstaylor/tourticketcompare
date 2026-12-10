@@ -1356,7 +1356,7 @@
     "ticketmaster_event_id": "0E00657EA7D05829",
     "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-05-08-8-pm/concert/19038172",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-alpharetta-ameris-bank-amphitheatre-5-8-2027--concerts-rock/production/8000968",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
     "last_verified_at": "2026-12-09",
@@ -1378,11 +1378,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000968,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-alpharetta-ameris-bank-amphitheatre-5-8-2027--concerts-rock/production/8000968",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1458,7 +1458,7 @@
     "ticketmaster_event_id": "3A006582F37EA172",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/san-antonio-texas-aztec-theatre-2027-05-14-8-pm/concert/19041470",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-antonio-aztec-theatre---san-antonio-5-14-2027--concerts-rock/production/8000974",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
     "last_verified_at": "2026-12-09",
@@ -1480,11 +1480,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000974,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-antonio-aztec-theatre---san-antonio-5-14-2027--concerts-rock/production/8000974",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1545,7 +1545,7 @@
     "ticketmaster_event_id": "3A0065821E33D6DB",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/houston-texas-house-of-blues-houston-2027-05-16-7-pm/concert/19038362",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-houston-house-of-blues-houston-5-16-2027--concerts-rock/production/8000976",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
     "last_verified_at": "2026-12-09",
@@ -1567,11 +1567,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000976,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-houston-house-of-blues-houston-5-16-2027--concerts-rock/production/8000976",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1893,7 +1893,7 @@
     "ticketmaster_event_id": "0100657ECAADB1D8",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-23-2027--concerts-rock/production/8001003",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
     "last_verified_at": "2026-12-09",
@@ -1915,11 +1915,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001003,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-23-2027--concerts-rock/production/8001003",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1995,7 +1995,7 @@
     "ticketmaster_event_id": "0100657ED2E0C2BC",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/boston-massachusetts-leader-bank-pavilion-2027-07-24-7-30-pm/concert/19038027",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-24-2027--concerts-rock/production/8000999",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
     "last_verified_at": "2026-12-09",
@@ -2017,11 +2017,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000999,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-24-2027--concerts-rock/production/8000999",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2097,7 +2097,7 @@
     "ticketmaster_event_id": "1D006583BD6442E6",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
     "last_verified_at": "2026-12-09",
@@ -2119,11 +2119,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001011,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2353,7 +2353,7 @@
     "ticketmaster_event_id": "01006585715E26EF",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-3-2027--concerts-rock/production/8001034",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
     "last_verified_at": "2026-12-09",
@@ -2375,11 +2375,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001034,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-3-2027--concerts-rock/production/8001034",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2436,7 +2436,7 @@
     "ticketmaster_event_id": "010065857301290D",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-4-2027--concerts-rock/production/8001037",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
     "last_verified_at": "2026-12-09",
@@ -2458,11 +2458,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001037,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-4-2027--concerts-rock/production/8001037",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2519,7 +2519,7 @@
     "ticketmaster_event_id": "1D0065849F4131B1",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-08-07-8-pm/concert/19038943",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-wantagh-northwell-health-at-jones-beach-theater-8-7-2027--concerts-rock/production/8001039",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
     "last_verified_at": "2026-12-09",
@@ -2541,11 +2541,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001039,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-wantagh-northwell-health-at-jones-beach-theater-8-7-2027--concerts-rock/production/8001039",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2611,7 +2611,7 @@
     "ticketmaster_event_id": "16006582CDFA9DC3",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/louisville-kentucky-iroquois-amphitheater-2027-08-13-8-pm/concert/19039192",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-louisville-iroquois-amphitheater-8-13-2027--concerts-rock/production/8001045",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
     "last_verified_at": "2026-12-09",
@@ -2633,11 +2633,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001045,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-louisville-iroquois-amphitheater-8-13-2027--concerts-rock/production/8001045",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2702,7 +2702,7 @@
     "ticketmaster_event_id": "0600657EC534AD06",
     "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/chesterfield-missouri-chesterfield-amphitheater-2027-08-14-7-pm/concert/19040792",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-chesterfield-chesterfield-amphitheater-8-14-2027--concerts-rock/production/8001051",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
     "last_verified_at": "2026-12-09",
@@ -2724,11 +2724,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001051,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-chesterfield-chesterfield-amphitheater-8-14-2027--concerts-rock/production/8001051",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2789,7 +2789,7 @@
     "ticketmaster_event_id": "0A0065810C4B9E39",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/san-diego-california-humphreys-concerts-by-the-bay-2027-08-19-7-30-pm/concert/19039089",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-diego-humphreys-concerts-by-the-bay-8-19-2027--concerts-rock/production/8001061",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
     "last_verified_at": "2026-12-09",
@@ -2811,11 +2811,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8001061,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-diego-humphreys-concerts-by-the-bay-8-19-2027--concerts-rock/production/8001061",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

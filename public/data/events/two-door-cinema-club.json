@@ -1929,7 +1929,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAz7x",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
     "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/portland-oregon-stumptown-music-hall-2027-05-16-7-pm/concert/19031160",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-portland-stumptown-music-hall-5-16-2027--concerts-alternative/production/7991773",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
     "last_verified_at": "2026-12-09",
@@ -1951,11 +1951,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991773,
+        "url": "https://www.vividseats.com/two-door-cinema-club-tickets-portland-stumptown-music-hall-5-16-2027--concerts-alternative/production/7991773",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

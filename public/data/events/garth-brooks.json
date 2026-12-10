@@ -2488,7 +2488,7 @@
     "ticketmaster_event_id": "06006588CAF2AE32",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-16-2027/event/06006588CAF2AE32",
     "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-16-8-pm/concert/19044160",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-16-2027--concerts-country-and-folk/production/8006887",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-16-2027/event/06006588CAF2AE32",
     "last_verified_at": "2026-12-09",
@@ -2510,11 +2510,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8006887,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-16-2027--concerts-country-and-folk/production/8006887",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2563,7 +2563,7 @@
     "ticketmaster_event_id": "06006588CAF6AE34",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-17-2027/event/06006588CAF6AE34",
     "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-17-8-pm/concert/19044162",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-17-2027--concerts-country-and-folk/production/8006885",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-17-2027/event/06006588CAF6AE34",
     "last_verified_at": "2026-12-09",
@@ -2585,11 +2585,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8006885,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-17-2027--concerts-country-and-folk/production/8006885",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

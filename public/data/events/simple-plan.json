@@ -590,7 +590,7 @@
     "ticketmaster_event_id": "10006545A9698FDC",
     "ticketmaster_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-kitchener-ontario-02-06-2027/event/10006545A9698FDC",
     "seatgeek_url": "https://seatgeek.com/simple-plan-tickets/kitchener-canada-kitchener-memorial-auditorium-complex-2027-02-06-7-pm/concert/18655730",
-    "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-kitchener-kitchener-memorial-auditorium-complex-2-6-2027/production/7658577",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-kitchener-ontario-02-06-2027/event/10006545A9698FDC",
     "last_verified_at": "2026-11-07",
@@ -612,11 +612,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7658577,
-        "url": "https://www.vividseats.com/simple-plan-tickets-kitchener-kitchener-memorial-auditorium-complex-2-6-2027/production/7658577",
-        "verified": true,
-        "last_verified_at": "2026-12-07",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

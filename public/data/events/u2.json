@@ -2823,7 +2823,7 @@
     "ticketmaster_event_id": "0D0065716BED1B03",
     "ticketmaster_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-miami-florida-08-14-2027/event/0D0065716BED1B03",
     "seatgeek_url": "https://seatgeek.com/u2-tickets/miami-gardens-florida-hard-rock-stadium-2027-08-14-7-30-pm/concert/19036336",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-14-2027--concerts-rock/production/7998553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-miami-florida-08-14-2027/event/0D0065716BED1B03",
     "last_verified_at": "2026-12-09",
@@ -2845,11 +2845,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998553,
+        "url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-14-2027--concerts-rock/production/7998553",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2925,7 +2925,7 @@
     "ticketmaster_event_id": "00006579A4295FCA",
     "ticketmaster_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-30-2027/event/00006579A4295FCA",
     "seatgeek_url": "https://seatgeek.com/u2-tickets/east-rutherford-new-jersey-metlife-stadium-2027-08-30-7-30-pm/concert/19036337",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-30-2027--concerts-rock/production/7998545",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-30-2027/event/00006579A4295FCA",
     "last_verified_at": "2026-12-09",
@@ -2947,11 +2947,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998545,
+        "url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-30-2027--concerts-rock/production/7998545",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3026,7 +3026,7 @@
     "ticketmaster_event_id": "1000657DEE29B5A3",
     "ticketmaster_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-11-2027/event/1000657DEE29B5A3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-11-2027--concerts-rock/production/7998557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-11-2027/event/1000657DEE29B5A3",
     "last_verified_at": "2026-12-09",
@@ -3048,11 +3048,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998557,
+        "url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-11-2027--concerts-rock/production/7998557",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3113,7 +3113,7 @@
     "ticketmaster_event_id": "0100657CF0F165AE",
     "ticketmaster_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-17-2027/event/0100657CF0F165AE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-17-2027--concerts-rock/production/7998563",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-17-2027/event/0100657CF0F165AE",
     "last_verified_at": "2026-12-09",
@@ -3135,11 +3135,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998563,
+        "url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-17-2027--concerts-rock/production/7998563",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3223,7 +3223,7 @@
     "ticketmaster_event_id": "0A0065733A9DA83D",
     "ticketmaster_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-05-2027/event/0A0065733A9DA83D",
     "seatgeek_url": "https://seatgeek.com/u2-tickets/inglewood-california-sofi-stadium-2027-10-05-7-30-pm/concert/19036339",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-5-2027--concerts-rock/production/7998567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-05-2027/event/0A0065733A9DA83D",
     "last_verified_at": "2026-12-09",
@@ -3245,11 +3245,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998567,
+        "url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-5-2027--concerts-rock/production/7998567",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

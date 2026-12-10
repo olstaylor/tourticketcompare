@@ -2937,5 +2937,112 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411230",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411230/Yacht-Rock-Revue-tickets-Fri-Aug-27-2027-Avondale-Brewing-Company"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-charlotte-z7r9jz1aaay4_",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "The Amp Ballantyne",
+    "datetime_iso": "2027-05-08T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAy4_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAy4_",
+        "discovery_event_id": "Z7r9jZ1AAAy4_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAy4_",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-plano-z7r9jz1aaay4x",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Plano",
+    "country": "United States Of America",
+    "venue": "Legacy Hall - TX",
+    "datetime_iso": "2027-05-14T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAy4x",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAy4x",
+        "discovery_event_id": "Z7r9jZ1AAAy4x",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAy4x",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
   }
 ]

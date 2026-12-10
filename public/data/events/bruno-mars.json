@@ -5916,5 +5916,491 @@
         "end": "2026-12-11T08:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-bruno-mars-2027-dublin-1abzkp6gkdnypvf",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "Aviva Stadium",
+    "datetime_iso": "2027-06-25T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "18006587EAE56D14",
+    "ticketmaster_url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "18006587EAE56D14",
+        "discovery_event_id": "1AbZkp6GkdnypVf",
+        "url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AbZkp6GkdnypVf",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-manchester-g5dzz_b1riv_n",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Etihad Stadium",
+    "datetime_iso": "2027-07-07T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "3E006582AFB3466A",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006582AFB3466A",
+        "discovery_event_id": "G5dzZ_b1RiV_n",
+        "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_b1RiV_n",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z16vz318b0",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-13T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1012290624",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1012290624",
+        "discovery_event_id": "Z698xZC2Z16vZ318b0",
+        "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z16vZ318b0",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z1kay03--",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-14T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "270912861",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "270912861",
+        "discovery_event_id": "Z698xZC2Z1kaY03--",
+        "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z1kaY03--",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "venue": "Strawberry Arena",
+    "datetime_iso": "2027-07-18T17:10:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "840780459",
+    "ticketmaster_url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "840780459",
+        "discovery_event_id": "Z698xZq2Z1k-ZrZo_",
+        "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZq2Z1k-ZrZo_",
+    "timezone": "Europe/Stockholm",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Warsaw",
+    "country": "Poland",
+    "venue": "Orlen Narodowy",
+    "datetime_iso": "2027-07-23T15:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "599164695",
+    "ticketmaster_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "599164695",
+        "discovery_event_id": "Z698xZQpZ1kp_A0Q4",
+        "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZQpZ1kp_A0Q4",
+    "timezone": "Europe/Warsaw",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-vienna-z698xz5rz16vvv4zj6",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Vienna",
+    "country": "Austria",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-07-28T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1074540707",
+    "ticketmaster_url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1074540707",
+        "discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
+        "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
+    "timezone": "Europe/Vienna",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "venue": "Stadion Letzigrund",
+    "datetime_iso": "2027-08-05T18:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "427443751",
+    "ticketmaster_url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "427443751",
+        "discovery_event_id": "Z698xZu3Z1k8Eodqo",
+        "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZu3Z1k8Eodqo",
+    "timezone": "Europe/Zurich",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-barcelona-z698xz2qz16vaw0i0-",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Barcelona",
+    "country": "Spain",
+    "venue": "Estadi Olímpic Lluis Companys",
+    "datetime_iso": "2027-08-10T18:30:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1272928921",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1272928921",
+        "discovery_event_id": "Z698xZ2qZ16vaw0I0-",
+        "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ16vaw0I0-",
+    "timezone": "Europe/Madrid",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
   }
 ]

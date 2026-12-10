@@ -76,5 +76,58 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8225038/Janet-Jackson-tickets-Sat-Dec-12-2026-Amerant-Bank-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/janet-jackson-sunrise-tickets-12-12-2026/event/107665901",
     "genre": "Pop"
+  },
+  {
+    "id": "tm-janet-jackson-2027-abu-dhabi-z698xz52z16vboad_0",
+    "artist_slug": "janet-jackson",
+    "artist_name": "Janet Jackson",
+    "event_name": "Saadiyat Nights - Janet Jackson",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "venue": "Saadiyat Island (Open Air Venue)",
+    "datetime_iso": "2027-01-30T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1611243664",
+    "ticketmaster_url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1611243664",
+        "discovery_event_id": "Z698xZ52Z16vboad_0",
+        "url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ52Z16vboad_0",
+    "timezone": "Asia/Dubai",
+    "status": "on-sale"
   }
 ]

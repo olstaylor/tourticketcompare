@@ -3263,5 +3263,59 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe84b",
     "timezone": "America/New_York",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-fontaines-d-c-2027-cleveland-z7r9jz1aaazro",
+    "artist_slug": "fontaines-d-c",
+    "artist_name": "Fontaines D.C.",
+    "event_name": "Fontaines DC w/ Iceage",
+    "city": "Cleveland",
+    "country": "United States Of America",
+    "venue": "Jacobs Pavilion at Nautica",
+    "datetime_iso": "2027-09-25T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzro",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzro",
+        "discovery_event_id": "Z7r9jZ1AAAzro",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzro",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
   }
 ]

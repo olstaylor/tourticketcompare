@@ -490821,5 +490821,1561 @@
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410729",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410729/Chris-Tomlin-tickets-Fri-Dec-3-2027-Tennessee-Theatre"
+  },
+  {
+    "id": "tm-bruno-mars-2027-dublin-1abzkp6gkdnypvf",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Dublin",
+    "country": "Ireland",
+    "venue": "Aviva Stadium",
+    "datetime_iso": "2027-06-25T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "18006587EAE56D14",
+    "ticketmaster_url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "18006587EAE56D14",
+        "discovery_event_id": "1AbZkp6GkdnypVf",
+        "url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AbZkp6GkdnypVf",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-manchester-g5dzz_b1riv_n",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Etihad Stadium",
+    "datetime_iso": "2027-07-07T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "3E006582AFB3466A",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006582AFB3466A",
+        "discovery_event_id": "G5dzZ_b1RiV_n",
+        "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_b1RiV_n",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z16vz318b0",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-13T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1012290624",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1012290624",
+        "discovery_event_id": "Z698xZC2Z16vZ318b0",
+        "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z16vZ318b0",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z1kay03--",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-14T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "270912861",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "270912861",
+        "discovery_event_id": "Z698xZC2Z1kaY03--",
+        "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z1kaY03--",
+    "timezone": "Europe/Berlin",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "venue": "Strawberry Arena",
+    "datetime_iso": "2027-07-18T17:10:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "840780459",
+    "ticketmaster_url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "840780459",
+        "discovery_event_id": "Z698xZq2Z1k-ZrZo_",
+        "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZq2Z1k-ZrZo_",
+    "timezone": "Europe/Stockholm",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Warsaw",
+    "country": "Poland",
+    "venue": "Orlen Narodowy",
+    "datetime_iso": "2027-07-23T15:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "599164695",
+    "ticketmaster_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "599164695",
+        "discovery_event_id": "Z698xZQpZ1kp_A0Q4",
+        "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZQpZ1kp_A0Q4",
+    "timezone": "Europe/Warsaw",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-vienna-z698xz5rz16vvv4zj6",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Vienna",
+    "country": "Austria",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-07-28T17:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1074540707",
+    "ticketmaster_url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1074540707",
+        "discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
+        "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
+    "timezone": "Europe/Vienna",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "venue": "Stadion Letzigrund",
+    "datetime_iso": "2027-08-05T18:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "427443751",
+    "ticketmaster_url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "427443751",
+        "discovery_event_id": "Z698xZu3Z1k8Eodqo",
+        "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZu3Z1k8Eodqo",
+    "timezone": "Europe/Zurich",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-barcelona-z698xz2qz16vaw0i0-",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Barcelona",
+    "country": "Spain",
+    "venue": "Estadi Olímpic Lluis Companys",
+    "datetime_iso": "2027-08-10T18:30:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "1272928921",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1272928921",
+        "discovery_event_id": "Z698xZ2qZ16vaw0I0-",
+        "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ16vaw0I0-",
+    "timezone": "Europe/Madrid",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "id": "tm-foo-fighters-2027-saint-charles-z7r9jz1aaai_s",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "event_name": "Foo Fighters: TAKE COVER TOUR 2027",
+    "city": "Saint Charles",
+    "country": "United States Of America",
+    "venue": "Roaming Hills",
+    "datetime_iso": "2027-05-16T22:30:00Z",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AAAI_S",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAI_S",
+        "discovery_event_id": "Z7r9jZ1AAAI_S",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_S",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-foo-fighters-2027-sandy-z7r9jz1aaai_m",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "event_name": "Foo Fighters: TAKE COVER TOUR 2027",
+    "city": "Sandy",
+    "country": "United States Of America",
+    "venue": "The Plaza at America First Field",
+    "datetime_iso": "2027-08-14T23:30:00Z",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AAAI_M",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAI_M",
+        "discovery_event_id": "Z7r9jZ1AAAI_M",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_M",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-dylan-scott-2027-ottumwa-vv1akzkpagkdlrcmu",
+    "artist_slug": "dylan-scott",
+    "artist_name": "Dylan Scott",
+    "event_name": "Dylan Scott",
+    "city": "Ottumwa",
+    "country": "United States Of America",
+    "venue": "Bridge View Center",
+    "datetime_iso": "2027-02-21T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "06006589DFBEDBB6",
+    "ticketmaster_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006589DFBEDBB6",
+        "discovery_event_id": "vv1AkZkpaGkdLRcmU",
+        "url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkpaGkdLRcmU",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-charlotte-z7r9jz1aaay4_",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "The Amp Ballantyne",
+    "datetime_iso": "2027-05-08T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAy4_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAy4_",
+        "discovery_event_id": "Z7r9jZ1AAAy4_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAy4_",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-plano-z7r9jz1aaay4x",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Plano",
+    "country": "United States Of America",
+    "venue": "Legacy Hall - TX",
+    "datetime_iso": "2027-05-14T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAy4x",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAy4x",
+        "discovery_event_id": "Z7r9jZ1AAAy4x",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAy4x",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-fontaines-d-c-2027-cleveland-z7r9jz1aaazro",
+    "artist_slug": "fontaines-d-c",
+    "artist_name": "Fontaines D.C.",
+    "event_name": "Fontaines DC w/ Iceage",
+    "city": "Cleveland",
+    "country": "United States Of America",
+    "venue": "Jacobs Pavilion at Nautica",
+    "datetime_iso": "2027-09-25T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzro",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzro",
+        "discovery_event_id": "Z7r9jZ1AAAzro",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzro",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbcnet",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming: Live in Mexico City",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-22T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400657E98B639E9",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-21-04-2027/event/1400657E98B639E9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-21-04-2027/event/1400657E98B639E9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400657E98B639E9",
+        "discovery_event_id": "1Av8Z_9GkBbcNEt",
+        "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-21-04-2027/event/1400657E98B639E9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcNEt",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T20:00:00Z"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbcsei",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming: Live in Mexico City",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400657E98B739EC",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-23-04-2027/event/1400657E98B739EC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-23-04-2027/event/1400657E98B739EC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400657E98B739EC",
+        "discovery_event_id": "1Av8Z_9GkBbcSEi",
+        "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-23-04-2027/event/1400657E98B739EC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcSEi",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T20:00:00Z"
+  },
+  {
+    "id": "tm-janet-jackson-2027-abu-dhabi-z698xz52z16vboad_0",
+    "artist_slug": "janet-jackson",
+    "artist_name": "Janet Jackson",
+    "event_name": "Saadiyat Nights - Janet Jackson",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "venue": "Saadiyat Island (Open Air Venue)",
+    "datetime_iso": "2027-01-30T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1611243664",
+    "ticketmaster_url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1611243664",
+        "discovery_event_id": "Z698xZ52Z16vboad_0",
+        "url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ52Z16vboad_0",
+    "timezone": "Asia/Dubai",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-las-vegas-z7r9jz1aaas_e",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Flatland Cavalry",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "T-Mobile Arena",
+    "datetime_iso": "2027-03-13T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAS_e",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_e",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_e",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAS_e",
+        "discovery_event_id": "Z7r9jZ1AAAS_e",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_e",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_e",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T18:00:00Z"
+  },
+  {
+    "id": "tm-ella-langley-2027-san-diego-z7r9jz1aaas_f",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Flatland Cavalry",
+    "city": "San Diego",
+    "country": "United States Of America",
+    "venue": "Pechanga Arena San Diego",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAS_F",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAS_F",
+        "discovery_event_id": "Z7r9jZ1AAAS_F",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_F",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-10T21:00:00Z"
+  },
+  {
+    "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasby",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Muscadine Bloodline",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-04-17T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAASbY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASbY",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASbY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAASbY",
+        "discovery_event_id": "Z7r9jZ1AAASbY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASbY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAASbY",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasqi",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Muscadine Bloodline",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-04-18T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAASqI",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASqI",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASqI",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAASqI",
+        "discovery_event_id": "Z7r9jZ1AAASqI",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASqI",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAASqI",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-louisville-z7r9jz1aaasp7",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Flatland Cavalry",
+    "city": "Louisville",
+    "country": "United States Of America",
+    "venue": "KFC Yum! Center",
+    "datetime_iso": "2027-04-23T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAsp7",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsp7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsp7",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAsp7",
+        "discovery_event_id": "Z7r9jZ1AAAsp7",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsp7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAsp7",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-new-york-g5diz_b5cj4cb",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley - The Dandelion Tour",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "Madison Square Garden",
+    "datetime_iso": "2027-05-27T23:00:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "3B006582ED995B7A",
+    "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3B006582ED995B7A",
+        "discovery_event_id": "G5diZ_b5cJ4cB",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5diZ_b5cJ4cB",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-cleveland-z7r9jz1aaas_o",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley w/ Marcus King",
+    "city": "Cleveland",
+    "country": "United States Of America",
+    "venue": "Rocket Arena",
+    "datetime_iso": "2027-06-10T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAS_o",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_o",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_o",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAS_o",
+        "discovery_event_id": "Z7r9jZ1AAAS_o",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_o",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_o",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-glasgow-16dbz_bc6g7xx3y",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley: The Dandelion Tour",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "OVO Hydro",
+    "datetime_iso": "2027-08-22T17:30:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "3600658387FA24B9",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/ella-langley-the-dandelion-tour-glasgow-22-08-2027/event/3600658387FA24B9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/ella-langley-the-dandelion-tour-glasgow-22-08-2027/event/3600658387FA24B9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3600658387FA24B9",
+        "discovery_event_id": "16dbZ_bC6G7Xx3y",
+        "url": "https://www.ticketmaster.co.uk/ella-langley-the-dandelion-tour-glasgow-22-08-2027/event/3600658387FA24B9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16dbZ_bC6G7Xx3y",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxv5j",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "event_name": "RUSH: ELEVATE FROM THE NORM",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Sphere",
+    "datetime_iso": "2027-06-30T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006562F58812DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006562F58812DC",
+        "discovery_event_id": "1A9Zk4xGkdgxv5j",
+        "url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxv5j",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-16T18:00:00Z"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "event_name": "RUSH: ELEVATE FROM THE NORM",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Sphere",
+    "datetime_iso": "2027-07-02T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006562F58912DE",
+    "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006562F58912DE",
+        "discovery_event_id": "1A9Zk4xGkdgxo5r",
+        "url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5r",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-16T18:00:00Z"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "event_name": "RUSH: ELEVATE FROM THE NORM",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Sphere",
+    "datetime_iso": "2027-07-04T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006562F58912E2",
+    "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006562F58912E2",
+        "discovery_event_id": "1A9Zk4xGkdgxo5x",
+        "url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5x",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-16T18:00:00Z"
   }
 ]

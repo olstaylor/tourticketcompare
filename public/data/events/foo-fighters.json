@@ -2393,5 +2393,111 @@
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399972",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399972/Foo-Fighters-tickets-Fri-Aug-27-2027-Providence-Park"
+  },
+  {
+    "id": "tm-foo-fighters-2027-saint-charles-z7r9jz1aaai_s",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "event_name": "Foo Fighters: TAKE COVER TOUR 2027",
+    "city": "Saint Charles",
+    "country": "United States Of America",
+    "venue": "Roaming Hills",
+    "datetime_iso": "2027-05-16T22:30:00Z",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AAAI_S",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAI_S",
+        "discovery_event_id": "Z7r9jZ1AAAI_S",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_S",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-foo-fighters-2027-sandy-z7r9jz1aaai_m",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "event_name": "Foo Fighters: TAKE COVER TOUR 2027",
+    "city": "Sandy",
+    "country": "United States Of America",
+    "venue": "The Plaza at America First Field",
+    "datetime_iso": "2027-08-14T23:30:00Z",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AAAI_M",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAI_M",
+        "discovery_event_id": "Z7r9jZ1AAAI_M",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_M",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

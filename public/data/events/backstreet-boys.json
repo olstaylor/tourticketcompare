@@ -3409,7 +3409,7 @@
         "event_id": 7979139,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-25-2027/production/7979139",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3490,7 +3490,7 @@
         "event_id": 7979401,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-4-2027--concerts-pop/production/7979401",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3552,7 +3552,7 @@
         "event_id": 7979405,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-6-2027--concerts-pop/production/7979405",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3606,7 +3606,7 @@
         "event_id": 7979407,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-7-2027--concerts-pop/production/7979407",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3668,7 +3668,7 @@
         "event_id": 7979395,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-8-2027--concerts-pop/production/7979395",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3746,7 +3746,7 @@
         "event_id": 7980670,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3870,7 +3870,7 @@
         "event_id": 7983867,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
         "verified": true,
-        "last_verified_at": "2026-12-07",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4114,7 +4114,7 @@
     "ticketmaster_event_id": "3500657AEF1CBBAA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-17-08-2027/event/3500657AEF1CBBAA",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-17-2027/production/8006201",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/backstreet-boys-into-the-millennium-homecoming-london-17-08-2027/event/3500657AEF1CBBAA",
     "last_verified_at": "2026-12-09",
@@ -4136,11 +4136,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8006201,
+        "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-17-2027/production/8006201",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

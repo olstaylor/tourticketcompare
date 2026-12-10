@@ -1552,7 +1552,7 @@
     "ticketmaster_event_id": "1F006547F78C69AD",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/mico-manchester-01-02-2027/event/1F006547F78C69AD",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mico-tickets-manchester-manchester-academy-2-1-2027--concerts-rock/production/7679671",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/mico-manchester-01-02-2027/event/1F006547F78C69AD",
     "last_verified_at": "2026-11-07",
@@ -1574,11 +1574,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679671,
+        "url": "https://www.vividseats.com/mico-tickets-manchester-manchester-academy-2-1-2027--concerts-rock/production/7679671",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

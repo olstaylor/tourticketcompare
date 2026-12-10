@@ -961,7 +961,7 @@
     "city": "Llangollen",
     "country": "Great Britain",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-28T15:00:00Z",
+    "datetime_iso": "2027-06-28T16:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00656C94D0243F",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-stone-llangollen-28-06-2027/event/1F00656C94D0243F",
@@ -969,7 +969,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/tom-jones-with-special-guests-stone-llangollen-28-06-2027/event/1F00656C94D0243F",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

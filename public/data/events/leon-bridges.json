@@ -3206,7 +3206,7 @@
     "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-pittsburgh-citizens-live-at-the-wylie-4-29-2027/production/7991442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wyep-presents-leon-bridges-the-happiness-pittsburgh-pennsylvania-04-29-2027/event/16006573256EF64E",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3263,11 +3263,6 @@
     "ticket_limit": 8,
     "genre": "R&B",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-10T03:00:00Z"
-      },
       {
         "name": "Citizens Bank Presale",
         "start": "2026-12-10T15:00:00Z",

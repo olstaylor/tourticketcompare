@@ -2826,7 +2826,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-05-11-2027/event/1F006588D74651BB",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2863,7 +2863,12 @@
     "timezone": "Europe/London",
     "status": "announced",
     "public_onsale_at": "2026-12-11T10:00:00Z",
-    "genre": "Country"
+    "genre": "Country",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "MARSHALL ARTS LTD"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpfgkdbg7pw",
@@ -2881,7 +2886,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2918,7 +2923,12 @@
     "timezone": "Europe/London",
     "status": "announced",
     "public_onsale_at": "2026-12-11T10:00:00Z",
-    "genre": "Country"
+    "genre": "Country",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "MARSHALL ARTS LTD"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpagkevbkdk",
@@ -2936,7 +2946,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-14-11-2027/event/37006589B4613ED3",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2973,7 +2983,12 @@
     "timezone": "Europe/London",
     "status": "announced",
     "public_onsale_at": "2026-12-11T10:00:00Z",
-    "genre": "Country"
+    "genre": "Country",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "MARSHALL ARTS LTD"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0ih7a",

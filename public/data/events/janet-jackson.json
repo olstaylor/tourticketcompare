@@ -93,8 +93,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ae/event/saadiyat-nights-janet-jackson-tickets/1611243664",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1611243664",
@@ -128,6 +128,9 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ52Z16vboad_0",
     "timezone": "Asia/Dubai",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Department of Culture and Tourism of Abu Dhabi"
+    ]
   }
 ]

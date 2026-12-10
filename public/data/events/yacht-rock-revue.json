@@ -1717,7 +1717,7 @@
     "id": "tm-yacht-rock-revue-2027-lexington-1apzkpegke0xpv8",
     "artist_slug": "yacht-rock-revue",
     "artist_name": "Yacht Rock Revue",
-    "event_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
     "city": "Lexington",
     "country": "United States Of America",
     "venue": "Manchester Music Hall",
@@ -1729,7 +1729,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

@@ -671,7 +671,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-huntington-marshall-health-network-arena-3-12-2027/production/7714458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-huntington-west-virginia-03-12-2027/event/1600654E9A7854D0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -730,6 +730,11 @@
         "name": "Group Offer",
         "start": "2026-10-20T16:00:00Z",
         "end": "2027-03-13T02:00:00Z"
+      },
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "genre": "Rock",
@@ -1124,7 +1129,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-orlando-addition-financial-arena-3-25-2027/production/7714406",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-orlando-florida-03-25-2027/event/220065499F4446C2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1179,7 +1184,14 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Christmas Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-tallahassee-17fov0g613pbs0q",
@@ -1197,7 +1209,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-tallahassee-florida-03-26-2027/event/220064A4A5EB391A",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1250,7 +1262,14 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7965199",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7965199/MercyMe-tickets-Fri-Mar-26-2027-Donald-L-Tucker-Civic-Center",
     "ticketmaster_status_code": "rescheduled",
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-fayetteville-g5evz_frs44wl",
@@ -1703,7 +1722,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-bossier-city-brookshire-grocery-arena-4-18-2027/production/7714460",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-bossier-city-louisiana-04-18-2027/event/1B00654EF1D517FA",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1758,7 +1777,14 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-tulsa-1aezz_fgkbolkrk",
@@ -1849,7 +1875,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-lincoln-pinnacle-bank-arena-4-23-2027/production/7714396",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-lincoln-nebraska-04-23-2027/event/0600654FCD14DB84",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1904,7 +1930,14 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Christmas Offer",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-moline-vv17bz_fgkwrzpms",
@@ -2068,7 +2101,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-milwaukee-uw-milwaukee-panther-arena-4-29-2027/production/7714484",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-milwaukee-wisconsin-04-29-2027/event/0700654E91E43A1A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2104,7 +2137,14 @@
     "ticketmaster_discovery_event_id": "vv17jZ_fGkBoydIQ",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-springfield-vv1a6zk4agkeirfgx",
@@ -2195,7 +2235,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-canton-canton-civic-center-5-1-2027/production/7714478",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-canton-ohio-05-01-2027/event/0500654C8F3631EA",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2251,7 +2291,14 @@
     ],
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8326585",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8326585/MercyMe-tickets-Sat-May-1-2027-Canton-Memorial-Civic-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8326585/MercyMe-tickets-Sat-May-1-2027-Canton-Memorial-Civic-Center",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-evansville-vv17fz_fgkwdo5qw",
@@ -2269,7 +2316,7 @@
     "vividseats_url": "https://www.vividseats.com/mercyme-tickets-evansville-ford-center-evansville-5-2-2027/production/7714414",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-evansville-indiana-05-02-2027/event/0500654CBB44B772",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2325,7 +2372,14 @@
       "AWAKENING EVENTS",
       "VENUWORKS CORPORATE"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-mercyme-2027-chattanooga-z7r9jz1aa7_af",

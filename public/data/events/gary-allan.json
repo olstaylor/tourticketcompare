@@ -917,7 +917,7 @@
     "vividseats_url": "https://www.vividseats.com/gary-allan-tickets-reading-santander-performing-arts-center-3-6-2027/production/8005579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gary-allan-reading-pennsylvania-03-06-2027/event/02006583B8FCBDCC",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -958,11 +958,6 @@
     "genre": "Country",
     "presales": [
       {
-        "name": "Artist Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-10T03:00:00Z"
-      },
-      {
         "name": "Venue Presale",
         "start": "2026-12-10T15:00:00Z",
         "end": "2026-12-11T03:00:00Z"
@@ -985,7 +980,7 @@
     "vividseats_url": "https://www.vividseats.com/gary-allan-tickets-dubuque-five-flags-center-3-11-2027/production/8005757",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gary-allan-dubuque-iowa-03-11-2027/event/060065851F52D355",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1024,11 +1019,6 @@
     "public_onsale_at": "2026-12-11T16:00:00Z",
     "genre": "Country",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-08T16:00:00Z",
-        "end": "2026-12-10T04:00:00Z"
-      },
       {
         "name": "Radio Presale",
         "start": "2026-12-10T16:00:00Z",

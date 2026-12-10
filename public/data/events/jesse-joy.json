@@ -1892,7 +1892,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1941,39 +1941,13 @@
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b64lJa0",
     "timezone": "America/Denver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
     "genre": "Ballads/Romantic",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-08T17:00:00Z",
-        "end": "2026-12-10T06:59:00Z"
-      },
-      {
-        "name": "Citi® Cardmember Presale",
-        "start": "2026-12-08T17:00:00Z",
-        "end": "2026-12-10T06:59:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-08T17:00:00Z",
-        "end": "2026-12-10T06:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-09T17:00:00Z",
-        "end": "2026-12-10T06:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-09T17:00:00Z",
-        "end": "2026-12-10T06:59:00Z"
-      },
       {
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-10T17:00:00Z",

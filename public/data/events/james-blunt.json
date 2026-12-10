@@ -1359,7 +1359,7 @@
     "city": "Llangollen",
     "country": "Great Britain",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-24T15:00:00Z",
+    "datetime_iso": "2027-06-24T16:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F00652AA27A2B61",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/james-blunt-llangollen-24-06-2027/event/1F00652AA27A2B61",
@@ -1367,7 +1367,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/james-blunt-llangollen-24-06-2027/event/1F00652AA27A2B61",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

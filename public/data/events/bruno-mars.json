@@ -5933,7 +5933,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/bruno-mars-the-romantic-tour-dublin-25-06-2027/event/18006587EAE56D14",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -5969,7 +5969,12 @@
     "ticketmaster_discovery_event_id": "1AbZkp6GkdnypVf",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "organizer_names": [
+      "MCD PRODUCTIONS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-bruno-mars-2027-manchester-g5dzz_b1riv_n",
@@ -5987,7 +5992,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -6023,7 +6028,18 @@
     "ticketmaster_discovery_event_id": "G5dzZ_b1RiV_n",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T10:00:00Z"
+    "public_onsale_at": "2026-12-11T10:00:00Z",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T11:30:00Z",
+        "end": "2026-12-11T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-bruno-mars-2027-munich-z698xzc2z16vz318b0",
@@ -6041,8 +6057,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1012290624",
@@ -6077,7 +6093,18 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vZ318b0",
     "timezone": "Europe/Berlin",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T10:00:00Z",
+        "end": "2026-12-11T08:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-bruno-mars-2027-munich-z698xzc2z1kay03--",
@@ -6095,8 +6122,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "270912861",
@@ -6131,7 +6158,11 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kaY03--",
     "timezone": "Europe/Berlin",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
@@ -6149,8 +6180,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "840780459",
@@ -6185,7 +6216,11 @@
     "ticketmaster_discovery_event_id": "Z698xZq2Z1k-ZrZo_",
     "timezone": "Europe/Stockholm",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Nationalarenan i Solna AB"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
@@ -6203,8 +6238,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "599164695",
@@ -6239,7 +6274,18 @@
     "ticketmaster_discovery_event_id": "Z698xZQpZ1kp_A0Q4",
     "timezone": "Europe/Warsaw",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation sp. z o.o."
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T10:15:00Z",
+        "end": "2026-12-11T08:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-bruno-mars-2027-vienna-z698xz5rz16vvv4zj6",
@@ -6257,8 +6303,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1074540707",
@@ -6293,7 +6339,11 @@
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
     "timezone": "Europe/Vienna",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Austria GmbH"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
@@ -6311,8 +6361,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "427443751",
@@ -6347,7 +6397,11 @@
     "ticketmaster_discovery_event_id": "Z698xZu3Z1k8Eodqo",
     "timezone": "Europe/Zurich",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Schweiz AG"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-bruno-mars-2027-barcelona-z698xz2qz16vaw0i0-",
@@ -6365,8 +6419,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-10",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1272928921",
@@ -6401,6 +6455,17 @@
     "ticketmaster_discovery_event_id": "Z698xZ2qZ16vaw0I0-",
     "timezone": "Europe/Madrid",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T09:00:00Z"
+    "public_onsale_at": "2026-12-11T09:00:00Z",
+    "organizer_names": [
+      "LIVE NATION ESPAÑA LOVE FANS SL"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T10:15:00Z",
+        "end": "2026-12-11T08:00:00Z"
+      }
+    ]
   }
 ]

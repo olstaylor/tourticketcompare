@@ -1151,7 +1151,7 @@
     "ticketmaster_event_id": "1B006584CA93891E",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-tennessee-theatre-12-3-2027/production/8004948",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
     "last_verified_at": "2026-12-09",
@@ -1173,11 +1173,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8004948,
+        "url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-tennessee-theatre-12-3-2027/production/8004948",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

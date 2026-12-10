@@ -914,7 +914,7 @@
     "ticketmaster_event_id": "02006583B8FCBDCC",
     "ticketmaster_url": "https://www.ticketmaster.com/gary-allan-reading-pennsylvania-03-06-2027/event/02006583B8FCBDCC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gary-allan-tickets-reading-santander-performing-arts-center-3-6-2027/production/8005579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gary-allan-reading-pennsylvania-03-06-2027/event/02006583B8FCBDCC",
     "last_verified_at": "2026-12-09",
@@ -936,11 +936,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8005579,
+        "url": "https://www.vividseats.com/gary-allan-tickets-reading-santander-performing-arts-center-3-6-2027/production/8005579",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -982,7 +982,7 @@
     "ticketmaster_event_id": "060065851F52D355",
     "ticketmaster_url": "https://www.ticketmaster.com/gary-allan-dubuque-iowa-03-11-2027/event/060065851F52D355",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gary-allan-tickets-dubuque-five-flags-center-3-11-2027/production/8005757",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gary-allan-dubuque-iowa-03-11-2027/event/060065851F52D355",
     "last_verified_at": "2026-12-09",
@@ -1004,11 +1004,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8005757,
+        "url": "https://www.vividseats.com/gary-allan-tickets-dubuque-five-flags-center-3-11-2027/production/8005757",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

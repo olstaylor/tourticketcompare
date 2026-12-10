@@ -294,6 +294,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691391",
+        "url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-5-2027/event/107691391",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWmfH8",
@@ -318,7 +325,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402500",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402500/Ella-Langley-tickets-Fri-Mar-5-2027-American-Airlines-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402500/Ella-Langley-tickets-Fri-Mar-5-2027-American-Airlines-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-5-2027/event/107691391"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -381,6 +389,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689926",
+        "url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-6-2027/event/107689926",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWnVH7",
@@ -405,7 +420,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402501",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402501/Ella-Langley-tickets-Sat-Mar-6-2027-American-Airlines-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402501/Ella-Langley-tickets-Sat-Mar-6-2027-American-Airlines-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-6-2027/event/107689926"
   },
   {
     "id": "tm-ella-langley-2027-phoenix-1a_zkpegked5gjk",
@@ -468,6 +484,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691390",
+        "url": "https://www.stubhub.ie/ella-langley-phoenix-tickets-3-11-2027/event/107691390",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpeGkeD5gJK",
@@ -502,7 +525,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402502",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402502/Ella-Langley-tickets-Thu-Mar-11-2027-Mortgage-Matchup-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402502/Ella-Langley-tickets-Thu-Mar-11-2027-Mortgage-Matchup-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-phoenix-tickets-3-11-2027/event/107691390"
   },
   {
     "id": "tm-ella-langley-2027-vancouver-1aozkpegkddcfsm",
@@ -565,6 +589,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691396",
+        "url": "https://www.stubhub.ie/ella-langley-tickets-vancouver-rogers-arena-3-18-2027/event/107691396",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkddcFSm",
@@ -589,7 +620,8 @@
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-19T02:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-tickets-vancouver-rogers-arena-3-18-2027/event/107691396"
   },
   {
     "id": "tm-ella-langley-2027-portland-vvg1hz_b6duuvf",
@@ -652,6 +684,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691399",
+        "url": "https://www.stubhub.ie/ella-langley-portland-tickets-3-19-2027/event/107691399",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b6dUUvf",
@@ -681,7 +720,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402503",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402503/Ella-Langley-tickets-Fri-Mar-19-2027-Moda-Center-at-the-Rose-Quarter"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402503/Ella-Langley-tickets-Fri-Mar-19-2027-Moda-Center-at-the-Rose-Quarter",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-portland-tickets-3-19-2027/event/107691399"
   },
   {
     "id": "tm-ella-langley-2027-tacoma-vvg1hz_b1cies3",
@@ -744,6 +784,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689910",
+        "url": "https://www.stubhub.ie/ella-langley-tacoma-tickets-3-20-2027/event/107689910",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b1cIES3",
@@ -768,7 +815,8 @@
         "start": "2026-12-10T21:00:00Z",
         "end": "2027-03-21T04:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-tacoma-tickets-3-20-2027/event/107689910"
   },
   {
     "id": "tm-ella-langley-2027-sacramento-g5vyz_b52esfm",
@@ -831,6 +879,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689927",
+        "url": "https://www.stubhub.ie/ella-langley-sacramento-tickets-3-25-2027/event/107689927",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b52esFm",
@@ -865,7 +920,8 @@
         "start": "2026-12-10T21:00:00Z",
         "end": "2027-03-26T02:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-sacramento-tickets-3-25-2027/event/107689927"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv",
@@ -928,6 +984,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691397",
+        "url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-26-2027/event/107691397",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYOzyv",
@@ -952,7 +1015,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402508",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402508/Ella-Langley-tickets-Fri-Mar-26-2027-The-Kia-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402508/Ella-Langley-tickets-Fri-Mar-26-2027-The-Kia-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-26-2027/event/107691397"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyxzyk",
@@ -1015,6 +1079,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689920",
+        "url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-27-2027/event/107689920",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYxzyK",
@@ -1039,7 +1110,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402509",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402509/Ella-Langley-tickets-Sat-Mar-27-2027-The-Kia-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402509/Ella-Langley-tickets-Sat-Mar-27-2027-The-Kia-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-27-2027/event/107689920"
   },
   {
     "id": "tm-ella-langley-2027-pittsburgh-16vbz_b1bg7wviw",
@@ -1102,6 +1174,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691393",
+        "url": "https://www.stubhub.ie/ella-langley-pittsburgh-tickets-4-8-2027/event/107691393",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_b1bG7WVIw",
@@ -1125,7 +1204,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2027-04-08T23:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-pittsburgh-tickets-4-8-2027/event/107691393"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -1188,6 +1268,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691392",
+        "url": "https://www.stubhub.ie/ella-langley-philadelphia-tickets-4-9-2027/event/107691392",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16dZZ_bFdG7XyZF",
@@ -1206,7 +1293,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402513",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402513/Ella-Langley-tickets-Fri-Apr-9-2027-Xfinity-Mobile-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402513/Ella-Langley-tickets-Fri-Apr-9-2027-Xfinity-Mobile-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-philadelphia-tickets-4-9-2027/event/107691392"
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -1269,6 +1357,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689914",
+        "url": "https://www.stubhub.ie/ella-langley-boston-tickets-4-10-2027/event/107689914",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_bkfG7WUKr",
@@ -1302,7 +1397,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402515",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402515/Ella-Langley-tickets-Sat-Apr-10-2027-TD-Garden"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402515/Ella-Langley-tickets-Sat-Apr-10-2027-TD-Garden",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-boston-tickets-4-10-2027/event/107689914"
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -1365,6 +1461,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691394",
+        "url": "https://www.stubhub.ie/ella-langley-charlotte-tickets-4-22-2027/event/107691394",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b6rZ2-w",
@@ -1398,7 +1501,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2027-04-23T01:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-charlotte-tickets-4-22-2027/event/107691394"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -1461,6 +1565,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691389",
+        "url": "https://www.stubhub.ie/ella-langley-milwaukee-tickets-4-24-2027/event/107691389",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpeGkeV_AUu",
@@ -1485,7 +1596,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-04-25T02:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-milwaukee-tickets-4-24-2027/event/107691389"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -1548,6 +1660,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689922",
+        "url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-6-2027/event/107689922",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaNE-Y",
@@ -1572,7 +1691,8 @@
         "start": "2026-12-10T16:00:00Z",
         "end": "2027-05-07T02:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-6-2027/event/107689922"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -1635,6 +1755,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689924",
+        "url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-7-2027/event/107689924",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaXEtJ",
@@ -1647,7 +1774,8 @@
     "ticket_limit": 6,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402522",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402522/Ella-Langley-tickets-Fri-May-7-2027-Bridgestone-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402522/Ella-Langley-tickets-Fri-May-7-2027-Bridgestone-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-7-2027/event/107689924"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -1710,6 +1838,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689921",
+        "url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-20-2027/event/107689921",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGVgCa",
@@ -1733,7 +1868,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402524",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402524/Ella-Langley-tickets-Thu-May-20-2027-Legacy-Arena-at-The-BJCC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402524/Ella-Langley-tickets-Thu-May-20-2027-Legacy-Arena-at-The-BJCC",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-20-2027/event/107689921"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -1796,6 +1932,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689916",
+        "url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-21-2027/event/107689916",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGUACh",
@@ -1819,7 +1962,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402526",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402526/Ella-Langley-tickets-Fri-May-21-2027-Legacy-Arena-at-The-BJCC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402526/Ella-Langley-tickets-Fri-May-21-2027-Legacy-Arena-at-The-BJCC",
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-21-2027/event/107689916"
   },
   {
     "id": "tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s",
@@ -1882,6 +2026,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689911",
+        "url": "https://www.stubhub.ie/ella-langley-indianapolis-tickets-6-11-2027/event/107689911",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpvGkde8s3S",
@@ -1906,7 +2057,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2027-06-12T01:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-indianapolis-tickets-6-11-2027/event/107689911"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -1969,6 +2121,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689925",
+        "url": "https://www.stubhub.ie/ella-langley-detroit-tickets-6-12-2027/event/107689925",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpvGkeybVLp",
@@ -1993,7 +2152,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2027-06-12T23:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-detroit-tickets-6-12-2027/event/107689925"
   },
   {
     "id": "tm-ella-langley-2027-dublin-1kkzvpotga27tzg",

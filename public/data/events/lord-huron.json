@@ -433,11 +433,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107469575",
-        "url": "https://www.stubhub.ie/lord-huron-chicago-tickets-12-9-2026/event/107469575",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1jZ_2U-JK7l",
@@ -456,7 +456,7 @@
       }
     ],
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/lord-huron-chicago-tickets-12-9-2026/event/107469575"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-lord-huron-2026-albany-k7vgf_2d6r7wd",
@@ -668,7 +668,7 @@
         "event_id": "107476114",
         "url": "https://www.stubhub.ie/lord-huron-boston-tickets-12-13-2026/event/107476114",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -749,7 +749,7 @@
         "event_id": "107469577",
         "url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-15-2026/event/107469577",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -831,7 +831,7 @@
         "event_id": "107476116",
         "url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-16-2026/event/107476116",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -920,7 +920,7 @@
         "event_id": "107476117",
         "url": "https://www.stubhub.ie/lord-huron-brooklyn-tickets-12-18-2026/event/107476117",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -998,7 +998,7 @@
         "event_id": "107476118",
         "url": "https://www.stubhub.ie/lord-huron-brooklyn-tickets-12-19-2026/event/107476118",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1076,7 +1076,7 @@
         "event_id": "107476119",
         "url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1649,7 +1649,7 @@
         "event_id": "107469578",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-10-2027/event/107469578",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1742,7 +1742,7 @@
         "event_id": "107476120",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-11-2027/event/107476120",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },

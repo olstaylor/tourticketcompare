@@ -204,7 +204,7 @@
         "event_id": "107684094",
         "url": "https://www.stubhub.ie/yg-oakland-tickets-12-19-2026/event/107684094",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -289,6 +289,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691026",
+        "url": "https://www.stubhub.ie/yg-inglewood-tickets-2-11-2027/event/107691026",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpvGkdSAiq2",
@@ -307,6 +314,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400591",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome",
+    "stubhub_international_url": "https://www.stubhub.ie/yg-inglewood-tickets-2-11-2027/event/107691026"
   }
 ]

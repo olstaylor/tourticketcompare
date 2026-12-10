@@ -1488,7 +1488,7 @@
         "event_id": 18758115,
         "url": "https://seatgeek.com/garth-brooks-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-02-05-8-pm/concert/18758115",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1562,7 +1562,7 @@
         "event_id": 18758119,
         "url": "https://seatgeek.com/garth-brooks-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-02-06-8-pm/concert/18758119",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1764,7 +1764,7 @@
         "event_id": 18867376,
         "url": "https://seatgeek.com/garth-brooks-tickets/lexington-kentucky-rupp-arena-2027-02-12-8-pm/concert/18867376",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1838,7 +1838,7 @@
         "event_id": 18867378,
         "url": "https://seatgeek.com/garth-brooks-tickets/lexington-kentucky-rupp-arena-2027-02-13-8-pm/concert/18867378",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1912,7 +1912,7 @@
         "event_id": 18869433,
         "url": "https://seatgeek.com/garth-brooks-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2027-02-19-8-pm/concert/18869433",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1986,7 +1986,7 @@
         "event_id": 18869435,
         "url": "https://seatgeek.com/garth-brooks-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2027-02-20-8-pm/concert/18869435",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2041,7 +2041,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600657ED237BE71",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-26-8-pm/concert/18998298",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-26-2027--concerts-country-and-folk/production/7951935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
@@ -2057,11 +2057,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998298,
+        "url": "https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-26-8-pm/concert/18998298",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951935,
@@ -2115,7 +2115,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600657ED0D5BB9F",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-27-8-pm/concert/18998299",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-27-2027--concerts-country-and-folk/production/7951937",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
@@ -2131,11 +2131,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998299,
+        "url": "https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-27-8-pm/concert/18998299",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951937,
@@ -2189,7 +2189,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "1E006581E1988716",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-12-8-pm/concert/19007272",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-12-2027--concerts-country-and-folk/production/7961975",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
@@ -2205,11 +2205,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007272,
+        "url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-12-8-pm/concert/19007272",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7961975,
@@ -2263,7 +2263,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "1E006581E258885F",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-13-8-pm/concert/19007274",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-13-2027--concerts-country-and-folk/production/7961977",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
@@ -2279,11 +2279,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007274,
+        "url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-13-8-pm/concert/19007274",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7961977,
@@ -2487,7 +2487,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "06006588CAF2AE32",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-16-2027/event/06006588CAF2AE32",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-16-8-pm/concert/19044160",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-16-2027/event/06006588CAF2AE32",
@@ -2503,11 +2503,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044160,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-16-8-pm/concert/19044160",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2562,7 +2562,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "06006588CAF6AE34",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-17-2027/event/06006588CAF6AE34",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-17-8-pm/concert/19044162",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-17-2027/event/06006588CAF6AE34",
@@ -2578,11 +2578,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044162,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-17-8-pm/concert/19044162",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

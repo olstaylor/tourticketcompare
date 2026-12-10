@@ -535,7 +535,7 @@
         "event_id": 18591993,
         "url": "https://seatgeek.com/kenny-chesney-tickets/ames-iowa-midamerican-energy-field-at-jack-trice-stadium-2027-06-05-4-30-pm/concert/18591993",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -596,7 +596,7 @@
         "event_id": 18591995,
         "url": "https://seatgeek.com/kenny-chesney-tickets/philadelphia-pennsylvania-lincoln-financial-field-2027-06-12-4-30-pm/concert/18591995",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -700,7 +700,7 @@
         "event_id": 18592002,
         "url": "https://seatgeek.com/kenny-chesney-tickets/orchard-park-new-york-highmark-stadium-ny-2027-06-19-4-30-pm/concert/18592002",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -781,7 +781,7 @@
         "event_id": 18592003,
         "url": "https://seatgeek.com/kenny-chesney-tickets/chicago-illinois-soldier-field-2027-06-26-4-30-pm/concert/18592003",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -853,7 +853,7 @@
     "tour_name": "The Original Vibe Room Tour",
     "ticketmaster_event_id": "Z7r9jZ1AAvsAA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsAA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/kenny-chesney-tickets/nashville-tennessee-nissan-stadium-2027-07-03-4-30-pm/concert/18559006",
     "vividseats_url": "https://www.vividseats.com/kenny-chesney-tickets-nashville-nissan-stadium-7-3-2027/production/7557280",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsAA",
@@ -869,11 +869,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18559006,
+        "url": "https://seatgeek.com/kenny-chesney-tickets/nashville-tennessee-nissan-stadium-2027-07-03-4-30-pm/concert/18559006",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7557280,
@@ -942,7 +942,7 @@
         "event_id": 18592004,
         "url": "https://seatgeek.com/kenny-chesney-tickets/milwaukee-wisconsin-american-family-field-2027-07-10-4-30-pm/concert/18592004",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1037,7 +1037,7 @@
         "event_id": 18592005,
         "url": "https://seatgeek.com/kenny-chesney-tickets/denver-colorado-empower-field-at-mile-high-2027-07-17-4-30-pm/concert/18592005",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {

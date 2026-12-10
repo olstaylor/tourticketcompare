@@ -2501,7 +2501,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2537,7 +2537,44 @@
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxv5j",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z"
+    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Package Presales",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Presale",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Seated Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-31T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-05-16T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-06-23T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
@@ -2555,7 +2592,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2591,7 +2628,44 @@
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5r",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z"
+    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Package Presales",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Presale",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Seated Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-31T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-05-18T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-06-25T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
@@ -2609,7 +2683,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2645,6 +2719,43 @@
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5x",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z"
+    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "VIP Package Presales",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Presale",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Seated Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-31T06:00:00Z"
+      },
+      {
+        "name": "VIP Travel Packages Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-05-20T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2027-06-27T05:00:00Z"
+      }
+    ]
   }
 ]

@@ -1626,7 +1626,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1662,6 +1662,23 @@
     "ticketmaster_discovery_event_id": "vv1AkZkpaGkdLRcmU",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z"
+    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "organizer_names": [
+      "VENUWORKS CORPORATE",
+      "PEPPER ENTERTAINMENT INC"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-10T16:05:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Local Presale",
+        "start": "2026-12-10T16:05:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      }
+    ]
   }
 ]

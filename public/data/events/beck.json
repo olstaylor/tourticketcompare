@@ -686,6 +686,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410042",
+        "url": "https://www.ticketliquidator.com/tickets/8410042/Beck-tickets-Thu-Apr-15-2027-Palace-Theatre-Albany",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7v17_bCbG7DF73",
@@ -733,7 +740,8 @@
         "end": "2027-03-26T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410042"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410042",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410042/Beck-tickets-Thu-Apr-15-2027-Palace-Theatre-Albany"
   },
   {
     "id": "tm-beck-2027-wallingford-g5vvz_b5qs4v1",
@@ -789,6 +797,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410045",
+        "url": "https://www.ticketliquidator.com/tickets/8410045/Beck-tickets-Sun-Apr-18-2027-Toyota-Oakdale-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b5Qs4v1",
@@ -832,7 +847,8 @@
         "end": "2027-03-19T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410045"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410045",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410045/Beck-tickets-Sun-Apr-18-2027-Toyota-Oakdale-Theatre"
   },
   {
     "id": "tm-beck-2027-montreal-1kg8vpooga1bhwj",
@@ -888,6 +904,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410061",
+        "url": "https://www.ticketliquidator.com/tickets/8410061/Beck-tickets-Mon-Apr-19-2027-Salle-Wilfrid-Pelletier-At-Place-Des-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kG8vPOOGA1bhWj",
@@ -896,7 +919,8 @@
     "public_onsale_at": "2026-12-11T15:00:00Z",
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410061"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410061",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410061/Beck-tickets-Mon-Apr-19-2027-Salle-Wilfrid-Pelletier-At-Place-Des-Arts"
   },
   {
     "id": "tm-beck-2027-columbus-vv1aazkpegkdjhba6",
@@ -952,6 +976,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410047",
+        "url": "https://www.ticketliquidator.com/tickets/8410047/Beck-tickets-Wed-Apr-21-2027-Mershon-Auditorium-At-Wexner-Center-For-The-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpeGkdJHbA6",
@@ -995,7 +1026,8 @@
         "end": "2027-04-21T23:30:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410047"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410047",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410047/Beck-tickets-Wed-Apr-21-2027-Mershon-Auditorium-At-Wexner-Center-For-The-Arts"
   },
   {
     "id": "tm-beck-2027-akron-vv1aazkpvgkd8bl2n",
@@ -1142,6 +1174,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410050",
+        "url": "https://www.ticketliquidator.com/tickets/8410050/Beck-tickets-Sat-Apr-24-2027-Murat-Theatre-at-Old-National-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_bG9G7tegc",
@@ -1184,7 +1223,8 @@
         "end": "2027-03-27T07:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410050"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410050",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410050/Beck-tickets-Sat-Apr-24-2027-Murat-Theatre-at-Old-National-Centre"
   },
   {
     "id": "tm-beck-2027-cincinnati-1apzkpegkd5fttp",
@@ -1240,6 +1280,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410051",
+        "url": "https://www.ticketliquidator.com/tickets/8410051/Beck-tickets-Sun-Apr-25-2027-The-Andrew-J-Brady-ICON-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpeGkd5fttp",
@@ -1278,7 +1325,8 @@
         "end": "2026-12-11T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410051"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410051",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410051/Beck-tickets-Sun-Apr-25-2027-The-Andrew-J-Brady-ICON-Music-Center"
   },
   {
     "id": "tm-beck-2027-saint-louis-vv1kbz_bk9g7lu2m",
@@ -1334,6 +1382,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410052",
+        "url": "https://www.ticketliquidator.com/tickets/8410052/Beck-tickets-Tue-Apr-27-2027-Stifel-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kbZ_bk9G7lU2M",
@@ -1377,7 +1432,8 @@
         "end": "2027-04-28T00:30:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410052"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410052",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410052/Beck-tickets-Tue-Apr-27-2027-Stifel-Theatre"
   },
   {
     "id": "tm-beck-2027-dallas-vvg1yz_bkhm0yw",
@@ -1433,6 +1489,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410055",
+        "url": "https://www.ticketliquidator.com/tickets/8410055/Beck-tickets-Sun-May-2-2027-Music-Hall-At-Fair-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkHM0yW",
@@ -1471,7 +1534,8 @@
         "end": "2027-04-12T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410055"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410055",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410055/Beck-tickets-Sun-May-2-2027-Music-Hall-At-Fair-Park"
   },
   {
     "id": "tm-beck-2027-phoenix-1a_zkpdgkeligan",
@@ -1527,6 +1591,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410057",
+        "url": "https://www.ticketliquidator.com/tickets/8410057/Beck-tickets-Thu-May-6-2027-Arizona-Financial-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpdGkelIgAn",
@@ -1565,7 +1636,8 @@
         "end": "2027-04-09T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410057"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410057",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410057/Beck-tickets-Thu-May-6-2027-Arizona-Financial-Theatre"
   },
   {
     "id": "tm-beck-2027-las-vegas-1a9zkpdgkdkzln5",
@@ -1621,6 +1693,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410058",
+        "url": "https://www.ticketliquidator.com/tickets/8410058/Beck-tickets-Fri-May-7-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdkzLN5",
@@ -1664,7 +1743,8 @@
         "end": "2027-04-10T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410058"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410058",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410058/Beck-tickets-Fri-May-7-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas"
   },
   {
     "id": "tm-beck-2027-hollywood-vv1aazkpdgkemoida",
@@ -1720,6 +1800,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410059",
+        "url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpdGkeMoida",
@@ -1763,6 +1850,7 @@
         "end": "2027-04-11T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410059"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410059",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre"
   }
 ]

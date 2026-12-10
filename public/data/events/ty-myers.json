@@ -618,7 +618,7 @@
     "tour_name": "The Legal Tour 2027",
     "ticketmaster_event_id": "1000656E0E6642AE",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-22-7-pm/concert/18997899",
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-22-2027/event/1000656E0E6642AE",
@@ -634,11 +634,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18997899,
+        "url": "https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-22-7-pm/concert/18997899",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7945459,
@@ -679,7 +679,7 @@
     "tour_name": "The Legal Tour 2027",
     "ticketmaster_event_id": "1000657D05E0DE72",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-23-7-pm/concert/19011505",
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72",
@@ -695,11 +695,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19011505,
+        "url": "https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-23-7-pm/concert/19011505",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7972512,
@@ -740,7 +740,7 @@
     "tour_name": "The Legal Tour 2027",
     "ticketmaster_event_id": "3100656E0C88CD58",
     "ticketmaster_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ty-myers-tickets/ottawa-canada-history-ottawa-2027-04-24-8-pm/concert/18998045",
     "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-ottawa-ontario-04-24-2027/event/3100656E0C88CD58",
@@ -756,11 +756,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998045,
+        "url": "https://seatgeek.com/ty-myers-tickets/ottawa-canada-history-ottawa-2027-04-24-8-pm/concert/18998045",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7945423,

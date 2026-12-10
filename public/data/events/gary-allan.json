@@ -532,7 +532,7 @@
         "event_id": 18281788,
         "url": "https://seatgeek.com/gary-allan-tickets/tysons-virginia-capital-one-hall-2027-02-18-7-30-pm/concert/18281788",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -726,7 +726,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "070064D610778C1E",
     "ticketmaster_url": "https://www.ticketmaster.com/gary-allan-peoria-illinois-03-13-2027/event/070064D610778C1E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gary-allan-tickets/peoria-illinois-prairie-home-alliance-theater-at-peoria-civic-center-2027-03-13-8-pm/concert/18365957",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gary-allan-peoria-illinois-03-13-2027/event/070064D610778C1E",
@@ -742,11 +742,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18365957,
+        "url": "https://seatgeek.com/gary-allan-tickets/peoria-illinois-prairie-home-alliance-theater-at-peoria-civic-center-2027-03-13-8-pm/concert/18365957",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -878,7 +878,7 @@
         "event_id": 18727084,
         "url": "https://seatgeek.com/gary-allan-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-02-12-8-pm/concert/18727084",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {

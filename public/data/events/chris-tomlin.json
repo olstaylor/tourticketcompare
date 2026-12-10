@@ -1041,7 +1041,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2000657BA5412BF6",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/birmingham-alabama-alabama-theatre-birmingham-2027-12-02-7-pm/concert/18996539",
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-birmingham-alabama-theatre-birmingham-12-2-2027/production/7948409",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-birmingham-alabama-12-02-2027/event/2000657BA5412BF6",
@@ -1057,11 +1057,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18996539,
+        "url": "https://seatgeek.com/chris-tomlin-tickets/birmingham-alabama-alabama-theatre-birmingham-2027-12-02-7-pm/concert/18996539",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7948409,
@@ -1096,7 +1096,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006582B65DC002",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/pensacola-florida-saenger-theatre-pensacola-2027-11-30-7-pm/concert/19024172",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-pensacola-florida-11-30-2027/event/1B006582B65DC002",
@@ -1112,11 +1112,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19024172,
+        "url": "https://seatgeek.com/chris-tomlin-tickets/pensacola-florida-saenger-theatre-pensacola-2027-11-30-7-pm/concert/19024172",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

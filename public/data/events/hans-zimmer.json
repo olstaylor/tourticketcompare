@@ -2209,7 +2209,7 @@
         "event_id": 18601917,
         "url": "https://seatgeek.com/hans-zimmer-tickets/hartford-connecticut-peoplesbank-arena-2027-02-17-7-30-pm/concert/18601917",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2604,7 +2604,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "11006583E479A04B",
     "ticketmaster_url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/hans-zimmer-tickets/vancouver-canada-rogers-arena-2027-04-07-7-30-pm/concert/19037626",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
@@ -2620,11 +2620,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037626,
+        "url": "https://seatgeek.com/hans-zimmer-tickets/vancouver-canada-rogers-arena-2027-04-07-7-30-pm/concert/19037626",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

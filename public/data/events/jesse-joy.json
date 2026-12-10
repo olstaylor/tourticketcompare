@@ -1711,7 +1711,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1E006564B2073E29",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/albuquerque-new-mexico-kiva-auditorium-at-the-albuquerque-convention-center-2027-09-09-8-pm/concert/18756585",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
@@ -1727,11 +1727,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18756585,
+        "url": "https://seatgeek.com/jesse-joy-tickets/albuquerque-new-mexico-kiva-auditorium-at-the-albuquerque-convention-center-2027-09-09-8-pm/concert/18756585",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1888,7 +1888,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C006581D5AE6264",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/el-paso-texas-abraham-chavez-theatre-2027-04-25-8-pm/concert/19031082",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
@@ -1904,11 +1904,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19031082,
+        "url": "https://seatgeek.com/jesse-joy-tickets/el-paso-texas-abraham-chavez-theatre-2027-04-25-8-pm/concert/19031082",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

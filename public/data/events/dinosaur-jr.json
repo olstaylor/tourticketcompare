@@ -1185,6 +1185,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691025",
+        "url": "https://www.stubhub.ie/dinosaur-jr-brooklyn-tickets-2-11-2027/event/107691025",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvK1a",
@@ -1192,7 +1199,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8354481",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8354481/Dinosaur-Jr-tickets-Thu-Feb-11-2027-Brooklyn-Steel",
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "stubhub_international_url": "https://www.stubhub.ie/dinosaur-jr-brooklyn-tickets-2-11-2027/event/107691025"
   },
   {
     "id": "tm-dinosaur-jr-2027-brooklyn-z7r9jz1aavk1f",

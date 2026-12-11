@@ -2,9 +2,9 @@
 title: "Don Omar tour tickets: listed prices city by city"
 seo_title: "Don Omar tour ticket prices by city"
 description: "Don Omar tour: the next date in 16 cities, $69 in Sacramento at the low end, $140.30 in Fort Worth at the high end."
-summary: "TicketNetwork's lowest listed price for the next Don Omar date in each of 16 cities, each figure with the time it was captured. Snapshots 9 December 2026."
+summary: "TicketNetwork's lowest listed price for the next Don Omar date in each of 16 cities, each figure with the time it was captured. Snapshots 11 December 2026."
 date: 2026-10-30
-updated: 2026-12-10
+updated: 2026-12-11
 status: published
 tags:
   - tour-data
@@ -20,22 +20,22 @@ Don Omar's The Last King World Tour has 18 dates that TourTicketCompare tracks. 
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Sacramento](/artists/don-omar/tickets/sacramento-united-states) | 5 February 2027 | Golden 1 Center | $69 | TicketNetwork | 9 December, 21:05 UTC |
-| [Seattle](/artists/don-omar/tickets/seattle-united-states) | 7 February 2027 | Climate Pledge Arena | $75.90 | TicketNetwork | 9 December, 21:05 UTC |
-| [Denver](/artists/don-omar/tickets/denver-united-states) | 3 February 2027 | Ball Arena | $83.95 | TicketNetwork | 9 December, 21:05 UTC |
-| [Rosemont](/artists/don-omar/tickets/rosemont-united-states) | 26 February 2027 | Allstate Arena | $89.70 | TicketNetwork | 9 December, 21:05 UTC |
-| [Ontario](/artists/don-omar/tickets/ontario-united-states) | 17 March 2027 | Toyota Arena | $90.85 | TicketNetwork | 9 December, 21:05 UTC |
-| [Belmont Park](/artists/don-omar/tickets/belmont-park-united-states) | 28 February 2027 | UBS Arena | $98.90 | TicketNetwork | 9 December, 21:05 UTC |
-| [Tampa](/artists/don-omar/tickets/tampa-united-states) | 10 March 2027 | Benchmark International Arena | $105.80 | TicketNetwork | 9 December, 21:05 UTC |
-| [Newark](/artists/don-omar/tickets/newark-united-states) | 3 March 2027 | Prudential Center | $108.10 | TicketNetwork | 9 December, 21:05 UTC |
-| [Fresno](/artists/don-omar/tickets/fresno-united-states) | 11 February 2027 | Save Mart Center | $109.25 | TicketNetwork | 9 December, 21:05 UTC |
-| [Orlando](/artists/don-omar/tickets/orlando-united-states) | 14 March 2027 | Kia Center | $113.85 | TicketNetwork | 9 December, 21:05 UTC |
-| [San Diego](/artists/don-omar/tickets/san-diego-united-states) | 10 February 2027 | Pechanga Arena San Diego | $113.85 | TicketNetwork | 9 December, 21:05 UTC |
-| [Baltimore](/artists/don-omar/tickets/baltimore-united-states) | 4 March 2027 | CFG Bank Arena | $115 | TicketNetwork | 9 December, 21:05 UTC |
-| [Inglewood](/artists/don-omar/tickets/inglewood-united-states) | 12 February 2027 | Intuit Dome | $118.45 | TicketNetwork | 9 December, 21:05 UTC |
-| [Miami](/artists/don-omar/tickets/miami-united-states) | 12 March 2027 | Kaseya Center | $132.25 | TicketNetwork | 9 December, 21:05 UTC |
-| [Austin](/artists/don-omar/tickets/austin-united-states) | 7 March 2027 | Moody Center ATX | $135.70 | TicketNetwork | 9 December, 21:05 UTC |
-| [Fort Worth](/artists/don-omar/tickets/fort-worth-united-states) | 6 March 2027 | Ariat Arena | $140.30 | TicketNetwork | 9 December, 21:05 UTC |
+| [Sacramento](/artists/don-omar/tickets/sacramento-united-states) | 5 February 2027 | Golden 1 Center | $69 | TicketNetwork | 11 December, 01:26 UTC |
+| [Seattle](/artists/don-omar/tickets/seattle-united-states) | 7 February 2027 | Climate Pledge Arena | $75.90 | TicketNetwork | 11 December, 01:26 UTC |
+| [Denver](/artists/don-omar/tickets/denver-united-states) | 3 February 2027 | Ball Arena | $83.95 | TicketNetwork | 11 December, 01:26 UTC |
+| [Rosemont](/artists/don-omar/tickets/rosemont-united-states) | 26 February 2027 | Allstate Arena | $89.70 | TicketNetwork | 11 December, 01:26 UTC |
+| [Ontario](/artists/don-omar/tickets/ontario-united-states) | 17 March 2027 | Toyota Arena | $90.85 | TicketNetwork | 11 December, 01:26 UTC |
+| [Belmont Park](/artists/don-omar/tickets/belmont-park-united-states) | 28 February 2027 | UBS Arena | $98.90 | TicketNetwork | 11 December, 01:26 UTC |
+| [Tampa](/artists/don-omar/tickets/tampa-united-states) | 10 March 2027 | Benchmark International Arena | $105.80 | TicketNetwork | 11 December, 01:26 UTC |
+| [Newark](/artists/don-omar/tickets/newark-united-states) | 3 March 2027 | Prudential Center | $108.10 | TicketNetwork | 11 December, 01:26 UTC |
+| [Fresno](/artists/don-omar/tickets/fresno-united-states) | 11 February 2027 | Save Mart Center | $109.25 | TicketNetwork | 11 December, 01:26 UTC |
+| [Orlando](/artists/don-omar/tickets/orlando-united-states) | 14 March 2027 | Kia Center | $113.85 | TicketNetwork | 11 December, 01:26 UTC |
+| [San Diego](/artists/don-omar/tickets/san-diego-united-states) | 10 February 2027 | Pechanga Arena San Diego | $113.85 | TicketNetwork | 11 December, 01:26 UTC |
+| [Baltimore](/artists/don-omar/tickets/baltimore-united-states) | 4 March 2027 | CFG Bank Arena | $115 | TicketNetwork | 11 December, 01:26 UTC |
+| [Inglewood](/artists/don-omar/tickets/inglewood-united-states) | 12 February 2027 | Intuit Dome | $118.45 | TicketNetwork | 11 December, 01:26 UTC |
+| [Miami](/artists/don-omar/tickets/miami-united-states) | 12 March 2027 | Kaseya Center | $132.25 | TicketNetwork | 11 December, 01:26 UTC |
+| [Austin](/artists/don-omar/tickets/austin-united-states) | 7 March 2027 | Moody Center ATX | $135.70 | TicketNetwork | 11 December, 01:26 UTC |
+| [Fort Worth](/artists/don-omar/tickets/fort-worth-united-states) | 6 March 2027 | Ariat Arena | $140.30 | TicketNetwork | 11 December, 01:26 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -45,20 +45,20 @@ Vivid Seats also had a recent listed price for the next date in 14 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Denver](/artists/don-omar/tickets/denver-united-states) | 3 February 2027 | Ball Arena | $97 | Vivid Seats | 10 December, 03:26 UTC |
-| [Sacramento](/artists/don-omar/tickets/sacramento-united-states) | 5 February 2027 | Golden 1 Center | $82 | Vivid Seats | 10 December, 03:26 UTC |
-| [Seattle](/artists/don-omar/tickets/seattle-united-states) | 7 February 2027 | Climate Pledge Arena | $89 | Vivid Seats | 10 December, 03:26 UTC |
-| [San Diego](/artists/don-omar/tickets/san-diego-united-states) | 10 February 2027 | Pechanga Arena San Diego | $94 | Vivid Seats | 10 December, 03:26 UTC |
-| [Fresno](/artists/don-omar/tickets/fresno-united-states) | 11 February 2027 | Save Mart Center | $105 | Vivid Seats | 10 December, 03:26 UTC |
-| [Inglewood](/artists/don-omar/tickets/inglewood-united-states) | 12 February 2027 | Intuit Dome | $133 | Vivid Seats | 10 December, 03:26 UTC |
-| [Rosemont](/artists/don-omar/tickets/rosemont-united-states) | 26 February 2027 | Allstate Arena | $101 | Vivid Seats | 10 December, 03:26 UTC |
-| [Belmont Park](/artists/don-omar/tickets/belmont-park-united-states) | 28 February 2027 | UBS Arena | $115 | Vivid Seats | 10 December, 03:26 UTC |
-| [Newark](/artists/don-omar/tickets/newark-united-states) | 3 March 2027 | Prudential Center | $101 | Vivid Seats | 10 December, 03:26 UTC |
-| [Baltimore](/artists/don-omar/tickets/baltimore-united-states) | 4 March 2027 | CFG Bank Arena | $99 | Vivid Seats | 10 December, 03:26 UTC |
-| [Austin](/artists/don-omar/tickets/austin-united-states) | 7 March 2027 | Moody Center ATX | $111 | Vivid Seats | 10 December, 03:26 UTC |
-| [Tampa](/artists/don-omar/tickets/tampa-united-states) | 10 March 2027 | Benchmark International Arena | $113 | Vivid Seats | 10 December, 03:26 UTC |
-| [Miami](/artists/don-omar/tickets/miami-united-states) | 12 March 2027 | Kaseya Center | $157 | Vivid Seats | 10 December, 03:26 UTC |
-| [Orlando](/artists/don-omar/tickets/orlando-united-states) | 14 March 2027 | Kia Center | $137 | Vivid Seats | 10 December, 03:26 UTC |
+| [Denver](/artists/don-omar/tickets/denver-united-states) | 3 February 2027 | Ball Arena | $106 | Vivid Seats | 11 December, 05:26 UTC |
+| [Sacramento](/artists/don-omar/tickets/sacramento-united-states) | 5 February 2027 | Golden 1 Center | $82 | Vivid Seats | 11 December, 05:26 UTC |
+| [Seattle](/artists/don-omar/tickets/seattle-united-states) | 7 February 2027 | Climate Pledge Arena | $89 | Vivid Seats | 11 December, 05:26 UTC |
+| [San Diego](/artists/don-omar/tickets/san-diego-united-states) | 10 February 2027 | Pechanga Arena San Diego | $94 | Vivid Seats | 11 December, 05:26 UTC |
+| [Fresno](/artists/don-omar/tickets/fresno-united-states) | 11 February 2027 | Save Mart Center | $105 | Vivid Seats | 11 December, 05:26 UTC |
+| [Inglewood](/artists/don-omar/tickets/inglewood-united-states) | 12 February 2027 | Intuit Dome | $133 | Vivid Seats | 11 December, 05:26 UTC |
+| [Rosemont](/artists/don-omar/tickets/rosemont-united-states) | 26 February 2027 | Allstate Arena | $101 | Vivid Seats | 11 December, 05:26 UTC |
+| [Belmont Park](/artists/don-omar/tickets/belmont-park-united-states) | 28 February 2027 | UBS Arena | $115 | Vivid Seats | 11 December, 05:26 UTC |
+| [Newark](/artists/don-omar/tickets/newark-united-states) | 3 March 2027 | Prudential Center | $101 | Vivid Seats | 11 December, 05:26 UTC |
+| [Baltimore](/artists/don-omar/tickets/baltimore-united-states) | 4 March 2027 | CFG Bank Arena | $99 | Vivid Seats | 11 December, 05:26 UTC |
+| [Austin](/artists/don-omar/tickets/austin-united-states) | 7 March 2027 | Moody Center ATX | $111 | Vivid Seats | 11 December, 05:26 UTC |
+| [Tampa](/artists/don-omar/tickets/tampa-united-states) | 10 March 2027 | Benchmark International Arena | $113 | Vivid Seats | 11 December, 05:26 UTC |
+| [Miami](/artists/don-omar/tickets/miami-united-states) | 12 March 2027 | Kaseya Center | $157 | Vivid Seats | 11 December, 05:26 UTC |
+| [Orlando](/artists/don-omar/tickets/orlando-united-states) | 14 March 2027 | Kia Center | $126 | Vivid Seats | 11 December, 05:26 UTC |
 
 ## How this was worked out
 

@@ -1,6 +1,6 @@
 # SeatGeek CTA auto-add log
 
-Generated: 2026-12-10T07:44:40.349Z
+Generated: 2026-12-11T09:18:10.275Z
 
 ## Run summary
 
@@ -8,42 +8,42 @@ Generated: 2026-12-10T07:44:40.349Z
 - SeatGeek client ID present: true
 - SeatGeek client secret present: false
 - API access with client ID only: HTTP 200
-- Total events in data: 6535
-- Enrichment-eligible events (Ticketmaster-verified, or machine_high_confidence with a Ticketmaster identity): 6533
-- Events already carrying a valid SeatGeek URL: 4020
-- Enrichment-eligible events already carrying a valid SeatGeek URL: 4020
-- Enrichment-eligible events still missing a valid SeatGeek URL before this run: 2513
-- Eligible (upcoming, resolvable local date) after pre-API filtering: 1574
-- Skipped before any API call: 1007 (past_event: 1007)
+- Total events in data: 6564
+- Enrichment-eligible events (Ticketmaster-verified, or machine_high_confidence with a Ticketmaster identity): 6562
+- Events already carrying a valid SeatGeek URL: 4059
+- Enrichment-eligible events already carrying a valid SeatGeek URL: 4059
+- Enrichment-eligible events still missing a valid SeatGeek URL before this run: 2503
+- Eligible (upcoming, resolvable local date) after pre-API filtering: 1549
+- Skipped before any API call: 1011 (past_event: 1011)
 - Events this run can check (window size): 400
-- Rotation: window 2 of 4 (key 20797)
+- Rotation: window 3 of 4 (key 20798)
 - Runs needed to check every eligible event once: 4
-- Events selected/logged by this run: 400
-- Events checked by this run: 400
-- API calls made: 796
+- Events selected/logged by this run: 382
+- Events checked by this run: 381
+- API calls made: 800
 - Rate-limit responses: 0
-- URLs added: 68
-- Events skipped: 332
-- no_candidates_returned: 301
+- URLs added: 57
+- Events skipped: 325
+- no_candidates_returned: 277
 - rate_limited_not_checked: 0
-- Stopped early: no
-- Next resume showId: tm-megadeth-2027-birmingham-17fyv0g62qpke7_
-- Next recommended resume command: node scripts/enrich-seatgeek-events.mjs --apply-high-confidence --max-api-calls 800 --resume-from 'tm-megadeth-2027-birmingham-17fyv0g62qpke7_'
-- Accepted venue mismatches: 16
-- Conflicts found: 5
+- Stopped early: api_call_limit_reached
+- Next resume showId: tm-the-interrupters-2027-london-g5vhz_4d3nbns
+- Next recommended resume command: node scripts/enrich-seatgeek-events.mjs --apply-high-confidence --max-api-calls 800 --resume-from 'tm-the-interrupters-2027-london-g5vhz_4d3nbns'
+- Accepted venue mismatches: 20
+- Conflicts found: 17
 
 ## Skipped reasons
 
-- no_candidates_returned: 301
-- city_or_metro_match_failed: 25
-- invalid_seatgeek_url: 1
-- conflicting_same_date_city_candidates: 5
+- city_or_metro_match_failed: 30
+- no_candidates_returned: 277
+- conflicting_same_date_city_candidates: 17
+- api_call_limit_not_checked: 1
 
 ## Interpretation
 
-- `URLs added: 68` refers only to new links added by this run; it does not mean the data set has no SeatGeek links.
-- 4020 event(s) already carried valid SeatGeek URLs before this run, including 4020 enrichment-eligible event(s).
-- This run queried only the 2513 enrichment-eligible event(s) that were still missing a valid `seatgeek_url`.
+- `URLs added: 57` refers only to new links added by this run; it does not mean the data set has no SeatGeek links.
+- 4059 event(s) already carried valid SeatGeek URLs before this run, including 4059 enrichment-eligible event(s).
+- This run queried only the 2503 enrichment-eligible event(s) that were still missing a valid `seatgeek_url`.
 - SeatGeek returned no API candidates for those remaining event/date/city searches, so no additional event-level URLs were safe to apply automatically.
 
 ## URLs added
@@ -52,74 +52,63 @@ This section lists only URLs newly added by this run. Events that already had va
 
 | showId | artist | date | city | SeatGeek URL |
 | --- | --- | --- | --- | --- |
-| tm-jesse-joy-2027-albuquerque-g5vzz_p3wvszt | Jesse & Joy | 2027-09-09 | Albuquerque | https://seatgeek.com/jesse-joy-tickets/albuquerque-new-mexico-kiva-auditorium-at-the-albuquerque-convention-center-2027-09-09-8-pm/concert/18756585 |
-| tm-the-dead-south-2027-thunder-bay-1avzz_4gkumrenk | The Dead South | 2027-10-06 | Thunder Bay | https://seatgeek.com/the-dead-south-tickets/thunder-bay-canada-thunder-bay-community-auditorium-2027-10-06-8-pm/concert/18754630 |
-| tm-chris-tomlin-2027-pensacola-g5viz_b1u9jze | Chris Tomlin | 2027-11-30 | Pensacola | https://seatgeek.com/chris-tomlin-tickets/pensacola-florida-saenger-theatre-pensacola-2027-11-30-7-pm/concert/19024172 |
-| tm-victoria-monet-2026-seattle-vvg1hz_31fteps | Victoria Monet | 2026-12-14 | Seattle | https://seatgeek.com/victoria-monet-tickets/seattle-washington-wamu-theater-2026-12-14-8-pm/concert/18579793 |
-| tm-victoria-monet-2026-inglewood-vvg1iz_3xv_aba | Victoria Monet | 2026-12-18 | Inglewood | https://seatgeek.com/victoria-monet-tickets/inglewood-california-youtube-theater-2026-12-18-9-pm/concert/18579791 |
-| tm-air-supply-2027-ottawa-1ad7z_3gksa1dub | Air Supply | 2027-03-03 | Ottawa | https://seatgeek.com/air-supply-tickets/ottawa-canada-hard-rock-hotel-and-casino-ottawa-2027-03-03-7-pm/concert/18594799 |
-| tm-theory-of-a-deadman-2027-ottawa-1aszkfngkedu_z0 | Theory Of A Deadman | 2027-03-11 | Ottawa | https://seatgeek.com/theory-of-a-deadman-tickets/ottawa-canada-hard-rock-hotel-and-casino-ottawa-2027-03-11-7-pm/concert/18570538 |
-| tm-hans-zimmer-2027-vancouver-1aozkpdgkd0rqv5 | Hans Zimmer | 2027-04-07 | Vancouver | https://seatgeek.com/hans-zimmer-tickets/vancouver-canada-rogers-arena-2027-04-07-7-30-pm/concert/19037626 |
-| tm-beck-2027-albany-k7v17_bcbg7df73 | Beck | 2027-04-15 | Albany | https://seatgeek.com/beck-tickets/albany-new-york-palace-theatre-albany-2027-04-15-7-30-pm/concert/19036433 |
-| tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1hnzw | Garth Brooks | 2027-04-16 | Sioux Falls | https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-16-8-pm/concert/19044160 |
-| tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1wnzv | Garth Brooks | 2027-04-17 | Sioux Falls | https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-17-8-pm/concert/19044162 |
-| tm-beck-2027-wallingford-g5vvz_b5qs4v1 | Beck | 2027-04-18 | Wallingford | https://seatgeek.com/beck-tickets/wallingford-connecticut-toyota-oakdale-theatre-2027-04-18-7-30-pm/concert/19036445 |
+| tm-treaty-oak-revival-2027-milwaukee-vv1a6zkpvgkeemxyz | Treaty Oak Revival | 2027-04-09 | Milwaukee | https://seatgeek.com/treaty-oak-revival-tickets/milwaukee-wisconsin-fiserv-forum-2027-04-09-7-pm/concert/19007646 |
+| tm-foy-vance-2027-cincinnati-z7r9jz1a7-k1v | Foy Vance | 2027-04-12 | Cincinnati | https://seatgeek.com/foy-vance-tickets/cincinnati-ohio-anderson-theater-at-cincinnati-memorial-hall-2027-04-12-7-pm/concert/18085807 |
+| tm-treaty-oak-revival-2027-laval-1aszkpvgkdtpyhz | Treaty Oak Revival | 2027-04-15 | Laval | https://seatgeek.com/treaty-oak-revival-tickets/laval-canada-place-bell-2027-04-15-7-pm/concert/19007632 |
+| tm-jon-pardi-2027-university-park-vv1aezkpvgkdoqqdh | Jon Pardi | 2027-04-16 | University Park | https://seatgeek.com/jon-pardi-tickets/university-park-pennsylvania-bryce-jordan-center-2027-04-16-7-30-pm/concert/19031290 |
+| tm-cody-johnson-2027-wichita-vv17bz_9gkyhowkl | Cody Johnson | 2027-04-16 | Wichita | https://seatgeek.com/cody-johnson-tickets/wichita-kansas-intrust-bank-arena-2027-04-16-7-pm/concert/18998885 |
 | tm-beck-2027-montreal-1kg8vpooga1bhwj | Beck | 2027-04-19 | Montreal | https://seatgeek.com/beck-tickets/montreal-canada-place-des-arts-2027-04-19-7-30-pm/concert/19036459 |
-| tm-beck-2027-columbus-vv1aazkpegkdjhba6 | Beck | 2027-04-21 | Columbus | https://seatgeek.com/beck-tickets/columbus-ohio-wexner-center-mershon-auditorium-2027-04-21-7-30-pm/concert/19036431 |
-| tm-ty-myers-2027-toronto-1avzz_pgkzc_01m | Ty Myers | 2027-04-22 | Toronto | https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-22-7-pm/concert/18997899 |
-| tm-ty-myers-2027-toronto-1avzz_9gkvazuyw | Ty Myers | 2027-04-23 | Toronto | https://seatgeek.com/ty-myers-tickets/toronto-canada-history-2027-04-23-7-pm/concert/19011505 |
-| tm-ty-myers-2027-ottawa-1ad7z_pgkzgxggb | Ty Myers | 2027-04-24 | Ottawa | https://seatgeek.com/ty-myers-tickets/ottawa-canada-history-ottawa-2027-04-24-8-pm/concert/18998045 |
-| tm-beck-2027-indianapolis-vv1kfz_bg9g7tegc | Beck | 2027-04-24 | Indianapolis | https://seatgeek.com/beck-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-04-24-7-30-pm/concert/19036432 |
-| tm-beck-2027-cincinnati-1apzkpegkd5fttp | Beck | 2027-04-25 | Cincinnati | https://seatgeek.com/beck-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-04-25-7-30-pm/concert/19036438 |
-| tm-jesse-joy-2027-el-paso-vvg1yz_b64lja0 | Jesse & Joy | 2027-04-25 | El Paso | https://seatgeek.com/jesse-joy-tickets/el-paso-texas-abraham-chavez-theatre-2027-04-25-8-pm/concert/19031082 |
-| tm-jon-pardi-2027-wilkes-barre-vv1aezkpegkdtnoxr | Jon Pardi | 2027-04-30 | Wilkes Barre | https://seatgeek.com/jon-pardi-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-04-30-7-pm/concert/19031266 |
-| tm-beck-2027-dallas-vvg1yz_bkhm0yw | Beck | 2027-05-02 | Dallas | https://seatgeek.com/beck-tickets/dallas-texas-music-hall-at-fair-park-2027-05-02-7-30-pm/concert/19036449 |
-| tm-treaty-oak-revival-2027-maryland-heights-vv17bz_9gkbmw_on | Treaty Oak Revival | 2027-05-06 | Maryland Heights | https://seatgeek.com/treaty-oak-revival-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-05-06-7-pm/concert/19007649 |
-| tm-beck-2027-phoenix-1a_zkpdgkeligan | Beck | 2027-05-06 | Phoenix | https://seatgeek.com/beck-tickets/phoenix-arizona-arizona-financial-theatre-2027-05-06-7-30-pm/concert/19036452 |
-| tm-beck-2027-las-vegas-1a9zkpdgkdkzln5 | Beck | 2027-05-07 | Las Vegas | https://seatgeek.com/beck-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-07-8-pm/concert/19036455 |
-| tm-yacht-rock-revue-2027-alpharetta-vvg1zz_9bevaot | Yacht Rock Revue | 2027-05-08 | Alpharetta | https://seatgeek.com/yacht-rock-revue-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-05-08-8-pm/concert/19038172 |
-| tm-beck-2027-hollywood-vv1aazkpdgkemoida | Beck | 2027-05-08 | Hollywood | https://seatgeek.com/beck-tickets/hollywood-california-dolby-theatre-2027-05-08-7-30-pm/concert/19036456 |
-| tm-yacht-rock-revue-2027-san-antonio-g5diz_b5slnaw | Yacht Rock Revue | 2027-05-14 | San Antonio | https://seatgeek.com/yacht-rock-revue-tickets/san-antonio-texas-aztec-theatre-2027-05-14-8-pm/concert/19041470 |
-| tm-yacht-rock-revue-2027-houston-g5diz_bfrgwhh | Yacht Rock Revue | 2027-05-16 | Houston | https://seatgeek.com/yacht-rock-revue-tickets/houston-texas-house-of-blues-houston-2027-05-16-7-pm/concert/19038362 |
-| tm-two-door-cinema-club-2027-portland-z7r9jz1aaaz7x | Two Door Cinema Club | 2027-05-16 | Portland | https://seatgeek.com/two-door-cinema-club-tickets/portland-oregon-stumptown-music-hall-2027-05-16-7-pm/concert/19031160 |
-| tm-yacht-rock-revue-2027-uncasville-g5vvz_b2xhuhx | Yacht Rock Revue | 2027-05-30 | Uncasville | https://seatgeek.com/yacht-rock-revue-tickets/uncasville-connecticut-sun-patio-at-mohegan-sun-2027-05-30-7-pm/concert/19043023 |
-| tm-yacht-rock-revue-2027-lexington-1apzkpegke0xpv8 | Yacht Rock Revue | 2027-06-24 | Lexington | https://seatgeek.com/yacht-rock-revue-tickets/lexington-kentucky-manchester-music-hall-2027-06-24-8-pm/concert/19039670 |
-| tm-yacht-rock-revue-2027-chicago-vv1k8z_b8zg7sqpb | Yacht Rock Revue | 2027-06-26 | Chicago | https://seatgeek.com/yacht-rock-revue-tickets/chicago-illinois-the-salt-shed-outdoors-2027-06-26-7-pm/concert/19043036 |
-| tm-chris-stapleton-2027-milwaukee-vv1a6zk4zgkdeok0f | Chris Stapleton | 2027-07-02 | Milwaukee | https://seatgeek.com/summerfest-tickets/milwaukee-wisconsin-american-family-insurance-amphitheater-summerfest-grounds-2027-07-02-7-pm/concert/18995265 |
-| tm-foreigner-2027-windsor-1avzz_9o6uvzd56e | Foreigner | 2027-07-03 | Windsor | https://seatgeek.com/foreigner-tickets/windsor-canada-the-colosseum-at-caesars-windsor-2027-07-03-8-pm/concert/18996070 |
-| tm-yacht-rock-revue-2027-boston-vv177z_9gkd3zg1h | Yacht Rock Revue | 2027-07-24 | Boston | https://seatgeek.com/yacht-rock-revue-tickets/boston-massachusetts-leader-bank-pavilion-2027-07-24-7-30-pm/concert/19038027 |
-| tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcoiykj | Yacht Rock Revue | 2027-07-31 | Asbury Park | https://seatgeek.com/yacht-rock-revue-tickets/asbury-park-new-jersey-stone-pony-summer-stage-1-2027-07-31-7-pm/concert/19042051 |
-| tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcotykv | Yacht Rock Revue | 2027-08-01 | Asbury Park | https://seatgeek.com/yacht-rock-revue-tickets/asbury-park-new-jersey-stone-pony-summer-stage-1-2027-08-01-6-30-pm/concert/19042050 |
-| tm-yacht-rock-revue-2027-wantagh-g5vvz_b3l8kks | Yacht Rock Revue | 2027-08-07 | Wantagh | https://seatgeek.com/yacht-rock-revue-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-08-07-8-pm/concert/19038943 |
-| tm-yacht-rock-revue-2027-louisville-1apzkpegkduxtmd | Yacht Rock Revue | 2027-08-13 | Louisville | https://seatgeek.com/yacht-rock-revue-tickets/louisville-kentucky-iroquois-amphitheater-2027-08-13-8-pm/concert/19039192 |
-| tm-u2-2027-miami-vvg1vz_9aldoid | U2 | 2027-08-14 | Miami | https://seatgeek.com/u2-tickets/miami-gardens-florida-hard-rock-stadium-2027-08-14-7-30-pm/concert/19036336 |
-| tm-yacht-rock-revue-2027-chesterfield-vv17bz_9gkdau1vk | Yacht Rock Revue | 2027-08-14 | Chesterfield | https://seatgeek.com/yacht-rock-revue-tickets/chesterfield-missouri-chesterfield-amphitheater-2027-08-14-7-pm/concert/19040792 |
-| tm-yacht-rock-revue-2027-san-diego-vvg1iz_b7g3yzy | Yacht Rock Revue | 2027-08-19 | San Diego | https://seatgeek.com/yacht-rock-revue-tickets/san-diego-california-humphreys-concerts-by-the-bay-2027-08-19-7-30-pm/concert/19039089 |
-| tm-yacht-rock-revue-2027-birmingham-1kfzvp-ega2aakz | Yacht Rock Revue | 2027-08-27 | Birmingham | https://seatgeek.com/yacht-rock-revue-tickets/birmingham-alabama-avondale-brewing-company-2027-08-27-8-pm/concert/19041397 |
-| tm-u2-2027-east-rutherford-k7vgf_9j014t1 | U2 | 2027-08-30 | East Rutherford | https://seatgeek.com/u2-tickets/east-rutherford-new-jersey-metlife-stadium-2027-08-30-7-30-pm/concert/19036337 |
-| tm-u2-2027-inglewood-vvg1iz_9gbeqow | U2 | 2027-10-05 | Inglewood | https://seatgeek.com/u2-tickets/inglewood-california-sofi-stadium-2027-10-05-7-30-pm/concert/19036339 |
-| tm-chris-tomlin-2027-birmingham-1aezz_9gkmp83ru | Chris Tomlin | 2027-12-02 | Birmingham | https://seatgeek.com/chris-tomlin-tickets/birmingham-alabama-alabama-theatre-birmingham-2027-12-02-7-pm/concert/18996539 |
-| tm-atmosphere-2027-grand-junction-z7r9jz1aaezfe | Atmosphere | 2027-01-20 | Grand Junction | https://seatgeek.com/atmosphere-tickets/grand-junction-colorado-mesa-theater-2027-01-20-7-pm/concert/18609076 |
-| tm-air-supply-2027-daytona-beach-z7r9jz1a7pozg | Air Supply | 2027-01-22 | Daytona Beach | https://seatgeek.com/air-supply-tickets/daytona-beach-florida-peabody-auditorium-2027-01-22-8-pm/concert/18355671 |
-| tm-air-supply-2027-immokalee-vvg1vz_2x6gs2d | Air Supply | 2027-01-30 | Immokalee | https://seatgeek.com/air-supply-tickets/immokalee-florida-seminole-casino-immokalee-2027-01-30-8-pm/concert/18424504 |
-| tm-chelsea-cutler-2027-atlanta-z7r9jz1aae_gf | Chelsea Cutler | 2027-01-30 | Atlanta | https://seatgeek.com/chelsea-cutler-tickets/atlanta-georgia-the-eastern-atlanta-2027-01-30-3-30-am/concert/18639169 |
-| tm-pink-martini-2027-cincinnati-z7r9jz1a7pp4b | Pink Martini | 2027-02-11 | Cincinnati | https://seatgeek.com/pink-martini-tickets/cincinnati-ohio-anderson-theater-at-cincinnati-memorial-hall-2027-02-11-8-pm/concert/18321561 |
-| tm-yuridia-2027-palm-desert-vvg1iz_35qkx8b | Yuridia | 2027-02-11 | Palm Desert | https://seatgeek.com/yuridia-tickets/thousand-palms-california-acrisure-arena-2027-02-11-8-pm/concert/18570384 |
-| tm-cristian-castro-2027-palm-desert-vvg1iz_1h-rylv | Cristian Castro | 2027-02-13 | Palm Desert | https://seatgeek.com/cristian-castro-tickets/thousand-palms-california-acrisure-arena-2027-02-13-8-pm/concert/18295570 |
-| tm-foreigner-2027-daytona-beach-z7r9jz1aaedca | Foreigner | 2027-02-15 | Daytona Beach | https://seatgeek.com/foreigner-tickets/daytona-beach-florida-peabody-auditorium-2027-02-15-8-pm/concert/18617000 |
-| tm-pink-martini-2027-madison-vv1a6zkfagkec5a4v | Pink Martini | 2027-02-16 | Madison | https://seatgeek.com/pink-martini-tickets/madison-wisconsin-orpheum-theatre-madison-2027-02-16-7-30-pm/concert/18472447 |
-| tm-valley-2027-edmonton-1av7z_3gkbxlimr | Valley | 2027-02-19 | Edmonton | https://seatgeek.com/valley-tickets/edmonton-canada-midway-edmonton-2027-02-19-6-30-pm/concert/18606369 |
-| tm-garth-brooks-2027-omaha-vv17bz_9gkd3udys | Garth Brooks | 2027-02-26 | Omaha | https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-26-8-pm/concert/18998298 |
-| tm-dinosaur-jr-2027-cincinnati-1kaovpaogacpo0v | Dinosaur Jr. | 2027-02-27 | Cincinnati | https://seatgeek.com/dinosaur-jr-tickets/cincinnati-ohio-bogarts-cincinnati-2027-02-27-7-pm/concert/18540446 |
-| tm-garth-brooks-2027-omaha-vv17bz_9gkd8ghml | Garth Brooks | 2027-02-27 | Omaha | https://seatgeek.com/garth-brooks-tickets/omaha-nebraska-chi-health-center-omaha-2027-02-27-8-pm/concert/18998299 |
-| tm-daughtry-2027-orono-z7r9jz1aae836 | Daughtry | 2027-03-01 | Orono | https://seatgeek.com/daughtry-tickets/orono-maine-collins-center-for-the-arts-2027-03-01-7-pm/concert/18632934 |
-| tm-treaty-oak-revival-2027-biloxi-g5viz_b6imtb5 | Treaty Oak Revival | 2027-03-05 | Biloxi | https://seatgeek.com/treaty-oak-revival-tickets/biloxi-mississippi-mississippi-coast-coliseum-2027-03-05-7-pm/concert/19007635 |
-| tm-mico-2027-cincinnati-1apzk47gkdey9ag | Mico | 2027-03-12 | Cincinnati | https://seatgeek.com/mico-tickets/cincinnati-ohio-bogarts-cincinnati-2027-03-12-7-pm/concert/18666222 |
-| tm-garth-brooks-2027-boise-g5vzz_b6-jfjp | Garth Brooks | 2027-03-12 | Boise | https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-12-8-pm/concert/19007272 |
-| tm-gary-allan-2027-peoria-vvg1jz_ub8qzyr | Gary Allan | 2027-03-13 | Peoria | https://seatgeek.com/gary-allan-tickets/peoria-illinois-prairie-home-alliance-theater-at-peoria-civic-center-2027-03-13-8-pm/concert/18365957 |
-| tm-garth-brooks-2027-boise-g5vzz_b6xpf-l | Garth Brooks | 2027-03-13 | Boise | https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-13-8-pm/concert/19007274 |
-| tm-grace-potter-2027-redding-z7r9jz1aaa64i | Grace Potter | 2027-03-14 | Redding | https://seatgeek.com/grace-potter-the-nocturnals-tickets/redding-california-cascade-theatre-redding-2027-03-14-7-30-pm/concert/18755563 |
-| tm-don-omar-2026-ontario-vvg10z_1tpplao | Don Omar | 2027-03-17 | Ontario | https://seatgeek.com/don-omar-tickets/ontario-california-toyota-arena-ontario-2027-03-17-8-pm/concert/18250868 |
+| tm-jon-pardi-2027-portland-vv1avzkpvgkdk_ulu | Jon Pardi | 2027-04-29 | Portland | https://seatgeek.com/jon-pardi-tickets/portland-maine-cross-insurance-arena-2027-04-29-7-pm/concert/19031549 |
+| tm-leon-bridges-2027-pittsburgh-16pzk4sapza286a2 | Leon Bridges | 2027-04-29 | Pittsburgh | https://seatgeek.com/leon-bridges-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-04-29-8-pm/concert/19036177 |
+| tm-the-warning-2027-oklahoma-city-z7r9jz1aavtgp | The Warning | 2027-05-01 | Oklahoma City | https://seatgeek.com/the-warning-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-01-7-pm/concert/18593400 |
+| tm-meshuggah-2027-oklahoma-city-z7r9jz1aa7izs | Meshuggah | 2027-05-02 | Oklahoma City | https://seatgeek.com/meshuggah-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-02-7-pm/concert/18724686 |
+| tm-mei-semones-2027-denver-z7r9jz1aae37y | Mei Semones | 2027-05-02 | Denver | https://seatgeek.com/mei-semones-tickets/denver-colorado-bluebird-theater-denver-2027-05-02-8-pm/concert/18793886 |
+| tm-treaty-oak-revival-2027-noblesville-vv17fz_9gkbxysoe | Treaty Oak Revival | 2027-05-07 | Noblesville | https://seatgeek.com/treaty-oak-revival-tickets/noblesville-indiana-ruoff-music-center-2027-05-07-7-pm/concert/19007655 |
+| tm-jesse-joy-2027-rosemont-vv178z_4gkszzb_c | Jesse & Joy | 2027-05-07 | Rosemont | https://seatgeek.com/jesse-joy-tickets/rosemont-illinois-rosemont-theatre-2027-05-07-8-pm/concert/18743940 |
+| tm-jon-pardi-2027-eugene-vvg1hz_bkqxkix | Jon Pardi | 2027-05-07 | Eugene | https://seatgeek.com/jon-pardi-tickets/eugene-oregon-matthew-knight-arena-2027-05-07-7-pm/concert/19032357 |
+| tm-jelly-roll-2027-sparks-1a9zkpvgkdokobr | Jelly Roll | 2027-05-07 | Sparks | https://seatgeek.com/jelly-roll-tickets/sparks-nevada-nugget-event-center-2027-05-07-8-pm/concert/19035102 |
+| tm-jesse-joy-2027-charlotte-g5evz_4mvou5r | Jesse & Joy | 2027-05-13 | Charlotte | https://seatgeek.com/jesse-joy-tickets/charlotte-north-carolina-ovens-auditorium-2027-05-13-8-pm/concert/18743975 |
+| tm-treaty-oak-revival-2027-jonesboro-g5viz_9j3zpns | Treaty Oak Revival | 2027-05-13 | Jonesboro | https://seatgeek.com/treaty-oak-revival-tickets/jonesboro-arkansas-first-national-bank-arena-2027-05-13-7-pm/concert/19007637 |
+| tm-treaty-oak-revival-2027-rogers-g5viz_bk4muep | Treaty Oak Revival | 2027-05-14 | Rogers | https://seatgeek.com/treaty-oak-revival-tickets/rogers-arkansas-walmart-amp-2027-05-14-7-pm/concert/19007641 |
+| tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p | Lizzy McAlpine | 2027-05-18 | Oklahoma City | https://seatgeek.com/lizzy-mcalpine-tickets/oklahoma-city-oklahoma-thelma-gaylord-pat-at-civic-center-music-hall-2027-05-18-7-pm/concert/18619437 |
+| tm-dylan-gossett-2027-oklahoma-city-z7r9jz1aae4ba | Dylan Gossett | 2027-05-20 | Oklahoma City | https://seatgeek.com/dylan-gossett-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-20-7-pm/concert/18642116 |
+| tm-ella-langley-2027-new-york-g5diz_b5cj4cb | Ella Langley | 2027-05-27 | New York | https://seatgeek.com/ella-langley-tickets/new-york-new-york-madison-square-garden-2027-05-27-7-pm/concert/19012430 |
+| tm-treaty-oak-revival-2027-saskatoon-1aozkpvgkeeymun | Treaty Oak Revival | 2027-05-28 | Saskatoon | https://seatgeek.com/treaty-oak-revival-tickets/saskatoon-canada-sasktel-centre-2027-05-28-7-pm/concert/19007642 |
+| tm-jon-pardi-2027-estero-vvg1vz_b6mom_a | Jon Pardi | 2027-06-05 | Estero | https://seatgeek.com/jon-pardi-tickets/estero-florida-hertz-arena-2027-06-05-7-pm/concert/19031363 |
+| tm-jon-pardi-2027-hollywood-vvg1vz_bctwnsx | Jon Pardi | 2027-06-06 | Hollywood | https://seatgeek.com/jon-pardi-tickets/hollywood-florida-hard-rock-live-hollywood-2027-06-06-8-pm/concert/19035559 |
+| tm-treaty-oak-revival-2027-bend-vvg1hz_9dbjilr | Treaty Oak Revival | 2027-06-10 | Bend | https://seatgeek.com/treaty-oak-revival-tickets/bend-oregon-hayden-homes-amphitheater-2027-06-10-6-pm/concert/19007644 |
+| tm-treaty-oak-revival-2027-grand-forks-vv1akzkpvgkedsyd8 | Treaty Oak Revival | 2027-07-30 | Grand Forks | https://seatgeek.com/treaty-oak-revival-tickets/grand-forks-north-dakota-alerus-center-2027-07-30-7-pm/concert/19007658 |
+| tm-treaty-oak-revival-2027-hartford-g5vvz_b6olsgi | Treaty Oak Revival | 2027-08-12 | Hartford | https://seatgeek.com/treaty-oak-revival-tickets/hartford-connecticut-the-meadows-music-theatre-2027-08-12-8-pm/concert/19007665 |
+| tm-treaty-oak-revival-2027-gilford-vv1avzkpvgkdrecur | Treaty Oak Revival | 2027-08-13 | Gilford | https://seatgeek.com/treaty-oak-revival-tickets/gilford-new-hampshire-banknh-pavilion-2027-08-13-7-pm/concert/19007675 |
+| tm-treaty-oak-revival-2027-bangor-vv1avzkpvgkd9rcgi | Treaty Oak Revival | 2027-08-14 | Bangor | https://seatgeek.com/treaty-oak-revival-tickets/bangor-maine-maine-savings-amphitheater-2027-08-14-7-pm/concert/19007677 |
+| tm-treaty-oak-revival-2027-raleigh-g5evz_b60ksxa | Treaty Oak Revival | 2027-09-16 | Raleigh | https://seatgeek.com/treaty-oak-revival-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-09-16-7-pm/concert/19007681 |
+| tm-treaty-oak-revival-2027-charleston-g5evz_bk0cb-9 | Treaty Oak Revival | 2027-09-23 | Charleston | https://seatgeek.com/treaty-oak-revival-tickets/charleston-south-carolina-credit-one-stadium-2027-09-23-6-30-pm/concert/19007682 |
+| tm-treaty-oak-revival-2027-albuquerque-g5vzz_bkwfk0h | Treaty Oak Revival | 2027-10-02 | Albuquerque | https://seatgeek.com/treaty-oak-revival-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-10-02-7-pm/concert/19007683 |
+| tm-mat-kearney-2027-madison-vv1a6zk48gkehsz0t | Mat Kearney | 2027-11-06 | Madison | https://seatgeek.com/mat-kearney-tickets/madison-wisconsin-orpheum-theatre-madison-2027-11-06-7-30-pm/concert/18725924 |
+| tm-luke-bryan-2026-las-vegas-1avjz_agkws6gfv | Luke Bryan | 2026-12-11 | Las Vegas | https://seatgeek.com/luke-bryan-tickets/las-vegas-nevada-allegiant-stadium-2026-12-11-3-30-am/concert/18211763 |
+| tm-pink-martini-2026-philadelphia-z7r9jz1a70ppv | Pink Martini | 2026-12-14 | Philadelphia | https://seatgeek.com/pink-martini-tickets/philadelphia-pennsylvania-kimmel-center-miller-theater-2026-12-14-7-pm/concert/18364153 |
+| tm-journey-2027-las-vegas-1a9zk4ygkeyhgmz | Journey | 2026-12-31 | Las Vegas | https://seatgeek.com/journey-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2026-12-31-9-45-pm/concert/18996397 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31y4afw | Yacht Rock Revue | 2027-01-08 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-08-8-pm/concert/18612961 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31ykyfq | Yacht Rock Revue | 2027-01-09 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-09-8-pm/concert/18612966 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31y3tkt | Yacht Rock Revue | 2027-01-10 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-10-7-pm/concert/18612962 |
+| tm-grace-potter-2027-patchogue-z7r9jz1aaak_x | Grace Potter | 2027-01-24 | Patchogue | https://seatgeek.com/grace-potter-the-nocturnals-tickets/patchogue-new-york-patchogue-theatre-for-the-performing-arts-2027-01-24-7-pm/concert/18755508 |
+| tm-chelsea-cutler-2027-saint-petersburg-z7r9jz1aae_gk | Chelsea Cutler | 2027-01-29 | Saint Petersburg | https://seatgeek.com/chelsea-cutler-tickets/saint-petersburg-florida-jannus-live-2027-01-29-3-30-am/concert/18639168 |
+| tm-chelsea-cutler-2027-nashville-z7r9jz1aaefb3 | Chelsea Cutler | 2027-02-03 | Nashville | https://seatgeek.com/chelsea-cutler-tickets/nashville-tennessee-marathon-music-works-2027-02-03-3-30-am/concert/18639171 |
+| tm-treaty-oak-revival-2027-newark-vv1aezkpvgkd0srqz | Treaty Oak Revival | 2027-02-19 | Newark | https://seatgeek.com/treaty-oak-revival-tickets/newark-new-jersey-prudential-center-2027-02-19-7-pm/concert/19007627 |
+| tm-leon-bridges-2027-honolulu-vvg1iz_4bdasgg | Leon Bridges | 2027-02-20 | Honolulu | https://seatgeek.com/leon-bridges-tickets/honolulu-hawaii-neal-s-blaisdell-center-waikiki-shell-2027-02-20-8-pm/concert/18756049 |
+| tm-chelsea-cutler-2027-denver-z7r9jz1aae_g4 | Chelsea Cutler | 2027-02-28 | Denver | https://seatgeek.com/chelsea-cutler-tickets/denver-colorado-mission-ballroom-2027-02-28-3-30-am/concert/18639200 |
+| tm-dinosaur-jr-2027-chicago-z7r9jz1aaedov | Dinosaur Jr. | 2027-03-05 | Chicago | https://seatgeek.com/dinosaur-jr-tickets/chicago-illinois-the-wip-theater-2027-03-05-7-30-pm/concert/18666384 |
+| tm-chelsea-cutler-2027-san-francisco-z7r9jz1aae_gp | Chelsea Cutler | 2027-03-06 | San Francisco | https://seatgeek.com/chelsea-cutler-tickets/san-francisco-california-the-midway-sf-2027-03-06-3-30-am/concert/18639205 |
+| tm-eagles-2027-las-vegas-1avjz_fgkwrpbjf | Eagles | 2027-03-26 | Las Vegas | https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-03-26-8-30-pm/concert/18995255 |
+| tm-eagles-2027-las-vegas-1avjz_fgkwrbfjx | Eagles | 2027-03-27 | Las Vegas | https://seatgeek.com/eagles-tickets/las-vegas-nevada-sphere-2027-03-27-8-30-pm/concert/18995257 |
+| tm-sin-bandera-2027-elizabeth-z7r9jz1aaaxqg | Sin Bandera | 2027-04-09 | Elizabeth | https://seatgeek.com/sin-bandera-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-04-09-8-30-pm/concert/18888090 |
+| tm-ty-myers-2027-winnipeg-1aozk4mgke0rj_m | Ty Myers | 2027-04-09 | Winnipeg | https://seatgeek.com/ty-myers-tickets/winnipeg-canada-burton-cummings-theatre-2027-04-09-8-pm/concert/18995945 |
+| tm-ty-myers-2027-winnipeg-1aozkpegkedyzce | Ty Myers | 2027-04-10 | Winnipeg | https://seatgeek.com/ty-myers-tickets/winnipeg-canada-burton-cummings-theatre-2027-04-10-8-pm/concert/19008028 |
+| tm-ty-myers-2027-montreal-1aszk4vgkeggdua | Ty Myers | 2027-04-21 | Montreal | https://seatgeek.com/ty-myers-tickets/montreal-canada-mtelus-2027-04-21-8-pm/concert/18996147 |
+| tm-the-psychedelic-furs-2027-huntington-k7vgf_3n_asme | The Psychedelic Furs | 2027-04-28 | Huntington | https://seatgeek.com/the-psychedelic-furs-tickets/huntington-new-york-the-paramount-huntington-2027-04-28-8-pm/concert/18592687 |
+| tm-warren-zeiders-2027-charlotte-z7r9jz1aaeb7u | Warren Zeiders | 2027-05-01 | Charlotte | https://seatgeek.com/warren-zeiders-tickets/charlotte-north-carolina-coyote-joe-s-charlotte-2027-05-01-7-pm/concert/18649767 |
+| tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6 | Barry Manilow | 2027-05-07 | Las Vegas | https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-07-8-pm/concert/18998965 |
+| tm-meshuggah-2027-greensboro-g5evz_4knt1ei | Meshuggah | 2027-05-11 | Greensboro | https://seatgeek.com/meshuggah-tickets/greensboro-north-carolina-special-events-center-at-greensboro-coliseum-complex-2027-05-11-7-pm/concert/18724694 |
 
 ## Events skipped
 
@@ -127,372 +116,393 @@ Skipped rows are only the enrichment-eligible events that were still missing a v
 
 | showId | artist | date | city | reason | best candidate |
 | --- | --- | --- | --- | --- | --- |
-| tm-ella-langley-2027-dublin-1kkzvpotga27tzg | Ella Langley | 2027-08-19 | Dublin | no_candidates_returned | - |
-| tm-harry-styles-2027-dublin-1avoz_3gkn1nb3y | Harry Styles | 2027-08-20 | Dublin | no_candidates_returned | - |
-| tm-ella-langley-2027-dublin-1abzkpegkewch4m | Ella Langley | 2027-08-20 | Dublin | no_candidates_returned | - |
-| tm-simply-red-2027-newmarket-1amzkfygkdj2ef1 | Simply Red | 2027-08-21 | Newmarket | no_candidates_returned | - |
-| tm-harry-styles-2027-dublin-1avoz_3gklibgmq | Harry Styles | 2027-08-21 | Dublin | no_candidates_returned | - |
-| tm-simply-red-2027-dublin-1avoz_pgkcw_dua | Simply Red | 2027-08-24 | Dublin | no_candidates_returned | - |
-| tm-meshuggah-2027-oslo-z698xzb_z1kg6gvpb | Meshuggah | 2027-08-27 | Oslo | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-1k7yvpomga5tx6s | Powderfinger | 2027-09-03 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-16vgz_f-wg7xsqt | Powderfinger | 2027-09-04 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-16vgz_f-wg7xsqr | Powderfinger | 2027-09-06 | Bowen Hills | no_candidates_returned | - |
-| tm-passenger-2027-dublin-1avoz_8gkm9ghn7 | Passenger | 2027-09-07 | Dublin | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-16vgz_f-wg7xsqs | Powderfinger | 2027-09-08 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-16vgz_f-wg7tvqs | Powderfinger | 2027-09-10 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-16vgz_f-wg7tvqg | Powderfinger | 2027-09-11 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-westcourt-1ka8vpoygagbsx2 | Powderfinger | 2027-09-17 | Westcourt | no_candidates_returned | - |
-| tm-powderfinger-2027-westcourt-1apzk4fgken8vl2 | Powderfinger | 2027-09-18 | Westcourt | no_candidates_returned | - |
-| tm-foo-fighters-2027-dublin-1avoz_3gktbqeds | Foo Fighters | 2027-09-18 | Dublin | no_candidates_returned | - |
-| tm-powderfinger-2027-east-perth-1akzk4fgkeyukxi | Powderfinger | 2027-09-24 | East Perth | no_candidates_returned | - |
-| tm-powderfinger-2027-east-perth-16vgz_fpmg7hx1q | Powderfinger | 2027-09-25 | East Perth | no_candidates_returned | - |
-| tm-andrea-bocelli-2027-pollenzo-cuneo-zg9rmiynyzf17f | Andrea Bocelli | 2027-09-25 | Pollenzo (Cuneo) | no_candidates_returned | - |
-| tm-powderfinger-2027-east-perth-16vgz_fpmg7hx1r | Powderfinger | 2027-09-27 | East Perth | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk46gkdqpnzu | Powderfinger | 2027-10-01 | Sydney | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk4fgkd_qb_v | Powderfinger | 2027-10-02 | Sydney | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk4fgkd_z1h4 | Powderfinger | 2027-10-04 | Sydney | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk4fgkdqv1hi | Powderfinger | 2027-10-06 | Sydney | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk4fgkdqabj6 | Powderfinger | 2027-10-08 | Sydney | no_candidates_returned | - |
-| tm-nickelback-2027-waurn-ponds-1akzk4fgker3psp | Nickelback | 2027-10-09 | Waurn Ponds | no_candidates_returned | - |
-| tm-powderfinger-2027-sydney-1akzk4fgkdq4qju | Powderfinger | 2027-10-09 | Sydney | no_candidates_returned | - |
-| tm-meshuggah-2027-warsaw-z698xzqpz1kgpab4t | Meshuggah | 2027-10-10 | Warsaw | no_candidates_returned | - |
-| tm-powderfinger-2027-adelaide-1akzk46gkezazeo | Powderfinger | 2027-10-15 | Adelaide | no_candidates_returned | - |
-| tm-nickelback-2027-pokolbin-1akzk46gkdiziaq | Nickelback | 2027-10-16 | Pokolbin | no_candidates_returned | - |
-| tm-powderfinger-2027-adelaide-1akzk46gkdlbdc4 | Powderfinger | 2027-10-16 | Adelaide | no_candidates_returned | - |
-| tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do | KPop Demon Hunters | 2027-10-16 | Birmingham | no_candidates_returned | - |
-| tm-nickelback-2027-pokolbin-1avgz_4c70szdc8v | Nickelback | 2027-10-17 | Pokolbin | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk4fgkei00m- | Powderfinger | 2027-10-22 | Melbourne | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk4fgkdoeeea | Powderfinger | 2027-10-23 | Melbourne | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk4fgkdoeee6 | Powderfinger | 2027-10-25 | Melbourne | no_candidates_returned | - |
-| tm-passenger-2027-brisbane-1avgz_8gkmdlzyi | Passenger | 2027-10-27 | Brisbane | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk4fgkdoeme2 | Powderfinger | 2027-10-29 | Melbourne | no_candidates_returned | - |
-| tm-passenger-2027-st-kilda-1avgz_8gkm6pbt5 | Passenger | 2027-10-29 | St Kilda | no_candidates_returned | - |
-| tm-meshuggah-2027-manchester-1adfz_4gkvdqmcy | Meshuggah | 2027-10-29 | Manchester | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk4fgkdoi9e3 | Powderfinger | 2027-10-30 | Melbourne | no_candidates_returned | - |
-| tm-passenger-2027-sydney-16vgz_oayg7zvfp | Passenger | 2027-10-30 | Sydney | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1aefz_fgkxvpad9 | Powderfinger | 2027-11-01 | Melbourne | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk49gkdahuzu | Powderfinger | 2027-11-05 | Melbourne | no_candidates_returned | - |
-| tm-powderfinger-2027-melbourne-1apzk49gkdawczh | Powderfinger | 2027-11-06 | Melbourne | no_candidates_returned | - |
-| tm-jorja-smith-2027-brisbane-1avgz_8gknnf3nj | Jorja Smith | 2027-11-06 | Brisbane | no_candidates_returned | - |
-| tm-10cc-2027-rotterdam-z698xzbpz1kfevxad | 10cc | 2027-11-12 | Rotterdam | no_candidates_returned | - |
-| tm-powderfinger-2027-new-town-1aefz_4gkmua4ux | Powderfinger | 2027-11-13 | New Town | no_candidates_returned | - |
-| tm-powderfinger-2027-new-town-1aefz_4gkwn0f-6 | Powderfinger | 2027-11-14 | New Town | no_candidates_returned | - |
-| tm-10cc-2027-brussels-z698xzg2z1kkfe3o6 | 10cc | 2027-11-17 | Brussels | no_candidates_returned | - |
-| tm-powderfinger-2027-caversham-1avgz_4gklqcbyy | Powderfinger | 2027-11-20 | Caversham | no_candidates_returned | - |
-| tm-powderfinger-2027-caversham-1avgz_4gkm_nd5y | Powderfinger | 2027-11-21 | Caversham | no_candidates_returned | - |
-| tm-powderfinger-2027-adelaide-1apzk4mgkeeouhh | Powderfinger | 2027-11-28 | Adelaide | no_candidates_returned | - |
-| tm-powderfinger-2027-parkes-1avgz_4gkmmigtv | Powderfinger | 2027-12-04 | Parkes | no_candidates_returned | - |
-| tm-powderfinger-2027-parkes-1avgz_4gkrpif0p | Powderfinger | 2027-12-05 | Parkes | no_candidates_returned | - |
-| tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m | Jesse & Joy | 2027-12-09 | Ciudad de México | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-1avgz_4gkwmdz73 | Powderfinger | 2027-12-10 | Bowen Hills | no_candidates_returned | - |
-| tm-powderfinger-2027-bowen-hills-1avgz_4gkue2jyq | Powderfinger | 2027-12-11 | Bowen Hills | no_candidates_returned | - |
-| tm-bryson-tiller-2026-birmingham-17fyv0g65u9_ewp | Bryson Tiller | 2026-12-09 | Birmingham | no_candidates_returned | - |
-| tm-gorillaz-2026-ciudad-de-mexico-1av8z_4gkm7aqri | Gorillaz | 2026-12-11 | Ciudad de México | no_candidates_returned | - |
-| tm-culture-club-2026-leeds-g5vhz_59ybb3y | Culture Club | 2026-12-12 | Leeds | no_candidates_returned | - |
-| tm-blondshell-2026-manchester-g5dzz_anefaed | Blondshell | 2026-12-12 | Manchester | no_candidates_returned | - |
-| tm-polyphia-2026-manchester-g5vhz_gr4jgl2 | Polyphia | 2026-12-12 | Manchester | no_candidates_returned | - |
-| tm-blondshell-2026-glasgow-17uov0g616cnj6j | Blondshell | 2026-12-13 | Glasgow | no_candidates_returned | - |
-| tm-blondshell-2026-london-g5vhz_adn7kja | Blondshell | 2026-12-15 | London | no_candidates_returned | - |
-| tm-enjambre-2026-zapopan-17azv0g6ucraauu | Enjambre | 2026-12-19 | Zapopan | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-bournemouth-g5dzz_g9ioeuq | Black Stone Cherry | 2027-01-14 | Bournemouth | no_candidates_returned | - |
-| tm-hayley-williams-2027-zapopan-17azv0g65ulwtlf | Hayley Williams | 2027-01-17 | Zapopan | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-london-g5dzzbzpu7g4_ | Black Stone Cherry | 2027-01-22 | London | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-london-g5dzzbz9kujcl | Black Stone Cherry | 2027-01-23 | London | no_candidates_returned | - |
-| tm-dancing-with-the-stars-2027-toronto-1avzz_kgks022ry | Dancing With The Stars | 2027-01-24 | Toronto | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-nottingham-g5vhzbzpq5krb | Black Stone Cherry | 2027-01-26 | Nottingham | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgacnenx | Fuerza Regida | 2027-01-28 | Ciudad de México | no_candidates_returned | - |
-| tm-five-finger-death-punch-2027-odz-z698xzqpz1k-o8yj_ | Five Finger Death Punch | 2027-01-29 | Łódź | no_candidates_returned | - |
-| tm-mico-2027-amsterdam-z698xzbpz16vzefpea | Mico | 2027-01-29 | Amsterdam | no_candidates_returned | - |
-| tm-sylvan-esso-2027-london-g5dzz_fua9vy_ | Sylvan Esso | 2027-01-29 | London | no_candidates_returned | - |
-| tm-aespa-2027-milano-zg9rmiynyzekk1 | aespa | 2027-01-29 | Milano | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1afzk4egkdlzcpt | Fuerza Regida | 2027-01-29 | Ciudad de México | no_candidates_returned | - |
-| tm-sombr-2027-mexico-1av8z_agkn6tndi | Sombr | 2027-01-29 | México | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1afzk4egkdowrar | Fuerza Regida | 2027-01-30 | Ciudad de México | no_candidates_returned | - |
-| tm-sombr-2027-mexico-1av8z_agknaoeux | Sombr | 2027-01-30 | México | no_candidates_returned | - |
-| tm-five-finger-death-punch-2027-praha-9-z698xzu0z1kq-uavz | Five Finger Death Punch | 2027-01-31 | Praha 9 | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1afzk4vgkdxsfp_ | Fuerza Regida | 2027-01-31 | Ciudad de México | no_candidates_returned | - |
-| tm-mico-2027-manchester-g5vhz_flmnkjc | Mico | 2027-02-01 | Manchester | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1afzk4vgkdn9bgh | Fuerza Regida | 2027-02-01 | Ciudad de México | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-manchester-g5vhzbzkgpts1 | Black Stone Cherry | 2027-02-02 | Manchester | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-norwich-g5vhzbzpkx4ut | Black Stone Cherry | 2027-02-03 | Norwich | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgacn3ld | Fuerza Regida | 2027-02-03 | Ciudad de México | no_candidates_returned | - |
-| tm-mico-2027-london-g5vhz_fjlqa3s | Mico | 2027-02-04 | London | no_candidates_returned | - |
-| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgauwxey | Fuerza Regida | 2027-02-04 | Ciudad de México | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-edinburgh-g5dzzbzk-605z | Black Stone Cherry | 2027-02-06 | Edinburgh | no_candidates_returned | - |
-| tm-sin-bandera-2027-ciudad-de-mexico-g5dvz_knqyes6 | Sin Bandera | 2027-02-07 | Ciudad de México | no_candidates_returned | - |
-| tm-black-stone-cherry-2027-newcastle-upon-tyne-g5dzz_g10kk11 | Black Stone Cherry | 2027-02-09 | Newcastle Upon Tyne | no_candidates_returned | - |
-| tm-amble-2027-madrid-z698xz2qz1kozfaa3 | Amble | 2027-02-09 | Madrid | no_candidates_returned | - |
-| tm-amble-2027-barcelona-z698xz2qz16vb40_3f | Amble | 2027-02-10 | Barcelona | no_candidates_returned | - |
-| tm-role-model-2027-berlin-z698xzc2z16vjt07ba | Role Model | 2027-02-11 | Berlin | no_candidates_returned | - |
-| tm-theory-of-a-deadman-2027-london-g5dzz_1tbseag | Theory Of A Deadman | 2027-02-11 | London | no_candidates_returned | - |
-| tm-jake-bugg-2027-glasgow-1auzkf-gkeivv0q | Jake Bugg | 2027-02-14 | Glasgow | no_candidates_returned | - |
-| tm-hilary-duff-2027-zapopan-1av8z_fgknzgqjq | Hilary Duff | 2027-02-15 | Zapopan | no_candidates_returned | - |
-| tm-role-model-2027-dusseldorf-z698xzc2z1ka6aaoi | Role Model | 2027-02-17 | Düsseldorf | no_candidates_returned | - |
-| tm-cage-the-elephant-2027-cardiff-16dbz_3rfg7rxe8 | Cage The Elephant | 2027-02-22 | Cardiff | no_candidates_returned | - |
-| tm-hollywood-undead-2027-birmingham-g5dzz_k9em7do | Hollywood Undead | 2027-02-23 | Birmingham | no_candidates_returned | - |
-| tm-jake-bugg-2027-nottingham-g5vhz_ohmndtt | Jake Bugg | 2027-02-23 | Nottingham | no_candidates_returned | - |
-| tm-jake-bugg-2027-london-g5vhz_olkluto | Jake Bugg | 2027-02-25 | London | no_candidates_returned | - |
-| tm-jake-bugg-2027-london-g5vhz_olvuind | Jake Bugg | 2027-02-26 | London | no_candidates_returned | - |
-| tm-hollywood-undead-2027-manchester-g5vhz_kjdvnwu | Hollywood Undead | 2027-02-26 | Manchester | no_candidates_returned | - |
-| tm-hollywood-undead-2027-glasgow-g5dzz_kpssdt2 | Hollywood Undead | 2027-02-27 | Glasgow | no_candidates_returned | - |
-| tm-hollywood-undead-2027-leeds-g5dzz_krmlxyq | Hollywood Undead | 2027-02-28 | Leeds | no_candidates_returned | - |
-| tm-tame-impala-2027-ciudad-de-mexico-1av8z_pgknd3rue | Tame Impala | 2027-02-28 | Ciudad de México | no_candidates_returned | - |
-| tm-cage-the-elephant-2027-london-g5vhz_3r6zval | Cage The Elephant | 2027-03-01 | London | no_candidates_returned | - |
-| tm-tame-impala-2027-ciudad-de-mexico-1av8z_pgklvjvrt | Tame Impala | 2027-03-01 | Ciudad de México | no_candidates_returned | - |
-| tm-sleeping-with-sirens-2027-bristol-17u8v0g6gfkrxfj | Sleeping With Sirens | 2027-03-02 | Bristol | no_candidates_returned | - |
-| tm-sleeping-with-sirens-2027-glasgow-g5dzz_g5isp0f | Sleeping With Sirens | 2027-03-03 | Glasgow | no_candidates_returned | - |
-| tm-10cc-2027-leicester-g5vhz_chkdnos | 10cc | 2027-03-04 | Leicester | no_candidates_returned | - |
-| tm-sleeping-with-sirens-2027-manchester-g5vhz_gfgtq6v | Sleeping With Sirens | 2027-03-05 | Manchester | no_candidates_returned | - |
-| tm-the-dead-south-2027-manchester-17u8v0g6gm8i6t0 | The Dead South | 2027-03-06 | Manchester | no_candidates_returned | - |
-| tm-pink-martini-2027-pittsburgh-z7r9jz1aavjpj | Pink Martini | 2027-03-08 | Pittsburgh | city_or_metro_match_failed | https://seatgeek.com/pink-martini-tickets/munhall-pennsylvania-carnegie-of-homestead-music-hall-munhall-2027-03-08-8-pm/concert/18701994 |
-| tm-the-warning-2027-madrid-z698xz2qz1k_074bf | The Warning | 2027-03-09 | Madrid | no_candidates_returned | - |
-| tm-the-warning-2027-barcelona-z698xz2qz16vgvavjf | The Warning | 2027-03-10 | Barcelona | no_candidates_returned | - |
-| tm-10cc-2027-bath-17uyv0g62evevt9 | 10cc | 2027-03-12 | Bath | no_candidates_returned | - |
-| tm-the-dead-south-2027-cardiff-17uov0g6gpgz4uf | The Dead South | 2027-03-12 | Cardiff | no_candidates_returned | - |
-| tm-illenium-2027-stateline-11ayvpotu_ozvu | ILLENIUM | 2027-03-12 | Stateline | invalid_seatgeek_url | https://seatgeek.com/illenium-tickets/stateline-nevada-tahoe-blue-event-center-2027-03-12-7-30-pm/music-festival/19035946 |
-| tm-stella-lefty-2027-amsterdam-z698xzbpz16vj_pxbp | Stella Lefty | 2027-03-13 | Amsterdam | no_candidates_returned | - |
-| tm-kaleo-2027-madrid-z698xz2qz1kuvp4rv | KALEO | 2027-03-14 | Madrid | no_candidates_returned | - |
-| tm-bruno-mars-2027-auckland-1ae8z_ogksqr0wn | Bruno Mars | 2027-03-16 | Auckland | no_candidates_returned | - |
-| tm-tash-sultana-2027-merksem-antwerpen-z698xzg2z1kjpqofb | Tash Sultana | 2027-03-16 | Merksem (Antwerpen) | no_candidates_returned | - |
-| tm-teddy-swims-2027-amsterdam-z698xzbpz16vckf4-9 | Teddy Swims | 2027-03-18 | Amsterdam | no_candidates_returned | - |
-| tm-megadeth-2027-leeds-g5vhz_2hqzflr | Megadeth | 2027-03-19 | Leeds | no_candidates_returned | - |
-| tm-stella-lefty-2027-manchester-g5dzz_36uppzk | Stella Lefty | 2027-03-19 | Manchester | no_candidates_returned | - |
-| tm-10cc-2027-derby-17fyv0g6cx5rowg | 10cc | 2027-03-20 | Derby | no_candidates_returned | - |
-| tm-stella-lefty-2027-birmingham-g5dzz_o1n7vhc | Stella Lefty | 2027-03-22 | Birmingham | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-mexico-1av8z_ogku9epc3 | Fontaines D.C. | 2027-03-24 | México | no_candidates_returned | - |
-| tm-leon-bridges-2027-mexico-1kazvppagacnsha | Leon Bridges | 2027-03-24 | México | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-mexico-1av8z_ogkxugz79 | Fontaines D.C. | 2027-03-25 | México | no_candidates_returned | - |
-| tm-james-blunt-2027-leeds-g5vhz_8rglm2f | James Blunt | 2027-03-26 | Leeds | no_candidates_returned | - |
-| tm-jake-bugg-2027-madrid-z698xz2qz1k_y8v-_ | Jake Bugg | 2027-04-06 | Madrid | no_candidates_returned | - |
-| tm-brandi-carlile-2027-glasgow-1auzkfagkeeywvx | Brandi Carlile | 2027-04-07 | Glasgow | no_candidates_returned | - |
-| tm-james-blunt-2027-bournemouth-16uzkf6oaza5auua | James Blunt | 2027-04-07 | Bournemouth | no_candidates_returned | - |
-| tm-jake-bugg-2027-barcelona-z698xz2qz16vps_0bf | Jake Bugg | 2027-04-07 | Barcelona | no_candidates_returned | - |
-| tm-hardy-2027-london-g5dzz_9fvtbjx | Hardy | 2027-04-08 | London | no_candidates_returned | - |
-| tm-anuel-aa-2027-monterrey-g5dvz_6rcdk4r | Anuel AA | 2027-04-08 | Monterrey | no_candidates_returned | - |
-| tm-hardy-2027-manchester-g5dzz_96q1kyy | Hardy | 2027-04-09 | Manchester | no_candidates_returned | - |
-| tm-rush-2027-helsinki-z698xz8kz16vu9qkuz | Rush | 2027-04-10 | Helsinki | no_candidates_returned | - |
-| tm-hardy-2027-belfast-1adoz_pgkuppsm9 | Hardy | 2027-04-13 | Belfast | no_candidates_returned | - |
-| tm-anuel-aa-2027-zapopan-g5dvz_6raf6md | Anuel AA | 2027-04-15 | Zapopan | no_candidates_returned | - |
-| tm-simple-minds-2027-munich-z698xzc2z16vqkpa7j | Simple Minds | 2027-04-20 | Munich | no_candidates_returned | - |
-| tm-leon-bridges-2027-saint-louis-1a-zk4zgkdqcvr2 | Leon Bridges | 2027-04-25 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/leon-bridges-tickets/chesterfield-missouri-the-factory-stl-2027-04-25-8-pm/concert/19035864 |
-| tm-beck-2027-saint-louis-vv1kbz_bk9g7lu2m | Beck | 2027-04-27 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/beck-tickets/st-louis-missouri-stifel-theatre-2027-04-27-7-30-pm/concert/19036443 |
-| tm-erasure-2027-liverpool-1amzkfugkdiq68r | Erasure | 2027-04-28 | Liverpool | no_candidates_returned | - |
-| tm-bryan-adams-2027-oslo-z698xzb_z16vq6qw4z | Bryan Adams | 2027-05-03 | Oslo | no_candidates_returned | - |
-| tm-erasure-2027-nottingham-1agzkfmgkd2kzuu | Erasure | 2027-05-05 | Nottingham | no_candidates_returned | - |
-| tm-thirty-seconds-to-mars-2027-nurnberg-z698xzc2z16vqofzv8 | Thirty Seconds to Mars | 2027-05-05 | Nürnberg | no_candidates_returned | - |
-| tm-bryan-adams-2027-helsinki-z698xz8kz1kuaq6jf | Bryan Adams | 2027-05-07 | Helsinki | no_candidates_returned | - |
-| tm-niall-horan-2027-ciudad-de-mexico-1afzkfegkdnvnrg | Niall Horan | 2027-05-07 | Ciudad de México | no_candidates_returned | - |
-| tm-erasure-2027-leeds-g5vhz_kldd9ue | Erasure | 2027-05-08 | Leeds | no_candidates_returned | - |
-| tm-niall-horan-2027-ciudad-de-mexico-1afzkfegkdpr1hq | Niall Horan | 2027-05-08 | Ciudad de México | no_candidates_returned | - |
-| tm-simple-minds-2027-leeds-g5vhz_31k8si9 | Simple Minds | 2027-05-11 | Leeds | no_candidates_returned | - |
-| tm-phoebe-bridgers-2027-ciudad-de-mexico-1afzk4egkey1bcx | Phoebe Bridgers | 2027-05-13 | Ciudad de México | no_candidates_returned | - |
-| tm-weezer-2027-newcastle-upon-tyne-g5vhz_8kkspwo | Weezer | 2027-05-14 | Newcastle Upon Tyne | no_candidates_returned | - |
-| tm-valley-2027-london-g5dzz_3vpsj3z | Valley | 2027-05-14 | London | no_candidates_returned | - |
-| tm-10cc-2027-folkestone-1kuovpjagagra6l | 10cc | 2027-05-15 | Folkestone | no_candidates_returned | - |
-| tm-greta-van-fleet-2027-munich-z698xzc2z16v70efz3 | Greta Van Fleet | 2027-05-15 | Munich | no_candidates_returned | - |
-| tm-jay-wheeler-2027-mexico-16fzkfupgza8kga7 | Jay Wheeler | 2027-05-16 | México | no_candidates_returned | - |
-| tm-fall-out-boy-2027-praha-9-z698xzu0z16eepqfuf | Fall Out Boy | 2027-05-17 | Praha 9 | no_candidates_returned | - |
-| tm-weezer-2027-leeds-g5vhz_8pmm7nv | Weezer | 2027-05-17 | Leeds | no_candidates_returned | - |
-| tm-hilary-duff-2027-amsterdam-z698xzbpz1k3djpek | Hilary Duff | 2027-05-17 | Amsterdam | no_candidates_returned | - |
-| tm-u2-2027-barcelona-z698xz2qz16ezagpe7 | U2 | 2027-05-17 | Barcelona | no_candidates_returned | - |
-| tm-garth-brooks-2027-belfast-16doz_p8zg7ggqn | Garth Brooks | 2027-05-21 | Belfast | no_candidates_returned | - |
-| tm-feid-2027-ciudad-de-mexico-1av8z_4gkti0z0z | FEID | 2027-05-21 | Ciudad de México | no_candidates_returned | - |
-| tm-nickelback-2027-leeds-g5vhz_flmspew | Nickelback | 2027-05-22 | Leeds | no_candidates_returned | - |
-| tm-greta-van-fleet-2027-praha-9-z698xzu0z1k0yg9c_ | Greta Van Fleet | 2027-05-22 | Praha 9 | no_candidates_returned | - |
-| tm-feid-2027-ciudad-de-mexico-1av8z_4gkti0zp7 | FEID | 2027-05-22 | Ciudad de México | no_candidates_returned | - |
-| tm-mon-laferte-2027-ciudad-de-mexico-1afzk4sgkdyerbz | Mon Laferte | 2027-05-22 | Ciudad de México | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-scarborough-1ku8vpq_ga1zw8c | The Smashing Pumpkins | 2027-05-26 | Scarborough | no_candidates_returned | - |
-| tm-fall-out-boy-2027-brussels-z698xzg2z16vfjc3ef | Fall Out Boy | 2027-05-27 | Brussels | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-nottingham-1adfz_9gkrqku1h | The Smashing Pumpkins | 2027-05-28 | Nottingham | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-london-1adfz_9gkrqiugl | The Smashing Pumpkins | 2027-05-29 | London | no_candidates_returned | - |
-| tm-jorja-smith-2027-brussels-z698xzg2z16v-6xajf | Jorja Smith | 2027-05-29 | Brussels | no_candidates_returned | - |
-| tm-mon-laferte-2027-zapopan-g5dvz_pud06_8 | Mon Laferte | 2027-05-29 | Zapopan | no_candidates_returned | - |
-| tm-greta-van-fleet-2027-birmingham-1aegz_kgkmz0sov | Greta Van Fleet | 2027-05-30 | Birmingham | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-manchester-1amzk40gkerx7zd | The Smashing Pumpkins | 2027-05-31 | Manchester | no_candidates_returned | - |
-| tm-megadeth-2027-kansas-city-1ae7z_pgki7igc3 | Megadeth | 2027-05-31 | Kansas City | city_or_metro_match_failed | https://seatgeek.com/megadeth-tickets/riverside-missouri-morton-amphitheater-2027-05-31-7-pm/concert/18778374 |
-| tm-weezer-2027-helsinki-z698xz8kz1ku3e4ea | Weezer | 2027-06-01 | Helsinki | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-cardiff-g5vhz_pp_ekva | The Smashing Pumpkins | 2027-06-01 | Cardiff | no_candidates_returned | - |
-| tm-jorja-smith-2027-dusseldorf-z698xzc2z16vc4ra7p | Jorja Smith | 2027-06-01 | Düsseldorf | no_candidates_returned | - |
-| tm-sombr-2027-amsterdam-z698xzbpz16v0w4skv | Sombr | 2027-06-01 | Amsterdam | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-glasgow-1adbz_9gkmdxqu- | The Smashing Pumpkins | 2027-06-03 | Glasgow | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-belfast-1azzk4ygkdjyxgr | The Smashing Pumpkins | 2027-06-05 | Belfast | no_candidates_returned | - |
-| tm-staind-2027-manchester-g5dzz_92jre09 | Staind | 2027-06-05 | Manchester | no_candidates_returned | - |
-| tm-rod-stewart-2027-helsinki-z698xz8kz16v7ia-bv | Rod Stewart | 2027-06-09 | Helsinki | no_candidates_returned | - |
-| tm-sting-2027-krakow-z698xzqpz16evtf6jd | Sting | 2027-06-09 | Krakow | no_candidates_returned | - |
-| tm-sting-2027-odz-z698xzqpz1k06xapf | Sting | 2027-06-10 | Łódź | no_candidates_returned | - |
-| tm-foo-fighters-2027-helsinki-z698xz8kz1kp9zozn | Foo Fighters | 2027-06-12 | Helsinki | no_candidates_returned | - |
-| tm-blink-182-2027-milano-zg9rmiynyzefk6 | blink-182 | 2027-06-13 | Milano | no_candidates_returned | - |
-| tm-staind-2027-berlin-z698xzc2z1a6oxuf | Staind | 2027-06-13 | Berlin | no_candidates_returned | - |
-| tm-staind-2027-hannover-z698xzc2z1k0-ep0o | Staind | 2027-06-14 | Hannover | no_candidates_returned | - |
-| tm-leon-bridges-2027-bristol-1adfz_pgkidfay7 | Leon Bridges | 2027-06-15 | Bristol | no_candidates_returned | - |
-| tm-shania-twain-2027-glasgow-1adbz_fgkuptsoi | Shania Twain | 2027-06-17 | Glasgow | no_candidates_returned | - |
-| tm-the-smashing-pumpkins-2027-amsterdam-z698xzbpz1kc41ko7 | The Smashing Pumpkins | 2027-06-18 | Amsterdam | no_candidates_returned | - |
-| tm-leon-bridges-2027-london-1adbz_pgkgzqsyx | Leon Bridges | 2027-06-18 | London | no_candidates_returned | - |
-| tm-simply-red-2027-amsterdam-z698xzbpz16vajampp | Simply Red | 2027-06-19 | Amsterdam | no_candidates_returned | - |
-| tm-sting-2027-hemer-z698xzc2z16vagofpv | Sting | 2027-06-20 | Hemer | no_candidates_returned | - |
-| tm-rod-stewart-2027-munich-z698xzc2z1kqvo_bs | Rod Stewart | 2027-06-20 | Munich | no_candidates_returned | - |
-| tm-james-blunt-2027-gloucestershire-16mzk4yjeza8ddu2 | James Blunt | 2027-06-23 | Gloucestershire | no_candidates_returned | - |
-| tm-james-blunt-2027-llangollen-g5vhz_3nxrxc- | James Blunt | 2027-06-24 | Llangollen | no_candidates_returned | - |
-| tm-kacey-musgraves-2027-belfast-1adoz_pgkwxv3eu | Kacey Musgraves | 2027-06-25 | Belfast | no_candidates_returned | - |
-| tm-dermot-kennedy-2027-belfast-1azzk4kgkeju-cx | Dermot Kennedy | 2027-06-26 | Belfast | no_candidates_returned | - |
-| tm-kpop-demon-hunters-2027-hamilton-1avzz_pgknnsz0d | KPop Demon Hunters | 2027-06-26 | Hamilton | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/hamilton-canada-td-coliseum-2027-06-26-2-pm/concert/18772680 |
-| tm-sting-2027-konstanz-z698xzc2z1kjfov_n | Sting | 2027-06-27 | Konstanz | no_candidates_returned | - |
-| tm-tom-jones-2027-llangollen-g5vhz_pwfve8t | Tom Jones | 2027-06-28 | Llangollen | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-cardiff-g5vhz_oiinrjk | Fontaines D.C. | 2027-06-29 | Cardiff | no_candidates_returned | - |
-| tm-simply-red-2027-fulda-z698xzc2z16vq7paf0 | Simply Red | 2027-06-30 | Fulda | no_candidates_returned | - |
-| tm-jack-johnson-2027-st-austell-g5vhz_4eimdn_ | Jack Johnson | 2027-07-02 | St Austell | no_candidates_returned | - |
-| tm-pink-martini-2027-london-g5vhz_fqbbwez | Pink Martini | 2027-07-02 | London | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-manchester-g5dzz_omjzv0z | Fontaines D.C. | 2027-07-03 | Manchester | no_candidates_returned | - |
-| tm-jack-johnson-2027-st-austell-g5vhz_4d63ah_ | Jack Johnson | 2027-07-03 | St Austell | no_candidates_returned | - |
-| tm-simply-red-2027-hemer-z698xzc2z16v_nfy_4 | Simply Red | 2027-07-03 | Hemer | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-manchester-g5dzz_osdpprt | Fontaines D.C. | 2027-07-04 | Manchester | no_candidates_returned | - |
-| tm-slash-2027-belfast-1adoz_kgkuhgo_o | Slash | 2027-07-04 | Belfast | no_candidates_returned | - |
-| tm-bryan-adams-2027-hemer-z698xzc2z1k_buyvn | Bryan Adams | 2027-07-04 | Hemer | no_candidates_returned | - |
-| tm-dylan-gossett-2027-bournemouth-g5dzz_pjb4swt | Dylan Gossett | 2027-07-05 | Bournemouth | no_candidates_returned | - |
-| tm-fontaines-d-c-2027-glasgow-1adbz_ogkrs74cl | Fontaines D.C. | 2027-07-06 | Glasgow | no_candidates_returned | - |
-| tm-slash-2027-halifax-1adfz_kgks-vju1 | Slash | 2027-07-06 | Halifax | no_candidates_returned | - |
-| tm-amble-2027-manchester-g5vhz_8upt3w4 | Amble | 2027-07-08 | Manchester | no_candidates_returned | - |
-| tm-amble-2027-london-g5vhz_8sflgki | Amble | 2027-07-09 | London | no_candidates_returned | - |
-| tm-backstreet-boys-2027-zurich-z698xzu3z16v4tp3v6 | Backstreet Boys | 2027-07-16 | Zürich | no_candidates_returned | - |
-| tm-backstreet-boys-2027-zurich-z698xzu3z16vpo08qw | Backstreet Boys | 2027-07-17 | Zürich | no_candidates_returned | - |
+| tm-gavin-adcock-2027-university-z7r9jz1a7-y8- | Gavin Adcock | 2027-04-10 | University | city_or_metro_match_failed | https://seatgeek.com/gavin-adcock-tickets/oxford-mississippi-sjb-pavilion-at-ole-miss-2027-04-10-7-pm/concert/18122597 |
+| tm-thirty-seconds-to-mars-2027-assago-zg9rmiynyzeadk | Thirty Seconds to Mars | 2027-04-11 | Assago | no_candidates_returned | - |
+| tm-brandi-carlile-2027-london-16dbz_8rdg7g-dj | Brandi Carlile | 2027-04-13 | London | no_candidates_returned | - |
+| tm-thirty-seconds-to-mars-2027-vienna-z698xz5rz1k-suw-g | Thirty Seconds to Mars | 2027-04-14 | Vienna | no_candidates_returned | - |
+| tm-the-interrupters-2027-saint-louis-vv17bz_3gkdzh1rc | The Interrupters | 2027-04-18 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/the-interrupters-tickets/st-louis-missouri-the-pageant-st-louis-2027-04-18-7-pm/concert/18612591 |
+| tm-gracie-abrams-2027-dublin-17kzv0g65nd0zys | Gracie Abrams | 2027-04-19 | Dublin | no_candidates_returned | - |
+| tm-gracie-abrams-2027-dublin-17kzv0g65ndpfyh | Gracie Abrams | 2027-04-20 | Dublin | no_candidates_returned | - |
+| tm-simple-minds-2027-berlin-z698xzc2z1kbdpf-d | Simple Minds | 2027-04-21 | Berlin | no_candidates_returned | - |
+| tm-rod-stewart-2027-dublin-1kkzvpcfga1_k0w | Rod Stewart | 2027-04-23 | Dublin | no_candidates_returned | - |
+| tm-rod-stewart-2027-dublin-1avoz_kgkw68xnf | Rod Stewart | 2027-04-24 | Dublin | no_candidates_returned | - |
+| tm-earth-wind-fire-2027-savannah-vvg1zz_3cl5hyq | Earth, Wind & Fire | 2027-04-24 | Savannah | no_candidates_returned | - |
+| tm-sombr-2027-auckland-1ae8z_ogkmlufo4 | Sombr | 2027-04-27 | Auckland | no_candidates_returned | - |
+| tm-simple-minds-2027-hamburg-z698xzc2z1k0n7tj3 | Simple Minds | 2027-04-27 | Hamburg | no_candidates_returned | - |
+| tm-the-dead-south-2027-saint-louis-16e7z_pf4g7neqx | The Dead South | 2027-04-27 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/the-dead-south-tickets/chesterfield-missouri-the-factory-stl-2027-04-27-7-30-pm/concert/18754885 |
+| tm-erasure-2027-birmingham-1anzkfzgkdmiv17 | Erasure | 2027-04-30 | Birmingham | no_candidates_returned | - |
+| tm-erasure-2027-manchester-g5vhz_k6qxkzy | Erasure | 2027-05-01 | Manchester | no_candidates_returned | - |
+| tm-thirty-seconds-to-mars-2027-dublin-1abzk36gkeuawhf | Thirty Seconds to Mars | 2027-05-01 | Dublin | no_candidates_returned | - |
+| tm-simple-minds-2027-amsterdam-z698xzbpz1k8banaf | Simple Minds | 2027-05-01 | Amsterdam | no_candidates_returned | - |
+| tm-two-friends-2027-saint-louis-1a-zk4pgkdsvsmy | Two Friends | 2027-05-05 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/two-friends-tickets/chesterfield-missouri-the-factory-stl-2027-05-05-7-30-pm/concert/18757696 |
+| tm-erasure-2027-hull-1auzkfygkey3bob | Erasure | 2027-05-06 | Hull | no_candidates_returned | - |
+| tm-sombr-2027-fornebu-z698xzb_z16vfe17ut | Sombr | 2027-05-08 | Fornebu | no_candidates_returned | - |
+| tm-erasure-2027-glasgow-1auzkfzgkds5h6i | Erasure | 2027-05-09 | Glasgow | no_candidates_returned | - |
+| tm-two-door-cinema-club-2027-st-paul-z7r9jz1aa7p8o | Two Door Cinema Club | 2027-05-09 | St. Paul | city_or_metro_match_failed | https://seatgeek.com/two-door-cinema-club-tickets/minneapolis-minnesota-palace-theatre-st-paul-2027-05-09-7-30-pm/concert/18711330 |
+| tm-erasure-2027-london-1agzkfmgkdxoix5 | Erasure | 2027-05-12 | London | no_candidates_returned | - |
+| tm-u2-2027-barcelona-z698xz2qz1kkzqe8t | U2 | 2027-05-15 | Barcelona | no_candidates_returned | - |
+| tm-kenny-chesney-2027-saint-louis-vv1kvovpfigaupvvy | Kenny Chesney | 2027-05-15 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/kenny-chesney-tickets/st-louis-missouri-the-dome-at-america-s-center-2027-05-15-4-30-pm/concert/18591991 |
+| tm-lizzy-mcalpine-2027-saint-louis-vv1kvovpu_ga2r6bf | Lizzy McAlpine | 2027-05-15 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/lizzy-mcalpine-tickets/st-louis-missouri-stifel-theatre-2027-05-15-7-pm/concert/18619431 |
+| tm-simple-minds-2027-dublin-1kkzvpk_ga2vkuc | Simple Minds | 2027-05-17 | Dublin | no_candidates_returned | - |
+| tm-a-perfect-circle-2027-saint-louis-vv1akzkfugkdepcmi | A Perfect Circle | 2027-05-17 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/a-perfect-circle-tickets/st-louis-missouri-chaifetz-arena-2027-05-17-7-pm/concert/18632532 |
+| tm-rod-stewart-2027-glasgow-1adbz_4gkmvnhoa | Rod Stewart | 2027-05-18 | Glasgow | no_candidates_returned | - |
+| tm-greta-van-fleet-2027-hamburg-z698xzc2z1k83jea7 | Greta Van Fleet | 2027-05-18 | Hamburg | no_candidates_returned | - |
+| tm-weezer-2027-birmingham-1anzkf7gkdaoymm | Weezer | 2027-05-21 | Birmingham | no_candidates_returned | - |
+| tm-greta-van-fleet-2027-berlin-z698xzc2z1kfv0zvs | Greta Van Fleet | 2027-05-21 | Berlin | no_candidates_returned | - |
+| tm-blondshell-2027-saint-louis-vv1kbz_kjdg7cpvx | Blondshell | 2027-05-22 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/blondshell-tickets/st-louis-missouri-delmar-hall-2027-05-22-8-pm/concert/18633511 |
+| tm-weezer-2027-cardiff-1auzkf7gkevbx3b | Weezer | 2027-05-23 | Cardiff | no_candidates_returned | - |
+| tm-nickelback-2027-london-1agzk46gkddli7z | Nickelback | 2027-05-24 | London | no_candidates_returned | - |
+| tm-megadeth-2027-west-valley-city-g5vzz_pjgpffk | Megadeth | 2027-05-24 | West Valley City | city_or_metro_match_failed | https://seatgeek.com/megadeth-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-24-7-pm/concert/18778370 |
+| tm-greta-van-fleet-2027-forest-brussels-z698xzg2z16ez30gvn | Greta Van Fleet | 2027-05-25 | Forest (Brussels) | no_candidates_returned | - |
+| tm-andrea-bocelli-2027-praha-9-z698xzu0z1k3k74-f | Andrea Bocelli | 2027-05-27 | Praha 9 | no_candidates_returned | - |
+| tm-tom-jones-2027-cardiff-g5vhz_4wcs0vc | Tom Jones | 2027-05-30 | Cardiff | no_candidates_returned | - |
+| tm-nickelback-2027-dublin-1abzkfmgkepnjt6 | Nickelback | 2027-05-30 | Dublin | no_candidates_returned | - |
+| tm-fall-out-boy-2027-dublin-1abzk4xgkdbhdty | Fall Out Boy | 2027-06-01 | Dublin | no_candidates_returned | - |
+| tm-rod-stewart-2027-berlin-z698xzc2z16vov80ga | Rod Stewart | 2027-06-01 | Berlin | no_candidates_returned | - |
+| tm-greta-van-fleet-2027-dublin-1abzkfmgkes3wyd | Greta Van Fleet | 2027-06-04 | Dublin | no_candidates_returned | - |
+| tm-nickelback-2027-forest-brussels-z698xzg2z1kppuzf3 | Nickelback | 2027-06-05 | Forest (Brussels) | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp | KPop Demon Hunters | 2027-06-05 | Baltimore | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/baltimore-maryland-cfg-bank-arena-2027-06-05-2-pm/concert/18772669 |
+| tm-staind-2027-london-g5dzz_9kck9dk | Staind | 2027-06-06 | London | no_candidates_returned | - |
+| tm-the-airborne-toxic-event-2027-englewood-z7r9jz1aazgov | The Airborne Toxic Event | 2027-06-08 | Englewood | no_candidates_returned | - |
+| tm-leon-bridges-2027-forest-brussels-z698xzg2z16vb_jsqs | Leon Bridges | 2027-06-09 | Forest (Brussels) | no_candidates_returned | - |
+| tm-sam-fender-2027-cardiff-16gzk4fpszage5ca | Sam Fender | 2027-06-10 | Cardiff | no_candidates_returned | - |
+| tm-billy-strings-2027-saint-louis-vv1kvovpq_ga29ugj | Billy Strings | 2027-06-10 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/billy-strings-tickets/st-louis-missouri-chaifetz-arena-2027-06-10-7-30-pm/concert/18755202 |
+| tm-leon-bridges-2027-manchester-1adbz_pgkmxxe4x | Leon Bridges | 2027-06-11 | Manchester | no_candidates_returned | - |
+| tm-billy-strings-2027-saint-louis-vv1akzk4tgkdq3l2w | Billy Strings | 2027-06-11 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/billy-strings-tickets/st-louis-missouri-chaifetz-arena-2027-06-11-7-30-pm/concert/18755210 |
+| tm-sam-fender-2027-cardiff-1adfz_4gklat6o4 | Sam Fender | 2027-06-12 | Cardiff | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | KPop Demon Hunters | 2027-06-12 | Newark | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/newark-new-jersey-prudential-center-2027-06-12-2-pm/concert/18772667 |
+| tm-sienna-spiro-2027-dublin-17kzv0g6gpq41un | Sienna Spiro | 2027-06-15 | Dublin | no_candidates_returned | - |
+| tm-james-blunt-2027-lincoln-g5vhz_on_qxm9 | James Blunt | 2027-06-16 | Lincoln | no_candidates_returned | - |
+| tm-shania-twain-2027-scarborough-1agzkfugkdob_wu | Shania Twain | 2027-06-16 | Scarborough | no_candidates_returned | - |
+| tm-sienna-spiro-2027-dublin-1avoz_4gkuvegeh | Sienna Spiro | 2027-06-16 | Dublin | no_candidates_returned | - |
+| tm-sombr-2027-belfast-16doz_oxfg7tv55 | Sombr | 2027-06-17 | Belfast | no_candidates_returned | - |
+| tm-james-blunt-2027-thetford-1adjz_pgkw4p4i3 | James Blunt | 2027-06-18 | Thetford | no_candidates_returned | - |
+| tm-kings-of-leon-2027-hamburg-z698xzc2z1kjifpz9 | Kings Of Leon | 2027-06-18 | Hamburg | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy | KPop Demon Hunters | 2027-06-19 | Chicago | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/chicago-illinois-united-center-2027-06-19-2-pm/concert/18772670 |
+| tm-alex-warren-2027-cardiff-g5vhz_3c3nozb | Alex Warren | 2027-06-20 | Cardiff | no_candidates_returned | - |
+| tm-tom-jones-2027-liverpool-g5vhz_pqm3anq | Tom Jones | 2027-06-20 | Liverpool | no_candidates_returned | - |
+| tm-james-blunt-2027-scarborough-1ku8vp1_ga1cs0u | James Blunt | 2027-06-20 | Scarborough | no_candidates_returned | - |
+| tm-alex-warren-2027-belfast-16doz_3cdg7z8me | Alex Warren | 2027-06-21 | Belfast | no_candidates_returned | - |
+| tm-queens-of-the-stone-age-2027-valencia-z698xz2qz16vfzvzrf | Queens Of The Stone Age | 2027-06-21 | Valencia | no_candidates_returned | - |
+| tm-shania-twain-2027-cardiff-g5vhz_kljqj-d | Shania Twain | 2027-06-22 | Cardiff | no_candidates_returned | - |
+| tm-amble-2027-belfast-17czv0g62qetzl- | Amble | 2027-06-23 | Belfast | no_candidates_returned | - |
+| tm-tom-jones-2027-lincoln-g5vhz_4w3ae65 | Tom Jones | 2027-06-23 | Lincoln | no_candidates_returned | - |
+| tm-hayley-williams-2027-glasgow-1auzkf-gkd-5zto | Hayley Williams | 2027-06-23 | Glasgow | no_candidates_returned | - |
+| tm-nickelback-2027-assago-zg9rmiynyza161 | Nickelback | 2027-06-23 | Assago | no_candidates_returned | - |
+| tm-shania-twain-2027-exeter-g5vhz_kjtg0ag | Shania Twain | 2027-06-24 | Exeter | no_candidates_returned | - |
+| tm-treaty-oak-revival-2027-lake-tahoe-16vjz_9oeg7itxs | Treaty Oak Revival | 2027-06-24 | Lake Tahoe | city_or_metro_match_failed | https://seatgeek.com/treaty-oak-revival-tickets/stateline-nevada-lake-tahoe-amphitheatre-at-caesars-republic-2027-06-24-6-30-pm/concert/19008691 |
+| tm-alex-warren-2027-glasgow-1auzkf_gkemjhov | Alex Warren | 2027-06-25 | Glasgow | no_candidates_returned | - |
+| tm-tom-jones-2027-rugeley-1amzk4tgkejv7jb | Tom Jones | 2027-06-25 | Rugeley | no_candidates_returned | - |
+| tm-nickelback-2027-vienna-z698xz5rz16vz489ev | Nickelback | 2027-06-25 | Vienna | no_candidates_returned | - |
+| tm-alex-warren-2027-exeter-g5vhz_3je-wlb | Alex Warren | 2027-06-26 | Exeter | no_candidates_returned | - |
+| tm-jack-johnson-2027-forest-brussels-z698xzg2z1koeez-t | Jack Johnson | 2027-06-26 | Forest (Brussels) | no_candidates_returned | - |
+| tm-sting-2027-fulda-z698xzc2z16v1vjxok | Sting | 2027-06-26 | Fulda | no_candidates_returned | - |
+| tm-mariah-carey-2027-exeter-g5vhz_f0acb90 | Mariah Carey | 2027-06-27 | Exeter | no_candidates_returned | - |
+| tm-kings-of-leon-2027-scarborough-1agzk4fgke0iell | Kings Of Leon | 2027-06-27 | Scarborough | no_candidates_returned | - |
+| tm-shania-twain-2027-belfast-1adoz_4gksdrodo | Shania Twain | 2027-06-27 | Belfast | no_candidates_returned | - |
+| tm-dermot-kennedy-2027-halifax-1adfz_pgksgbf1i | Dermot Kennedy | 2027-06-28 | Halifax | no_candidates_returned | - |
+| tm-bruno-mars-2027-edinburgh-1kuovpobga22ezl | Bruno Mars | 2027-06-29 | Edinburgh | no_candidates_returned | - |
+| tm-mariah-carey-2027-cardiff-g5vhz_feidjq8 | Mariah Carey | 2027-06-29 | Cardiff | no_candidates_returned | - |
+| tm-shania-twain-2027-woodstock-1amzk4agkdk2pnt | Shania Twain | 2027-06-29 | Woodstock | no_candidates_returned | - |
+| tm-dermot-kennedy-2027-scarborough-1agzk4mgkeel760 | Dermot Kennedy | 2027-06-29 | Scarborough | no_candidates_returned | - |
+| tm-sombr-2027-london-1adfz_ogkwwynfm | Sombr | 2027-06-29 | London | no_candidates_returned | - |
+| tm-bryan-adams-2027-fulda-z698xzc2z1k86g-_z | Bryan Adams | 2027-06-29 | Fulda | no_candidates_returned | - |
+| tm-slash-2027-cardiff-g5vhz_kueusb3 | Slash | 2027-06-30 | Cardiff | no_candidates_returned | - |
+| tm-tom-jones-2027-woodstock-1amzk4tgketwvu7 | Tom Jones | 2027-06-30 | Woodstock | no_candidates_returned | - |
+| tm-hayley-williams-2027-cardiff-1adbz_ogkwuumuk | Hayley Williams | 2027-06-30 | Cardiff | no_candidates_returned | - |
+| tm-dermot-kennedy-2027-cardiff-g5vhz_pfcqgfl | Dermot Kennedy | 2027-07-01 | Cardiff | no_candidates_returned | - |
+| tm-slash-2027-scarborough-1adfz_kgkdfwywm | Slash | 2027-07-01 | Scarborough | no_candidates_returned | - |
+| tm-dermot-kennedy-2027-london-1amzk4sgkd7fyb3 | Dermot Kennedy | 2027-07-02 | London | no_candidates_returned | - |
+| tm-noah-kahan-2027-berlin-z698xzc2z16vgkoop- | Noah Kahan | 2027-07-02 | Berlin | no_candidates_returned | - |
+| tm-simply-red-2027-aurich-z698xzc2z16v4ab8-i | Simply Red | 2027-07-02 | Aurich | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-pittsburgh-1apzk4pgkedzz2s | KPop Demon Hunters | 2027-07-03 | Pittsburgh | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/pittsburgh-pennsylvania-ppg-paints-arena-2027-07-03-2-pm/concert/18772685 |
+| tm-backstreet-boys-2027-amsterdam-z698xzbpz16vvdv943 | Backstreet Boys | 2027-07-04 | Amsterdam | no_candidates_returned | - |
+| tm-pink-martini-2027-edinburgh-1auzk4agkdmo6dj | Pink Martini | 2027-07-04 | Edinburgh | no_candidates_returned | - |
+| tm-slash-2027-london-1auzk4v0gjzzeck | Slash | 2027-07-07 | London | no_candidates_returned | - |
+| tm-noah-kahan-2027-sevilla-z698xz2qz16v3duzrf | Noah Kahan | 2027-07-07 | Sevilla | no_candidates_returned | - |
+| tm-sam-fender-2027-edinburgh-1auzk4fgkd4qebt | Sam Fender | 2027-07-08 | Edinburgh | no_candidates_returned | - |
+| tm-nickelback-2027-fornebu-z698xzb_z1an7vpy | Nickelback | 2027-07-09 | Fornebu | no_candidates_returned | - |
+| tm-sam-fender-2027-edinburgh-1adbz_4gkm8ikcj | Sam Fender | 2027-07-10 | Edinburgh | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu | KPop Demon Hunters | 2027-07-10 | Atlanta | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/atlanta-georgia-state-farm-arena-1-2027-07-10-2-pm/concert/18772692 |
+| tm-oasis-2027-barcelona-z698xz2qz1kosq3xa | Oasis | 2027-07-10 | Barcelona | no_candidates_returned | - |
+| tm-tom-jones-2027-newcastle-g5vhz_pjbj04_ | Tom Jones | 2027-07-11 | Newcastle | no_candidates_returned | - |
+| tm-mumford-sons-2027-calgary-1aozk4pgkd1yzsk | Mumford & Sons | 2027-07-12 | Calgary | no_candidates_returned | - |
+| tm-noah-kahan-2027-glasgow-1adbz_8gkufqoce | Noah Kahan | 2027-07-13 | Glasgow | no_candidates_returned | - |
+| tm-bruno-mars-2027-munich-z698xzc2z16vz318b0 | Bruno Mars | 2027-07-13 | Munich | no_candidates_returned | - |
+| tm-greta-van-fleet-2027-saint-louis-vv17bz_kgkm_stkv | Greta Van Fleet | 2027-07-14 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/greta-van-fleet-tickets/st-louis-missouri-chaifetz-arena-2027-07-14-7-pm/concert/18642010 |
+| tm-oasis-2027-amsterdam-z698xzbpz16vrdz-8b | Oasis | 2027-07-16 | Amsterdam | no_candidates_returned | - |
+| tm-mumford-sons-2027-st-john-s-z7r9jz1aaakg4 | Mumford & Sons | 2027-07-17 | St. John's | no_candidates_returned | - |
+| tm-sam-fender-2027-manchester-g5dzz_4k4turs | Sam Fender | 2027-07-17 | Manchester | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4 | KPop Demon Hunters | 2027-07-17 | Orlando | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/orlando-florida-kia-center-2027-07-17-1-pm/concert/18772696 |
+| tm-oasis-2027-amsterdam-z698xzbpz1kodp337 | Oasis | 2027-07-17 | Amsterdam | no_candidates_returned | - |
+| tm-bruno-mars-2027-stockholm-z698xzq2z1k0na7zt | Bruno Mars | 2027-07-17 | Stockholm | no_candidates_returned | - |
 | tm-yacht-rock-revue-2027-boston-vv177z_9gkd1lh6b | Yacht Rock Revue | 2027-07-23 | Boston | conflicting_same_date_city_candidates | https://seatgeek.com/yacht-rock-revue-tickets/boston-massachusetts-leader-bank-pavilion-2027-07-23-7-30-pm/concert/19038026 |
-| tm-santana-2027-krakow-z698xzqpz16va4pvo4 | Santana | 2027-07-24 | Krakow | no_candidates_returned | - |
-| tm-rod-stewart-2027-hannover-z698xzc2z1k88ofxe | Rod Stewart | 2027-07-24 | Hannover | no_candidates_returned | - |
-| tm-santana-2027-oslo-z698xzb_z16v43vmbv | Santana | 2027-07-28 | Oslo | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-phoenix-16v0z_pj9g7lsu3 | KPop Demon Hunters | 2027-07-24 | Phoenix | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/phoenix-arizona-mortgage-matchup-center-2027-07-24-2-pm/concert/18772699 |
+| tm-bruno-mars-2027-vienna-z698xz5rz1kuwoy4- | Bruno Mars | 2027-07-27 | Vienna | no_candidates_returned | - |
 | tm-yacht-rock-revue-2027-hampton-beach-vv16vzkpaj4za2d628 | Yacht Rock Revue | 2027-08-03 | Hampton Beach | city_or_metro_match_failed | https://seatgeek.com/yacht-rock-revue-tickets/hampton-new-hampshire-hampton-beach-casino-ballroom-2027-08-03-8-pm/concert/19037776 |
+| tm-backstreet-boys-2027-london-1adfz_9gklsehuq | Backstreet Boys | 2027-08-04 | London | no_candidates_returned | - |
 | tm-yacht-rock-revue-2027-hampton-beach-vv1a8vp-9gv18vc | Yacht Rock Revue | 2027-08-04 | Hampton Beach | city_or_metro_match_failed | https://seatgeek.com/yacht-rock-revue-tickets/hampton-new-hampshire-hampton-beach-casino-ballroom-2027-08-04-8-pm/concert/19037779 |
-| tm-backstreet-boys-2027-london-1adfz_9gklscgzh | Backstreet Boys | 2027-08-06 | London | no_candidates_returned | - |
-| tm-chris-stassy-2027-manchester-g5vhz_plwciwp | Chris Stassy | 2027-08-07 | Manchester | no_candidates_returned | - |
-| tm-simply-red-2027-chester-1agzkfsgkduxpco | Simply Red | 2027-08-07 | Chester | no_candidates_returned | - |
-| tm-two-door-cinema-club-2027-halifax-1ku8vp3fga2fekm | Two Door Cinema Club | 2027-08-07 | Halifax | no_candidates_returned | - |
-| tm-fall-out-boy-2027-kansas-city-1a-zk40gkd1psok | Fall Out Boy | 2027-08-07 | Kansas City | city_or_metro_match_failed | https://seatgeek.com/fall-out-boy-tickets/riverside-missouri-morton-amphitheater-2027-08-07-5-30-pm/concert/18753424 |
-| tm-backstreet-boys-2027-london-1adfz_9gkmcppoz | Backstreet Boys | 2027-08-11 | London | no_candidates_returned | - |
-| tm-simply-red-2027-swansea-g5vhz_3rbtf3u | Simply Red | 2027-08-20 | Swansea | no_candidates_returned | - |
-| tm-katseye-2027-edinburgh-1adbz_9rkp3zdc5u | KATSEYE | 2027-08-24 | Edinburgh | no_candidates_returned | - |
-| tm-phoebe-bridgers-2027-edinburgh-1auzk4zgkdye5yf | Phoebe Bridgers | 2027-08-25 | Edinburgh | no_candidates_returned | - |
-| tm-james-blunt-2027-margate-1agzkfegkdf5svi | James Blunt | 2027-08-27 | Margate | no_candidates_returned | - |
-| tm-oasis-2027-co-meath-1avoz_3gkrnpmuo | Oasis | 2027-09-04 | Co. Meath | no_candidates_returned | - |
-| tm-oasis-2027-co-meath-1avoz_3gkrn9ru4 | Oasis | 2027-09-05 | Co. Meath | no_candidates_returned | - |
-| tm-passenger-2027-belfast-16zzkfkojzage16c | Passenger | 2027-09-08 | Belfast | no_candidates_returned | - |
-| tm-passenger-2027-newcastle-upon-tyne-g5dzz_o6adefx | Passenger | 2027-09-14 | Newcastle Upon Tyne | no_candidates_returned | - |
-| tm-sienna-spiro-2027-mexico-1afzk4ogkeyuq9e | Sienna Spiro | 2027-09-14 | México | no_candidates_returned | - |
-| tm-passenger-2027-exeter-g5vhz_o2o0irs | Passenger | 2027-09-21 | Exeter | no_candidates_returned | - |
-| tm-jay-wheeler-2026-bilbao-z698xz2qz1kvb7mek | Jay Wheeler | 2026-12-10 | Bilbao | no_candidates_returned | - |
-| tm-tori-kelly-2026-london-g5dzz_1hlw0l0 | Tori Kelly | 2026-12-11 | London | no_candidates_returned | - |
-| tm-dylan-gossett-2026-waipara-17azv0g653pu3v4 | Dylan Gossett | 2026-12-12 | Waipara | no_candidates_returned | - |
-| tm-missio-2026-seattle-z7r9jz1aaziv3 | Missio | 2026-12-11 | Seattle | no_candidates_returned | - |
-| tm-harry-styles-2026-sydney-olympic-park-1ka8v0ukgagf72c | Harry Styles | 2026-12-12 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-a-perfect-circle-2026-auckland-1ae8z_kgkr16koz | A Perfect Circle | 2026-12-13 | Auckland | no_candidates_returned | - |
-| tm-harry-styles-2026-sydney-olympic-park-1apzk8ugkdafgq9 | Harry Styles | 2026-12-13 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-jodeci-2026-st-petersburg-vvg1vz_2qbbe54 | Jodeci | 2026-12-13 | St Petersburg | city_or_metro_match_failed | https://seatgeek.com/jodeci-tickets/saint-petersburg-florida-duke-energy-center-for-the-arts-mahaffey-theater-2026-12-13-7-pm/concert/18407275 |
-| tm-air-supply-2026-auckland-17azv0g65rxws3q | Air Supply | 2026-12-15 | Auckland | no_candidates_returned | - |
-| tm-polyphia-2026-leeds-g5dzz_gl9y_6t | Polyphia | 2026-12-15 | Leeds | no_candidates_returned | - |
-| tm-mana-2026-ciudad-de-mexico-17azv0g6glh8hre | MANA | 2026-12-16 | Ciudad de México | no_candidates_returned | - |
-| tm-stella-lefty-2026-saint-louis-1a-zkfxgkegfvfo | Stella Lefty | 2026-12-18 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/stella-lefty-tickets/chesterfield-missouri-the-factory-stl-2026-12-18-8-pm/concert/18591481 |
-| tm-jay-wheeler-2026-barcelona-z698xz2qz1k-ngufw | Jay Wheeler | 2026-12-19 | Barcelona | no_candidates_returned | - |
-| tm-jon-pardi-2026-saint-louis-16e7z_obyg7v9-3 | Jon Pardi | 2026-12-19 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/jon-pardi-tickets/chesterfield-missouri-the-factory-stl-2026-12-19-8-pm/concert/18535011 |
-| tm-queens-of-the-stone-age-2026-auckland-17azv0g6cjw0kgn | Queens Of The Stone Age | 2026-12-20 | Auckland | no_candidates_returned | - |
-| tm-tyla-2027-pretoria-z698xz05z16eza8efw | Tyla | 2027-01-08 | Pretoria | no_candidates_returned | - |
-| tm-tyla-2027-pretoria-z698xz05z1kqkoyov | Tyla | 2027-01-09 | Pretoria | no_candidates_returned | - |
-| tm-mon-laferte-2027-madrid-z698xz2qz16vquuz7t | Mon Laferte | 2027-01-13 | Madrid | no_candidates_returned | - |
-| tm-hayley-williams-2027-monterrey-17azv0g65m2hkin | Hayley Williams | 2027-01-15 | Monterrey | no_candidates_returned | - |
-| tm-pink-martini-2027-ft-lauderdale-vvg1vz_asbh4yx | Pink Martini | 2027-01-17 | Ft Lauderdale | city_or_metro_match_failed | https://seatgeek.com/pink-martini-tickets/fort-lauderdale-florida-au-rene-theater-at-the-broward-center-2027-01-17-7-pm/concert/18223166 |
-| tm-five-finger-death-punch-2027-dublin-1avoz_fgkbmo2st | Five Finger Death Punch | 2027-01-19 | Dublin | no_candidates_returned | - |
-| tm-saint-levant-2027-london-1auzk48gkdxoa9q | Saint Levant | 2027-01-21 | London | no_candidates_returned | - |
-| tm-yacht-rock-revue-2027-ft-lauderdale-vvg1vz_3t9jx1c | Yacht Rock Revue | 2027-01-21 | Ft Lauderdale | city_or_metro_match_failed | https://seatgeek.com/yacht-rock-revue-tickets/fort-lauderdale-florida-lillian-s-wells-hall-at-the-parker-2027-01-21-7-30-pm/concert/18613163 |
-| tm-five-finger-death-punch-2027-london-1agzk3bgkdreu6- | Five Finger Death Punch | 2027-01-23 | London | no_candidates_returned | - |
-| tm-two-door-cinema-club-2027-dublin-17kzv0g6gmgxxtc | Two Door Cinema Club | 2027-01-23 | Dublin | no_candidates_returned | - |
-| tm-two-door-cinema-club-2027-belfast-17czv0g659j0-z4 | Two Door Cinema Club | 2027-01-24 | Belfast | no_candidates_returned | - |
-| tm-muse-2027-valencia-z698xz2qz1k_kr6f0 | Muse | 2027-01-24 | Valencia | no_candidates_returned | - |
-| tm-nothing-but-thieves-2027-assago-zg9rmiynyzefv7 | Nothing But Thieves | 2027-01-24 | Assago | no_candidates_returned | - |
-| tm-alan-walker-2027-saint-louis-1a-zkf0gkdapg7j | Alan Walker | 2027-01-26 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/alan-walker-tickets/chesterfield-missouri-the-factory-stl-2027-01-26-7-pm/concert/18591482 |
-| tm-bryson-tiller-2027-auckland-17azv0g65qclfnt | Bryson Tiller | 2027-01-27 | Auckland | no_candidates_returned | - |
-| tm-a-boogie-wit-da-hoodie-2027-manchester-1adjz_pgkwcxzvj | A Boogie Wit Da Hoodie | 2027-01-31 | Manchester | no_candidates_returned | - |
-| tm-a-boogie-wit-da-hoodie-2027-london-1amzk4ygkd4ogxu | A Boogie Wit Da Hoodie | 2027-02-02 | London | no_candidates_returned | - |
-| tm-alan-walker-2027-st-petersburg-vvg1vz_phftijy | Alan Walker | 2027-02-03 | St Petersburg | city_or_metro_match_failed | https://seatgeek.com/alan-walker-tickets/saint-petersburg-florida-jannus-live-2027-02-03-7-pm/concert/18753728 |
-| tm-billy-strings-2027-asheville-g5evz_omwlg3b | Billy Strings | 2027-02-04 | Asheville | conflicting_same_date_city_candidates | https://seatgeek.com/billy-strings-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-04-7-30-pm/concert/18540080 |
-| tm-luke-bryan-2027-mescalero-vvg1yz_3njdlgr | Luke Bryan | 2027-02-06 | Mescalero | conflicting_same_date_city_candidates | https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2027-02-06-8-pm/concert/18571831 |
-| tm-luke-bryan-2026-mescalero-vvg1yz_gw6bfly | Luke Bryan | 2027-02-06 | Mescalero | conflicting_same_date_city_candidates | https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2027-02-06-8-pm/concert/18571831 |
-| tm-john-summit-2027-warsaw-z698xzqpz16eva44jn | John Summit | 2027-02-11 | Warsaw | no_candidates_returned | - |
-| tm-john-summit-2027-forest-brussels-z698xzg2z1kfkv_0g | John Summit | 2027-02-12 | Forest (Brussels) | no_candidates_returned | - |
-| tm-missio-2027-brooklyn-z7r9jz1aazivx | Missio | 2027-02-12 | Brooklyn | city_or_metro_match_failed | https://seatgeek.com/missio-tickets/new-york-new-york-hudson-terrace-2027-02-12-7-pm/concert/18917267 |
-| tm-grace-potter-2027-st-paul-z7r9jz1aaak_e | Grace Potter | 2027-02-12 | St. Paul | city_or_metro_match_failed | https://seatgeek.com/grace-potter-the-nocturnals-tickets/minneapolis-minnesota-palace-theatre-st-paul-2027-02-12-7-30-pm/concert/18755535 |
-| tm-bruno-mars-2027-burswood-1apzkfbgkdn2ves | Bruno Mars | 2027-02-13 | Burswood | no_candidates_returned | - |
-| tm-daughtry-2027-saint-louis-vv1fvovpgtjkz75857 | Daughtry | 2027-02-13 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/daughtry-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-13-7-pm/concert/18632917 |
-| tm-role-model-2027-forest-brussels-z698xzg2z1k8kjzbp | Role Model | 2027-02-15 | Forest (Brussels) | no_candidates_returned | - |
-| tm-malcolm-todd-2027-forest-brussels-z698xzg2z1a3rzza | Malcolm Todd | 2027-02-18 | Forest (Brussels) | no_candidates_returned | - |
-| tm-five-finger-death-punch-2027-fornebu-z698xzb_z16ezeg-gk | Five Finger Death Punch | 2027-02-19 | Fornebu | no_candidates_returned | - |
-| tm-james-blunt-2027-forest-brussels-z698xzg2z16vojf7u8 | James Blunt | 2027-02-19 | Forest (Brussels) | no_candidates_returned | - |
-| tm-bts-2027-sydney-olympic-park-17a8v0g65qfkdo_ | BTS | 2027-02-20 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-bts-2027-sydney-olympic-park-17a8v0g65qfik-s | BTS | 2027-02-21 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-bullet-for-my-valentine-2027-glasgow-1kuovpuoga5adth | Bullet For My Valentine | 2027-02-23 | Glasgow | no_candidates_returned | - |
-| tm-cage-the-elephant-2027-leeds-g5dzz_350zpr- | Cage The Elephant | 2027-02-23 | Leeds | no_candidates_returned | - |
-| tm-dylan-gossett-2027-glasgow-g5dzz_8pg5sb3 | Dylan Gossett | 2027-02-23 | Glasgow | no_candidates_returned | - |
-| tm-meshuggah-2027-saint-louis-1a-zk44gkdts0ox | Meshuggah | 2027-02-23 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/meshuggah-tickets/chesterfield-missouri-the-factory-stl-2027-02-23-7-pm/concert/18724648 |
-| tm-dylan-gossett-2027-glasgow-g5dzz_8qwdoqp | Dylan Gossett | 2027-02-24 | Glasgow | no_candidates_returned | - |
-| tm-simple-minds-2027-auckland-17azv0g6g9-xfc0 | Simple Minds | 2027-02-25 | Auckland | no_candidates_returned | - |
-| tm-bullet-for-my-valentine-2027-birmingham-1anzkfggkel7zmz | Bullet For My Valentine | 2027-02-25 | Birmingham | no_candidates_returned | - |
-| tm-cage-the-elephant-2027-glasgow-g5dzz_3kn7sp1 | Cage The Elephant | 2027-02-25 | Glasgow | no_candidates_returned | - |
-| tm-mico-2027-ft-lauderdale-vvg1vz_fqxgdhj | Mico | 2027-02-25 | Ft Lauderdale | city_or_metro_match_failed | https://seatgeek.com/mico-tickets/fort-lauderdale-florida-revolution-live-2027-02-25-7-pm/concert/18666081 |
-| tm-mico-2027-st-petersburg-vvg1vz_fxbu9sq | Mico | 2027-02-26 | St Petersburg | city_or_metro_match_failed | https://seatgeek.com/mico-tickets/saint-petersburg-florida-jannus-live-2027-02-26-7-pm/concert/18665972 |
-| tm-dancing-with-the-stars-2027-saint-louis-vv1akzkfsgkdkbgr5 | Dancing With The Stars | 2027-02-26 | Saint Louis | no_candidates_returned | - |
-| tm-bruno-mars-2027-milton-1akzkf3gkdacg5v | Bruno Mars | 2027-02-28 | Milton | no_candidates_returned | - |
-| tm-role-model-2027-manchester-g5vhz_u1kkyot | Role Model | 2027-02-28 | Manchester | no_candidates_returned | - |
-| tm-malcolm-todd-2027-manchester-1adbz_3gknvr9ad | Malcolm Todd | 2027-02-28 | Manchester | no_candidates_returned | - |
-| tm-simple-minds-2027-christchurch-17azv0g6gjwt3e9 | Simple Minds | 2027-03-01 | Christchurch | no_candidates_returned | - |
-| tm-teddy-swims-2027-fornebu-z698xzb_z1aakf8y | Teddy Swims | 2027-03-02 | Fornebu | no_candidates_returned | - |
-| tm-malcolm-todd-2027-london-g5dzz_3lpy7hq | Malcolm Todd | 2027-03-02 | London | no_candidates_returned | - |
-| tm-malcolm-todd-2027-london-g5dzz_3rjik2s | Malcolm Todd | 2027-03-03 | London | no_candidates_returned | - |
-| tm-malcolm-todd-2027-london-g5dzz_3rsuku2 | Malcolm Todd | 2027-03-04 | London | no_candidates_returned | - |
-| tm-the-neighbourhood-2027-saint-louis-vv1kvovppfga13fre | The Neighbourhood | 2027-03-04 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/the-neighbourhood-tickets/st-louis-missouri-chaifetz-arena-2027-03-04-7-pm/concert/18726901 |
-| tm-bruno-mars-2027-sydney-olympic-park-1aefz_ogknavvld | Bruno Mars | 2027-03-05 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-dancing-with-the-stars-2027-orlando-1axzkfggkescv4v | Dancing With The Stars | 2027-03-06 | Orlando | no_candidates_returned | - |
-| tm-valley-2027-denver-z7r9jz1aavzfu | Valley | 2027-03-06 | Denver | no_candidates_returned | - |
-| tm-bruno-mars-2027-sydney-olympic-park-1aefz_ogknaxoik | Bruno Mars | 2027-03-09 | Sydney Olympic Park | no_candidates_returned | - |
-| tm-valley-2027-saint-louis-vv16kzkfipkzaga2f7 | Valley | 2027-03-09 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/valley-tickets/st-louis-missouri-delmar-hall-2027-03-09-8-pm/concert/18606492 |
-| tm-bryan-adams-2027-auckland-17azv0g6cjvbo_i | Bryan Adams | 2027-03-10 | Auckland | no_candidates_returned | - |
-| tm-tash-sultana-2027-dublin-1abzkgkgkdrrzgx | Tash Sultana | 2027-03-11 | Dublin | no_candidates_returned | - |
-| tm-bryan-adams-2027-christchurch-17azv0g6cuuuvxf | Bryan Adams | 2027-03-12 | Christchurch | no_candidates_returned | - |
-| tm-vnv-nation-2027-ft-lauderdale-vvg1vzbvdf3u-x | VNV Nation | 2027-03-12 | Ft Lauderdale | no_candidates_returned | - |
-| tm-blue-october-2027-saint-louis-1ae7z_3gkiei5ox | Blue October | 2027-03-13 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/blue-october-tickets/chesterfield-missouri-the-factory-stl-2027-03-13-7-30-pm/concert/18594687 |
-| tm-polyphia-2027-st-petersburg-vvg1vz_oesihnv | Polyphia | 2027-03-14 | St Petersburg | city_or_metro_match_failed | https://seatgeek.com/polyphia-tickets/saint-petersburg-florida-jannus-live-2027-03-14-7-30-pm/concert/18536025 |
-| tm-sienna-spiro-2027-forest-brussels-z698xzg2z1kk3-m-y | Sienna Spiro | 2027-03-16 | Forest (Brussels) | no_candidates_returned | - |
-| tm-megadeth-2027-glasgow-17uov0g62mgifrs | Megadeth | 2027-03-16 | Glasgow | no_candidates_returned | - |
-| tm-remi-wolf-2027-saint-louis-16-zk46uyzag1a76 | Remi Wolf | 2027-03-16 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/remi-wolf-tickets/chesterfield-missouri-the-factory-stl-2027-03-16-7-30-pm/concert/18664772 |
+| tm-two-door-cinema-club-2027-scarborough-1agzk4pgkd-8j_w | Two Door Cinema Club | 2027-08-06 | Scarborough | no_candidates_returned | - |
+| tm-fall-out-boy-2027-saint-charles-z7r9jz1aaakz9 | Fall Out Boy | 2027-08-06 | Saint Charles | city_or_metro_match_failed | https://seatgeek.com/fall-out-boy-tickets/st-charles-iowa-roaming-hills-2027-08-06-6-30-pm/concert/18753421 |
+| tm-backstreet-boys-2027-london-1adfz_9gklzqh22 | Backstreet Boys | 2027-08-07 | London | no_candidates_returned | - |
+| tm-bruno-mars-2027-barcelona-z698xz2qz16vgfudgo | Bruno Mars | 2027-08-08 | Barcelona | no_candidates_returned | - |
+| tm-simply-red-2027-halifax-15dfz_3r_jv8z | Simply Red | 2027-08-09 | Halifax | no_candidates_returned | - |
+| tm-simply-red-2027-halifax-1adfz_3gkrvea3u | Simply Red | 2027-08-10 | Halifax | no_candidates_returned | - |
+| tm-backstreet-boys-2027-london-1adfz_9gklhjjlv | Backstreet Boys | 2027-08-10 | London | no_candidates_returned | - |
+| tm-simply-red-2027-london-1adjz_3gkbyuns4 | Simply Red | 2027-08-13 | London | no_candidates_returned | - |
+| tm-backstreet-boys-2027-london-1adfz_9gkm8iu02 | Backstreet Boys | 2027-08-13 | London | no_candidates_returned | - |
+| tm-simply-red-2027-margate-1agzkfegkemyogi | Simply Red | 2027-08-14 | Margate | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih | KPop Demon Hunters | 2027-08-14 | Tacoma | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/tacoma-washington-tacoma-dome-2027-08-14-7-30-pm/concert/18772721 |
+| tm-simply-red-2027-scarborough-1agzkf0gkdqpn-m | Simply Red | 2027-08-17 | Scarborough | no_candidates_returned | - |
+| tm-backstreet-boys-2027-london-1adfz_9gklr65mn | Backstreet Boys | 2027-08-17 | London | no_candidates_returned | - |
+| tm-ella-langley-2027-glasgow-16dbz_bc6g7xx3y | Ella Langley | 2027-08-22 | Glasgow | no_candidates_returned | - |
+| tm-james-blunt-2027-colchester-1agzk4fgkdt9fe6 | James Blunt | 2027-08-28 | Colchester | no_candidates_returned | - |
+| tm-the-red-clay-strays-2027-englewood-z7r9jz1aaef4s | The Red Clay Strays | 2027-08-28 | Englewood | city_or_metro_match_failed | https://seatgeek.com/the-red-clay-strays-tickets/greenwood-village-colorado-fiddler-s-green-4-2027-08-28-7-pm/concert/18639116 |
+| tm-travis-tritt-2027-saint-louis-1a-zk4igkdyooqa | Travis Tritt | 2027-09-10 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/travis-tritt-tickets/chesterfield-missouri-the-factory-stl-2027-09-10-8-pm/concert/18757697 |
+| tm-oasis-2027-stevenage-1adjz_3gklfny3e | Oasis | 2027-09-11 | Stevenage | city_or_metro_match_failed | https://seatgeek.com/supersonic-oasis-tribute-tickets/asbury-park-new-jersey-asbury-lanes-2027-09-11-8-pm/concert/18798974 |
+| tm-passenger-2027-glasgow-g5dzz_8wyqwf1 | Passenger | 2027-09-11 | Glasgow | no_candidates_returned | - |
+| tm-kings-of-leon-2027-west-valley-city-g5vzz_p2iqpnf | Kings Of Leon | 2027-09-11 | West Valley City | city_or_metro_match_failed | https://seatgeek.com/kings-of-leon-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-09-11-7-30-pm/concert/18746662 |
+| tm-oasis-2027-stevenage-1adjz_3gkrrmy7n | Oasis | 2027-09-12 | Stevenage | no_candidates_returned | - |
+| tm-passenger-2027-edinburgh-1adbz_8gks0vdnw | Passenger | 2027-09-12 | Edinburgh | no_candidates_returned | - |
+| tm-passenger-2027-london-1auzkf3gkd0sykm | Passenger | 2027-09-17 | London | no_candidates_returned | - |
+| tm-oasis-2027-stevenage-1adjz_3gkrnjt4_ | Oasis | 2027-09-18 | Stevenage | no_candidates_returned | - |
+| tm-oasis-2027-stevenage-1adjz_3gkreiyj0 | Oasis | 2027-09-19 | Stevenage | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-fornebu-z698xzb_z1k-p0apk | KPop Demon Hunters | 2027-09-25 | Fornebu | no_candidates_returned | - |
+| tm-oasis-2027-stevenage-1adjz_3gkrs3n_k | Oasis | 2027-09-25 | Stevenage | no_candidates_returned | - |
+| tm-passenger-2027-brighton-g5vhz_o5oziab | Passenger | 2027-09-25 | Brighton | no_candidates_returned | - |
+| tm-oasis-2027-stevenage-1adjz_3gkrz1qva | Oasis | 2027-09-26 | Stevenage | no_candidates_returned | - |
+| tm-andrea-bocelli-2027-birmingham-1aegz_kgkwagold | Andrea Bocelli | 2027-09-29 | Birmingham | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-brussels-z698xzg2z1kup-z3o | KPop Demon Hunters | 2027-10-02 | Brussels | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-dublin-1avoz_pgksg3dqw | KPop Demon Hunters | 2027-10-09 | Dublin | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-london-1adfz_pgkmklpyh | KPop Demon Hunters | 2027-10-23 | London | no_candidates_returned | - |
+| tm-meshuggah-2027-dublin-1avoz_4gkwrafdq | Meshuggah | 2027-10-27 | Dublin | no_candidates_returned | - |
+| tm-meshuggah-2027-london-1adjz_4gkbbdf9c | Meshuggah | 2027-10-30 | London | no_candidates_returned | - |
+| tm-mat-kearney-2027-saint-louis-vv1kvovp4agag9idz | Mat Kearney | 2027-11-13 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/mat-kearney-tickets/st-louis-missouri-the-pageant-st-louis-2027-11-13-7-30-pm/concert/18725685 |
+| tm-bruno-mars-2026-ciudad-de-mexico-1afzkokgkehaqnd | Bruno Mars | 2026-12-11 | Ciudad de México | no_candidates_returned | - |
+| tm-culture-club-2026-newcastle-upon-tyne-g5vhz_59ybf3i | Culture Club | 2026-12-13 | Newcastle Upon Tyne | no_candidates_returned | - |
+| tm-bryan-adams-2026-praha-9-z698xzu0z16vu4-e_a | Bryan Adams | 2026-12-13 | Praha 9 | no_candidates_returned | - |
+| tm-culture-club-2026-glasgow-17uov0g659z_cry | Culture Club | 2026-12-15 | Glasgow | no_candidates_returned | - |
+| tm-culture-club-2026-birmingham-17fyv0g659y9xlw | Culture Club | 2026-12-18 | Birmingham | no_candidates_returned | - |
+| tm-hayley-williams-2027-ciudad-de-mexico-g5dvz_5u9jpc7 | Hayley Williams | 2027-01-13 | Ciudad de México | no_candidates_returned | - |
+| tm-nothing-but-thieves-2027-amsterdam-z698xzbpz1k4d_v4s | Nothing But Thieves | 2027-01-15 | Amsterdam | no_candidates_returned | - |
+| tm-nothing-but-thieves-2027-amsterdam-z698xzbpz1k86ab8e | Nothing But Thieves | 2027-01-16 | Amsterdam | no_candidates_returned | - |
+| tm-aespa-2027-amsterdam-z698xzbpz16voeqaa6 | aespa | 2027-01-19 | Amsterdam | no_candidates_returned | - |
+| tm-muse-2027-madrid-z698xz2qz16vjs7s8n | Muse | 2027-01-19 | Madrid | no_candidates_returned | - |
+| tm-muse-2027-madrid-z698xz2qz1kcb1fbk | Muse | 2027-01-20 | Madrid | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-manchester-vv1avzkfzgkexi5cw | Dancing With The Stars | 2027-01-21 | Manchester | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-cincinnati-1apzkfygkeolgly | Dancing With The Stars | 2027-01-23 | Cincinnati | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-grand-rapids-vv1afzkfygkddhcfb | Dancing With The Stars | 2027-01-27 | Grand Rapids | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-detroit-vv1afzk4egkdpidi9 | Dancing With The Stars | 2027-01-28 | Detroit | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-indianapolis-vv17fz_kgkmo2l7h | Dancing With The Stars | 2027-01-29 | Indianapolis | no_candidates_returned | - |
+| tm-atmosphere-2027-salt-lake-city-g5vzz_kl2vywj | Atmosphere | 2027-01-30 | Salt Lake City | city_or_metro_match_failed | https://seatgeek.com/atmosphere-tickets/park-city-utah-the-marquis-park-city-2027-01-30-6-pm/concert/18609095 |
+| tm-dancing-with-the-stars-2027-minneapolis-vv1akzkfzgkdjnlsm | Dancing With The Stars | 2027-01-30 | Minneapolis | no_candidates_returned | - |
+| tm-nothing-but-thieves-2027-merksem-antwerpen-z698xzg2z16v_u87zn | Nothing But Thieves | 2027-01-31 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-milwaukee-vv1a6zkfzgkemf4pv | Dancing With The Stars | 2027-01-31 | Milwaukee | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-allentown-1kgzvp8fgagolc1 | Dancing With The Stars | 2027-02-03 | Allentown | no_candidates_returned | - |
+| tm-grace-potter-2027-saint-louis-vv1kbz_pq9g7dnzn | Grace Potter | 2027-02-04 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/grace-potter-the-nocturnals-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-04-8-pm/concert/18755522 |
+| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgacnxl1 | Fuerza Regida | 2027-02-05 | Ciudad de México | no_candidates_returned | - |
+| tm-the-warning-2027-ciudad-de-mexico-1afzkf4gkenopd9 | The Warning | 2027-02-05 | Ciudad de México | no_candidates_returned | - |
+| tm-boyz-ii-men-2027-atlantic-city-vv1kfz_fbxg7mvlj | Boyz II Men | 2027-02-06 | Atlantic City | no_candidates_returned | - |
+| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgacnwlg | Fuerza Regida | 2027-02-06 | Ciudad de México | no_candidates_returned | - |
+| tm-fuerza-regida-2027-ciudad-de-mexico-1kazvpazgaclelp | Fuerza Regida | 2027-02-07 | Ciudad de México | no_candidates_returned | - |
+| tm-black-stone-cherry-2027-aberdeen-1auzkcagkdnsiac | Black Stone Cherry | 2027-02-08 | Aberdeen | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-baltimore-1a4zk4vgkewzdyv | Dancing With The Stars | 2027-02-09 | Baltimore | no_candidates_returned | - |
+| tm-polyphia-2027-hollywood-vvg10z_glgj36a | Polyphia | 2027-02-09 | Hollywood | city_or_metro_match_failed | https://seatgeek.com/polyphia-tickets/los-angeles-california-hollywood-palladium-2027-02-09-7-30-pm/concert/18312308 |
+| tm-bts-2027-docklands-17a8v0g65r_eq8g | BTS | 2027-02-10 | Docklands | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-pittsburgh-1apzkfygkdqrluc | Dancing With The Stars | 2027-02-10 | Pittsburgh | no_candidates_returned | - |
+| tm-bts-2027-docklands-17a8v0g659_gumr | BTS | 2027-02-12 | Docklands | no_candidates_returned | - |
+| tm-billy-strings-2027-duluth-vvg1zz_oinx98f | Billy Strings | 2027-02-12 | Duluth | conflicting_same_date_city_candidates | https://seatgeek.com/billy-strings-tickets/duluth-georgia-gas-south-arena-2027-02-12-7-30-pm/concert/18540085 |
+| tm-dancing-with-the-stars-2027-albany-k7vgf_km48smn | Dancing With The Stars | 2027-02-12 | Albany | no_candidates_returned | - |
+| tm-hilary-duff-2027-ciudad-de-mexico-1afzko6gkdoa5fw | Hilary Duff | 2027-02-12 | Ciudad de México | no_candidates_returned | - |
+| tm-bts-2027-docklands-17a8v0g65r_ew8m | BTS | 2027-02-13 | Docklands | no_candidates_returned | - |
+| tm-john-summit-2027-amsterdam-z698xzbpz16vu0fx-w | John Summit | 2027-02-13 | Amsterdam | no_candidates_returned | - |
+| tm-hilary-duff-2027-ciudad-de-mexico-1afzko6gkdomhcz | Hilary Duff | 2027-02-13 | Ciudad de México | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-hershey-vv1aezk4egkd_54wn | Dancing With The Stars | 2027-02-17 | Hershey | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-columbus-vv1kv8vp83gacza6r | Dancing With The Stars | 2027-02-18 | Columbus | no_candidates_returned | - |
+| tm-bruno-mars-2027-docklands-1aefz_o37vvzdckk | Bruno Mars | 2027-02-19 | Docklands | no_candidates_returned | - |
+| tm-billy-strings-2027-nashville-g5viz_on579po | Billy Strings | 2027-02-19 | Nashville | conflicting_same_date_city_candidates | https://seatgeek.com/billy-strings-tickets/nashville-tennessee-bridgestone-arena-2027-02-19-7-30-pm/concert/18540093 |
+| tm-bruno-mars-2027-docklands-1aefz_ogknww0xk | Bruno Mars | 2027-02-20 | Docklands | city_or_metro_match_failed | https://seatgeek.com/earth-to-mars-tribute-to-bruno-mars-tickets/chippewa-falls-wisconsin-heyde-center-2027-02-20-7-30-pm/concert/19034818 |
+| tm-john-summit-2027-zurich-z698xzu3z1kxvu8oj | John Summit | 2027-02-20 | Zürich | no_candidates_returned | - |
+| tm-the-lemonheads-2027-atlanta-vvg1zz_3rf_-sk | The Lemonheads | 2027-02-20 | Atlanta | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-moline-vv17bz_kgkbyihs4 | Dancing With The Stars | 2027-02-20 | Moline | no_candidates_returned | - |
+| tm-chelsea-cutler-2027-columbus-z7r9jz1aaef0s | Chelsea Cutler | 2027-02-21 | Columbus | conflicting_same_date_city_candidates | https://seatgeek.com/chelsea-cutler-tickets/columbus-ohio-newport-music-hall-2027-02-21-3-30-am/concert/18639193 |
+| tm-five-finger-death-punch-2027-helsinki-z698xz8kz16evk7gay | Five Finger Death Punch | 2027-02-22 | Helsinki | no_candidates_returned | - |
+| tm-charli-xcx-2027-amsterdam-z698xzbpz1kqn76of | Charli xcx | 2027-02-22 | Amsterdam | no_candidates_returned | - |
+| tm-bruno-mars-2027-docklands-1aefz_ogknwx7x5 | Bruno Mars | 2027-02-23 | Docklands | no_candidates_returned | - |
+| tm-rush-2027-amsterdam-z698xzbpz1k0w44ux | Rush | 2027-02-23 | Amsterdam | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-omaha-vv1akzk4egkdjg6nb | Dancing With The Stars | 2027-02-23 | Omaha | no_candidates_returned | - |
+| tm-u2-2027-ciudad-de-mexico-1afzk4agkeysi-t | U2 | 2027-02-23 | Ciudad de México | no_candidates_returned | - |
+| tm-bruno-mars-2027-docklands-1aefz_ogknwx0x2 | Bruno Mars | 2027-02-24 | Docklands | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-kansas-city-vv1kbz_fk9g7ylk6 | Dancing With The Stars | 2027-02-24 | Kansas City | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-north-little-rock-g5viz_kxiccfs | Dancing With The Stars | 2027-02-25 | North Little Rock | no_candidates_returned | - |
+| tm-cage-the-elephant-2027-birmingham-g5dzz_3k0lkkh | Cage The Elephant | 2027-02-26 | Birmingham | no_candidates_returned | - |
+| tm-u2-2027-ciudad-de-mexico-1afzk4agkebeind | U2 | 2027-02-26 | Ciudad de México | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-knoxville-g5viz_kwuvui0 | Dancing With The Stars | 2027-02-27 | Knoxville | no_candidates_returned | - |
+| tm-cage-the-elephant-2027-manchester-g5dzz_3374s3o | Cage The Elephant | 2027-02-28 | Manchester | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-nashville-g5viz_kb4-h48 | Dancing With The Stars | 2027-02-28 | Nashville | no_candidates_returned | - |
+| tm-u2-2027-ciudad-de-mexico-1afzk4agkebeina | U2 | 2027-02-28 | Ciudad de México | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-charlottesville-vv16vzk4vjsza2k7u6 | Dancing With The Stars | 2027-03-02 | Charlottesville | no_candidates_returned | - |
+| tm-u2-2027-ciudad-de-mexico-1afzk4agkebign2 | U2 | 2027-03-02 | Ciudad de México | no_candidates_returned | - |
+| tm-bon-jovi-2027-docklands-1aefz_fgkxe60v9 | Bon Jovi | 2027-03-04 | Docklands | no_candidates_returned | - |
+| tm-sleeping-with-sirens-2027-birmingham-g5dzz_5wuo0od | Sleeping With Sirens | 2027-03-06 | Birmingham | no_candidates_returned | - |
+| tm-megadeth-2027-belfast-17czv0g62pvlvd8 | Megadeth | 2027-03-09 | Belfast | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-tampa-vvg1vz_kbbl4rs | Dancing With The Stars | 2027-03-09 | Tampa | no_candidates_returned | - |
+| tm-rush-2027-glasgow-1auzko9gkdz3fsq | Rush | 2027-03-10 | Glasgow | no_candidates_returned | - |
+| tm-teddy-swims-2027-hamburg-z698xzc2z16vpvz6g3 | Teddy Swims | 2027-03-10 | Hamburg | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-birmingham-1aezz_kgkwr4ecx | Dancing With The Stars | 2027-03-10 | Birmingham | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-new-orleans-g5viz_kxwz34h | Dancing With The Stars | 2027-03-11 | New Orleans | no_candidates_returned | - |
+| tm-yacht-rock-revue-2027-nashville-vv17fz_3gktkih3j | Yacht Rock Revue | 2027-03-12 | Nashville | no_candidates_returned | - |
+| tm-bruno-mars-2027-auckland-1a0zkfkgkeslw-y | Bruno Mars | 2027-03-13 | Auckland | no_candidates_returned | - |
+| tm-dropkick-murphys-2027-boston-vv1avzkfsgkdtcsmb | Dropkick Murphys | 2027-03-13 | Boston | conflicting_same_date_city_candidates | https://seatgeek.com/dropkick-murphys-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-13-7-pm/concert/18685642 |
+| tm-tash-sultana-2027-london-1adjzbsgkmupg8h | Tash Sultana | 2027-03-13 | London | no_candidates_returned | - |
+| tm-bruno-mars-2027-auckland-1ae8z_ogkiuunsj | Bruno Mars | 2027-03-14 | Auckland | no_candidates_returned | - |
+| tm-megadeth-2027-cardiff-17uov0g62hgl_w2 | Megadeth | 2027-03-15 | Cardiff | no_candidates_returned | - |
+| tm-james-blunt-2027-oslo-z698xzb_z16vojuapy | James Blunt | 2027-03-16 | Oslo | no_candidates_returned | - |
+| tm-teddy-swims-2027-amsterdam-z698xzbpz16vajo8c6 | Teddy Swims | 2027-03-16 | Amsterdam | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-dallas-vvg1yz_ke4gsnj | Dancing With The Stars | 2027-03-16 | Dallas | no_candidates_returned | - |
+| tm-teddy-swims-2027-amsterdam-z698xzbpz1kb300fz | Teddy Swims | 2027-03-17 | Amsterdam | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-tulsa-1aezz_kgkslhpir | Dancing With The Stars | 2027-03-17 | Tulsa | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-denver-g5vzz_kbv0118 | Dancing With The Stars | 2027-03-19 | Denver | no_candidates_returned | - |
+| tm-teddy-swims-2027-praha-9-z698xzu0z1kq9x78k | Teddy Swims | 2027-03-20 | Praha 9 | no_candidates_returned | - |
+| tm-rascal-flatts-2027-rexburg-z7r9jz1aaa-fg | Rascal Flatts | 2027-03-20 | Rexburg | no_candidates_returned | - |
+| tm-olivia-rodrigo-2027-amsterdam-z698xzbpz16vawas-e | Olivia Rodrigo | 2027-03-23 | Amsterdam | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-abbotsford-1aozkfygkejjqyp | Dancing With The Stars | 2027-03-23 | Abbotsford | no_candidates_returned | - |
+| tm-olivia-rodrigo-2027-amsterdam-z698xzbpz1kk7ajpa | Olivia Rodrigo | 2027-03-24 | Amsterdam | no_candidates_returned | - |
+| tm-10cc-2027-edinburgh-17uov0g6chf_1iz | 10cc | 2027-03-24 | Edinburgh | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-portland-vvg1hz_kxomi0l | Dancing With The Stars | 2027-03-24 | Portland | no_candidates_returned | - |
+| tm-teddy-swims-2027-merksem-antwerpen-z698xzg2z1kf7vp3p | Teddy Swims | 2027-03-26 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-tash-sultana-2027-amsterdam-z698xzbpz16vawaob0 | Tash Sultana | 2027-03-26 | Amsterdam | no_candidates_returned | - |
+| tm-olivia-rodrigo-2027-amsterdam-z698xzbpz16v1zf-za | Olivia Rodrigo | 2027-03-27 | Amsterdam | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-san-jose-g5vyz_kxgynut | Dancing With The Stars | 2027-03-27 | San Jose | no_candidates_returned | - |
+| tm-olivia-rodrigo-2027-amsterdam-z698xzbpz16v_8bagm | Olivia Rodrigo | 2027-03-28 | Amsterdam | no_candidates_returned | - |
+| tm-megadeth-2027-oslo-z698xzb_z16vo9vpvy | Megadeth | 2027-03-28 | Oslo | no_candidates_returned | - |
+| tm-sienna-spiro-2027-barcelona-z698xz2qz16evg76uk | Sienna Spiro | 2027-03-29 | Barcelona | no_candidates_returned | - |
+| tm-kaleo-2027-amsterdam-z698xzbpz16v8--tpb | KALEO | 2027-03-30 | Amsterdam | no_candidates_returned | - |
+| tm-sienna-spiro-2027-madrid-z698xz2qz16v4sjdu3 | Sienna Spiro | 2027-03-30 | Madrid | no_candidates_returned | - |
+| tm-james-blunt-2027-belfast-16doz_oxog7v-fd | James Blunt | 2027-03-31 | Belfast | no_candidates_returned | - |
+| tm-tori-kelly-2027-st-petersburg-vvg1vz_pwiq_m9 | Tori Kelly | 2027-03-31 | St Petersburg | city_or_metro_match_failed | https://seatgeek.com/tori-kelly-tickets/saint-petersburg-florida-jannus-live-2027-03-31-7-pm/concert/18778539 |
+| tm-olivia-rodrigo-2027-munich-z698xzc2z1kfyg9ao | Olivia Rodrigo | 2027-04-01 | Munich | no_candidates_returned | - |
+| tm-olivia-rodrigo-2027-munich-z698xzc2z16vuw_9j8 | Olivia Rodrigo | 2027-04-02 | Munich | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-los-angeles-g5eyz_fk9yzip | Dancing With The Stars | 2027-04-02 | Los Angeles | no_candidates_returned | - |
+| tm-tori-kelly-2027-ft-lauderdale-vvg1vz_pv-mndp | Tori Kelly | 2027-04-03 | Ft Lauderdale | city_or_metro_match_failed | https://seatgeek.com/tori-kelly-tickets/fort-lauderdale-florida-revolution-live-2027-04-03-7-pm/concert/18778545 |
+| tm-saint-levant-2027-chicago-vv1a7zkf_gkewujj1 | Saint Levant | 2027-04-03 | Chicago | conflicting_same_date_city_candidates | https://seatgeek.com/saint-levant-tickets/chicago-illinois-byline-bank-aragon-ballroom-2027-04-03-8-pm/concert/18386191 |
+| tm-dancing-with-the-stars-2027-mobile-g5viz_f1cm1bo | Dancing With The Stars | 2027-04-07 | Mobile | no_candidates_returned | - |
+| tm-james-blunt-2027-brighton-g5dzz_8l-leuz | James Blunt | 2027-04-08 | Brighton | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-greenville-g5evz_kdpl_8w | Dancing With The Stars | 2027-04-08 | Greenville | no_candidates_returned | - |
+| tm-kaleo-2027-birmingham-g5dzz_u5ehmmb | KALEO | 2027-04-09 | Birmingham | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-raleigh-g5evz_f60r-5g | Dancing With The Stars | 2027-04-09 | Raleigh | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-charlotte-g5evz_kj22ebd | Dancing With The Stars | 2027-04-10 | Charlotte | no_candidates_returned | - |
+| tm-dancing-with-the-stars-2027-duluth-vvg1zz_km06fsr | Dancing With The Stars | 2027-04-11 | Duluth | no_candidates_returned | - |
+| tm-thirty-seconds-to-mars-2027-munich-z698xzc2z16vfvofpp | Thirty Seconds to Mars | 2027-04-12 | Munich | no_candidates_returned | - |
+| tm-teddy-swims-2027-glasgow-17uov0g62nloztk | Teddy Swims | 2027-04-14 | Glasgow | no_candidates_returned | - |
+| tm-brandi-carlile-2027-london-16uzkf6-7za5ev8a | Brandi Carlile | 2027-04-14 | London | no_candidates_returned | - |
+| tm-thirty-seconds-to-mars-2027-krakow-z698xzqpz1ke8f3ad | Thirty Seconds to Mars | 2027-04-15 | Krakow | no_candidates_returned | - |
+| tm-gracie-abrams-2027-merksem-antwerpen-z698xzg2z1k_p3f_b | Gracie Abrams | 2027-04-15 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-gracie-abrams-2027-merksem-antwerpen-z698xzg2z1k4vofa4 | Gracie Abrams | 2027-04-16 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-billy-strings-2027-north-charleston-g5evz_pjlgein | Billy Strings | 2027-04-16 | North Charleston | conflicting_same_date_city_candidates | https://seatgeek.com/billy-strings-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-16-3-30-am/concert/18755187 |
+| tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkb9pk-t | Backstreet Boys | 2027-04-17 | Ciudad de México | no_candidates_returned | - |
+| tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckep | Backstreet Boys | 2027-04-18 | Ciudad de México | no_candidates_returned | - |
+| tm-thirty-seconds-to-mars-2027-hannover-z698xzc2z16vqp_xfz | Thirty Seconds to Mars | 2027-04-20 | Hannover | no_candidates_returned | - |
+| tm-alex-warren-2027-sioux-falls-vv17bz_pgknvdnah | Alex Warren | 2027-04-21 | Sioux Falls | conflicting_same_date_city_candidates | https://seatgeek.com/alex-warren-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-21-7-45-pm/concert/18773535 |
+| tm-thirty-seconds-to-mars-2027-merksem-antwerpen-z698xzg2z1k-8asf4 | Thirty Seconds to Mars | 2027-04-23 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-billy-strings-2027-greensboro-g5evz_pk9bhy8 | Billy Strings | 2027-04-23 | Greensboro | conflicting_same_date_city_candidates | https://seatgeek.com/billy-strings-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-23-7-30-pm/concert/18755185 |
+| tm-earth-wind-fire-2027-atlanta-vvg1zz_33xgiy_ | Earth, Wind & Fire | 2027-04-23 | Atlanta | no_candidates_returned | - |
+| tm-lola-young-2027-st-paul-z7r9jz1aaebve | Lola Young | 2027-04-23 | St. Paul | city_or_metro_match_failed | https://seatgeek.com/lola-young-tickets/minneapolis-minnesota-palace-theatre-st-paul-2027-04-23-7-30-pm/concert/18649738 |
+| tm-u2-2027-stockholm-z698xzq2z16v-3vzat | U2 | 2027-04-26 | Stockholm | no_candidates_returned | - |
+| tm-rod-stewart-2027-belfast-1azzkfugkd15ooi | Rod Stewart | 2027-04-27 | Belfast | no_candidates_returned | - |
+| tm-u2-2027-stockholm-z698xzq2z16v_p7i1a | U2 | 2027-04-28 | Stockholm | no_candidates_returned | - |
+| tm-earth-wind-fire-2027-knoxville-g5viz_35urusm | Earth, Wind & Fire | 2027-04-28 | Knoxville | no_candidates_returned | - |
+| tm-u2-2027-stockholm-z698xzq2z16vvejtvk | U2 | 2027-04-30 | Stockholm | no_candidates_returned | - |
+| tm-simple-minds-2027-amsterdam-z698xzbpz16v_t_v7k | Simple Minds | 2027-04-30 | Amsterdam | no_candidates_returned | - |
+| tm-earth-wind-fire-2027-durham-g5evz_f5p7r9- | Earth, Wind & Fire | 2027-05-01 | Durham | no_candidates_returned | - |
+| tm-tori-kelly-2027-saint-louis-vv17bz_pgkmbgu0t | Tori Kelly | 2027-05-04 | Saint Louis | city_or_metro_match_failed | https://seatgeek.com/tori-kelly-tickets/st-louis-missouri-the-pageant-st-louis-2027-05-04-8-pm/concert/18778571 |
+| tm-two-friends-2027-indianapolis-vv1aazk40gkd83bu9 | Two Friends | 2027-05-06 | Indianapolis | no_candidates_returned | - |
+| tm-gracie-abrams-2027-amsterdam-z698xzbpz16vpdafzk | Gracie Abrams | 2027-05-07 | Amsterdam | no_candidates_returned | - |
+| tm-gracie-abrams-2027-amsterdam-z698xzbpz16v00_azt | Gracie Abrams | 2027-05-08 | Amsterdam | no_candidates_returned | - |
+| tm-gracie-abrams-2027-amsterdam-z698xzbpz16v0oan4g | Gracie Abrams | 2027-05-10 | Amsterdam | no_candidates_returned | - |
+| tm-sombr-2027-helsinki-z698xz8kz1kuwpvu6 | Sombr | 2027-05-11 | Helsinki | no_candidates_returned | - |
+| tm-simple-minds-2027-newcastle-upon-tyne-g5vhz_31k4viz | Simple Minds | 2027-05-13 | Newcastle Upon Tyne | no_candidates_returned | - |
+| tm-u2-2027-barcelona-z698xz2qz16vasca3z | U2 | 2027-05-13 | Barcelona | no_candidates_returned | - |
+| tm-sombr-2027-merksem-antwerpen-z698xzg2z16v0pps8o | Sombr | 2027-05-16 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-sombr-2027-praha-9-z698xzu0z16v-zgmz9 | Sombr | 2027-05-19 | Praha 9 | no_candidates_returned | - |
+| tm-weezer-2027-glasgow-1auzkf7gkdxjsmu | Weezer | 2027-05-19 | Glasgow | no_candidates_returned | - |
+| tm-feid-2027-ciudad-de-mexico-1av8z_4gktipbpa | FEID | 2027-05-23 | Ciudad de México | no_candidates_returned | - |
+| tm-enjambre-2027-phoenix-1av0z_4gkmdktcs | Enjambre | 2027-05-23 | Phoenix | no_candidates_returned | - |
+| tm-greta-van-fleet-2027-amsterdam-z698xzbpz1kpzobgo | Greta Van Fleet | 2027-05-24 | Amsterdam | no_candidates_returned | - |
+| tm-jorja-smith-2027-amsterdam-z698xzbpz16vp07o1a | Jorja Smith | 2027-05-26 | Amsterdam | no_candidates_returned | - |
+| tm-sombr-2027-zurich-z698xzu3z16vqgjk0e | Sombr | 2027-05-27 | Zürich | no_candidates_returned | - |
+| tm-gracie-abrams-2027-barcelona-z698xz2qz16vav0xgz | Gracie Abrams | 2027-05-27 | Barcelona | no_candidates_returned | - |
+| tm-oasis-2027-glasgow-1agzkfwgkd5pben | Oasis | 2027-05-28 | Glasgow | no_candidates_returned | - |
+| tm-sombr-2027-munich-z698xzc2z1kosuv4v | Sombr | 2027-05-28 | Munich | no_candidates_returned | - |
+| tm-rod-stewart-2027-amsterdam-z698xzbpz1kbf3oo4 | Rod Stewart | 2027-05-28 | Amsterdam | no_candidates_returned | - |
+| tm-oasis-2027-glasgow-1agzkfwgkdu5imb | Oasis | 2027-05-29 | Glasgow | no_candidates_returned | - |
+| tm-rod-stewart-2027-merksem-antwerpen-z698xzg2z1kq_k_u9 | Rod Stewart | 2027-05-29 | Merksem (Antwerpen) | no_candidates_returned | - |
+| tm-weezer-2027-oslo-z698xzb_z16vpd8jgb | Weezer | 2027-05-29 | Oslo | no_candidates_returned | - |
+| tm-sombr-2027-amsterdam-z698xzbpz16ee7oboy | Sombr | 2027-05-31 | Amsterdam | no_candidates_returned | - |
+| tm-bon-jovi-2027-nijmegen-z698xzbpz1k_afezf | Bon Jovi | 2027-06-01 | Nijmegen | no_candidates_returned | - |
+| tm-the-interrupters-2027-london-g5vhz_4d3nbns | The Interrupters | 2027-06-01 | London | api_call_limit_not_checked | - |
 
 ## Accepted venue mismatches
 
 | showId | TTC venue | SeatGeek venue | URL |
 | --- | --- | --- | --- |
-| tm-victoria-monet-2026-seattle-vvg1hz_31fteps | Paramount Theatre | WaMu Theater | https://seatgeek.com/victoria-monet-tickets/seattle-washington-wamu-theater-2026-12-14-8-pm/concert/18579793 |
-| tm-air-supply-2027-ottawa-1ad7z_3gksa1dub | Hard Rock Hotel & Casino Ottawa | Hard Rock Cafe | https://seatgeek.com/air-supply-tickets/ottawa-canada-hard-rock-hotel-and-casino-ottawa-2027-03-03-7-pm/concert/18594799 |
-| tm-theory-of-a-deadman-2027-ottawa-1aszkfngkedu_z0 | Hard Rock Hotel & Casino Ottawa | Hard Rock Cafe | https://seatgeek.com/theory-of-a-deadman-tickets/ottawa-canada-hard-rock-hotel-and-casino-ottawa-2027-03-11-7-pm/concert/18570538 |
+| tm-foy-vance-2027-cincinnati-z7r9jz1a7-k1v | Memorial Hall - OH | Anderson Theater At Cincinnati Memorial Hall | https://seatgeek.com/foy-vance-tickets/cincinnati-ohio-anderson-theater-at-cincinnati-memorial-hall-2027-04-12-7-pm/concert/18085807 |
 | tm-beck-2027-montreal-1kg8vpooga1bhwj | Wilfrid-Pelletier | Place des Arts | https://seatgeek.com/beck-tickets/montreal-canada-place-des-arts-2027-04-19-7-30-pm/concert/19036459 |
-| tm-atmosphere-2027-grand-junction-z7r9jz1aaezfe | Mesa Theatre & Club | Mesa Theater | https://seatgeek.com/atmosphere-tickets/grand-junction-colorado-mesa-theater-2027-01-20-7-pm/concert/18609076 |
-| tm-air-supply-2027-daytona-beach-z7r9jz1a7pozg | The Peabody Daytona Beach | Peabody Auditorium | https://seatgeek.com/air-supply-tickets/daytona-beach-florida-peabody-auditorium-2027-01-22-8-pm/concert/18355671 |
-| tm-air-supply-2027-immokalee-vvg1vz_2x6gs2d | Seminole Center | Seminole Casino Immokalee | https://seatgeek.com/air-supply-tickets/immokalee-florida-seminole-casino-immokalee-2027-01-30-8-pm/concert/18424504 |
-| tm-chelsea-cutler-2027-atlanta-z7r9jz1aae_gf | The Eastern-GA | The Eastern - Atlanta | https://seatgeek.com/chelsea-cutler-tickets/atlanta-georgia-the-eastern-atlanta-2027-01-30-3-30-am/concert/18639169 |
-| tm-pink-martini-2027-cincinnati-z7r9jz1a7pp4b | Memorial Hall - OH | Anderson Theater At Cincinnati Memorial Hall | https://seatgeek.com/pink-martini-tickets/cincinnati-ohio-anderson-theater-at-cincinnati-memorial-hall-2027-02-11-8-pm/concert/18321561 |
-| tm-foreigner-2027-daytona-beach-z7r9jz1aaedca | The Peabody Daytona Beach | Peabody Auditorium | https://seatgeek.com/foreigner-tickets/daytona-beach-florida-peabody-auditorium-2027-02-15-8-pm/concert/18617000 |
-| tm-pink-martini-2027-madison-vv1a6zkfagkec5a4v | Orpheum Theater | Orpheum Theatre - Madison | https://seatgeek.com/pink-martini-tickets/madison-wisconsin-orpheum-theatre-madison-2027-02-16-7-30-pm/concert/18472447 |
-| tm-valley-2027-edmonton-1av7z_3gkbxlimr | Midway Music Hall | Midway - Edmonton | https://seatgeek.com/valley-tickets/edmonton-canada-midway-edmonton-2027-02-19-6-30-pm/concert/18606369 |
-| tm-dinosaur-jr-2027-cincinnati-1kaovpaogacpo0v | Bogart's | Bogarts - Cincinnati | https://seatgeek.com/dinosaur-jr-tickets/cincinnati-ohio-bogarts-cincinnati-2027-02-27-7-pm/concert/18540446 |
-| tm-daughtry-2027-orono-z7r9jz1aae836 | Hutchins Concert Hall | Collins Center for the Arts | https://seatgeek.com/daughtry-tickets/orono-maine-collins-center-for-the-arts-2027-03-01-7-pm/concert/18632934 |
-| tm-mico-2027-cincinnati-1apzk47gkdey9ag | Bogart's | Bogarts - Cincinnati | https://seatgeek.com/mico-tickets/cincinnati-ohio-bogarts-cincinnati-2027-03-12-7-pm/concert/18666222 |
-| tm-grace-potter-2027-redding-z7r9jz1aaa64i | Cascade Theater | Cascade Theatre - Redding | https://seatgeek.com/grace-potter-the-nocturnals-tickets/redding-california-cascade-theatre-redding-2027-03-14-7-30-pm/concert/18755563 |
+| tm-the-warning-2027-oklahoma-city-z7r9jz1aavtgp | Criterion Theater - Oklahoma City | The Criterion - OKC | https://seatgeek.com/the-warning-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-01-7-pm/concert/18593400 |
+| tm-meshuggah-2027-oklahoma-city-z7r9jz1aa7izs | Criterion Theater - Oklahoma City | The Criterion - OKC | https://seatgeek.com/meshuggah-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-02-7-pm/concert/18724686 |
+| tm-mei-semones-2027-denver-z7r9jz1aae37y | Bluebird Theatre | Bluebird Theater - Denver | https://seatgeek.com/mei-semones-tickets/denver-colorado-bluebird-theater-denver-2027-05-02-8-pm/concert/18793886 |
+| tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p | Thelma Gaylord Performing Arts Theatre | Thelma Gaylord PAT At Civic Center Music Hall | https://seatgeek.com/lizzy-mcalpine-tickets/oklahoma-city-oklahoma-thelma-gaylord-pat-at-civic-center-music-hall-2027-05-18-7-pm/concert/18619437 |
+| tm-dylan-gossett-2027-oklahoma-city-z7r9jz1aae4ba | Criterion Theater - Oklahoma City | The Criterion - OKC | https://seatgeek.com/dylan-gossett-tickets/oklahoma-city-oklahoma-the-criterion-okc-2027-05-20-7-pm/concert/18642116 |
+| tm-mat-kearney-2027-madison-vv1a6zk48gkehsz0t | Orpheum Theater | Orpheum Theatre - Madison | https://seatgeek.com/mat-kearney-tickets/madison-wisconsin-orpheum-theatre-madison-2027-11-06-7-30-pm/concert/18725924 |
+| tm-pink-martini-2026-philadelphia-z7r9jz1a70ppv | Marian Anderson Hall - Kimmel Center | Kimmel Center - Miller Theater | https://seatgeek.com/pink-martini-tickets/philadelphia-pennsylvania-kimmel-center-miller-theater-2026-12-14-7-pm/concert/18364153 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31y4afw | The Paramount in concert with Northwell | The Paramount - Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-08-8-pm/concert/18612961 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31ykyfq | The Paramount in concert with Northwell | The Paramount - Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-09-8-pm/concert/18612966 |
+| tm-yacht-rock-revue-2027-huntington-k7vgf_31y3tkt | The Paramount in concert with Northwell | The Paramount - Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-10-7-pm/concert/18612962 |
+| tm-grace-potter-2027-patchogue-z7r9jz1aaak_x | Patchogue Theater | Patchogue Theatre for the Performing Arts | https://seatgeek.com/grace-potter-the-nocturnals-tickets/patchogue-new-york-patchogue-theatre-for-the-performing-arts-2027-01-24-7-pm/concert/18755508 |
+| tm-leon-bridges-2027-honolulu-vvg1iz_4bdasgg | Tom Moffatt Waikiki Shell | Neal S. Blaisdell Center - Waikiki Shell | https://seatgeek.com/leon-bridges-tickets/honolulu-hawaii-neal-s-blaisdell-center-waikiki-shell-2027-02-20-8-pm/concert/18756049 |
+| tm-dinosaur-jr-2027-chicago-z7r9jz1aaedov | Vic Theatre | The WIP Theater | https://seatgeek.com/dinosaur-jr-tickets/chicago-illinois-the-wip-theater-2027-03-05-7-30-pm/concert/18666384 |
+| tm-sin-bandera-2027-elizabeth-z7r9jz1aaaxqg | Ritz Theatre - NJ | Ritz Theatre & Performing Arts Center | https://seatgeek.com/sin-bandera-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-04-09-8-30-pm/concert/18888090 |
+| tm-the-psychedelic-furs-2027-huntington-k7vgf_3n_asme | The Paramount in concert with Northwell | The Paramount - Huntington | https://seatgeek.com/the-psychedelic-furs-tickets/huntington-new-york-the-paramount-huntington-2027-04-28-8-pm/concert/18592687 |
+| tm-warren-zeiders-2027-charlotte-z7r9jz1aaeb7u | Coyote Joes | Coyote Joe's - Charlotte | https://seatgeek.com/warren-zeiders-tickets/charlotte-north-carolina-coyote-joe-s-charlotte-2027-05-01-7-pm/concert/18649767 |
+| tm-barry-manilow-2027-las-vegas-169zk4yvvzagacg6 | Westgate Las Vegas International Theater | Westgate Las Vegas Resort & Casino | https://seatgeek.com/barry-manilow-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-07-8-pm/concert/18998965 |
+| tm-meshuggah-2027-greensboro-g5evz_4knt1ei | Greensboro Complex | Special Events Center At Greensboro Coliseum Complex | https://seatgeek.com/meshuggah-tickets/greensboro-north-carolina-special-events-center-at-greensboro-coliseum-complex-2027-05-11-7-pm/concert/18724694 |
 
 ## Conflicts found
 
-- tm-kpop-demon-hunters-2027-hamilton-1avzz_pgknnsz0d (KPop Demon Hunters, 2027-06-26, Hamilton)
-  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/hamilton-canada-td-coliseum-2027-06-26-7-30-pm/concert/18772681
+- tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp (KPop Demon Hunters, 2027-06-05, Baltimore)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/baltimore-maryland-cfg-bank-arena-2027-06-05-7-30-pm/concert/18772666
+- tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp (KPop Demon Hunters, 2027-06-12, Newark)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/newark-new-jersey-prudential-center-2027-06-12-7-30-pm/concert/18772724
+- tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy (KPop Demon Hunters, 2027-06-19, Chicago)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/chicago-illinois-united-center-2027-06-19-7-30-pm/concert/18772678
+- tm-kpop-demon-hunters-2027-pittsburgh-1apzk4pgkedzz2s (KPop Demon Hunters, 2027-07-03, Pittsburgh)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/pittsburgh-pennsylvania-ppg-paints-arena-2027-07-03-7-30-pm/concert/18772686
+- tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu (KPop Demon Hunters, 2027-07-10, Atlanta)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/atlanta-georgia-state-farm-arena-1-2027-07-10-7-30-pm/concert/18772694
+- tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4 (KPop Demon Hunters, 2027-07-17, Orlando)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/orlando-florida-kia-center-2027-07-17-7-30-pm/concert/18772697
 - tm-yacht-rock-revue-2027-boston-vv177z_9gkd1lh6b (Yacht Rock Revue, 2027-07-23, Boston)
-  - 100: https://seatgeek.com/yacht-rock-revue-tickets/boston-massachusetts-leader-bank-pavilion-2027-07-23-6-29-pm/concert/19038028
-- tm-billy-strings-2027-asheville-g5evz_omwlg3b (Billy Strings, 2027-02-04, Asheville)
-  - 100: https://seatgeek.com/billy-strings-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-04-3-30-am/concert/18540096
-- tm-luke-bryan-2027-mescalero-vvg1yz_3njdlgr (Luke Bryan, 2027-02-06, Mescalero)
-  - 100: https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2027-02-06-5-pm/concert/19027637
-- tm-luke-bryan-2026-mescalero-vvg1yz_gw6bfly (Luke Bryan, 2027-02-06, Mescalero)
-  - 100: https://seatgeek.com/luke-bryan-tickets/mescalero-new-mexico-inn-of-the-mountain-gods-resort-and-casino-2027-02-06-5-pm/concert/19027637
+  - 100: https://seatgeek.com/yacht-rock-revue-tickets/boston-massachusetts-leader-bank-pavilion-2027-07-23-3-30-am/concert/19038028
+- tm-kpop-demon-hunters-2027-phoenix-16v0z_pj9g7lsu3 (KPop Demon Hunters, 2027-07-24, Phoenix)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/phoenix-arizona-mortgage-matchup-center-2027-07-24-7-30-pm/concert/18772701
+- tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih (KPop Demon Hunters, 2027-08-14, Tacoma)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/tacoma-washington-tacoma-dome-2027-08-14-2-pm/concert/18772720
+- tm-billy-strings-2027-duluth-vvg1zz_oinx98f (Billy Strings, 2027-02-12, Duluth)
+  - 100: https://seatgeek.com/billy-strings-tickets/duluth-georgia-gas-south-arena-2027-02-12-3-30-am/concert/18540097
+- tm-billy-strings-2027-nashville-g5viz_on579po (Billy Strings, 2027-02-19, Nashville)
+  - 100: https://seatgeek.com/billy-strings-tickets/nashville-tennessee-bridgestone-arena-2027-02-19-3-30-am/concert/18542780
+- tm-chelsea-cutler-2027-columbus-z7r9jz1aaef0s (Chelsea Cutler, 2027-02-21, Columbus)
+  - 100: https://seatgeek.com/chelsea-cutler-tickets/columbus-ohio-newport-music-hall-2027-02-21-12-pm/concert/18791975
+- tm-dropkick-murphys-2027-boston-vv1avzkfsgkdtcsmb (Dropkick Murphys, 2027-03-13, Boston)
+  - 100: https://seatgeek.com/dropkick-murphys-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-13-2-pm/concert/18685645
+- tm-saint-levant-2027-chicago-vv1a7zkf_gkewujj1 (Saint Levant, 2027-04-03, Chicago)
+  - 100: https://seatgeek.com/saint-levant-tickets/chicago-illinois-byline-bank-aragon-ballroom-2027-04-03-8-pm/concert/18386184
+- tm-billy-strings-2027-north-charleston-g5evz_pjlgein (Billy Strings, 2027-04-16, North Charleston)
+  - 100: https://seatgeek.com/billy-strings-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-16-7-30-pm/concert/18755186
+- tm-alex-warren-2027-sioux-falls-vv17bz_pgknvdnah (Alex Warren, 2027-04-21, Sioux Falls)
+  - 100: https://seatgeek.com/alex-warren-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-21-5-pm/concert/18854346
+- tm-billy-strings-2027-greensboro-g5evz_pk9bhy8 (Billy Strings, 2027-04-23, Greensboro)
+  - 100: https://seatgeek.com/billy-strings-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-23-3-30-am/concert/18755195
 
 ## Rate-limited / not checked
 
@@ -1236,6 +1246,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-santana-2026-las-vegas-17ayv0g6ck13z7p | santana | 2026-11-15T03:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-hayley-williams-2026-ciudad-de-mexico-g5dvz_1q0q4bc | hayley-williams | 2026-11-27T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-gorillaz-2026-phoenix-1av0z_agknirbye | gorillaz | 2026-10-24T01:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-gorillaz-2026-zapopan-g5dvz_8mtgfu6 | gorillaz | 2026-12-10T03:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-weezer-2026-houston-z7r9jz1a7-mum | weezer | 2026-10-17T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-weezer-2026-dallas-vvg1yz_kmvonlg | weezer | 2026-10-18T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-weezer-2026-phoenix-1av0z_kgkmn6hu7 | weezer | 2026-10-21T02:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
@@ -1307,6 +1318,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-bryson-tiller-2026-leeds-g5vhz_5siv57- | bryson-tiller | 2026-12-04T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-bryson-tiller-2026-cardiff-17uov0g65m7upzx | bryson-tiller | 2026-12-05T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-bryson-tiller-2026-london-17u8v0g6gkcb7og | bryson-tiller | 2026-12-07T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-bryson-tiller-2026-birmingham-17fyv0g65u9_ewp | bryson-tiller | 2026-12-09T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-arcangel-2026-brooklyn-17gzv0g61ux2pkd | arcangel | 2026-10-24T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-arcangel-2026-irving-vvg1yz_5kyqgxt | arcangel | 2026-11-07T02:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-arcangel-2026-salt-lake-city-g5vzz_5343iam | arcangel | 2026-11-19T03:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
@@ -1323,6 +1335,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-stevie-wonder-2026-glasgow-1adbz_ogkw2mz1l | stevie-wonder | 2026-11-11T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-stevie-wonder-2026-washington-1a4zkfxgkdptcca | stevie-wonder | 2026-11-24T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-stevie-wonder-2026-detroit-vv1kezvpa-gaukuph | stevie-wonder | 2026-12-09T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-stevie-wonder-2026-detroit-vv1koz_3bxg7sqna | stevie-wonder | 2026-12-10T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-tom-jones-2026-san-diego-vvg1iz_5gqcfyd | tom-jones | 2026-11-04T04:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-tom-jones-2026-highland-z7r9jz1a7p6r4 | tom-jones | 2026-11-07T04:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-tom-jones-2026-san-francisco-g5vyz_5d9skqu | tom-jones | 2026-11-02T04:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
@@ -1501,6 +1514,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-polyphia-2026-utrecht-z698xzbpz16v1314-i | polyphia | 2026-12-08T18:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-tori-kelly-2026-manchester-g5vhz_1r4owph | tori-kelly | 2026-12-07T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-tori-kelly-2026-birmingham-g5dzz_1hposmp | tori-kelly | 2026-12-08T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-tori-kelly-2026-bristol-g5dzz_1qs13cg | tori-kelly | 2026-12-09T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-chris-tomlin-2026-birmingham-1aezz_ogkloidyk | chris-tomlin | 2026-12-02T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-chris-tomlin-2026-daytona-beach-z7r9jz1aav44a | chris-tomlin | 2026-12-03T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-chris-tomlin-2026-knoxville-g5viz_ojuxkcz | chris-tomlin | 2026-12-09T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |

@@ -2323,7 +2323,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAS_e",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_e",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/las-vegas-nevada-t-mobile-arena-2027-03-12-7-pm/concert/19012388",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_e",
@@ -2339,11 +2339,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012388,
+        "url": "https://seatgeek.com/ella-langley-tickets/las-vegas-nevada-t-mobile-arena-2027-03-12-7-pm/concert/19012388",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2384,7 +2384,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAS_F",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/san-diego-california-pechanga-arena-san-diego-2027-03-13-7-pm/concert/19012389",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
@@ -2400,11 +2400,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012389,
+        "url": "https://seatgeek.com/ella-langley-tickets/san-diego-california-pechanga-arena-san-diego-2027-03-13-7-pm/concert/19012389",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2446,7 +2446,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAASbY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASbY",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-16-7-pm/concert/19012413",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASbY",
@@ -2462,11 +2462,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012413,
+        "url": "https://seatgeek.com/ella-langley-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-16-7-pm/concert/19012413",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2507,7 +2507,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAASqI",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASqI",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-17-7-pm/concert/19012414",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASqI",
@@ -2523,11 +2523,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012414,
+        "url": "https://seatgeek.com/ella-langley-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-17-7-pm/concert/19012414",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2568,7 +2568,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAsp7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsp7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/louisville-kentucky-kfc-yum-center-2027-04-23-7-pm/concert/19012417",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsp7",
@@ -2584,11 +2584,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012417,
+        "url": "https://seatgeek.com/ella-langley-tickets/louisville-kentucky-kfc-yum-center-2027-04-23-7-pm/concert/19012417",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2629,7 +2629,7 @@
     "tour_name": "The Dandelion Tour",
     "ticketmaster_event_id": "3B006582ED995B7A",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/new-york-new-york-madison-square-garden-2027-05-27-7-pm/concert/19012430",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
@@ -2645,11 +2645,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012430,
+        "url": "https://seatgeek.com/ella-langley-tickets/new-york-new-york-madison-square-garden-2027-05-27-7-pm/concert/19012430",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2724,7 +2724,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAS_o",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_o",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/cleveland-ohio-rocket-arena-2027-06-10-7-pm/concert/18995261",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_o",
@@ -2740,11 +2740,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18995261,
+        "url": "https://seatgeek.com/ella-langley-tickets/cleveland-ohio-rocket-arena-2027-06-10-7-pm/concert/18995261",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

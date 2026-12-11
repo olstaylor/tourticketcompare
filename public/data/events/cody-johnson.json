@@ -331,7 +331,7 @@
         "event_id": 18710054,
         "url": "https://seatgeek.com/cody-johnson-tickets/austin-texas-moody-center-atx-2027-02-19-7-pm/concert/18710054",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -420,7 +420,7 @@
         "event_id": 18701505,
         "url": "https://seatgeek.com/cody-johnson-tickets/austin-texas-moody-center-atx-2027-02-20-7-pm/concert/18701505",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1150,7 +1150,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0600657C3C47D4DF",
     "ticketmaster_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/cody-johnson-tickets/wichita-kansas-intrust-bank-arena-2027-04-16-7-pm/concert/18998885",
     "vividseats_url": "https://www.vividseats.com/cody-johnson-tickets-wichita-intrust-bank-arena-4-16-2027/production/7953572",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-johnson-wichita-kansas-04-16-2027/event/0600657C3C47D4DF",
@@ -1166,11 +1166,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998885,
+        "url": "https://seatgeek.com/cody-johnson-tickets/wichita-kansas-intrust-bank-arena-2027-04-16-7-pm/concert/18998885",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7953572,

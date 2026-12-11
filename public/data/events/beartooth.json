@@ -1424,11 +1424,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107417485",
-        "url": "https://www.stubhub.ie/beartooth-dallas-tickets-12-10-2026/event/107417485",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_1MMkrmI",
@@ -1436,7 +1436,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980234/Beartooth-tickets-Thu-Dec-10-2026-South-Side-Ballroom-at-Gilleys",
-    "stubhub_international_url": "https://www.stubhub.ie/beartooth-dallas-tickets-12-10-2026/event/107417485",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1737,7 +1737,7 @@
         "event_id": "107417486",
         "url": "https://www.stubhub.ie/beartooth-hollywood-tickets-12-18-2026/event/107417486",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

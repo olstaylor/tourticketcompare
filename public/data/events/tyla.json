@@ -1742,11 +1742,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107463078",
-        "url": "https://www.stubhub.ie/tyla-houston-tickets-12-10-2026/event/107463078",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_2QREWdK",
@@ -1754,7 +1754,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164851/Tyla-tickets-Thu-Dec-10-2026-713-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/tyla-houston-tickets-12-10-2026/event/107463078",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1826,7 +1826,7 @@
         "event_id": "107460140",
         "url": "https://www.stubhub.ie/tyla-austin-tickets-12-11-2026/event/107460140",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1915,7 +1915,7 @@
         "event_id": "107463079",
         "url": "https://www.stubhub.ie/tyla-phoenix-tickets-12-14-2026/event/107463079",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2078,7 +2078,7 @@
         "event_id": "107460141",
         "url": "https://www.stubhub.ie/tyla-inglewood-tickets-12-16-2026/event/107460141",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2160,7 +2160,7 @@
         "event_id": "107460142",
         "url": "https://www.stubhub.ie/tyla-las-vegas-tickets-12-19-2026/event/107460142",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

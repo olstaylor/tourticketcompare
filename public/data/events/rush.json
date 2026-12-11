@@ -466,11 +466,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "106997149",
-        "url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-10-2026/event/106997149",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkuoGkdIu5gt",
@@ -486,7 +486,7 @@
     "genre": "Rock",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7503538/Rush-tickets-Thu-Dec-10-2026-Rogers-Place",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-10-2026/event/106997149"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-rush-2026-edmonton-1aozkuogkdichgs",
@@ -554,7 +554,7 @@
         "event_id": "106999092",
         "url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-12-2026/event/106999092",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -639,7 +639,7 @@
         "event_id": "106997150",
         "url": "https://www.stubhub.ie/rush-tickets-vancouver-rogers-arena-12-15-2026/event/106997150",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -724,7 +724,7 @@
         "event_id": "106999093",
         "url": "https://www.stubhub.ie/rush-tickets-vancouver-rogers-arena-12-17-2026/event/106999093",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -816,7 +816,7 @@
         "event_id": "107122089",
         "url": "https://www.stubhub.ie/rush-tickets-amsterdam-ziggo-dome-23-2-2027/event/107122089",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -897,7 +897,7 @@
         "event_id": "107120105",
         "url": "https://www.stubhub.ie/rush-tickets-glasgow-ovo-hydro-arena-glasgow-8-3-2027/event/107120105",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1063,7 +1063,7 @@
         "event_id": "107122114",
         "url": "https://www.stubhub.ie/rush-tickets-manchester-co-op-live-12-3-2027/event/107122114",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1145,7 +1145,7 @@
         "event_id": "107121217",
         "url": "https://www.stubhub.ie/rush-tickets-manchester-co-op-live-14-3-2027/event/107121217",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1227,7 +1227,7 @@
         "event_id": "107122113",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-16-3-2027/event/107122113",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1309,7 +1309,7 @@
         "event_id": "107120103",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-18-3-2027/event/107120103",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1391,7 +1391,7 @@
         "event_id": "107130077",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-21-3-2027/event/107130077",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1532,7 +1532,7 @@
         "event_id": "107120326",
         "url": "https://www.stubhub.ie/rush-tickets-helsinki-veikkaus-arena-10-4-2027/event/107120326",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1611,7 +1611,7 @@
         "event_id": "107679979",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-21-2027/event/107679979",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1705,7 +1705,7 @@
         "event_id": "107679986",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-23-2027/event/107679986",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1799,7 +1799,7 @@
         "event_id": "107679991",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-26-2027/event/107679991",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1893,7 +1893,7 @@
         "event_id": "107679995",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-28-2027/event/107679995",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1987,7 +1987,7 @@
         "event_id": "107679998",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-30-2027/event/107679998",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2081,7 +2081,7 @@
         "event_id": "107681942",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-15-2027/event/107681942",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2175,7 +2175,7 @@
         "event_id": "107681946",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-17-2027/event/107681946",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2269,7 +2269,7 @@
         "event_id": "107681953",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-19-2027/event/107681953",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2363,7 +2363,7 @@
         "event_id": "107681963",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-24-2027/event/107681963",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2457,7 +2457,7 @@
         "event_id": "107681973",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-26-2027/event/107681973",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

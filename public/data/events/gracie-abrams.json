@@ -464,11 +464,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107198462",
-        "url": "https://www.stubhub.ie/gracie-abrams-glendale-tickets-12-10-2026/event/107198462",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8002240",
@@ -482,7 +482,7 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-glendale-tickets-12-10-2026/event/107198462",
+    "stubhub_international_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002240/Gracie-Abrams-tickets-Thu-Dec-10-2026-Desert-Diamond-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -548,7 +548,7 @@
         "event_id": "107248077",
         "url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-14-2026/event/107248077",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -630,7 +630,7 @@
         "event_id": "107198463",
         "url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-18-2026/event/107198463",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -719,7 +719,7 @@
         "event_id": "107198464",
         "url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-19-2026/event/107198464",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -808,7 +808,7 @@
         "event_id": "107198465",
         "url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-20-2026/event/107198465",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -897,7 +897,7 @@
         "event_id": "107198466",
         "url": "https://www.stubhub.ie/gracie-abrams-seattle-tickets-1-26-2027/event/107198466",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -986,7 +986,7 @@
         "event_id": "107198467",
         "url": "https://www.stubhub.ie/gracie-abrams-seattle-tickets-1-27-2027/event/107198467",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1075,7 +1075,7 @@
         "event_id": "107198468",
         "url": "https://www.stubhub.ie/gracie-abrams-seattle-tickets-1-29-2027/event/107198468",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1164,7 +1164,7 @@
         "event_id": "107248078",
         "url": "https://www.stubhub.ie/gracie-abrams-portland-tickets-1-31-2027/event/107248078",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1253,7 +1253,7 @@
         "event_id": "107248079",
         "url": "https://www.stubhub.ie/gracie-abrams-portland-tickets-2-1-2027/event/107248079",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1342,7 +1342,7 @@
         "event_id": "107248080",
         "url": "https://www.stubhub.ie/gracie-abrams-chicago-tickets-2-11-2027/event/107248080",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1431,7 +1431,7 @@
         "event_id": "107248081",
         "url": "https://www.stubhub.ie/gracie-abrams-chicago-tickets-2-12-2027/event/107248081",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1520,7 +1520,7 @@
         "event_id": "107198471",
         "url": "https://www.stubhub.ie/gracie-abrams-nashville-tickets-2-14-2027/event/107198471",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1608,7 +1608,7 @@
         "event_id": "107198472",
         "url": "https://www.stubhub.ie/gracie-abrams-nashville-tickets-2-15-2027/event/107198472",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1828,7 +1828,7 @@
         "event_id": "107198473",
         "url": "https://www.stubhub.ie/gracie-abrams-atlanta-tickets-2-23-2027/event/107198473",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1917,7 +1917,7 @@
         "event_id": "107198474",
         "url": "https://www.stubhub.ie/gracie-abrams-atlanta-tickets-2-24-2027/event/107198474",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2006,7 +2006,7 @@
         "event_id": "107249077",
         "url": "https://www.stubhub.ie/gracie-abrams-charlotte-tickets-2-26-2027/event/107249077",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2094,7 +2094,7 @@
         "event_id": "107198477",
         "url": "https://www.stubhub.ie/gracie-abrams-charlotte-tickets-2-27-2027/event/107198477",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2182,7 +2182,7 @@
         "event_id": "107198480",
         "url": "https://www.stubhub.ie/gracie-abrams-boston-tickets-3-1-2027/event/107198480",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2271,7 +2271,7 @@
         "event_id": "107198481",
         "url": "https://www.stubhub.ie/gracie-abrams-boston-tickets-3-2-2027/event/107198481",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2360,7 +2360,7 @@
         "event_id": "107198483",
         "url": "https://www.stubhub.ie/gracie-abrams-washington-tickets-3-4-2027/event/107198483",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2449,7 +2449,7 @@
         "event_id": "107198484",
         "url": "https://www.stubhub.ie/gracie-abrams-washington-tickets-3-5-2027/event/107198484",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2706,7 +2706,7 @@
         "event_id": "107198482",
         "url": "https://www.stubhub.ie/gracie-abrams-philadelphia-tickets-3-12-2027/event/107198482",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2794,7 +2794,7 @@
         "event_id": "107198479",
         "url": "https://www.stubhub.ie/gracie-abrams-philadelphia-tickets-3-13-2027/event/107198479",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2882,7 +2882,7 @@
         "event_id": "107249078",
         "url": "https://www.stubhub.ie/gracie-abrams-brooklyn-tickets-3-16-2027/event/107249078",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2971,7 +2971,7 @@
         "event_id": "107198478",
         "url": "https://www.stubhub.ie/gracie-abrams-brooklyn-tickets-3-17-2027/event/107198478",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3060,7 +3060,7 @@
         "event_id": "107198476",
         "url": "https://www.stubhub.ie/gracie-abrams-brooklyn-tickets-3-19-2027/event/107198476",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3149,7 +3149,7 @@
         "event_id": "107198475",
         "url": "https://www.stubhub.ie/gracie-abrams-brooklyn-tickets-3-20-2027/event/107198475",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3245,7 +3245,7 @@
         "event_id": "107244078",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-antwerpen-afas-dome-15-4-2027/event/107244078",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -3326,7 +3326,7 @@
         "event_id": "107244079",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-antwerpen-afas-dome-16-4-2027/event/107244079",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -3400,7 +3400,7 @@
         "event_id": "107255078",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-manchester-co-op-live-22-4-2027/event/107255078",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3483,7 +3483,7 @@
         "event_id": "107288081",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-manchester-co-op-live-24-4-2027/event/107288081",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3566,7 +3566,7 @@
         "event_id": "107288082",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-manchester-co-op-live-25-4-2027/event/107288082",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3642,7 +3642,7 @@
         "event_id": "107255080",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-london-the-o2-arena-30-4-2027/event/107255080",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -3725,7 +3725,7 @@
         "event_id": "107198540",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-london-the-o2-arena-1-5-2027/event/107198540",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -3808,7 +3808,7 @@
         "event_id": "107198541",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-london-the-o2-arena-3-5-2027/event/107198541",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -3891,7 +3891,7 @@
         "event_id": "107255081",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-london-the-o2-arena-4-5-2027/event/107255081",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -3981,7 +3981,7 @@
         "event_id": "107244080",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-amsterdam-ziggo-dome-7-5-2027/event/107244080",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4062,7 +4062,7 @@
         "event_id": "107244081",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-amsterdam-ziggo-dome-8-5-2027/event/107244081",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4143,7 +4143,7 @@
         "event_id": "107244082",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-amsterdam-ziggo-dome-10-5-2027/event/107244082",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4224,7 +4224,7 @@
         "event_id": "107244077",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-berlin-uber-arena-12-5-2027/event/107244077",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4305,7 +4305,7 @@
         "event_id": "107198415",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-berlin-uber-arena-13-5-2027/event/107198415",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4386,7 +4386,7 @@
         "event_id": "107198414",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-barcelona-palau-sant-jordi-27-5-2027/event/107198414",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4467,7 +4467,7 @@
         "event_id": "107242082",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-barcelona-palau-sant-jordi-28-5-2027/event/107242082",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4705,7 +4705,7 @@
         "event_id": "107255079",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-glasgow-ovo-hydro-arena-glasgow-27-4-2027/event/107255079",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -4788,7 +4788,7 @@
         "event_id": "107288083",
         "url": "https://www.stubhub.ie/gracie-abrams-tickets-glasgow-ovo-hydro-arena-glasgow-28-4-2027/event/107288083",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -4871,7 +4871,7 @@
         "event_id": "107679094",
         "url": "https://www.stubhub.ie/gracie-abrams-austin-tickets-2-6-2027/event/107679094",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

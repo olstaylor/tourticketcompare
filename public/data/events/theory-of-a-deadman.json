@@ -162,6 +162,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107689996",
+        "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-manchester-o2-ritz-manchester-9-2-2027/event/107689996",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_1Mez0Ds",
@@ -172,7 +179,8 @@
       "ACADEMY MUSIC GROUP (O2 RITZ MANCHESTER)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-manchester-o2-ritz-manchester-9-2-2027/event/107689996"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-london-g5dzz_1tbseag",

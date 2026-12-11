@@ -2502,7 +2502,7 @@
     "vividseats_url": "https://www.vividseats.com/rod-stewart-tickets-paso-robles-vina-robles-amphitheatre-8-15-2027/production/7992844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rod-stewart-paso-robles-california-08-15-2027/event/09006582B0EB8EDE",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2537,34 +2537,11 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYBzDr",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "NEDERLANDER CONCERTS"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Rod Stewart Fan Club Presale",
-        "start": "2026-12-08T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Ticket + Rod Stewart Fan Club Membership",
-        "start": "2026-12-08T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Wine Club Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Internet Presale",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   }
 ]

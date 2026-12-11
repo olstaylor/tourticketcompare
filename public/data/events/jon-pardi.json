@@ -1008,7 +1008,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-university-park-bryce-jordan-center-4-16-2027/production/7990832",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-university-park-pennsylvania-04-16-2027/event/02006581E075DEFC",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1057,32 +1057,9 @@
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkdOqqDH",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Jon Pardi Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Support Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "BJC Insiders Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407746",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407746/Jon-Pardi-tickets-Fri-Apr-16-2027-Bryce-Jordan-Center"
   },
@@ -1102,7 +1079,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-portland-cross-insurance-arena-4-29-2027--concerts-country-and-folk/production/7991145",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1151,31 +1128,8 @@
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkdK_ulU",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Jon Pardi Artist Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Support Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407747",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407747/Jon-Pardi-tickets-Thu-Apr-29-2027-Cross-Insurance-Arena"
   },
@@ -1195,7 +1149,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-eugene-matthew-knight-arena-5-7-2027/production/7990882",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-eugene-oregon-05-07-2027/event/0F0065819A893B22",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1244,37 +1198,9 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bkQxKix",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Jon Pardi Presale",
-        "start": "2026-12-08T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Alexandra Kay Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Sadie Bass Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Local Presale",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407754",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407754/Jon-Pardi-tickets-Fri-May-7-2027-Matthew-Knight-Arena"
   },
@@ -1294,7 +1220,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-estero-hertz-arena-6-5-2027/production/7990894",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-estero-florida-06-05-2027/event/0D006581F782E645",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1343,26 +1269,8 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b6MOm_A",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Jon Pardi Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Support Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Local Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407756",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407756/Jon-Pardi-tickets-Sat-Jun-5-2027-Hertz-Arena"
   },
@@ -1382,7 +1290,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-6-2027/production/7990916",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-hollywood-florida-06-06-2027/event/0D006583A9CAAC7E",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1431,32 +1339,9 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCtwnsX",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Casino Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Social Media Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407758",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407758/Jon-Pardi-tickets-Sun-Jun-6-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood"
   },
@@ -1476,7 +1361,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-wilkes-barre-mohegan-arena-at-casey-plaza-4-30-2027/production/7990878",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-wilkes-barre-pennsylvania-04-30-2027/event/02006582E98D189E",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1525,36 +1410,8 @@
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpeGkdtNoxr",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Jon Pardi Presale",
-        "start": "2026-12-08T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Support Presales",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Local/Promoter Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Whiskey Riff Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407751",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407751/Jon-Pardi-tickets-Fri-Apr-30-2027-Mohegan-Arena-at-Casey-Plaza"
   }

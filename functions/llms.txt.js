@@ -280,7 +280,7 @@ export const onRequestGet = withEdgeCache(async function llmsHandler({ request, 
   const artistNameBySlug = new Map(artists.map((artist) => [artist.slug, artist.name]));
   const eventPages = await loadIndexedEventPages(env, `${requestUrl.protocol}//${requestUrl.host}`, artistNameBySlug);
   const eventLines = eventPages.map((page) =>
-    linkLine(origin, page.path, page.name, "Checked ticket links for this one date, with each ticket site's listed-price snapshot where one is available.")
+    linkLine(origin, page.path, page.name)
   );
   const artistCityLines = locations.artistCities.map((entry) =>
     linkLine(
@@ -420,6 +420,8 @@ ${venueLines.join("\n")}
 ${artistCityLines.length ? artistCityLines.join("\n") : "- No qualifying artist-city pages are currently active."}
 ${eventLines.length ? `
 ## Individual event pages
+
+Each page covers one date: checked ticket links, with each ticket site's listed-price snapshot where one is available.
 
 ${eventLines.join("\n")}
 ` : ""}`;

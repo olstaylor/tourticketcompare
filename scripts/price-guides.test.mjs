@@ -754,6 +754,17 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
       locationChecked += 1;
     }
     assert(locationChecked > 0, "at least one location page was exercised by the edge-cache test");
+    // The home page (2026-12-11) uses the artist windows; its copy also dies at
+    // the next on-sale or show start it could list.
+    const homeMiss = await serve("/");
+    assert(homeMiss.response.status === 200 && homeMiss.response.headers.get("x-ttc-edge-cache") === "MISS" && !homeMiss.response.headers.has("x-ttc-edge-valid-until"), "the home page is rendered and stored on a miss");
+    assert(storedFor("/"), "the home render is stored");
+    {
+      const homeRenders = renders;
+      now += 30 * 1000;
+      assert((await serve("/")).response.headers.get("x-ttc-edge-cache") === "HIT" && renders === homeRenders, "the home page serves a fresh copy without rendering");
+      assert(Number(storedFor("/").headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), "the home copy expires no later than its earliest price snapshot");
+    }
     now = Date.parse("2026-08-09T09:00:00Z") + 0;
     const unknown = await serve("/artists/not-an-artist/ticket-prices");
     assert(unknown.response.status !== 200 && !storedFor("/artists/not-an-artist/ticket-prices"), "a non-200 guide response is never stored");

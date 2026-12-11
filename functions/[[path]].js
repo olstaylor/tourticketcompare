@@ -9994,6 +9994,11 @@ const ARTIST_PAGE_EDGE_PATH = /^\/artists\/[a-z0-9-]+$/;
 // took 3-11 s to first byte) use the artist windows. They price every date they
 // list (priceCandidates), so the same validity bound covers them.
 const LOCATION_PAGE_EDGE_PATH = /^\/(?:cities|venues)\/[a-z0-9-]+$/;
+// The home page (2026-12-11, Google recovery plan: ~2 s to first byte, almost
+// all of it render CPU) uses the artist windows too. Besides its priced picks
+// it lists on-sale times and upcoming dates, so its copy also dies at the next
+// public on-sale or show start anywhere in the events file (edgeHomeValidUntil).
+const HOME_PAGE_EDGE_PATH = /^\/$/;
 const ARTIST_PAGE_EDGE_FRESH_SECONDS = 60;
 const ARTIST_PAGE_EDGE_STALE_SECONDS = 300;
 const EDGE_RENDERED_AT_HEADER = "X-TTC-Rendered-At";
@@ -10052,15 +10057,28 @@ const EDGE_CACHE_CODE_VERSION = "2026-10-05";
 // renders once rather than once per request.
 const EDGE_REFRESHES_IN_FLIGHT = new Map();
 
+function edgeHomeValidUntil(pricedShows, events, now = Date.now()) {
+  const priced = edgeValidUntilFor(pricedShows);
+  if (priced === null) return null;
+  let until = priced;
+  for (const event of events) {
+    const starts = showStartMs(event);
+    if (Number.isFinite(starts) && starts > now) until = Math.min(until, starts);
+    const onsale = Date.parse(event?.public_onsale_at || "");
+    if (Number.isFinite(onsale) && onsale > now) until = Math.min(until, onsale);
+  }
+  return until;
+}
+
 function edgeWindowsFor(pathname) {
-  return ARTIST_PAGE_EDGE_PATH.test(pathname) || LOCATION_PAGE_EDGE_PATH.test(pathname)
+  return ARTIST_PAGE_EDGE_PATH.test(pathname) || LOCATION_PAGE_EDGE_PATH.test(pathname) || HOME_PAGE_EDGE_PATH.test(pathname)
     ? { fresh: ARTIST_PAGE_EDGE_FRESH_SECONDS, stale: ARTIST_PAGE_EDGE_STALE_SECONDS }
     : { fresh: PRICE_GUIDE_EDGE_FRESH_SECONDS, stale: PRICE_GUIDE_EDGE_STALE_SECONDS };
 }
 
 function edgeCacheFor(request, url) {
   if (request.method !== "GET") return null;
-  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname) && !LOCATION_PAGE_EDGE_PATH.test(url.pathname)) return null;
+  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname) && !LOCATION_PAGE_EDGE_PATH.test(url.pathname) && !HOME_PAGE_EDGE_PATH.test(url.pathname)) return null;
   const cache = globalThis.caches?.default;
   return cache ? cache : null;
 }
@@ -10321,6 +10339,7 @@ async function renderRequest(context) {
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
     if (route.type === "price-guide" || route.type === "artist" || route.type === "city" || route.type === "venue") edgeValidUntil = edgeValidUntilFor(pricedShows);
+    else if (route.path === "/") edgeValidUntil = edgeHomeValidUntil(pricedShows, events);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
     renderEvents = events.map((event) => {
       const priced = pricedById.get(String(event?.id || ""));

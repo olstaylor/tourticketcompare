@@ -406,6 +406,37 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(!/USD|Cheapest/.test(unpriced.title + unpriced.description), "no snapshot, no price in the title or snippet");
 }
 
+// UK line on a multi-country guide (GSC 28 Nov 2026: UK/London price searches
+// landed on the all-countries guide, whose first table starts elsewhere). It
+// restates only the page's own UK rows, in their own currency; a UK-only or
+// US-only guide, or one UK date, never gets it.
+{
+  const slug = "trans-siberian-orchestra";
+  const name = "Trans-Siberian Orchestra";
+  const mixed = EVENTS.slice(0, 6).map((show, index) => ({
+    ...show, id: `tso-uk-${index}`, artist_slug: slug, artist_name: name, event_name: `${name}: Fixture`,
+    ...(index < 3
+      ? { city: "Chicago", country: "United States", timezone: "America/Chicago", datetime_iso: `2026-09-${11 + index}T18:00:00Z` }
+      : { city: "London", country: "United Kingdom", timezone: "Europe/London", datetime_iso: `2026-09-${20 + index}T18:00:00Z` })
+  }));
+  const priceRows = mixed.flatMap((show, index) => [
+    snapshot(show.id, "vivid-seats", 90 + index * 10, index < 3 ? "USD" : "GBP")
+  ]);
+  const page = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed, dbOptions: { priceRows } });
+  assert(page.status === 200, "the mixed-country guide renders");
+  const line = text((page.main.match(/<p[^>]*id="priceGuideUk"[\s\S]*?<\/p>/) || [])[0] || "");
+  assert(line.includes("UK dates:") && line.includes("3 dates in London"), `the UK line counts the UK dates (got ${line})`);
+  assert(line.includes("Of 3 UK dates with a listed price, the lowest is GBP 120 on Vivid Seats"), `it states the UK lowest in its own currency (got ${line})`);
+  assert(line.includes("checked") && line.includes("fees not confirmed"), "it carries the checked time and the fee caveat");
+  assert(!line.includes("USD"), "no US price or conversion in the UK line");
+  const single = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed.slice(0, 4), dbOptions: { priceRows } });
+  assert(!single.html.includes('id="priceGuideUk"'), "a single UK date never gets the line");
+  const ukOnly = await render(GUIDE_PATH);
+  assert(!ukOnly.html.includes('id="priceGuideUk"'), "a UK-only guide never gets the line");
+  const usOnly = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed.slice(0, 3), dbOptions: { priceRows } });
+  assert(!usOnly.html.includes('id="priceGuideUk"'), "a US-only guide never gets the line");
+}
+
 {
   const page = await render(GUIDE_PATH);
   assert(page.status === 200, "an approved guide renders");

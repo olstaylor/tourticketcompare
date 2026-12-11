@@ -4336,6 +4336,32 @@ function renderPriceGuideLinksHtml(entries, { id, heading, intro, footer = "" })
     .join("")}</div>${footer}</section>`;
 }
 
+// One line for UK visitors on a multi-country price guide. Search impressions
+// for "<artist> uk/london ticket prices" (GSC 28 Nov 2026) landed on the
+// all-countries guide, whose opening table starts in another country. This
+// points them to the UK dates and states the lowest listed price among them,
+// built from the same rows and checked-time rule as the rest of the page. No
+// price is typed here, no currency is converted, and it renders only when two
+// or more UK dates share a listed currency (cheapestAcrossDates).
+function renderPriceGuideUkLine(artist, guide, rowById, indexableCitySlugs) {
+  const cities = (guide.cities || []).filter((city) => normalizeCountry(city.country) === "United Kingdom");
+  const otherCountry = (guide.cities || []).some((city) => normalizeCountry(city.country) !== "United Kingdom");
+  if (!cities.length || !otherCountry) return "";
+  const rows = cities.flatMap((city) => city.shows.map((show) => rowById.get(show.id)).filter(Boolean));
+  const pick = cheapestAcrossDates(rows)[0];
+  if (!pick) return "";
+  const pickCity = cities.find((city) => city.shows.some((show) => show.id === pick.row.showId));
+  const dateCount = cities.reduce((sum, city) => sum + city.shows.length, 0);
+  const where = cities.map((city) => city.label).join(", ");
+  const links = cities
+    .filter((city) => indexableCitySlugs.has(city.slug))
+    .map((city) => anchor(`All ${artist.name} dates in ${city.city}`, `/artists/${artist.slug}/tickets/${city.slug}`, "text-link"))
+    .join(" ");
+  return `<p class="muted" id="priceGuideUk"><strong>UK dates:</strong> ${escapeHtml(
+    `${dateCount} ${dateCount === 1 ? "date" : "dates"} in ${where}. Of ${pick.pricedDates} UK dates with a listed price, the lowest is ${formatServerPrice(pick.lane.price, pick.lane.currency)} on ${pick.lane.name} for ${formatShowDateServer(pick.row.datetimeISO, pick.row.timezone)}${pickCity ? ` in ${pickCity.city}` : ""}, checked ${formatServerSnapshotTime(pick.lane.fetchedAt)}. Prices are shown in the currency the site lists, fees not confirmed.`
+  )}${links ? ` ${links}` : ""}</p>`;
+}
+
 function renderPriceGuideBody(route, events, env) {
   const artist = route.artist;
   const guide = route.guide;
@@ -4355,7 +4381,7 @@ function renderPriceGuideBody(route, events, env) {
     route.yearLabel ? ` for ${escapeHtml(route.yearLabel)}` : ""
   }</h1><p class="lead">${escapeHtml(
     currentAnswer
-  )}</p>${nextDatesHtml}${renderArtistPresaleLinkHtml(artist, deriveArtistPresales(events, artist.slug))}${renderCityReportLinkHtml(artist, route.cityReport)}<p>${escapeHtml(
+  )}</p>${nextDatesHtml}${renderPriceGuideUkLine(artist, guide, rowById, route.indexableCitySlugs || new Set())}${renderArtistPresaleLinkHtml(artist, deriveArtistPresales(events, artist.slug))}${renderCityReportLinkHtml(artist, route.cityReport)}<p>${escapeHtml(
     `${guide.showCount} upcoming ${guide.showCount === 1 ? "date" : "dates"} in ${guide.cityCount} ${guide.cityCount === 1 ? "city" : "cities"}${
       range ? ` (${range})` : ""
     }. These are resale listings, not face value.`

@@ -63,6 +63,8 @@ const ALLOWED_EVENTS = new Set([
   "provider_click",
   "show_filter",
   "event_expand",
+  "plan_module_view",
+  "plan_module_click",
   "web_vitals"
 ]);
 
@@ -99,7 +101,9 @@ const SAFE_METADATA_KEYS = new Set([
   // the badged lane was clicked, "other" for another lane on that date.
   "lowestListed",
   // Seller-order test (2026-11-20): which order the date's buttons used.
-  "orderArm"
+  "orderArm",
+  // "Plan your concert" module id (hotels).
+  "planModule"
 ]);
 
 export function sanitizeMetadata(value) {

@@ -14,6 +14,9 @@ pages_build_output_dir = "public"
 cpu_ms = 10000
 
 [vars]
+# "Plan your concert" hotels experiment (2026-12-09). Renders only when this is
+# "true" AND the STAY22_AID secret is set. Set to "false" to switch it off.
+PLAN_HOTELS_ENABLED = "false"
 MOCK_MODE = "false"
 ALLOW_MOCK_PRICES = "false"
 CACHE_TTL_MINUTES = "60"

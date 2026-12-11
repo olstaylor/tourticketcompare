@@ -4,7 +4,7 @@ seo_title: "Gracie Abrams tour prices by city"
 description: "Gracie Abrams listed prices by city from StubHub International, TicketNetwork and Vivid Seats, captured 2026-11-07, with 30-day moves and listings to check."
 summary: "The western dates carry the lowest listed prices captured on 2026-11-07, led by Oakland, and most figures moved down over the previous 30 days."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [gracie-abrams]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

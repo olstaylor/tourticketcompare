@@ -687,7 +687,7 @@
       "summary": "The western dates carry the lowest listed prices captured on 2026-11-07, led by Oakland, and most figures moved down over the previous 30 days.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -787,7 +787,7 @@
       "summary": "Listed prices from 2026-11-07 for one Hans Zimmer date per city, how they moved over 30 days, and two unusually low Orlando listings to check before relying on them.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1074,7 +1074,7 @@
       "summary": "Each ticket site's lowest listed Niall Horan prices by city, captured 2026-11-07, with how those listings moved over the previous 30 days.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1259,7 +1259,7 @@
       "summary": "On 2026-11-07, the lowest Vivid Seats figure for any Riley Green date here was USD 67 in Tulsa, and the lowest TicketNetwork figure was USD 82, shared by Seattle, Tulsa and Wichita. Edmonton and Calgary listings moved down over 30 days, and Eugene and Greenville moved up.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2110,7 +2110,7 @@
       "summary": "Houston had the lowest listed prices from StubHub International and TicketNetwork in the 2026-11-02 check. London and Minneapolis listings moved down over 30 days, and Indianapolis listings moved up.",
       "datePublished": "2026-11-02",
       "dateModified": "2026-11-02",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2291,7 +2291,7 @@
       "summary": "When checked on 2026-11-02, each ticket site's lowest listed price across these seven dates was for London or Seattle. Oakland and Sacramento listings moved down over 30 days, and Inglewood moved up.",
       "datePublished": "2026-11-02",
       "dateModified": "2026-11-02",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -4787,14 +4787,14 @@
   ],
   "tags": [
     {
-      "slug": "tour-buying",
-      "label": "Tour Buying",
-      "postCount": 35
-    },
-    {
       "slug": "tour-data",
       "label": "Tour Data",
       "postCount": 30
+    },
+    {
+      "slug": "tour-buying",
+      "label": "Tour Buying",
+      "postCount": 29
     },
     {
       "slug": "ticket-prices",

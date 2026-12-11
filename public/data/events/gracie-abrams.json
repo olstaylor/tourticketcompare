@@ -457,11 +457,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8002240",
-        "url": "https://www.ticketnetwork.com/en/p/8002240",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107198462",
@@ -481,7 +481,7 @@
     "ticketmaster_discovery_event_id": "17k8v0G65839WDS",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002240",
+    "ticketnetwork_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-glendale-tickets-12-10-2026/event/107198462",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002240/Gracie-Abrams-tickets-Thu-Dec-10-2026-Desert-Diamond-Arena",
     "organizer_names": [
@@ -541,7 +541,7 @@
         "event_id": "8002241",
         "url": "https://www.ticketnetwork.com/en/p/8002241",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -623,7 +623,7 @@
         "event_id": "8002242",
         "url": "https://www.ticketnetwork.com/en/p/8002242",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -712,7 +712,7 @@
         "event_id": "8002243",
         "url": "https://www.ticketnetwork.com/en/p/8002243",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -801,7 +801,7 @@
         "event_id": "8002244",
         "url": "https://www.ticketnetwork.com/en/p/8002244",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -890,7 +890,7 @@
         "event_id": "8002270",
         "url": "https://www.ticketnetwork.com/en/p/8002270",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -979,7 +979,7 @@
         "event_id": "8002271",
         "url": "https://www.ticketnetwork.com/en/p/8002271",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1068,7 +1068,7 @@
         "event_id": "8002272",
         "url": "https://www.ticketnetwork.com/en/p/8002272",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1157,7 +1157,7 @@
         "event_id": "8002273",
         "url": "https://www.ticketnetwork.com/en/p/8002273",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1246,7 +1246,7 @@
         "event_id": "8002274",
         "url": "https://www.ticketnetwork.com/en/p/8002274",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1335,7 +1335,7 @@
         "event_id": "8002275",
         "url": "https://www.ticketnetwork.com/en/p/8002275",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1424,7 +1424,7 @@
         "event_id": "8002276",
         "url": "https://www.ticketnetwork.com/en/p/8002276",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1513,7 +1513,7 @@
         "event_id": "8002277",
         "url": "https://www.ticketnetwork.com/en/p/8002277",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1601,7 +1601,7 @@
         "event_id": "8002278",
         "url": "https://www.ticketnetwork.com/en/p/8002278",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1821,7 +1821,7 @@
         "event_id": "8002281",
         "url": "https://www.ticketnetwork.com/en/p/8002281",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1910,7 +1910,7 @@
         "event_id": "8002282",
         "url": "https://www.ticketnetwork.com/en/p/8002282",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1999,7 +1999,7 @@
         "event_id": "8002283",
         "url": "https://www.ticketnetwork.com/en/p/8002283",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2087,7 +2087,7 @@
         "event_id": "8002284",
         "url": "https://www.ticketnetwork.com/en/p/8002284",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2175,7 +2175,7 @@
         "event_id": "8002285",
         "url": "https://www.ticketnetwork.com/en/p/8002285",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2264,7 +2264,7 @@
         "event_id": "8002286",
         "url": "https://www.ticketnetwork.com/en/p/8002286",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2353,7 +2353,7 @@
         "event_id": "8002287",
         "url": "https://www.ticketnetwork.com/en/p/8002287",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2442,7 +2442,7 @@
         "event_id": "8002288",
         "url": "https://www.ticketnetwork.com/en/p/8002288",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2531,7 +2531,7 @@
         "event_id": "8002289",
         "url": "https://www.ticketnetwork.com/en/p/8002289",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2615,7 +2615,7 @@
         "event_id": "8002290",
         "url": "https://www.ticketnetwork.com/en/p/8002290",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2699,7 +2699,7 @@
         "event_id": "8002291",
         "url": "https://www.ticketnetwork.com/en/p/8002291",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2787,7 +2787,7 @@
         "event_id": "8002292",
         "url": "https://www.ticketnetwork.com/en/p/8002292",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2875,7 +2875,7 @@
         "event_id": "8002293",
         "url": "https://www.ticketnetwork.com/en/p/8002293",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2964,7 +2964,7 @@
         "event_id": "8002294",
         "url": "https://www.ticketnetwork.com/en/p/8002294",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3053,7 +3053,7 @@
         "event_id": "8002295",
         "url": "https://www.ticketnetwork.com/en/p/8002295",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3142,7 +3142,7 @@
         "event_id": "8002296",
         "url": "https://www.ticketnetwork.com/en/p/8002296",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3231,7 +3231,7 @@
         "event_id": "8018180",
         "url": "https://www.ticketnetwork.com/en/p/8018180",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3312,7 +3312,7 @@
         "event_id": "8018181",
         "url": "https://www.ticketnetwork.com/en/p/8018181",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3393,7 +3393,7 @@
         "event_id": "8002339",
         "url": "https://www.ticketnetwork.com/en/p/8002339",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3476,7 +3476,7 @@
         "event_id": "8018170",
         "url": "https://www.ticketnetwork.com/en/p/8018170",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3559,7 +3559,7 @@
         "event_id": "8018184",
         "url": "https://www.ticketnetwork.com/en/p/8018184",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3649,7 +3649,7 @@
         "event_id": "8002354",
         "url": "https://www.ticketnetwork.com/en/p/8002354",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3732,7 +3732,7 @@
         "event_id": "8002355",
         "url": "https://www.ticketnetwork.com/en/p/8002355",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3815,7 +3815,7 @@
         "event_id": "8002356",
         "url": "https://www.ticketnetwork.com/en/p/8002356",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3898,7 +3898,7 @@
         "event_id": "8002358",
         "url": "https://www.ticketnetwork.com/en/p/8002358",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3974,7 +3974,7 @@
         "event_id": "8018171",
         "url": "https://www.ticketnetwork.com/en/p/8018171",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4055,7 +4055,7 @@
         "event_id": "8018172",
         "url": "https://www.ticketnetwork.com/en/p/8018172",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4136,7 +4136,7 @@
         "event_id": "8018173",
         "url": "https://www.ticketnetwork.com/en/p/8018173",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4217,7 +4217,7 @@
         "event_id": "8018174",
         "url": "https://www.ticketnetwork.com/en/p/8018174",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4298,7 +4298,7 @@
         "event_id": "8018175",
         "url": "https://www.ticketnetwork.com/en/p/8018175",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4379,7 +4379,7 @@
         "event_id": "8018168",
         "url": "https://www.ticketnetwork.com/en/p/8018168",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4460,7 +4460,7 @@
         "event_id": "8018169",
         "url": "https://www.ticketnetwork.com/en/p/8018169",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -4541,7 +4541,7 @@
         "event_id": "8018182",
         "url": "https://www.ticketnetwork.com/en/p/8018182",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4616,7 +4616,7 @@
         "event_id": "8018183",
         "url": "https://www.ticketnetwork.com/en/p/8018183",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4691,7 +4691,7 @@
         "event_id": "8002348",
         "url": "https://www.ticketnetwork.com/en/p/8002348",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4774,7 +4774,7 @@
         "event_id": "8018186",
         "url": "https://www.ticketnetwork.com/en/p/8018186",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4857,7 +4857,7 @@
         "event_id": "8352467",
         "url": "https://www.ticketnetwork.com/en/p/8352467",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

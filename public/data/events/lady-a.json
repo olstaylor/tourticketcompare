@@ -48,11 +48,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8034628",
-        "url": "https://www.ticketnetwork.com/en/p/8034628",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8034628",
@@ -65,7 +65,7 @@
     "ticketmaster_discovery_event_id": "vvG1fZ_GKAW2VW",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8034628",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8034628/Lady-A-Country-Group-tickets-Thu-Dec-10-2026-Northfield-Park-Racino-Center-Stage",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -133,7 +133,7 @@
         "event_id": "8034630",
         "url": "https://www.ticketnetwork.com/en/p/8034630",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -205,7 +205,7 @@
         "event_id": "8034030",
         "url": "https://www.ticketnetwork.com/en/p/8034030",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -275,7 +275,7 @@
         "event_id": "8034631",
         "url": "https://www.ticketnetwork.com/en/p/8034631",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -368,7 +368,7 @@
         "event_id": "8042192",
         "url": "https://www.ticketnetwork.com/en/p/8042192",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -438,7 +438,7 @@
         "event_id": "8034632",
         "url": "https://www.ticketnetwork.com/en/p/8034632",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -516,7 +516,7 @@
         "event_id": "8034649",
         "url": "https://www.ticketnetwork.com/en/p/8034649",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

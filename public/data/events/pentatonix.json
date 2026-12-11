@@ -1506,11 +1506,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107476106",
-        "url": "https://www.stubhub.ie/pentatonix-atlanta-tickets-12-10-2026/event/107476106",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_8pzYI3R",
@@ -1518,7 +1518,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184432/Pentatonix-tickets-Thu-Dec-10-2026-State-Farm-Arena-GA",
-    "stubhub_international_url": "https://www.stubhub.ie/pentatonix-atlanta-tickets-12-10-2026/event/107476106",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1735,7 +1735,7 @@
         "event_id": "107476107",
         "url": "https://www.stubhub.ie/pentatonix-austin-tickets-12-15-2026/event/107476107",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1824,7 +1824,7 @@
         "event_id": "107469566",
         "url": "https://www.stubhub.ie/pentatonix-fort-worth-tickets-12-16-2026/event/107469566",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1975,7 +1975,7 @@
         "event_id": "107469567",
         "url": "https://www.stubhub.ie/pentatonix-glendale-tickets-12-19-2026/event/107469567",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -2150,7 +2150,7 @@
         "event_id": "107469569",
         "url": "https://www.stubhub.ie/pentatonix-inglewood-tickets-12-22-2026/event/107469569",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

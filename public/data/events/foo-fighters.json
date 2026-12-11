@@ -2344,7 +2344,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "Z7r9jZ1AAAI_M",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/sandy-utah-america-first-field-2027-08-14-5-30-pm/concert/18838709",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_M",
@@ -2360,11 +2360,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18838709,
+        "url": "https://seatgeek.com/foo-fighters-tickets/sandy-utah-america-first-field-2027-08-14-5-30-pm/concert/18838709",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

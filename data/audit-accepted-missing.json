@@ -18,6 +18,12 @@
       "decided_by": "Claude, under Ollie's 2026-11-17 delegation while away",
       "decided_on": "2026-11-18",
       "reason": "TM returns 404 but the Vivid Seats and TicketNetwork pages for this date still resolve in the audit (SeatGeek is WAF-blocked, so inconclusive); keep live with resale links until a provider link fails or TM confirms a cancellation. Revisit if the audit flags a dead provider URL."
+    },
+    {
+      "id": "tm-mico-2027-manchester-g5vhz_flmnkjc",
+      "decided_by": "Claude, on the project coordinator's instruction (confirm with Ollie)",
+      "decided_on": "2026-12-11",
+      "reason": "TM returns 404 for the Manchester Academy listing; TM now lists MICO IN:BETWEEN TOUR on 2027-02-01 at the O2 Ritz Manchester under a different ID, but Vivid Seats and StubHub Ireland still name Manchester Academy, so the venue evidence conflicts and it is unproven to be the same show. Keep live with resale links. Recheck by 2026-12-18; if the resale sites move to the O2 Ritz, switch the venue and TM link."
     }
   ],
   "accepted_changed": [

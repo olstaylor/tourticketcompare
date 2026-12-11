@@ -4,7 +4,7 @@ seo_title: "Riley Green tour: cities and prices"
 description: "Riley Green listed prices by city as captured on 2026-11-07, which dates moved over 30 days, and where to compare your own date before paying."
 summary: "On 2026-11-07, the lowest Vivid Seats figure for any Riley Green date here was USD 67 in Tulsa, and the lowest TicketNetwork figure was USD 82, shared by Seattle, Tulsa and Wichita. Edmonton and Calgary listings moved down over 30 days, and Eugene and Greenville moved up."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [riley-green]
 related_guides: [how-to-read-a-ticket-listing, ticket-delivery-and-transfer-timing]

@@ -4,7 +4,7 @@ seo_title: "Lizzy McAlpine tour dates by city"
 description: "Where Lizzy McAlpine's lowest listed ticket prices sit by city, what moved over 30 days, and how to compare your own date before paying."
 summary: "Houston had the lowest listed prices from StubHub International and TicketNetwork in the 2026-11-02 check. London and Minneapolis listings moved down over 30 days, and Indianapolis listings moved up."
 date: 2026-11-02
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [lizzy-mcalpine]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

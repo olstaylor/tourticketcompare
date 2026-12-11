@@ -4,7 +4,7 @@ seo_title: "Hans Zimmer tour prices by city"
 description: "Hans Zimmer tour dates by city with each ticket site's lowest listed price on 2026-11-07, what moved over 30 days, and two Orlando listings to check."
 summary: "Listed prices from 2026-11-07 for one Hans Zimmer date per city, how they moved over 30 days, and two unusually low Orlando listings to check before relying on them."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [hans-zimmer]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

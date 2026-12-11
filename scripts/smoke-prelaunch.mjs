@@ -4374,7 +4374,14 @@ console.log("artist-city landing-page verification passed");
   assert(rawSlugs.length > 0, "blog content should contain at least one post");
   for (const slug of draftSlugs) {
     const draft = await routeResponse(`/blog/${slug}`);
-    assert(draft.response.status === 404, `draft post /blog/${slug} must not render`);
+    // A retired post (OLD_BLOG_REDIRECTS, 2026-12-11) is a draft that 301s to
+    // its replacement; every other draft has no route at all.
+    const retiredTo = routeMetadataModule.OLD_BLOG_REDIRECTS?.[`/blog/${slug}`];
+    if (retiredTo) {
+      assert(draft.response.status === 301 && (draft.response.headers.get("location") || "").endsWith(retiredTo), `retired post /blog/${slug} must redirect to ${retiredTo}`);
+    } else {
+      assert(draft.response.status === 404, `draft post /blog/${slug} must not render`);
+    }
     assert(!blogSitemap.has(`/blog/${slug}`), `draft post /blog/${slug} must not be in the sitemap`);
   }
 

@@ -437,3 +437,15 @@ export const OLD_GUIDE_REDIRECTS = {
   "/guides/avoid-overpaying-concert-tickets": "/guides/how-to-avoid-overpaying-for-concert-tickets",
   "/guides/best-time-to-buy-concert-tickets": "/guides/when-is-the-best-time-to-buy-concert-tickets"
 };
+
+// Retired blog posts (owner decision 2026-12-11): each artist had a "tour
+// guide" post and a "ticket prices by city" post with the same city-by-city
+// listed prices two weeks apart. The guide posts are drafts now and redirect to
+// the city report, which artist and price-guide pages already link
+// (findArtistCityReport). Neither post had a seller click in 60 days.
+export const OLD_BLOG_REDIRECTS = Object.fromEntries(
+  ["gracie-abrams", "hans-zimmer", "niall-horan", "riley-green", "lizzy-mcalpine", "olivia-rodrigo"].map((artist) => [
+    `/blog/${artist}-tour-guide`,
+    `/blog/${artist}-tour-ticket-prices-by-city`
+  ])
+);

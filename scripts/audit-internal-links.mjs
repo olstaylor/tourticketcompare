@@ -96,9 +96,9 @@ for (const prefix of ["/data/*", "/internal/*"]) {
 
 // ---------- legacy redirects ----------
 
-// Old guide URLs must keep redirecting to a route that still renders and is
+// Old guide and retired blog URLs must keep redirecting to a route that still renders and is
 // indexable, so retired paths never decay into 404s or noindex targets.
-for (const [from, to] of Object.entries(routeMetadataModule.OLD_GUIDE_REDIRECTS)) {
+for (const [from, to] of Object.entries({ ...routeMetadataModule.OLD_GUIDE_REDIRECTS, ...routeMetadataModule.OLD_BLOG_REDIRECTS })) {
   const { status, location } = await renderRoute(from);
   if (status < 300 || status >= 400 || !location.endsWith(to)) {
     problems.push(`redirect: ${from} should redirect to ${to} (got ${status} ${location || "no location"})`);

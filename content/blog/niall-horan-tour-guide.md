@@ -4,7 +4,7 @@ seo_title: "Niall Horan tour prices by city"
 description: "Lowest listed Niall Horan ticket prices by city on StubHub International, TicketNetwork and Vivid Seats, captured 2026-11-07, plus 30-day moves."
 summary: "Each ticket site's lowest listed Niall Horan prices by city, captured 2026-11-07, with how those listings moved over the previous 30 days."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [niall-horan]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

@@ -2,6 +2,7 @@ import {
   TRUST_ROUTES,
   GUIDE_ROUTES,
   OLD_GUIDE_REDIRECTS,
+  OLD_BLOG_REDIRECTS,
   CANONICAL_HOST,
   META_DESCRIPTION_LENGTH_LIMIT,
   TITLE_LENGTH_LIMIT,
@@ -676,6 +677,7 @@ async function deriveBlogArtistTicketRoutes(env, artistSlugs) {
 async function resolveRoute(pathname, env) {
   const path = normalizePath(pathname);
   if (OLD_GUIDE_REDIRECTS[path]) return { type: "redirect", location: OLD_GUIDE_REDIRECTS[path] };
+  if (OLD_BLOG_REDIRECTS[path]) return { type: "redirect", location: OLD_BLOG_REDIRECTS[path] };
   if (path === "/compare") return { type: "redirect", location: "/compare-concert-ticket-prices" };
   if (path === "/compare-concert-ticket-prices") {
     return { type: "comparison-hub", path, ...TRUST_ROUTES[path], priceGuideDirectory: await loadPriceGuideDirectory(env) };

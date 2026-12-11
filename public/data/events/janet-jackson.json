@@ -65,7 +65,7 @@
         "event_id": "107665901",
         "url": "https://www.stubhub.ie/janet-jackson-sunrise-tickets-12-12-2026/event/107665901",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -124,6 +124,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690079",
+        "url": "https://www.stubhub.ie/janet-jackson-tickets-abu-dhabi-saadiyat-island-30-1-2027/event/107690079",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ52Z16vboad_0",
@@ -131,6 +138,7 @@
     "status": "on-sale",
     "organizer_names": [
       "Department of Culture and Tourism of Abu Dhabi"
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/janet-jackson-tickets-abu-dhabi-saadiyat-island-30-1-2027/event/107690079"
   }
 ]

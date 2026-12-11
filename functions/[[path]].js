@@ -2885,7 +2885,7 @@ function renderHomepageTopArtists(catalog, events = []) {
     "All artists",
     "/artists",
     "text-link"
-  )}</div><p class="muted"><b>How this is ranked:</b> by the number of 2026 dates we track for each artist, past and upcoming. It is not a sales, streaming or chart ranking.</p><ol class="top-rank">${items}</ol></section>`;
+  )}</div><p class="muted"><b>How this is ranked:</b> by the number of 2026 dates tracked for each artist, past and upcoming. It is not a sales, streaming or chart ranking.</p><ol class="top-rank">${items}</ol></section>`;
 }
 
 function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {

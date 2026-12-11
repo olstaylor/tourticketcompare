@@ -452,11 +452,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7503538",
-        "url": "https://www.ticketnetwork.com/en/p/7503538",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7503538",
@@ -484,7 +484,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7503538",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7503538/Rush-tickets-Thu-Dec-10-2026-Rogers-Place",
     "stubhub_international_url": "https://www.stubhub.ie/rush-tickets-edmonton-rogers-place-12-10-2026/event/106997149"
   },
@@ -540,7 +540,7 @@
         "event_id": "7510114",
         "url": "https://www.ticketnetwork.com/en/p/7510114",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -625,7 +625,7 @@
         "event_id": "7503539",
         "url": "https://www.ticketnetwork.com/en/p/7503539",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -710,7 +710,7 @@
         "event_id": "7510406",
         "url": "https://www.ticketnetwork.com/en/p/7510406",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -802,7 +802,7 @@
         "event_id": "7756385",
         "url": "https://www.ticketnetwork.com/en/p/7756385",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -883,7 +883,7 @@
         "event_id": "7796479",
         "url": "https://www.ticketnetwork.com/en/p/7796479",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -966,7 +966,7 @@
         "event_id": "7796480",
         "url": "https://www.ticketnetwork.com/en/p/7796480",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1049,7 +1049,7 @@
         "event_id": "7752300",
         "url": "https://www.ticketnetwork.com/en/p/7752300",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1131,7 +1131,7 @@
         "event_id": "7763826",
         "url": "https://www.ticketnetwork.com/en/p/7763826",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1213,7 +1213,7 @@
         "event_id": "7756291",
         "url": "https://www.ticketnetwork.com/en/p/7756291",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1295,7 +1295,7 @@
         "event_id": "7756292",
         "url": "https://www.ticketnetwork.com/en/p/7756292",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1377,7 +1377,7 @@
         "event_id": "7785490",
         "url": "https://www.ticketnetwork.com/en/p/7785490",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1459,7 +1459,7 @@
         "event_id": "7756388",
         "url": "https://www.ticketnetwork.com/en/p/7756388",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1597,7 +1597,7 @@
         "event_id": "8357197",
         "url": "https://www.ticketnetwork.com/en/p/8357197",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1691,7 +1691,7 @@
         "event_id": "8357200",
         "url": "https://www.ticketnetwork.com/en/p/8357200",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1785,7 +1785,7 @@
         "event_id": "8357201",
         "url": "https://www.ticketnetwork.com/en/p/8357201",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1879,7 +1879,7 @@
         "event_id": "8357202",
         "url": "https://www.ticketnetwork.com/en/p/8357202",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1973,7 +1973,7 @@
         "event_id": "8357203",
         "url": "https://www.ticketnetwork.com/en/p/8357203",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2067,7 +2067,7 @@
         "event_id": "8366487",
         "url": "https://www.ticketnetwork.com/en/p/8366487",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2161,7 +2161,7 @@
         "event_id": "8366489",
         "url": "https://www.ticketnetwork.com/en/p/8366489",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2255,7 +2255,7 @@
         "event_id": "8366424",
         "url": "https://www.ticketnetwork.com/en/p/8366424",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2349,7 +2349,7 @@
         "event_id": "8366490",
         "url": "https://www.ticketnetwork.com/en/p/8366490",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2443,7 +2443,7 @@
         "event_id": "8366491",
         "url": "https://www.ticketnetwork.com/en/p/8366491",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2532,6 +2532,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414524",
+        "url": "https://www.ticketnetwork.com/en/p/8414524",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxv5j",
@@ -2574,7 +2581,8 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-06-23T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414524"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
@@ -2623,6 +2631,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414525",
+        "url": "https://www.ticketnetwork.com/en/p/8414525",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5r",
@@ -2665,7 +2680,8 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-06-25T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414525"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
@@ -2714,6 +2730,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414526",
+        "url": "https://www.ticketnetwork.com/en/p/8414526",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5x",
@@ -2756,6 +2779,7 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-06-27T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414526"
   }
 ]

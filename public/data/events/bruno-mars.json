@@ -3792,7 +3792,7 @@
         "event_id": "8245500",
         "url": "https://www.ticketnetwork.com/en/p/8245500",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3931,7 +3931,7 @@
         "event_id": "8245501",
         "url": "https://www.ticketnetwork.com/en/p/8245501",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4013,7 +4013,7 @@
         "event_id": "8245502",
         "url": "https://www.ticketnetwork.com/en/p/8245502",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4095,7 +4095,7 @@
         "event_id": "8245503",
         "url": "https://www.ticketnetwork.com/en/p/8245503",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4177,7 +4177,7 @@
         "event_id": "8397501",
         "url": "https://www.ticketnetwork.com/en/p/8397501",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4458,7 +4458,7 @@
         "event_id": "8264032",
         "url": "https://www.ticketnetwork.com/en/p/8264032",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4606,7 +4606,7 @@
         "event_id": "8264033",
         "url": "https://www.ticketnetwork.com/en/p/8264033",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5004,7 +5004,7 @@
         "event_id": "8271253",
         "url": "https://www.ticketnetwork.com/en/p/8271253",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5092,7 +5092,7 @@
         "event_id": "8244830",
         "url": "https://www.ticketnetwork.com/en/p/8244830",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5174,7 +5174,7 @@
         "event_id": "8244848",
         "url": "https://www.ticketnetwork.com/en/p/8244848",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5251,6 +5251,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8414386",
+        "url": "https://www.ticketnetwork.com/en/p/8414386",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Ae8Z_oGkSQr0wN",
@@ -5261,7 +5268,8 @@
       "LIVE NATION AUSTRALIA"
     ],
     "ticket_limit": 6,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414386"
   },
   {
     "id": "tm-bruno-mars-2027-dublin-16voz_bk3g7snxd",
@@ -5310,6 +5318,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414328",
+        "url": "https://www.ticketnetwork.com/en/p/8414328",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vOZ_bk3G7snxD",
@@ -5327,7 +5342,8 @@
         "start": "2026-12-10T10:00:00Z",
         "end": "2026-12-11T09:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414328"
   },
   {
     "id": "tm-bruno-mars-2027-edinburgh-1kuovpobga22ezl",
@@ -5376,6 +5392,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414330",
+        "url": "https://www.ticketnetwork.com/en/p/8414330",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kuOvPObGA22ezL",
@@ -5395,7 +5418,8 @@
         "start": "2026-12-10T10:00:00Z",
         "end": "2026-12-11T09:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414330"
   },
   {
     "id": "tm-bruno-mars-2027-manchester-g5dzz_b6uepvf",
@@ -5574,6 +5598,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414336",
+        "url": "https://www.ticketnetwork.com/en/p/8414336",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1ke8jzaO",
@@ -5590,7 +5621,8 @@
         "start": "2026-12-10T09:00:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414336"
   },
   {
     "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k0na7zt",
@@ -5639,6 +5671,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414340",
+        "url": "https://www.ticketnetwork.com/en/p/8414340",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZq2Z1k0Na7Zt",
@@ -5655,7 +5694,8 @@
         "start": "2026-12-10T09:00:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414340"
   },
   {
     "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kk6zk40",
@@ -5769,6 +5809,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414354",
+        "url": "https://www.ticketnetwork.com/en/p/8414354",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ1kuwOy4-",
@@ -5785,7 +5832,8 @@
         "start": "2026-12-10T09:00:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414354"
   },
   {
     "id": "tm-bruno-mars-2027-zurich-z698xzu3z1kb8-v0o",
@@ -5899,6 +5947,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414356",
+        "url": "https://www.ticketnetwork.com/en/p/8414356",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ16vGFudGo",
@@ -5915,7 +5970,8 @@
         "start": "2026-12-10T09:00:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414356"
   },
   {
     "id": "tm-bruno-mars-2027-dublin-1abzkp6gkdnypvf",
@@ -6023,6 +6079,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414334",
+        "url": "https://www.ticketnetwork.com/en/p/8414334",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_b1RiV_n",
@@ -6039,7 +6102,8 @@
         "start": "2026-12-10T11:30:00Z",
         "end": "2026-12-11T09:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414334"
   },
   {
     "id": "tm-bruno-mars-2027-munich-z698xzc2z16vz318b0",
@@ -6088,6 +6152,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414337",
+        "url": "https://www.ticketnetwork.com/en/p/8414337",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16vZ318b0",
@@ -6104,7 +6175,8 @@
         "start": "2026-12-10T10:00:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414337"
   },
   {
     "id": "tm-bruno-mars-2027-munich-z698xzc2z1kay03--",
@@ -6450,6 +6522,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414357",
+        "url": "https://www.ticketnetwork.com/en/p/8414357",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ16vaw0I0-",
@@ -6466,6 +6545,7 @@
         "start": "2026-12-10T10:15:00Z",
         "end": "2026-12-11T08:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414357"
   }
 ]

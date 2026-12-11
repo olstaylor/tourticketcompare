@@ -353,7 +353,7 @@
         "event_id": 18662696,
         "url": "https://seatgeek.com/leon-bridges-tickets/toronto-canada-scotiabank-arena-2027-04-27-7-pm/concert/18662696",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -414,7 +414,7 @@
         "event_id": 18662692,
         "url": "https://seatgeek.com/leon-bridges-tickets/new-york-new-york-madison-square-garden-2027-05-01-7-pm/concert/18662692",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3202,7 +3202,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "16006573256EF64E",
     "ticketmaster_url": "https://www.ticketmaster.com/wyep-presents-leon-bridges-the-happiness-pittsburgh-pennsylvania-04-29-2027/event/16006573256EF64E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-04-29-8-pm/concert/19036177",
     "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-pittsburgh-citizens-live-at-the-wylie-4-29-2027/production/7991442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wyep-presents-leon-bridges-the-happiness-pittsburgh-pennsylvania-04-29-2027/event/16006573256EF64E",
@@ -3218,11 +3218,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036177,
+        "url": "https://seatgeek.com/leon-bridges-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-04-29-8-pm/concert/19036177",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7991442,

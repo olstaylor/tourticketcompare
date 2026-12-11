@@ -2045,7 +2045,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006579B06CCDF8",
     "ticketmaster_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/journey-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2026-12-31-9-45-pm/concert/18996397",
     "vividseats_url": "https://www.vividseats.com/journey---rock-band-tickets-las-vegas-cosmopolitan-of-las-vegas-12-31-2026--concerts-rock/production/7953722",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/journey-las-vegas-nevada-12-31-2026/event/17006579B06CCDF8",
@@ -2061,11 +2061,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18996397,
+        "url": "https://seatgeek.com/journey-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2026-12-31-9-45-pm/concert/18996397",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7953722,

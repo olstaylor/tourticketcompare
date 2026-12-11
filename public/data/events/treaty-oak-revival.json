@@ -309,7 +309,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "02006581E4CDE680",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/newark-new-jersey-prudential-center-2027-02-19-7-pm/concert/19007627",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-newark-prudential-center-2-19-2027/production/7962333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
@@ -325,11 +325,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007627,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/newark-new-jersey-prudential-center-2027-02-19-7-pm/concert/19007627",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962333,
@@ -530,7 +530,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "07006581A7BA2C38",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/milwaukee-wisconsin-fiserv-forum-2027-04-09-7-pm/concert/19007646",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-milwaukee-fiserv-forum-4-9-2027/production/7962365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-milwaukee-wisconsin-04-09-2027/event/07006581A7BA2C38",
@@ -546,11 +546,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007646,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/milwaukee-wisconsin-fiserv-forum-2027-04-09-7-pm/concert/19007646",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962365,
@@ -637,7 +637,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "31006581E95B96C0",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/laval-canada-place-bell-2027-04-15-7-pm/concert/19007632",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-laval-place-bell-4-15-2027--concerts-country-and-folk/production/7964558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-laval-quebec-04-15-2027/event/31006581E95B96C0",
@@ -653,11 +653,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007632,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/laval-canada-place-bell-2027-04-15-7-pm/concert/19007632",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7964558,
@@ -749,7 +749,7 @@
         "event_id": 19007640,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/hamilton-canada-td-coliseum-2027-04-16-8-pm/concert/19007640",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -948,7 +948,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "0500657EA2C33467",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/noblesville-indiana-ruoff-music-center-2027-05-07-7-pm/concert/19007655",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-noblesville-ruoff-music-center-5-7-2027/production/7962476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
@@ -964,11 +964,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007655,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/noblesville-indiana-ruoff-music-center-2027-05-07-7-pm/concert/19007655",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962476,
@@ -1065,7 +1065,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1B006579920168F1",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/jonesboro-arkansas-first-national-bank-arena-2027-05-13-7-pm/concert/19007637",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-jonesboro-first-national-bank-arena-5-13-2027--concerts-country-and-folk/production/7964564",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
@@ -1081,11 +1081,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007637,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/jonesboro-arkansas-first-national-bank-arena-2027-05-13-7-pm/concert/19007637",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7964564,
@@ -1172,7 +1172,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1B00658195DF69D6",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/rogers-arkansas-walmart-amp-2027-05-14-7-pm/concert/19007641",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-rogers-walmart-amp-5-14-2027/production/7962490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-rogers-arkansas-05-14-2027/event/1B00658195DF69D6",
@@ -1188,11 +1188,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007641,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/rogers-arkansas-walmart-amp-2027-05-14-7-pm/concert/19007641",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962490,
@@ -1288,7 +1288,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "11006581A7C3736A",
     "ticketmaster_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/saskatoon-canada-sasktel-centre-2027-05-28-7-pm/concert/19007642",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-saskatoon-sasktel-centre-5-28-2027--concerts-country-and-folk/production/7964566",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/treaty-oak-revival-best-behavior-world-saskatoon-saskatchewan-05-28-2027/event/11006581A7C3736A",
@@ -1304,11 +1304,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007642,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/saskatoon-canada-sasktel-centre-2027-05-28-7-pm/concert/19007642",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7964566,
@@ -1400,7 +1400,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "0F00657EFA9A87DE",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/bend-oregon-hayden-homes-amphitheater-2027-06-10-6-pm/concert/19007644",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bend-hayden-homes-amphitheater-6-10-2027/production/7962492",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bend-oregon-06-10-2027/event/0F00657EFA9A87DE",
@@ -1416,11 +1416,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007644,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/bend-oregon-hayden-homes-amphitheater-2027-06-10-6-pm/concert/19007644",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962492,
@@ -1536,7 +1536,7 @@
         "event_id": 19007653,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/george-washington-gorge-amphitheatre-2027-06-11-7-pm/concert/19007653",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1716,7 +1716,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "06006581BBC79ED0",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/grand-forks-north-dakota-alerus-center-2027-07-30-7-pm/concert/19007658",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-grand-forks-alerus-center-7-30-2027/production/7962351",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-grand-forks-north-dakota-07-30-2027/event/06006581BBC79ED0",
@@ -1732,11 +1732,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007658,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/grand-forks-north-dakota-alerus-center-2027-07-30-7-pm/concert/19007658",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962351,
@@ -1903,7 +1903,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1D006581D17F3D6C",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/hartford-connecticut-the-meadows-music-theatre-2027-08-12-8-pm/concert/19007665",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-hartford-the-meadows-music-theatre-8-12-2027/production/7966473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-hartford-connecticut-08-12-2027/event/1D006581D17F3D6C",
@@ -1919,11 +1919,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007665,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/hartford-connecticut-the-meadows-music-theatre-2027-08-12-8-pm/concert/19007665",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7966473,
@@ -2015,7 +2015,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "01006581DE08ED9E",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/gilford-new-hampshire-banknh-pavilion-2027-08-13-7-pm/concert/19007675",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-gilford-banknh-pavilion-8-13-2027/production/7963589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
@@ -2031,11 +2031,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007675,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/gilford-new-hampshire-banknh-pavilion-2027-08-13-7-pm/concert/19007675",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7963589,
@@ -2147,7 +2147,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "01006581D7BCE32C",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/bangor-maine-maine-savings-amphitheater-2027-08-14-7-pm/concert/19007677",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
@@ -2163,11 +2163,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007677,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/bangor-maine-maine-savings-amphitheater-2027-08-14-7-pm/concert/19007677",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962762,
@@ -2270,7 +2270,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "2D006581E41B1889",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-09-16-7-pm/concert/19007681",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-9-16-2027/production/7962588",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-raleigh-north-carolina-09-16-2027/event/2D006581E41B1889",
@@ -2286,11 +2286,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007681,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-09-16-7-pm/concert/19007681",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962588,
@@ -2387,7 +2387,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "2D006581A4398857",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/charleston-south-carolina-credit-one-stadium-2027-09-23-6-30-pm/concert/19007682",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-charleston-credit-one-stadium-9-23-2027/production/7962584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
@@ -2403,11 +2403,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007682,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/charleston-south-carolina-credit-one-stadium-2027-09-23-6-30-pm/concert/19007682",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962584,
@@ -2498,7 +2498,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "1E006581BD50691B",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-10-02-7-pm/concert/19007683",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-albuquerque-first-financial-credit-union-amphitheater-10-2-2027/production/7962590",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-albuquerque-new-mexico-10-02-2027/event/1E006581BD50691B",
@@ -2514,11 +2514,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007683,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-10-02-7-pm/concert/19007683",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962590,

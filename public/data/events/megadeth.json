@@ -163,19 +163,19 @@
     "venue": "Motorpoint Arena Nottingham",
     "datetime_iso": "2027-03-12T18:00:00Z",
     "tour_name": "Breakout: Hibernation Of The Nations Europe Tour 2027",
-    "ticketmaster_event_id": "350064F799283961",
-    "ticketmaster_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/350064F799283961",
+    "ticketmaster_event_id": "35006585EFF4DD0F",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/35006585EFF4DD0F",
     "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-nottingham-motorpoint-arena---nottingham-3-12-2027--concerts-hard-rock/production/7375141",
     "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/350064F799283961",
-    "last_verified_at": "2026-11-07",
+    "source_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/35006585EFF4DD0F",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
-        "event_id": "350064F799283961",
-        "discovery_event_id": "17u8v0G62r_1dP-",
-        "url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/350064F799283961",
+        "event_id": "35006585EFF4DD0F",
+        "discovery_event_id": "1AgZkpAGkdRWuV2",
+        "url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-nottingham-12-03-2027/event/35006585EFF4DD0F",
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
@@ -223,7 +223,7 @@
         "availability_status": "listed"
       }
     },
-    "ticketmaster_discovery_event_id": "17u8v0G62r_1dP-",
+    "ticketmaster_discovery_event_id": "1AgZkpAGkdRWuV2",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8179324",

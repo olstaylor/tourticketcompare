@@ -1,5 +1,5 @@
 {
-  "_note": "Ticketmaster events the owner has decided to keep live although Discovery returns 404/410. The daily audit lists them as accepted instead of a current finding. Add an entry only on an explicit owner decision; remove it to put the event back under review.",
+  "_note": "Ticketmaster events the owner has decided to keep live although Discovery returns 404/410. The daily audit lists them as accepted instead of a current finding. Add an entry only on an explicit owner decision; remove it to put the event back under review. accepted_changed lists TM date/venue/status differences the owner has decided to keep as-is; an entry matches only the exact TM value listed, so a later change in TM is a finding again.",
   "accepted": [
     {
       "id": "tm-tame-impala-2027-tlajomulco-de-zuniga-g5dvz_pmifp7m",
@@ -18,6 +18,16 @@
       "decided_by": "Claude, under Ollie's 2026-11-17 delegation while away",
       "decided_on": "2026-11-18",
       "reason": "TM returns 404 but the Vivid Seats and TicketNetwork pages for this date still resolve in the audit (SeatGeek is WAF-blocked, so inconclusive); keep live with resale links until a provider link fails or TM confirms a cancellation. Revisit if the audit flags a dead provider URL."
+    }
+  ],
+  "accepted_changed": [
+    {
+      "id": "tm-yacht-rock-revue-2027-chicago-vv178z_3gkmzl562",
+      "field": "datetime_iso",
+      "remote": "2027-06-26",
+      "decided_by": "Claude, on the project coordinator's instruction (confirm with Ollie)",
+      "decided_on": "2026-12-11",
+      "reason": "2-day pass (25-26 Jun 2027); the pass starts on 25 Jun, which SeatGeek also shows. TM now dates it 26 Jun, the second day. Keep 25 Jun."
     }
   ]
 }

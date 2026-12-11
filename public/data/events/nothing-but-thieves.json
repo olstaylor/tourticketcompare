@@ -322,19 +322,19 @@
     "venue": "Motorpoint Arena Nottingham",
     "datetime_iso": "2027-02-04T18:30:00Z",
     "tour_name": "The Stray Dogs World Tour",
-    "ticketmaster_event_id": "350064B6E20A5DEF",
-    "ticketmaster_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-nottingham-04-02-2027/event/350064B6E20A5DEF",
+    "ticketmaster_event_id": "35006583865E5C58",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-the-stray-dogs-nottingham-04-02-2027/event/35006583865E5C58",
     "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/nothing-but-thieves-tickets-nottingham-motorpoint-arena---nottingham-2-4-2027/production/7114101",
     "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-nottingham-04-02-2027/event/350064B6E20A5DEF",
-    "last_verified_at": "2026-11-07",
+    "source_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-the-stray-dogs-nottingham-04-02-2027/event/35006583865E5C58",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
-        "event_id": "350064B6E20A5DEF",
-        "discovery_event_id": "17u8v0G65hxePMR",
-        "url": "https://www.ticketmaster.co.uk/nothing-but-thieves-nottingham-04-02-2027/event/350064B6E20A5DEF",
+        "event_id": "35006583865E5C58",
+        "discovery_event_id": "16gZkpd-PZA2kuka",
+        "url": "https://www.ticketmaster.co.uk/nothing-but-thieves-the-stray-dogs-nottingham-04-02-2027/event/35006583865E5C58",
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
@@ -382,7 +382,7 @@
         "availability_status": "listed"
       }
     },
-    "ticketmaster_discovery_event_id": "17u8v0G65hxePMR",
+    "ticketmaster_discovery_event_id": "16gZkpd-PZA2kuka",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090588",

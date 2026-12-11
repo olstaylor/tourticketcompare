@@ -2314,7 +2314,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-17-04-2027/event/1400657E97953869",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2370,23 +2370,12 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkB9PK-t",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Preventa Banamex",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
       {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-10T20:00:00Z",
@@ -2413,7 +2402,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-18-04-2027/event/1400657E98B539E5",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2469,23 +2458,12 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcKEP",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Preventa Banamex",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
       {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-10T20:00:00Z",
@@ -3288,7 +3266,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/backstreet-boys-into-the-millennium-homecoming-tickets/1043057552?language=en-us",
-    "last_verified_at": "2026-12-06",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3344,29 +3322,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ16vvdv943",
     "timezone": "Europe/Amsterdam",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Mojo Concerts"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "BSB Army Presale",
-        "start": "2026-12-09T09:00:00Z",
-        "end": "2026-12-11T10:00:00Z"
-      },
-      {
-        "name": "Mastercard Presale",
-        "start": "2026-12-09T11:00:00Z",
-        "end": "2026-12-11T10:00:00Z"
-      },
-      {
-        "name": "MOJO Presale",
-        "start": "2026-12-10T11:00:00Z",
-        "end": "2026-12-11T10:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411981",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411981/Backstreet-Boys-tickets-Sun-Jul-4-2027-Johan-Cruijff-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-4-7-2027/event/107691238"
@@ -3910,7 +3870,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-20-04-2027/event/1400657E98B539E7",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3952,23 +3912,12 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcKEE",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Preventa Banamex",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-12-09T20:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      },
       {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-10T20:00:00Z",
@@ -4179,7 +4128,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-21-04-2027/event/1400657E98B639E9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4221,9 +4170,19 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcNEt",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
-    "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-21-4-2027/event/107689997"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-21-4-2027/event/107689997",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Venta General VIP",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-04-22T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbcsei",
@@ -4241,7 +4200,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-23-04-2027/event/1400657E98B739EC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4283,8 +4242,18 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbcSEi",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
-    "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-23-4-2027/event/107689998"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-23-4-2027/event/107689998",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-04-24T03:00:00Z"
+      }
+    ]
   }
 ]

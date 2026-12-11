@@ -2109,7 +2109,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-toronto-scotiabank-arena-2-17-2027/production/7201125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-toronto-ontario-02-17-2027/event/100064D3C8F45ABA",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2150,6 +2150,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-10T22:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2174,7 +2179,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-montreal-bell-centre-2-21-2027/production/7198935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-montreal-quebec-02-21-2027/event/310064D3BEFE88B9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2231,6 +2236,11 @@
         "name": "Forfaits VIP Packages",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-14T22:00:00Z"
+      },
+      {
+        "name": "Offre des Fêtes - Holiday Offer",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2522,7 +2532,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-baltimore-cfg-bank-arena-3-4-2027/production/7198516",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-baltimore-maryland-03-04-2027/event/150064D4C9797D4A",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2579,6 +2589,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-25T22:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [

@@ -1626,7 +1626,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-ottumwa-bridge-view-center-2-20-2027/production/8011812",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-ottumwa-iowa-02-20-2027/event/06006589DFBEDBB6",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1661,8 +1661,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpaGkdLRcmU",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "VENUWORKS CORPORATE",
       "PEPPER ENTERTAINMENT INC"
@@ -1670,14 +1669,9 @@
     "genre": "Country",
     "presales": [
       {
-        "name": "Artist Presale",
-        "start": "2026-12-10T16:05:00Z",
-        "end": "2026-12-11T04:00:00Z"
-      },
-      {
-        "name": "Local Presale",
-        "start": "2026-12-10T16:05:00Z",
-        "end": "2026-12-11T04:00:00Z"
+        "name": "VIP Package Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-02-14T04:00:00Z"
       }
     ]
   }

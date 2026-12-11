@@ -647,7 +647,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-02-12T19:30:00Z",
+    "datetime_iso": "2027-02-12T18:00:00Z",
     "tour_name": "The Stray Dogs World Tour",
     "ticketmaster_event_id": "370064B6E02347A6",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-manchester-12-02-2027/event/370064B6E02347A6",
@@ -655,7 +655,7 @@
     "vividseats_url": "https://www.vividseats.com/nothing-but-thieves-tickets-manchester-co-op-live-2-12-2027--concerts-alternative/production/7079257",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-manchester-12-02-2027/event/370064B6E02347A6",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

@@ -2729,7 +2729,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-28-2027/event/17006583EB874FC4",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2764,26 +2764,10 @@
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl-VT7",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Westgate Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",
@@ -2807,7 +2791,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-29-2027/event/17006583EB8C4FF2",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2842,26 +2826,10 @@
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlN7Tw",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Westgate Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",
@@ -2885,7 +2853,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-03-2027/event/17006583EB91500F",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2920,26 +2888,10 @@
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl04Z2",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Westgate Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",
@@ -2963,7 +2915,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-04-2027/event/17006583EB995046",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2998,26 +2950,10 @@
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlJ4vk",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Westgate Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",

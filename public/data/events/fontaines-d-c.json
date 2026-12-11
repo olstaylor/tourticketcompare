@@ -3280,7 +3280,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzro",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-11",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3322,8 +3322,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzro",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408812"
   }
 ]

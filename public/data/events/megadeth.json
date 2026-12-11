@@ -230,7 +230,10 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8179324/Megadeth-tickets-Fri-Mar-12-2027-Motorpoint-Arena-Nottingham",
     "stubhub_international_url": "https://www.stubhub.ie/megadeth-tickets-nottingham-motorpoint-arena-nottingham-12-3-2027/event/107471084",
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "organizer_names": [
+      "LIVE NATION MUSIC UK LTD"
+    ]
   },
   {
     "id": "tm-megadeth-2027-manchester-17uyv0g62wxq-cs",
@@ -817,7 +820,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-albuquerque-first-financial-credit-union-amphitheater-5-14-2027--concerts-hard-rock/production/7880165",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-albuquerque-new-mexico-05-14-2027/event/1E00656CA2B3504A",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -874,14 +877,14 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T17:00:00Z",
-        "end": "2027-04-17T04:00:00Z"
-      },
-      {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T17:00:00Z",
         "end": "2027-05-01T04:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-04-13T05:59:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373267",
@@ -997,7 +1000,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-chula-vista-north-island-credit-union-amphitheatre-5-18-2027--concerts-hard-rock/production/7880169",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-chula-vista-california-05-18-2027/event/0A006569BA2D6CAD",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1061,14 +1064,14 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T18:00:00Z",
-        "end": "2027-04-21T05:00:00Z"
-      },
-      {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T18:00:00Z",
         "end": "2027-05-05T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T19:00:00Z",
+        "end": "2027-04-21T05:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373269",
@@ -1357,7 +1360,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-west-valley-city-utah-05-24-2027/event/1E006569B5954513",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1417,6 +1420,11 @@
         "name": "Citi® Strata Elite Preferred Tickets",
         "start": "2026-11-20T17:00:00Z",
         "end": "2027-04-27T04:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-11-20T17:00:00Z",
+        "end": "2027-04-28T04:00:00Z"
       },
       {
         "name": "VIP Packages Onsale",
@@ -2052,7 +2060,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-bristow-jiffy-lube-live-6-8-2027/production/7879949",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-bristow-virginia-06-08-2027/event/1500656AAEAC9098",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2124,6 +2132,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-05-26T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T17:15:00Z",
+        "end": "2027-05-12T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373284",
@@ -2214,7 +2227,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-mansfield-xfinity-center---ma-6-12-2027/production/7880163",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-mansfield-massachusetts-06-12-2027/event/0100656BA6F0A44D",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2286,6 +2299,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-05-30T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T14:00:00Z",
+        "end": "2027-05-16T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373285",
@@ -2774,7 +2792,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-irving-pavilion-at-toyota-music-factory-6-22-2027/production/7880133",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-irving-texas-06-22-2027/event/0C00656CE352A4C3",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2838,7 +2856,7 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
+        "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-11-20T16:00:00Z",
         "end": "2027-05-26T03:00:00Z"
       },
@@ -3835,7 +3853,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-fargo-fargodome-9-22-2027/production/7880109",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-fargo-north-dakota-09-22-2027/event/060065699B4860F3",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3900,6 +3918,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T16:00:00Z",
         "end": "2027-09-09T03:00:00Z"
+      },
+      {
+        "name": "Citi Cardmember Preferred Tickets",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2027-08-27T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373316",

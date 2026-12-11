@@ -1260,7 +1260,7 @@
     "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-nashville-the-truth-4-7-2027/production/7880887",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-nashville-tennessee-04-07-2027/event/1B00656DF484C077",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1327,6 +1327,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-20T16:00:00Z",
         "end": "2027-03-31T04:55:00Z"
+      },
+      {
+        "name": "Ticketmaster Holiday Promo",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-01-01T04:00:00Z"
       }
     ]
   },

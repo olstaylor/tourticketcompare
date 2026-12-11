@@ -343,7 +343,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-dallas-american-airlines-center---tx-3-6-2027--concerts-country-and-folk/production/7973531",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -399,8 +399,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWnVH7",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -438,7 +437,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-phoenix-mortgage-matchup-center-3-11-2027--concerts-country-and-folk/production/7973533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-phoenix-arizona-03-11-2027/event/19006582BB2F5993",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494,8 +493,7 @@
     },
     "ticketmaster_discovery_event_id": "1A_ZkpeGkeD5gJK",
     "timezone": "America/Phoenix",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -503,22 +501,12 @@
     "genre": "Country",
     "presales": [
       {
-        "name": "VIP Package Onsale",
+        "name": "VIP Packages Onsale",
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-05T05:00:00Z"
       },
       {
-        "name": "Preferred Seating",
-        "start": "2026-12-10T20:00:00Z",
-        "end": "2027-03-12T04:00:00Z"
-      },
-      {
         "name": "Registration Onsale",
-        "start": "2026-12-10T20:00:00Z",
-        "end": "2027-03-12T04:00:00Z"
-      },
-      {
-        "name": "Registration Onsale Preferred Seating",
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-03-12T04:00:00Z"
       }
@@ -543,7 +531,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-vancouver-rogers-arena-3-18-2027--concerts-country-and-folk/production/7973592",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/ella-langley-the-dandelion-tour-vancouver-british-columbia-03-18-2027/event/11006582C3B48CEE",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -599,8 +587,7 @@
     },
     "ticketmaster_discovery_event_id": "1AoZkpeGkddcFSm",
     "timezone": "America/Vancouver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402533",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402533/Ella-Langley-tickets-Thu-Mar-18-2027-Rogers-Arena",
@@ -638,7 +625,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-portland-moda-center-3-19-2027--concerts-country-and-folk/production/7973535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-portland-oregon-03-19-2027/event/0F006581C3DB6054",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -694,8 +681,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b6dUUvf",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -738,7 +724,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-tacoma-tacoma-dome-3-20-2027--concerts-country-and-folk/production/7973542",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-tacoma-washington-03-20-2027/event/0F006582ADA27CD2",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -794,8 +780,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b1cIES3",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -833,7 +818,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-sacramento-golden-1-center-3-25-2027--concerts-country-and-folk/production/7973546",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-sacramento-california-03-25-2027/event/1C006582CF0B122E",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -889,8 +874,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b52esFm",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -938,7 +922,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-26-2027--concerts-country-and-folk/production/7973548",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-26-2027/event/09006582B0838E41",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -994,8 +978,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYOzyv",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T19:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -1033,7 +1016,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-inglewood-kia-forum-3-27-2027--concerts-country-and-folk/production/7973550",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-inglewood-california-03-27-2027/event/09006582B08B8E53",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1089,8 +1072,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYxzyK",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -1897,7 +1879,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-birmingham-legacy-arena-at-the-bjcc-5-21-2027--concerts-country-and-folk/production/7973580",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-birmingham-alabama-05-21-2027/event/20006582CCD8539B",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1953,15 +1935,19 @@
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGUACh",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG PRESENTS"
     ],
     "genre": "Country",
     "presales": [
       {
-        "name": "Preferred Seating Onsale",
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-14T02:00:00Z"
+      },
+      {
+        "name": "Preferred Seating",
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-05-21T02:00:00Z"
       },
@@ -1969,11 +1955,17 @@
         "name": "Registration Onsale",
         "start": "2026-12-10T20:00:00Z",
         "end": "2027-05-21T02:00:00Z"
+      },
+      {
+        "name": "Registration Onsale Preferred Seating",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-21T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402526",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402526/Ella-Langley-tickets-Fri-May-21-2027-Legacy-Arena-at-The-BJCC",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-21-2027/event/107689916"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-21-2027/event/107689916",
+    "ticket_limit": 6
   },
   {
     "id": "tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s",
@@ -2388,7 +2380,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAS_F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-11",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2430,8 +2422,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_F",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-10T21:00:00Z",
+    "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402537"
   },
   {

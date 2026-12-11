@@ -977,7 +977,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-jinks-tickets-springfield-illinois-state-fairgrounds-8-17-2027/production/8000058",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1020,11 +1020,6 @@
         "name": "Artist Pre-Sale",
         "start": "2026-12-09T16:00:00Z",
         "end": "2026-12-12T04:00:00Z"
-      },
-      {
-        "name": "4H-FFA/AG Pre-Sale",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T04:00:00Z"
       },
       {
         "name": "Main Gate Insider Pre-Sale",

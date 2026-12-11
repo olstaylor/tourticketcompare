@@ -1111,7 +1111,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-05-2027/event/19006578B074E724",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1146,22 +1146,9 @@
     },
     "ticketmaster_discovery_event_id": "1A_Zk4zGkeYqCj0",
     "timezone": "America/Phoenix",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T17:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 6,
-    "genre": "R&B",
-    "presales": [
-      {
-        "name": "Fan Club Presale",
-        "start": "2026-12-08T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "TM Presale",
-        "start": "2026-12-09T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      }
-    ]
+    "genre": "R&B"
   },
   {
     "id": "tm-boyz-ii-men-2027-chandler-1a_zk4zgkeylxq1",
@@ -1179,7 +1166,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/boyz-ii-men-chandler-arizona-03-06-2027/event/19006578B07FE74A",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1214,21 +1201,8 @@
     },
     "ticketmaster_discovery_event_id": "1A_Zk4zGkeYLXq1",
     "timezone": "America/Phoenix",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T17:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 6,
-    "genre": "R&B",
-    "presales": [
-      {
-        "name": "Fan Club Presale",
-        "start": "2026-12-08T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "TM Presale",
-        "start": "2026-12-09T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      }
-    ]
+    "genre": "R&B"
   }
 ]

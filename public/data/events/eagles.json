@@ -1205,7 +1205,7 @@
     "vividseats_url": "https://www.vividseats.com/the-eagles-tickets-las-vegas-sphere-3-26-2027/production/7945321",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-26-2027/event/1700654C9E598994",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1261,34 +1261,13 @@
     },
     "ticketmaster_discovery_event_id": "1AvjZ_fGkwrpbJf",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "On The List VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
       {
         "name": "On The List VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",
@@ -1315,7 +1294,7 @@
     "vividseats_url": "https://www.vividseats.com/the-eagles-tickets-las-vegas-sphere-3-27-2027/production/7945323",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-27-2027/event/1700654C9E6089A2",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1371,34 +1350,13 @@
     },
     "ticketmaster_discovery_event_id": "1AvjZ_fGkwrbFJx",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "On The List VIP Package Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T06:00:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-11T17:59:00Z"
-      },
       {
         "name": "On The List VIP Package Onsale",
         "start": "2026-12-11T18:00:00Z",

@@ -2045,7 +2045,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-26-2027--concerts-country-and-folk/production/7951935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-26-2027/event/0600657ED237BE71",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2094,14 +2094,14 @@
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkD3uDys",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397635",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397635/Garth-Brooks-tickets-Fri-Feb-26-2027-CHI-Health-Center-Omaha"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397635/Garth-Brooks-tickets-Fri-Feb-26-2027-CHI-Health-Center-Omaha",
+    "ticket_limit": 8
   },
   {
     "id": "tm-garth-brooks-2027-omaha-vv17bz_9gkd8ghml",
@@ -2119,7 +2119,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-omaha-chi-health-center-omaha-2-27-2027--concerts-country-and-folk/production/7951937",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-omaha-nebraska-02-27-2027/event/0600657ED0D5BB9F",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2168,14 +2168,14 @@
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkD8ghmL",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397636",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397636/Garth-Brooks-tickets-Sat-Feb-27-2027-CHI-Health-Center-Omaha"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397636/Garth-Brooks-tickets-Sat-Feb-27-2027-CHI-Health-Center-Omaha",
+    "ticket_limit": 8
   },
   {
     "id": "tm-garth-brooks-2027-boise-g5vzz_b6-jfjp",
@@ -2193,7 +2193,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-12-2027--concerts-country-and-folk/production/7961975",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2242,8 +2242,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b6-JFjp",
     "timezone": "America/Denver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T19:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2267,7 +2266,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-13-2027--concerts-country-and-folk/production/7961977",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-13-2027/event/1E006581E258885F",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2316,8 +2315,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b6xpF-L",
     "timezone": "America/Denver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T19:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],

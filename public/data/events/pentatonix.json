@@ -1456,7 +1456,7 @@
     "ticketmaster_event_id": "0E006505B8C284AF",
     "ticketmaster_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-atlanta-georgia-12-10-2026/event/0E006505B8C284AF",
     "seatgeek_url": "https://seatgeek.com/pentatonix-tickets/atlanta-georgia-state-farm-arena-1-2026-12-10-7-pm/concert/18427220",
-    "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-atlanta-state-farm-arena-12-10-2026/production/7393911",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-atlanta-georgia-12-10-2026/event/0E006505B8C284AF",
     "last_verified_at": "2026-12-04",
@@ -1478,11 +1478,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7393911,
-        "url": "https://www.vividseats.com/pentatonix-tickets-atlanta-state-farm-arena-12-10-2026/production/7393911",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1563,7 +1563,7 @@
         "event_id": 7394110,
         "url": "https://www.vividseats.com/pentatonix-tickets-north-little-rock-simmons-bank-arena-12-12-2026/production/7394110",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1637,7 +1637,7 @@
         "event_id": 7394179,
         "url": "https://www.vividseats.com/pentatonix-tickets-bossier-city-brookshire-grocery-arena-12-13-2026/production/7394179",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1707,7 +1707,7 @@
         "event_id": 7393901,
         "url": "https://www.vividseats.com/pentatonix-tickets-austin-moody-center-atx-12-15-2026/production/7393901",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1878,7 +1878,7 @@
         "event_id": 7394207,
         "url": "https://www.vividseats.com/pentatonix-tickets-lubbock-united-supermarkets-arena-12-17-2026/production/7394207",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1947,7 +1947,7 @@
         "event_id": 7394209,
         "url": "https://www.vividseats.com/pentatonix-tickets-glendale-desert-diamond-arena-12-19-2026--concerts-pop/production/7394209",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2122,7 +2122,7 @@
         "event_id": 7394183,
         "url": "https://www.vividseats.com/pentatonix-tickets-inglewood-kia-forum-12-22-2026/production/7394183",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {

@@ -2498,7 +2498,7 @@
     "ticketmaster_event_id": "17006562F58812DC",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
     "last_verified_at": "2026-12-10",
@@ -2520,11 +2520,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8023446,
+        "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2597,7 +2597,7 @@
     "ticketmaster_event_id": "17006562F58912DE",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
     "last_verified_at": "2026-12-10",
@@ -2619,11 +2619,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8023462,
+        "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2696,7 +2696,7 @@
     "ticketmaster_event_id": "17006562F58912E2",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
     "last_verified_at": "2026-12-10",
@@ -2718,11 +2718,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8023464,
+        "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

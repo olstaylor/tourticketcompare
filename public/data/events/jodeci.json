@@ -1631,10 +1631,10 @@
     "ticketmaster_event_id": "1B0064F7A66CBD33",
     "ticketmaster_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-nashville-tennessee-12-10-2026/event/1B0064F7A66CBD33",
     "seatgeek_url": "https://seatgeek.com/jodeci-tickets/nashville-tennessee-the-truth-nashville-2026-12-10-8-pm/concert/18407270",
-    "vividseats_url": "https://www.vividseats.com/jodeci-tickets-nashville-the-truth-12-10-2026/production/7353386",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-nashville-tennessee-12-10-2026/event/1B0064F7A66CBD33",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1653,11 +1653,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7353386,
-        "url": "https://www.vividseats.com/jodeci-tickets-nashville-the-truth-12-10-2026/production/7353386",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1667,34 +1667,27 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8167881",
-        "url": "https://www.ticketnetwork.com/en/p/8167881",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8167881",
         "url": "https://www.ticketliquidator.com/tickets/8167881/Jodeci-tickets-Thu-Dec-10-2026-The-Truth",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2rJh5VS",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8167881",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167881/Jodeci-tickets-Thu-Dec-10-2026-The-Truth",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "2026 Holiday Promotion",
-        "start": "2026-11-27T16:00:00Z",
-        "end": "2026-12-10T04:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "R&B"
@@ -1715,7 +1708,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-columbia-township-auditorium-12-11-2026/production/7353364",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-columbia-south-carolina-12-11-2026/event/2D0064F6E351BAA9",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1737,7 +1730,7 @@
         "event_id": 7353364,
         "url": "https://www.vividseats.com/jodeci-tickets-columbia-township-auditorium-12-11-2026/production/7353364",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1751,14 +1744,14 @@
         "event_id": "8167882",
         "url": "https://www.ticketnetwork.com/en/p/8167882",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167882",
         "url": "https://www.ticketliquidator.com/tickets/8167882/Jodeci-tickets-Fri-Dec-11-2026-Township-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1769,13 +1762,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167882/Jodeci-tickets-Fri-Dec-11-2026-Township-Auditorium",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "Ticket Deals Offer",
-        "start": "2026-11-16T15:00:00Z",
-        "end": "2026-12-10T05:00:00Z"
-      }
     ],
     "genre": "R&B"
   },
@@ -1831,14 +1817,14 @@
         "event_id": "8167883",
         "url": "https://www.ticketnetwork.com/en/p/8167883",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167883",
         "url": "https://www.ticketliquidator.com/tickets/8167883/Jodeci-tickets-Sun-Dec-13-2026-Mahaffey-Theater-At-The-Duke-Energy-Center-for-the-Arts",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1865,7 +1851,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZ3FU",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ3FU",
     "seatgeek_url": "https://seatgeek.com/jodeci-tickets/jacksonville-florida-florida-theatre-jacksonville-2026-12-15-8-pm/concert/18407288",
-    "vividseats_url": "https://www.vividseats.com/jodeci-tickets-jacksonville-florida-theatre-jacksonville-12-15-2026/production/7354377",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ3FU",
     "last_verified_at": "2026-11-07",
@@ -1887,11 +1873,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7354377,
-        "url": "https://www.vividseats.com/jodeci-tickets-jacksonville-florida-theatre-jacksonville-12-15-2026/production/7354377",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1904,14 +1890,14 @@
         "event_id": "8173206",
         "url": "https://www.ticketnetwork.com/en/p/8173206",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8173206",
         "url": "https://www.ticketliquidator.com/tickets/8173206/Jodeci-tickets-Tue-Dec-15-2026-Florida-Theatre-Jacksonville",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1941,7 +1927,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-miami-beach-fillmore-miami-beach-at-jackie-gleason-theater-12-16-2026/production/7353322",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-miami-beach-florida-12-16-2026/event/0D0064F5FAACB717",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1963,7 +1949,7 @@
         "event_id": 7353322,
         "url": "https://www.vividseats.com/jodeci-tickets-miami-beach-fillmore-miami-beach-at-jackie-gleason-theater-12-16-2026/production/7353322",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1977,14 +1963,14 @@
         "event_id": "8167884",
         "url": "https://www.ticketnetwork.com/en/p/8167884",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167884",
         "url": "https://www.ticketliquidator.com/tickets/8167884/Jodeci-tickets-Wed-Dec-16-2026-The-Fillmore-Miami-Beach-At-Jackie-Gleason-Theater",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1995,13 +1981,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8167884/Jodeci-tickets-Wed-Dec-16-2026-The-Fillmore-Miami-Beach-At-Jackie-Gleason-Theater",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-07-31T14:00:00Z",
-        "end": "2026-12-10T04:55:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "R&B"
@@ -2044,7 +2023,7 @@
         "event_id": 7353388,
         "url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-19-2026/production/7353388",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2058,14 +2037,14 @@
         "event_id": "8167885",
         "url": "https://www.ticketnetwork.com/en/p/8167885",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167885",
         "url": "https://www.ticketliquidator.com/tickets/8167885/Jodeci-tickets-Sat-Dec-19-2026-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2125,7 +2104,7 @@
         "event_id": 7465261,
         "url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-20-2026--concerts-rb/production/7465261",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2139,14 +2118,14 @@
         "event_id": "8231624",
         "url": "https://www.ticketnetwork.com/en/p/8231624",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8231624",
         "url": "https://www.ticketliquidator.com/tickets/8231624/Jodeci-tickets-Sun-Dec-20-2026-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2199,7 +2178,7 @@
         "event_id": 18407226,
         "url": "https://seatgeek.com/jodeci-tickets/san-francisco-california-the-masonic-san-francisco-2027-01-08-8-pm/concert/18407226",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2220,14 +2199,14 @@
         "event_id": "8167859",
         "url": "https://www.ticketnetwork.com/en/p/8167859",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167859",
         "url": "https://www.ticketliquidator.com/tickets/8167859/Jodeci-tickets-Fri-Jan-8-2027-The-Masonic-San-Francisco",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2281,7 +2260,7 @@
         "event_id": 18407227,
         "url": "https://seatgeek.com/jodeci-tickets/inglewood-california-youtube-theater-2027-01-09-8-pm/concert/18407227",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2302,14 +2281,14 @@
         "event_id": "8167860",
         "url": "https://www.ticketnetwork.com/en/p/8167860",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167860",
         "url": "https://www.ticketliquidator.com/tickets/8167860/Jodeci-tickets-Sat-Jan-9-2027-YouTube-Theater-at-Hollywood-Park",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2356,14 +2335,14 @@
         "event_id": 18407231,
         "url": "https://seatgeek.com/jodeci-tickets/el-cajon-california-the-magnolia-1-2027-01-10-7-pm/concert/18407231",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7751295,
         "url": "https://www.vividseats.com/jodeci-tickets-el-cajon-the-magnolia-1-10-2027/production/7751295",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2377,14 +2356,14 @@
         "event_id": "8167863",
         "url": "https://www.ticketnetwork.com/en/p/8167863",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167863",
         "url": "https://www.ticketliquidator.com/tickets/8167863/Jodeci-tickets-Sun-Jan-10-2027-The-Magnolia-Performing-Arts-Center",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2438,7 +2417,7 @@
         "event_id": 18407229,
         "url": "https://seatgeek.com/jodeci-tickets/phoenix-arizona-arizona-financial-theatre-2027-01-15-8-pm/concert/18407229",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2459,14 +2438,14 @@
         "event_id": "8165300",
         "url": "https://www.ticketnetwork.com/en/p/8165300",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8165300",
         "url": "https://www.ticketliquidator.com/tickets/8165300/Jodeci-tickets-Fri-Jan-15-2027-Arizona-Financial-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -2525,7 +2504,7 @@
         "event_id": 18407228,
         "url": "https://seatgeek.com/jodeci-tickets/ontario-california-toyota-arena-ontario-2027-01-16-8-pm/concert/18407228",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2546,14 +2525,14 @@
         "event_id": "8167861",
         "url": "https://www.ticketnetwork.com/en/p/8167861",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8167861",
         "url": "https://www.ticketliquidator.com/tickets/8167861/Jodeci-tickets-Sat-Jan-16-2027-Toyota-Arena-Ontario",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },

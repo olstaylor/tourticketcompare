@@ -15614,7 +15614,7 @@
     "country": "Australia",
     "city": "Milton",
     "venue": "Suncorp Stadium",
-    "datetime_iso": "2027-02-28T07:00:00Z",
+    "datetime_iso": "2027-02-28T06:30:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "The Romantic Tour",
     "status": "on-sale"
@@ -15626,7 +15626,7 @@
     "country": "Australia",
     "city": "Milton",
     "venue": "Suncorp Stadium",
-    "datetime_iso": "2027-03-01T07:00:00Z",
+    "datetime_iso": "2027-03-01T06:30:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "The Romantic Tour",
     "status": "on-sale"
@@ -50222,7 +50222,7 @@
     "country": "United States Of America",
     "city": "Inglewood",
     "venue": "YouTube Theater",
-    "datetime_iso": "2026-12-09T05:00:00Z",
+    "datetime_iso": "2026-12-19T05:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
     "status": "on-sale"
@@ -68390,7 +68390,7 @@
     "country": "Great Britain",
     "city": "Llangollen",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-28T15:00:00Z",
+    "datetime_iso": "2027-06-28T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -68522,7 +68522,7 @@
     "country": "Great Britain",
     "city": "Llangollen",
     "venue": "Live at Llangollen, Llangollen Pavilion",
-    "datetime_iso": "2027-06-24T15:00:00Z",
+    "datetime_iso": "2027-06-24T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -73430,7 +73430,7 @@
     "country": "Great Britain",
     "city": "Eastbourne",
     "venue": "Congress Theatre",
-    "datetime_iso": "2027-03-14T19:00:00Z",
+    "datetime_iso": "2027-03-14T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -75785,7 +75785,7 @@
     "datetime_iso": "2027-05-11T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-kansas-city-vv17bz_9gkb9epsa",
@@ -75797,7 +75797,7 @@
     "datetime_iso": "2027-05-14T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-minneapolis-vv17bz_9gkdm2cky",
@@ -75809,7 +75809,7 @@
     "datetime_iso": "2027-05-19T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-houston-g5diz_9jcdpbs",
@@ -75821,7 +75821,7 @@
     "datetime_iso": "2027-05-22T22:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-atlanta-vvg1zz_90knpdz",
@@ -75833,7 +75833,7 @@
     "datetime_iso": "2027-05-24T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-queens-g5vvz_9di-ve0",
@@ -75845,7 +75845,7 @@
     "datetime_iso": "2027-07-16T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-pittsburgh-1apzk4ygkdvsbrr",
@@ -75857,7 +75857,7 @@
     "datetime_iso": "2027-07-18T21:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob",
@@ -75869,7 +75869,7 @@
     "datetime_iso": "2027-07-20T21:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv",
@@ -75881,7 +75881,7 @@
     "datetime_iso": "2027-07-22T20:30:00Z",
     "timezone": "America/Halifax",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-montreal-1aszk4pgkdjbxsh",
@@ -75893,7 +75893,7 @@
     "datetime_iso": "2027-07-24T20:30:00Z",
     "timezone": "America/Toronto",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-boston-vv1avzk4mgkehpqrv",
@@ -75905,7 +75905,7 @@
     "datetime_iso": "2027-07-27T21:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "TAKE COVER TOUR 2027 - Platinum Tickets",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-missoula-g5vzz_9dtry6o",
@@ -75917,7 +75917,7 @@
     "datetime_iso": "2027-08-12T23:30:00Z",
     "timezone": "America/Denver",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-mountain-view-g5vyz_9nh_tji",
@@ -75929,7 +75929,7 @@
     "datetime_iso": "2027-08-17T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-mountain-view-g5vyz_9nqvreo",
@@ -75941,7 +75941,7 @@
     "datetime_iso": "2027-08-19T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-phoenix-1av0z_9gkbxluxa",
@@ -75953,7 +75953,7 @@
     "datetime_iso": "2027-08-21T00:30:00Z",
     "timezone": "America/Phoenix",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-seattle-vvg1hz_9csl13m",
@@ -75965,7 +75965,7 @@
     "datetime_iso": "2027-08-26T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "TAKE COVER TOUR 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foo-fighters-2027-portland-z7r9jz1aaai_z",
@@ -75977,7 +75977,7 @@
     "datetime_iso": "2027-08-28T00:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
@@ -76241,7 +76241,7 @@
     "datetime_iso": "2027-03-06T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -76349,7 +76349,7 @@
     "datetime_iso": "2027-04-08T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -76361,7 +76361,7 @@
     "datetime_iso": "2027-04-09T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -76373,7 +76373,7 @@
     "datetime_iso": "2027-04-10T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -76385,7 +76385,7 @@
     "datetime_iso": "2027-04-22T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -76397,7 +76397,7 @@
     "datetime_iso": "2027-04-25T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -76409,7 +76409,7 @@
     "datetime_iso": "2027-05-07T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -76421,7 +76421,7 @@
     "datetime_iso": "2027-05-08T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -76433,7 +76433,7 @@
     "datetime_iso": "2027-05-21T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -76457,7 +76457,7 @@
     "datetime_iso": "2027-06-11T23:00:00Z",
     "timezone": "America/Indiana/Indianapolis",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -76469,7 +76469,7 @@
     "datetime_iso": "2027-06-12T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Dandelion Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-chris-stapleton-2027-milwaukee-vv1a6zk4zgkdeok0f",
@@ -76886,7 +76886,7 @@
     "country": "United States Of America",
     "city": "Lake Tahoe",
     "venue": "Lake Tahoe Amphitheatre at Caesars Republic",
-    "datetime_iso": "2027-06-25T00:00:00Z",
+    "datetime_iso": "2027-06-25T01:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "Best Behavior World Tour",
     "status": "announced"
@@ -77740,6 +77740,1026 @@
     "venue": "Abraham Chavez Theatre",
     "datetime_iso": "2027-04-26T02:00:00Z",
     "timezone": "America/Denver",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-hans-zimmer-2027-vancouver-1aozkpdgkd0rqv5",
+    "artist_slug": "hans-zimmer",
+    "artist_name": "Hans Zimmer",
+    "country": "Canada",
+    "city": "Vancouver",
+    "venue": "Rogers Arena",
+    "datetime_iso": "2027-04-08T02:30:00Z",
+    "timezone": "America/Vancouver",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-alpharetta-vvg1zz_9bevaot",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Alpharetta",
+    "venue": "Ameris Bank Amphitheatre",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "20th Anniversary Tour Presented by SXM, CANN, WSRV",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-san-antonio-g5diz_b5slnaw",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "San Antonio",
+    "venue": "Aztec Theatre",
+    "datetime_iso": "2027-05-15T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-houston-g5diz_bfrgwhh",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Houston",
+    "venue": "House of Blues Houston",
+    "datetime_iso": "2027-05-17T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-uncasville-g5vvz_b2xhuhx",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Uncasville",
+    "venue": "Sun Patio at Mohegan Sun",
+    "datetime_iso": "2027-05-30T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-lexington-1apzkpegke0xpv8",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Lexington",
+    "venue": "Manchester Music Hall",
+    "datetime_iso": "2027-06-25T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-chicago-vv1k8z_b8zg7sqpb",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Chicago",
+    "venue": "The Salt Shed Outdoors (Fairgrounds)",
+    "datetime_iso": "2027-06-27T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-boston-vv177z_9gkd1lh6b",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Boston",
+    "venue": "Leader Bank Pavilion",
+    "datetime_iso": "2027-07-23T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-boston-vv177z_9gkd3zg1h",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Boston",
+    "venue": "Leader Bank Pavilion",
+    "datetime_iso": "2027-07-24T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-lewiston-g5vvz_bcw_75j",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Lewiston",
+    "venue": "Artpark Outdoor Amphitheater",
+    "datetime_iso": "2027-07-25T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcoiykj",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Asbury Park",
+    "venue": "Stone Pony Summer Stage",
+    "datetime_iso": "2027-07-31T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcotykv",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Asbury Park",
+    "venue": "Stone Pony Summer Stage",
+    "datetime_iso": "2027-08-01T22:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-hampton-beach-vv16vzkpaj4za2d628",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Hampton Beach",
+    "venue": "Hampton Beach Casino Ballroom",
+    "datetime_iso": "2027-08-04T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-hampton-beach-vv1a8vp-9gv18vc",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Hampton Beach",
+    "venue": "Hampton Beach Casino Ballroom",
+    "datetime_iso": "2027-08-05T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-wantagh-g5vvz_b3l8kks",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Wantagh",
+    "venue": "Northwell at Jones Beach Theater",
+    "datetime_iso": "2027-08-08T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-louisville-1apzkpegkduxtmd",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Louisville",
+    "venue": "Iroquois Amphitheater",
+    "datetime_iso": "2027-08-14T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-chesterfield-vv17bz_9gkdau1vk",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Chesterfield",
+    "venue": "Chesterfield Amphitheater",
+    "datetime_iso": "2027-08-15T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "20th Anniversary Tour Presented by SXM, CANN, WARH",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-san-diego-vvg1iz_b7g3yzy",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "San Diego",
+    "venue": "Humphreys Concerts By the Bay",
+    "datetime_iso": "2027-08-20T02:30:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-birmingham-1kfzvp-ega2aakz",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Birmingham",
+    "venue": "Avondale Brewing Co.",
+    "datetime_iso": "2027-08-28T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-daughtry-2027-amsterdam-z698xzbpz16v083oof",
+    "artist_slug": "daughtry",
+    "artist_name": "Daughtry",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "venue": "Melkweg",
+    "datetime_iso": "2027-06-27T17:00:00Z",
+    "timezone": "Europe/Amsterdam",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckee",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Mexico",
+    "city": "Ciudad de México",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-21T03:00:00Z",
+    "timezone": "America/Mexico_City",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkm3epv1",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-14T17:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gkm426ci",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-15T17:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-london-1adfz_9gklr65mn",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "The O2",
+    "datetime_iso": "2027-08-17T17:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1hnzw",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "country": "United States Of America",
+    "city": "Sioux Falls",
+    "venue": "Denny Sanford PREMIER Center",
+    "datetime_iso": "2027-04-17T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1wnzv",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "country": "United States Of America",
+    "city": "Sioux Falls",
+    "venue": "Denny Sanford PREMIER Center",
+    "datetime_iso": "2027-04-18T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-u2-2027-miami-vvg1vz_9aldoid",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "country": "United States Of America",
+    "city": "Miami",
+    "venue": "Hard Rock Stadium",
+    "datetime_iso": "2027-08-14T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-u2-2027-east-rutherford-k7vgf_9j014t1",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "country": "United States Of America",
+    "city": "East Rutherford",
+    "venue": "MetLife Stadium",
+    "datetime_iso": "2027-08-30T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-u2-2027-toronto-1avzz_9gkmm1hpn",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "country": "Canada",
+    "city": "Toronto",
+    "venue": "Rogers Stadium",
+    "datetime_iso": "2027-09-11T23:30:00Z",
+    "timezone": "America/Toronto",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-u2-2027-foxborough-vv177z_9gksyhppm",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "country": "United States Of America",
+    "city": "Foxborough",
+    "venue": "Gillette Stadium",
+    "datetime_iso": "2027-09-17T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-u2-2027-inglewood-vvg1iz_9gbeqow",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "country": "United States Of America",
+    "city": "Inglewood",
+    "venue": "SoFi Stadium",
+    "datetime_iso": "2027-10-06T02:30:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "The Greatest Show on Earth World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-albany-k7v17_bcbg7df73",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Albany",
+    "venue": "The Palace Theatre Albany",
+    "datetime_iso": "2027-04-15T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-wallingford-g5vvz_b5qs4v1",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Wallingford",
+    "venue": "Toyota Oakdale Theatre",
+    "datetime_iso": "2027-04-18T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-montreal-1kg8vpooga1bhwj",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "Canada",
+    "city": "Montreal",
+    "venue": "Wilfrid-Pelletier",
+    "datetime_iso": "2027-04-19T23:30:00Z",
+    "timezone": "America/Montreal",
+    "tour_name": "RIDE LONESOME TOUR - Sièges platine officiels",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-columbus-vv1aazkpegkdjhba6",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Columbus",
+    "venue": "Mershon Auditorium",
+    "datetime_iso": "2027-04-21T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-akron-vv1aazkpvgkd8bl2n",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Akron",
+    "venue": "E.J. Thomas Hall - The University of Akron",
+    "datetime_iso": "2027-04-22T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-indianapolis-vv1kfz_bg9g7tegc",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Indianapolis",
+    "venue": "Old National Centre",
+    "datetime_iso": "2027-04-24T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-cincinnati-1apzkpegkd5fttp",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Cincinnati",
+    "venue": "The Andrew J Brady Music Center",
+    "datetime_iso": "2027-04-25T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-saint-louis-vv1kbz_bk9g7lu2m",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Saint Louis",
+    "venue": "Stifel Theatre",
+    "datetime_iso": "2027-04-28T00:30:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-dallas-vvg1yz_bkhm0yw",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Dallas",
+    "venue": "Music Hall At Fair Park",
+    "datetime_iso": "2027-05-03T00:30:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-phoenix-1a_zkpdgkeligan",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Phoenix",
+    "venue": "Arizona Financial Theatre",
+    "datetime_iso": "2027-05-07T02:30:00Z",
+    "timezone": "America/Phoenix",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-las-vegas-1a9zkpdgkdkzln5",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-05-08T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-beck-2027-hollywood-vv1aazkpdgkemoida",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "country": "United States Of America",
+    "city": "Hollywood",
+    "venue": "Dolby Theatre",
+    "datetime_iso": "2027-05-09T02:30:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "RIDE LONESOME TOUR",
+    "status": "announced"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-manchester-g5vhz_bn9opkd",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "country": "Great Britain",
+    "city": "Manchester",
+    "venue": "Manchester Academy",
+    "datetime_iso": "2027-11-05T19:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-london-1amzkpfgkdbg7pw",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "British Airways ARC",
+    "datetime_iso": "2027-11-13T18:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-london-1amzkpagkevbkdk",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "British Airways ARC",
+    "datetime_iso": "2027-11-14T18:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-dublin-1avoz_9gkd0ih7a",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "country": "Ireland",
+    "city": "Dublin",
+    "venue": "Vicar Street",
+    "datetime_iso": "2027-11-21T20:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "Best Behavior World Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-jon-pardi-2027-wilkes-barre-vv1aezkpegkdtnoxr",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "country": "United States Of America",
+    "city": "Wilkes Barre",
+    "venue": "Mohegan Arena at Casey Plaza",
+    "datetime_iso": "2027-04-30T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "Gamblin' Man Tour 2027",
+    "status": "announced"
+  },
+  {
+    "id": "tm-two-door-cinema-club-2027-portland-z7r9jz1aaaz7x",
+    "artist_slug": "two-door-cinema-club",
+    "artist_name": "Two Door Cinema Club",
+    "country": "United States Of America",
+    "city": "Portland",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-17T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdl-vt7",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-29T02:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdln7tw",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-05-30T02:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdl04z2",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-09-04T02:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdlj4vk",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Westgate Las Vegas International Theater",
+    "datetime_iso": "2027-09-05T02:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-gary-allan-2027-reading-vv1aezkpdgkezt5mg",
+    "artist_slug": "gary-allan",
+    "artist_name": "Gary Allan",
+    "country": "United States Of America",
+    "city": "Reading",
+    "venue": "The Santander Performing Arts Center",
+    "datetime_iso": "2027-03-07T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-gary-allan-2027-dubuque-vv1kvovp-oga2fcu4",
+    "artist_slug": "gary-allan",
+    "artist_name": "Gary Allan",
+    "country": "United States Of America",
+    "city": "Dubuque",
+    "venue": "Five Flags Center",
+    "datetime_iso": "2027-03-12T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-knoxville-g5viz_bk10z0r",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "country": "United States Of America",
+    "city": "Knoxville",
+    "venue": "Tennessee Theatre",
+    "datetime_iso": "2027-12-04T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-bruno-mars-2027-dublin-1abzkp6gkdnypvf",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Ireland",
+    "city": "Dublin",
+    "venue": "Aviva Stadium",
+    "datetime_iso": "2027-06-25T16:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-manchester-g5dzz_b1riv_n",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Great Britain",
+    "city": "Manchester",
+    "venue": "Etihad Stadium",
+    "datetime_iso": "2027-07-07T16:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z16vz318b0",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Germany",
+    "city": "Munich",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-13T17:00:00Z",
+    "timezone": "Europe/Berlin",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-munich-z698xzc2z1kay03--",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Germany",
+    "city": "Munich",
+    "venue": "Allianz Arena",
+    "datetime_iso": "2027-07-14T17:00:00Z",
+    "timezone": "Europe/Berlin",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "venue": "Strawberry Arena",
+    "datetime_iso": "2027-07-18T17:10:00Z",
+    "timezone": "Europe/Stockholm",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Poland",
+    "city": "Warsaw",
+    "venue": "Orlen Narodowy",
+    "datetime_iso": "2027-07-23T15:00:00Z",
+    "timezone": "Europe/Warsaw",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-vienna-z698xz5rz16vvv4zj6",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Austria",
+    "city": "Vienna",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-07-28T17:00:00Z",
+    "timezone": "Europe/Vienna",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Switzerland",
+    "city": "Zürich",
+    "venue": "Stadion Letzigrund",
+    "datetime_iso": "2027-08-05T18:00:00Z",
+    "timezone": "Europe/Zurich",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-bruno-mars-2027-barcelona-z698xz2qz16vaw0i0-",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "country": "Spain",
+    "city": "Barcelona",
+    "venue": "Estadi Olímpic Lluis Companys",
+    "datetime_iso": "2027-08-10T18:30:00Z",
+    "timezone": "Europe/Madrid",
+    "tour_name": "The Romantic Tour",
+    "status": "announced"
+  },
+  {
+    "id": "tm-foo-fighters-2027-saint-charles-z7r9jz1aaai_s",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "country": "United States Of America",
+    "city": "Saint Charles",
+    "venue": "Roaming Hills",
+    "datetime_iso": "2027-05-16T22:30:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-foo-fighters-2027-sandy-z7r9jz1aaai_m",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "country": "United States Of America",
+    "city": "Sandy",
+    "venue": "The Plaza at America First Field",
+    "datetime_iso": "2027-08-14T23:30:00Z",
+    "timezone": "America/Denver",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-dylan-scott-2027-ottumwa-vv1akzkpagkdlrcmu",
+    "artist_slug": "dylan-scott",
+    "artist_name": "Dylan Scott",
+    "country": "United States Of America",
+    "city": "Ottumwa",
+    "venue": "Bridge View Center",
+    "datetime_iso": "2027-02-21T01:30:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-charlotte-z7r9jz1aaay4_",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Charlotte",
+    "venue": "The Amp Ballantyne",
+    "datetime_iso": "2027-05-08T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-plano-z7r9jz1aaay4x",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Plano",
+    "venue": "Legacy Hall - TX",
+    "datetime_iso": "2027-05-14T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-fontaines-d-c-2027-cleveland-z7r9jz1aaazro",
+    "artist_slug": "fontaines-d-c",
+    "artist_name": "Fontaines D.C.",
+    "country": "United States Of America",
+    "city": "Cleveland",
+    "venue": "Jacobs Pavilion at Nautica",
+    "datetime_iso": "2027-09-25T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbcnet",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Mexico",
+    "city": "Ciudad de México",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-22T03:00:00Z",
+    "timezone": "America/Mexico_City",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbcsei",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "country": "Mexico",
+    "city": "Ciudad de México",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "timezone": "America/Mexico_City",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-janet-jackson-2027-abu-dhabi-z698xz52z16vboad_0",
+    "artist_slug": "janet-jackson",
+    "artist_name": "Janet Jackson",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "venue": "Saadiyat Island (Open Air Venue)",
+    "datetime_iso": "2027-01-30T13:00:00Z",
+    "timezone": "Asia/Dubai",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-las-vegas-z7r9jz1aaas_e",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "T-Mobile Arena",
+    "datetime_iso": "2027-03-13T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-san-diego-z7r9jz1aaas_f",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "San Diego",
+    "venue": "Pechanga Arena San Diego",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasby",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "Oklahoma City",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-04-17T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasqi",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "Oklahoma City",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-04-18T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-louisville-z7r9jz1aaasp7",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "Louisville",
+    "venue": "KFC Yum! Center",
+    "datetime_iso": "2027-04-23T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-new-york-g5diz_b5cj4cb",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "New York",
+    "venue": "Madison Square Garden",
+    "datetime_iso": "2027-05-27T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "The Dandelion Tour",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-cleveland-z7r9jz1aaas_o",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "United States Of America",
+    "city": "Cleveland",
+    "venue": "Rocket Arena",
+    "datetime_iso": "2027-06-10T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-glasgow-16dbz_bc6g7xx3y",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "country": "Great Britain",
+    "city": "Glasgow",
+    "venue": "OVO Hydro",
+    "datetime_iso": "2027-08-22T17:30:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "The Dandelion Tour",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxv5j",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Sphere",
+    "datetime_iso": "2027-06-30T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Sphere",
+    "datetime_iso": "2027-07-02T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
+    "artist_slug": "rush",
+    "artist_name": "Rush",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Sphere",
+    "datetime_iso": "2027-07-04T03:00:00Z",
+    "timezone": "America/Los_Angeles",
     "tour_name": "",
     "status": "announced"
   }

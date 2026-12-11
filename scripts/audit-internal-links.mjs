@@ -317,6 +317,7 @@ for (const venue of venues) {
   const path = `/venues/${venue.slug}`;
   const page = pages.get(path);
   const expectedIndexable =
+    !policyModule.VENUE_SEARCH_HOLDOUT_SLUGS.has(venue.slug) &&
     venue.showCount >= policyModule.VENUE_MIN_SHOWS &&
     venue.artistSlugs.length >= policyModule.VENUE_MIN_ARTISTS &&
     venue.publishableCount >= 1 &&

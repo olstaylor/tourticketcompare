@@ -70,7 +70,7 @@ const homepageDescription = "Compare ticket prices for the show you want. Choose
 const APP_ASSET_VERSION = "20261202a";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
-const TTC_SHELL_ASSET_VERSION = "20261107a";
+const TTC_SHELL_ASSET_VERSION = "20261211b";
 const SHELL_SCRIPT_ASSET_VERSION = "20261202a";
 const EXPECTED_CSP = "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' https://*.googletagmanager.com https://utt.impactcdn.com https://static.cloudflareinsights.com; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://cloudflareinsights.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'";
 const CONTROLLED_SEATGEEK_SHOW_ID = "tm-morgan-wallen-2026-gainesville-2200635d19f97a46";
@@ -4085,6 +4085,23 @@ assert(
   extractCanonical(cityDetail.text) === `https://tourticketcompare.com/cities/${cityDetailSlug}`,
   "city detail canonical should point to the city route"
 );
+// Compact rows (2026-12-09): within each venue group only the first
+// LOCATION_FULL_CARDS_PER_GROUP dates carry seller buttons; later dates with
+// their own page carry the lowest-listed line and a link to that page.
+{
+  const groups = cityDetail.text.split("data-show-group").slice(1);
+  for (const group of groups) {
+    const cards = group.split('<article class="info-card show-card').slice(1);
+    cards.forEach((card, index) => {
+      if (index >= 3 && card.includes("data-event-page-link")) {
+        assert(!card.includes('class="provider-cta-group"'), "city board dates past the first three in a venue group render compact");
+      }
+    });
+    cards.slice(0, 3).forEach((card) => {
+      assert(!card.includes("Ticket options for this date are on its own page."), "the first three dates in a city venue group keep full cards");
+    });
+  }
+}
 const missingCity = await routeResponse("/cities/no-such-city-anywhere-xyz", cityEnv);
 assert(missingCity.response.status === 404, "unknown city slug should return 404");
 const citySitemap = await sitemapLocs(cityEnv);

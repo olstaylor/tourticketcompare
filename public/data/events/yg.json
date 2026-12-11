@@ -190,21 +190,21 @@
         "event_id": "8075219",
         "url": "https://www.ticketnetwork.com/en/p/8075219",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8075219",
         "url": "https://www.ticketliquidator.com/tickets/8075219/YG-tickets-Sat-Dec-19-2026-Oakland-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107684094",
         "url": "https://www.stubhub.ie/yg-oakland-tickets-12-19-2026/event/107684094",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -266,7 +266,7 @@
         "event_id": 7969420,
         "url": "https://www.vividseats.com/yg---keenon-jackson-tickets-inglewood-intuit-dome-2-11-2027/production/7969420",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -280,14 +280,21 @@
         "event_id": "8400591",
         "url": "https://www.ticketnetwork.com/en/p/8400591",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8400591",
         "url": "https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691026",
+        "url": "https://www.stubhub.ie/yg-inglewood-tickets-2-11-2027/event/107691026",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -307,6 +314,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400591",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400591/YG-tickets-Thu-Feb-11-2027-Intuit-Dome",
+    "stubhub_international_url": "https://www.stubhub.ie/yg-inglewood-tickets-2-11-2027/event/107691026"
   }
 ]

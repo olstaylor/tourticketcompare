@@ -3043,6 +3043,12 @@ function cityShowsByVenue(city) {
   return order.map((slug) => byVenue.get(slug));
 }
 
+// City and venue boards (owner-approved 2026-12-09, Google recovery plan):
+// each venue or artist group shows its first dates as full cards with every
+// seller button; later dates render compact (lowest listed line plus a link
+// to the date's own page). public/artist-board.js shows 3 per group before
+// "Show all", so the full cards are exactly the ones on first screen.
+const LOCATION_FULL_CARDS_PER_GROUP = 3;
 function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(), indexableVenueSlugs = new Set(), options = {}) {
   const eventsById = new Map(
     (Array.isArray(events) ? events : [])
@@ -3056,7 +3062,7 @@ function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(
         ? anchor(group.name, `/venues/${group.slug}`)
         : escapeHtml(group.name);
       const cards = group.shows
-        .map((show) => {
+        .map((show, index) => {
           const sourceEvent = eventsById.get(show.id);
           const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], show.artist_slug, 1)[0] : null;
           if (!fullShow) return "";
@@ -3087,6 +3093,7 @@ function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(
             {
               includeCopyLink: false,
               titleArtist: true,
+              compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
               supplementalHtml: `${showDetailsLinkHtml(eventPagePath, fullShow, artistLabel)}${detailsLink}`
             }
           );
@@ -4536,9 +4543,10 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
   return venueShowsByArtist(venue)
     .map((group) => {
       const cards = group.shows
-        .map((show) => {
+        .map((show, index) => {
           const sourceEvent = eventsById.get(show.id);
           const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], group.slug, 1)[0] : null;
+          const eventPagePath = eventPageLinkFor ? eventPageLinkFor(show.id) : "";
           return fullShow
             ? renderShowCardServerHtml(
                 fullShow,
@@ -4549,7 +4557,11 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
                 marketplaceAvailability,
                 group.slug,
                 venueRuns,
-                { titleArtist: true, supplementalHtml: showDetailsLinkHtml(eventPageLinkFor ? eventPageLinkFor(show.id) : "", fullShow, group.name) }
+                {
+                  titleArtist: true,
+                  compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
+                  supplementalHtml: showDetailsLinkHtml(eventPagePath, fullShow, group.name)
+                }
               )
             : "";
         })
@@ -7403,6 +7415,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
   const location = showLocationServer(show);
   const anchorId = showAnchorId(show);
   let ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p>`;
+  let renderedCompact = false;
 
   if (!isIndexableArtist) {
     ctaHtml = `<p class="disclosure-note">Ticket links for this artist are still being checked. Buy buttons appear once they're ready.</p>`;
@@ -7467,7 +7480,14 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
       const historyHtml = hasApprovedServerPriceSnapshot(show)
         ? renderPriceHistoryPanelHtml(artistSlug, show.id)
         : "";
-      ctaHtml = `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
+      renderedCompact = Boolean(presentation.compact);
+      ctaHtml = presentation.compact
+        ? // Compact row (city and venue boards past the first dates, owner-approved
+          // 2026-12-09): the lowest listed line only. The card's own
+          // "Compare ticket options" link (supplementalHtml) leads to the
+          // date's page, which carries every seller button.
+          countHtml || `<p class="disclosure-note">Ticket options for this date are on its own page.</p>`
+        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
     } else if (checkButtonHtml) {
       ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p><div class="provider-cta-group">${checkButtonHtml}</div>${checkNoteHtml}`;
     }
@@ -7556,7 +7576,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
   const rescheduledHtml = eventLifecycle(show) === EVENT_LIFECYCLE.RESCHEDULED
     ? `<p class="show-card-sub muted" data-event-lifecycle="rescheduled">Date changed: this is the new date.${previousDateHtml}</p>`
     : "";
-  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
+  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""}${renderedCompact ? " data-card-compact" : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
 }
 
 // Zero-event board state. The primary CTA is the artist-level page of the
@@ -9955,6 +9975,10 @@ const PRICE_GUIDE_EDGE_PATH = /^\/artists\/[a-z0-9-]+\/ticket-prices$/;
 // only needs the render collapsed, so a copy is fresh for one minute and served
 // stale for at most five more.
 const ARTIST_PAGE_EDGE_PATH = /^\/artists\/[a-z0-9-]+$/;
+// City and venue pages (2026-12-09, Google recovery plan: London's city page
+// took 3-11 s to first byte) use the artist windows. They price every date they
+// list (priceCandidates), so the same validity bound covers them.
+const LOCATION_PAGE_EDGE_PATH = /^\/(?:cities|venues)\/[a-z0-9-]+$/;
 const ARTIST_PAGE_EDGE_FRESH_SECONDS = 60;
 const ARTIST_PAGE_EDGE_STALE_SECONDS = 300;
 const EDGE_RENDERED_AT_HEADER = "X-TTC-Rendered-At";
@@ -10014,14 +10038,14 @@ const EDGE_CACHE_CODE_VERSION = "2026-10-05";
 const EDGE_REFRESHES_IN_FLIGHT = new Map();
 
 function edgeWindowsFor(pathname) {
-  return ARTIST_PAGE_EDGE_PATH.test(pathname)
+  return ARTIST_PAGE_EDGE_PATH.test(pathname) || LOCATION_PAGE_EDGE_PATH.test(pathname)
     ? { fresh: ARTIST_PAGE_EDGE_FRESH_SECONDS, stale: ARTIST_PAGE_EDGE_STALE_SECONDS }
     : { fresh: PRICE_GUIDE_EDGE_FRESH_SECONDS, stale: PRICE_GUIDE_EDGE_STALE_SECONDS };
 }
 
 function edgeCacheFor(request, url) {
   if (request.method !== "GET") return null;
-  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname)) return null;
+  if (!PRICE_GUIDE_EDGE_PATH.test(url.pathname) && !ARTIST_PAGE_EDGE_PATH.test(url.pathname) && !LOCATION_PAGE_EDGE_PATH.test(url.pathname)) return null;
   const cache = globalThis.caches?.default;
   return cache ? cache : null;
 }
@@ -10281,7 +10305,7 @@ async function renderRequest(context) {
         ).catch(() => new Map())
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
-    if (route.type === "price-guide" || route.type === "artist") edgeValidUntil = edgeValidUntilFor(pricedShows);
+    if (route.type === "price-guide" || route.type === "artist" || route.type === "city" || route.type === "venue") edgeValidUntil = edgeValidUntilFor(pricedShows);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
     renderEvents = events.map((event) => {
       const priced = pricedById.get(String(event?.id || ""));

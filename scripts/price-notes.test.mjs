@@ -279,12 +279,30 @@ const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artists/${ARTIST.slug}`]) {
   const { status, html } = await render(pathname, fakeDb());
   assert(status === 200, `${pathname} renders`);
+  // City and venue boards render compact rows after the first dates of each
+  // venue group (2026-12-09): no seller buttons and no price notes, only the
+  // lowest listed line and a link to the date's own page. The notes below are
+  // checked on every full card; the artist page renders every date in full.
+  const compactIds = new Set([...html.matchAll(/data-event-id="([^"]+)" data-card-compact/g)].map((m) => m[1]));
+  const full = (event) => !compactIds.has(String(event.id));
+  if (pathname.startsWith("/artists/")) assert(compactIds.size === 0, `${pathname}: artist boards render no compact rows`);
+  else assert(compactIds.size > 0, `${pathname}: later dates in a venue group render compact rows`);
+  for (const id of compactIds) {
+    const at = html.indexOf(`data-event-id="${id}" data-card-compact`);
+    const row = html.slice(html.lastIndexOf("<article", at), html.indexOf("</article>", at));
+    assert(row.includes("show-card"), `${pathname}: compact row ${id} is found`);
+    assert(!/provider-cta-group|No listed price|Last seen/.test(row), `${pathname}: a compact row carries no seller button and no price note`);
+  }
 
+  if (full(PRICED)) {
   const priced = card(html, PRICED.id);
   assert(/provider-cta-priced/.test(priced), `${pathname}: the priced date shows its snapshot on the button`);
   assert(/USD\s+182/.test(priced), `${pathname}: the Vivid Seats figure is the cached one`);
   assert(/<time datetime="[^"]+"[^>]*>[^<]+<\/time> \(Vivid Seats\)/.test(priced), `${pathname}: each priced lane keeps its own capture time and provider name`);
 
+  }
+
+  if (full(CHECKED)) {
   const checked = text(card(html, CHECKED.id));
   assert(
     checked.includes("No listed price from TicketNetwork and Vivid Seats at the last check (Aug 9, 2026, 10:05 AM UTC)."),
@@ -292,6 +310,9 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   );
   assert(!/available|sold out/i.test(checked.replace(PRICE_UNAVAILABLE_NOTE, "")), `${pathname}: the checked note makes no availability claim`);
 
+  }
+
+  if (full(UNMAPPED)) {
   const unmapped = text(card(html, UNMAPPED.id));
   // 2026-10-06: a card with no price-supplying button gets no note at all.
   // Nothing on it claims a price, and the old "isn't matched yet" line
@@ -301,17 +322,22 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
     `${pathname}: a date with no price-supplying lane carries no price note`
   );
 
-  assert(text(card(html, UNCHECKED.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a mapped date with no recorded no-price check keeps the undated note (a 'priced' check is never quoted)`);
-  assert(text(card(html, STALE_CHECK.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a check older than the quote window is not quoted`);
+  }
 
+  if (full(UNCHECKED)) assert(text(card(html, UNCHECKED.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a mapped date with no recorded no-price check keeps the undated note (a 'priced' check is never quoted)`);
+  if (full(STALE_CHECK)) assert(text(card(html, STALE_CHECK.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a check older than the quote window is not quoted`);
+
+  if (full(PENDING_RESALE)) {
   const pending = card(html, PENDING_RESALE.id);
   assert(/provider=vivid-seats/.test(pending), `${pathname}: a verified resale lane renders before the public on-sale`);
   assert(!/provider=ticketmaster/.test(pending), `${pathname}: Ticketmaster stays hidden until the public on-sale`);
   assert(/USD\s+240/.test(pending), `${pathname}: a pre-on-sale resale lane carries its gated snapshot`);
   assert(text(pending).includes("Public on-sale Aug 20, 2026") && text(pending).includes("resale listings"), `${pathname}: the pre-on-sale card states the on-sale time and that these are resale listings`);
+  }
   assert(!html.includes(`showId=${PENDING_BARE.id}`), `${pathname}: a pre-on-sale date with no verified resale lane renders no button`);
   assert(text(html).includes("Public on-sale Aug 20, 2026"), `${pathname}: it still states the on-sale time`);
 
+  if (full(LAST_SEEN)) {
   const lastSeen = card(html, LAST_SEEN.id);
   // The note lists figures in button order, which follows the date's seller-order arm (2026-11-20 test).
   const lastSeenArm = /data-cta-order-arm="([^"]+)"/.exec(lastSeen)?.[1];
@@ -324,12 +350,15 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   );
   assert(!/provider-cta-priced/.test(lastSeen) && !/From USD/.test(text(lastSeen)), `${pathname}: a last-seen figure is never a button price`);
   assert(!/cheapest|lowest/i.test(text(lastSeen)), `${pathname}: a last-seen card makes no cheapest claim`);
+  }
   const jsonLd = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]).join("\n");
   assert(!/"price":\s*"?(62|58)\b/.test(jsonLd), `${pathname}: a last-seen figure never reaches JSON-LD offers`);
-  assert(!/Last seen/.test(card(html, TOO_OLD.id)) && text(card(html, TOO_OLD.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a snapshot older than 7 days stays hidden`);
-  assert(!/Last seen|USD 83/.test(text(card(html, SUPERSEDED.id))), `${pathname}: a later no-price check outranks an older figure`);
+  if (full(TOO_OLD)) assert(!/Last seen/.test(card(html, TOO_OLD.id)) && text(card(html, TOO_OLD.id)).includes(PRICE_UNAVAILABLE_NOTE), `${pathname}: a snapshot older than 7 days stays hidden`);
+  if (full(SUPERSEDED)) assert(!/Last seen|USD 83/.test(text(card(html, SUPERSEDED.id))), `${pathname}: a later no-price check outranks an older figure`);
+  if (full(OUTLIER)) {
   const outlier = text(card(html, OUTLIER.id));
   assert(/Last seen/.test(outlier) && /USD 371/.test(outlier) && !/50\.59/.test(outlier), `${pathname}: expiry does not revive a figure the cross-site guard rejects — got: ${outlier.slice(-260)}`);
+  }
 }
 
 // A cache read that throws establishes nothing: no card may claim absence.

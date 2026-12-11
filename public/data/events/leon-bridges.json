@@ -3117,7 +3117,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3166,27 +3166,9 @@
     },
     "ticketmaster_discovery_event_id": "1A-Zk4zGkdqCvr2",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "R&B",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-08T16:00:00Z",
-        "end": "2026-12-11T04:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T04:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408304",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408304/Leon-Bridges-tickets-Sun-Apr-25-2027-The-Factory-Chesterfield"
   },
@@ -3206,7 +3188,7 @@
     "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-pittsburgh-citizens-live-at-the-wylie-4-29-2027/production/7991442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wyep-presents-leon-bridges-the-happiness-pittsburgh-pennsylvania-04-29-2027/event/16006573256EF64E",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3255,25 +3237,12 @@
     },
     "ticketmaster_discovery_event_id": "16pZk4SapZA286A2",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "R&B",
-    "presales": [
-      {
-        "name": "Citizens Bank Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408813",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408813/Leon-Bridges-tickets-Thu-Apr-29-2027-Citizens-Live-at-The-Wylie"
   }

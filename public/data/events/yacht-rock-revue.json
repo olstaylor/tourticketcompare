@@ -1359,7 +1359,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-alpharetta-ameris-bank-amphitheatre-5-8-2027--concerts-rock/production/8000968",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-alpharetta-georgia-05-08-2027/event/0E00657EA7D05829",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1408,34 +1408,13 @@
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9BEVAOt",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Citi® Cardmember Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Ameris Bank Sponsor Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
       {
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
@@ -1461,7 +1440,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-antonio-aztec-theatre---san-antonio-5-14-2027--concerts-rock/production/8000974",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-antonio-texas-05-14-2027/event/3A006582F37EA172",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1510,25 +1489,12 @@
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b5SLnAw",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411196",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411196/Yacht-Rock-Revue-tickets-Fri-May-14-2027-The-Aztec-Theatre"
   },
@@ -1548,7 +1514,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-houston-house-of-blues-houston-5-16-2027--concerts-rock/production/8000976",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-houston-texas-05-16-2027/event/3A0065821E33D6DB",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1597,29 +1563,13 @@
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bFrGWhh",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "HOUSE OF BLUES CONCERTS (HOB)"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "Citi® Cardmember Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
       {
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T16:00:00Z",
@@ -1645,7 +1595,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1694,22 +1644,9 @@
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b2XHUHX",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Mohegan Sun Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411198",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411198/Yacht-Rock-Revue-tickets-Sun-May-30-2027-Sun-Patio-at-Mohegan-Sun"
   },
@@ -1729,7 +1666,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1778,21 +1715,8 @@
     },
     "ticketmaster_discovery_event_id": "1ApZkpeGke0xPV8",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411199",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411199/Yacht-Rock-Revue-tickets-Thu-Jun-24-2027-Manchester-Music-Hall"
   },
@@ -1812,7 +1736,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-presents-yacht-rock-revue-20th-chicago-illinois-06-26-2027/event/0400658400C5A598",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1861,22 +1785,9 @@
     },
     "ticketmaster_discovery_event_id": "vv1k8Z_b8ZG7sQpb",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "Salt Shed Online Presale",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411204",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411204/Yacht-Rock-Revue-tickets-Sat-Jun-26-2027-The-Salt-Shed-Outdoors-Chicago"
   },
@@ -1896,7 +1807,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-23-2027--concerts-rock/production/8001003",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-23-2027/event/0100657ECAADB1D8",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1945,34 +1856,13 @@
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkD1lh6b",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Citi® Cardmember Presale",
-        "start": "2026-12-08T19:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Leader Bank Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
       {
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
@@ -1998,7 +1888,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-24-2027--concerts-rock/production/8000999",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-boston-massachusetts-07-24-2027/event/0100657ED2E0C2BC",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2047,34 +1937,13 @@
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkD3zG1H",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Citi® Cardmember Presale",
-        "start": "2026-12-08T19:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Leader Bank Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
       {
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-12-11T15:00:00Z",
@@ -2100,7 +1969,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2135,20 +2004,9 @@
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bCW_75J",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Artparker Membership Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
       {
         "name": "Week Of Admission",
         "start": "2027-07-18T07:00:00Z",
@@ -2172,7 +2030,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-07-31-2027/event/00006583A0A394DC",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2221,30 +2079,12 @@
     },
     "ticketmaster_discovery_event_id": "k7vGF_bCOIyKj",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Venue Online Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411216",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411216/Yacht-Rock-Revue-tickets-Sat-Jul-31-2027-Stone-Pony-Summer-Stage"
   },
@@ -2264,7 +2104,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-asbury-park-new-jersey-08-01-2027/event/00006583A0A794F4",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2313,30 +2153,12 @@
     },
     "ticketmaster_discovery_event_id": "k7vGF_bCOtyKV",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Venue Online Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411217",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411217/Yacht-Rock-Revue-tickets-Sun-Aug-1-2027-Stone-Pony-Summer-Stage"
   },
@@ -2356,7 +2178,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-3-2027--concerts-rock/production/8001034",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-03-2027/event/01006585715E26EF",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2405,21 +2227,8 @@
     },
     "ticketmaster_discovery_event_id": "vv16vZkpAj4ZA2d628",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411219",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411219/Yacht-Rock-Revue-tickets-Tue-Aug-3-2027-Hampton-Beach-Casino-Ballroom"
   },
@@ -2439,7 +2248,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-4-2027--concerts-rock/production/8001037",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-hampton-beach-new-hampshire-08-04-2027/event/010065857301290D",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2488,21 +2297,8 @@
     },
     "ticketmaster_discovery_event_id": "vv1a8vP-9Gv18vC",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411220",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411220/Yacht-Rock-Revue-tickets-Wed-Aug-4-2027-Hampton-Beach-Casino-Ballroom"
   },
@@ -2522,7 +2318,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-wantagh-northwell-health-at-jones-beach-theater-8-7-2027--concerts-rock/production/8001039",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-wantagh-new-york-08-07-2027/event/1D0065849F4131B1",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2571,30 +2367,12 @@
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b3L8Kks",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "Northwell Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411222",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411222/Yacht-Rock-Revue-tickets-Sat-Aug-7-2027-Northwell-at-Jones-Beach-Theater"
   },
@@ -2614,7 +2392,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-louisville-iroquois-amphitheater-8-13-2027--concerts-rock/production/8001045",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-louisville-kentucky-08-13-2027/event/16006582CDFA9DC3",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2663,29 +2441,11 @@
     },
     "ticketmaster_discovery_event_id": "1ApZkpeGkduXtMd",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T03:00:00Z"
-      },
-      {
-        "name": "Local Presale",
-        "start": "2026-12-10T15:00:00Z",
-        "end": "2026-12-11T04:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411224",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411224/Yacht-Rock-Revue-tickets-Fri-Aug-13-2027-Iroquois-Amphitheater"
   },
@@ -2705,7 +2465,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-chesterfield-chesterfield-amphitheater-8-14-2027--concerts-rock/production/8001051",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-20th-anniversary-tour-chesterfield-missouri-08-14-2027/event/0600657EC534AD06",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2754,25 +2514,12 @@
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkDAu1Vk",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "MAMMOTH INC"
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "Local Presales",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411226",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411226/Yacht-Rock-Revue-tickets-Sat-Aug-14-2027-Chesterfield-Amphitheater"
   },
@@ -2792,7 +2539,7 @@
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-diego-humphreys-concerts-by-the-bay-8-19-2027--concerts-rock/production/8001061",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-san-diego-california-08-19-2027/event/0A0065810C4B9E39",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2841,17 +2588,9 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_b7G3yzy",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T18:00:00Z",
-        "end": "2026-12-11T07:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411228",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411228/Yacht-Rock-Revue-tickets-Thu-Aug-19-2027-Humphreys-Concerts-By-The-Bay"
   },
@@ -2871,7 +2610,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-birmingham-alabama-08-27-2027/event/200065842F1494C0",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2920,21 +2659,8 @@
     },
     "ticketmaster_discovery_event_id": "1kFZvP-eGA2AaKZ",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      },
-      {
-        "name": "Avondale Presale",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-11T05:59:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411230",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411230/Yacht-Rock-Revue-tickets-Fri-Aug-27-2027-Avondale-Brewing-Company"
   },
@@ -3015,7 +2741,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAy4x",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-11",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3057,8 +2783,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAy4x",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412622"
   }
 ]

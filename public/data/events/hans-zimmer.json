@@ -2608,7 +2608,7 @@
     "vividseats_url": "https://www.vividseats.com/hans-zimmer-tickets-vancouver-rogers-arena-4-7-2027/production/8002538",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/hans-zimmer-live-the-next-level-vancouver-british-columbia-04-07-2027/event/11006583E479A04B",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-11",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2657,44 +2657,13 @@
     },
     "ticketmaster_discovery_event_id": "1AoZkpdGkd0rQv5",
     "timezone": "America/Vancouver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-11T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE (CANADA)"
     ],
     "ticket_limit": 8,
     "genre": "Classical",
     "presales": [
-      {
-        "name": "Amex Presale Tickets VIP Packages",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "Front Of The Line Amex Presale Tickets",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-10T17:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Presale",
-        "start": "2026-12-10T19:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-10T19:00:00Z",
-        "end": "2026-12-11T05:00:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-12-11T17:00:00Z",

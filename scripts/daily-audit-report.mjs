@@ -80,11 +80,20 @@ function pendingNightlyRecord(item) {
 // Events the owner has decided to keep although TM returns 404/410
 // (data/audit-accepted-missing.json). They are listed, not gated on.
 let acceptedMissingIds = new Set();
+// Owner-accepted TM differences ("accepted_changed"): id + field + the exact TM
+// value accepted. If TM later reports a different value, it is a finding again.
+let acceptedChanged = [];
 try {
   const accepted = JSON.parse(readFileSync(new URL('../data/audit-accepted-missing.json', import.meta.url), 'utf8'));
   acceptedMissingIds = new Set((accepted.accepted || []).map((entry) => entry.id).filter(Boolean));
+  acceptedChanged = Array.isArray(accepted.accepted_changed) ? accepted.accepted_changed : [];
 } catch {
   // No list, or unreadable: nothing is accepted and every missing event is a finding.
+}
+
+function changeIsAccepted(item) {
+  const diffs = Array.isArray(item?.diffs) ? item.diffs : [];
+  return diffs.length > 0 && diffs.every((d) => acceptedChanged.some((a) => a.id === item.id && a.field === d?.field && String(a.remote) === String(d?.remote)));
 }
 
 function tmFindings(tm) {
@@ -99,6 +108,7 @@ function tmFindings(tm) {
         if (!isActionable(item)) historical[kind].push(entry);
         else if (kind === 'missing' && acceptedMissingIds.has(item.id)) accepted.push(entry);
         else if (kind === 'changed' && pendingNightlyRecord(item)) pending.push(entry);
+        else if (kind === 'changed' && changeIsAccepted(item)) accepted.push(entry);
         else current[kind].push(entry);
       }
     }
@@ -195,7 +205,7 @@ function renderTm(tm) {
   out += `- ⏭️ Unresolvable id (website/international code — not checked, **not** a failure): **${totals.unresolvable || 0}**\n\n`;
   for (const artist of artists) {
     const missing = (artist.missing || []).filter((item) => isActionable(item) && !acceptedMissingIds.has(item.id));
-    const changed = (artist.changed || []).filter((item) => isActionable(item) && !pendingNightlyRecord(item));
+    const changed = (artist.changed || []).filter((item) => isActionable(item) && !pendingNightlyRecord(item) && !changeIsAccepted(item));
     const errors = (artist.errors || []).filter(isActionable);
     if (!missing.length && !changed.length && !errors.length) continue;
     out += `### ${artist.slug}\n\n`;
@@ -229,6 +239,10 @@ function renderTm(tm) {
   if (findings.accepted.length > 0) {
     out += `### Kept live by owner decision\n\n`;
     for (const m of findings.accepted) {
+      if (Array.isArray(m.diffs) && m.diffs.length) {
+        out += `- \`${m.id}\` — ${m.diffs.map((d) => `\`${d.field}\`: \`${d.local}\` → \`${d.remote}\``).join('; ')}; local value kept (see \`data/audit-accepted-missing.json\`)\n`;
+        continue;
+      }
       out += `- \`${m.id}\` (${m.city || '—'}, ${m.datetime_iso || '—'}) — TM returns 404/410; kept live (see \`data/audit-accepted-missing.json\`)\n`;
     }
     out += '\n';
@@ -383,6 +397,13 @@ function runSelfTest() {
   assert.match(keptOnly.body, /Kept live by owner decision/);
   assert.equal(buildBody(links, keptTm(['kept', 'other'])).hasFindings, true, 'a missing event that is not accepted still gates');
   acceptedMissingIds = new Set();
+
+  // An owner-accepted date difference is listed, not gated on; a different TM value gates again.
+  acceptedChanged = [{ id: 'pass', field: 'datetime_iso', remote: '2027-06-26' }];
+  const changedTm = (remote) => ({ checked: 1, artists: [{ slug: 'a', missing: [], errors: [], changed: [{ id: 'pass', actionable: true, diffs: [{ field: 'datetime_iso', local: '2027-06-25', remote }] }] }] });
+  assert.equal(buildBody(links, changedTm('2027-06-26')).hasFindings, false, 'an accepted difference does not keep the audit red');
+  assert.equal(buildBody(links, changedTm('2027-07-01')).hasFindings, true, 'a new TM value gates again');
+  acceptedChanged = [];
 
   console.log('daily-audit-report self-test passed');
 }

@@ -109,3 +109,10 @@ table th { background: transparent; border-bottom: 2px solid var(--green); }
 /* Footer legibility on green: beat ttc-home.css (.ttc-ft p) and use a light focus ring. */
 body .ttc-ft .ttc-wrap p, body .ttc-ft .footer-meta { color: #d5e0da; }
 .ttc-ft a:focus-visible, .ttc-ft button:focus-visible { outline-color: #fff; }
+/* Home: Top artists of 2026 */
+.top-rank{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.top-rank a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--paper);border-radius:12px;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;min-height:44px}
+.top-rank a:hover{box-shadow:0 0 0 2px var(--green)}
+.top-rank__n{font:500 1.4rem/1 var(--ttc-mono);color:var(--accent);min-width:1.4em}
+.top-rank__name{display:flex;flex-direction:column;gap:2px}
+.top-rank__meta{font:400 .8rem/1.3 var(--ttc-mono);color:var(--muted)}

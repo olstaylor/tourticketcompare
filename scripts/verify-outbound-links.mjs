@@ -264,7 +264,13 @@ function collectLinks(events) {
 // the storefront page still exists. On 2026-10-09 one TicketNetwork URL that
 // answered 200 in a browser came back as ERR in the sweep, and that single
 // transient kept the daily-audit issue open and Site health red all day.
-const TRANSIENT_STATUSES = new Set([502, 503, 504]);
+//
+// A 404 is re-checked once as well. On 2026-12-11 two Ticket Liquidator pages
+// answered 404 in the 20:19 sweep and 200 an hour later (same URLs, correct
+// shows), and that kept the daily-audit issue open and Site health red. A page
+// that is really gone answers 404 again on the re-check and is reported as
+// before; a 404 is never cleared without a second look.
+const TRANSIENT_STATUSES = new Set([404, 502, 503, 504]);
 
 export function isTransientFailure(result) {
   if (!result || result.ok || result.blocked) return false;
@@ -654,12 +660,13 @@ if (args.has('--self-test')) {
 
   // --- transient re-check -----------------------------------------------------
   //
-  // Only network errors and gateway 5xx are retried; a 404, a WAF block or a
+  // Only network errors, gateway 5xx and 404s are retried; a WAF block or a
   // pass is left exactly as the first pass saw it. A retry that fails again
   // still reaches the report, and an outage-sized set is not retried in full.
   assert.equal(isTransientFailure({ ok: false, status: null, error: 'timeout' }), true);
   assert.equal(isTransientFailure({ ok: false, status: 503 }), true);
-  assert.equal(isTransientFailure({ ok: false, status: 404 }), false);
+  assert.equal(isTransientFailure({ ok: false, status: 404 }), true, 'a 404 gets one more look');
+  assert.equal(isTransientFailure({ ok: false, status: 410 }), false);
   assert.equal(isTransientFailure({ ok: false, blocked: true, status: 403 }), false);
   assert.equal(isTransientFailure({ ok: true, status: 200 }), false);
 
@@ -675,14 +682,15 @@ if (args.has('--self-test')) {
     ],
     async (item) => {
       retried.push(item.url);
-      return item.url.endsWith('/a') ? { ok: true, status: 200 } : { ok: false, status: 504 };
+      if (item.url.endsWith('/a') || item.url.endsWith('/b')) return item.url.endsWith('/a') ? { ok: true, status: 200 } : { ok: false, status: 404 };
+      return { ok: false, status: 504 };
     }
   );
-  assert.deepEqual(retried, ['https://retry.example/a', 'https://retry.example/c']);
-  assert.equal(recheck.rechecked, 2);
+  assert.deepEqual(retried, ['https://retry.example/a', 'https://retry.example/b', 'https://retry.example/c']);
+  assert.equal(recheck.rechecked, 3);
   assert.equal(recheck.recovered, 1);
   assert.equal(recheck.results[0].ok, true);
-  assert.equal(recheck.results[1].status, 404);
+  assert.equal(recheck.results[1].status, 404, 'a 404 that is still 404 is reported');
   assert.equal(recheck.results[2].status, 504);
   assert.equal(recheck.results[3].ok, true);
   assert.equal(recheck.skipped, 0);

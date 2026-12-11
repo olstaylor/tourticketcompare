@@ -5383,7 +5383,7 @@
         "event_id": 7984971,
         "url": "https://www.vividseats.com/bruno-mars-tickets-edinburgh-scottish-gas-murrayfield-stadium-6-29-2027/production/7984971",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5467,7 +5467,7 @@
         "event_id": 7984935,
         "url": "https://www.vividseats.com/bruno-mars-tickets-manchester-etihad-stadium-7-3-2027/production/7984935",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5540,7 +5540,7 @@
         "event_id": 7984941,
         "url": "https://www.vividseats.com/bruno-mars-tickets-manchester-etihad-stadium-7-4-2027/production/7984941",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5613,7 +5613,7 @@
         "event_id": 7984937,
         "url": "https://www.vividseats.com/bruno-mars-tickets-munich-allianz-arena-7-11-2027/production/7984937",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5994,7 +5994,7 @@
         "event_id": 7984967,
         "url": "https://www.vividseats.com/bruno-mars-tickets-barcelona-estadi-olimpic-lluis-companys-8-8-2027/production/7984967",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6101,7 +6101,7 @@
     "ticketmaster_event_id": "3E006582AFB3466A",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bruno-mars-tickets-manchester-etihad-stadium-7-7-2027/production/8021839",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-07-07-2027/event/3E006582AFB3466A",
     "last_verified_at": "2026-12-10",
@@ -6123,11 +6123,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8021839,
+        "url": "https://www.vividseats.com/bruno-mars-tickets-manchester-etihad-stadium-7-7-2027/production/8021839",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -6182,7 +6182,7 @@
     "ticketmaster_event_id": "1012290624",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bruno-mars-tickets-munich-allianz-arena-7-13-2027/production/8021609",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
     "last_verified_at": "2026-12-10",
@@ -6204,11 +6204,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8021609,
+        "url": "https://www.vividseats.com/bruno-mars-tickets-munich-allianz-arena-7-13-2027/production/8021609",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -6560,7 +6560,7 @@
     "ticketmaster_event_id": "1272928921",
     "ticketmaster_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bruno-mars-tickets-barcelona-estadi-olimpic-lluis-companys-8-10-2027/production/8021841",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
     "last_verified_at": "2026-12-10",
@@ -6582,11 +6582,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8021841,
+        "url": "https://www.vividseats.com/bruno-mars-tickets-barcelona-estadi-olimpic-lluis-companys-8-10-2027/production/8021841",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

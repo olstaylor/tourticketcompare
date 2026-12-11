@@ -132,14 +132,14 @@
         "event_id": "8114550",
         "url": "https://www.ticketnetwork.com/en/p/8114550",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8114550",
         "url": "https://www.ticketliquidator.com/tickets/8114550/Sin-Bandera-tickets-Fri-Jan-29-2027-Murat-Theatre-at-Old-National-Centre",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -206,14 +206,14 @@
         "event_id": "8114567",
         "url": "https://www.ticketnetwork.com/en/p/8114567",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8114567",
         "url": "https://www.ticketliquidator.com/tickets/8114567/Sin-Bandera-tickets-Sat-Jan-30-2027-Rosemont-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -276,7 +276,7 @@
         "event_id": "107135654",
         "url": "https://www.stubhub.ie/sin-bandera-tickets-mexico-city-auditorio-nacional-7-2-2027/event/107135654",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -338,14 +338,14 @@
         "event_id": "8134221",
         "url": "https://www.ticketnetwork.com/en/p/8134221",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8134221",
         "url": "https://www.ticketliquidator.com/tickets/8134221/Sin-Bandera-tickets-Thu-Apr-1-2027-Gas-South-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -408,14 +408,14 @@
         "event_id": "8134224",
         "url": "https://www.ticketnetwork.com/en/p/8134224",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8134224",
         "url": "https://www.ticketliquidator.com/tickets/8134224/Sin-Bandera-tickets-Fri-Apr-2-2027-Ovens-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -459,7 +459,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7711575,
@@ -479,14 +479,14 @@
         "event_id": "8325227",
         "url": "https://www.ticketnetwork.com/en/p/8325227",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8325227",
         "url": "https://www.ticketliquidator.com/tickets/8325227/Sin-Bandera-tickets-Fri-Apr-9-2027-Ritz-Theatre-NJ",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -549,14 +549,14 @@
         "event_id": "8318506",
         "url": "https://www.ticketnetwork.com/en/p/8318506",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8318506",
         "url": "https://www.ticketliquidator.com/tickets/8318506/Sin-Bandera-tickets-Sat-Apr-10-2027-United-Palace-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },

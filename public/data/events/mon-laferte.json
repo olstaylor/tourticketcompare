@@ -481,7 +481,7 @@
     "ticketmaster_event_id": "1776378129",
     "ticketmaster_url": "https://www.ticketmaster.es/event/mon-laferte-tickets/1776378129?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/mon-laferte-tickets/1776378129?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -503,11 +503,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7250274,
-        "url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -520,7 +520,7 @@
         "event_id": "107447688",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-madrid-movistar-arena-palacio-de-los-deportes-13-1-2027/event/107447688",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -642,7 +642,7 @@
         "event_id": "107685123",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-mexico-city-estadio-gnp-seguros-22-5-2027/event/107685123",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -714,7 +714,7 @@
         "event_id": "107685124",
         "url": "https://www.stubhub.ie/mon-laferte-tickets-guadalajara-coliseo-gnp-seguros-estadio-3-de-marzo-29-5-2027/event/107685124",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },

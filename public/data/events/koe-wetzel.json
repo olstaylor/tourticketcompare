@@ -388,14 +388,14 @@
         "event_id": "8310872",
         "url": "https://www.ticketnetwork.com/en/p/8310872",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8310872",
         "url": "https://www.ticketliquidator.com/tickets/8310872/Koe-Wetzel-tickets-Wed-Dec-9-2026-Billy-Bobs",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -454,24 +454,24 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8307148",
-        "url": "https://www.ticketnetwork.com/en/p/8307148",
-        "verified": true,
-        "last_verified_at": "2026-12-08",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8307148",
         "url": "https://www.ticketliquidator.com/tickets/8307148/Koe-Wetzel-tickets-Thu-Dec-10-2026-Billy-Bobs",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7vfE",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307148",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307148/Koe-Wetzel-tickets-Thu-Dec-10-2026-Billy-Bobs"
   },
   {
@@ -512,7 +512,7 @@
         "event_id": 7410841,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-las-vegas-ph-live-at-planet-hollywood-12-11-2026/production/7410841",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -526,21 +526,21 @@
         "event_id": "8194341",
         "url": "https://www.ticketnetwork.com/en/p/8194341",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8194341",
         "url": "https://www.ticketliquidator.com/tickets/8194341/Koe-Wetzel-tickets-Fri-Dec-11-2026-PH-Live-At-Planet-Hollywood",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107469903",
         "url": "https://www.stubhub.ie/koe-wetzel-las-vegas-tickets-12-11-2026/event/107469903",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -591,14 +591,14 @@
         "event_id": 18738802,
         "url": "https://seatgeek.com/koe-wetzel-tickets/durant-oklahoma-choctaw-grand-theater-2027-01-29-7-30-pm/concert/18738802",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7794068,
         "url": "https://www.vividseats.com/koe-wetzel-tickets-durant-choctaw-grand-theater-1-29-2027/production/7794068",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -612,14 +612,14 @@
         "event_id": "8353314",
         "url": "https://www.ticketliquidator.com/tickets/8353314/Koe-Wetzel-tickets-Fri-Jan-29-2027-Choctaw-Casino-Resort-Durant",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8353314",
         "url": "https://www.ticketnetwork.com/en/p/8353314",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -661,7 +661,7 @@
         "event_id": 18870153,
         "url": "https://seatgeek.com/koe-wetzel-tickets/rohnert-park-california-the-event-at-graton-resort-casino-2027-01-08-8-pm/concert/18870153",
         "verified": true,
-        "last_verified_at": "2026-12-03",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -283,7 +283,7 @@
         "event_id": "107455634",
         "url": "https://www.stubhub.ie/10cc-tickets-leicester-de-montfort-hall-4-3-2027/event/107455634",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -639,7 +639,7 @@
         "event_id": "107455639",
         "url": "https://www.stubhub.ie/10cc-tickets-bath-bath-forum-12-3-2027/event/107455639",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -719,7 +719,7 @@
     "city": "Eastbourne",
     "country": "Great Britain",
     "venue": "Congress Theatre",
-    "datetime_iso": "2027-03-14T19:00:00Z",
+    "datetime_iso": "2027-03-14T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F0064F096EB3451",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-eastbourne-14-03-2027/event/1F0064F096EB3451",
@@ -727,7 +727,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-eastbourne-14-03-2027/event/1F0064F096EB3451",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1053,7 +1053,7 @@
         "event_id": "107457439",
         "url": "https://www.stubhub.ie/10cc-tickets-derby-vaillant-live-20-3-2027/event/107457439",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       }
     },
@@ -1221,7 +1221,7 @@
         "event_id": 7630774,
         "url": "https://www.vividseats.com/10cc-tickets-edinburgh-usher-hall-3-24-2027/production/7630774",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1235,14 +1235,14 @@
         "event_id": "8408065",
         "url": "https://www.ticketnetwork.com/en/p/8408065",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8408065",
         "url": "https://www.ticketliquidator.com/tickets/8408065/10cc-tickets-Wed-Mar-24-2027-Usher-Hall-Edinburgh",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1527,7 +1527,7 @@
         "event_id": 7895129,
         "url": "https://www.vividseats.com/10cc-tickets-folkestone-leas-cliff-hall-5-15-2027/production/7895129",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {

@@ -631,5 +631,1226 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7896028/Beck-tickets-Tue-Nov-10-2026-Keller-Auditorium",
     "genre": "Alternative"
+  },
+  {
+    "id": "tm-beck-2027-albany-k7v17_bcbg7df73",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Albany",
+    "country": "United States Of America",
+    "venue": "The Palace Theatre Albany",
+    "datetime_iso": "2027-04-15T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "0000658398EC8112",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-albany-new-york-04-15-2027/event/0000658398EC8112",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/albany-new-york-palace-theatre-albany-2027-04-15-7-30-pm/concert/19036433",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-albany-palace-theatre-albany-4-15-2027/production/7999142",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-albany-new-york-04-15-2027/event/0000658398EC8112",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0000658398EC8112",
+        "discovery_event_id": "k7v17_bCbG7DF73",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-albany-new-york-04-15-2027/event/0000658398EC8112",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036433,
+        "url": "https://seatgeek.com/beck-tickets/albany-new-york-palace-theatre-albany-2027-04-15-7-30-pm/concert/19036433",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999142,
+        "url": "https://www.vividseats.com/beck-tickets-albany-palace-theatre-albany-4-15-2027/production/7999142",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410042",
+        "url": "https://www.ticketnetwork.com/en/p/8410042",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410042",
+        "url": "https://www.ticketliquidator.com/tickets/8410042/Beck-tickets-Thu-Apr-15-2027-Palace-Theatre-Albany",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7v17_bCbG7DF73",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "CSEA Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Palace Member Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-26T02:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410042",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410042/Beck-tickets-Thu-Apr-15-2027-Palace-Theatre-Albany"
+  },
+  {
+    "id": "tm-beck-2027-wallingford-g5vvz_b5qs4v1",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Wallingford",
+    "country": "United States Of America",
+    "venue": "Toyota Oakdale Theatre",
+    "datetime_iso": "2027-04-18T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "1D006582DAC5504A",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-wallingford-connecticut-04-18-2027/event/1D006582DAC5504A",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/wallingford-connecticut-toyota-oakdale-theatre-2027-04-18-7-30-pm/concert/19036445",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-wallingford-toyota-oakdale-theatre-4-18-2027--concerts-alternative/production/7999326",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-wallingford-connecticut-04-18-2027/event/1D006582DAC5504A",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D006582DAC5504A",
+        "discovery_event_id": "G5vVZ_b5Qs4v1",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-wallingford-connecticut-04-18-2027/event/1D006582DAC5504A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036445,
+        "url": "https://seatgeek.com/beck-tickets/wallingford-connecticut-toyota-oakdale-theatre-2027-04-18-7-30-pm/concert/19036445",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999326,
+        "url": "https://www.vividseats.com/beck-tickets-wallingford-toyota-oakdale-theatre-4-18-2027--concerts-alternative/production/7999326",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410045",
+        "url": "https://www.ticketnetwork.com/en/p/8410045",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410045",
+        "url": "https://www.ticketliquidator.com/tickets/8410045/Beck-tickets-Sun-Apr-18-2027-Toyota-Oakdale-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_b5Qs4v1",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-19T02:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410045",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410045/Beck-tickets-Sun-Apr-18-2027-Toyota-Oakdale-Theatre"
+  },
+  {
+    "id": "tm-beck-2027-montreal-1kg8vpooga1bhwj",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR - Sièges platine officiels",
+    "city": "Montreal",
+    "country": "Canada",
+    "venue": "Wilfrid-Pelletier",
+    "datetime_iso": "2027-04-19T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR - Sièges platine officiels",
+    "ticketmaster_event_id": "310065820A61BF5C",
+    "ticketmaster_url": "https://www.ticketmaster.ca/beck-ride-lonesome-tour-sieges-platine-montreal-quebec-04-19-2027/event/310065820A61BF5C",
+    "seatgeek_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-montreal-place-des-arts---salle-wilfrid-pelletier-4-19-2027--concerts-alternative/production/7999314",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/beck-ride-lonesome-tour-sieges-platine-montreal-quebec-04-19-2027/event/310065820A61BF5C",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "310065820A61BF5C",
+        "discovery_event_id": "1kG8vPOOGA1bhWj",
+        "url": "https://www.ticketmaster.ca/beck-ride-lonesome-tour-sieges-platine-montreal-quebec-04-19-2027/event/310065820A61BF5C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
+      },
+      "vivid-seats": {
+        "event_id": 7999314,
+        "url": "https://www.vividseats.com/beck-tickets-montreal-place-des-arts---salle-wilfrid-pelletier-4-19-2027--concerts-alternative/production/7999314",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410061",
+        "url": "https://www.ticketnetwork.com/en/p/8410061",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410061",
+        "url": "https://www.ticketliquidator.com/tickets/8410061/Beck-tickets-Mon-Apr-19-2027-Salle-Wilfrid-Pelletier-At-Place-Des-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kG8vPOOGA1bhWj",
+    "timezone": "America/Montreal",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410061",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410061/Beck-tickets-Mon-Apr-19-2027-Salle-Wilfrid-Pelletier-At-Place-Des-Arts"
+  },
+  {
+    "id": "tm-beck-2027-columbus-vv1aazkpegkdjhba6",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Columbus",
+    "country": "United States Of America",
+    "venue": "Mershon Auditorium",
+    "datetime_iso": "2027-04-21T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "05006582E6F18147",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-columbus-ohio-04-21-2027/event/05006582E6F18147",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/columbus-ohio-wexner-center-mershon-auditorium-2027-04-21-7-30-pm/concert/19036431",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-columbus-wexner-center-for-the-arts---mershon-auditorium-4-21-2027--concerts-alternative/production/7999196",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-columbus-ohio-04-21-2027/event/05006582E6F18147",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "05006582E6F18147",
+        "discovery_event_id": "vv1AAZkpeGkdJHbA6",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-columbus-ohio-04-21-2027/event/05006582E6F18147",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036431,
+        "url": "https://seatgeek.com/beck-tickets/columbus-ohio-wexner-center-mershon-auditorium-2027-04-21-7-30-pm/concert/19036431",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999196,
+        "url": "https://www.vividseats.com/beck-tickets-columbus-wexner-center-for-the-arts---mershon-auditorium-4-21-2027--concerts-alternative/production/7999196",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410047",
+        "url": "https://www.ticketnetwork.com/en/p/8410047",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410047",
+        "url": "https://www.ticketliquidator.com/tickets/8410047/Beck-tickets-Wed-Apr-21-2027-Mershon-Auditorium-At-Wexner-Center-For-The-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AAZkpeGkdJHbA6",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-21T23:30:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410047",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410047/Beck-tickets-Wed-Apr-21-2027-Mershon-Auditorium-At-Wexner-Center-For-The-Arts"
+  },
+  {
+    "id": "tm-beck-2027-akron-vv1aazkpvgkd8bl2n",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Akron",
+    "country": "United States Of America",
+    "venue": "E.J. Thomas Hall - The University of Akron",
+    "datetime_iso": "2027-04-22T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "05006581D062B3E3",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-akron-ohio-04-22-2027/event/05006581D062B3E3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-akron-ohio-04-22-2027/event/05006581D062B3E3",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "05006581D062B3E3",
+        "discovery_event_id": "vv1AAZkpvGkd8bl2N",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-akron-ohio-04-22-2027/event/05006581D062B3E3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AAZkpvGkd8bl2N",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION GLOBAL TOURING",
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-22T23:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-beck-2027-indianapolis-vv1kfz_bg9g7tegc",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Old National Centre",
+    "datetime_iso": "2027-04-24T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "0500658317A42D6D",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-indianapolis-indiana-04-24-2027/event/0500658317A42D6D",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-04-24-7-30-pm/concert/19036432",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-indianapolis-murat-theatre-at-old-national-centre-4-24-2027--concerts-alternative/production/7999208",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-indianapolis-indiana-04-24-2027/event/0500658317A42D6D",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500658317A42D6D",
+        "discovery_event_id": "vv1kfZ_bG9G7tegc",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-indianapolis-indiana-04-24-2027/event/0500658317A42D6D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036432,
+        "url": "https://seatgeek.com/beck-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-04-24-7-30-pm/concert/19036432",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999208,
+        "url": "https://www.vividseats.com/beck-tickets-indianapolis-murat-theatre-at-old-national-centre-4-24-2027--concerts-alternative/production/7999208",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410050",
+        "url": "https://www.ticketnetwork.com/en/p/8410050",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410050",
+        "url": "https://www.ticketliquidator.com/tickets/8410050/Beck-tickets-Sat-Apr-24-2027-Murat-Theatre-at-Old-National-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kfZ_bG9G7tegc",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Old National Bank Sponsor Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-27T07:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410050",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410050/Beck-tickets-Sat-Apr-24-2027-Murat-Theatre-at-Old-National-Centre"
+  },
+  {
+    "id": "tm-beck-2027-cincinnati-1apzkpegkd5fttp",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "The Andrew J Brady Music Center",
+    "datetime_iso": "2027-04-25T23:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "16006582CB529A56",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-cincinnati-ohio-04-25-2027/event/16006582CB529A56",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-04-25-7-30-pm/concert/19036438",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-cincinnati-andrew-j-brady-music-center-4-25-2027/production/7999158",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-cincinnati-ohio-04-25-2027/event/16006582CB529A56",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006582CB529A56",
+        "discovery_event_id": "1ApZkpeGkd5fttp",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-cincinnati-ohio-04-25-2027/event/16006582CB529A56",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036438,
+        "url": "https://seatgeek.com/beck-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-04-25-7-30-pm/concert/19036438",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999158,
+        "url": "https://www.vividseats.com/beck-tickets-cincinnati-andrew-j-brady-music-center-4-25-2027/production/7999158",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410051",
+        "url": "https://www.ticketnetwork.com/en/p/8410051",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410051",
+        "url": "https://www.ticketliquidator.com/tickets/8410051/Beck-tickets-Sun-Apr-25-2027-The-Andrew-J-Brady-ICON-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpeGkd5fttp",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T21:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      },
+      {
+        "name": "Venue Internet Presale",
+        "start": "2026-12-10T15:00:00Z",
+        "end": "2026-12-11T03:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410051",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410051/Beck-tickets-Sun-Apr-25-2027-The-Andrew-J-Brady-ICON-Music-Center"
+  },
+  {
+    "id": "tm-beck-2027-saint-louis-vv1kbz_bk9g7lu2m",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Saint Louis",
+    "country": "United States Of America",
+    "venue": "Stifel Theatre",
+    "datetime_iso": "2027-04-28T00:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "0600658197AF63F7",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658197AF63F7",
+        "discovery_event_id": "vv1kbZ_bk9G7lU2M",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410052",
+        "url": "https://www.ticketnetwork.com/en/p/8410052",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410052",
+        "url": "https://www.ticketliquidator.com/tickets/8410052/Beck-tickets-Tue-Apr-27-2027-Stifel-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kbZ_bk9G7lU2M",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T22:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-04-28T00:30:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410052",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410052/Beck-tickets-Tue-Apr-27-2027-Stifel-Theatre"
+  },
+  {
+    "id": "tm-beck-2027-dallas-vvg1yz_bkhm0yw",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Dallas",
+    "country": "United States Of America",
+    "venue": "Music Hall At Fair Park",
+    "datetime_iso": "2027-05-03T00:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "0C006581BCDE4E7D",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-dallas-texas-05-02-2027/event/0C006581BCDE4E7D",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/dallas-texas-music-hall-at-fair-park-2027-05-02-7-30-pm/concert/19036449",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-dallas-music-hall-at-fair-park-5-2-2027--concerts-alternative/production/7999260",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-dallas-texas-05-02-2027/event/0C006581BCDE4E7D",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006581BCDE4E7D",
+        "discovery_event_id": "vvG1YZ_bkHM0yW",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-dallas-texas-05-02-2027/event/0C006581BCDE4E7D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036449,
+        "url": "https://seatgeek.com/beck-tickets/dallas-texas-music-hall-at-fair-park-2027-05-02-7-30-pm/concert/19036449",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999260,
+        "url": "https://www.vividseats.com/beck-tickets-dallas-music-hall-at-fair-park-5-2-2027--concerts-alternative/production/7999260",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410055",
+        "url": "https://www.ticketnetwork.com/en/p/8410055",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410055",
+        "url": "https://www.ticketliquidator.com/tickets/8410055/Beck-tickets-Sun-May-2-2027-Music-Hall-At-Fair-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_bkHM0yW",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T16:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T22:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T16:00:00Z",
+        "end": "2026-12-11T04:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-04-12T03:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410055",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410055/Beck-tickets-Sun-May-2-2027-Music-Hall-At-Fair-Park"
+  },
+  {
+    "id": "tm-beck-2027-phoenix-1a_zkpdgkeligan",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Phoenix",
+    "country": "United States Of America",
+    "venue": "Arizona Financial Theatre",
+    "datetime_iso": "2027-05-07T02:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "19006583ABA3516A",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-phoenix-arizona-05-06-2027/event/19006583ABA3516A",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/phoenix-arizona-arizona-financial-theatre-2027-05-06-7-30-pm/concert/19036452",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-phoenix-arizona-financial-theatre-5-6-2027--concerts-alternative/production/7999272",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-phoenix-arizona-05-06-2027/event/19006583ABA3516A",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006583ABA3516A",
+        "discovery_event_id": "1A_ZkpdGkelIgAn",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-phoenix-arizona-05-06-2027/event/19006583ABA3516A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036452,
+        "url": "https://seatgeek.com/beck-tickets/phoenix-arizona-arizona-financial-theatre-2027-05-06-7-30-pm/concert/19036452",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999272,
+        "url": "https://www.vividseats.com/beck-tickets-phoenix-arizona-financial-theatre-5-6-2027--concerts-alternative/production/7999272",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410057",
+        "url": "https://www.ticketnetwork.com/en/p/8410057",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410057",
+        "url": "https://www.ticketliquidator.com/tickets/8410057/Beck-tickets-Thu-May-6-2027-Arizona-Financial-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_ZkpdGkelIgAn",
+    "timezone": "America/Phoenix",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T17:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-08T23:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2026-12-11T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-04-09T05:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410057",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410057/Beck-tickets-Thu-May-6-2027-Arizona-Financial-Theatre"
+  },
+  {
+    "id": "tm-beck-2027-las-vegas-1a9zkpdgkdkzln5",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-05-08T03:00:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "17006583C6E1F8CB",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-las-vegas-nevada-05-07-2027/event/17006583C6E1F8CB",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-07-8-pm/concert/19036455",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-las-vegas-fontainebleau-las-vegas-5-7-2027--concerts-alternative/production/7999276",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-las-vegas-nevada-05-07-2027/event/17006583C6E1F8CB",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006583C6E1F8CB",
+        "discovery_event_id": "1A9ZkpdGkdkzLN5",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-las-vegas-nevada-05-07-2027/event/17006583C6E1F8CB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036455,
+        "url": "https://seatgeek.com/beck-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-07-8-pm/concert/19036455",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999276,
+        "url": "https://www.vividseats.com/beck-tickets-las-vegas-fontainebleau-las-vegas-5-7-2027--concerts-alternative/production/7999276",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410058",
+        "url": "https://www.ticketnetwork.com/en/p/8410058",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410058",
+        "url": "https://www.ticketliquidator.com/tickets/8410058/Beck-tickets-Fri-May-7-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9ZkpdGkdkzLN5",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-09T00:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Fontainebleau Las Vegas Presale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-04-10T05:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410058",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410058/Beck-tickets-Fri-May-7-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas"
+  },
+  {
+    "id": "tm-beck-2027-hollywood-vv1aazkpdgkemoida",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Hollywood",
+    "country": "United States Of America",
+    "venue": "Dolby Theatre",
+    "datetime_iso": "2027-05-09T02:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "09006583B746C0C9",
+    "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-hollywood-california-05-08-2027/event/09006583B746C0C9",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/hollywood-california-dolby-theatre-2027-05-08-7-30-pm/concert/19036456",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-hollywood-dolby-theatre-5-8-2027--concerts-alternative/production/7999310",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-hollywood-california-05-08-2027/event/09006583B746C0C9",
+    "last_verified_at": "2026-12-09",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006583B746C0C9",
+        "discovery_event_id": "vv1AaZkpdGkeMoida",
+        "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-hollywood-california-05-08-2027/event/09006583B746C0C9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19036456,
+        "url": "https://seatgeek.com/beck-tickets/hollywood-california-dolby-theatre-2027-05-08-7-30-pm/concert/19036456",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7999310,
+        "url": "https://www.vividseats.com/beck-tickets-hollywood-dolby-theatre-5-8-2027--concerts-alternative/production/7999310",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410059",
+        "url": "https://www.ticketnetwork.com/en/p/8410059",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410059",
+        "url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkpdGkeMoida",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-11T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-08T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Reserved by Spotify",
+        "start": "2026-12-09T00:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-09T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Dolby Theatre Presale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-11T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-04-11T03:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410059",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre"
   }
 ]

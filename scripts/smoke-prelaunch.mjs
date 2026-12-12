@@ -1175,7 +1175,17 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   const expectedT =
     expectedTitle.get(pathname) ||
     (artist ? routeMetadataModule.artistPageTitle(artist, artistYearLabel, artistTour, { priced: artistPriced }) : undefined);
-  assert(actualTitle === expectedT, `${pathname} title should be "${expectedT}", got "${actualTitle}"`);
+  // A promised comparison is dropped from the title at render time when the
+  // price read has no date with two sellers' prices (unpricedTitle), so a
+  // priced artist may render either title; an unpriced one only the plain one.
+  const unpricedT =
+    artist && artistPriced && !expectedTitle.get(pathname)
+      ? routeMetadataModule.artistPageTitle(artist, artistYearLabel, artistTour, { priced: false })
+      : undefined;
+  assert(
+    actualTitle === expectedT || (unpricedT !== undefined && actualTitle === unpricedT),
+    `${pathname} title should be "${expectedT}", got "${actualTitle}"`
+  );
 
   if (functionBackedStaticRoutes.includes(pathname)) {
     assert(h1 !== expectedH1.get("/"), `${pathname} should not return the homepage H1 in raw HTML`);

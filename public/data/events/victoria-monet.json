@@ -1522,11 +1522,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "8411811",
+        "url": "https://www.ticketnetwork.com/en/p/8411811",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": null,
@@ -1546,7 +1546,7 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_3xV_aba",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411811",
     "ticketliquidator_url": "",
     "stubhub_international_url": "",
     "organizer_names": [
@@ -1693,7 +1693,7 @@
         "event_id": "8258123",
         "url": "https://www.ticketnetwork.com/en/p/8258123",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1860,7 +1860,7 @@
         "event_id": "8258121",
         "url": "https://www.ticketnetwork.com/en/p/8258121",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1942,7 +1942,7 @@
         "event_id": "8259524",
         "url": "https://www.ticketnetwork.com/en/p/8259524",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

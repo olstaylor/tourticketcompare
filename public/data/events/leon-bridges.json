@@ -3245,5 +3245,58 @@
     "genre": "R&B",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408813",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408813/Leon-Bridges-tickets-Thu-Apr-29-2027-Citizens-Live-at-The-Wylie"
+  },
+  {
+    "id": "tm-leon-bridges-2027-portland-z7r9jz1aaazje",
+    "artist_slug": "leon-bridges",
+    "artist_name": "Leon Bridges",
+    "event_name": "Leon Bridges",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-08-11T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzje",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzje",
+        "discovery_event_id": "Z7r9jZ1AAAzje",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzje",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

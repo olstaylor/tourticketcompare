@@ -1807,5 +1807,58 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8355694",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8355694/Earth-Wind-and-Fire-tickets-Tue-Apr-13-2027-Pompano-Beach-Amphitheatre",
     "genre": "R&B"
+  },
+  {
+    "id": "tm-earth-wind-fire-2027-selbyville-z7r9jz1aakezv",
+    "artist_slug": "earth-wind-fire",
+    "artist_name": "Earth, Wind & Fire",
+    "event_name": "Earth Wind & Fire",
+    "city": "Selbyville",
+    "country": "United States Of America",
+    "venue": "Freeman Arts Pavilion",
+    "datetime_iso": "2027-06-29T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkeZv",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkeZv",
+        "discovery_event_id": "Z7r9jZ1AAkeZv",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkeZv",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

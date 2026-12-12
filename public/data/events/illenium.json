@@ -388,7 +388,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAPj3",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPj3",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPj3",
     "last_verified_at": null,
@@ -410,11 +410,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7672540,
-        "url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

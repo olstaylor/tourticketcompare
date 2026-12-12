@@ -312,7 +312,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA41f",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
     "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/sugar-land-texas-smart-financial-centre-2026-12-11-8-pm/concert/18557258",
-    "vividseats_url": "https://www.vividseats.com/silvestre-dangond-tickets-sugar-land-smart-financial-centre-12-11-2026/production/7511736",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41f",
     "last_verified_at": "2026-12-03",
@@ -334,11 +334,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7511736,
-        "url": "https://www.vividseats.com/silvestre-dangond-tickets-sugar-land-smart-financial-centre-12-11-2026/production/7511736",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -415,7 +415,7 @@
         "event_id": 7512455,
         "url": "https://www.vividseats.com/silvestre-dangond-tickets-los-angeles-orpheum-theatre---los-angeles-12-12-2026/production/7512455",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -488,7 +488,7 @@
         "event_id": 7511972,
         "url": "https://www.vividseats.com/silvestre-dangond-tickets-san-jose-san-jose-civic-12-13-2026/production/7511972",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub": {

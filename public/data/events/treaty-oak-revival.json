@@ -2278,7 +2278,7 @@
     "ticketmaster_event_id": "37006588D83045B2",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-london-british-airways-arc-11-13-2027--concerts-country-and-folk/production/7964586",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-london-13-11-2027/event/37006588D83045B2",
     "last_verified_at": "2026-12-11",
@@ -2300,11 +2300,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964586,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-london-british-airways-arc-11-13-2027--concerts-country-and-folk/production/7964586",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

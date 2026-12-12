@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "artistSlug": "pentatonix",
   "artist": "Pentatonix",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-11T03:26:21.929Z",
-  "capturedTo": "2026-12-11T04:48:02.677Z",
+  "capturedFrom": "2026-12-11T22:28:13.976Z",
+  "capturedTo": "2026-12-12T02:26:40.101Z",
   "tourDates": 8,
   "coverage": {
     "marketCities": 8,
@@ -29,7 +29,7 @@
     "localDate": "2026-12-12",
     "price": 25.3,
     "currency": "USD",
-    "capturedAt": "2026-12-11T04:48:02.677Z"
+    "capturedAt": "2026-12-11T22:28:13.976Z"
   },
   "high": {
     "city": "Lubbock",
@@ -39,7 +39,7 @@
     "localDate": "2026-12-17",
     "price": 117.3,
     "currency": "USD",
-    "capturedAt": "2026-12-11T03:26:22.333Z"
+    "capturedAt": "2026-12-12T02:26:40.101Z"
   },
   "median": 77.625,
   "ratio": 4.6,
@@ -52,7 +52,7 @@
       "localDate": "2026-12-12",
       "price": 25.3,
       "currency": "USD",
-      "capturedAt": "2026-12-11T04:48:02.677Z",
+      "capturedAt": "2026-12-11T22:28:13.976Z",
       "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
     },
     {
@@ -63,7 +63,7 @@
       "localDate": "2026-12-19",
       "price": 60.95,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:22.333Z",
+      "capturedAt": "2026-12-12T02:26:40.101Z",
       "path": "/artists/pentatonix/tickets/glendale-united-states"
     },
     {
@@ -74,7 +74,7 @@
       "localDate": "2026-12-20",
       "price": 64.4,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:22.333Z",
+      "capturedAt": "2026-12-12T02:26:40.101Z",
       "path": "/artists/pentatonix/tickets/san-diego-united-states"
     },
     {
@@ -85,7 +85,7 @@
       "localDate": "2026-12-13",
       "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:21.929Z",
+      "capturedAt": "2026-12-12T02:26:39.689Z",
       "path": "/artists/pentatonix/tickets/bossier-city-united-states"
     },
     {
@@ -96,7 +96,7 @@
       "localDate": "2026-12-22",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:22.333Z",
+      "capturedAt": "2026-12-12T02:26:40.101Z",
       "path": "/artists/pentatonix/tickets/inglewood-united-states"
     },
     {
@@ -107,7 +107,7 @@
       "localDate": "2026-12-16",
       "price": 93.15,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:22.333Z",
+      "capturedAt": "2026-12-12T02:26:39.689Z",
       "path": "/artists/pentatonix/tickets/fort-worth-united-states"
     },
     {
@@ -118,7 +118,7 @@
       "localDate": "2026-12-15",
       "price": 101.2,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:21.929Z",
+      "capturedAt": "2026-12-12T02:26:39.689Z",
       "path": "/artists/pentatonix/tickets/austin-united-states"
     },
     {
@@ -129,7 +129,7 @@
       "localDate": "2026-12-17",
       "price": 117.3,
       "currency": "USD",
-      "capturedAt": "2026-12-11T03:26:22.333Z",
+      "capturedAt": "2026-12-12T02:26:40.101Z",
       "path": "/artists/pentatonix/tickets/lubbock-united-states"
     }
   ],
@@ -143,9 +143,9 @@
         "venue": "Simmons Bank Arena",
         "eventId": "tm-pentatonix-2026-north-little-rock-g5viz_2r0054y",
         "localDate": "2026-12-12",
-        "price": 29,
+        "price": 30,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/north-little-rock-united-states"
       },
       {
@@ -154,9 +154,9 @@
         "venue": "Brookshire Grocery Arena",
         "eventId": "tm-pentatonix-2026-bossier-city-g5viz_2gyyd_m",
         "localDate": "2026-12-13",
-        "price": 71,
+        "price": 49,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/bossier-city-united-states"
       },
       {
@@ -167,7 +167,7 @@
         "localDate": "2026-12-15",
         "price": 69,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/austin-united-states"
       },
       {
@@ -176,9 +176,9 @@
         "venue": "United Supermarkets Arena",
         "eventId": "tm-pentatonix-2026-lubbock-z7r9jz1aaz-j6",
         "localDate": "2026-12-17",
-        "price": 87,
+        "price": 76,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/lubbock-united-states"
       },
       {
@@ -187,9 +187,9 @@
         "venue": "Desert Diamond Arena",
         "eventId": "tm-pentatonix-2026-glendale-16_zkfdauzauuafa",
         "localDate": "2026-12-19",
-        "price": 85,
+        "price": 99,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/glendale-united-states"
       },
       {
@@ -198,9 +198,9 @@
         "venue": "Kia Forum",
         "eventId": "tm-pentatonix-2026-inglewood-vv1aazkf7gkdi1gsn",
         "localDate": "2026-12-22",
-        "price": 58,
+        "price": 66,
         "currency": "USD",
-        "capturedAt": "2026-12-11T05:26:49.317Z",
+        "capturedAt": "2026-12-12T05:26:38.393Z",
         "path": "/artists/pentatonix/tickets/inglewood-united-states"
       }
     ]

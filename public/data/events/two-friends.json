@@ -143,7 +143,7 @@
     "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-seattle-wamu-theater---seattle-12-12-2026/production/7631201",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -197,13 +197,6 @@
     "ticket_limit": 6,
     "legal_age_enforced": true,
     "genre": "Dance/Electronic",
-    "presales": [
-      {
-        "name": "VIP (21+ w/ Valid ID) Package Onsale",
-        "start": "2026-10-07T17:00:00Z",
-        "end": "2026-12-12T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332446"
   },
   {

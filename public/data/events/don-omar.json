@@ -2706,7 +2706,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-austin-moody-center-atx-3-7-2027/production/7198526",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-austin-texas-03-07-2027/event/3A0064D4B74DB03F",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2771,6 +2771,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T15:00:00Z",
         "end": "2027-02-28T23:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T16:00:00Z",
+        "end": "2027-01-02T04:00:00Z"
       }
     ],
     "organizer_names": [

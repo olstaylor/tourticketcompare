@@ -81,7 +81,7 @@
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk",
     "artist_slug": "jesse-joy",
     "artist_name": "Jesse & Joy",
-    "event_name": "Jesse & Joy",
+    "event_name": "& Joy (Ex Jesse Joy) El Amor de Mexico",
     "city": "Ciudad de México",
     "country": "Mexico",
     "venue": "Auditorio Nacional",
@@ -93,7 +93,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -895,7 +895,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-phoenix-arizona-04-23-2027/event/19006557BCC892F0",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -967,11 +967,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-04-16T06:55:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-23T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ]
   },
@@ -1757,7 +1752,7 @@
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",
     "artist_slug": "jesse-joy",
     "artist_name": "Jesse & Joy",
-    "event_name": "Jesse & Joy The Christmas Edition",
+    "event_name": "& Joy (Ex Jesse Joy) The Christmas Edition",
     "city": "Ciudad de México",
     "country": "Mexico",
     "venue": "Auditorio Nacional",
@@ -1769,7 +1764,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-the-christmas-edition-ciudad-de-mexico-09-12-2027/event/3D006565F53B0877",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

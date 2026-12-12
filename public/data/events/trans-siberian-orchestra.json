@@ -2092,7 +2092,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlotte-north-carolina-12-12-2026/event/2D006511DF4864ED",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2142,18 +2142,6 @@
     "ticketmaster_discovery_event_id": "G5eVZ_o6L3kKc",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-12T19:30:00Z"
-      },
-      {
-        "name": "T-Mobile Concert Perks",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-12T19:30:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

@@ -74,7 +74,6 @@ node --check 'functions/[[path]].js'
 node --check functions/api/out.js
 ```
 
-If you modified a named route shim, `node --check` it too (`functions/artists.js`, `guides.js`, `how-it-works.js`, `editorial-policy.js`, `affiliate-disclosure.js`, `contact.js`).
 
 ### Event data
 

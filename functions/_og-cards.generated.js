@@ -346,7 +346,6 @@ export const OG_CARDS = {
   "/artists/harry-styles/tickets/london-united-kingdom": {"url":"/og/artists-harry-styles-tickets-london-united-kingdom.png","alt":"Tickets: Harry Styles in London"},
   "/artists/harry-styles/tickets/madrid-spain": {"url":"/og/artists-harry-styles-tickets-madrid-spain.png","alt":"Tickets: Harry Styles in Madrid"},
   "/artists/harry-styles/tickets/pasadena-united-states": {"url":"/og/artists-harry-styles-tickets-pasadena-united-states.png","alt":"Tickets: Harry Styles in Pasadena"},
-  "/artists/harry-styles/tickets/sydney-australia": {"url":"/og/artists-harry-styles-tickets-sydney-australia.png","alt":"Tickets: Harry Styles in Sydney"},
   "/artists/harry-styles/tickets/toronto-canada": {"url":"/og/artists-harry-styles-tickets-toronto-canada.png","alt":"Tickets: Harry Styles in Toronto"},
   "/artists/hayley-williams": {"url":"/og/artists-hayley-williams.png","alt":"Tickets & tour dates: Hayley Williams"},
   "/artists/hayley-williams/ticket-prices": {"url":"/og/artists-hayley-williams-ticket-prices.png","alt":"Ticket prices: Hayley Williams"},

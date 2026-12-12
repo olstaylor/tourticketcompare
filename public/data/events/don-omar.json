@@ -1225,7 +1225,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A70EqS",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EqS",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/don-omar-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-19-8-pm/concert/18250878",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70EqS",
@@ -1241,11 +1241,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 18250878,
+        "url": "https://seatgeek.com/don-omar-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-19-8-pm/concert/18250878",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2898,7 +2898,7 @@
         "event_id": 18325223,
         "url": "https://seatgeek.com/don-omar-tickets/miami-florida-kaseya-center-2027-03-12-8-pm/concert/18325223",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2986,7 +2986,7 @@
         "event_id": 18325188,
         "url": "https://seatgeek.com/don-omar-tickets/orlando-florida-kia-center-2027-03-14-8-pm/concert/18325188",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -1576,5 +1576,217 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410059",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre",
     "stubhub_international_url": "https://www.stubhub.ie/beck-hollywood-tickets-5-8-2027/event/107690200"
+  },
+  {
+    "id": "tm-beck-2027-brooklyn-z7r9jz1aaagfi",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "Brooklyn",
+    "country": "United States Of America",
+    "venue": "Kings Theatre",
+    "datetime_iso": "2027-04-16T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfI",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfI",
+        "discovery_event_id": "Z7r9jZ1AAAgfI",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfI",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-new-orleans-z7r9jz1aaagfy",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "New Orleans",
+    "country": "United States Of America",
+    "venue": "Saenger Theatre-New Orleans",
+    "datetime_iso": "2027-04-30T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfY",
+        "discovery_event_id": "Z7r9jZ1AAAgfY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfY",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-san-antonio-z7r9jz1aaagfs",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Majestic Theatre San Antonio",
+    "datetime_iso": "2027-05-02T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfs",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfs",
+        "discovery_event_id": "Z7r9jZ1AAAgfs",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfs",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-austin-z7r9jz1aaamcz",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Bass Concert Hall",
+    "datetime_iso": "2027-05-04T00:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "Z7r9jZ1AAAMCZ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAMCZ",
+        "discovery_event_id": "Z7r9jZ1AAAMCZ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMCZ",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

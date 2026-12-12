@@ -77717,7 +77717,7 @@
     "datetime_iso": "2027-07-17T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "A Matter of Time Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-cody-jinks-2027-springfield-vv1kvyvpoxgacn18h",
@@ -77729,7 +77729,7 @@
     "datetime_iso": "2027-08-18T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-jesse-joy-2027-el-paso-vvg1yz_b64lja0",

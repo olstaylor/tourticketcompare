@@ -6166,7 +6166,7 @@
     "ticketmaster_event_id": "270912861",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bruno-mars-tickets-munich-allianz-arena-7-14-2027/production/8032573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
     "last_verified_at": "2026-12-11",
@@ -6188,11 +6188,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8032573,
+        "url": "https://www.vividseats.com/bruno-mars-tickets-munich-allianz-arena-7-14-2027/production/8032573",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -3924,7 +3924,7 @@
         "event_id": "107666002",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-melbourne-marvel-stadium-docklands-19-2-2027/event/107666002",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -4006,7 +4006,7 @@
         "event_id": "107666003",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-melbourne-marvel-stadium-docklands-20-2-2027/event/107666003",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -4088,7 +4088,7 @@
         "event_id": "107666004",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-melbourne-marvel-stadium-docklands-23-2-2027/event/107666004",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -4170,7 +4170,7 @@
         "event_id": "107667338",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-melbourne-marvel-stadium-docklands-24-2-2027/event/107667338",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -5015,11 +5015,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107554343",
-        "url": "https://www.stubhub.ie/bruno-mars-tickets-mexico-city-estadio-gnp-seguros-11-12-2026/event/107554343",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AfZkoKGkeHaqNd",
@@ -5027,7 +5027,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8271253/Bruno-Mars-tickets-Fri-Dec-11-2026-Estadio-GNP-Seguros-Mexico-City",
-    "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-mexico-city-estadio-gnp-seguros-11-12-2026/event/107554343",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -5099,7 +5099,7 @@
         "event_id": "107667645",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-auckland-eden-park-13-3-2027/event/107667645",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5181,7 +5181,7 @@
         "event_id": "107666025",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-auckland-eden-park-14-3-2027/event/107666025",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5249,7 +5249,7 @@
         "event_id": "107666026",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-auckland-eden-park-16-3-2027/event/107666026",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -5396,7 +5396,7 @@
         "event_id": "107691292",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-edinburgh-murrayfield-stadium-29-6-2027/event/107691292",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5465,7 +5465,7 @@
         "event_id": "107691293",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-manchester-etihad-stadium-3-7-2027/event/107691293",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5530,7 +5530,7 @@
         "event_id": "107691294",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-manchester-etihad-stadium-4-7-2027/event/107691294",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5602,7 +5602,7 @@
         "event_id": "107691162",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-munich-allianz-arena-11-7-2027/event/107691162",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5675,7 +5675,7 @@
         "event_id": "107691196",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-stockholm-strawberry-arena-17-7-2027/event/107691196",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5805,7 +5805,7 @@
         "event_id": "107691198",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-vienna-ernst-happel-stadium-27-7-2027/event/107691198",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5871,7 +5871,7 @@
         "event_id": "107691199",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-zurich-stadion-letzigrund-4-8-2027/event/107691199",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -6066,7 +6066,7 @@
         "event_id": "107690067",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-manchester-etihad-stadium-7-7-2027/event/107690067",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -6139,7 +6139,7 @@
         "event_id": "107690001",
         "url": "https://www.stubhub.ie/bruno-mars-tickets-munich-allianz-arena-13-7-2027/event/107690001",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -6207,6 +6207,13 @@
         "verified": true,
         "last_verified_at": "2026-12-12",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690118",
+        "url": "https://www.stubhub.ie/bruno-mars-tickets-munich-allianz-arena-14-7-2027/event/107690118",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kaY03--",
@@ -6216,7 +6223,8 @@
       "Live Nation GmbH"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416312"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416312",
+    "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-munich-allianz-arena-14-7-2027/event/107690118"
   },
   {
     "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
@@ -6272,6 +6280,13 @@
         "verified": true,
         "last_verified_at": "2026-12-12",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690097",
+        "url": "https://www.stubhub.ie/bruno-mars-tickets-stockholm-strawberry-arena-18-7-2027/event/107690097",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZq2Z1k-ZrZo_",
@@ -6281,7 +6296,8 @@
       "Nationalarenan i Solna AB"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416355"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416355",
+    "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-stockholm-strawberry-arena-18-7-2027/event/107690097"
   },
   {
     "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
@@ -6394,6 +6410,13 @@
         "verified": true,
         "last_verified_at": "2026-12-12",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690099",
+        "url": "https://www.stubhub.ie/bruno-mars-tickets-vienna-ernst-happel-stadium-28-7-2027/event/107690099",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
@@ -6403,7 +6426,8 @@
       "Live Nation Austria GmbH"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416343"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416343",
+    "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-vienna-ernst-happel-stadium-28-7-2027/event/107690099"
   },
   {
     "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
@@ -6452,6 +6476,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690101",
+        "url": "https://www.stubhub.ie/bruno-mars-tickets-zurich-stadion-letzigrund-5-8-2027/event/107690101",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZu3Z1k8Eodqo",
@@ -6460,7 +6491,8 @@
     "organizer_names": [
       "Live Nation Schweiz AG"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-zurich-stadion-letzigrund-5-8-2027/event/107690101"
   },
   {
     "id": "tm-bruno-mars-2027-barcelona-z698xz2qz16vaw0i0-",

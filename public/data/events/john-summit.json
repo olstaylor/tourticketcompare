@@ -1815,7 +1815,7 @@
         "event_id": "107686510",
         "url": "https://www.stubhub.ie/john-summit-los-angeles-tickets-12-12-2026/event/107686510",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -2164,7 +2164,7 @@
         "event_id": "107671906",
         "url": "https://www.stubhub.ie/john-summit-tickets-amsterdam-ziggo-dome-13-2-2027/event/107671906",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -2245,7 +2245,7 @@
         "event_id": "107671913",
         "url": "https://www.stubhub.ie/john-summit-tickets-london-the-o2-arena-27-2-2027/event/107671913",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -2338,7 +2338,7 @@
         "event_id": "107672167",
         "url": "https://www.stubhub.ie/john-summit-tickets-zurich-halle-622-zurich-eventhalle-20-2-2027/event/107672167",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -2470,11 +2470,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107688331",
-        "url": "https://www.stubhub.ie/john-summit-los-angeles-tickets-12-11-2026/event/107688331",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_oAM_0ZM",
@@ -2487,6 +2487,6 @@
     "genre": "Dance/Electronic",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386725",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8386725/John-Summit-tickets-Fri-Dec-11-2026-Los-Angeles-Memorial-Coliseum",
-    "stubhub_international_url": "https://www.stubhub.ie/john-summit-los-angeles-tickets-12-11-2026/event/107688331"
+    "stubhub_international_url": ""
   }
 ]

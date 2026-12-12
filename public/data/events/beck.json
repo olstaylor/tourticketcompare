@@ -1549,6 +1549,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690200",
+        "url": "https://www.stubhub.ie/beck-hollywood-tickets-5-8-2027/event/107690200",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpdGkeMoida",
@@ -1567,6 +1574,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410059",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410059/Beck-tickets-Sat-May-8-2027-Dolby-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/beck-hollywood-tickets-5-8-2027/event/107690200"
   }
 ]

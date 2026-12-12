@@ -305,7 +305,7 @@ export const TRUST_ROUTES = {
       "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total.",
     indexable: true,
     breadcrumb: [{ name: "Compare Concert Ticket Prices", path: "/compare-concert-ticket-prices" }],
-    lastmod: "2026-11-23"
+    lastmod: "2026-12-12"
   },
   "/artists": {
     title: "Artists | TourTicketCompare",

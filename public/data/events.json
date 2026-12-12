@@ -491163,5 +491163,2075 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414526"
+  },
+  {
+    "id": "tm-bruno-mars-2027-manchester-g5dzz_b1rr7_z",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Etihad Stadium",
+    "datetime_iso": "2027-07-08T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "3E006582AFBC4678",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006582AFBC4678",
+        "discovery_event_id": "G5dzZ_b1RR7_z",
+        "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_b1RR7_z",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-14T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-barcelona-z698xz2qz1kfz4sox",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Barcelona",
+    "country": "Spain",
+    "venue": "Estadi Olímpic Lluis Companys",
+    "datetime_iso": "2027-08-11T18:30:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "538571462",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "538571462",
+        "discovery_event_id": "Z698xZ2qZ1kfz4sox",
+        "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ1kfz4sox",
+    "timezone": "Europe/Madrid",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-austin-z7r9jz1aakezn",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Austin City Limits Live at The Moody Theater",
+    "datetime_iso": "2027-05-16T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkeZN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkeZN",
+        "discovery_event_id": "Z7r9jZ1AAkeZN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkeZN",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-south-deerfield-z7r9jz1aaaypk",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "South Deerfield",
+    "country": "United States Of America",
+    "venue": "Tree House Brewing Company - Deerfield",
+    "datetime_iso": "2027-07-22T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAypk",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypk",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypk",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAypk",
+        "discovery_event_id": "Z7r9jZ1AAAypk",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypk",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAypk",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-new-york-z7r9jz1aaagf0",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "The Rooftop at Pier 17",
+    "datetime_iso": "2027-07-29T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgf0",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgf0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgf0",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgf0",
+        "discovery_event_id": "Z7r9jZ1AAAgf0",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgf0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgf0",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-new-york-z7r9jz1aaagfp",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "SiriusXM & Cann Present Yacht Rock Revue",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "The Rooftop at Pier 17",
+    "datetime_iso": "2027-07-30T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfP",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfP",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfP",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfP",
+        "discovery_event_id": "Z7r9jZ1AAAgfP",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfP",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfP",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-pittsburgh-z7r9jz1aakzj_",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Stage AE",
+    "datetime_iso": "2027-08-06T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZj_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZj_",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZj_",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZj_",
+        "discovery_event_id": "Z7r9jZ1AAkZj_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZj_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZj_",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fontaines-d-c-2027-pittsburgh-z7r9jz1aaam84",
+    "artist_slug": "fontaines-d-c",
+    "artist_name": "Fontaines D.C.",
+    "event_name": "Fontaines DC w/ Westside Cowboy",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Stage AE",
+    "datetime_iso": "2027-04-26T22:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAM84",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM84",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM84",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAM84",
+        "discovery_event_id": "Z7r9jZ1AAAM84",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM84",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAM84",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fontaines-d-c-2027-portland-z7r9jz1aaam8n",
+    "artist_slug": "fontaines-d-c",
+    "artist_name": "Fontaines D.C.",
+    "event_name": "Fontaines DC w/ Westside Cowboy",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-10T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAM8N",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM8N",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM8N",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAM8N",
+        "discovery_event_id": "Z7r9jZ1AAAM8N",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM8N",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAM8N",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbmdew",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming: Live in Mexico City",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-25T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400657E98B839F2",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-24-04-2027/event/1400657E98B839F2",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-24-04-2027/event/1400657E98B839F2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400657E98B839F2",
+        "discovery_event_id": "1Av8Z_9GkBbmdEw",
+        "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-24-04-2027/event/1400657E98B839F2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_9GkBbmdEw",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_bgkm1_epc",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming: Live in Mexico City",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-04-26T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400658B8A66796D",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-25-04-2027/event/1400658B8A66796D",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-25-04-2027/event/1400658B8A66796D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400658B8A66796D",
+        "discovery_event_id": "1Av8Z_bGkm1_EPc",
+        "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-25-04-2027/event/1400658B8A66796D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_bGkm1_EPc",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-15T20:00:00Z"
+  },
+  {
+    "id": "tm-leon-bridges-2027-portland-z7r9jz1aaazje",
+    "artist_slug": "leon-bridges",
+    "artist_name": "Leon Bridges",
+    "event_name": "Leon Bridges",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-08-11T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzje",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzje",
+        "discovery_event_id": "Z7r9jZ1AAAzje",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzje",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-earth-wind-fire-2027-selbyville-z7r9jz1aakezv",
+    "artist_slug": "earth-wind-fire",
+    "artist_name": "Earth, Wind & Fire",
+    "event_name": "Earth Wind & Fire",
+    "city": "Selbyville",
+    "country": "United States Of America",
+    "venue": "Freeman Arts Pavilion",
+    "datetime_iso": "2027-06-29T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkeZv",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkeZv",
+        "discovery_event_id": "Z7r9jZ1AAkeZv",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkeZv",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-nashville-g5viz_b2lcdv0",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley - The Dandelion Tour",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Bridgestone Arena",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "1B006583DF383D24",
+    "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006583DF383D24",
+        "discovery_event_id": "G5viZ_b2LCdV0",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_b2LCdV0",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ella-langley-2027-new-york-g5diz_b5ctpct",
+    "artist_slug": "ella-langley",
+    "artist_name": "Ella Langley",
+    "event_name": "Ella Langley - The Dandelion Tour",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "Madison Square Garden",
+    "datetime_iso": "2027-05-28T23:00:00Z",
+    "tour_name": "The Dandelion Tour",
+    "ticketmaster_event_id": "3B006582EDA65B7F",
+    "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3B006582EDA65B7F",
+        "discovery_event_id": "G5diZ_b5ctPcT",
+        "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5diZ_b5ctPcT",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-garth-brooks-2027-boise-g5vzz_bnvibkg",
+    "artist_slug": "garth-brooks",
+    "artist_name": "Garth Brooks",
+    "event_name": "Garth Brooks - Blame It All On My Roots Arena Tour",
+    "city": "Boise",
+    "country": "United States Of America",
+    "venue": "ExtraMile Arena",
+    "datetime_iso": "2027-03-14T20:00:00Z",
+    "tour_name": "Blame It All On My Roots Arena Tour",
+    "ticketmaster_event_id": "1E006588F4B3A1B5",
+    "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-14-2027/event/1E006588F4B3A1B5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-14-2027/event/1E006588F4B3A1B5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006588F4B3A1B5",
+        "discovery_event_id": "G5vzZ_bNViBkg",
+        "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-14-2027/event/1E006588F4B3A1B5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_bNViBkg",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ty-myers-2027-corpus-christi-z7r9jz1aaaypa",
+    "artist_slug": "ty-myers",
+    "artist_name": "Ty Myers",
+    "event_name": "Ty Myers",
+    "city": "Corpus Christi",
+    "country": "United States Of America",
+    "venue": "Concrete Street Amphitheater",
+    "datetime_iso": "2027-03-20T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAypA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAypA",
+        "discovery_event_id": "Z7r9jZ1AAAypA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAypA",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-brooklyn-z7r9jz1aaagfi",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "Brooklyn",
+    "country": "United States Of America",
+    "venue": "Kings Theatre",
+    "datetime_iso": "2027-04-16T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfI",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfI",
+        "discovery_event_id": "Z7r9jZ1AAAgfI",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfI",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-new-orleans-z7r9jz1aaagfy",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "New Orleans",
+    "country": "United States Of America",
+    "venue": "Saenger Theatre-New Orleans",
+    "datetime_iso": "2027-04-30T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfY",
+        "discovery_event_id": "Z7r9jZ1AAAgfY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfY",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-san-antonio-z7r9jz1aaagfs",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Majestic Theatre San Antonio",
+    "datetime_iso": "2027-05-02T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgfs",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgfs",
+        "discovery_event_id": "Z7r9jZ1AAAgfs",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfs",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-beck-2027-austin-z7r9jz1aaamcz",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "BECK: RIDE LONESOME TOUR",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Bass Concert Hall",
+    "datetime_iso": "2027-05-04T00:30:00Z",
+    "tour_name": "RIDE LONESOME TOUR",
+    "ticketmaster_event_id": "Z7r9jZ1AAAMCZ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAMCZ",
+        "discovery_event_id": "Z7r9jZ1AAAMCZ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMCZ",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-wilkes-barre-z7r9jz1aaawed",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Wilkes Barre",
+    "country": "United States Of America",
+    "venue": "Mohegan Sun Arena at Casey Plaza",
+    "datetime_iso": "2027-02-19T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAwed",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAwed",
+        "discovery_event_id": "Z7r9jZ1AAAwed",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwed",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-charlottesville-z7r9jz1aaavaz",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Charlottesville",
+    "country": "United States Of America",
+    "venue": "John Paul Jones Arena",
+    "datetime_iso": "2027-02-21T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVAz",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVAz",
+        "discovery_event_id": "Z7r9jZ1AAAVAz",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVAz",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-athens-z7r9jz1aaavk7",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Athens",
+    "country": "United States Of America",
+    "venue": "Akins Arena at The Classic Center",
+    "datetime_iso": "2027-02-27T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVk7",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk7",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVk7",
+        "discovery_event_id": "Z7r9jZ1AAAVk7",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk7",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-university-z7r9jz1aaawf-",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "University",
+    "country": "United States Of America",
+    "venue": "The Sandy and John Black Pavilion at Ole Miss",
+    "datetime_iso": "2027-03-05T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAwf-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAwf-",
+        "discovery_event_id": "Z7r9jZ1AAAwf-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwf-",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-lubbock-z7r9jz1aaazqf",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Lubbock",
+    "country": "United States Of America",
+    "venue": "Cook's Garage",
+    "datetime_iso": "2027-04-01T22:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzqF",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzqF",
+        "discovery_event_id": "Z7r9jZ1AAAzqF",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzqF",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-peoria-z7r9jz1aaavk8",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Peoria",
+    "country": "United States Of America",
+    "venue": "Peoria Civic Center-Arena",
+    "datetime_iso": "2027-04-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVk8",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVk8",
+        "discovery_event_id": "Z7r9jZ1AAAVk8",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk8",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-albany-z7r9jz1aaavk4",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Albany",
+    "country": "United States Of America",
+    "venue": "MVP Arena",
+    "datetime_iso": "2027-04-23T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVk4",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVk4",
+        "discovery_event_id": "Z7r9jZ1AAAVk4",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk4",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-penticton-z7r9jz1aaavk9",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Penticton",
+    "country": "Canada",
+    "venue": "South Okanagan Events Centre",
+    "datetime_iso": "2027-06-05T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVk9",
+    "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVk9",
+        "discovery_event_id": "Z7r9jZ1AAAVk9",
+        "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk9",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-billings-z7r9jz1aaavkb",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Billings",
+    "country": "United States Of America",
+    "venue": "First Interstate Arena",
+    "datetime_iso": "2027-06-18T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAVkb",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVkb",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVkb",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAVkb",
+        "discovery_event_id": "Z7r9jZ1AAAVkb",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVkb",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVkb",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-rapid-ciy-z7r9jz1aaawun",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Rapid Ciy",
+    "country": "United States Of America",
+    "venue": "Summit Arena at The Monument",
+    "datetime_iso": "2027-06-19T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAwuN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwuN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwuN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAwuN",
+        "discovery_event_id": "Z7r9jZ1AAAwuN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwuN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwuN",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-fresno-z7r9jz1aaaw7a",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Fresno",
+    "country": "United States Of America",
+    "venue": "Save Mart Center",
+    "datetime_iso": "2027-06-26T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAw7A",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAw7A",
+        "discovery_event_id": "Z7r9jZ1AAAw7A",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAw7A",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-sioux-falls-z7r9jz1aaawa3",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Sioux Falls",
+    "country": "United States Of America",
+    "venue": "Denny Sanford PREMIER Center",
+    "datetime_iso": "2027-08-01T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAwA3",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwA3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwA3",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAwA3",
+        "discovery_event_id": "Z7r9jZ1AAAwA3",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwA3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwA3",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-manchester-g5vhz_bexcpca",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Manchester Academy",
+    "datetime_iso": "2027-11-04T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F006589E2B65385",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F006589E2B65385",
+        "discovery_event_id": "G5vHZ_bExcPCA",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_bExcPCA",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-glasgow-g5dzz_blixjan",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "O2 Academy Glasgow",
+    "datetime_iso": "2027-11-08T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3E006587EC8A626A",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-08-11-2027/event/3E006587EC8A626A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-08-11-2027/event/3E006587EC8A626A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006587EC8A626A",
+        "discovery_event_id": "G5dzZ_bLixJan",
+        "url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-08-11-2027/event/3E006587EC8A626A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_bLixJan",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-jon-pardi-2027-kent-z7r9jz1aaamgy",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi w/ Alexandra Kay",
+    "city": "Kent",
+    "country": "United States Of America",
+    "venue": "accesso ShoWare Center",
+    "datetime_iso": "2027-05-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAMGY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAMGY",
+        "discovery_event_id": "Z7r9jZ1AAAMGY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMGY",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-jon-pardi-2027-bozeman-z7r9jz1aaaup-",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi w/ Alexandra Kay",
+    "city": "Bozeman",
+    "country": "United States Of America",
+    "venue": "Brick Breeden Fieldhouse",
+    "datetime_iso": "2027-05-22T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAUP-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAUP-",
+        "discovery_event_id": "Z7r9jZ1AAAUP-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUP-",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
+    "artist_slug": "grupo-frontera",
+    "artist_name": "Grupo Frontera",
+    "event_name": "El Cruce Fest 2027 - VIP DECK",
+    "city": "McAllen",
+    "country": "United States Of America",
+    "venue": "McAllen Convention Center",
+    "datetime_iso": "2027-05-01T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006577EAA0DE72",
+    "ticketmaster_url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006577EAA0DE72",
+        "discovery_event_id": "G5dIZ_9LnIuyw",
+        "url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_9LnIuyw",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-15T17:00:00Z"
+  },
+  {
+    "id": "tm-yg-2027-phoenix-z7r9jz1aakzqf",
+    "artist_slug": "yg",
+    "artist_name": "YG",
+    "event_name": "YG: The Gentlemen's Club Tour - Ages 18+",
+    "city": "Phoenix",
+    "country": "United States Of America",
+    "venue": "9th & Jackson Outdoors",
+    "datetime_iso": "2027-02-20T03:00:00Z",
+    "tour_name": "The Gentlemen's Club Tour - Ages 18+",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZQf",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZQf",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZQf",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZQf",
+        "discovery_event_id": "Z7r9jZ1AAkZQf",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZQf",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZQf",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
   }
 ]

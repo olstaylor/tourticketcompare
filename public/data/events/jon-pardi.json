@@ -1414,5 +1414,111 @@
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407751",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407751/Jon-Pardi-tickets-Fri-Apr-30-2027-Mohegan-Arena-at-Casey-Plaza"
+  },
+  {
+    "id": "tm-jon-pardi-2027-kent-z7r9jz1aaamgy",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi w/ Alexandra Kay",
+    "city": "Kent",
+    "country": "United States Of America",
+    "venue": "accesso ShoWare Center",
+    "datetime_iso": "2027-05-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAMGY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAMGY",
+        "discovery_event_id": "Z7r9jZ1AAAMGY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMGY",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-jon-pardi-2027-bozeman-z7r9jz1aaaup-",
+    "artist_slug": "jon-pardi",
+    "artist_name": "Jon Pardi",
+    "event_name": "Jon Pardi w/ Alexandra Kay",
+    "city": "Bozeman",
+    "country": "United States Of America",
+    "venue": "Brick Breeden Fieldhouse",
+    "datetime_iso": "2027-05-22T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAUP-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAUP-",
+        "discovery_event_id": "Z7r9jZ1AAAUP-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUP-",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

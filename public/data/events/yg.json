@@ -240,7 +240,7 @@
     "tour_name": "THE GENTLEMEN'S CLUB TOUR",
     "ticketmaster_event_id": "09006581F316C74F",
     "ticketmaster_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yg-tickets/inglewood-california-intuit-dome-2027-02-11-8-pm/concert/19011630",
     "vividseats_url": "https://www.vividseats.com/yg---keenon-jackson-tickets-inglewood-intuit-dome-2-11-2027/production/7969420",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-inglewood-california-02-11-2027/event/09006581F316C74F",
@@ -256,11 +256,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19011630,
+        "url": "https://seatgeek.com/yg-tickets/inglewood-california-intuit-dome-2027-02-11-8-pm/concert/19011630",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7969420,

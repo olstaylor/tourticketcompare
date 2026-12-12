@@ -363,7 +363,7 @@
         "event_id": "107691043",
         "url": "https://www.stubhub.ie/treaty-oak-revival-newark-tickets-2-19-2027/event/107691043",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -2178,6 +2178,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691569",
+        "url": "https://www.stubhub.ie/treaty-oak-revival-tickets-glasgow-o2-academy-glasgow-9-11-2027/event/107691569",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_b6nAFIt",
@@ -2188,7 +2195,8 @@
       "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "stubhub_international_url": "https://www.stubhub.ie/treaty-oak-revival-tickets-glasgow-o2-academy-glasgow-9-11-2027/event/107691569"
   },
   {
     "id": "tm-treaty-oak-revival-2027-manchester-g5vhz_bn9opkd",
@@ -2237,6 +2245,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691578",
+        "url": "https://www.stubhub.ie/treaty-oak-revival-tickets-manchester-manchester-academy-5-11-2027/event/107691578",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_bN9oPkD",
@@ -2247,7 +2262,8 @@
       "AEG PRESENTS",
       "MARSHALL ARTS LTD"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "stubhub_international_url": "https://www.stubhub.ie/treaty-oak-revival-tickets-manchester-manchester-academy-5-11-2027/event/107691578"
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpfgkdbg7pw",
@@ -2296,6 +2312,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691552",
+        "url": "https://www.stubhub.ie/treaty-oak-revival-tickets-london-british-airways-arc-13-11-2027/event/107691552",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpFGkdbG7pw",
@@ -2306,7 +2329,8 @@
       "AEG PRESENTS",
       "MARSHALL ARTS LTD"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "stubhub_international_url": "https://www.stubhub.ie/treaty-oak-revival-tickets-london-british-airways-arc-13-11-2027/event/107691552"
   },
   {
     "id": "tm-treaty-oak-revival-2027-london-1amzkpagkevbkdk",

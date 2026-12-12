@@ -934,7 +934,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "07006578CEB158A9",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-milwaukee-wisconsin-05-11-2027/event/07006578CEB158A9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/milwaukee-wisconsin-american-family-field-2027-05-11-5-30-pm/concert/19007293",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-milwaukee-american-family-field-5-11-2027--concerts-rock/production/7962193",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-milwaukee-wisconsin-05-11-2027/event/07006578CEB158A9",
@@ -950,11 +950,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007293,
+        "url": "https://seatgeek.com/foo-fighters-tickets/milwaukee-wisconsin-american-family-field-2027-05-11-5-30-pm/concert/19007293",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962193,
@@ -1017,7 +1017,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "0600657E970A5CC9",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-kansas-city-missouri-05-14-2027/event/0600657E970A5CC9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/kansas-city-missouri-kauffman-stadium-2027-05-14-5-30-pm/concert/19007287",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-kansas-city-kauffman-stadium-5-14-2027--concerts-rock/production/7962195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-kansas-city-missouri-05-14-2027/event/0600657E970A5CC9",
@@ -1033,11 +1033,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007287,
+        "url": "https://seatgeek.com/foo-fighters-tickets/kansas-city-missouri-kauffman-stadium-2027-05-14-5-30-pm/concert/19007287",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962195,
@@ -1099,7 +1099,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "0600657EEE3CE4F9",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-minneapolis-minnesota-05-19-2027/event/0600657EEE3CE4F9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/minneapolis-minnesota-target-field-2027-05-19-5-30-pm/concert/19007290",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-minneapolis-target-field-5-19-2027--concerts-rock/production/7962207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-minneapolis-minnesota-05-19-2027/event/0600657EEE3CE4F9",
@@ -1115,11 +1115,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007290,
+        "url": "https://seatgeek.com/foo-fighters-tickets/minneapolis-minnesota-target-field-2027-05-19-5-30-pm/concert/19007290",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962207,
@@ -1181,7 +1181,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "3A006579AD0D6631",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-houston-texas-05-22-2027/event/3A006579AD0D6631",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/houston-texas-daikin-park-2027-05-22-5-30-pm/concert/19007289",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-houston-daikin-park-5-22-2027--concerts-rock/production/7962211",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-houston-texas-05-22-2027/event/3A006579AD0D6631",
@@ -1197,11 +1197,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007289,
+        "url": "https://seatgeek.com/foo-fighters-tickets/houston-texas-daikin-park-2027-05-22-5-30-pm/concert/19007289",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962211,
@@ -1263,7 +1263,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "0E00657906AA5EF8",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-atlanta-georgia-05-24-2027/event/0E00657906AA5EF8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/atlanta-georgia-truist-park-2027-05-24-5-30-pm/concert/19007294",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-atlanta-truist-park-5-24-2027--concerts-rock/production/7962215",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-atlanta-georgia-05-24-2027/event/0E00657906AA5EF8",
@@ -1279,11 +1279,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007294,
+        "url": "https://seatgeek.com/foo-fighters-tickets/atlanta-georgia-truist-park-2027-05-24-5-30-pm/concert/19007294",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962215,
@@ -2228,7 +2228,7 @@
         "event_id": 18778332,
         "url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
         "verified": true,
-        "last_verified_at": "2026-12-06",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "vivid-seats": {

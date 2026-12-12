@@ -348,11 +348,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8249102",
-        "url": "https://www.ticketnetwork.com/en/p/8249102",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8249102",
@@ -372,7 +372,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA41f",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8249102",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8249102/Silvestre-Dangond-tickets-Fri-Dec-11-2026-Smart-Financial-Centre",
     "stubhub_international_url": "https://www.stubhub.ie/silvestre-dangond-sugar-land-tickets-12-11-2026/event/107666766",
     "genre": "World"
@@ -429,7 +429,7 @@
         "event_id": "8247045",
         "url": "https://www.ticketnetwork.com/en/p/8247045",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -502,7 +502,7 @@
         "event_id": "8247044",
         "url": "https://www.ticketnetwork.com/en/p/8247044",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

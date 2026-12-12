@@ -1158,6 +1158,7 @@ async function resolveRoute(pathname, env) {
       relatedArtists,
       comparisonPromised: hasUpcoming && priced,
       unpricedDescription,
+      unpricedTitle: artistPageTitle(artist, yearLabel, tourLabel, { priced: false }),
       indexable: artistPageIndexable(enrichedArtist, artistEvents, artist.slug),
       title: artistPageTitle(artist, yearLabel, tourLabel, { priced }),
       // The authored description promises dates, which is right while the board
@@ -5256,7 +5257,7 @@ function renderProviderChecklistSection() {
 
 function renderComparisonTrustPanel(events = []) {
   const lastChecked = latestHubVerificationDate(events);
-  return `<section class="nested-panel verification-disclosure"><h2>What actually gets checked</h2><ul class="check-list"><li>Every date has a real day, venue and city, and every ticket button is checked to open that exact show.</li><li>Nothing is made up: not prices, dates, venues, or which sites sell tickets.</li><li>If a link can't be checked, the button stays off rather than guessing.</li><li>The ticket site sets the final price, fees, seats and delivery.</li></ul>${lastChecked ? `<p class="disclosure-note">Links last checked ${escapeHtml(lastChecked)}.</p>` : ""}</section>`;
+  return `<section class="nested-panel verification-disclosure"><h2>What actually gets checked</h2><ul class="check-list"><li>Every date has a real day, venue and city. Ticket buttons are set up to open that exact show, and each date shows when it was last checked.</li><li>Nothing is made up: not prices, dates, venues, or which sites sell tickets.</li><li>If a link can't be checked, the button stays off rather than guessing.</li><li>The ticket site sets the final price, fees, seats and delivery.</li></ul>${lastChecked ? `<p class="disclosure-note">Links last checked ${escapeHtml(lastChecked)}.</p>` : ""}</section>`;
 }
 
 function comparisonHubFaqEntries() {
@@ -5267,7 +5268,7 @@ function comparisonHubFaqEntries() {
     ["Do resale ticket prices include fees?", "It varies by site and sometimes by event. Some show an all-in price up front, others add service, delivery, tax and handling later in checkout. That is why a headline price is a poor comparison: take both options to the final order screen and compare there."],
     ["Are resale concert tickets safe?", "Buying through an established marketplace with published buyer protection is normally reasonable, but the protection is only as good as its terms, so read them for your order. Check when the ticket actually transfers to you. Deals that arrive by direct message, or ask you to pay by bank transfer or gift card, sit outside all of that."],
     ["When is the best time to buy concert tickets?", "Nobody can tell you, and anyone who says otherwise is guessing. Buying early usually gets you more choice and more certainty. Waiting sometimes turns up resale options and sometimes leaves you with worse seats at a higher price. Decide on the listings actually in front of you rather than on a rule of thumb."],
-    ["Can I track ticket prices for a specific artist?", "Not prices, no, and the site does not send price-drop alerts. What it does offer is a date alert: on an artist page with no confirmed dates yet, leave your email to be told once verified dates with checked ticket links are published. For prices, check the provider page, which is the only place they are current."]
+    ["Can I track ticket prices for a specific artist?", "Yes, in two ways. Event pages with a listed price have a price-drop email form: leave your email and confirm it by email to ask for a note when the listed price drops. Artist pages with no confirmed dates yet have a date alert, which tells you once dates are published. Prices are cached snapshots, so check the provider page before you buy, as it is the only place they are current."]
   ];
 }
 
@@ -5289,11 +5290,11 @@ function comparisonHubItemListSchema(route, origin, catalog, events) {
   const eventList = shows.length
     ? {
         "@type": "ItemList",
-        name: "Verified concert ticket links",
+        name: "Concert ticket links",
         itemListElement: shows.map((show, index) => ({
           "@type": "ListItem",
           position: index + 1,
-          name: show.event_name || `${show.artist_name} ${show.city}`.trim(),
+          name: displayEventName(show.event_name) || `${show.artist_name} ${show.city}`.trim(),
           url: `${origin}/artists/${show.artist_slug}`
         }))
       }
@@ -8024,9 +8025,9 @@ function eventPageDescription(artistName, venue, city, dateLabel, state) {
   if (state.held) return fitMetaDescription(`${what}. This date's Ticketmaster status is being checked, so no ticket links are shown.`);
   if (!state.commerciallyLive) return fitMetaDescription(`${what}: when Ticketmaster's public on-sale opens, and ticket links once the date is on sale.`);
   return fitMetaDescription(
-    `Checked ticket links for ${what}, with each ticket site's listed price where one is available.`,
-    `Checked ticket links for ${what}. Listed prices aren't checkout totals.`,
-    `Checked ticket links for ${what}.`
+    `Ticket links for ${what}, with each ticket site's listed price where one is available.`,
+    `Ticket links for ${what}. Listed prices aren't checkout totals.`,
+    `Ticket links for ${what}.`
   );
 }
 
@@ -10474,7 +10475,7 @@ async function renderRequest(context) {
   // shows two or more sellers' prices from this render's price read (owner
   // decision 2026-11-07). Verified links alone are not a comparison.
   if (route.type === "artist" && route.comparisonPromised && !artistComparisonLive(route, renderEvents, env)) {
-    renderRoute = { ...renderRoute, description: route.unpricedDescription };
+    renderRoute = { ...renderRoute, description: route.unpricedDescription, title: route.unpricedTitle || renderRoute.title };
   }
   if (route.type === "artist") {
     const allBlogPosts = deriveBlogPosts(await loadBlogContent(env));

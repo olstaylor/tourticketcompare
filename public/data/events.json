@@ -55991,7 +55991,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-austin-moody-center-atx-3-7-2027/production/7198526",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-austin-texas-03-07-2027/event/3A0064D4B74DB03F",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -56056,6 +56056,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T15:00:00Z",
         "end": "2027-02-28T23:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T16:00:00Z",
+        "end": "2027-01-02T04:00:00Z"
       }
     ],
     "organizer_names": [
@@ -65927,7 +65932,7 @@
     "vividseats_url": "https://www.vividseats.com/tyla-tickets-phoenix-arizona-financial-theatre-12-14-2026--concerts-pop/production/7347462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-phoenix-arizona-12-14-2026/event/190064F7DC208863",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -65987,13 +65992,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164852",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164852/Tyla-tickets-Mon-Dec-14-2026-Arizona-Financial-Theatre",
     "stubhub_international_url": "https://www.stubhub.ie/tyla-phoenix-tickets-12-14-2026/event/107463079",
-    "presales": [
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -70386,7 +70384,7 @@
     "vividseats_url": "https://www.vividseats.com/trivium-tickets-pittsburgh-citizens-live-at-the-wylie-12-18-2026--concerts-rock/production/7325398",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-pittsburgh-pennsylvania-12-18-2026/event/160064EE77742BD3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70438,18 +70436,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8151269",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8151269/Trivium-tickets-Fri-Dec-18-2026-Citizens-Live-at-The-Wylie",
-    "presales": [
-      {
-        "name": "In Flames VIP Packages Onsale",
-        "start": "2026-07-24T14:00:00Z",
-        "end": "2026-12-12T04:55:00Z"
-      },
-      {
-        "name": "Trivium VIP Packages Onsale",
-        "start": "2026-07-24T14:00:00Z",
-        "end": "2026-12-12T04:55:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -75449,7 +75435,7 @@
     "vividseats_url": "https://www.vividseats.com/polyphia-tickets-phoenix-arizona-financial-theatre-2-5-2027/production/7484783",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-phoenix-arizona-02-05-2027/event/19006519814B337C",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -75511,11 +75497,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-08-28T13:00:00Z",
         "end": "2027-01-30T05:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ],
     "organizer_names": [
@@ -81567,7 +81548,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-pittsburgh-ppg-paints-arena-12-21-2026--theater-opera/production/6594362",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-pittsburgh-pennsylvania-12-21-2026/event/16006434C643809E",
-    "last_verified_at": "2026-12-07",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -81627,13 +81608,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7711525/Andrea-Bocelli-tickets-Mon-Dec-21-2026-PPG-Paints-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/andrea-bocelli-pittsburgh-tickets-12-21-2026/event/107083034",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7711525",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-11T22:00:00Z"
-      }
-    ],
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -81656,7 +81630,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-philadelphia-xfinity-mobile-arena-12-22-2026--theater-opera/production/6594366",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/andrea-bocelli-romanza-30th-anniversary-world-philadelphia-pennsylvania-12-22-2026/event/30006439F2D5709C",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -81716,13 +81690,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7711526/Andrea-Bocelli-tickets-Tue-Dec-22-2026-Xfinity-Mobile-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/andrea-bocelli-philadelphia-tickets-12-22-2026/event/107083035",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7711526",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-02-06T15:00:00Z",
-        "end": "2026-12-11T22:00:00Z"
-      }
-    ],
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -105564,7 +105531,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlotte-north-carolina-12-12-2026/event/2D006511DF4864ED",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -105614,18 +105581,6 @@
     "ticketmaster_discovery_event_id": "G5eVZ_o6L3kKc",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-12T19:30:00Z"
-      },
-      {
-        "name": "T-Mobile Concert Perks",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-12T19:30:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -124334,7 +124289,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/haash-no-me-hablen-de-amor-phoenix-arizona-05-08-2027/event/19006532CEA9AB70",
-    "last_verified_at": "2026-11-19",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -124399,11 +124354,6 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-09-25T17:00:00Z",
         "end": "2027-04-18T06:59:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-23T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ],
     "organizer_names": [
@@ -186879,7 +186829,7 @@
     "vividseats_url": "https://www.vividseats.com/carly-rae-jepsen-tickets-phoenix-arizona-financial-theatre-5-1-2027--concerts-pop/production/7636635",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-phoenix-arizona-05-01-2027/event/190065399E606563",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -186948,11 +186898,6 @@
         "name": "VIP Packages Public Onsale",
         "start": "2026-10-08T17:00:00Z",
         "end": "2027-04-27T19:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       },
       {
         "name": "2026 Holiday Promotion",
@@ -370502,7 +370447,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-phoenix-arizona-01-15-2027/event/190064F7DBB187F2",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -370563,11 +370508,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-07-31T17:00:00Z",
         "end": "2027-01-09T06:55:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -378295,7 +378235,7 @@
     "vividseats_url": "https://www.vividseats.com/meshuggah-tickets-phoenix-arizona-financial-theatre-4-27-2027--concerts-hard-rock/production/7761453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-phoenix-arizona-04-27-2027/event/19006558148AC452",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -378363,11 +378303,6 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-03-31T05:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -417005,7 +416940,7 @@
     "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-seattle-wamu-theater---seattle-12-12-2026/production/7631201",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -417059,13 +416994,6 @@
     "ticket_limit": 6,
     "legal_age_enforced": true,
     "genre": "Dance/Electronic",
-    "presales": [
-      {
-        "name": "VIP (21+ w/ Valid ID) Package Onsale",
-        "start": "2026-10-07T17:00:00Z",
-        "end": "2026-12-12T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332446"
   },
   {
@@ -428155,7 +428083,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-auburn-white-river-amphitheatre-5-22-2027/production/7879963",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-auburn-washington-05-22-2027/event/0F006566E14E9EDF",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -428220,6 +428148,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T18:00:00Z",
         "end": "2027-05-09T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T20:00:00Z",
+        "end": "2027-04-25T05:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373272",
@@ -430647,7 +430580,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-milwaukee-wisconsin-09-21-2027/event/0700656BCEBB8E46",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -430713,6 +430646,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T16:00:00Z",
         "end": "2027-09-08T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-12T16:00:00Z",
+        "end": "2027-08-26T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373315",
@@ -437014,7 +436952,7 @@
     "id": "tm-hannah-harper-2027-anderson-vv17fz_pgkcrhw1m",
     "artist_slug": "hannah-harper",
     "artist_name": "Hannah Harper",
-    "event_name": "Hannah Harper - Behind This Guitar Tour 2027",
+    "event_name": "Hannah Harper - Behind This Guitar Tour 2027 & Special Guest Mo Pitney",
     "city": "Anderson",
     "country": "United States Of America",
     "venue": "Paramount Theatre",
@@ -437026,7 +436964,7 @@
     "vividseats_url": "https://www.vividseats.com/hannah-harper-tickets-anderson-paramount-theatre-anderson-3-4-2027/production/7837219",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/hannah-harper-behind-this-guitar-tour-anderson-indiana-03-04-2027/event/0500656B6FF322B7",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -462441,7 +462379,7 @@
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_4dfcdpk",
     "artist_slug": "jesse-joy",
     "artist_name": "Jesse & Joy",
-    "event_name": "Jesse & Joy",
+    "event_name": "& Joy (Ex Jesse Joy) El Amor de Mexico",
     "city": "Ciudad de México",
     "country": "Mexico",
     "venue": "Auditorio Nacional",
@@ -462453,7 +462391,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -463255,7 +463193,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-phoenix-arizona-04-23-2027/event/19006557BCC892F0",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -463327,11 +463265,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-30T17:00:00Z",
         "end": "2027-04-16T06:55:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-23T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ]
   },
@@ -464117,7 +464050,7 @@
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",
     "artist_slug": "jesse-joy",
     "artist_name": "Jesse & Joy",
-    "event_name": "Jesse & Joy The Christmas Edition",
+    "event_name": "& Joy (Ex Jesse Joy) The Christmas Edition",
     "city": "Ciudad de México",
     "country": "Mexico",
     "venue": "Auditorio Nacional",
@@ -464129,7 +464062,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-the-christmas-edition-ciudad-de-mexico-09-12-2027/event/3D006565F53B0877",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -484818,7 +484751,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-auburn-washington-07-16-2027/event/0F006587805C2DEE",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -484853,8 +484786,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_brZ9eMm",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-12T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "legal_age_enforced": true,
     "genre": "Pop"
@@ -484875,7 +484807,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-jinks-tickets-springfield-illinois-state-fairgrounds-8-17-2027/production/8000058",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -484910,21 +484842,8 @@
     },
     "ticketmaster_discovery_event_id": "vv1kvYvPOxGACN18H",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-12T16:00:00Z",
-    "genre": "Country",
-    "presales": [
-      {
-        "name": "Artist Pre-Sale",
-        "start": "2026-12-09T16:00:00Z",
-        "end": "2026-12-12T04:00:00Z"
-      },
-      {
-        "name": "Main Gate Insider Pre-Sale",
-        "start": "2026-12-11T16:00:00Z",
-        "end": "2026-12-12T04:00:00Z"
-      }
-    ]
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-jesse-joy-2027-el-paso-vvg1yz_b64lja0",

@@ -2402,7 +2402,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-phoenix-arizona-01-15-2027/event/190064F7DBB187F2",
-    "last_verified_at": "2026-11-24",
+    "last_verified_at": "2026-12-12",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2463,11 +2463,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-07-31T17:00:00Z",
         "end": "2027-01-09T06:55:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-11-25T17:00:00Z",
-        "end": "2026-12-12T05:00:00Z"
       }
     ],
     "ticket_limit": 8,

@@ -40,7 +40,7 @@ Do not modify without explicit task scope:
 | `public/og/`, `functions/_og-cards.generated.js` | `npm run og:build` |
 | `data/content-provenance.json` | `npm run content:provenance` |
 
-Trap: editing a named shim such as `functions/artists.js` has no effect while `_middleware.js` is active. Edit `[[path]].js`.
+Every HTML route is rendered by `functions/[[path]].js`; there are no per-route shim files. Edit `[[path]].js`.
 
 ## Validation
 

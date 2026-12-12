@@ -505,11 +505,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7784220",
-        "url": "https://www.ticketnetwork.com/en/p/7784220",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7784220",
@@ -529,7 +529,7 @@
     "ticketmaster_discovery_event_id": "16eFZ_AfZG7DBn1",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7784220",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7784220/Sabaton-tickets-Fri-Dec-11-2026-Hard-Rock-Live-Orlando",
     "stubhub_international_url": "https://www.stubhub.ie/sabaton-orlando-tickets-12-11-2026/event/107142116",
     "organizer_names": [
@@ -590,7 +590,7 @@
         "event_id": "7409995",
         "url": "https://www.ticketnetwork.com/en/p/7409995",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -662,7 +662,7 @@
         "event_id": "8127263",
         "url": "https://www.ticketnetwork.com/en/p/8127263",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -745,7 +745,7 @@
         "event_id": "8127262",
         "url": "https://www.ticketnetwork.com/en/p/8127262",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

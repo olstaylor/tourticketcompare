@@ -51,7 +51,7 @@
         "event_id": "8259472",
         "url": "https://www.ticketnetwork.com/en/p/8259472",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -121,11 +121,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7922101",
-        "url": "https://www.ticketnetwork.com/en/p/7922101",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7922101",
@@ -138,7 +138,7 @@
     "ticketmaster_discovery_event_id": "1AvjZ_aGkws6GFV",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7922101",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7922101/Luke-Bryan-tickets-Fri-Dec-11-2026-Allegiant-Stadium",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -209,7 +209,7 @@
         "event_id": "8385129",
         "url": "https://www.ticketnetwork.com/en/p/8385129",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

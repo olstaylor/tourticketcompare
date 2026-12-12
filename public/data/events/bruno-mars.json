@@ -3792,7 +3792,7 @@
         "event_id": "8245500",
         "url": "https://www.ticketnetwork.com/en/p/8245500",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3931,7 +3931,7 @@
         "event_id": "8245501",
         "url": "https://www.ticketnetwork.com/en/p/8245501",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4013,7 +4013,7 @@
         "event_id": "8245502",
         "url": "https://www.ticketnetwork.com/en/p/8245502",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4095,7 +4095,7 @@
         "event_id": "8245503",
         "url": "https://www.ticketnetwork.com/en/p/8245503",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4177,7 +4177,7 @@
         "event_id": "8397501",
         "url": "https://www.ticketnetwork.com/en/p/8397501",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4458,7 +4458,7 @@
         "event_id": "8264032",
         "url": "https://www.ticketnetwork.com/en/p/8264032",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4606,7 +4606,7 @@
         "event_id": "8264033",
         "url": "https://www.ticketnetwork.com/en/p/8264033",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5001,11 +5001,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8271253",
-        "url": "https://www.ticketnetwork.com/en/p/8271253",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8271253",
@@ -5025,7 +5025,7 @@
     "ticketmaster_discovery_event_id": "1AfZkoKGkeHaqNd",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8271253",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8271253/Bruno-Mars-tickets-Fri-Dec-11-2026-Estadio-GNP-Seguros-Mexico-City",
     "stubhub_international_url": "https://www.stubhub.ie/bruno-mars-tickets-mexico-city-estadio-gnp-seguros-11-12-2026/event/107554343",
     "organizer_names": [
@@ -5092,7 +5092,7 @@
         "event_id": "8244830",
         "url": "https://www.ticketnetwork.com/en/p/8244830",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5174,7 +5174,7 @@
         "event_id": "8244848",
         "url": "https://www.ticketnetwork.com/en/p/8244848",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5256,7 +5256,7 @@
         "event_id": "8414386",
         "url": "https://www.ticketnetwork.com/en/p/8414386",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5323,7 +5323,7 @@
         "event_id": "8414328",
         "url": "https://www.ticketnetwork.com/en/p/8414328",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5389,7 +5389,7 @@
         "event_id": "8414330",
         "url": "https://www.ticketnetwork.com/en/p/8414330",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5595,7 +5595,7 @@
         "event_id": "8414336",
         "url": "https://www.ticketnetwork.com/en/p/8414336",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5668,7 +5668,7 @@
         "event_id": "8414340",
         "url": "https://www.ticketnetwork.com/en/p/8414340",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5798,7 +5798,7 @@
         "event_id": "8414354",
         "url": "https://www.ticketnetwork.com/en/p/8414354",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -5933,10 +5933,10 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8414356",
-        "url": "https://www.ticketnetwork.com/en/p/8414356",
+        "event_id": "8416291",
+        "url": "https://www.ticketnetwork.com/en/p/8416291",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -5947,7 +5947,7 @@
       "LIVE NATION ESPAÑA LOVE FANS SL"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414356"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416291"
   },
   {
     "id": "tm-bruno-mars-2027-dublin-1abzkp6gkdnypvf",
@@ -6059,7 +6059,7 @@
         "event_id": "8414334",
         "url": "https://www.ticketnetwork.com/en/p/8414334",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -6132,7 +6132,7 @@
         "event_id": "8414337",
         "url": "https://www.ticketnetwork.com/en/p/8414337",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -6200,6 +6200,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8416312",
+        "url": "https://www.ticketnetwork.com/en/p/8416312",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1kaY03--",
@@ -6208,7 +6215,8 @@
     "organizer_names": [
       "Live Nation GmbH"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416312"
   },
   {
     "id": "tm-bruno-mars-2027-stockholm-z698xzq2z1k-zrzo_",
@@ -6257,6 +6265,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8416355",
+        "url": "https://www.ticketnetwork.com/en/p/8416355",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZq2Z1k-ZrZo_",
@@ -6265,7 +6280,8 @@
     "organizer_names": [
       "Nationalarenan i Solna AB"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416355"
   },
   {
     "id": "tm-bruno-mars-2027-warsaw-z698xzqpz1kp_a0q4",
@@ -6371,6 +6387,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8416343",
+        "url": "https://www.ticketnetwork.com/en/p/8416343",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16vvV4Zj6",
@@ -6379,7 +6402,8 @@
     "organizer_names": [
       "Live Nation Austria GmbH"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416343"
   },
   {
     "id": "tm-bruno-mars-2027-zurich-z698xzu3z1k8eodqo",
@@ -6490,7 +6514,7 @@
         "event_id": "8414357",
         "url": "https://www.ticketnetwork.com/en/p/8414357",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },

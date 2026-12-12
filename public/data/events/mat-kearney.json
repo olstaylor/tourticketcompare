@@ -505,6 +505,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690188",
+        "url": "https://www.stubhub.ie/mat-kearney-new-york-tickets-4-27-2027/event/107690188",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16dZk44G3ZAuv5eA",
@@ -516,7 +523,8 @@
       "BOWERY PRESENTS"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/mat-kearney-new-york-tickets-4-27-2027/event/107690188"
   },
   {
     "id": "tm-mat-kearney-2027-portland-vv177z_fgkbwdmul",

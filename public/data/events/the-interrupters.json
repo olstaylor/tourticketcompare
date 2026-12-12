@@ -481,7 +481,7 @@
         "event_id": "107691121",
         "url": "https://www.stubhub.ie/the-interrupters-orlando-tickets-3-28-2027/event/107691121",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -729,7 +729,7 @@
         "event_id": "107669193",
         "url": "https://www.stubhub.ie/the-interrupters-brooklyn-tickets-4-4-2027/event/107669193",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -817,6 +817,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690174",
+        "url": "https://www.stubhub.ie/the-interrupters-boston-tickets-4-7-2027/event/107690174",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkftGkexzmrt",
@@ -834,7 +841,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/the-interrupters-boston-tickets-4-7-2027/event/107690174"
   },
   {
     "id": "tm-the-interrupters-2027-montreal-1ad7z_3gkmrxjga",
@@ -1369,7 +1377,7 @@
         "event_id": "107691143",
         "url": "https://www.stubhub.ie/the-interrupters-chicago-tickets-4-17-2027/event/107691143",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -1793,7 +1801,7 @@
         "event_id": "107691158",
         "url": "https://www.stubhub.ie/the-interrupters-anaheim-tickets-5-2-2027/event/107691158",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -1954,7 +1962,7 @@
         "event_id": "107679853",
         "url": "https://www.stubhub.ie/the-interrupters-tickets-london-the-roundhouse-1-6-2027/event/107679853",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {

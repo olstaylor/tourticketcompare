@@ -226,11 +226,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107670403",
-        "url": "https://www.stubhub.ie/brent-faiyaz-los-angeles-tickets-12-11-2026/event/107670403",
-        "verified": true,
-        "last_verified_at": "2026-12-11",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe7ub",
@@ -238,6 +238,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287395",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287395/Brent-Faiyaz-tickets-Fri-Dec-11-2026-Cryptocom-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/brent-faiyaz-los-angeles-tickets-12-11-2026/event/107670403"
+    "stubhub_international_url": ""
   }
 ]

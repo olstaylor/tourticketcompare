@@ -495,7 +495,7 @@
         "event_id": "107665812",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-4-1-2027/event/107665812",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1513,6 +1513,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690165",
+        "url": "https://www.stubhub.ie/saint-levant-boston-tickets-3-27-2027/event/107690165",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG17Z_CxQDi4_",
@@ -1524,7 +1531,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "stubhub_international_url": "https://www.stubhub.ie/saint-levant-boston-tickets-3-27-2027/event/107690165"
   },
   {
     "id": "tm-saint-levant-2027-philadelphia-vvg1fz_cxbxmek",
@@ -1674,7 +1682,7 @@
         "event_id": "107478085",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-3-30-2027/event/107478085",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -1763,7 +1771,7 @@
         "event_id": "107478087",
         "url": "https://www.stubhub.ie/saint-levant-brooklyn-tickets-3-31-2027/event/107478087",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -2648,7 +2656,7 @@
         "event_id": "107691154",
         "url": "https://www.stubhub.ie/saint-levant-anaheim-tickets-4-29-2027/event/107691154",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -3108,7 +3116,7 @@
         "event_id": "107677704",
         "url": "https://www.stubhub.ie/saint-levant-tickets-london-eventim-apollo-21-1-2027/event/107677704",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },

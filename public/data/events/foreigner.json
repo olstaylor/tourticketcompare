@@ -308,12 +308,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690285",
+        "url": "https://www.stubhub.ie/foreigner-tickets-monterrey-escenario-gnp-seguros-27-2-2027/event/107690285",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av8ZbYGkUdZZ0K",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-tickets-monterrey-escenario-gnp-seguros-27-2-2027/event/107690285"
   },
   {
     "id": "tm-foreigner-2027-zapopan-1afzk3ogkd3htid",
@@ -489,7 +497,7 @@
         "event_id": "107684008",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-10-2027/event/107684008",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -583,7 +591,7 @@
         "event_id": "107684015",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-12-2027/event/107684015",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -677,7 +685,7 @@
         "event_id": "107684002",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-13-2027/event/107684002",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -771,7 +779,7 @@
         "event_id": "107683122",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-17-2027/event/107683122",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -865,7 +873,7 @@
         "event_id": "107683994",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-19-2027/event/107683994",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -959,7 +967,7 @@
         "event_id": "107683123",
         "url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-20-2027/event/107683123",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -1110,7 +1118,7 @@
         "event_id": "107666759",
         "url": "https://www.stubhub.ie/foreigner-tickets-london-london-palladium-14-4-2027/event/107666759",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },
@@ -1192,7 +1200,7 @@
         "event_id": "107666197",
         "url": "https://www.stubhub.ie/foreigner-new-york-tickets-4-27-2027/event/107666197",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       }
     },

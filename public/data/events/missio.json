@@ -681,7 +681,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZIv9",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAZIv9",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/missio-tickets-vancouver-the-pearl---bc-12-12-2026--concerts-dance-electronica/production/7434666",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAZIv9",
     "last_verified_at": null,
@@ -703,11 +703,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7434666,
-        "url": "https://www.vividseats.com/missio-tickets-vancouver-the-pearl---bc-12-12-2026--concerts-dance-electronica/production/7434666",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1120,7 +1120,7 @@
         "event_id": 7424860,
         "url": "https://www.vividseats.com/missio-tickets-cleveland-cambridge-room-at-house-of-blues-cleveland-1-17-2027/production/7424860",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "stubhub": {

@@ -655,18 +655,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8200536",
-        "url": "https://www.ticketnetwork.com/en/p/8200536",
-        "verified": true,
-        "last_verified_at": "2026-12-12",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIv3",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200536/Missio-tickets-Fri-Dec-11-2026-The-Funhouse-at-El-Corazon",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200536"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-missio-2026-vancouver-z7r9jz1aaziv9",
@@ -724,18 +724,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8200541",
-        "url": "https://www.ticketnetwork.com/en/p/8200541",
-        "verified": true,
-        "last_verified_at": "2026-12-12",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIv9",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200541/Missio-tickets-Sat-Dec-12-2026-The-Pearl-BC",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200541"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-missio-2026-spokane-z7r9jz1aazivk",
@@ -796,7 +796,7 @@
         "event_id": "8200546",
         "url": "https://www.ticketnetwork.com/en/p/8200546",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -865,7 +865,7 @@
         "event_id": "8200513",
         "url": "https://www.ticketnetwork.com/en/p/8200513",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -934,7 +934,7 @@
         "event_id": "8200547",
         "url": "https://www.ticketnetwork.com/en/p/8200547",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1003,7 +1003,7 @@
         "event_id": "8200548",
         "url": "https://www.ticketnetwork.com/en/p/8200548",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1072,7 +1072,7 @@
         "event_id": "8200549",
         "url": "https://www.ticketnetwork.com/en/p/8200549",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1141,7 +1141,7 @@
         "event_id": "8200550",
         "url": "https://www.ticketnetwork.com/en/p/8200550",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1227,7 +1227,7 @@
         "event_id": "8200552",
         "url": "https://www.ticketnetwork.com/en/p/8200552",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1296,7 +1296,7 @@
         "event_id": "8200554",
         "url": "https://www.ticketnetwork.com/en/p/8200554",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1365,7 +1365,7 @@
         "event_id": "8200555",
         "url": "https://www.ticketnetwork.com/en/p/8200555",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1451,7 +1451,7 @@
         "event_id": "8200515",
         "url": "https://www.ticketnetwork.com/en/p/8200515",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1520,7 +1520,7 @@
         "event_id": "8200559",
         "url": "https://www.ticketnetwork.com/en/p/8200559",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1651,7 +1651,7 @@
         "event_id": "8200563",
         "url": "https://www.ticketnetwork.com/en/p/8200563",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1720,7 +1720,7 @@
         "event_id": "8200564",
         "url": "https://www.ticketnetwork.com/en/p/8200564",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1789,7 +1789,7 @@
         "event_id": "8200566",
         "url": "https://www.ticketnetwork.com/en/p/8200566",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1858,7 +1858,7 @@
         "event_id": "8200568",
         "url": "https://www.ticketnetwork.com/en/p/8200568",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },

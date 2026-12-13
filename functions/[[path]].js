@@ -8569,6 +8569,15 @@ function renderEventPageBody(route, events, env) {
           : anchor("Is it worth waiting?", WORTH_WAITING_PATH, "text-link")
       }</p>`
     : "";
+  // Plain-sentence answer to "how much are <artist> tickets at <venue>?", so a
+  // reader or an AI assistant can quote one dated, attributed figure. Same lane,
+  // price and capture time as the table row and button below; one site's listed
+  // starting price, never a cross-site claim or a total.
+  const answerSentenceHtml = verdictAmount && verdictChecked && row?.lowest
+    ? `<p class="lead event-price-sentence" data-event-price-sentence>${escapeHtml(
+        `${artist.name} at ${show.venue}, ${show.city} on ${formatShowDateServer(show.dateTimeISO, show.timezone)}: the lowest listed starting price we have is ${verdictAmount} on ${row.lowest.name}, checked ${verdictChecked}. Other ticket sites list different prices, and seats and fees vary, so confirm the full total at checkout.`
+      )}</p>`
+    : "";
   const pricesHtml = priceItems.length
     ? `<section class="nested-panel" aria-labelledby="eventPricesTitle"><h2 id="eventPricesTitle">Prices for this date</h2><ul>${priceItems
         .map((item) => `<li>${escapeHtml(item)}</li>`)
@@ -8688,7 +8697,7 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount) }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${verdictHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${answerSentenceHtml}${verdictHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
   )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}${linksHtml}</section></main>`;
 }

@@ -587,11 +587,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7409995",
-        "url": "https://www.ticketnetwork.com/en/p/7409995",
-        "verified": true,
-        "last_verified_at": "2026-12-12",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7409995",
@@ -607,7 +607,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7409995",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7409995/Sabaton-tickets-Sat-Dec-12-2026-FTL-War-Memorial-Auditorium"
   },
   {
@@ -662,7 +662,7 @@
         "event_id": "8127263",
         "url": "https://www.ticketnetwork.com/en/p/8127263",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -745,7 +745,7 @@
         "event_id": "8127262",
         "url": "https://www.ticketnetwork.com/en/p/8127262",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

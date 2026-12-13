@@ -487,7 +487,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAe7bE",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7bE",
-    "seatgeek_url": "https://seatgeek.com/black-stone-cherry-tickets/columbus-ohio-the-king-of-clubs-oh-2026-12-12-5-30-pm/concert/18637158",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/black-stone-cherry-tickets-columbus-king-of-clubs---columbus-12-12-2026/production/7606316",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7bE",
@@ -503,11 +503,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18637158,
-        "url": "https://seatgeek.com/black-stone-cherry-tickets/columbus-ohio-the-king-of-clubs-oh-2026-12-12-5-30-pm/concert/18637158",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7606316,

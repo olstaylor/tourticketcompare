@@ -139,7 +139,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F00653BD3A7CE56",
     "ticketmaster_url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
-    "seatgeek_url": "https://seatgeek.com/two-friends-tickets/seattle-washington-wamu-theater-2026-12-12-7-pm/concert/18633839",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-seattle-wamu-theater---seattle-12-12-2026/production/7631201",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
@@ -155,11 +155,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18633839,
-        "url": "https://seatgeek.com/two-friends-tickets/seattle-washington-wamu-theater-2026-12-12-7-pm/concert/18633839",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7631201,
@@ -301,7 +301,7 @@
         "event_id": 18683907,
         "url": "https://seatgeek.com/two-friends-tickets/morrison-colorado-red-rocks-amphitheatre-2027-04-30-7-pm/concert/18683907",
         "verified": true,
-        "last_verified_at": "2026-12-08",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {

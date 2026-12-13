@@ -389,7 +389,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "09006504C2599941",
     "ticketmaster_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
-    "seatgeek_url": "https://seatgeek.com/silvestre-dangond-tickets/los-angeles-california-orpheum-theatre-los-angeles-2026-12-12-8-pm/concert/18555204",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/silvestre-dangond-tickets-los-angeles-orpheum-theatre---los-angeles-12-12-2026/production/7512455",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-los-angeles-california-12-12-2026/event/09006504C2599941",
@@ -405,11 +405,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18555204,
-        "url": "https://seatgeek.com/silvestre-dangond-tickets/los-angeles-california-orpheum-theatre-los-angeles-2026-12-12-8-pm/concert/18555204",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7512455,
@@ -481,7 +481,7 @@
         "event_id": 18555200,
         "url": "https://seatgeek.com/silvestre-dangond-tickets/san-jose-california-san-jose-civic-2026-12-13-8-pm/concert/18555200",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {

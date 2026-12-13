@@ -3647,7 +3647,7 @@
       "description": "For 10 big tours, one resale site's lowest listed price for the next date in each city. On 8 of them the highest city was at least twice the lowest.",
       "summary": "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026.",
       "datePublished": "2026-10-18",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-12",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3657,7 +3657,7 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 1955,
+      "wordCount": 1957,
       "sections": [
         {
           "type": "intro",
@@ -3686,7 +3686,7 @@
         {
           "type": "section",
           "title": "Pentatonix: Christmas in the City Tour",
-          "content": "On TicketNetwork, the lowest listed price for the next date in each of 26 cities in the United States was $37.95 in Nashville at the low end and $124.20 in Lubbock at the high end, 3.2 times as much.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| Nashville | 9 December 2026 (has passed) | Bridgestone Arena | $37.95 | TicketNetwork | 18 October, 05:56 UTC |\n| Lincoln | 12 November 2026 (has passed) | Pinnacle Bank Arena | $41.40 | TicketNetwork | 18 October, 05:56 UTC |\n| North Little Rock | 12 December 2026 | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |\n| Baltimore | 3 December 2026 (has passed) | CFG Bank Arena | $90.85 | TicketNetwork | 18 October, 05:56 UTC |\n| Fort Worth | 16 December 2026 | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |\n| Lubbock | 17 December 2026 | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |\n\nThe 20 cities in between are on the [Pentatonix page](/artists/pentatonix/ticket-prices)."
+          "content": "On TicketNetwork, the lowest listed price for the next date in each of 26 cities in the United States was $37.95 in Nashville at the low end and $124.20 in Lubbock at the high end, 3.2 times as much.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| Nashville | 9 December 2026 (has passed) | Bridgestone Arena | $37.95 | TicketNetwork | 18 October, 05:56 UTC |\n| Lincoln | 12 November 2026 (has passed) | Pinnacle Bank Arena | $41.40 | TicketNetwork | 18 October, 05:56 UTC |\n| North Little Rock | 12 December 2026 (has passed) | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |\n| Baltimore | 3 December 2026 (has passed) | CFG Bank Arena | $90.85 | TicketNetwork | 18 October, 05:56 UTC |\n| Fort Worth | 16 December 2026 | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |\n| Lubbock | 17 December 2026 | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |\n\nThe 20 cities in between are on the [Pentatonix page](/artists/pentatonix/ticket-prices)."
         },
         {
           "type": "section",

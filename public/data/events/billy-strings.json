@@ -500,11 +500,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107452001",
-        "url": "https://www.stubhub.ie/billy-strings-austin-tickets-12-12-2026/event/107452001",
-        "verified": true,
-        "last_verified_at": "2026-12-12",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_uB5BARt",
@@ -512,7 +512,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8108535/Billy-Strings-tickets-Sat-Dec-12-2026-Moody-Center-ATX",
-    "stubhub_international_url": "https://www.stubhub.ie/billy-strings-austin-tickets-12-12-2026/event/107452001",
+    "stubhub_international_url": "",
     "ticket_limit": 4,
     "genre": "Country"
   },
@@ -1219,7 +1219,7 @@
         "event_id": "107685725",
         "url": "https://www.stubhub.ie/billy-strings-tampa-tickets-4-6-2027/event/107685725",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },

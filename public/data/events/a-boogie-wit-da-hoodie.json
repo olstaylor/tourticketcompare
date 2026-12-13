@@ -622,11 +622,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8294956",
-        "url": "https://www.ticketnetwork.com/en/p/8294956",
-        "verified": true,
-        "last_verified_at": "2026-12-12",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkfYGkd_ao6R",
@@ -636,7 +636,7 @@
     "organizer_names": [
       "THE TOURING CO"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294956",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Hip-Hop/Rap"
   },
@@ -699,7 +699,7 @@
         "event_id": "8293968",
         "url": "https://www.ticketnetwork.com/en/p/8293968",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -823,7 +823,7 @@
         "event_id": "8367044",
         "url": "https://www.ticketnetwork.com/en/p/8367044",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -895,7 +895,7 @@
         "event_id": "8361500",
         "url": "https://www.ticketnetwork.com/en/p/8361500",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

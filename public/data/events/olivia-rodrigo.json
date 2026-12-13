@@ -2663,7 +2663,7 @@
     "tour_name": "The Unraveled Tour",
     "ticketmaster_event_id": "1C00649DD853194A",
     "ticketmaster_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-oakland-california-12-12-2026/event/1C00649DD853194A",
-    "seatgeek_url": "https://seatgeek.com/olivia-rodrigo-tickets/oakland-california-oakland-arena-2026-12-12-7-pm/concert/18211714",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-oakland-oakland-arena-12-12-2026--concerts-pop/production/6969298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-oakland-california-12-12-2026/event/1C00649DD853194A",
@@ -2678,11 +2678,11 @@
         "discovery_event_id": "G5vYZ_aMbfsP1"
       },
       "seatgeek": {
-        "event_id": 18211714,
-        "url": "https://seatgeek.com/olivia-rodrigo-tickets/oakland-california-oakland-arena-2026-12-12-7-pm/concert/18211714",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 6969298,
@@ -2763,7 +2763,7 @@
         "event_id": 18211717,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/sacramento-california-golden-1-center-2026-12-15-7-pm/concert/18211717",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2845,7 +2845,7 @@
         "event_id": 18211719,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/sacramento-california-golden-1-center-2026-12-16-7-pm/concert/18211719",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2927,7 +2927,7 @@
         "event_id": 18211722,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-19-7-pm/concert/18211722",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3004,7 +3004,7 @@
         "event_id": 18211723,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-20-7-pm/concert/18211723",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {

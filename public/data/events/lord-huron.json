@@ -540,7 +540,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "020064FBB561F75F",
     "ticketmaster_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-philadelphia-pennsylvania-12-12-2026/event/020064FBB561F75F",
-    "seatgeek_url": "https://seatgeek.com/lord-huron-tickets/philadelphia-pennsylvania-the-met-philadelphia-2026-12-12-8-pm/concert/18421969",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-philadelphia-pennsylvania-12-12-2026/event/020064FBB561F75F",
@@ -556,11 +556,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18421969,
-        "url": "https://seatgeek.com/lord-huron-tickets/philadelphia-pennsylvania-the-met-philadelphia-2026-12-12-8-pm/concert/18421969",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -633,7 +633,7 @@
         "event_id": 18421970,
         "url": "https://seatgeek.com/lord-huron-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2026-12-13-8-pm/concert/18421970",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -714,7 +714,7 @@
         "event_id": 18421973,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-15-8-pm/concert/18421973",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -803,7 +803,7 @@
         "event_id": 18421974,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-16-8-pm/concert/18421974",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -892,7 +892,7 @@
         "event_id": 18421979,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-18-8-pm/concert/18421979",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -970,7 +970,7 @@
         "event_id": 18421980,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-19-8-pm/concert/18421980",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {

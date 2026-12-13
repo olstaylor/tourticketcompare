@@ -67,7 +67,6 @@ export const OG_CARDS = {
   "/artists/barry-manilow/tickets/las-vegas-united-states": {"url":"/og/artists-barry-manilow-tickets-las-vegas-united-states.png","alt":"Tickets: Barry Manilow in Las Vegas"},
   "/artists/beabadoobee": {"url":"/og/artists-beabadoobee.png","alt":"Tickets & tour dates: beabadoobee"},
   "/artists/beartooth": {"url":"/og/artists-beartooth.png","alt":"Tickets & tour dates: Beartooth"},
-  "/artists/beartooth/presale": {"url":"/og/artists-beartooth-presale.png","alt":"Presale: Beartooth"},
   "/artists/beartooth/ticket-prices": {"url":"/og/artists-beartooth-ticket-prices.png","alt":"Ticket prices: Beartooth"},
   "/artists/beck": {"url":"/og/artists-beck.png","alt":"Tickets & tour dates: Beck"},
   "/artists/beck/presale": {"url":"/og/artists-beck-presale.png","alt":"Presale: Beck"},

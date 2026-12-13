@@ -1399,7 +1399,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAAGg",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAGg",
-    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/minneapolis-minnesota-target-center-2026-12-12-8-pm/concert/18747130",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-minneapolis-target-center-12-12-2026/production/7827961",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAGg",
@@ -1415,11 +1415,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18747130,
-        "url": "https://seatgeek.com/garth-brooks-tickets/minneapolis-minnesota-target-center-2026-12-12-8-pm/concert/18747130",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7827961,

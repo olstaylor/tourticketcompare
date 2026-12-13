@@ -3262,7 +3262,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3297,6 +3297,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzje",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   }
 ]

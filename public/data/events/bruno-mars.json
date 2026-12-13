@@ -6575,7 +6575,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -6611,7 +6611,11 @@
     "ticketmaster_discovery_event_id": "G5dzZ_b1RR7_z",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-14T10:00:00Z"
+    "public_onsale_at": "2026-12-14T10:00:00Z",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-bruno-mars-2027-barcelona-z698xz2qz1kfz4sox",
@@ -6629,8 +6633,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-13",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "538571462",
@@ -6664,6 +6668,10 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1kfz4sox",
     "timezone": "Europe/Madrid",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION ESPAÑA LOVE FANS SL"
+    ],
+    "genre": "Rock"
   }
 ]

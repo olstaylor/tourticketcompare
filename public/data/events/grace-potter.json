@@ -671,7 +671,7 @@
     "vividseats_url": "https://www.vividseats.com/grace-potter-tickets-new-york-beacon-theatre-1-23-2027/production/7845773",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/grace-potter-the-trespassers-new-york-new-york-01-23-2027/event/3B006566961130FB",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -736,11 +736,6 @@
     ],
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-11-13T15:00:00Z",
-        "end": "2026-12-13T15:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-11-13T15:00:00Z",

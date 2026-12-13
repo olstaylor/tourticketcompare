@@ -2464,7 +2464,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2499,7 +2499,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwed",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-charlottesville-z7r9jz1aaavaz",
@@ -2517,7 +2518,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2552,7 +2553,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVAz",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-athens-z7r9jz1aaavk7",
@@ -2570,7 +2572,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2605,7 +2607,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk7",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-university-z7r9jz1aaawf-",
@@ -2623,7 +2626,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2658,7 +2661,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwf-",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-lubbock-z7r9jz1aaazqf",
@@ -2676,7 +2680,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2711,7 +2715,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzqF",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-peoria-z7r9jz1aaavk8",
@@ -2729,7 +2734,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2764,7 +2769,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk8",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-albany-z7r9jz1aaavk4",
@@ -2782,7 +2788,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2817,7 +2823,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk4",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-penticton-z7r9jz1aaavk9",
@@ -2835,7 +2842,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2870,7 +2877,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVk9",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-billings-z7r9jz1aaavkb",
@@ -2888,7 +2896,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVkb",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2923,7 +2931,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVkb",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-rapid-ciy-z7r9jz1aaawun",
@@ -2941,7 +2950,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwuN",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2976,7 +2985,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwuN",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-fresno-z7r9jz1aaaw7a",
@@ -2994,7 +3004,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3029,7 +3039,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAw7A",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-sioux-falls-z7r9jz1aaawa3",
@@ -3047,7 +3058,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwA3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3082,7 +3093,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAwA3",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-manchester-g5vhz_bexcpca",
@@ -3100,7 +3112,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3135,7 +3147,13 @@
     },
     "ticketmaster_discovery_event_id": "G5vHZ_bExcPCA",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "MARSHALL ARTS LTD"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   },
   {
     "id": "tm-treaty-oak-revival-2027-glasgow-g5dzz_blixjan",
@@ -3153,7 +3171,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-08-11-2027/event/3E006587EC8A626A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3188,6 +3206,12 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_bLixJan",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country"
   }
 ]

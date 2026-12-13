@@ -6558,5 +6558,112 @@
     ],
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414357"
+  },
+  {
+    "id": "tm-bruno-mars-2027-manchester-g5dzz_b1rr7_z",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Etihad Stadium",
+    "datetime_iso": "2027-07-08T16:00:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "3E006582AFBC4678",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E006582AFBC4678",
+        "discovery_event_id": "G5dzZ_b1RR7_z",
+        "url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_b1RR7_z",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-14T10:00:00Z"
+  },
+  {
+    "id": "tm-bruno-mars-2027-barcelona-z698xz2qz1kfz4sox",
+    "artist_slug": "bruno-mars",
+    "artist_name": "Bruno Mars",
+    "event_name": "Bruno Mars - The Romantic Tour",
+    "city": "Barcelona",
+    "country": "Spain",
+    "venue": "Estadi Olímpic Lluis Companys",
+    "datetime_iso": "2027-08-11T18:30:00Z",
+    "tour_name": "The Romantic Tour",
+    "ticketmaster_event_id": "538571462",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "538571462",
+        "discovery_event_id": "Z698xZ2qZ1kfz4sox",
+        "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ1kfz4sox",
+    "timezone": "Europe/Madrid",
+    "status": "on-sale"
   }
 ]

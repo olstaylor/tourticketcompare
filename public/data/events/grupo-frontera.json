@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
+    "artist_slug": "grupo-frontera",
+    "artist_name": "Grupo Frontera",
+    "event_name": "El Cruce Fest 2027 - VIP DECK",
+    "city": "McAllen",
+    "country": "United States Of America",
+    "venue": "McAllen Convention Center",
+    "datetime_iso": "2027-05-01T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006577EAA0DE72",
+    "ticketmaster_url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006577EAA0DE72",
+        "discovery_event_id": "G5dIZ_9LnIuyw",
+        "url": "https://www.ticketmaster.com/el-cruce-fest-2027-vip-deck-mcallen-texas-05-01-2027/event/3A006577EAA0DE72",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_9LnIuyw",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-15T17:00:00Z"
+  }
+]

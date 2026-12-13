@@ -788,5 +788,58 @@
     ],
     "ticket_limit": 8,
     "genre": "Country"
+  },
+  {
+    "id": "tm-ty-myers-2027-corpus-christi-z7r9jz1aaaypa",
+    "artist_slug": "ty-myers",
+    "artist_name": "Ty Myers",
+    "event_name": "Ty Myers",
+    "city": "Corpus Christi",
+    "country": "United States Of America",
+    "venue": "Concrete Street Amphitheater",
+    "datetime_iso": "2027-03-20T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAypA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAypA",
+        "discovery_event_id": "Z7r9jZ1AAAypA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAypA",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

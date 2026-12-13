@@ -1044,7 +1044,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-19-2026/event/170062F0FD7C6393",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1094,13 +1094,6 @@
     "ticketmaster_discovery_event_id": "17AYvxG62dWLkCK",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Official Platinum Onsale",
-        "start": "2025-07-25T17:00:00Z",
-        "end": "2026-12-13T04:00:00Z"
-      }
-    ],
     "ticket_limit": 8,
     "genre": "Pop",
     "ticketmaster_status_code": "cancelled",

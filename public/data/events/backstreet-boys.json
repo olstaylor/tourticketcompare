@@ -4272,7 +4272,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-24-04-2027/event/1400657E98B839F2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4307,7 +4307,18 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_9GkBbmdEw",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-04-25T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_bgkm1_epc",
@@ -4325,7 +4336,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-25-04-2027/event/1400658B8A66796D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4361,6 +4372,37 @@
     "ticketmaster_discovery_event_id": "1Av8Z_bGkm1_EPc",
     "timezone": "America/Mexico_City",
     "status": "announced",
-    "public_onsale_at": "2026-12-15T20:00:00Z"
+    "public_onsale_at": "2026-12-15T20:00:00Z",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Preventa Banamex",
+        "start": "2026-12-14T20:00:00Z",
+        "end": "2026-12-15T05:00:00Z"
+      },
+      {
+        "name": "Preventa Banamex Paquetes VIP",
+        "start": "2026-12-14T20:00:00Z",
+        "end": "2026-12-15T05:00:00Z"
+      },
+      {
+        "name": "Venta Backstreet Army Fan Club",
+        "start": "2026-12-14T20:00:00Z",
+        "end": "2026-12-15T05:00:00Z"
+      },
+      {
+        "name": "Venta Backstreet Army Fan Club Paq VIP",
+        "start": "2026-12-14T20:00:00Z",
+        "end": "2026-12-15T05:00:00Z"
+      },
+      {
+        "name": "Venta General Paquetes VIP",
+        "start": "2026-12-15T20:00:00Z",
+        "end": "2027-04-26T03:00:00Z"
+      }
+    ]
   }
 ]

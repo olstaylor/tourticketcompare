@@ -927,7 +927,7 @@
     "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-nashville-the-truth-12-17-2026/production/7863057",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jon-pardi-the-christmas-show-one-nashville-tennessee-12-17-2026/event/1B00656565993242",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -982,13 +982,6 @@
     ],
     "ticket_limit": 6,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-11-19T16:00:00Z",
-        "end": "2026-12-13T18:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8382468",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8382468/Jon-Pardi-tickets-Thu-Dec-17-2026-The-Truth"
   },
@@ -1431,7 +1424,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1466,7 +1459,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMGY",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-jon-pardi-2027-bozeman-z7r9jz1aaaup-",
@@ -1484,7 +1478,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1519,6 +1513,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUP-",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   }
 ]

@@ -7791,6 +7791,41 @@ function shortBoardLimitAttr(shows, artistSlug) {
 // reorder: no seller, link, label or order changes. Rollback = empty this set.
 // Kept apart from SHORT_BOARD_TRIAL_ARTISTS so the two trials never mix.
 const SELLER_PROMINENCE_TRIAL_ARTISTS = new Set(["phil-wickham", "jhene-aiko", "the-neighbourhood", "john-summit"]);
+// Artist page at-a-glance row and jump links (redesign step 3). Facts already
+// on the page: counts from the date list, and the one cheapest listed price
+// the "Cheapest <artist> tickets" panel shows (same helper, same gate: two or
+// more priced dates), with its seller and check time. Not rendered on the two
+// trial groups, whose layout stays as-is until their reviews.
+function renderArtistGlanceHtml(shows, cheapestRows) {
+  if (!Array.isArray(shows) || !shows.length) return "";
+  const cities = new Set(shows.map((show) => String(show.city || "").trim()).filter(Boolean));
+  const pick = (cheapestRows || []).length ? cheapestAcrossDates(cheapestRows)[0] : null;
+  const amount = pick ? formatServerPrice(pick.lane.price, pick.lane.currency) : "";
+  const cells = [
+    ["Upcoming dates", String(shows.length)],
+    ["Cities", String(cities.size)]
+  ];
+  if (pick && amount) {
+    cells.push(["Lowest listed", `${escapeHtml(amount)} <span class="glance-note">on ${escapeHtml(pick.lane.name)}</span>`, true]);
+    cells.push(["Last checked", checkedTimeHtml(pick.lane.fetchedAt, formatServerSnapshotTime(pick.lane.fetchedAt), true), true]);
+  }
+  return `<dl class="glance">${cells
+    .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
+    .join("")}</dl>`;
+}
+function renderArtistJumpHtml({ hasPriceData, hasFaq }) {
+  const links = [["#artistShowBoard", "Every date"]];
+  if (hasPriceData) links.push(["#artistPriceData", "Price history"]);
+  if (hasFaq) links.push(["#artistFaq", "Questions"]);
+  return `<nav class="jump" aria-label="On this page">${links
+    .map(([href, label]) => `<a href="${href}">${escapeHtml(label)}</a>`)
+    .join("")}</nav>`;
+}
+function artistUsesRedesignLead(slug) {
+  const key = String(slug || "");
+  return !SHORT_BOARD_TRIAL_ARTISTS.has(key) && !SELLER_PROMINENCE_TRIAL_ARTISTS.has(key);
+}
+
 function renderArtistPriceAlertInterestHtml(artist) {
   const slug = escapeAttr(artist.slug);
   const name = escapeHtml(artist.name);
@@ -8936,7 +8971,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // dropdown (owner request 2026-11-22). Wrapped so the client transplants it.
     const artistPriceDataHtml = renderArtistPriceMovementHtml(artist, cheapestRows, artistMoves, priceGuideLive ? priceGuidePath(artist.slug) : "");
     const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length });
-    const artistPriceDataBlock = artistPriceDataHtml || artistTourHistoryHtml ? `<div data-artist-price-data>${artistPriceDataHtml}${artistTourHistoryHtml}</div>` : "";
+    const artistPriceDataBlock = artistPriceDataHtml || artistTourHistoryHtml ? `<div id="artistPriceData" data-artist-price-data>${artistPriceDataHtml}${artistTourHistoryHtml}</div>` : "";
     const cheapestPanelHtml = cheapestRows.length
       ? renderCheapestAcrossDatesHtml(
           artist,
@@ -8959,9 +8994,13 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       ? renderLastMinuteHtml(deriveLastMinute(shows, Date.now()), { id: "artistLastMinuteTitle", showArtist: false, showCity: true, compact: true }, showAnchorId_forId)
       : "";
     const nextDatesHtml = `${shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : ""}${nextDatesTableHtml}`;
+    const redesignLead = shows.length > 0 && isIndexableArtist && artistUsesRedesignLead(artist.slug);
+    const redesignGlanceHtml = redesignLead
+      ? `${renderArtistGlanceHtml(shows, cheapestRows)}${renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true })}`
+      : "";
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${redesignGlanceHtml}${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -9019,7 +9058,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         : "";
     const usefulLinksHtml = "";
     const faqHtml = shows.length
-      ? `<section class="nested-panel faq-panel" data-artist-faq><h2>${escapeHtml(
+      ? `<section class="nested-panel faq-panel" id="artistFaq" data-artist-faq><h2>${escapeHtml(
           artist.name
         )} ticket FAQ</h2>${artistFaqHtml}</section>`
       : "";

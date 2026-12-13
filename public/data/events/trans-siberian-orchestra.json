@@ -2162,7 +2162,7 @@
     "ticketmaster_event_id": "3A00650695046E4B",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-san-antonio-texas-12-12-2026/event/3A00650695046E4B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-san-antonio-frost-bank-center-12-12-2026--concerts-world-music/production/7536767",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-san-antonio-texas-12-12-2026/event/3A00650695046E4B",
     "last_verified_at": "2026-11-15",
@@ -2184,11 +2184,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536767,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-san-antonio-frost-bank-center-12-12-2026--concerts-world-music/production/7536767",
+        "verified": true,
+        "last_verified_at": "2026-12-13",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

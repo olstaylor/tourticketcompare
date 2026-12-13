@@ -2360,7 +2360,7 @@
     "tour_name": "The Burning Up Tour All Over Again",
     "ticketmaster_event_id": "0600650EC125104E",
     "ticketmaster_url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-sioux-falls-south-dakota-12-12-2026/event/0600650EC125104E",
-    "seatgeek_url": "https://seatgeek.com/jonas-brothers-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2026-12-12-7-30-pm/concert/18503922",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/jonas-brothers-tickets-sioux-falls-denny-sanford-premier-center-12-12-2026--concerts-pop/production/7446348",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-sioux-falls-south-dakota-12-12-2026/event/0600650EC125104E",
@@ -2376,11 +2376,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18503922,
-        "url": "https://seatgeek.com/jonas-brothers-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2026-12-12-7-30-pm/concert/18503922",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7446348,
@@ -2453,7 +2453,7 @@
         "event_id": 18503930,
         "url": "https://seatgeek.com/jonas-brothers-tickets/grand-rapids-michigan-van-andel-arena-2026-12-15-7-30-pm/concert/18503930",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2527,7 +2527,7 @@
         "event_id": 18503931,
         "url": "https://seatgeek.com/jonas-brothers-tickets/elmont-new-york-ubs-arena-2026-12-19-7-30-pm/concert/18503931",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2616,7 +2616,7 @@
         "event_id": 18503932,
         "url": "https://seatgeek.com/jonas-brothers-tickets/newark-new-jersey-prudential-center-2026-12-21-7-30-pm/concert/18503932",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2705,7 +2705,7 @@
         "event_id": 18532484,
         "url": "https://seatgeek.com/jonas-brothers-tickets/newark-new-jersey-prudential-center-2026-12-22-7-30-pm/concert/18532484",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {

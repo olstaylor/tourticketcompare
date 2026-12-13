@@ -550,7 +550,7 @@
     "tour_name": "Legends On Tour",
     "ticketmaster_event_id": "Z7r9jZ1A7-Oqe",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Oqe",
-    "seatgeek_url": "https://seatgeek.com/sabaton-tickets/fort-lauderdale-florida-ftl-war-memorial-auditorium-2026-12-12-7-pm/concert/17726761",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Oqe",
@@ -566,11 +566,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 17726761,
-        "url": "https://seatgeek.com/sabaton-tickets/fort-lauderdale-florida-ftl-war-memorial-auditorium-2026-12-12-7-pm/concert/17726761",
-        "verified": true,
-        "last_verified_at": "2026-12-09",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,

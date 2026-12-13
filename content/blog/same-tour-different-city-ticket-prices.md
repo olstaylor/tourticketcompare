@@ -99,7 +99,7 @@ On TicketNetwork, the lowest listed price for the next date in each of 26 cities
 |---|---|---|---|---|---|
 | Nashville | 9 December 2026 (has passed) | Bridgestone Arena | $37.95 | TicketNetwork | 18 October, 05:56 UTC |
 | Lincoln | 12 November 2026 (has passed) | Pinnacle Bank Arena | $41.40 | TicketNetwork | 18 October, 05:56 UTC |
-| North Little Rock | 12 December 2026 | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |
+| North Little Rock | 12 December 2026 (has passed) | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |
 | Baltimore | 3 December 2026 (has passed) | CFG Bank Arena | $90.85 | TicketNetwork | 18 October, 05:56 UTC |
 | Fort Worth | 16 December 2026 | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |
 | Lubbock | 17 December 2026 | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |

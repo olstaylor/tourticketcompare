@@ -397,7 +397,7 @@
     "vividseats_url": "https://www.vividseats.com/lady-a-tickets-greensboro-steven-tanger-center-for-the-performing-arts-12-19-2026/production/7132085",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lady-a-this-winters-night-tour-greensboro-north-carolina-12-19-2026/event/2D0064C2EBD42568",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -449,13 +449,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8034632",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8034632/Lady-A-Country-Group-tickets-Sat-Dec-19-2026-Steven-Tanger-Center-for-the-Performing-Arts",
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-06-12T14:00:00Z",
-        "end": "2026-12-12T22:00:00Z"
-      }
-    ],
     "ticket_limit": 8,
     "genre": "Country"
   },

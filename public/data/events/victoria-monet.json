@@ -1657,7 +1657,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/victoria-monet-frequency-of-love-tour-vancouver-british-columbia-12-12-2026/event/11006524EE2CF2AD",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1714,13 +1714,6 @@
       "LIVE NATION MUSIC",
       "LIVE NATION CANADA-RBC",
       "LIVE NATION CANADA-ROGERS"
-    ],
-    "presales": [
-      {
-        "name": "2 for $50 all-in (tax will be on top)",
-        "start": "2026-10-23T17:00:00Z",
-        "end": "2026-12-13T05:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Pop",

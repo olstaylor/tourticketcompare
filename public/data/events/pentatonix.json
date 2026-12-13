@@ -1925,7 +1925,7 @@
     "vividseats_url": "https://www.vividseats.com/pentatonix-tickets-glendale-desert-diamond-arena-12-19-2026--concerts-pop/production/7394209",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-glendale-arizona-12-19-2026/event/19006503276CC478",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1985,13 +1985,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184445",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184445/Pentatonix-tickets-Sat-Dec-19-2026-Desert-Diamond-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/pentatonix-glendale-tickets-12-19-2026/event/107469567",
-    "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-08-14T17:00:00Z",
-        "end": "2026-12-13T05:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

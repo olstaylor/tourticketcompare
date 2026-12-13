@@ -2870,7 +2870,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2905,7 +2905,24 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_b2LCdV0",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-02T03:00:00Z"
+      },
+      {
+        "name": "Registration Onsale",
+        "start": "2026-12-10T20:00:00Z",
+        "end": "2027-05-09T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-ella-langley-2027-new-york-g5diz_b5ctpct",
@@ -2923,7 +2940,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2958,6 +2975,32 @@
     },
     "ticketmaster_discovery_event_id": "G5diZ_b5ctPcT",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2026-12-25T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-05-22T02:00:00Z"
+      },
+      {
+        "name": "Chase Cardholder Preferred Tickets",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-05-29T00:00:00Z"
+      },
+      {
+        "name": "General Public Registration Onsale",
+        "start": "2026-12-10T18:00:00Z",
+        "end": "2027-05-29T00:00:00Z"
+      }
+    ]
   }
 ]

@@ -1593,7 +1593,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1628,7 +1628,11 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfI",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-beck-2027-new-orleans-z7r9jz1aaagfy",
@@ -1646,7 +1650,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1681,7 +1685,11 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfY",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-beck-2027-san-antonio-z7r9jz1aaagfs",
@@ -1699,7 +1707,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1734,7 +1742,11 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfs",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-beck-2027-austin-z7r9jz1aaamcz",
@@ -1752,7 +1764,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-13",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1787,6 +1799,10 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMCZ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   }
 ]

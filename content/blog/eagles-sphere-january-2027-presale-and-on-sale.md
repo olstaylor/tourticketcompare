@@ -5,7 +5,7 @@ description: Eagles added 8 and 9 January 2027 at Sphere. Presales open 28 and 2
 summary: Two more Eagles nights at Sphere in Las Vegas, Friday 8 and Saturday 9 January 2027, go on general sale on Friday 30 October at 10:00 Pacific time, after two days of presales. The other residency nights are already on sale, which shapes what you see on resale sites.
 date: 2026-10-23
 status: published
-updated: 2026-11-24
+updated: 2026-12-14
 tags:
   - tour-buying
 related_artists:

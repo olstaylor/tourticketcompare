@@ -426,11 +426,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8247045",
-        "url": "https://www.ticketnetwork.com/en/p/8247045",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8247045",
@@ -443,7 +443,7 @@
     "ticketmaster_discovery_event_id": "vv1AaZkf7Gkdep_Pv",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8247045",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8247045/Silvestre-Dangond-tickets-Sat-Dec-12-2026-Orpheum-Theatre-Los-Angeles",
     "organizer_names": [
       "LOUD AND LIVE"
@@ -502,7 +502,7 @@
         "event_id": "8247044",
         "url": "https://www.ticketnetwork.com/en/p/8247044",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

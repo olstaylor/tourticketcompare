@@ -2564,7 +2564,7 @@ const HOMEPAGE_ARTISTS_VISIBLE = 12;
 function artistTileMeta(catalog, artist, events, now = Date.now()) {
   const status = artistCardStatus(catalog, artist, events, now);
   if (status.pending) return { status, meta: status.badge };
-  if (status.dateless) return { status, meta: "No dates listed yet" };
+  if (status.dateless) return { status, meta: "No dates currently listed" };
   // Every active upcoming date counts, linked or not, so the tile agrees with
   // the artist board it opens: a date announced before its on-sale is still
   // listed there. Counting only linked dates made an artist with 20 dates read
@@ -3742,7 +3742,7 @@ function artistCityFaqEntries(artist, artistCity) {
       `What is the next ${artist.name} date in ${artistCity.city}?`,
       next
         ? `${formatShowDateServer(next.datetime_iso, next.timezone)} at ${next.venue}. Start times can change, so check the ticket site before you travel.`
-        : "No upcoming reviewed date is currently available."
+        : "No upcoming date is listed right now."
     ],
     // "Cheapest <artist> tickets in <city>" is how buyers search at the moment
     // they buy. Asked only where a date in the run has two listed-price lanes
@@ -9867,7 +9867,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261214b" defer></script>',
+    '<script src="/app.js?v=20261214c" defer></script>',
     '<script src="/shell.js?v=20261214b" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

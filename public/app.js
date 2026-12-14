@@ -49,27 +49,27 @@ const HOW_IT_WORKS_LEAD =
 const providerCopy = {
   ticketmaster: {
     name: "Ticketmaster",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   seatgeek: {
     name: "SeatGeek",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "vivid-seats": {
     name: "Vivid Seats",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   ticketnetwork: {
     name: "TicketNetwork",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "ticket-liquidator": {
     name: "Ticket Liquidator",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "stubhub-international": {
     name: "StubHub International",
-    label: "Check provider"
+    label: "Check ticket site"
   }
 };
 
@@ -966,7 +966,7 @@ function renderProviderButtons(artist, surface) {
   actions.className = "provider-actions";
   links.forEach((item) => {
     const providerSlug = slugify(item.provider);
-    const copy = providerCopy[providerSlug] || { name: item.provider, label: "Check provider" };
+    const copy = providerCopy[providerSlug] || { name: item.provider, label: "Check ticket site" };
     const card = document.createElement("article");
     card.className = "provider-card";
     text(card, "p", "Artist-level provider page", "eyebrow");

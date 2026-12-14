@@ -399,7 +399,7 @@
         "event_id": 7945401,
         "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-9-2027/production/7945401",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -483,7 +483,7 @@
         "event_id": 7971507,
         "url": "https://www.vividseats.com/ty-myers-tickets-winnipeg-burton-cummings-theatre-4-10-2027/production/7971507",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -567,7 +567,7 @@
         "event_id": 7945431,
         "url": "https://www.vividseats.com/ty-myers-tickets-montreal-mtelus-4-21-2027/production/7945431",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -644,7 +644,7 @@
         "event_id": 7945459,
         "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-22-2027/production/7945459",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -705,7 +705,7 @@
         "event_id": 7972512,
         "url": "https://www.vividseats.com/ty-myers-tickets-toronto-history-toronto-4-23-2027/production/7972512",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -766,7 +766,7 @@
         "event_id": 7945423,
         "url": "https://www.vividseats.com/ty-myers-tickets-ottawa-history-ottawa-4-24-2027/production/7945423",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -802,7 +802,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAypA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
     "seatgeek_url": "https://seatgeek.com/ty-myers-tickets/corpus-christi-texas-concrete-street-amphitheater-2027-03-19-7-30-pm/concert/19031507",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ty-myers-tickets-corpus-christi-concrete-street-amphitheater-3-19-2027--concerts-country-and-folk/production/7993550",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypA",
     "last_verified_at": "2026-12-13",
@@ -824,11 +824,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7993550,
+        "url": "https://www.vividseats.com/ty-myers-tickets-corpus-christi-concrete-street-amphitheater-3-19-2027--concerts-country-and-folk/production/7993550",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

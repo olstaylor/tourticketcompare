@@ -681,7 +681,7 @@
         "event_id": 7653948,
         "url": "https://www.vividseats.com/jon-pardi-tickets-durant-choctaw-grand-theater-3-20-2027/production/7653948",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -949,7 +949,7 @@
         "event_id": 7863057,
         "url": "https://www.vividseats.com/jon-pardi-tickets-nashville-the-truth-12-17-2026/production/7863057",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1421,7 +1421,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAMGY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
     "seatgeek_url": "https://seatgeek.com/jon-pardi-tickets/kent-washington-showare-center-2027-05-06-7-pm/concert/19032047",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-kent-showare-center-5-6-2027/production/7990936",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMGY",
     "last_verified_at": "2026-12-13",
@@ -1443,11 +1443,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990936,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-kent-showare-center-5-6-2027/production/7990936",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1475,7 +1475,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAUP-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
     "seatgeek_url": "https://seatgeek.com/jon-pardi-tickets/bozeman-montana-brick-breeden-fieldhouse-2027-05-21-7-pm/concert/19031557",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jon-pardi-tickets-bozeman-brick-breeden-fieldhouse-5-21-2027--concerts-country-and-folk/production/7991159",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUP-",
     "last_verified_at": "2026-12-13",
@@ -1497,11 +1497,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991159,
+        "url": "https://www.vividseats.com/jon-pardi-tickets-bozeman-brick-breeden-fieldhouse-5-21-2027--concerts-country-and-folk/production/7991159",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

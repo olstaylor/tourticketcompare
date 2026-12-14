@@ -1519,7 +1519,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAgfI",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
     "seatgeek_url": "https://seatgeek.com/beck-tickets/brooklyn-new-york-kings-theatre-brooklyn-2027-04-16-7-30-pm/concert/19036434",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-brooklyn-kings-theatre-brooklyn-4-16-2027--concerts-alternative/production/7999184",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
     "last_verified_at": "2026-12-13",
@@ -1541,11 +1541,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999184,
+        "url": "https://www.vividseats.com/beck-tickets-brooklyn-kings-theatre-brooklyn-4-16-2027--concerts-alternative/production/7999184",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1649,7 +1649,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAgfs",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
     "seatgeek_url": "https://seatgeek.com/beck-tickets/san-antonio-texas-majestic-theatre-san-antonio-2027-05-01-7-30-pm/concert/19036444",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-san-antonio-majestic-theatre-san-antonio-5-1-2027--concerts-alternative/production/7999254",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
     "last_verified_at": "2026-12-13",
@@ -1671,11 +1671,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999254,
+        "url": "https://www.vividseats.com/beck-tickets-san-antonio-majestic-theatre-san-antonio-5-1-2027--concerts-alternative/production/7999254",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1714,7 +1714,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAMCZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
     "seatgeek_url": "https://seatgeek.com/beck-tickets/austin-texas-bass-concert-hall-2027-05-03-7-30-pm/concert/19036450",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-austin-bass-concert-hall-5-3-2027--concerts-alternative/production/7999268",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
     "last_verified_at": "2026-12-13",
@@ -1736,11 +1736,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999268,
+        "url": "https://www.vividseats.com/beck-tickets-austin-bass-concert-hall-5-3-2027--concerts-alternative/production/7999268",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

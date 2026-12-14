@@ -29,8 +29,9 @@ OUT_CLICK_ID_SUBID_ENABLED = "true"
 OUT_CLICK_ID_SUBID_PARAM = "subId1"
 TICKETMASTER_DISCOVERY_ENABLED = "true"
 # Price-drop email alerts (docs/OPERATIONS.md). "resend" only sends once the
-# RESEND_API_KEY and ALERT_POSTAL_ADDRESS secrets exist in the Pages dashboard;
-# without them it behaves as "stub" and sends nothing. Roll back by setting "stub".
+# RESEND_API_KEY secret exists in the Pages dashboard (ALERT_POSTAL_ADDRESS is
+# optional for these double opt-in emails and printed when set);
+# without the key it behaves as "stub" and sends nothing. Roll back by setting "stub".
 PRICE_ALERTS_PROVIDER = "resend"
 TICKETMASTER_EVENTS_TTL_MINUTES = "30"
 TICKETMASTER_ARTIST_EVENTS_LIMIT = "100"

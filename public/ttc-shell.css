@@ -1,5 +1,6 @@
 @font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url("/fonts/hanken-grotesk.woff2") format("woff2")}
 :root{--ttc-font-ui:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--ttc-surface:#fff;--ttc-border:#ece7dd;--ttc-border-strong:#ddd5c6;--ttc-ink:#1c1a16;--ttc-muted:#6c665c;--ttc-brand:#214034;--ttc-accent:#bf4a2c;--ttc-radius-sm:8px;--ttc-shadow:0 1px 2px rgba(20,18,15,.05),0 10px 28px -14px rgba(20,18,15,.16)}
+@media (prefers-reduced-motion: reduce){.ttc-hd,.ttc-ft,.ttc-hd *,.ttc-ft *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}}
 .ttc-wrap{width:min(1180px,100% - 40px);margin:0 auto}
 .ttc-hd,.ttc-ft{font-family:var(--ttc-font-ui);color:var(--ttc-ink)}
 .ttc-hd{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--ttc-border)}
@@ -208,7 +209,23 @@ body .jump{margin:0 0 var(--s5)}
 .home-features__list li{background:var(--paper);border-radius:12px;box-shadow:var(--shadow);padding:var(--s4,16px);display:flex;flex-direction:column;gap:var(--s2,8px)}
 .home-features__list h3{margin:0;font-size:1.05rem}
 .home-features__list p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}
-@media (prefers-reduced-motion: reduce){.ttc-hd,.ttc-ft,.ttc-hd *,.ttc-ft *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}}
+/* ---- Spacing and sizing pass 2 (14 Dec): one top gap, one panel inset, even home rhythm ---- */
+/* Top of every page: 16px under the assurance bar. The page section no longer adds its own 24-32px on top. */
+body .page-shell{padding-top:var(--s4)}
+body main .content-page,body main .content-page.artist-page{padding-top:0}
+/* Panel inset: 16px on phones, 24px on desktop, on artist pages too (they had 22px 24px on phones). */
+body .artist-page .nested-panel,body .artist-page .faq-panel{padding:var(--s4)}
+@media(min-width:760px){body .artist-page .nested-panel,body .artist-page .faq-panel{padding:var(--s5)}}
+/* Glance row: stop one long cell from stretching the short ones. */
+@media(min-width:900px){body .glance:has(> div:nth-child(4):last-child){grid-template-columns:minmax(110px,.6fr) minmax(110px,.6fr) minmax(0,1.5fr) minmax(0,1.2fr)}}
+body .glance div{min-width:0}
+/* Home: every block sits one step apart, whether or not it is a card. */
+.ttc-home{display:flex;flex-direction:column;gap:var(--s5)}
+.ttc-home .home-features{margin:0}
+body .ttc-home .home-section{padding-top:var(--s4);padding-bottom:var(--s4)}
+@media(max-width:620px){body .ttc-home .home-section{padding-left:0;padding-right:0}}
+.glance > div:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:900px){body .glance > div:last-child:nth-child(odd){grid-column:auto}}
 /* Home: the mount wrapper must not paint a second panel behind the hero, feature strip and date boxes. */
 body .ttc.ttc-home{background:transparent}
 .home-next-dates .nested-panel{margin:0 0 16px}

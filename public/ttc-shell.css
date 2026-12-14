@@ -148,3 +148,5 @@ body .text-link,body .content-page p a,body .content-page li a{color:var(--accen
 body .home-browse a,body .section-grid .text-link{font-weight:700}
 body main .content-page:not(.reading-page){padding-left:0;padding-right:0}
 body main #ttc-main > .section-grid{padding-left:0;padding-right:0}
+.glance dd .glance-note{display:block}
+.glance--event dd{font-size:1.2rem}

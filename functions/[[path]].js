@@ -8534,6 +8534,24 @@ function renderVenueFactsHtml(show) {
 // context (renderEventContextHtml), and links back to the artist's pages.
 // No FAQ and no generated copy; its structured data
 // (eventPageSchema) encodes only the facts rendered here.
+// Event page at-a-glance row (redesign step 4): date, place, this date's lowest
+// listed price with its seller and check time, and days to go. Facts already on
+// the page; nothing is computed across dates or sellers.
+function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
+  const cells = [["Date", escapeHtml(dateLabel)], ["Where", escapeHtml([show.venue, show.city].filter(Boolean).join(", "))]];
+  const amount = !held && row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
+  if (amount) {
+    cells.push(["Lowest listed for this date", `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(row.lowest.name)}</span>`]);
+    cells.push(["Last checked", checkedTimeHtml(row.lowest.fetchedAt, formatServerSnapshotTime(row.lowest.fetchedAt), true)]);
+  }
+  const startMs = Date.parse(show.dateTimeISO || "");
+  if (!held && Number.isFinite(startMs) && startMs > now) {
+    const days = Math.ceil((startMs - now) / 86400000);
+    cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
+  }
+  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl><nav class="jump" aria-label="On this page"><a href="#eventTicketsTitle">Compare ticket sites</a><a href="#eventFactsTitle">Event details</a><a href="#eventKnowTitle">Before you buy</a></nav>`;
+}
+
 function renderEventPageBody(route, events, env) {
   const artist = route.artist;
   const eventId = String(route.event.id || "").trim();
@@ -8739,7 +8757,7 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount) }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${answerSentenceHtml}${verdictHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerSentenceHtml}${verdictHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
   )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}${linksHtml}</section></main>`;
 }

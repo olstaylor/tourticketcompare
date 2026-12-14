@@ -225,3 +225,7 @@ body .ttc-home .home-section{padding-top:var(--s4);padding-bottom:var(--s4)}
 @media(max-width:620px){body .ttc-home .home-section{padding-left:0;padding-right:0}}
 .glance > div:last-child:nth-child(odd){grid-column:1/-1}
 @media(min-width:900px){body .glance > div:last-child:nth-child(odd){grid-column:auto}}
+/* Home: the mount wrapper must not paint a second panel behind the hero, feature strip and date boxes. */
+body .ttc.ttc-home{background:transparent}
+.home-next-dates .nested-panel{margin:0 0 16px}
+.home-next-dates > p:not([class]){margin:12px 0 0}

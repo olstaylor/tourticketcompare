@@ -78,9 +78,10 @@ concurrency:
 jobs:
   new-shows:
     runs-on: ubuntu-latest
-    # Queueing (up to 30 minutes) sits outside the 59-minute publishing step,
-    # which holds the App token minted just before it.
-    timeout-minutes: 95
+    # Queueing (up to 30 minutes) sits outside the two publishing steps below,
+    # each of which holds its own App token minted just before it (a token lasts
+    # one hour).
+    timeout-minutes: 150
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -118,8 +119,10 @@ jobs:
 
       - name: Run Ticketmaster new-shows write-to-PR
         id: discovery
-        # Discovery, the in-job suite and the exact-head check share the token's
-        # hour, so the head check gets 30 of the default 35 minutes here.
+        # Discovery and the in-job suite share this token's hour (the suite alone
+        # is now ~27 minutes). The exact-head validation wait is done by the next
+        # step with a fresh token, so it no longer competes for this hour: on
+        # 2026-12-11 and 2026-12-12 the wait ran out of it with the PR validated.
         timeout-minutes: 59
         env:
           REQUIRED_CHECK_TIMEOUT_MS: "1800000"
@@ -142,15 +145,39 @@ jobs:
           # validation suite has passed (owner-approved 2026-07-07). Manual runs
           # honour the mode/auto_merge inputs and default to a safe preview.
           if [ "${EVENT_NAME}" = "schedule" ]; then
-            ARGS+=(--write-pr --auto-merge)
+            ARGS+=(--write-pr --auto-merge --defer-merge)
           elif [ "${INPUT_MODE:-preview}" = "write-pr" ]; then
             ARGS+=(--write-pr)
             if [ "${INPUT_AUTO_MERGE:-false}" = "true" ]; then
-              ARGS+=(--auto-merge)
+              ARGS+=(--auto-merge --defer-merge)
             fi
           fi
           echo "Running: node scripts/sync-tm-events-write-pr.mjs ${ARGS[*]}"
           node scripts/sync-tm-events-write-pr.mjs "${ARGS[@]}"
+
+      # Second half of the publish: earn the exact-head `test-mvp` check on the PR
+      # the previous step opened and merge it, with a freshly minted token. Does
+      # nothing unless that step left an open deferred PR in coverage.json, so it
+      # is safe on quiet days and after a failed first step.
+      - name: Prepare fresh publishing identity for the merge
+        id: merge-identity
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/automation-identity
+        with:
+          enabled: ${{ vars.AUTOMATION_APP_ENABLED }}
+          client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Finish deferred auto-merge
+        id: finish
+        if: ${{ !cancelled() }}
+        timeout-minutes: 50
+        env:
+          REQUIRED_CHECK_TIMEOUT_MS: "2100000"
+          GITHUB_TOKEN: ${{ steps.merge-identity.outputs.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/sync-tm-events-write-pr.mjs --finish-pr --out-dir .tm-discovery
 
       # Ingestion observability: render this run's per-candidate outcome summary
       # (added / existing duplicate / withheld, with stable reason codes and

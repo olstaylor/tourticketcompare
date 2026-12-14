@@ -168,3 +168,10 @@ body .glance{gap:var(--s3);margin:var(--s4) 0 var(--s3)}
 body .glance div{padding:var(--s3) var(--s4);display:flex;flex-direction:column;justify-content:flex-start}
 body .glance dd time{font:500 .9rem/1.4 var(--ttc-mono);display:block}
 body .jump{margin:0 0 var(--s5)}
+/* Search on every page: header field on desktop, first item in the phone menu. */
+.ttc-search{display:flex;gap:var(--s2,8px);align-items:center}
+.ttc-search input{min-height:44px;width:260px;padding:0 14px;border:1.5px solid var(--line-strong);border-radius:8px;background:#fff;font:600 .95rem var(--body);color:var(--ink)}
+.ttc-search input:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.ttc-search button{min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--accent);color:#fff;font:700 .95rem var(--body);cursor:pointer}
+.ttc-search--menu{display:none}
+@media(max-width:920px){.ttc-nav[data-open] .ttc-search--menu{display:flex;padding:var(--s2,8px) 0}.ttc-search--menu input{flex:1;width:auto}}

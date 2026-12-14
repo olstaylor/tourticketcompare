@@ -1351,6 +1351,16 @@ function renderHeroSearchForm(resultsContainer) {
   form.append(labelEl, input, submit);
 
   const runSearch = attachSearchBehavior(input, resultsContainer);
+  // Header search on other pages sends people here as /?q=...
+  const initialQuery = new URLSearchParams(window.location.search || "").get("q");
+  if (initialQuery && normalizeQuery(initialQuery).length >= 2) {
+    input.value = initialQuery.slice(0, 80);
+    runSearch();
+    setTimeout(() => {
+      const target = document.getElementById("search-widget");
+      if (target) target.scrollIntoView({ block: "start" });
+    }, 300);
+  }
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     runSearch();

@@ -220,7 +220,7 @@ export function artistSearchIntro(artist, status, options = {}) {
     // so once. An ended tour keeps the fuller sentence; its board lists the
     // recent dates below it.
     return Number(options.pastShowCount) > 0
-      ? `No upcoming ${name} dates are listed on TTC right now.`
+      ? `No upcoming ${name} dates are listed right now.`
       : `TTC has not verified any upcoming ${name} dates yet.`;
   }
 
@@ -368,7 +368,7 @@ export function artistEmptyBoardCopy(artist, options = {}) {
     };
   }
   return {
-    heading: "No upcoming dates listed on TTC",
+    heading: "No upcoming dates listed",
     body: pastShowCount
       ? `The ${name} dates tracked by TTC have passed. TTC has not verified any new upcoming dates.`
       : `No ${name} dates are listed yet.`,

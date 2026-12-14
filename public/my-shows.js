@@ -115,7 +115,7 @@
       var field = function (name) { var el = box.querySelector('[name="' + name + '"]'); return el ? String(el.value || "").trim() : ""; };
       var consent = box.querySelector('input[name="consent"]');
       if (!field("email")) { tell("Enter your email address first."); return; }
-      if (!consent || !consent.checked) { tell("Tick the box to agree before we can email you."); return; }
+      if (!consent || !consent.checked) { tell("Tick the box to agree to emails first."); return; }
       var shows = load().map(function (s) { return { slug: s.slug, id: s.id }; });
       if (!shows.length) { tell("Save a show first."); return; }
       box.dataset.submitting = "true";
@@ -142,7 +142,7 @@
           if (button) button.disabled = false;
         })
         .catch(function (err) {
-          tell(err && err.message === "rate_limited" ? "Too many tries just now. Please try again in a few minutes."
+          tell(err && err.message === "rate_limited" ? "Too many attempts just now. Please try again in a few minutes."
             : err && err.message === "invalid_show" ? "None of those shows can take alerts any more. Save a current show first."
             : "That couldn't be saved just now. Please try again later.");
           box.dataset.submitting = "";
@@ -192,7 +192,7 @@
       } else if (r) {
         p.textContent = r.status === "past" ? "This date has passed."
           : r.status === "held" ? "This date has been cancelled, postponed or changed. Open the artist page for the latest."
-          : r.status === "unknown" ? "We could not check this date just now. Try again in a moment."
+          : r.status === "unknown" ? "This date could not be checked just now. Try again in a moment."
           : "This date is no longer listed on the site.";
       }
       li.appendChild(p);
@@ -216,7 +216,7 @@
             parts.push("No listed price was recorded when you saved it, so there is nothing to compare yet.");
           }
         } else {
-          parts.push("No current listed price from our tracked sites. Open the show for its ticket options.");
+          parts.push("No current listed price from the tracked ticket sites. Open the show for its ticket options.");
         }
         price.textContent = parts.join(" ");
         li.appendChild(price);

@@ -232,3 +232,8 @@ body .ttc.ttc-home{background:transparent}
 .home-next-dates > p:not([class]){margin:12px 0 0}
 /* Artist page: the two follow-on links under the price box sit together on one row, one step below it. */
 .artist-page .price-guide-link,.artist-page .artist-dates-jump{display:inline-block;margin:var(--s4) var(--s5) var(--s2) 0;font-size:.95rem;font-weight:700;vertical-align:top}
+/* Blog index: cards the same height, excerpts cut at four lines (the full text stays in the page and on the post). */
+.guide-grid .info-card:has(a[href^="/blog/"]){display:flex;flex-direction:column;gap:var(--s2)}
+.guide-grid .info-card:has(a[href^="/blog/"]) h3{margin:0;max-width:none;text-wrap:balance;font-size:1.15rem;line-height:1.3}
+.guide-grid .info-card:has(a[href^="/blog/"]) .eyebrow{margin:0}
+.guide-grid .info-card:has(a[href^="/blog/"]) > p:not(.eyebrow){margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:.95rem;line-height:1.55}

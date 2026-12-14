@@ -230,3 +230,5 @@ body .ttc-home .home-section{padding-top:var(--s4);padding-bottom:var(--s4)}
 body .ttc.ttc-home{background:transparent}
 .home-next-dates .nested-panel{margin:0 0 16px}
 .home-next-dates > p:not([class]){margin:12px 0 0}
+/* Artist page: the two follow-on links under the price box sit together on one row, one step below it. */
+.artist-page .price-guide-link,.artist-page .artist-dates-jump{display:inline-block;margin:var(--s4) var(--s5) var(--s2) 0;font-size:.95rem;font-weight:700;vertical-align:top}

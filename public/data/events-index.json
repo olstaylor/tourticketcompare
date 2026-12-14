@@ -53660,18 +53660,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-alex-warren-2027-exeter-g5vhz_3je-wlb",
-    "artist_slug": "alex-warren",
-    "artist_name": "Alex Warren",
-    "country": "Great Britain",
-    "city": "Exeter",
-    "venue": "Powderham Castle",
-    "datetime_iso": "2027-06-26T13:00:00Z",
-    "timezone": "Europe/London",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-alex-warren-2027-woodstock-16djz_4q3g7mfnf",
     "artist_slug": "alex-warren",
     "artist_name": "Alex Warren",
@@ -63236,18 +63224,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-mariah-carey-2027-exeter-g5vhz_f0acb90",
-    "artist_slug": "mariah-carey",
-    "artist_name": "Mariah Carey",
-    "country": "Great Britain",
-    "city": "Exeter",
-    "venue": "Powderham Castle",
-    "datetime_iso": "2027-06-27T13:00:00Z",
-    "timezone": "Europe/London",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-mariah-carey-2027-cardiff-g5vhz_feidjq8",
     "artist_slug": "mariah-carey",
     "artist_name": "Mariah Carey",
@@ -63460,18 +63436,6 @@
     "venue": "Soldier Field",
     "datetime_iso": "2027-07-24T22:30:00Z",
     "timezone": "America/Chicago",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-fall-out-boy-2027-boston-vv1avzk4ngkenvma1",
-    "artist_slug": "fall-out-boy",
-    "artist_name": "Fall Out Boy",
-    "country": "United States Of America",
-    "city": "Boston",
-    "venue": "Fenway Park",
-    "datetime_iso": "2027-07-30T21:00:00Z",
-    "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
   },
@@ -68475,18 +68439,6 @@
     "city": "Scarborough",
     "venue": "Scarborough Open Air Theatre",
     "datetime_iso": "2027-06-20T17:00:00Z",
-    "timezone": "Europe/London",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-james-blunt-2027-gloucestershire-16mzk4yjeza8ddu2",
-    "artist_slug": "james-blunt",
-    "artist_name": "James Blunt",
-    "country": "Great Britain",
-    "city": "Gloucestershire",
-    "venue": "Westonbirt Arboretum",
-    "datetime_iso": "2027-06-23T15:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -75944,18 +75896,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
-    "artist_slug": "five-finger-death-punch",
-    "artist_name": "Five Finger Death Punch",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "venue": "AFAS Live Sky Lounge",
-    "datetime_iso": "2027-02-07T19:00:00Z",
-    "timezone": "Europe/Amsterdam",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-beartooth-2027-amsterdam-z698xzbpz16v44q3fy",
     "artist_slug": "beartooth",
     "artist_name": "Beartooth",
@@ -77381,30 +77321,6 @@
     "datetime_iso": "2027-06-13T17:00:00Z",
     "timezone": "Europe/Vienna",
     "tour_name": "Forever Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-brandi-carlile-2027-amsterdam-z698xzbpz1kas-kos",
-    "artist_slug": "brandi-carlile",
-    "artist_name": "Brandi Carlile",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "venue": "AFAS Live Sky Lounge",
-    "datetime_iso": "2027-04-02T18:00:00Z",
-    "timezone": "Europe/Amsterdam",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-megadeth-2027-amsterdam-z698xzbpz1kf9p_-z",
-    "artist_slug": "megadeth",
-    "artist_name": "Megadeth",
-    "country": "Netherlands",
-    "city": "Amsterdam",
-    "venue": "AFAS Live Sky Lounge",
-    "datetime_iso": "2027-03-24T19:00:00Z",
-    "timezone": "Europe/Amsterdam",
-    "tour_name": "",
     "status": "on-sale"
   },
   {

@@ -87,7 +87,7 @@ export async function onRequestPost({ request, env }) {
 
     // Same answer whether or not the address is new, already confirmed or
     // asked a moment ago, so the endpoint cannot be used to look people up.
-    const canSendNow = createEmailProvider(env).live && Boolean(clean(env?.ALERT_POSTAL_ADDRESS, 300));
+    const canSendNow = createEmailProvider(env).live;
     const respond = () => json({ ok: true, status: "pending_confirmation", emailSent: canSendNow });
     if (settled) return respond();
 

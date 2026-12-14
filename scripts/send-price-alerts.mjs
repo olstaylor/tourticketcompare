@@ -15,7 +15,7 @@
 //   send               Sends due alerts and records each in email_alert_sends.
 //
 // Nothing sends unless PRICE_ALERTS_PROVIDER=resend with RESEND_API_KEY and
-// ALERT_POSTAL_ADDRESS set. Otherwise test and send are a
+// (ALERT_POSTAL_ADDRESS optional, printed when set). Otherwise test and send are a
 // dry run that says what they would have done and records nothing.
 
 import { randomBytes } from "node:crypto";
@@ -56,7 +56,8 @@ Options:
   -h, --help                  Show this help
 
 Environment to actually send: PRICE_ALERTS_PROVIDER=resend, RESEND_API_KEY,
-ALERT_EMAIL_FROM, ALERT_POSTAL_ADDRESS. Without all four, nothing is sent.
+ALERT_EMAIL_FROM; ALERT_POSTAL_ADDRESS is optional and printed when set.
+Without the first three, nothing is sent.
 Always: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (remote D1).
 `;
 }
@@ -161,7 +162,9 @@ export function planPriceAlerts({ subscriptions = [], drops = [], readings = [],
 export function readProvider(env = process.env) {
   const provider = createEmailProvider(env);
   const postalAddress = String(env.ALERT_POSTAL_ADDRESS || "").trim();
-  return { provider, postalAddress, canSend: provider.live && Boolean(postalAddress) };
+  // The postal address is optional: price alerts are double opt-in emails the
+  // person asked for (owner decision 2026-12-14). When set, it is printed.
+  return { provider, postalAddress, canSend: provider.live };
 }
 
 async function readState(options, now) {
@@ -209,7 +212,7 @@ async function run(options) {
   const { provider, postalAddress, canSend } = readProvider();
 
   if (options.mode === "test") {
-    const message = buildPriceDropEmail({ drop: SAMPLE_DROP, unsubscribeToken: "0".repeat(48), postalAddress: postalAddress || "(postal address not set)" });
+    const message = buildPriceDropEmail({ drop: SAMPLE_DROP, unsubscribeToken: "0".repeat(48), postalAddress });
     if (!canSend) { console.log(`Provider is ${provider.name}: no test email sent. Subject would be "[Test] ${message.subject}".`); return; }
     await provider.send(options.testTo, { ...message, subject: `[Test] ${message.subject}` }, `ttc-price-test-${randomBytes(8).toString("hex")}`);
     console.log("Sent one test alert with sample figures. Nothing was recorded.");
@@ -300,7 +303,8 @@ function selfTest() {
   assert.ok(planPriceAlerts({ subscriptions: [tsub(100)], readings: [reading({ from: null, fromDate: "", dropShare: 0 })], now }).due.length === 1 && buildPriceDropEmail({ drop: { ...reading({ from: null, fromDate: "" }), target: 100 }, unsubscribeToken: "a".repeat(48), postalAddress: "x" }).text.includes("is $90 on"), "no earlier reading: states the current price only");
   assert.ok(alertRowsSql(["e1", "bad id'; DROP"], "2026-11-27").includes("IN ('e1')"), "show ids are validated before they reach SQL");
   assert.equal(readProvider({}).canSend, false, "default provider is the stub");
-  assert.equal(readProvider({ PRICE_ALERTS_PROVIDER: "resend", RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }).canSend, false, "no postal address, no sending");
+  assert.equal(readProvider({ PRICE_ALERTS_PROVIDER: "resend", RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }).canSend, true, "postal address is optional for price alerts");
+  assert.ok(!buildPriceDropEmail({ drop: { ...SAMPLE_DROP }, unsubscribeToken: "a".repeat(48), postalAddress: "" }).text.includes("undefined"), "no address line, no placeholder");
   assert.equal(readProvider({ PRICE_ALERTS_PROVIDER: "resend", ALERT_POSTAL_ADDRESS: "PO Box 1" }).canSend, false, "no API key, no sending");
   assert.equal(readProvider({ PRICE_ALERTS_PROVIDER: "resend", RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>", ALERT_POSTAL_ADDRESS: "PO Box 1" }).canSend, true);
   assert.equal(parseArgs([]).mode, "preview");

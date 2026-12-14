@@ -96,9 +96,9 @@ const good = { email: "Fan@Example.org", artistSlug: "fixture-artist", eventId: 
   assert(!/price drop is|lowest listed price (is|fell)/i.test(sent.text), "confirmation makes no price claim");
   const again = await (await signup.onRequestPost({ request: post(good), env })).json();
   assert(fetched === 1 && again.status === "pending_confirmation", "asking again within minutes does not send another email");
-  // Missing postal address: never sends.
+  // No postal address: price-alert confirmations still send (optional by owner decision).
   const noPostal = await (await signup.onRequestPost({ request: post({ ...good, email: "b@example.org" }), env: { ...env, DEMAND_DB: fakeDb(), ALERT_POSTAL_ADDRESS: "" } })).json();
-  assert(noPostal.emailSent === false && fetched === 1, "no postal address, no email");
+  assert(noPostal.emailSent === true && fetched === 2, "no postal address: confirmation still sends");
   globalThis.fetch = realFetch;
 }
 

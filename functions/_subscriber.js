@@ -140,7 +140,10 @@ export async function upsertProfile(db, { email, firstName, lastName, sourcePath
 export async function sendConfirmation(db, env, { email, artistSlug, kindKey, showLabel, confirmToken, unsubscribeToken, nowIso }) {
   const provider = createEmailProvider(env);
   const postal = clean(env?.ALERT_POSTAL_ADDRESS, 300);
-  const canSend = provider.live && Boolean(postal);
+  // The postal address is optional here: these emails are double opt-in
+  // messages the person asked for (owner decision 2026-12-14). Date alerts, the
+  // digest and outreach still require one.
+  const canSend = provider.live;
   const kind = `${PRICE_ALERT_CONFIRM_KIND_PREFIX}${kindKey}`;
   await db
     .prepare(

@@ -72,7 +72,7 @@ export async function onRequestPost({ request, env }) {
       .bind(email)
       .first();
     const justAsked = recent?.confirm_sent_at && now - Date.parse(recent.confirm_sent_at) < CONFIRM_RESEND_MS;
-    const canSendNow = createEmailProvider(env).live && Boolean(clean(env?.ALERT_POSTAL_ADDRESS, 300));
+    const canSendNow = createEmailProvider(env).live;
     const respond = () => json({ ok: true, status: "pending_confirmation", emailSent: canSendNow, shows: valid.length });
 
     const optOut = await db.prepare("SELECT unsubscribed_at FROM email_unsubscribes WHERE email = ?1").bind(email).first();

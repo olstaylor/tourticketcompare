@@ -566,9 +566,12 @@ where name, start and end are identical, plus the dates' public on-sale times.
 One URL per artist, never one per tour, so it carries from one tour to the
 next (`functions/_presales.js`).
 
-**Renders** for every catalog artist. With no open or upcoming window it says
-Ticketmaster lists none right now; the artist page and `/on-sale` link it only
-while a window is live, so the empty state is reached only by a direct visit.
+**Renders** for every catalog artist with a presale window or a public on-sale
+still to come. The artist page and `/on-sale` link it only while a window is
+live. **Expired (owner decision 2026-12-14):** with no window and no public
+on-sale left it 301s to `/artists/<artist>/ticket-prices`, or to the artist page
+while no price guide is live, and renders again once the nightly sync lists a
+new window or on-sale time.
 
 **Indexable when** the artist has ≥ 1 upcoming date and ≥ 1 presale window
 that opens within 30 days or opened within the last 14 (`PRESALE_PAGE_INDEX_DAYS`,

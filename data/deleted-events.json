@@ -447,10 +447,7 @@
       "id": "tm-alex-warren-2027-exeter-g5vhz_3je-wlb",
       "ticketmaster_discovery_event_id": "G5vHZ_3JE-wlB",
       "ticketmaster_event_id": "1F006529A7872AFA",
-      "venue": "Powderham Castle",
-      "datetime_iso": "2027-06-26T13:00:00Z",
-      "timezone": "Europe/London",
-      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -458,10 +455,7 @@
       "id": "tm-mariah-carey-2027-exeter-g5vhz_f0acb90",
       "ticketmaster_discovery_event_id": "G5vHZ_f0ACb90",
       "ticketmaster_event_id": "1F006549053985E4",
-      "venue": "Powderham Castle",
-      "datetime_iso": "2027-06-27T13:00:00Z",
-      "timezone": "Europe/London",
-      "reason": "Transport add-on, not concert admission (\"Mariah Carey Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Transport add-on, not concert admission (\"Mariah Carey Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -469,10 +463,7 @@
       "id": "tm-fall-out-boy-2027-boston-vv1avzk4ngkenvma1",
       "ticketmaster_discovery_event_id": "vv1AvZk4NGkeNvMA1",
       "ticketmaster_event_id": "01006563A307714A",
-      "venue": "Fenway Park",
-      "datetime_iso": "2027-07-30T21:00:00Z",
-      "timezone": "America/New_York",
-      "reason": "Premium package (\"Platinum Tickets\"), not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Premium package (\"Platinum Tickets\"), not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -480,10 +471,7 @@
       "id": "tm-james-blunt-2027-gloucestershire-16mzk4yjeza8ddu2",
       "ticketmaster_discovery_event_id": "16MZk4YJeZA8ddu2",
       "ticketmaster_event_id": "37006570982F22CE",
-      "venue": "Westonbirt Arboretum",
-      "datetime_iso": "2027-06-23T15:00:00Z",
-      "timezone": "Europe/London",
-      "reason": "Bus add-on, not concert admission (\"- Bus\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Bus add-on, not concert admission (\"- Bus\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -491,10 +479,7 @@
       "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
       "ticketmaster_discovery_event_id": "Z698xZbpZ1kaIjYjK",
       "ticketmaster_event_id": "268730713",
-      "venue": "AFAS Live Sky Lounge",
-      "datetime_iso": "2027-02-07T19:00:00Z",
-      "timezone": "Europe/Amsterdam",
-      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -502,10 +487,7 @@
       "id": "tm-brandi-carlile-2027-amsterdam-z698xzbpz1kas-kos",
       "ticketmaster_discovery_event_id": "Z698xZbpZ1kAs-kOs",
       "ticketmaster_event_id": "171846831",
-      "venue": "AFAS Live Sky Lounge",
-      "datetime_iso": "2027-04-02T18:00:00Z",
-      "timezone": "Europe/Amsterdam",
-      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -513,10 +495,7 @@
       "id": "tm-megadeth-2027-amsterdam-z698xzbpz1kf9p_-z",
       "ticketmaster_discovery_event_id": "Z698xZbpZ1kF9P_-Z",
       "ticketmaster_event_id": "217959840",
-      "venue": "AFAS Live Sky Lounge",
-      "datetime_iso": "2027-03-24T19:00:00Z",
-      "timezone": "Europe/Amsterdam",
-      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -612,10 +591,7 @@
       "id": "tm-charli-xcx-2027-glasgow-1auzkftgkez7jxt",
       "ticketmaster_discovery_event_id": "1AUZkftGkez7Jxt",
       "ticketmaster_event_id": "36006529B81268A9",
-      "venue": "OVO Hydro",
-      "datetime_iso": "2027-02-15T18:30:00Z",
-      "timezone": "Europe/London",
-      "reason": "Venue Premium hospitality listing, not general concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows.",
+      "reason": "Venue Premium hospitality listing, not general concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows. Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -623,10 +599,7 @@
       "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
       "ticketmaster_discovery_event_id": "G5dIZ_9LnIuyw",
       "ticketmaster_event_id": "3A006577EAA0DE72",
-      "venue": "McAllen Convention Center",
-      "datetime_iso": "2027-05-01T18:00:00Z",
-      "timezone": "America/Chicago",
-      "reason": "VIP DECK add-on, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows.",
+      "reason": "VIP DECK add-on, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows. Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
     }
   ]

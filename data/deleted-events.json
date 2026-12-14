@@ -518,6 +518,94 @@
       "timezone": "Europe/Amsterdam",
       "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows).",
       "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "tyla",
+      "id": "tm-tyla-2026-las-vegas-17ayv0g629nf-rw",
+      "ticketmaster_discovery_event_id": "17AYv0G629nF-rw",
+      "ticketmaster_event_id": "170064F5EA2217B2",
+      "venue": "Fontainebleau Las Vegas",
+      "datetime_iso": "2026-12-20T05:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-torrensville-177yv0g61te6f3g",
+      "ticketmaster_discovery_event_id": "177Yv0G61Te6F3G",
+      "ticketmaster_event_id": "130064AFC21C848C",
+      "venue": "Thebarton Theatre",
+      "datetime_iso": "2027-01-26T08:45:00Z",
+      "timezone": "Australia/Adelaide",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-west-melbourne-177yv0g61tqsnpg",
+      "ticketmaster_discovery_event_id": "177Yv0G61TqsnPG",
+      "ticketmaster_event_id": "130064AFDDC6A94C",
+      "venue": "Festival Hall Melbourne",
+      "datetime_iso": "2027-01-28T07:00:00Z",
+      "timezone": "Australia/Melbourne",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-brisbane-177yv0g61drwqfa",
+      "ticketmaster_discovery_event_id": "177Yv0G61DRwqFa",
+      "ticketmaster_event_id": "130064AEEFC9D209",
+      "venue": "The Fortitude Music Hall",
+      "datetime_iso": "2027-01-31T08:00:00Z",
+      "timezone": "Australia/Brisbane",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "dylan-scott",
+      "id": "tm-dylan-scott-2027-park-city-vv17bz_3gkmnbnzl",
+      "ticketmaster_discovery_event_id": "vv17bZ_3GkmnBnZL",
+      "ticketmaster_event_id": "0600652BAAEAA01F",
+      "venue": "Heartland Credit Union Arena",
+      "datetime_iso": "2027-02-21T01:30:00Z",
+      "timezone": "America/Chicago",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwqpcc",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWqpCC",
+      "ticketmaster_event_id": "170062F0FD75638E",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-18T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwrkco",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWrkCo",
+      "ticketmaster_event_id": "170062F0FD786391",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-19T04:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwlkck",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWLkCK",
+      "ticketmaster_event_id": "170062F0FD7C6393",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-20T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
     }
   ]
 }

@@ -10880,18 +10880,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-tyla-2026-las-vegas-17ayv0g629nf-rw",
-    "artist_slug": "tyla",
-    "artist_name": "Tyla",
-    "country": "United States Of America",
-    "city": "Las Vegas",
-    "venue": "Fontainebleau Las Vegas",
-    "datetime_iso": "2026-12-20T05:00:00Z",
-    "timezone": "America/Los_Angeles",
-    "tour_name": "The A*POP World Tour",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-nothing-but-thieves-2027-amsterdam-z698xzbpz1k4d_v4s",
     "artist_slug": "nothing-but-thieves",
     "artist_name": "Nothing But Thieves",
@@ -15809,42 +15797,6 @@
     "datetime_iso": "2027-04-07T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "the Legendary Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-beartooth-2027-torrensville-177yv0g61te6f3g",
-    "artist_slug": "beartooth",
-    "artist_name": "Beartooth",
-    "country": "Australia",
-    "city": "Torrensville",
-    "venue": "Thebarton Theatre",
-    "datetime_iso": "2027-01-26T08:45:00Z",
-    "timezone": "Australia/Adelaide",
-    "tour_name": "Pure Ecstasy World Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-beartooth-2027-west-melbourne-177yv0g61tqsnpg",
-    "artist_slug": "beartooth",
-    "artist_name": "Beartooth",
-    "country": "Australia",
-    "city": "West Melbourne",
-    "venue": "Festival Hall Melbourne",
-    "datetime_iso": "2027-01-28T07:00:00Z",
-    "timezone": "Australia/Melbourne",
-    "tour_name": "Pure Ecstasy World Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-beartooth-2027-brisbane-177yv0g61drwqfa",
-    "artist_slug": "beartooth",
-    "artist_name": "Beartooth",
-    "country": "Australia",
-    "city": "Brisbane",
-    "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-31T08:00:00Z",
-    "timezone": "Australia/Brisbane",
-    "tour_name": "Pure Ecstasy World Tour",
     "status": "on-sale"
   },
   {
@@ -24795,18 +24747,6 @@
     "city": "Omaha",
     "venue": "Steelhouse Omaha",
     "datetime_iso": "2027-02-20T01:00:00Z",
-    "timezone": "America/Chicago",
-    "tour_name": "Dear Big City Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-dylan-scott-2027-park-city-vv17bz_3gkmnbnzl",
-    "artist_slug": "dylan-scott",
-    "artist_name": "Dylan Scott",
-    "country": "United States Of America",
-    "city": "Park City",
-    "venue": "Heartland Credit Union Arena",
-    "datetime_iso": "2027-02-21T01:30:00Z",
     "timezone": "America/Chicago",
     "tour_name": "Dear Big City Tour",
     "status": "on-sale"
@@ -49635,42 +49575,6 @@
     "city": "Las Vegas",
     "venue": "Westgate Las Vegas International Theater",
     "datetime_iso": "2026-12-13T03:00:00Z",
-    "timezone": "America/Los_Angeles",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwqpcc",
-    "artist_slug": "barry-manilow",
-    "artist_name": "Barry Manilow",
-    "country": "United States Of America",
-    "city": "Las Vegas",
-    "venue": "Westgate Las Vegas International Theater",
-    "datetime_iso": "2026-12-18T03:00:00Z",
-    "timezone": "America/Los_Angeles",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwrkco",
-    "artist_slug": "barry-manilow",
-    "artist_name": "Barry Manilow",
-    "country": "United States Of America",
-    "city": "Las Vegas",
-    "venue": "Westgate Las Vegas International Theater",
-    "datetime_iso": "2026-12-19T04:00:00Z",
-    "timezone": "America/Los_Angeles",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwlkck",
-    "artist_slug": "barry-manilow",
-    "artist_name": "Barry Manilow",
-    "country": "United States Of America",
-    "city": "Las Vegas",
-    "venue": "Westgate Las Vegas International Theater",
-    "datetime_iso": "2026-12-20T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
     "status": "on-sale"

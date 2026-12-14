@@ -3337,7 +3337,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAM84",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM84",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fontaines-d-c-tickets/pittsburgh-pennsylvania-stage-ae-2027-04-26-6-pm/concert/19038925",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM84",
@@ -3353,11 +3353,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038925,
+        "url": "https://seatgeek.com/fontaines-d-c-tickets/pittsburgh-pennsylvania-stage-ae-2027-04-26-6-pm/concert/19038925",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3398,7 +3398,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAM8N",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM8N",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fontaines-d-c-tickets/portland-oregon-stumptown-music-hall-2027-05-09-8-pm/concert/19036268",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM8N",
@@ -3414,11 +3414,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036268,
+        "url": "https://seatgeek.com/fontaines-d-c-tickets/portland-oregon-stumptown-music-hall-2027-05-09-8-pm/concert/19036268",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

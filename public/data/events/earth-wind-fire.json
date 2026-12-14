@@ -761,7 +761,7 @@
         "event_id": 18409857,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2026-12-31-8-pm/concert/18409857",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1820,7 +1820,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAkeZv",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/selbyville-delaware-freeman-arts-pavilion-2027-06-29-7-pm/concert/19040875",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
@@ -1836,11 +1836,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19040875,
+        "url": "https://seatgeek.com/earth-wind-fire-tickets/selbyville-delaware-freeman-arts-pavilion-2027-06-29-7-pm/concert/19040875",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

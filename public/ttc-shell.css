@@ -150,3 +150,21 @@ body main .content-page:not(.reading-page){padding-left:0;padding-right:0}
 body main #ttc-main > .section-grid{padding-left:0;padding-right:0}
 .glance dd .glance-note{display:block}
 .glance--event dd{font-size:1.2rem}
+/* ---- One spacing scale (Dec 2026): 4 / 8 / 12 / 16 / 24 / 32 / 48 ---- */
+:root{--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px}
+/* Cards and panels: same radius, same padding (16 phone, 24 desktop). */
+body .nested-panel,body .info-card,body .show-card{border-radius:12px;padding:var(--s4)}
+@media(min-width:760px){body .nested-panel,body .info-card:not(.show-card){padding:var(--s5)}body .show-card{padding:var(--s4)}}
+/* Sections breathe the same everywhere. */
+body .section-grid,body .home-section{padding-top:var(--s6);padding-bottom:var(--s6)}
+body .content-page{padding-top:var(--s5);padding-bottom:var(--s7)}
+body .nested-panel > h2:first-child,body .info-card > h2:first-child,body .nested-panel > h3:first-child{margin-top:0}
+body h2{margin:0 0 var(--s3)}
+body .lead{margin:0 0 var(--s4)}
+/* Seller buttons: one size and one radius. */
+body .provider-cta{padding:var(--s2) var(--s4);border-radius:8px;min-height:44px}
+/* Glance row: equal cells, readable check time. */
+body .glance{gap:var(--s3);margin:var(--s4) 0 var(--s3)}
+body .glance div{padding:var(--s3) var(--s4);display:flex;flex-direction:column;justify-content:flex-start}
+body .glance dd time{font:500 .9rem/1.4 var(--ttc-mono);display:block}
+body .jump{margin:0 0 var(--s5)}

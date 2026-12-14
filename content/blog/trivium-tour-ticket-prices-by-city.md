@@ -4,7 +4,7 @@ seo_title: "Trivium tour ticket prices by city"
 description: "Trivium tour: the next date in 8 cities, $39.10 in Denver at the low end, $98.90 in Charlotte at the high end."
 summary: "TicketNetwork's lowest listed price for the next Trivium date in each of 8 cities, each figure with the time it was captured. Snapshots 5 December 2026."
 date: 2026-10-26
-updated: 2026-12-12
+updated: 2026-12-14
 status: published
 tags:
   - tour-data
@@ -20,7 +20,7 @@ Trivium's Crown In The Grave World Tour has 10 dates that TourTicketCompare trac
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 | Mission Ballroom | $39.10 | TicketNetwork | 5 December, 19:16 UTC |
+| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 (has passed) | Mission Ballroom | $39.10 | TicketNetwork | 5 December, 19:16 UTC |
 | [Pittsburgh](/artists/trivium/tickets/pittsburgh-united-states) | 18 December 2026 | Citizens Live at The Wylie | $42.55 | TicketNetwork | 5 December, 19:16 UTC |
 | [Omaha](/artists/trivium/tickets/omaha-united-states) | 16 December 2026 | Steelhouse Omaha | $63.25 | TicketNetwork | 5 December, 19:16 UTC |
 | [Reno](/artists/trivium/tickets/reno-united-states) | 11 December 2026 (has passed) | Grand Sierra Resort and Casino | $72.45 | TicketNetwork | 5 December, 19:16 UTC |
@@ -38,7 +38,7 @@ Vivid Seats also had a recent listed price for the next date in 5 of these citie
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
 | [Seattle](/artists/trivium/tickets/seattle-united-states) | 9 December 2026 (has passed) | Paramount Theatre | $99 | Vivid Seats | 5 December, 19:32 UTC |
-| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 | Mission Ballroom | $50 | Vivid Seats | 5 December, 19:32 UTC |
+| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 (has passed) | Mission Ballroom | $50 | Vivid Seats | 5 December, 19:32 UTC |
 | [Tulsa](/artists/trivium/tickets/tulsa-united-states) | 15 December 2026 | Tulsa Theater | $67 | Vivid Seats | 5 December, 19:32 UTC |
 | [Pittsburgh](/artists/trivium/tickets/pittsburgh-united-states) | 18 December 2026 | Citizens Live at The Wylie | $48 | Vivid Seats | 5 December, 19:32 UTC |
 | [Charlotte](/artists/trivium/tickets/charlotte-united-states) | 19 December 2026 | The Fillmore Charlotte | $128 | Vivid Seats | 5 December, 19:32 UTC |

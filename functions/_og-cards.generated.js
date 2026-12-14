@@ -154,7 +154,6 @@ export const OG_CARDS = {
   "/artists/carly-rae-jepsen/tickets/toronto-canada": {"url":"/og/artists-carly-rae-jepsen-tickets-toronto-canada.png","alt":"Tickets: Carly Rae Jepsen in Toronto"},
   "/artists/cece-winans": {"url":"/og/artists-cece-winans.png","alt":"Tickets & tour dates: CeCe Winans"},
   "/artists/charli-xcx": {"url":"/og/artists-charli-xcx.png","alt":"Tickets & tour dates: Charli xcx"},
-  "/artists/charli-xcx/ticket-prices": {"url":"/og/artists-charli-xcx-ticket-prices.png","alt":"Ticket prices: Charli xcx"},
   "/artists/charli-xcx/tickets/london-united-kingdom": {"url":"/og/artists-charli-xcx-tickets-london-united-kingdom.png","alt":"Tickets: Charli xcx in London"},
   "/artists/chayanne": {"url":"/og/artists-chayanne.png","alt":"Tickets & tour dates: Chayanne"},
   "/artists/chelsea-cutler": {"url":"/og/artists-chelsea-cutler.png","alt":"Tickets & tour dates: Chelsea Cutler"},

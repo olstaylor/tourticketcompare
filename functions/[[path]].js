@@ -4688,6 +4688,29 @@ function renderLocationPageNotesHtml(summary, coverageNote) {
   )}</p></section>`;
 }
 
+// Plain facts about a city or venue page's dates, in the same row artist pages
+// use. Counts only; no prices (a city or venue mixes artists, so a single
+// lowest price would compare unlike shows).
+function renderLocationGlanceHtml(shows, { venueCount = false } = {}) {
+  const list = (Array.isArray(shows) ? shows : []).filter(Boolean);
+  if (!list.length) return "";
+  const isoOf = (show) => String(show.datetime_iso || show.datetimeISO || "");
+  const artists = new Set(list.map((show) => String(show.artist_slug || show.artistSlug || "")).filter(Boolean));
+  const venues = new Set(list.map((show) => String(show.venue_slug || show.venueSlug || show.venue || "")).filter(Boolean));
+  const dated = list.filter((show) => Number.isFinite(Date.parse(isoOf(show)))).sort((a, b) => Date.parse(isoOf(a)) - Date.parse(isoOf(b)));
+  const cells = [["Upcoming dates", String(list.length)]];
+  if (artists.size) cells.push(["Artists", String(artists.size)]);
+  if (venueCount && venues.size > 1) cells.push(["Venues", String(venues.size)]);
+  if (dated.length) {
+    const next = dated[0];
+    const when = formatShowDateServer(isoOf(next), next.timezone);
+    if (when) cells.push(["Next date", `${escapeHtml(when)}${next.artist_name ? ` <span class="glance-note">${escapeHtml(String(next.artist_name))}</span>` : ""}`, true]);
+  }
+  return `<dl class="glance">${cells
+    .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
+    .join("")}</dl>`;
+}
+
 export function renderCityPageBody(route, events = [], options = {}) {
   const city = route.city;
   const yearLabel = cityYearLabel(city);
@@ -4727,7 +4750,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
   );
 
   return shell(
-    `${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${renderLocationGlanceHtml(city.shows, { venueCount: true })}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -4788,7 +4811,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   }
 
   return shell(
-    `<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
+    `${renderLocationGlanceHtml(venue.shows)}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
       venue,
       events,
       indexableArtistSlugs,

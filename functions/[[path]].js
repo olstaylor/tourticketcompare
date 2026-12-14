@@ -2785,7 +2785,8 @@ function renderOnsalePriceAnswers(picks, catalog, events, env) {
 // Concert tickets this week: one price panel per date that has a dated, approved
 // listed price right now. A date with no price is left out, not shown blank.
 // Same renderer, CTA gates and /api/out links as the home and on-sale panels.
-function renderThisWeekTicketPanels(picks, catalog, events, env) {
+function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = []) {
+  const metaBySlug = new Map((artistsMeta || []).map((artist) => [slugify(artist?.slug), artist]));
   const bySlug = new Map((catalog?.artists || []).map((artist) => [artist.slug, artist]));
   const availability = {
     seatGeekAvailable: isSeatGeekConfigured(env),
@@ -2812,10 +2813,21 @@ function renderThisWeekTicketPanels(picks, catalog, events, env) {
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (html) {
+      // Link the artist's own city page when it is indexable (same gate as the
+      // artist page and city boards), so a visitor who wants every date of the
+      // run in this city is one tap away. Internal link only.
+      const meta = metaBySlug.get(slugify(artist.slug));
+      const cityRun = meta && artistPageIndexable(meta, events, slugify(artist.slug))
+        ? deriveIndexableArtistCities(eventsForArtist(events, slug), [slug]).find((entry) => entry.slug === citySlug(show.city, show.country))
+        : null;
+      if (cityRun) {
+        panels.push(`${html}<p class="muted">${anchor(`All ${artist.name} dates in ${show.city}`, cityRun.path, "text-link")}</p>`);
+      } else {
+        panels.push(html);
+      }
       const last = days[days.length - 1];
       if (day && last?.day === day) last.count += 1;
-      else if (day) days.push({ day, count: 1, titleId: `weekDate${panels.length}` });
-      panels.push(html);
+      else if (day) days.push({ day, count: 1, titleId: `weekDate${panels.length - 1}` });
     }
     if (panels.length >= TICKETS_THIS_WEEK_MAX_PANELS) break;
   }
@@ -9868,7 +9880,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
     '<script src="/app.js?v=20261214a" defer></script>',
-    '<script src="/shell.js?v=20261214a" defer></script>'
+    '<script src="/shell.js?v=20261214b" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.
@@ -10592,7 +10604,7 @@ async function renderRequest(context) {
     if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyHtml };
   }
   if (route.type === "this-week-tickets") {
-    renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env) };
+    renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env)) };
   }
   if (onsalePicks?.length) {
     const onsalePriceHtml = renderOnsalePriceAnswers(onsalePicks, catalog, renderEvents, env);

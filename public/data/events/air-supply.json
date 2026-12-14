@@ -2999,5 +2999,59 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417521"
+  },
+  {
+    "id": "tm-air-supply-2027-prior-lake-vv1akzkp7gkeln1hm",
+    "artist_slug": "air-supply",
+    "artist_name": "Air Supply",
+    "event_name": "Air Supply - A Matter of Time Tour",
+    "city": "Prior Lake",
+    "country": "United States Of America",
+    "venue": "Mystic Lake Casino Hotel",
+    "datetime_iso": "2027-04-03T01:00:00Z",
+    "tour_name": "A Matter of Time Tour",
+    "ticketmaster_event_id": "06006584ABA8A6F7",
+    "ticketmaster_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006584ABA8A6F7",
+        "discovery_event_id": "vv1AkZkp7Gkeln1hM",
+        "url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkp7Gkeln1hM",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T16:00:00Z"
   }
 ]

@@ -1765,5 +1765,58 @@
     ],
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410056"
+  },
+  {
+    "id": "tm-beck-2027-montreal-z7r9jz1aaasqa",
+    "artist_slug": "beck",
+    "artist_name": "Beck",
+    "event_name": "Beck",
+    "city": "Montreal",
+    "country": "Canada",
+    "venue": "Salle Wilfrid- Pelletier/Place Des Arts",
+    "datetime_iso": "2027-04-19T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAsqA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAsqA",
+        "discovery_event_id": "Z7r9jZ1AAAsqA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAsqA",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

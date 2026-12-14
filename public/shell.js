@@ -165,6 +165,12 @@
       const bytes = window.crypto.getRandomValues(new Uint8Array(16));
       const intentId = Array.from(bytes, value => value.toString(16).padStart(2, "0")).join("");
       url.searchParams.set("browserIntentId", intentId);
+      // Visit source for the sale reconciliation: consented activations only.
+      if (funnelSession) {
+        if (funnelSession.referrer) url.searchParams.set("visitRef", String(funnelSession.referrer).slice(0, 200));
+        if (funnelSession.utmSource) url.searchParams.set("visitUtmSource", funnelSession.utmSource);
+        if (funnelSession.utmMedium) url.searchParams.set("visitUtmMedium", funnelSession.utmMedium);
+      }
       const activationHref = `${url.pathname}${url.search}${url.hash}`;
       cta.setAttribute("href", activationHref);
       // The browser's default click action consumes this URL before the timer.

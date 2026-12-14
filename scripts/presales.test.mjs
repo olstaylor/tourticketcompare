@@ -187,6 +187,7 @@ async function render(pathname, events = EVENTS) {
   const html = await response.text();
   return {
     status: response.status,
+    location: response.headers.get("location") || "",
     html,
     main: (html.match(/<main id="mainContent">([\s\S]*?)<\/main>/) || [])[1] || "",
     robots: (html.match(/<meta name="robots" content="([^"]*)"/) || [])[1] || "",
@@ -228,12 +229,12 @@ const text = (html) =>
 }
 
 {
-  const page = await render("/artists/oasis/presale", EVENTS.filter((event) => !event.presales));
-  assert(page.status === 200 && page.robots.startsWith("noindex"), "with nothing listed the page renders noindex");
-  assert(text(page.main).includes("There's no upcoming presale"), "with nothing listed the page says so");
-  assert(/has ended or is no longer listed\. Tracked dates start [A-Z][a-z]{2}, [A-Z][a-z]{2} \d{1,2}, \d{4} and run to [A-Z][a-z]{2}, [A-Z][a-z]{2} \d{1,2}, \d{4}\./.test(text(page.main)), "with nothing listed the page names only the tracked date range and does not claim a general sale");
-  assert(!/general sale/i.test(text(page.main)), "the page does not claim a general sale the data cannot show");
-  assert(/Next Oasis dates/.test(text(page.main)), "with nothing listed the page still opens its next dates, so a late visitor can reach the sale");
+  // Nothing listed and no public on-sale left (owner decision 2026-12-14): the
+  // page has expired and 301s to the artist's ticket prices, or the artist
+  // page while no price guide is live.
+  const expiredEvents = EVENTS.filter((event) => !event.presales).map((event) => ({ ...event, public_onsale_at: undefined }));
+  const page = await render("/artists/oasis/presale", expiredEvents);
+  assert(page.status === 301 && /^https:\/\/[^/]+\/artists\/oasis(\/ticket-prices)?$/.test(page.location), `an expired presale page redirects to the artist's prices: ${page.status} ${page.location}`);
 }
 
 {

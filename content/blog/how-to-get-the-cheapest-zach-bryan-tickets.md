@@ -31,7 +31,7 @@ TourTicketCompare tracks 20 upcoming Zach Bryan dates. 20 had a recent price on 
 
 Each figure is that site's lowest listed price for that one date, in US dollars, captured between 1 December, 05:00 UTC and 1 December, 05:13 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 
-Vivid Seats had a price for 17 of these dates and TicketNetwork for 20. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 3, so the cheaper site changes from date to date.
+Vivid Seats had a price for 17 of these dates and TicketNetwork for 20. In the table, Vivid Seats is lower on 0 dates and TicketNetwork on 3, so the same site is lower on every date in the table where both list a price.
 
 ## How prices moved before shows that have played
 

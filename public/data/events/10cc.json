@@ -283,7 +283,7 @@
         "event_id": "107455634",
         "url": "https://www.stubhub.ie/10cc-tickets-leicester-de-montfort-hall-4-3-2027/event/107455634",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -305,7 +305,7 @@
     "city": "Torquay",
     "country": "Great Britain",
     "venue": "Princess Theatre - Torquay",
-    "datetime_iso": "2027-03-06T18:00:00Z",
+    "datetime_iso": "2027-03-06T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "360064F08F8C2BCF",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-torquay-06-03-2027/event/360064F08F8C2BCF",
@@ -313,7 +313,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-torquay-06-03-2027/event/360064F08F8C2BCF",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -595,7 +595,7 @@
     "city": "Bath",
     "country": "Great Britain",
     "venue": "Bath Forum",
-    "datetime_iso": "2027-03-12T19:00:00Z",
+    "datetime_iso": "2027-03-12T18:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "370064F0B49C1FD7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
@@ -603,7 +603,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -639,7 +639,7 @@
         "event_id": "107455639",
         "url": "https://www.stubhub.ie/10cc-tickets-bath-bath-forum-12-3-2027/event/107455639",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -719,7 +719,7 @@
     "city": "Eastbourne",
     "country": "Great Britain",
     "venue": "Congress Theatre",
-    "datetime_iso": "2027-03-14T19:00:00Z",
+    "datetime_iso": "2027-03-14T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F0064F096EB3451",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-eastbourne-14-03-2027/event/1F0064F096EB3451",
@@ -727,7 +727,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-eastbourne-14-03-2027/event/1F0064F096EB3451",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-09",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1053,7 +1053,7 @@
         "event_id": "107457439",
         "url": "https://www.stubhub.ie/10cc-tickets-derby-vaillant-live-20-3-2027/event/107457439",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1133,7 +1133,7 @@
     "city": "Perth",
     "country": "Great Britain",
     "venue": "Perth Concert Hall",
-    "datetime_iso": "2027-03-23T19:00:00Z",
+    "datetime_iso": "2027-03-23T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "360064EFF9709AAA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
@@ -1141,7 +1141,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-08",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1221,7 +1221,7 @@
         "event_id": 7630774,
         "url": "https://www.vividseats.com/10cc-tickets-edinburgh-usher-hall-3-24-2027/production/7630774",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1230,6 +1230,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408065",
+        "url": "https://www.ticketnetwork.com/en/p/8408065",
+        "verified": true,
+        "last_verified_at": "2026-12-13",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8408065",
+        "url": "https://www.ticketliquidator.com/tickets/8408065/10cc-tickets-Wed-Mar-24-2027-Usher-Hall-Edinburgh",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G6CHF_1IZ",
@@ -1239,7 +1253,9 @@
       "KENNEDY STREET ENTS LTD"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408065",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408065/10cc-tickets-Wed-Mar-24-2027-Usher-Hall-Edinburgh"
   },
   {
     "id": "tm-10cc-2027-stockton-on-tees-g5vhz_2zfodiq",
@@ -1312,7 +1328,7 @@
     "ticketmaster_event_id": "37006570884C1312",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-milton-keynes-11-05-2027/event/37006570884C1312",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/10cc-tickets-milton-keynes-milton-keynes-theatre-5-11-2027/production/7895111",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-milton-keynes-11-05-2027/event/37006570884C1312",
     "last_verified_at": "2026-11-27",
@@ -1334,11 +1350,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7895111,
-        "url": "https://www.vividseats.com/10cc-tickets-milton-keynes-milton-keynes-theatre-5-11-2027/production/7895111",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1511,7 +1527,7 @@
         "event_id": 7895129,
         "url": "https://www.vividseats.com/10cc-tickets-folkestone-leas-cliff-hall-5-15-2027/production/7895129",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {

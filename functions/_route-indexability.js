@@ -47,6 +47,48 @@ export const CITY_MIN_VENUES = 2;
 // Search Console showed city pages at average position 41 with one click in
 // three months).
 export const CITY_MIN_COMPARABLE_SHOWS = 5;
+// Owner-reviewed search holdout (owner decision 2026-12-06, after the 29 Nov
+// Google drop). These city pages had no Search Console impressions from
+// September to December in any held export and no seller clicks since 1 Sep,
+// so they are kept `noindex,follow` and out of the sitemap whatever their
+// data gates say. They stay reachable for visitors. This is the one
+// maintained list in this module: it is frozen, and changing it (adding a
+// city or releasing one) needs the owner's OK in a reviewed PR.
+export const CITY_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "albuquerque-united-states",
+  "arlington-united-states",
+  "boise-united-states",
+  "des-moines-united-states",
+  "eugene-united-states",
+  "grand-rapids-united-states",
+  "greensboro-united-states",
+  "halifax-canada",
+  "hamburg-germany",
+  "hartford-united-states",
+  "hershey-united-states",
+  "huntington-united-states",
+  "huntsville-united-states",
+  "lincoln-united-states",
+  "madison-united-states",
+  "melbourne-australia",
+  "minneapolis-united-states",
+  "mobile-united-states",
+  "munich-germany",
+  "newcastle-upon-tyne-united-kingdom",
+  "pittsburgh-united-states",
+  "praha-9-czech-republic",
+  "quebec-canada",
+  "reading-united-states",
+  "rockford-united-states",
+  "saint-paul-united-states",
+  "saskatoon-canada",
+  "scarborough-united-kingdom",
+  "sevilla-spain",
+  "tampa-united-states",
+  "tucson-united-states",
+  "winnipeg-canada",
+  "z-rich-switzerland",
+]));
 
 // A venue page answers "what is on at <venue>". Venues turn over faster than
 // cities and a venue query is narrower, so the bar is a little lower.
@@ -56,6 +98,112 @@ export const VENUE_MIN_ARTISTS = 2;
 // 2026-10-06: 28 of 184 indexed venue pages earned any impression and venue
 // pages had 4 search visits in 30 days).
 export const VENUE_MIN_COMPARABLE_SHOWS = 4;
+// Owner-reviewed venue search holdout (owner decision 2026-12-09, Google
+// recovery plan). Same rule as CITY_SEARCH_HOLDOUT_SLUGS: no Search Console
+// impressions Sep-Dec in any held export and no seller clicks since 1 Sep
+// (re-checked 9 Dec; two venues with fresh clicks were left out). Kept
+// `noindex,follow` and out of the sitemap whatever their data gates say;
+// pages stay reachable. Frozen: changes need the owner's OK in a reviewed PR.
+export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "allianz-arena-munich",
+  "amerant-bank-arena-sunrise",
+  "ao-arena-manchester",
+  "ariat-arena-fort-worth",
+  "at-t-stadium-arlington",
+  "barclays-arena-hamburg",
+  "bp-pulse-live-birmingham",
+  "burton-cummings-theatre-winnipeg",
+  "canada-life-centre-winnipeg",
+  "capital-one-arena-washington",
+  "choctaw-grand-theater-durant",
+  "citizens-house-of-blues-boston-boston",
+  "coca-cola-roxy-atlanta",
+  "delta-center-salt-lake-city",
+  "desert-diamond-arena-glendale",
+  "eaglebank-arena-fairfax",
+  "encore-theater-at-wynn-las-vegas-las-vegas",
+  "estadi-ol-mpic-lluis-companys-barcelona",
+  "estadio-gnp-seguros-ciudad-de-m-xico",
+  "eventim-apollo-london",
+  "fiserv-forum-milwaukee",
+  "frost-bank-center-san-antonio",
+  "gainbridge-fieldhouse-indianapolis",
+  "gas-south-arena-duluth",
+  "giant-center-hershey",
+  "golden-1-center-sacramento",
+  "grand-casino-arena-saint-paul",
+  "hard-rock-live-at-etess-arena-atlantic-city",
+  "hard-rock-live-rockford-rockford",
+  "highmark-stadium-orchard-park",
+  "hollywood-palladium-hollywood",
+  "house-of-blues-las-vegas-las-vegas",
+  "house-of-blues-orlando-orlando",
+  "hoyt-sherman-place-des-moines",
+  "hyde-park-london",
+  "john-paul-jones-arena-charlottesville",
+  "kemba-live-columbus",
+  "kfc-yum-center-louisville",
+  "kia-forum-inglewood",
+  "knitting-factory-spokane-spokane",
+  "landmark-credit-union-live-milwaukee",
+  "marvel-stadium-docklands",
+  "metlife-stadium-east-rutherford",
+  "moda-center-portland",
+  "moody-amphitheater-austin",
+  "neptune-theatre-seattle",
+  "numerica-veterans-arena-spokane",
+  "o2-arena-praha-9",
+  "orion-amphitheater-huntsville",
+  "ovo-arena-wembley-london",
+  "ovo-hydro-glasgow",
+  "palacio-de-los-deportes-ciudad-de-m-xico",
+  "palau-sant-jordi-barcelona",
+  "paycom-center-oklahoma-city",
+  "payne-arena-hidalgo",
+  "peoplesbank-arena-hartford",
+  "ppg-paints-arena-pittsburgh",
+  "raymond-james-stadium-tampa",
+  "regions-arena-mobile",
+  "rialto-theatre-tucson-tucson",
+  "rockwell-at-the-complex-ut-salt-lake-city",
+  "rogers-place-edmonton",
+  "roig-arena-valencia",
+  "rosemont-theatre-rosemont",
+  "ryman-auditorium-nashville",
+  "sap-center-at-san-jose-san-jose",
+  "satellite-music-hall-memphis",
+  "save-mart-center-fresno",
+  "schottenstein-center-columbus",
+  "scotiabank-centre-halifax",
+  "showbox-sodo-seattle",
+  "simmons-bank-arena-north-little-rock",
+  "smoothie-king-center-new-orleans",
+  "sofi-stadium-inglewood",
+  "sphere-las-vegas",
+  "t-mobile-arena-las-vegas",
+  "target-center-minneapolis",
+  "th-tre-capitole-quebec",
+  "the-bomb-factory-dallas",
+  "the-chicago-theatre-chicago",
+  "the-cosmopolitan-of-las-vegas-las-vegas",
+  "the-depot-salt-lake-city",
+  "the-fillmore-charlotte-charlotte",
+  "the-fillmore-miami-beach-at-jackie-gleason-theater-miami-beach",
+  "the-fillmore-san-francisco",
+  "the-paramount-in-concert-with-northwell-huntington",
+  "the-plaza-theatre-performing-arts-center-el-paso",
+  "the-sound-del-mar",
+  "the-theater-at-mgm-national-harbor-national-harbor",
+  "the-underground-charlotte",
+  "the-union-salt-lake-city",
+  "tottenham-hotspur-stadium-london",
+  "township-auditorium-columbia",
+  "toyota-center-tx-houston",
+  "utilita-arena-cardiff-cardiff",
+  "van-andel-arena-grand-rapids",
+  "vystar-veterans-memorial-arena-jacksonville",
+  "yaamava-theater-highland",
+]));
 
 // An artist-city page answers "<artist> tickets in <city>". With a single date
 // it is the artist page filtered to one show card and holds no fact the artist
@@ -351,7 +499,8 @@ export const EXCLUSION_REASONS = Object.freeze({
   NO_LISTED_PRICE: "no_listed_price",
   BELOW_VENUE_THRESHOLD: "below_venue_threshold",
   DUPLICATES_ARTIST_PAGE: "duplicates_artist_page",
-  NO_PRESALE_WINDOW: "no_presale_window"
+  NO_PRESALE_WINDOW: "no_presale_window",
+  OWNER_SEARCH_HOLDOUT: "owner_search_holdout"
 });
 
 /**
@@ -363,11 +512,12 @@ export const EXCLUSION_REASONS = Object.freeze({
 /**
  * City-page gate.
  *
- * @param {{ showCount: number, artistCount: number, venueCount: number, publishableCount: number, comparableCount: number }} city
+ * @param {{ slug?: string, showCount: number, artistCount: number, venueCount: number, publishableCount: number, comparableCount: number }} city
  * @returns {GateDecision}
  */
 export function cityGate(city) {
   const reasons = [];
+  if (CITY_SEARCH_HOLDOUT_SLUGS.has(String(city?.slug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   if (!city?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   else if (city.showCount < CITY_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   if ((city?.artistCount || 0) < CITY_MIN_ARTISTS) reasons.push(EXCLUSION_REASONS.BELOW_ARTIST_THRESHOLD);
@@ -434,6 +584,7 @@ export function priceGuideGate(guide) {
  */
 export function venueGate(venue) {
   const reasons = [];
+  if (VENUE_SEARCH_HOLDOUT_SLUGS.has(String(venue?.slug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   if (!venue?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   else if (venue.showCount < VENUE_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   if ((venue?.artistCount || 0) < VENUE_MIN_ARTISTS) reasons.push(EXCLUSION_REASONS.BELOW_ARTIST_THRESHOLD);

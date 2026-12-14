@@ -179,7 +179,7 @@ const HISTORY_ROWS = [
   { event_id: "pg-lon-1", provider: "ticketnetwork", currency: "GBP", low_price: 350, observed_at: "2026-07-30T09:00:00Z" }
 ];
 
-function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false } = {}) {
+function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFails = false, tourRows = [], finalRows = [], onFinal = null } = {}) {
   return {
     prepare(sql) {
       return {
@@ -189,6 +189,16 @@ function fakeDb({ priceRows = PRICE_ROWS, historyRows = HISTORY_ROWS, historyFai
               const wanted = new Set(bindings.map(String));
               if (/provider_pricing_cache/.test(sql)) return { results: priceRows.filter((row) => wanted.has(row.event_id)) };
               if (historyFails) throw new Error("History unavailable");
+              // The finished-tour recap (fetchFinalListedPrices): [id, show date] pairs.
+              if (/last_day AS/.test(sql)) {
+                if (onFinal) onFinal(JSON.parse(String(bindings[0] || "[]")), bindings.slice(1).map(String));
+                return { results: finalRows };
+              }
+              // The tour price history read (functions/_tour-price-history.js): ids arrive as one JSON array.
+              if (/json_each/.test(sql)) {
+                const ids = new Set(JSON.parse(String(bindings[0] || "[]")));
+                return { results: ids.size ? tourRows : [] };
+              }
               // The move query (ROW_NUMBER over the window): newest rows per series.
               if (/ROW_NUMBER\(\)/.test(sql)) {
                 const windowStart = String(bindings.at(-1));
@@ -352,6 +362,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(artist.html.includes(reportHref) && artist.html.indexOf(reportHref) < artist.html.indexOf('id="artistShowBoard"'), "the artist page links its city-by-city report before the date board");
   assert(guide.main.includes(reportHref) && guide.main.indexOf(reportHref) < guide.main.indexOf('id="priceGuideDatesTitle"'), "the price guide links the city report above the tables");
   assert(!answerLine.includes("GBP 50") && !text(artist.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1]).match(/[$£]\s?\d/), "the city report link carries no price");
+  assert(text(artist.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1]).startsWith("Which Lizzy McAlpine city has the lowest listed price?"), "with upcoming dates the report link asks which city is cheapest");
   for (const [withDb, dbOptions, expected] of [
     [true, { priceRows: [] }, "No listed resale price is showing"],
     [true, { priceRows: priceRows.map((row) => ({ ...row, expires_at: "2026-08-08T09:00:00Z" })) }, "No listed resale price is showing"],
@@ -393,6 +404,37 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(text(page.main).includes("USD 33.35 on TicketNetwork"), "the title and snippet figure is the one the page prints");
   const unpriced = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: longEvents, dbOptions: { priceRows: [] } });
   assert(!/USD|Cheapest/.test(unpriced.title + unpriced.description), "no snapshot, no price in the title or snippet");
+}
+
+// UK line on a multi-country guide (GSC 28 Nov 2026: UK/London price searches
+// landed on the all-countries guide, whose first table starts elsewhere). It
+// restates only the page's own UK rows, in their own currency; a UK-only or
+// US-only guide, or one UK date, never gets it.
+{
+  const slug = "trans-siberian-orchestra";
+  const name = "Trans-Siberian Orchestra";
+  const mixed = EVENTS.slice(0, 6).map((show, index) => ({
+    ...show, id: `tso-uk-${index}`, artist_slug: slug, artist_name: name, event_name: `${name}: Fixture`,
+    ...(index < 3
+      ? { city: "Chicago", country: "United States", timezone: "America/Chicago", datetime_iso: `2026-09-${11 + index}T18:00:00Z` }
+      : { city: "London", country: "United Kingdom", timezone: "Europe/London", datetime_iso: `2026-09-${20 + index}T18:00:00Z` })
+  }));
+  const priceRows = mixed.flatMap((show, index) => [
+    snapshot(show.id, "vivid-seats", 90 + index * 10, index < 3 ? "USD" : "GBP")
+  ]);
+  const page = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed, dbOptions: { priceRows } });
+  assert(page.status === 200, "the mixed-country guide renders");
+  const line = text((page.main.match(/<p[^>]*id="priceGuideUk"[\s\S]*?<\/p>/) || [])[0] || "");
+  assert(line.includes("UK dates:") && line.includes("3 dates in London"), `the UK line counts the UK dates (got ${line})`);
+  assert(line.includes("Of 3 UK dates with a listed price, the lowest is GBP 120 on Vivid Seats"), `it states the UK lowest in its own currency (got ${line})`);
+  assert(line.includes("checked") && line.includes("fees not confirmed"), "it carries the checked time and the fee caveat");
+  assert(!line.includes("USD"), "no US price or conversion in the UK line");
+  const single = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed.slice(0, 4), dbOptions: { priceRows } });
+  assert(!single.html.includes('id="priceGuideUk"'), "a single UK date never gets the line");
+  const ukOnly = await render(GUIDE_PATH);
+  assert(!ukOnly.html.includes('id="priceGuideUk"'), "a UK-only guide never gets the line");
+  const usOnly = await render(`/artists/${slug}/ticket-prices`, { withDb: true, events: mixed.slice(0, 3), dbOptions: { priceRows } });
+  assert(!usOnly.html.includes('id="priceGuideUk"'), "a US-only guide never gets the line");
 }
 
 {
@@ -539,6 +581,25 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(body.includes("Prices couldn't be loaded just now"), "failed reads are explained near the top without implying zero coverage");
 }
 
+// Tour price history: one chart per site in its own currency, near the top,
+// only with 7+ recorded days, and no "cheapest/save" wording.
+{
+  const day = (n) => new Date(Date.parse("2026-07-20T00:00:00Z") + n * 86400000).toISOString().slice(0, 10);
+  const tourRows = [];
+  for (let n = 0; n < 12; n += 1) tourRows.push({ provider: "vivid-seats", currency: "GBP", observed_date: day(n), low: 180 + n, shows: 2 });
+  for (let n = 0; n < 3; n += 1) tourRows.push({ provider: "ticketnetwork", currency: "GBP", observed_date: day(n), low: 300, shows: 1 });
+  const page = await render(GUIDE_PATH, { withDb: true, dbOptions: { tourRows } });
+  const section = page.main.match(/<section[^>]*priceGuideHistoryTitle[^]*?<\/section>/)?.[0] || "";
+  assert(section.includes("Oasis ticket prices over time"), "the price guide shows the tour price history section");
+  assert((section.match(/<svg class="price-history-spark price-chart"/g) || []).length === 1, "one chart, only for the site with 7+ recorded days");
+  assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
+  assert(text(section).includes("may not include all fees") && text(section).includes("final total") && !text(section).includes("before fees") && text(section).includes("sites are not compared"), "the section states the price basis");
+  assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
+  assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
+  const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });
+  assert(!none.main.includes("priceGuideHistoryTitle"), "no recorded history, no section");
+}
+
 for (const dbOptions of [{ historyRows: [] }, { historyFails: true }]) {
   const page = await render(GUIDE_PATH, { withDb: true, dbOptions });
   const body = text(page.main);
@@ -565,6 +626,11 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
   assert(text(page.main).includes("Lizzy McAlpine ticket prices for 2027"), "Lizzy's H1 retains the clear price intent");
   const artist = await render("/artists/lizzy-mcalpine", { withDb: false, events });
   assert(artist.main.includes(`href="${guidePath}"`), "Lizzy's artist page naturally links into the guide");
+  // Once every date has passed, the report describes the last tour, not a
+  // choice the reader can still make.
+  const finished = await render("/artists/lizzy-mcalpine", { withDb: false, events: events.filter((e) => !JSON.stringify(e).includes("lizzy-mcalpine")) });
+  const finishedLink = text(finished.html.match(/<p class="artist-city-report-link">([\s\S]*?)<\/p>/)?.[1] || "");
+  assert(finishedLink === "How Lizzy McAlpine ticket prices compared city by city on the last tour", "with no upcoming dates the report link is past tense");
   const city = await render("/artists/lizzy-mcalpine/tickets/glasgow-united-kingdom", { withDb: false, events });
   assert(city.main.includes(`href="${guidePath}"`), "Lizzy's single-date city page also links into the guide");
 }
@@ -691,6 +757,7 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     const expired = await serve(GUIDE_PATH);
     assert(expired.response.headers.get("x-ttc-edge-cache") === "MISS" && renders === rendersBeforeExpiry + 1, "past the stale window the visitor waits for a fresh render");
 
+    let locationChecked = 0;
     const otherRoute = await serve("/artists");
     assert(!otherRoute.response.headers.has("x-ttc-edge-cache") && !storedFor("/artists"), "other routes are never edge cached");
     const artistMiss = await serve("/artists/oasis");
@@ -706,6 +773,29 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     const artistExpired = await serve("/artists/oasis");
     assert(artistExpired.response.headers.get("x-ttc-edge-cache") === "MISS", "an artist page copy is never served past five stale minutes");
     assert(Number(storedFor("/artists/oasis").headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), "an artist page copy expires no later than its earliest price snapshot");
+    // City and venue pages (2026-12-09) use the artist windows and the same bound.
+    for (const locationPath of ["/cities/manchester-united-kingdom", "/venues/heaton-park-manchester"]) {
+      const locationMiss = await serve(locationPath);
+      if (locationMiss.response.status !== 200) continue;
+      assert(locationMiss.response.headers.get("x-ttc-edge-cache") === "MISS" && !locationMiss.response.headers.has("x-ttc-edge-valid-until"), `${locationPath} is rendered and stored on a miss`);
+      const locationRenders = renders;
+      now += 30 * 1000;
+      assert((await serve(locationPath)).response.headers.get("x-ttc-edge-cache") === "HIT" && renders === locationRenders, `${locationPath} serves a fresh copy without rendering`);
+      assert(Number(storedFor(locationPath).headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), `${locationPath} copy expires no later than its earliest price snapshot`);
+      locationChecked += 1;
+    }
+    assert(locationChecked > 0, "at least one location page was exercised by the edge-cache test");
+    // The home page (2026-12-11) uses the artist windows; its copy also dies at
+    // the next on-sale or show start it could list.
+    const homeMiss = await serve("/");
+    assert(homeMiss.response.status === 200 && homeMiss.response.headers.get("x-ttc-edge-cache") === "MISS" && !homeMiss.response.headers.has("x-ttc-edge-valid-until"), "the home page is rendered and stored on a miss");
+    assert(storedFor("/"), "the home render is stored");
+    {
+      const homeRenders = renders;
+      now += 30 * 1000;
+      assert((await serve("/")).response.headers.get("x-ttc-edge-cache") === "HIT" && renders === homeRenders, "the home page serves a fresh copy without rendering");
+      assert(Number(storedFor("/").headers.get("x-ttc-edge-expires-at")) <= Date.parse("2026-08-10T09:00:00Z"), "the home copy expires no later than its earliest price snapshot");
+    }
     now = Date.parse("2026-08-09T09:00:00Z") + 0;
     const unknown = await serve("/artists/not-an-artist/ticket-prices");
     assert(unknown.response.status !== 200 && !storedFor("/artists/not-an-artist/ticket-prices"), "a non-200 guide response is never stored");
@@ -737,6 +827,58 @@ for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "202
     delete globalThis.caches;
     Date.now = realNow;
   }
+}
+
+// ─── part 4: comparison-guide reading order (owner review 2026-12-04) ──────
+// Rendered through the middleware with priced dates: on each of the three
+// guides with a buy path, the guide's own editorial sections come first and
+// the "Compare prices for a real show" panel follows them, with its artist
+// headings as h3 so they stay out of the "On this page" list.
+for (const guidePath of router.GUIDE_BUY_PATHS) {
+  const page = await render(guidePath);
+  assert(page.status === 200, `${guidePath} renders`);
+  const panelAt = page.main.indexOf('class="section-grid guide-buy-path"');
+  assert(panelAt > 0, `${guidePath} shows the buy path when two sellers are priced`);
+  const editorial = [...page.main.matchAll(/class="nested-panel editorial-section"/g)].map((m) => m.index);
+  assert(editorial.length >= 2, `${guidePath} renders its editorial sections`);
+  assert(editorial.every((index) => index < panelAt), `${guidePath}: every editorial section precedes the buy path`);
+  const panel = page.main.slice(panelAt);
+  assert((panel.match(/<h2\b/g) || []).length >= 1 && /<h3 id="guideBuy0">/.test(panel), `${guidePath}: artist headings in the panel are h3`);
+  const contents = (page.main.match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/) || [])[1] || "";
+  assert(contents && !contents.includes(`${ARTIST.name}: next date`), `${guidePath}: artist headings stay out of the contents list`);
+}
+
+
+// ─── finished-tour recap: last listed prices before recent past dates ───────
+{
+  const past = [
+    fixtureEvent({ id: "pg-past-1", city: "Leeds", venue: "First Direct Arena", iso: "2026-07-20T18:00:00Z" }),
+    fixtureEvent({ id: "pg-past-2", city: "Glasgow", venue: "OVO Hydro", iso: "2026-07-25T18:00:00Z" }),
+    fixtureEvent({ id: "pg-past-3", city: "Cardiff", venue: "Utilita Arena", iso: "2026-07-28T18:00:00Z" })
+  ];
+  let asked = null;
+  const finalRows = [
+    { event_id: "pg-past-1", provider: "vivid-seats", currency: "GBP", observed_date: "2026-07-20", price: 61, sites: 2 },
+    { event_id: "pg-past-1", provider: "ticketnetwork", currency: "GBP", observed_date: "2026-07-20", price: 75.5, sites: 2 },
+    { event_id: "pg-past-2", provider: "ticketnetwork", currency: "GBP", observed_date: "2026-07-24", price: 88, sites: 1 },
+    { event_id: "pg-past-3", provider: "seatgeek", currency: "USD", observed_date: "2026-07-28", price: 40, sites: 1 }
+  ];
+  const page = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows, onFinal: (pairs, lanes) => { asked = { pairs, lanes }; } } });
+  const section = page.html.match(/<section[^>]*aria-labelledby="artistPastPricesTitle"[\s\S]*?<\/section>/)?.[0] || "";
+  assert(asked && asked.pairs.length === 3, "an artist with no upcoming date asks for its recent past dates");
+  assert(asked.pairs.some(([id, day]) => id === "pg-past-2" && day === "2026-07-25"), "each past date is bounded by the UTC date its show started");
+  assert(!asked.lanes.includes("seatgeek"), "a lane whose price display is off is never read");
+  assert(section.includes("ticket prices before recent shows"), "the recap renders on the empty artist page");
+  assert(text(section).includes("GBP 61 on Vivid Seats") && !text(section).includes("75.5"), "each date shows its lowest listed price per currency, with the site");
+  assert(text(section).includes("Glasgow, OVO Hydro") && text(section).includes("GBP 88 on TicketNetwork"), "each row names the city, venue and site");
+  assert(!text(section).includes("SeatGeek") && !text(section).includes("Cardiff"), "a site whose price display is off never prints, even if a row comes back");
+  assert(text(section).includes("Listed prices, not what anyone paid"), "the note never claims what fans paid");
+  assert(!/cheapest|save|deal/i.test(text(section)), "no unsupported buying claims");
+  let readOnPopulated = false;
+  const upcoming = await render("/artists/oasis", { withDb: true, dbOptions: { finalRows, onFinal: () => { readOnPopulated = true; } } });
+  assert(!readOnPopulated && !upcoming.html.includes("artistPastPricesTitle"), "a page with upcoming dates neither reads nor renders the recap");
+  const one = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows: finalRows.slice(0, 1) } });
+  assert(!one.html.includes("artistPastPricesTitle"), "a single priced date is not a tour recap");
 }
 
 console.log(`price-guides: ${passed} assertions passed.`);

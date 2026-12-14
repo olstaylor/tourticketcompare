@@ -427,7 +427,7 @@
         "event_id": 18240146,
         "url": "https://seatgeek.com/katseye-tickets/detroit-michigan-little-caesars-arena-2027-01-08-8-pm/concert/18240146",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -448,7 +448,7 @@
         "event_id": "7961637",
         "url": "https://www.ticketliquidator.com/tickets/7961637/Katseye-tickets-Fri-Jan-8-2027-Little-Caesars-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -462,7 +462,7 @@
         "event_id": "7961637",
         "url": "https://www.ticketnetwork.com/en/p/7961637",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -512,7 +512,7 @@
         "event_id": 18240147,
         "url": "https://seatgeek.com/katseye-tickets/chicago-illinois-united-center-2027-01-06-8-pm/concert/18240147",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -533,7 +533,7 @@
         "event_id": "7961638",
         "url": "https://www.ticketliquidator.com/tickets/7961638/Katseye-tickets-Wed-Jan-6-2027-United-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -547,7 +547,7 @@
         "event_id": "7961638",
         "url": "https://www.ticketnetwork.com/en/p/7961638",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -597,7 +597,7 @@
         "event_id": 18240148,
         "url": "https://seatgeek.com/katseye-tickets/minneapolis-minnesota-target-center-2027-01-10-8-pm/concert/18240148",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -618,7 +618,7 @@
         "event_id": "7961641",
         "url": "https://www.ticketliquidator.com/tickets/7961641/Katseye-tickets-Sun-Jan-10-2027-Target-Center",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -632,7 +632,7 @@
         "event_id": "7961641",
         "url": "https://www.ticketnetwork.com/en/p/7961641",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1630,7 +1630,7 @@
         "event_id": 7932107,
         "url": "https://www.vividseats.com/katseye-tickets-edinburgh-royal-highland-centre-8-24-2027/production/7932107",
         "verified": true,
-        "last_verified_at": "2026-11-30",
+        "last_verified_at": "2026-12-12",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1651,5 +1651,62 @@
     ],
     "ticket_limit": 6,
     "genre": "Pop"
+  },
+  {
+    "id": "tm-katseye-2027-hamburg-z698xzc2z16vpjf-pf",
+    "artist_slug": "katseye",
+    "artist_name": "KATSEYE",
+    "event_name": "KATSEYE",
+    "city": "Hamburg",
+    "country": "Germany",
+    "venue": "TRB Open Air",
+    "datetime_iso": "2027-08-17T16:45:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1966221594",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/katseye-tickets/1966221594?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/katseye-tickets/1966221594?language=en-us",
+    "last_verified_at": "2026-12-11",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1966221594",
+        "discovery_event_id": "Z698xZC2Z16vPJF-pf",
+        "url": "https://www.ticketmaster.de/event/katseye-tickets/1966221594?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z16vPJF-pf",
+    "timezone": "Europe/Berlin",
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation GmbH"
+    ],
+    "genre": "Rock"
   }
 ]

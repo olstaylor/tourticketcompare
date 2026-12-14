@@ -28,3 +28,125 @@
 .cookie-consent__button{min-height:44px;padding:10px 20px}
 @media(max-width:620px){.cookie-consent__button{padding:8px 12px}}
 @media(max-width:620px){.ttc-hd__in{height:64px}}
+/* Redesign skin (Dec 2026): tokens, cards, seller buttons, header, trust line, footer. */
+:root {
+  --bg: #f2eee5;
+  --paper: #fbfaf8;
+  --line: #ddd5c6;
+  --shadow: 0 1px 2px rgba(20, 18, 15, 0.05), 0 10px 28px -14px rgba(20, 18, 15, 0.16);
+  --ttc-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+body { background: var(--bg); }
+h1 { letter-spacing: -0.035em; line-height: 1; text-wrap: balance; }
+h2, h3 { text-wrap: balance; }
+
+/* Cards: soft shadow instead of a hard outline, as in the mock. */
+.info-card, .show-card, .nested-panel, .card, .provider-card {
+  background: var(--paper);
+  border-color: transparent;
+  box-shadow: var(--shadow);
+}
+.nested-panel { box-shadow: none; border: 1px solid var(--line); }
+
+/* Prices and check times use the mono face; seller names stay in the body face. */
+.provider-cta-price, .price-answer-price, .provider-cta-check, .price-answer-asof,
+.provider-cta-lowest, .price-history-caption {
+  font-family: var(--ttc-mono);
+  font-variant-numeric: tabular-nums;
+}
+.provider-cta-price { font-weight: 500; }
+.provider-cta-check { color: var(--muted); font-size: 0.8rem; }
+
+/* Seller buttons: 8px radius, green hover, 44px minimum height. */
+.provider-cta { border-radius: 8px; background: var(--paper); min-height: 52px; }
+.provider-cta:hover, .provider-cta:focus-visible { border-color: var(--green); }
+.provider-cta-primary { border-color: var(--green); }
+
+/* Primary actions use the brand green, terracotta stays for text links. */
+.button-primary { background: var(--green); border-radius: 8px; }
+.button-primary:hover, .button-primary:focus-visible { background: var(--accent-dark); }
+.button, .button-secondary, .button-ghost { border-radius: 8px; }
+
+/* Tables: dark rule under the head, transparent head cells. */
+table th { background: transparent; border-bottom: 2px solid var(--green); }
+
+/* Visible keyboard focus everywhere. */
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+@media (forced-colors: active) { .provider-cta, .button { border: 2px solid ButtonText; } }
+
+/* ---- Header: flat on paper, active page underlined in terracotta ---- */
+.ttc-hd { background: var(--bg); border-bottom: 0; }
+.ttc-brand__mark { border-radius: 8px; }
+.ttc-nav a { border-radius: 0; background: none !important; padding: 6px 0; border-bottom: 2px solid transparent; font-weight: 600; }
+.ttc-nav a[aria-current="page"], .ttc-nav a:hover { color: var(--green); border-bottom-color: var(--accent); background: none; }
+.ttc-nav { gap: 20px; }
+.ttc-assure { margin: 0; border-top: 1px solid var(--line); font: 600 0.8rem/1.4 var(--ttc-mono, monospace); color: var(--muted); padding: 8px 0; }
+.ttc-assure .ttc-wrap { display: block; }
+.ttc-assure a { color: var(--green); }
+
+/* ---- Home hero: one big headline, left aligned, one primary action ---- */
+.hero-panel { background: transparent; border: 0; box-shadow: none; padding: 40px 0 24px; }
+.hero-panel h1 { font-size: clamp(2.4rem, 6.4vw, 4.6rem); max-width: 15ch; line-height: 0.98; letter-spacing: -0.04em; }
+.hero-panel p { max-width: 54ch; font-size: 1.15rem; color: var(--muted); }
+.hero-panel .button-primary { padding: 14px 24px; font-size: 1.02rem; }
+
+/* ---- Section headings get a rule so the page reads as chapters ---- */
+.home-section > h2, .section-grid > h2 { border-bottom: 2px solid var(--green); padding-bottom: 8px; }
+.home-section .info-card, .home-section .nested-panel { box-shadow: var(--shadow); border: 0; }
+
+/* ---- Footer: three labelled columns plus a legal row ---- */
+.ttc-ft { background: var(--green); color: #d5e0da; border-top: 0; padding: 48px 0 32px; margin-top: 56px; }
+.ttc-ft a, .ttc-ft p, .ttc-ft .footer-meta { color: #d5e0da; }
+.ttc-ft__cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
+.ttc-ft__cols nav { display: flex; flex-direction: column; gap: 8px; }
+.ttc-ft__cols h2 { color: #fff; font-size: 0.95rem; margin: 0 0 4px; border: 0; padding: 0; }
+.ttc-ft__cols a { font-size: 0.95rem; text-decoration: underline; text-underline-offset: 3px; }
+.ttc-ft__about .ttc-brand__name { color: #fff; }
+.ttc-ft__legal { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 32px; padding-top: 16px; border-top: 1px solid #3b5a4d; }
+.ttc-ft__legal a, .ttc-ft__consent { color: #d5e0da; font-size: 0.9rem; }
+@media (max-width: 820px) { .ttc-ft__cols { grid-template-columns: 1fr; } }
+.ttc-ft .ttc-brand__mark{background:#fff;color:var(--ttc-brand)}
+/* Footer legibility on green: beat ttc-home.css (.ttc-ft p) and use a light focus ring. */
+body .ttc-ft .ttc-wrap p, body .ttc-ft .footer-meta { color: #d5e0da; }
+.ttc-ft a:focus-visible, .ttc-ft button:focus-visible { outline-color: #fff; }
+/* Home: Top artists of 2026 */
+.top-rank{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.top-rank a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--paper);border-radius:12px;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;min-height:44px}
+.top-rank a:hover{box-shadow:0 0 0 2px var(--green)}
+.top-rank__n{font:500 1.4rem/1 var(--ttc-mono);color:var(--accent);min-width:1.4em}
+.top-rank__name{display:flex;flex-direction:column;gap:2px}
+.top-rank__meta{font:400 .8rem/1.3 var(--ttc-mono);color:var(--muted)}
+/* Artist page: at-a-glance row and jump links */
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0 12px}
+.glance div{background:var(--paper);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.glance dt{font-size:.8rem;color:var(--muted);font-weight:600}
+.glance dd{margin:2px 0 0;font:800 1.5rem/1.2 var(--headline)}
+.glance dd time{font:500 .95rem/1.4 var(--ttc-mono)}
+.glance-note{font:400 .8rem/1.3 var(--ttc-mono);color:var(--muted);display:block}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.jump a{padding:10px 14px;border-radius:99px;border:1px solid var(--line-strong);background:var(--paper);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}
+.jump a:hover,.jump a:focus-visible{border-color:var(--green)}
+@media(max-width:820px){.jump{overflow-x:auto;flex-wrap:nowrap}.jump a{white-space:nowrap}}
+/* ---- Sitewide consistency pass (Dec 2026): one width, one type scale, one link style ---- */
+body{font-family:var(--body);font-size:1rem;line-height:1.6;color:var(--ink)}
+body .ttc-hd{background:var(--bg);border-bottom:1px solid var(--line);backdrop-filter:none}
+body .ttc-assure{font:600 .85rem/1.4 var(--body);letter-spacing:0}
+/* Page content aligns with the header's left and right edges. */
+body .page-shell{width:min(1180px,100% - 40px);padding:24px 0 56px}
+@media(max-width:620px){body .page-shell{width:min(100% - 28px,1180px)}}
+/* Top-level page sections sit on the paper; cards live inside them. */
+body .content-page,body .section-grid{background:transparent;border:0;box-shadow:none;border-radius:0;padding-left:0;padding-right:0}
+body .content-page .nested-panel,body .section-grid .nested-panel,body .section-grid .info-card{background:var(--paper);box-shadow:var(--shadow);border:0}
+/* Type scale */
+body h1,body .content-page h1,body .hero-title{font-family:var(--headline);font-weight:800;letter-spacing:-.03em}
+body .content-page h1{font-size:clamp(1.9rem,4.2vw,2.75rem);line-height:1.1;max-width:24ch}
+body h2{font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.2}
+body h3{font-size:1.15rem;line-height:1.3}
+body .lead{font-size:1.1rem;color:var(--ink-soft);max-width:62ch}
+/* One link style: terracotta, underlined on hover only for UI links */
+body .text-link,body .content-page p a,body .content-page li a{color:var(--accent-dark);font-weight:700;text-underline-offset:3px}
+body .home-browse a,body .section-grid .text-link{font-weight:700}
+body main .content-page:not(.reading-page){padding-left:0;padding-right:0}
+body main #ttc-main > .section-grid{padding-left:0;padding-right:0}
+.glance dd .glance-note{display:block}
+.glance--event dd{font-size:1.2rem}

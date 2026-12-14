@@ -90,6 +90,20 @@ try {
   assert.equal(safeProducts.products.length, 1);
   assert.equal(safeProducts.products[0].OriginalUrl, "https://www.ticketnetwork.com/en/p/tn-1");
   assert.doesNotMatch(JSON.stringify(safeProducts), /publisher-account|publisher-token|tracking\.example/);
+  // Upstream failures must not use 502: Cloudflare replaces a 502 body with
+  // its own page, hiding impact.com's real status from the snapshot logs.
+  const failEnv = gated({ IMPACT_SEATGEEK_ACCOUNT_SID: "sg-account", IMPACT_SEATGEEK_AUTH_TOKEN: "sg-token" });
+  const failReq = () => gatedRequest("https://tourticketcompare.com/api/impact/products?credentialSet=seatgeek&q=example");
+  globalThis.fetch = async () => new Response("{}", { status: 503 });
+  const upstream503 = await impactProducts({ request: failReq(), env: failEnv });
+  assert.equal(upstream503.status, 424);
+  assert.equal((await upstream503.json()).httpStatus, 503);
+  globalThis.fetch = async () => new Response("{}", { status: 429, headers: { "retry-after": "60" } });
+  const upstream429 = await impactProducts({ request: failReq(), env: failEnv });
+  assert.equal(upstream429.status, 429);
+  assert.equal(upstream429.headers.get("retry-after"), "60");
+  globalThis.fetch = async () => { throw new Error("boom"); };
+  assert.equal((await impactProducts({ request: failReq(), env: failEnv })).status, 424);
 } finally {
   globalThis.fetch = originalProductFetch;
 }

@@ -40,6 +40,7 @@ import { promisify } from "node:util";
 
 import { EMAIL_ALERT_SCHEMA_STATEMENTS, DATE_ALERT_KIND, isUnsubscribeToken } from "../functions/_email-alerts.js";
 import { eventLifecycleHeld, eventPublishable, publicOnsalePending } from "../functions/_route-indexability.js";
+import { renderEmail } from "../functions/_email-layout.js";
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -69,7 +70,7 @@ Options:
 Environment (test and send modes):
   RESEND_API_KEY        Resend API key
   ALERT_EMAIL_FROM      From header, e.g. "TourTicketCompare <alerts@tourticketcompare.com>"
-  ALERT_POSTAL_ADDRESS  Sender postal address printed in every email
+  ALERT_POSTAL_ADDRESS  Sender postal address printed in every email (optional for date alerts)
   ALERT_REPLY_TO        Optional Reply-To address
 
 Environment (all modes except --self-test):
@@ -174,15 +175,6 @@ export function summarizeByArtist(due) {
 
 // ── The email ──────────────────────────────────────────────────────────────
 
-function escapeHtml(value) {
-  return String(value ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
 function formatInZone(iso, timeZone, options) {
   const date = new Date(iso);
   try {
@@ -216,37 +208,40 @@ export function unsubscribeUrl(token) {
 export function buildEmail({ artist, dates, token, postalAddress, now = Date.now() }) {
   const name = artist.name;
   const count = dates.length;
-  const shown = dates.slice(0, DATES_SHOWN).map((event) => dateLine(event, now));
-  const more = count - shown.length;
+  const items = dates.slice(0, DATES_SHOWN).map((event) => {
+    const line = dateLine(event, now);
+    const [day, ...rest] = line.split(": ");
+    return { title: day, detail: rest.join(": "), textLine: line };
+  });
+  const more = count - items.length;
   const link = artistUrl(artist.slug);
   const unsubscribe = unsubscribeUrl(token);
-  const subject = `${name} dates are now listed`;
+  const subject = `${name}: ${count} ${count === 1 ? "date" : "dates"} now listed`;
   const intro = `You asked TourTicketCompare to email you when confirmed ${name} dates were listed. ${count} upcoming ${count === 1 ? "date is" : "dates are"} on the site now.`;
   const sellerNote = "Each ticket link goes to the seller's own page, which shows current prices, fees and availability.";
   const why = `This is a one-off alert: you won't get another email about ${name}. You got it because this address was entered in the date-alert form on tourticketcompare.com.`;
   const independence = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
-
-  const text = [
-    intro,
-    "",
-    ...shown.map((line) => `- ${line}`),
-    ...(more > 0 ? [`- and ${more} more`] : []),
-    "",
-    `See the dates and ticket links: ${link}`,
-    "",
-    sellerNote,
-    "",
-    "--",
-    why,
-    `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`,
-    independence,
-    postalAddress
-  ].join("\n");
-
-  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>${escapeHtml(subject)}</title></head><body style="margin:0;padding:24px;background:#f6f6f4;font-family:Arial,Helvetica,sans-serif;color:#1d1d1b;line-height:1.5"><div style="max-width:560px;margin:0 auto;background:#ffffff;padding:24px;border-radius:8px"><p style="margin:0 0 16px">${escapeHtml(intro)}</p><ul style="margin:0 0 16px;padding-left:20px">${shown
-    .map((line) => `<li>${escapeHtml(line)}</li>`)
-    .join("")}${more > 0 ? `<li>and ${more} more</li>` : ""}</ul><p style="margin:0 0 16px"><a href="${escapeHtml(link)}" style="display:inline-block;background:#1d1d1b;color:#ffffff;padding:10px 16px;border-radius:6px;text-decoration:none">See ${escapeHtml(name)} dates and ticket links</a></p><p style="margin:0 0 16px;font-size:14px">${escapeHtml(sellerNote)}</p><hr style="border:none;border-top:1px solid #ddd;margin:24px 0 16px" /><p style="margin:0 0 8px;font-size:12px;color:#555">${escapeHtml(why)} <a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a>.</p><p style="margin:0 0 8px;font-size:12px;color:#555">${escapeHtml(independence)}</p><p style="margin:0;font-size:12px;color:#555">${escapeHtml(postalAddress)}</p></div></body></html>`;
-
+  const { html, text } = renderEmail({
+    subject,
+    preheader: `${items[0]?.textLine || "Dates are listed"}. Tap to see every date and ticket link.`,
+    kicker: "Dates announced",
+    headline: name,
+    sub: `${count} upcoming ${count === 1 ? "date" : "dates"} listed`,
+    lines: [intro],
+    items,
+    moreLine: more > 0 ? `and ${more} more` : "",
+    cta: { label: `See ${name} dates and ticket links`, href: link },
+    notes: [sellerNote],
+    footer: {
+      why,
+      links: [
+        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribe },
+        { label: "Delete my data", textLabel: "Delete the information we hold about you", href: `${SITE_URL}/api/my-data?t=${token}` }
+      ],
+      independence,
+      postal: postalAddress
+    }
+  });
   return {
     subject,
     text,
@@ -260,7 +255,10 @@ export function buildEmail({ artist, dates, token, postalAddress, now = Date.now
 
 // ── Sending ────────────────────────────────────────────────────────────────
 
-export function readSendConfig(env = process.env) {
+// requirePostal: the weekly digest and outreach need a postal address; date
+// alerts (double opt-in, requested by the recipient) and price alerts do not
+// (owner decision 2026-12-14). The address is printed whenever it is set.
+export function readSendConfig(env = process.env, { requirePostal = true } = {}) {
   const config = {
     apiKey: String(env.RESEND_API_KEY || "").trim(),
     from: String(env.ALERT_EMAIL_FROM || "").trim(),
@@ -270,7 +268,7 @@ export function readSendConfig(env = process.env) {
   const missing = [
     ["RESEND_API_KEY", config.apiKey],
     ["ALERT_EMAIL_FROM", config.from],
-    ["ALERT_POSTAL_ADDRESS", config.postalAddress]
+    ...(requirePostal ? [["ALERT_POSTAL_ADDRESS", config.postalAddress]] : [])
   ].filter(([, v]) => !v).map(([k]) => k);
   if (missing.length) throw new Error(`Sending needs ${missing.join(", ")}. Nothing was sent.`);
   return config;
@@ -365,7 +363,7 @@ async function run(options) {
   const repo = await readRepoData();
 
   if (options.mode === "test") {
-    const config = readSendConfig();
+    const config = readSendConfig(process.env, { requirePostal: false });
     const state = await readSubscriberState(options);
     const plan = planAlerts({ ...state, ...repo });
     const slug = options.artist || plan.due[0]?.artist.slug;
@@ -386,7 +384,7 @@ async function run(options) {
     return;
   }
 
-  const config = readSendConfig();
+  const config = readSendConfig(process.env, { requirePostal: false });
   await runD1([...EMAIL_ALERT_SCHEMA_STATEMENTS], options);
   const plan = planAlerts({ ...(await readSubscriberState(options)), ...repo });
   printPlan(plan, options.limit);
@@ -495,7 +493,7 @@ function selfTest() {
     postalAddress: "1 Test Street",
     now
   });
-  assert.equal(email.subject, "Olivia <Rodrigo> dates are now listed");
+  assert.equal(email.subject, "Olivia <Rodrigo>: 2 dates now listed");
   assert.ok(email.html.includes("Olivia &lt;Rodrigo&gt;") && !email.html.includes("Olivia <Rodrigo>"), "names are escaped in HTML");
   assert.ok(email.text.includes("Sun, Nov 1, 2026: Toronto, Scotiabank Arena"), "dates render in the venue's zone");
   assert.ok(/public on-sale Oct 9, 10:00 AM EDT per Ticketmaster/.test(email.text), "pending on-sale time is shown");
@@ -512,6 +510,8 @@ function selfTest() {
   assert.throws(() => parseD1Results('[{"Total queries executed":2,"success":true}]', 2), /Expected 2/, "an import-style summary is rejected, not read as rows");
   assert.equal(sqlString("o'brien@x.test"), "'o''brien@x.test'");
   assert.throws(() => readSendConfig({}), /RESEND_API_KEY, ALERT_EMAIL_FROM, ALERT_POSTAL_ADDRESS/);
+  assert.equal(readSendConfig({ RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }, { requirePostal: false }).postalAddress, "", "date alerts send without a postal address");
+  assert.throws(() => readSendConfig({ RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }), /ALERT_POSTAL_ADDRESS/, "the digest still requires one");
   assert.equal(parseArgs([]).mode, "preview");
   assert.throws(() => parseArgs(["--mode", "test"]), /--test-to/);
   assert.throws(() => parseArgs(["--mode", "blast"]), /Unknown --mode/);

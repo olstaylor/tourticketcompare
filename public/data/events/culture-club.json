@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "360064B5F967E992",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-bournemouth-07-12-2026/event/360064B5F967E992",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/culture-club-tickets-bournemouth-bournemouth-international-centre-12-7-2026/production/7095841",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-bournemouth-07-12-2026/event/360064B5F967E992",
     "last_verified_at": "2026-11-25",
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7095841,
-        "url": "https://www.vividseats.com/culture-club-tickets-bournemouth-bournemouth-international-centre-12-7-2026/production/7095841",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -48,33 +48,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090645",
-        "url": "https://www.ticketnetwork.com/en/p/8090645",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8090645",
-        "url": "https://www.ticketliquidator.com/tickets/8090645/Boy-George-tickets-Mon-Dec-7-2026-Windsor-Hall-At-Bournemouth-International-Centre",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107189082",
-        "url": "https://www.stubhub.ie/culture-club-tickets-bournemouth-bournemouth-international-centre-7-12-2026/event/107189082",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G659y_XJ3",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090645",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090645/Boy-George-tickets-Mon-Dec-7-2026-Windsor-Hall-At-Bournemouth-International-Centre",
-    "stubhub_international_url": "https://www.stubhub.ie/culture-club-tickets-bournemouth-bournemouth-international-centre-7-12-2026/event/107189082",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": "",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
@@ -94,7 +94,7 @@
     "ticketmaster_event_id": "360064B689A666D0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/culture-club-cardiff-08-12-2026/event/360064B689A666D0",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/culture-club-tickets-cardiff-utilita-arena-cardiff-12-8-2026--concerts-pop/production/7087452",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/culture-club-cardiff-08-12-2026/event/360064B689A666D0",
     "last_verified_at": "2026-11-25",
@@ -116,11 +116,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7087452,
-        "url": "https://www.vividseats.com/culture-club-tickets-cardiff-utilita-arena-cardiff-12-8-2026--concerts-pop/production/7087452",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -130,32 +130,40 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090642",
-        "url": "https://www.ticketnetwork.com/en/p/8090642",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8090642",
-        "url": "https://www.ticketliquidator.com/tickets/8090642/Boy-George-tickets-Tue-Dec-8-2026-Cardiff-International-Arena",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
+      },
+      "stubhub-international": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17uOv0G65QatJh8",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090642",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090642/Boy-George-tickets-Tue-Dec-8-2026-Cardiff-International-Arena",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "SJM LIMITED (NEW)",
       "LIVE NATION MUSIC (VENUES) LTD (NEW)",
       "LIVE NATION MUSIC UK LTD"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-culture-club-2026-manchester-g5vhz_g33v7ia",
@@ -170,7 +178,7 @@
     "ticketmaster_event_id": "1F0064C492D04B09",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-manchester-10-12-2026/event/1F0064C492D04B09",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/culture-club-tickets-manchester-ao-arena-12-10-2026/production/7083914",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-manchester-10-12-2026/event/1F0064C492D04B09",
     "last_verified_at": "2026-11-25",
@@ -192,11 +200,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7083914,
-        "url": "https://www.vividseats.com/culture-club-tickets-manchester-ao-arena-12-10-2026/production/7083914",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -206,17 +214,17 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090641",
-        "url": "https://www.ticketnetwork.com/en/p/8090641",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090641",
         "url": "https://www.ticketliquidator.com/tickets/8090641/Boy-George-tickets-Thu-Dec-10-2026-AO-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -230,7 +238,7 @@
     "ticketmaster_discovery_event_id": "G5vHZ_G33V7ia",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090641",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090641/Boy-George-tickets-Thu-Dec-10-2026-AO-Arena",
     "organizer_names": [
       "S.J.M. LTD",
@@ -336,7 +344,7 @@
         "event_id": 7095865,
         "url": "https://www.vividseats.com/culture-club-tickets-leeds-first-direct-arena---leeds-12-12-2026/production/7095865",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -394,7 +402,7 @@
         "event_id": 7068019,
         "url": "https://www.vividseats.com/culture-club-tickets-newcastle-upon-tyne-utilita-arena-newcastle-12-13-2026/production/7068019",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -408,14 +416,14 @@
         "event_id": "8090644",
         "url": "https://www.ticketnetwork.com/en/p/8090644",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8090644",
         "url": "https://www.ticketliquidator.com/tickets/8090644/Boy-George-tickets-Sun-Dec-13-2026-Utilita-Arena-Newcastle",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -468,7 +476,7 @@
         "event_id": 7083912,
         "url": "https://www.vividseats.com/culture-club-tickets-glasgow-ovo-hydro-12-15-2026/production/7083912",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -482,14 +490,14 @@
         "event_id": "8090648",
         "url": "https://www.ticketnetwork.com/en/p/8090648",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8090648",
         "url": "https://www.ticketliquidator.com/tickets/8090648/Boy-George-tickets-Tue-Dec-15-2026-OVO-Hydro",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -550,7 +558,7 @@
         "event_id": 7095837,
         "url": "https://www.vividseats.com/culture-club-tickets-sheffield-utilita-arena-sheffield-12-17-2026/production/7095837",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -564,22 +572,22 @@
         "event_id": "8090646",
         "url": "https://www.ticketnetwork.com/en/p/8090646",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8090646",
         "url": "https://www.ticketliquidator.com/tickets/8090646/Boy-George-tickets-Thu-Dec-17-2026-Utilita-Arena-Sheffield",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107189085",
-        "url": "https://www.stubhub.ie/culture-club-tickets-sheffield-utilita-arena-sheffield-17-12-2026/event/107189085",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17u8v0G659UVycG",
@@ -587,7 +595,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090646",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090646/Boy-George-tickets-Thu-Dec-17-2026-Utilita-Arena-Sheffield",
-    "stubhub_international_url": "https://www.stubhub.ie/culture-club-tickets-sheffield-utilita-arena-sheffield-17-12-2026/event/107189085",
+    "stubhub_international_url": "",
     "organizer_names": [
       "S.J.M. LTD",
       "ASM T.A UTILITA ARENA SHEFFIELD",
@@ -634,7 +642,7 @@
         "event_id": 7067987,
         "url": "https://www.vividseats.com/culture-club-tickets-birmingham-utilita-arena-birmingham-12-18-2026/production/7067987",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -648,14 +656,14 @@
         "event_id": "8090643",
         "url": "https://www.ticketnetwork.com/en/p/8090643",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8090643",
         "url": "https://www.ticketliquidator.com/tickets/8090643/Boy-George-tickets-Fri-Dec-18-2026-Utilita-Arena-Birmingham",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -708,7 +716,7 @@
         "event_id": 7068034,
         "url": "https://www.vividseats.com/culture-club-tickets-london-the-o2---london-12-19-2026/production/7068034",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -722,21 +730,21 @@
         "event_id": "8008391",
         "url": "https://www.ticketnetwork.com/en/p/8008391",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8008391",
         "url": "https://www.ticketliquidator.com/tickets/8008391/Culture-Club-tickets-Sat-Dec-19-2026-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107189086",
         "url": "https://www.stubhub.ie/culture-club-tickets-london-the-o2-arena-19-12-2026/event/107189086",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },

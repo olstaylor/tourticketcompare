@@ -70,8 +70,8 @@ const homepageDescription = "Compare ticket prices for the show you want. Choose
 const APP_ASSET_VERSION = "20261202a";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
-const TTC_SHELL_ASSET_VERSION = "20261107a";
-const SHELL_SCRIPT_ASSET_VERSION = "20261202a";
+const TTC_SHELL_ASSET_VERSION = "20261214a";
+const SHELL_SCRIPT_ASSET_VERSION = "20261213a";
 const EXPECTED_CSP = "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' https://*.googletagmanager.com https://utt.impactcdn.com https://static.cloudflareinsights.com; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://cloudflareinsights.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'";
 const CONTROLLED_SEATGEEK_SHOW_ID = "tm-morgan-wallen-2026-gainesville-2200635d19f97a46";
 const CONTROLLED_SEATGEEK_URL = "https://seatgeek.com/morgan-wallen-tickets/gainesville-florida-ben-hill-griffin-stadium-2026-05-15-5-30-pm/concert/17873112";
@@ -1175,7 +1175,17 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   const expectedT =
     expectedTitle.get(pathname) ||
     (artist ? routeMetadataModule.artistPageTitle(artist, artistYearLabel, artistTour, { priced: artistPriced }) : undefined);
-  assert(actualTitle === expectedT, `${pathname} title should be "${expectedT}", got "${actualTitle}"`);
+  // A promised comparison is dropped from the title at render time when the
+  // price read has no date with two sellers' prices (unpricedTitle), so a
+  // priced artist may render either title; an unpriced one only the plain one.
+  const unpricedT =
+    artist && artistPriced && !expectedTitle.get(pathname)
+      ? routeMetadataModule.artistPageTitle(artist, artistYearLabel, artistTour, { priced: false })
+      : undefined;
+  assert(
+    actualTitle === expectedT || (unpricedT !== undefined && actualTitle === unpricedT),
+    `${pathname} title should be "${expectedT}", got "${actualTitle}"`
+  );
 
   if (functionBackedStaticRoutes.includes(pathname)) {
     assert(h1 !== expectedH1.get("/"), `${pathname} should not return the homepage H1 in raw HTML`);
@@ -1951,8 +1961,30 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261124e"), "artist routes must load only the artist-board route module");
+assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
+// Shorter-board trial (2026-12-06): trial artists with 20+ dates open at 10
+// dates; every other artist keeps the default board. Every card stays in the HTML.
+{
+  const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
+  const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
+  assert(
+    olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
+    "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
+  );
+  assert(!serverMorganWithSeatGeek.text.includes("data-board-limit="), "artists outside the shorter-board trial keep the default board");
+}
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
+// Seller-prominence trial (2026-12-07): on trial artists with dates, the price-alert
+// interest form precedes the date board; elsewhere it never renders.
+{
+  const trial = await routeResponse("/artists/phil-wickham", seatGeekBaseTrackingEnv);
+  const hasBoard = trial.text.includes('id="artistShowBoard"');
+  if (hasBoard) {
+    const alertAt = trial.text.indexOf("artist-price-alert-interest");
+    assert(alertAt > -1 && alertAt < trial.text.indexOf('id="artistShowBoard"'), "trial artist shows the price-alert form above the date board");
+  }
+  assert(!serverMorganWithSeatGeek.text.includes("artist-price-alert-interest"), "artists outside the seller-prominence trial keep the original order");
+}
 const converterAssets = await routeResponse("/currency-converter");
 assert(converterAssets.text.includes("/currency-converter.js?v=20260821a"), "currency converter must load its route module");
 assert(!converterAssets.text.includes("/app.js?v="), "currency converter must not load the universal app bundle");
@@ -4063,6 +4095,23 @@ assert(
   extractCanonical(cityDetail.text) === `https://tourticketcompare.com/cities/${cityDetailSlug}`,
   "city detail canonical should point to the city route"
 );
+// Compact rows (2026-12-09): within each venue group only the first
+// LOCATION_FULL_CARDS_PER_GROUP dates carry seller buttons; later dates with
+// their own page carry the lowest-listed line and a link to that page.
+{
+  const groups = cityDetail.text.split("data-show-group").slice(1);
+  for (const group of groups) {
+    const cards = group.split('<article class="info-card show-card').slice(1);
+    cards.forEach((card, index) => {
+      if (index >= 3 && card.includes("data-event-page-link")) {
+        assert(!card.includes('class="provider-cta-group"'), "city board dates past the first three in a venue group render compact");
+      }
+    });
+    cards.slice(0, 3).forEach((card) => {
+      assert(!card.includes("Ticket options for this date are on its own page."), "the first three dates in a city venue group keep full cards");
+    });
+  }
+}
 const missingCity = await routeResponse("/cities/no-such-city-anywhere-xyz", cityEnv);
 assert(missingCity.response.status === 404, "unknown city slug should return 404");
 const citySitemap = await sitemapLocs(cityEnv);
@@ -4335,7 +4384,14 @@ console.log("artist-city landing-page verification passed");
   assert(rawSlugs.length > 0, "blog content should contain at least one post");
   for (const slug of draftSlugs) {
     const draft = await routeResponse(`/blog/${slug}`);
-    assert(draft.response.status === 404, `draft post /blog/${slug} must not render`);
+    // A retired post (OLD_BLOG_REDIRECTS, 2026-12-11) is a draft that 301s to
+    // its replacement; every other draft has no route at all.
+    const retiredTo = routeMetadataModule.OLD_BLOG_REDIRECTS?.[`/blog/${slug}`];
+    if (retiredTo) {
+      assert(draft.response.status === 301 && (draft.response.headers.get("location") || "").endsWith(retiredTo), `retired post /blog/${slug} must redirect to ${retiredTo}`);
+    } else {
+      assert(draft.response.status === 404, `draft post /blog/${slug} must not render`);
+    }
     assert(!blogSitemap.has(`/blog/${slug}`), `draft post /blog/${slug} must not be in the sitemap`);
   }
 

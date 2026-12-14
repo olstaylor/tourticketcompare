@@ -48,6 +48,8 @@ export const PRICE_ALERT_CAPS = Object.freeze({
   confirmValidDays: 7
 });
 
+import { renderEmail } from "./_email-layout.js";
+
 const SITE_URL = "https://tourticketcompare.com";
 
 export const isConfirmToken = (value) => /^[a-f0-9]{48}$/.test(String(value || ""));
@@ -61,32 +63,44 @@ export function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
-function shell(subject, bodyHtml, footerLines) {
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>${escapeHtml(subject)}</title></head><body style="margin:0;padding:24px;background:#f6f6f4;font-family:Arial,Helvetica,sans-serif;color:#1d1d1b;line-height:1.5"><div style="max-width:560px;margin:0 auto;background:#ffffff;padding:24px;border-radius:8px">${bodyHtml}<hr style="border:none;border-top:1px solid #ddd;margin:24px 0 16px" />${footerLines.map((l) => `<p style="margin:0 0 8px;font-size:12px;color:#555">${l}</p>`).join("")}</div></body></html>`;
-}
-
-const button = (href, label) => `<p style="margin:0 0 16px"><a href="${escapeHtml(href)}" style="display:inline-block;background:#1d1d1b;color:#ffffff;padding:10px 16px;border-radius:6px;text-decoration:none">${escapeHtml(label)}</a></p>`;
 const INDEPENDENCE = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
 
 export const confirmUrl = (token) => `${SITE_URL}/api/price-alert-confirm?t=${token}`;
 export const unsubscribeUrl = (token) => `${SITE_URL}/api/unsubscribe?t=${token}`;
 export const deleteDataUrl = (token) => `${SITE_URL}/api/my-data?t=${token}`;
 
+function footerFor(why, unsubscribeToken, postalAddress) {
+  return {
+    why,
+    links: [
+      { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribeUrl(unsubscribeToken) },
+      { label: "Delete my data", textLabel: "Delete the information we hold about you", href: deleteDataUrl(unsubscribeToken) }
+    ],
+    independence: INDEPENDENCE,
+    postal: postalAddress
+  };
+}
+
+const unsubHeaders = (token) => ({ "List-Unsubscribe": `<${unsubscribeUrl(token)}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" });
+
 /** Confirmation email: nothing else is sent until this is confirmed. */
 export function buildConfirmEmail({ showLabel, confirmToken, unsubscribeToken, postalAddress }) {
   const subject = "Confirm your price alert";
-  const confirm = confirmUrl(confirmToken);
-  const unsubscribe = unsubscribeUrl(unsubscribeToken);
-  const intro = `Someone entered this address on TourTicketCompare to get an email when the lowest listed ticket price drops for ${showLabel}. If that was you, confirm below. If not, ignore this email and nothing will be sent.`;
-  const why = `You get this once. The confirm link works for ${PRICE_ALERT_CAPS.confirmValidDays} days.`;
-  const text = [intro, "", `Confirm: ${confirm}`, "", why, "", "--", `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, `Delete the information we hold about you: ${deleteDataUrl(unsubscribeToken)}`, INDEPENDENCE, postalAddress].join("\n");
-  const html = shell(subject, `<p style="margin:0 0 16px">${escapeHtml(intro)}</p>${button(confirm, "Confirm price alert")}`, [
-    escapeHtml(why),
-    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a> or <a href="${escapeHtml(deleteDataUrl(unsubscribeToken))}" style="color:#555">delete the information we hold about you</a>.`,
-    escapeHtml(INDEPENDENCE),
-    escapeHtml(postalAddress)
-  ]);
-  return { subject, text, html, headers: { "List-Unsubscribe": `<${unsubscribe}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } };
+  const spec = {
+    subject,
+    preheader: `One tap to start price emails for ${showLabel}. Nothing is sent until you confirm.`,
+    kicker: "One step left",
+    headline: "Confirm your price alert",
+    sub: showLabel,
+    lines: [
+      "Someone entered this address on TourTicketCompare to get an email when the lowest listed ticket price drops for this show. If that was you, confirm below. If not, ignore this email and nothing will be sent."
+    ],
+    cta: { label: "Confirm price alert", href: confirmUrl(confirmToken) },
+    notes: [`You get this once. The confirm link works for ${PRICE_ALERT_CAPS.confirmValidDays} days.`],
+    footer: footerFor(null, unsubscribeToken, postalAddress)
+  };
+  const { html, text } = renderEmail(spec);
+  return { subject, text, html, headers: unsubHeaders(unsubscribeToken) };
 }
 
 const money = (price, currency) =>
@@ -107,12 +121,17 @@ export function alertShowLabel(drop) {
  */
 export function buildPriceDropEmail({ drop, unsubscribeToken, postalAddress }) {
   const label = alertShowLabel(drop);
-  const subject = Number(drop.target) > 0
-    ? `Under your target: ${drop.artist}, ${drop.city} ${shortDate(drop.localDate)}`
-    : `Price drop: ${drop.artist}, ${drop.city} ${shortDate(drop.localDate)}`;
+  const hasFrom = Boolean(drop.from && drop.from > drop.to);
+  const underTarget = Number(drop.target) > 0;
+  const where = `${drop.artist}, ${drop.city} ${shortDate(drop.localDate)}`;
   const pct = Math.floor(drop.dropShare * 100);
-  const target = Number(drop.target) > 0 ? ` That is at or below your target of ${money(drop.target, drop.currency)}.` : "";
-  const line = drop.from && drop.from > drop.to
+  const subject = underTarget
+    ? `${money(drop.to, drop.currency)}: under your target, ${where}`
+    : hasFrom
+      ? `${money(drop.to, drop.currency)}, down from ${money(drop.from, drop.currency)}: ${where}`
+      : `${money(drop.to, drop.currency)} listed: ${where}`;
+  const target = underTarget ? ` That is at or below your target of ${money(drop.target, drop.currency)}.` : "";
+  const line = hasFrom
     ? `${drop.site}'s lowest listed price for ${label} was ${money(drop.from, drop.currency)} on ${longDate(drop.fromDate)} and is ${money(drop.to, drop.currency)} on ${longDate(drop.toDate)} (${pct}% lower).${target}`
     : `${drop.site}'s lowest listed price for ${label} is ${money(drop.to, drop.currency)} on ${longDate(drop.toDate)}.${target}`;
   const captured = `Captured ${drop.capturedAt.slice(0, 10)} ${drop.capturedAt.slice(11, 16)} UTC.`;
@@ -123,14 +142,22 @@ export function buildPriceDropEmail({ drop, unsubscribeToken, postalAddress }) {
   url.searchParams.set("utm_source", "email");
   url.searchParams.set("utm_medium", "alert");
   url.searchParams.set("utm_campaign", "price_alert");
-  const why = `You asked for price emails for this show and confirmed by email. We send at most ${PRICE_ALERT_CAPS.perAddressPerWeek} a week.`;
-  const unsubscribe = unsubscribeUrl(unsubscribeToken);
-  const text = [line, captured, "", `See this show: ${url}`, "", caveat, "", "--", why, `Unsubscribe from all TourTicketCompare emails: ${unsubscribe}`, `Delete the information we hold about you: ${deleteDataUrl(unsubscribeToken)}`, INDEPENDENCE, postalAddress].join("\n");
-  const html = shell(subject, `<p style="margin:0 0 8px">${escapeHtml(line)}</p><p style="margin:0 0 16px;font-size:14px;color:#555">${escapeHtml(captured)}</p>${button(url.toString(), `See ${drop.artist} in ${drop.city}`)}<p style="margin:0 0 16px;font-size:14px">${escapeHtml(caveat)}</p>`, [
-    escapeHtml(why),
-    `<a href="${escapeHtml(unsubscribe)}" style="color:#555">Unsubscribe from all TourTicketCompare emails</a> or <a href="${escapeHtml(deleteDataUrl(unsubscribeToken))}" style="color:#555">delete the information we hold about you</a>.`,
-    escapeHtml(INDEPENDENCE),
-    escapeHtml(postalAddress)
-  ]);
-  return { subject, text, html, headers: { "List-Unsubscribe": `<${unsubscribe}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } };
+  const why = `You asked for price emails for this show and confirmed by email. At most ${PRICE_ALERT_CAPS.perAddressPerWeek} a week.`;
+  const { html, text } = renderEmail({
+    subject,
+    preheader: `${drop.site} lowest listed price, captured ${drop.capturedAt.slice(0, 10)}. Tap to see the show.`,
+    kicker: underTarget ? "Under your target" : "Price drop",
+    headline: drop.artist,
+    sub: `${[drop.city, drop.venue].filter(Boolean).join(", ")} · ${longDate(drop.localDate)}`,
+    hero: {
+      value: money(drop.to, drop.currency),
+      caption: hasFrom ? `Lowest listed on ${drop.site}, ${pct}% lower` : `Lowest listed on ${drop.site}`,
+      detail: hasFrom ? `Was ${money(drop.from, drop.currency)} on ${longDate(drop.fromDate)}. Now ${longDate(drop.toDate)}.` : `Reading from ${longDate(drop.toDate)}.`
+    },
+    lines: [line + " " + captured],
+    cta: { label: `See ${drop.artist} in ${drop.city}`, href: url.toString() },
+    notes: [caveat],
+    footer: footerFor(why, unsubscribeToken, postalAddress)
+  });
+  return { subject, text, html, headers: unsubHeaders(unsubscribeToken) };
 }

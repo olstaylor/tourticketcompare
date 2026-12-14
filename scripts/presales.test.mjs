@@ -306,4 +306,29 @@ const text = (html) =>
   assert(artistPresaleLead("Oasis", { ...view, indexable: false }, NOW_MS) === "", "no line while the presale page is not indexable");
 }
 
+
+// Source-checked UK/IE sale guidance must not extend a closed registration or leak to other artists.
+{
+  const { renderPresalePageBody } = await load("functions/[[path]].js");
+  const artist = { slug: "ella-langley", name: "Ella Langley" };
+  const route = { path: "/artists/ella-langley/presale", artist, presales: deriveArtistPresales([], artist.slug) };
+  const at = (isoDate, routeOverride = route) => {
+    Date.now = () => Date.parse(isoDate);
+    return renderPresalePageBody(routeOverride);
+  };
+  const before = at("2026-12-07T23:58:59Z");
+  assert(before.includes('https://signup.ticketmaster.co.uk/ellalangley'), "official signup is visible before deadline");
+  for (const city of ["3Arena, Dublin", "OVO Hydro, Glasgow", "AO Arena, Manchester", "The O2, London"]) {
+    assert(before.includes(city), `UK/IE venue appears: ${city}`);
+  }
+  assert(before.includes("9am GMT on Thursday 10 December") && before.includes("AXS as its official ticketing partner") && before.includes("not show time"), "clear sale time, London ticket route and doors");
+  assert(!before.includes("There's no upcoming presale for"), "generic empty message does not contradict UK/IE guidance");
+  const closed = at("2026-12-07T23:59:00Z");
+  assert(!closed.includes("signup.ticketmaster") && closed.includes("Registration has closed"), "signup removed at the cutoff");
+  assert(at("2026-12-10T09:00:00Z").includes("The registered sale opened at"), "sale wording switches at 9am GMT");
+  assert(!at("2026-12-11T00:00:00Z").includes("ellaUkSaleTitle"), "time-sensitive callout expires after sale day");
+  assert(!at("2026-12-07T12:00:00Z", { ...route, artist: ARTIST }).includes("ellaUkSaleTitle"), "no other artist is touched");
+  Date.now = () => NOW_MS;
+}
+
 console.log(`presales: ${passed} assertions passed.`);

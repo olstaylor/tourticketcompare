@@ -3,12 +3,13 @@ const DEFAULT_IMPACT_CATALOG_API_VERSION = "16";
 const SUPPORTED_IMPACT_CATALOG_API_VERSIONS = new Set(["15", "16"]);
 const IMPACT_CREDENTIAL_SETS = new Set(["shared", "seatgeek"]);
 
-export function json(payload, status = 200) {
+export function json(payload, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(payload), {
     status,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": "no-store"
+      "Cache-Control": "no-store",
+      ...extraHeaders
     }
   });
 }

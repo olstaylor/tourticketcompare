@@ -118,26 +118,26 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8180365",
-        "url": "https://www.ticketnetwork.com/en/p/8180365",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8180365",
-        "url": "https://www.ticketliquidator.com/tickets/8180365/Lord-Huron-tickets-Wed-Dec-2-2026-The-Andrew-J-Brady-ICON-Music-Center",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62ySDSYk",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180365",
+    "ticketnetwork_url": "",
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180365/Lord-Huron-tickets-Wed-Dec-2-2026-The-Andrew-J-Brady-ICON-Music-Center"
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-lord-huron-2026-detroit-z7r9jz1aazpf4",
@@ -188,26 +188,26 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8180367",
-        "url": "https://www.ticketnetwork.com/en/p/8180367",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8180367",
-        "url": "https://www.ticketliquidator.com/tickets/8180367/Lord-Huron-tickets-Sat-Dec-5-2026-Masonic-Temple-Theatre",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZPF4",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180367",
+    "ticketnetwork_url": "",
     "genre": "Alternative",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180367/Lord-Huron-tickets-Sat-Dec-5-2026-Masonic-Temple-Theatre"
+    "ticketliquidator_url": ""
   },
   {
     "id": "tm-lord-huron-2026-grand-rapids-vvg1oz_2sbbhp3",
@@ -247,7 +247,7 @@
         "event_id": 7382340,
         "url": "https://www.vividseats.com/lord-huron-tickets-grand-rapids-glc-live-at-20-monroe-12-6-2026--concerts-country-and-folk/production/7382340",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-05",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -261,14 +261,14 @@
         "event_id": "8180368",
         "url": "https://www.ticketnetwork.com/en/p/8180368",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180368",
         "url": "https://www.ticketliquidator.com/tickets/8180368/Lord-Huron-tickets-Sun-Dec-6-2026-GLC-Live-at-20-Monroe",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-06",
         "availability_status": "listed"
       }
     },
@@ -294,11 +294,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "070064FDA19F3131",
     "ticketmaster_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-08-2026/event/070064FDA19F3131",
-    "seatgeek_url": "https://seatgeek.com/lord-huron-tickets/chicago-illinois-the-chicago-theatre-2026-12-08-8-pm/concert/18421958",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-08-2026/event/070064FDA19F3131",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -310,11 +310,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18421958,
-        "url": "https://seatgeek.com/lord-huron-tickets/chicago-illinois-the-chicago-theatre-2026-12-08-8-pm/concert/18421958",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -334,21 +334,21 @@
         "event_id": "8180369",
         "url": "https://www.ticketnetwork.com/en/p/8180369",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-08",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180369",
         "url": "https://www.ticketliquidator.com/tickets/8180369/Lord-Huron-tickets-Tue-Dec-8-2026-The-Chicago-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107469574",
         "url": "https://www.stubhub.ie/lord-huron-chicago-tickets-12-8-2026/event/107469574",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       }
     },
@@ -361,11 +361,6 @@
       "JAM PRODUCTIONS"
     ],
     "presales": [
-      {
-        "name": "VIP Package",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-02T04:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",
@@ -391,7 +386,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois-12-09-2026/event/070064FDA199312B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-03",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -406,7 +401,7 @@
         "event_id": 18421967,
         "url": "https://seatgeek.com/lord-huron-tickets/chicago-illinois-the-chicago-theatre-2026-12-09-8-pm/concert/18421967",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -427,22 +422,22 @@
         "event_id": "8180370",
         "url": "https://www.ticketnetwork.com/en/p/8180370",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180370",
         "url": "https://www.ticketliquidator.com/tickets/8180370/Lord-Huron-tickets-Wed-Dec-9-2026-The-Chicago-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107469575",
-        "url": "https://www.stubhub.ie/lord-huron-chicago-tickets-12-9-2026/event/107469575",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1jZ_2U-JK7l",
@@ -455,18 +450,13 @@
     ],
     "presales": [
       {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T15:00:00Z",
-        "end": "2026-12-03T04:00:00Z"
-      },
-      {
         "name": "Chase Cardholder Preferred Tickets",
         "start": "2026-08-07T15:00:00Z",
         "end": "2026-12-10T03:00:00Z"
       }
     ],
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/lord-huron-chicago-tickets-12-9-2026/event/107469575"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-lord-huron-2026-albany-k7vgf_2d6r7wd",
@@ -484,7 +474,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-albany-new-york-12-11-2026/event/000064FEC7BC4C83",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499,7 +489,7 @@
         "event_id": 18421968,
         "url": "https://seatgeek.com/lord-huron-tickets/albany-new-york-palace-theatre-albany-2026-12-11-8-pm/concert/18421968",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-09",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -517,31 +507,24 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8180371",
-        "url": "https://www.ticketnetwork.com/en/p/8180371",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8180371",
         "url": "https://www.ticketliquidator.com/tickets/8180371/Lord-Huron-tickets-Fri-Dec-11-2026-Palace-Theatre-Albany",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_2D6R7wd",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-05T03:00:00Z"
-      }
-    ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180371",
+    "ticketnetwork_url": "",
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180371/Lord-Huron-tickets-Fri-Dec-11-2026-Palace-Theatre-Albany"
   },
@@ -557,11 +540,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "020064FBB561F75F",
     "ticketmaster_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-philadelphia-pennsylvania-12-12-2026/event/020064FBB561F75F",
-    "seatgeek_url": "https://seatgeek.com/lord-huron-tickets/philadelphia-pennsylvania-the-met-philadelphia-2026-12-12-8-pm/concert/18421969",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-philadelphia-pennsylvania-12-12-2026/event/020064FBB561F75F",
-    "last_verified_at": "2026-11-15",
+    "last_verified_at": "2026-12-06",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -573,11 +556,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18421969,
-        "url": "https://seatgeek.com/lord-huron-tickets/philadelphia-pennsylvania-the-met-philadelphia-2026-12-12-8-pm/concert/18421969",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -594,34 +577,27 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8180372",
-        "url": "https://www.ticketnetwork.com/en/p/8180372",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8180372",
         "url": "https://www.ticketliquidator.com/tickets/8180372/Lord-Huron-tickets-Sat-Dec-12-2026-The-Met-Presented-by-Highmark",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1FZ_2mgbLqL",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180372",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180372/Lord-Huron-tickets-Sat-Dec-12-2026-The-Met-Presented-by-Highmark",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-06T03:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Rock"
@@ -642,7 +618,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-boston-mgm-music-hall-at-fenway-12-13-2026--concerts-country-and-folk/production/7382386",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-boston-massachusetts-12-13-2026/event/010064FCB3D08961",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-07",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -657,14 +633,14 @@
         "event_id": 18421970,
         "url": "https://seatgeek.com/lord-huron-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2026-12-13-8-pm/concert/18421970",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382386,
         "url": "https://www.vividseats.com/lord-huron-tickets-boston-mgm-music-hall-at-fenway-12-13-2026--concerts-country-and-folk/production/7382386",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -678,21 +654,21 @@
         "event_id": "8180373",
         "url": "https://www.ticketnetwork.com/en/p/8180373",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180373",
         "url": "https://www.ticketliquidator.com/tickets/8180373/Lord-Huron-tickets-Sun-Dec-13-2026-MGM-Music-Hall-at-Fenway-Park",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476114",
         "url": "https://www.stubhub.ie/lord-huron-boston-tickets-12-13-2026/event/107476114",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -704,13 +680,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-boston-tickets-12-13-2026/event/107476114",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-07T03:00:00Z"
-      }
     ],
     "genre": "Rock"
   },
@@ -730,7 +699,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-15-2026--concerts-country-and-folk/production/7382392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-montreal-quebec-12-15-2026/event/310064FCAF0F8481",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -745,14 +714,14 @@
         "event_id": 18421973,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-15-8-pm/concert/18421973",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382392,
         "url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-15-2026--concerts-country-and-folk/production/7382392",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -766,21 +735,21 @@
         "event_id": "8180374",
         "url": "https://www.ticketnetwork.com/en/p/8180374",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180374",
         "url": "https://www.ticketliquidator.com/tickets/8180374/Lord-Huron-tickets-Tue-Dec-15-2026-MTelus",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107469577",
         "url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-15-2026/event/107469577",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -793,15 +762,15 @@
     "organizer_names": [
       "EVENKO CO-PRO NON-LN"
     ],
+    "ticket_limit": 6,
+    "genre": "Rock",
     "presales": [
       {
-        "name": "Forfait VIP Package",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-09T03:00:00Z"
+        "name": "Vente Flash Sale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2026-12-14T03:00:00Z"
       }
-    ],
-    "ticket_limit": 6,
-    "genre": "Rock"
+    ]
   },
   {
     "id": "tm-lord-huron-2026-montreal-17g8v0g62wr7i3a",
@@ -819,7 +788,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-16-2026--concerts-country-and-folk/production/7382402",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-montreal-quebec-12-16-2026/event/310064FCAF128489",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-10",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -834,14 +803,14 @@
         "event_id": 18421974,
         "url": "https://seatgeek.com/lord-huron-tickets/montreal-canada-mtelus-2026-12-16-8-pm/concert/18421974",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382402,
         "url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-16-2026--concerts-country-and-folk/production/7382402",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -855,21 +824,21 @@
         "event_id": "8180375",
         "url": "https://www.ticketnetwork.com/en/p/8180375",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180375",
         "url": "https://www.ticketliquidator.com/tickets/8180375/Lord-Huron-tickets-Wed-Dec-16-2026-MTelus",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476116",
         "url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-16-2026/event/107476116",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -884,9 +853,9 @@
     ],
     "presales": [
       {
-        "name": "Forfait VIP Package",
-        "start": "2026-08-07T14:00:00Z",
-        "end": "2026-12-10T03:00:00Z"
+        "name": "Vente Flash Sale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2026-12-14T03:00:00Z"
       }
     ],
     "ticket_limit": 6,
@@ -923,14 +892,14 @@
         "event_id": 18421979,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-18-8-pm/concert/18421979",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382416,
         "url": "https://www.vividseats.com/lord-huron-tickets-brooklyn-kings-theatre-brooklyn-12-18-2026--concerts-country-and-folk/production/7382416",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -944,21 +913,21 @@
         "event_id": "8180376",
         "url": "https://www.ticketnetwork.com/en/p/8180376",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180376",
         "url": "https://www.ticketliquidator.com/tickets/8180376/Lord-Huron-tickets-Fri-Dec-18-2026-Kings-Theatre-NY",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476117",
         "url": "https://www.stubhub.ie/lord-huron-brooklyn-tickets-12-18-2026/event/107476117",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1001,14 +970,14 @@
         "event_id": 18421980,
         "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-19-8-pm/concert/18421980",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382426,
         "url": "https://www.vividseats.com/lord-huron-tickets-brooklyn-kings-theatre-brooklyn-12-19-2026--concerts-country-and-folk/production/7382426",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1022,21 +991,21 @@
         "event_id": "8180377",
         "url": "https://www.ticketnetwork.com/en/p/8180377",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180377",
         "url": "https://www.ticketliquidator.com/tickets/8180377/Lord-Huron-tickets-Sat-Dec-19-2026-Kings-Theatre-NY",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476118",
         "url": "https://www.stubhub.ie/lord-huron-brooklyn-tickets-12-19-2026/event/107476118",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1079,14 +1048,14 @@
         "event_id": 18421983,
         "url": "https://seatgeek.com/lord-huron-tickets/sacramento-channel-24-sacramento-2027-01-01-8-pm/concert/18421983",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382436,
         "url": "https://www.vividseats.com/lord-huron-tickets-sacramento-channel-24-1-1-2027--concerts-country-and-folk/production/7382436",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1100,21 +1069,21 @@
         "event_id": "8180378",
         "url": "https://www.ticketnetwork.com/en/p/8180378",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180378",
         "url": "https://www.ticketliquidator.com/tickets/8180378/Lord-Huron-tickets-Fri-Jan-1-2027-Channel-24",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476119",
         "url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1168,14 +1137,14 @@
         "event_id": 18421984,
         "url": "https://seatgeek.com/lord-huron-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-01-02-8-pm/concert/18421984",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382442,
         "url": "https://www.vividseats.com/lord-huron-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-1-2-2027--concerts-country-and-folk/production/7382442",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1189,14 +1158,14 @@
         "event_id": "8180380",
         "url": "https://www.ticketnetwork.com/en/p/8180380",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180380",
         "url": "https://www.ticketliquidator.com/tickets/8180380/Lord-Huron-tickets-Sat-Jan-2-2027-The-Theater-at-Virgin-Hotels-Las-Vegas",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1238,14 +1207,14 @@
         "event_id": 18421985,
         "url": "https://seatgeek.com/lord-huron-tickets/oakland-california-fox-theater-oakland-2027-01-03-8-pm/concert/18421985",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382450,
         "url": "https://www.vividseats.com/lord-huron-tickets-oakland-fox-theater-oakland-1-3-2027--concerts-country-and-folk/production/7382450",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1259,14 +1228,14 @@
         "event_id": "8180382",
         "url": "https://www.ticketnetwork.com/en/p/8180382",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180382",
         "url": "https://www.ticketliquidator.com/tickets/8180382/Lord-Huron-tickets-Sun-Jan-3-2027-Fox-Theater-Oakland",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1318,14 +1287,14 @@
         "event_id": 18421986,
         "url": "https://seatgeek.com/lord-huron-tickets/vancouver-canada-orpheum-theatre-vancouver-2027-01-05-8-pm/concert/18421986",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382806,
         "url": "https://www.vividseats.com/lord-huron-tickets-vancouver-orpheum-theatre---vancouver-1-5-2027/production/7382806",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1339,14 +1308,14 @@
         "event_id": "8180385",
         "url": "https://www.ticketnetwork.com/en/p/8180385",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180385",
         "url": "https://www.ticketliquidator.com/tickets/8180385/Lord-Huron-tickets-Tue-Jan-5-2027-Orpheum-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1402,14 +1371,14 @@
         "event_id": 18421991,
         "url": "https://seatgeek.com/lord-huron-tickets/vancouver-canada-orpheum-theatre-vancouver-2027-01-06-8-pm/concert/18421991",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382804,
         "url": "https://www.vividseats.com/lord-huron-tickets-vancouver-orpheum-theatre---vancouver-1-6-2027/production/7382804",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1423,14 +1392,14 @@
         "event_id": "8180387",
         "url": "https://www.ticketnetwork.com/en/p/8180387",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180387",
         "url": "https://www.ticketliquidator.com/tickets/8180387/Lord-Huron-tickets-Wed-Jan-6-2027-Orpheum-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1471,7 +1440,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-7-2027--concerts-country-and-folk/production/7382476",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-07-2027/event/0F0064FFE1D63B4B",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1486,14 +1455,14 @@
         "event_id": 18421992,
         "url": "https://seatgeek.com/lord-huron-tickets/seattle-washington-paramount-theatre-wa-2027-01-07-8-pm/concert/18421992",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382476,
         "url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-7-2027--concerts-country-and-folk/production/7382476",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1507,14 +1476,14 @@
         "event_id": "8180388",
         "url": "https://www.ticketnetwork.com/en/p/8180388",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180388",
         "url": "https://www.ticketliquidator.com/tickets/8180388/Lord-Huron-tickets-Thu-Jan-7-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1528,6 +1497,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-01T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-08T03:00:00Z"
       }
     ],
     "ticket_limit": 4,
@@ -1549,7 +1523,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-8-2027--concerts-country-and-folk/production/7382486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-08-2027/event/0F0064FFE1DB3B5C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1564,14 +1538,14 @@
         "event_id": 18421995,
         "url": "https://seatgeek.com/lord-huron-tickets/seattle-washington-paramount-theatre-wa-2027-01-08-8-pm/concert/18421995",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382486,
         "url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-8-2027--concerts-country-and-folk/production/7382486",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1585,14 +1559,14 @@
         "event_id": "8180389",
         "url": "https://www.ticketnetwork.com/en/p/8180389",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180389",
         "url": "https://www.ticketliquidator.com/tickets/8180389/Lord-Huron-tickets-Fri-Jan-8-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -1606,6 +1580,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-07T17:00:00Z",
         "end": "2027-01-02T06:00:00Z"
+      },
+      {
+        "name": "Single Seat Offer",
+        "start": "2026-12-04T20:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "ticket_limit": 4,
@@ -1642,14 +1621,14 @@
         "event_id": 18421996,
         "url": "https://seatgeek.com/lord-huron-tickets/los-angeles-california-the-wiltern-2027-01-10-8-pm/concert/18421996",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382502,
         "url": "https://www.vividseats.com/lord-huron-tickets-los-angeles-the-wiltern-1-10-2027--concerts-country-and-folk/production/7382502",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1663,21 +1642,21 @@
         "event_id": "8180391",
         "url": "https://www.ticketnetwork.com/en/p/8180391",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180391",
         "url": "https://www.ticketliquidator.com/tickets/8180391/Lord-Huron-tickets-Sun-Jan-10-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107469578",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-10-2027/event/107469578",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1735,14 +1714,14 @@
         "event_id": 18421997,
         "url": "https://seatgeek.com/lord-huron-tickets/los-angeles-california-the-wiltern-2027-01-11-8-pm/concert/18421997",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7382516,
         "url": "https://www.vividseats.com/lord-huron-tickets-los-angeles-the-wiltern-1-11-2027--concerts-country-and-folk/production/7382516",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1756,21 +1735,21 @@
         "event_id": "8180392",
         "url": "https://www.ticketnetwork.com/en/p/8180392",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8180392",
         "url": "https://www.ticketliquidator.com/tickets/8180392/Lord-Huron-tickets-Mon-Jan-11-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107476120",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-11-2027/event/107476120",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -1828,14 +1807,14 @@
         "event_id": 18484690,
         "url": "https://seatgeek.com/lord-huron-tickets/los-angeles-california-the-wiltern-2027-01-12-6-30-pm/concert/18484690",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7416931,
         "url": "https://www.vividseats.com/lord-huron-tickets-los-angeles-the-wiltern-1-12-2027/production/7416931",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1849,14 +1828,14 @@
         "event_id": "8196845",
         "url": "https://www.ticketnetwork.com/en/p/8196845",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8196845",
         "url": "https://www.ticketliquidator.com/tickets/8196845/Lord-Huron-tickets-Tue-Jan-12-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },

@@ -297,7 +297,7 @@ export const TRUST_ROUTES = {
     description:
       "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.",
     indexable: true,
-    lastmod: "2026-11-23"
+    lastmod: "2026-12-11"
   },
   "/compare-concert-ticket-prices": {
     title: "Compare Artist Ticket Prices by Show | TourTicketCompare",
@@ -305,7 +305,7 @@ export const TRUST_ROUTES = {
       "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total.",
     indexable: true,
     breadcrumb: [{ name: "Compare Concert Ticket Prices", path: "/compare-concert-ticket-prices" }],
-    lastmod: "2026-11-23"
+    lastmod: "2026-12-12"
   },
   "/artists": {
     title: "Artists | TourTicketCompare",
@@ -375,7 +375,7 @@ export const TRUST_ROUTES = {
       "Facts, a short description and logos for writing about TourTicketCompare, the independent ticket research site for major live music tours.",
     indexable: true,
     breadcrumb: [{ name: "Press", path: "/press" }],
-    lastmod: "2026-11-06"
+    lastmod: "2026-12-08"
   },
   "/editorial-policy": {
     title: "Editorial Policy | TourTicketCompare",
@@ -399,7 +399,7 @@ export const TRUST_ROUTES = {
       "How TourTicketCompare handles analytics, watchlist signups, and information when you browse or follow a ticket link.",
     indexable: true,
     breadcrumb: [{ name: "Privacy policy", path: "/privacy" }],
-    lastmod: "2026-12-02"
+    lastmod: "2026-12-09"
   },
   "/terms": {
     title: "Terms of Use | TourTicketCompare",
@@ -437,3 +437,15 @@ export const OLD_GUIDE_REDIRECTS = {
   "/guides/avoid-overpaying-concert-tickets": "/guides/how-to-avoid-overpaying-for-concert-tickets",
   "/guides/best-time-to-buy-concert-tickets": "/guides/when-is-the-best-time-to-buy-concert-tickets"
 };
+
+// Retired blog posts (owner decision 2026-12-11): each artist had a "tour
+// guide" post and a "ticket prices by city" post with the same city-by-city
+// listed prices two weeks apart. The guide posts are drafts now and redirect to
+// the city report, which artist and price-guide pages already link
+// (findArtistCityReport). Neither post had a seller click in 60 days.
+export const OLD_BLOG_REDIRECTS = Object.fromEntries(
+  ["gracie-abrams", "hans-zimmer", "niall-horan", "riley-green", "lizzy-mcalpine", "olivia-rodrigo"].map((artist) => [
+    `/blog/${artist}-tour-guide`,
+    `/blog/${artist}-tour-ticket-prices-by-city`
+  ])
+);

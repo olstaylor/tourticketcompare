@@ -30,6 +30,8 @@ import {
   eventPublishable,
   eventStatusPublishable,
   cityGate,
+  CITY_SEARCH_HOLDOUT_SLUGS,
+  VENUE_SEARCH_HOLDOUT_SLUGS,
   venueGate,
   artistCityGate
 } from "../functions/_route-indexability.js";
@@ -195,6 +197,21 @@ const priced = {
 {
   const city = { showCount: CITY_MIN_SHOWS, artistCount: CITY_MIN_ARTISTS, venueCount: CITY_MIN_VENUES, publishableCount: CITY_MIN_COMPARABLE_SHOWS, comparableCount: CITY_MIN_COMPARABLE_SHOWS };
   assert(cityGate(city).indexable, "a city exactly on every threshold is indexable");
+  assert(CITY_SEARCH_HOLDOUT_SLUGS.size === 33, "the owner-reviewed city search holdout is the 33 cities approved on 2026-12-06");
+  const held = cityGate({ ...city, slug: "minneapolis-united-states", showCount: 40, comparableCount: 40, publishableCount: 40 });
+  assert(
+    !held.indexable && held.reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT),
+    "a holdout city stays noindex and out of the sitemap even when it clears every data gate"
+  );
+  assert(cityGate({ ...city, slug: "london-united-kingdom" }).indexable, "a city outside the holdout keeps the data gates only");
+  assert(VENUE_SEARCH_HOLDOUT_SLUGS.size === 98, "the owner-reviewed venue search holdout is the 98 venues approved on 2026-12-09");
+  const heldVenue = [...VENUE_SEARCH_HOLDOUT_SLUGS][0];
+  const venueOk = { showCount: 40, artistCount: 10, publishableCount: 40, comparableCount: 40 };
+  assert(venueGate({ ...venueOk, slug: "the-o2-london" }).indexable, "a venue outside the holdout keeps the data gates only");
+  assert(
+    venueGate({ ...venueOk, slug: heldVenue }).reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT),
+    "a holdout venue stays noindex even when it clears every data gate"
+  );
   assert(
     cityGate({ ...city, comparableCount: 0 }).reasons.includes(EXCLUSION_REASONS.NO_PRICE_COMPARISON),
     "a city with no date carrying two price lanes reports no_price_comparison, whatever its date count"

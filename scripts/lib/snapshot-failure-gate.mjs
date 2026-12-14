@@ -8,6 +8,9 @@ export const FAILURE_SHARE_LIMIT = 0.05;
 export const FAILURE_COUNT_FLOOR = 3;
 
 export function failuresAreUnhealthy(summary = {}) {
+  // A lane that stopped on an Impact rate limit left events unrefreshed; the
+  // deferred events must not dilute the failure share into a green run.
+  if (summary.rate_limited) return true;
   const failed = Number(summary.failed) || 0;
   if (failed <= 0) return false;
   const usable = Number(summary.usable) || 0;

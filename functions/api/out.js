@@ -1,10 +1,12 @@
 import { fetchAllEvents } from "../_events-assets.js";
 import { impactMarketplacePublicEnabled } from "../_impact-marketplace-config.js";
-import { browserIntentIdFromRequest } from "../_browser-intent.js";
+import { browserIntentIdFromRequest, visitSourceParamsFromRequest } from "../_browser-intent.js";
+import { externalReferrer } from "./analytics.js";
 import { describeNavigation, isLikelyBot, isSelfReferredRedirect } from "../_bot-detection.js";
 import { insertAnalyticsRow } from "../_analytics-write.js";
 import { eventLifecycleHeld } from "../_route-indexability.js";
 import {
+  classifyAcquisitionSource,
   classifyDestination,
   classifyDeviceCategory,
   classifyPageType,
@@ -5243,8 +5245,16 @@ async function trackClick({ request, env, link, sourcePath, destinationHost, cta
     ? (isAffiliateProvider(link.provider) ? 1 : 0)
     : (destinationCategory === "affiliate_network" ? 1 : 0);
   const userAgent = clean(request.headers.get("user-agent"), 255) || null;
+  // Where the visit came from, as recorded by the client at session entry. Only
+  // present with a consented intent token; never changes the redirect.
+  const visitParams = visitSourceParamsFromRequest(request);
+  const visitReferrer = visitParams ? externalReferrer(visitParams.referrer) : null;
+  const visitSource = visitParams
+    ? classifyAcquisitionSource({ referrer: visitReferrer || "", utmMedium: visitParams.utmMedium || "", utmSource: visitParams.utmSource || "" })
+    : null;
   const metadata = JSON.stringify({
     browserIntentId: browserIntentIdFromRequest(request) || undefined,
+    visitReferrer: visitReferrer || undefined,
     provider: link.provider,
     artistSlug: link.artistSlug,
     showId: link.showId || null,
@@ -5288,9 +5298,9 @@ async function trackClick({ request, env, link, sourcePath, destinationHost, cta
     destination_category: destinationCategory,
     is_affiliate: isAffiliate,
     device_category: classifyDeviceCategory(userAgent),
-    acquisition_source: null,
-    utm_source: null,
-    utm_medium: null,
+    acquisition_source: visitSource,
+    utm_source: visitParams?.utmSource || null,
+    utm_medium: visitParams?.utmMedium || null,
     utm_campaign: null,
     click_id: clickId || null,
     impact_reconciliation_eligible: impactReconciliationEligible ? 1 : 0

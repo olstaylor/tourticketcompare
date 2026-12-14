@@ -51,5 +51,76 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7xFoU",
     "status": "on-sale",
     "timezone": "America/Denver"
+  },
+  {
+    "id": "tm-jelly-roll-2027-sparks-1a9zkpvgkdokobr",
+    "artist_slug": "jelly-roll",
+    "artist_name": "Jelly Roll",
+    "event_name": "Jelly Roll",
+    "city": "Sparks",
+    "country": "United States Of America",
+    "venue": "Nugget Event Center",
+    "datetime_iso": "2027-05-08T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006581E019162F",
+    "ticketmaster_url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+    "seatgeek_url": "https://seatgeek.com/jelly-roll-tickets/sparks-nevada-nugget-event-center-2027-05-07-8-pm/concert/19035102",
+    "vividseats_url": "https://www.vividseats.com/jelly-roll-tickets-sparks-nugget-event-center-5-7-2027--concerts-country-and-folk/production/7992429",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+    "last_verified_at": "2026-12-11",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006581E019162F",
+        "discovery_event_id": "1A9ZkpvGkdOkobR",
+        "url": "https://www.ticketmaster.com/jelly-roll-sparks-nevada-05-07-2027/event/17006581E019162F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19035102,
+        "url": "https://seatgeek.com/jelly-roll-tickets/sparks-nevada-nugget-event-center-2027-05-07-8-pm/concert/19035102",
+        "verified": true,
+        "last_verified_at": "2026-12-11",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7992429,
+        "url": "https://www.vividseats.com/jelly-roll-tickets-sparks-nugget-event-center-5-7-2027--concerts-country-and-folk/production/7992429",
+        "verified": true,
+        "last_verified_at": "2026-12-12",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408310",
+        "url": "https://www.ticketnetwork.com/en/p/8408310",
+        "verified": true,
+        "last_verified_at": "2026-12-13",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8408310",
+        "url": "https://www.ticketliquidator.com/tickets/8408310/Jelly-Roll-tickets-Fri-May-7-2027-Nugget-Event-Center-At-Nugget-Casino-Resort",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9ZkpvGkdOkobR",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408310",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408310/Jelly-Roll-tickets-Fri-May-7-2027-Nugget-Event-Center-At-Nugget-Casino-Resort"
   }
 ]

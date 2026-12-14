@@ -561,7 +561,7 @@ async function fetchCatalog(config, artistName, options, state, env = process.en
       } catch (error) {
         failure = response?.ok && !controller.signal.aborted ? "invalid_json" : `request_failed:${clean(error?.message, 120)}`;
       } finally { clearTimeout(timeout); }
-      const transient = failure || response.status === 429 || response.status >= 500;
+      const transient = failure || response.status === 429 || response.status === 424 || response.status >= 500;
       if (!transient) break;
       if (attempt === 2) return { candidates, complete: false, stopReason: failure || `http_${response.status}` };
     }

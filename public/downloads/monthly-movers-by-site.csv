@@ -1,0 +1,4 @@
+site,dates,lower,higher,within_2_percent,typical_change_percent,as_of,basis
+vivid-seats,1258,380,618,260,1.9,2026-11-20,"US dates, lowest listed resale price, 18-20 Oct vs 17-19 Nov 2026, each site vs itself, USD"
+ticketnetwork,1417,632,337,448,-1.1,2026-11-20,"US dates, lowest listed resale price, 18-20 Oct vs 17-19 Nov 2026, each site vs itself, USD"
+stubhub-international,545,234,207,104,-0.3,2026-11-20,"US dates, lowest listed resale price, 18-20 Oct vs 17-19 Nov 2026, each site vs itself, USD"

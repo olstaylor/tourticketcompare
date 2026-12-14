@@ -83,7 +83,7 @@
         "event_id": 18643550,
         "url": "https://seatgeek.com/illenium-tickets/las-vegas-nevada-omnia-las-vegas-2026-12-19-10-30-pm/concert/18643550",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -104,21 +104,21 @@
         "event_id": "107672455",
         "url": "https://www.stubhub.ie/illenium-las-vegas-tickets-12-19-2026/event/107672455",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8176744",
         "url": "https://www.ticketnetwork.com/en/p/8176744",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8176744",
         "url": "https://www.ticketliquidator.com/tickets/8176744/Illenium-tickets-Sat-Dec-19-2026-Omnia-Nightclub-Las-Vegas-at-Caesars-Palace",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
@@ -145,7 +145,7 @@
     "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-30-2026/production/7609174",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-12-30-2026/event/1C006537247E9E87",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167,7 +167,7 @@
         "event_id": 7609174,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-30-2026/production/7609174",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -181,21 +181,21 @@
         "event_id": "8294523",
         "url": "https://www.ticketnetwork.com/en/p/8294523",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8294523",
         "url": "https://www.ticketliquidator.com/tickets/8294523/Illenium-tickets-Wed-Dec-30-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672778",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -207,13 +207,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "Mastercard Preferred Tickets",
-        "start": "2026-09-29T17:00:00Z",
-        "end": "2026-12-03T06:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Dance/Electronic"
@@ -234,7 +227,7 @@
     "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-31-2026/production/7609172",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-12-31-2026/event/1C0065372525A08F",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-04",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -256,7 +249,7 @@
         "event_id": 7609172,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-31-2026/production/7609172",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -270,21 +263,21 @@
         "event_id": "8294522",
         "url": "https://www.ticketnetwork.com/en/p/8294522",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8294522",
         "url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107672779",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -296,13 +289,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "Mastercard Preferred Tickets",
-        "start": "2026-09-29T17:00:00Z",
-        "end": "2026-12-04T06:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "Dance/Electronic"
@@ -323,7 +309,7 @@
     "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-01-01-2027/event/1C00653D9D023EF4",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-05",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -338,14 +324,14 @@
         "event_id": 18723868,
         "url": "https://seatgeek.com/illenium-tickets/san-francisco-california-bill-graham-civic-auditorium-2027-01-01-8-pm/concert/18723868",
         "verified": true,
-        "last_verified_at": "2026-11-28",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7757695,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
         "verified": true,
-        "last_verified_at": "2026-12-01",
+        "last_verified_at": "2026-12-11",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -359,14 +345,21 @@
         "event_id": "8342892",
         "url": "https://www.ticketnetwork.com/en/p/8342892",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8342892",
         "url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690949",
+        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949",
+        "verified": true,
+        "last_verified_at": "2026-12-13",
         "availability_status": "listed"
       }
     },
@@ -378,15 +371,9 @@
     "organizer_names": [
       "ANOTHER PLANET"
     ],
-    "presales": [
-      {
-        "name": "Mastercard Preferred Tickets",
-        "start": "2026-10-29T17:00:00Z",
-        "end": "2026-12-05T06:00:00Z"
-      }
-    ],
     "ticket_limit": 8,
-    "genre": "Dance/Electronic"
+    "genre": "Dance/Electronic",
+    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949"
   },
   {
     "id": "tm-illenium-2026-vail-z7r9jz1aaapj3",
@@ -400,8 +387,8 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAPj3",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPj3",
-    "seatgeek_url": "https://seatgeek.com/illenium-tickets/vail-colorado-dobson-ice-arena-2026-12-11-6-pm/concert/18667727",
-    "vividseats_url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
+    "seatgeek_url": "",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPj3",
     "last_verified_at": null,
@@ -416,18 +403,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18667727,
-        "url": "https://seatgeek.com/illenium-tickets/vail-colorado-dobson-ice-arena-2026-12-11-6-pm/concert/18667727",
-        "verified": true,
-        "last_verified_at": "2026-12-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7672540,
-        "url": "https://www.vividseats.com/illenium-tickets-vail-dobson-ice-arena-12-11-2026/production/7672540",
-        "verified": true,
-        "last_verified_at": "2026-11-30",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -437,24 +424,96 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8306709",
-        "url": "https://www.ticketnetwork.com/en/p/8306709",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8306709",
         "url": "https://www.ticketliquidator.com/tickets/8306709/Illenium-tickets-Fri-Dec-11-2026-Dobson-Ice-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-02",
+        "last_verified_at": "2026-12-10",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAPj3",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8306709",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8306709/Illenium-tickets-Fri-Dec-11-2026-Dobson-Ice-Arena"
+  },
+  {
+    "id": "tm-illenium-2027-stateline-11ayvpotu_ozvu",
+    "artist_slug": "illenium",
+    "artist_name": "ILLENIUM",
+    "event_name": "Elevation Festival: Tahoe - 2 Day Ticket",
+    "city": "Stateline",
+    "country": "United States Of America",
+    "venue": "Tahoe Blue Event Center",
+    "datetime_iso": "2027-03-13T03:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "170065829359838C",
+    "ticketmaster_url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+    "last_verified_at": "2026-12-11",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065829359838C",
+        "discovery_event_id": "11AYvPOtu_Ozvu",
+        "url": "https://www.ticketmaster.com/elevation-festival-tahoe-2-day-ticket-stateline-nevada-03-12-2027/event/170065829359838C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410803",
+        "url": "https://www.ticketliquidator.com/tickets/8410803/Elevation-Festival-Tahoe-tickets-Fri-Mar-12-2027-Tahoe-Blue-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8410803",
+        "url": "https://www.ticketnetwork.com/en/p/8410803",
+        "verified": true,
+        "last_verified_at": "2026-12-13",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "11AYvPOtu_Ozvu",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "legal_age_enforced": true,
+    "genre": "Dance/Electronic",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410803/Elevation-Festival-Tahoe-tickets-Fri-Mar-12-2027-Tahoe-Blue-Event-Center",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410803"
   }
 ]

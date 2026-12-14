@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { GUIDE_BUY_PATHS, renderGuideBuyPath } from "../functions/[[path]].js";
 import { normalizeCtaLocation } from "../functions/_funnel.js";
+import { readingLayout } from "../functions/_reading-layout.js";
 
 const soon = new Date(Date.now() + 10 * 86400000).toISOString();
 const fresh = new Date().toISOString();
@@ -32,4 +33,12 @@ assert.match(html, /href="\/compare-concert-ticket-prices"/);
 assert.equal((html.match(/guideBuy\d/g) || []).length >= 1, true);
 assert.doesNotMatch(html, /showId=b\b|showId=c\b|id=b&|id=c&/, "single-seller and mixed-currency dates are skipped");
 assert.equal(renderGuideBuyPath(route, [{ artist, show: one }], availability), "", "nothing rendered without two priced sellers");
+
+// Promotional artist panels sit under the section's one h2, so their names stay
+// out of the guide's "On this page" list (built from h2 headings only).
+assert.equal((html.match(/<h2\b/g) || []).length, 1, "only the section heading is an h2");
+assert.match(html, /<h3 id="guideBuy0">Test Artist: next date<\/h3>/);
+const page = `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle"><h1 id="guideTitle">Guide</h1><p class="lead">Lead.</p><section class="nested-panel editorial-section"><h2>Fees compared</h2><p>Editorial.</p></section><section class="nested-panel editorial-section"><h2>Buyer protection</h2><p>Editorial.</p></section>${html}</section></main>`;
+const nav = readingLayout(page, { type: "guide", path: route.path }).match(/<nav aria-label="On this page">([\s\S]*?)<\/nav>/)[1];
+assert(nav.includes("Fees compared") && !nav.includes("Test Artist"), "artist headings are not in the contents list");
 console.log("guide-buy-path tests passed");

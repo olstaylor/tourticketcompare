@@ -187,6 +187,7 @@ function safeBackHref(value) {
 
 const HTML_MESSAGES = {
   subscribed: "You're on the watchlist. You'll get an email when verified dates and checked ticket links are listed.",
+  subscribed_price_interest: "Thanks, your interest in price-drop emails is noted. Price alerts aren't switched on yet, and nothing is emailed until they are.",
   subscribed_updates: "You're on the watchlist. You'll get an email when verified dates and checked ticket links are listed, plus the weekly presale and on-sale email you asked for.",
   invalid_email: "That email address didn't look right. Please go back and try again.",
   invalid_form: "That submission couldn't be read. Please go back and try again.",
@@ -199,8 +200,8 @@ const HTML_MESSAGES = {
 };
 
 function htmlResponse(result, status, backHref = "/artists") {
-  const heading = result.ok ? "You're on the watchlist" : "Signup not completed";
-  const messageKey = result.ok && result.updates ? "subscribed_updates" : result.status;
+  const heading = result.ok ? (result.priceInterest ? "Interest noted" : "You're on the watchlist") : "Signup not completed";
+  const messageKey = result.ok && result.priceInterest ? "subscribed_price_interest" : result.ok && result.updates ? "subscribed_updates" : result.status;
   const message = HTML_MESSAGES[messageKey] || "Something went wrong. Please go back and try again.";
   const body = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>${heading} | TourTicketCompare</title><link rel="stylesheet" href="/styles.css?v=20261106a" /></head><body><main id="mainContent"><section class="content-page"><h1>${heading}</h1><p class="lead">${message}</p><div class="action-row"><a class="button button-primary" href="${backHref}">Back to the artist page</a><a class="button button-secondary" href="/artists">Browse artists</a></div></section></main></body></html>`;
   return new Response(body, {
@@ -382,7 +383,8 @@ export async function onRequestPost({ request, env }) {
       status: "subscribed",
       email,
       artistSlug: artistSlug || null,
-      updates: updatesOptIn
+      updates: updatesOptIn,
+      priceInterest: isPriceAlertInterest
     },
     200
   );

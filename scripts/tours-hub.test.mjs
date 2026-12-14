@@ -110,6 +110,17 @@ assert(runBody.indexOf("<details") === -1 || !runBody.includes("more city runs")
 assert(deriveHomeCityRuns(runEvents, ["artist-a", "artist-b"], NOW_MS).length === 0, "the homepage strip needs a priced run");
 assert(deriveHomeCityRuns(runEvents, [], NOW_MS).length === 0, "the homepage strip skips noindex artists");
 
+// The lead names the biggest tours by date count and jumps to the full list.
+{
+  const many = Array.from({ length: 10 }, (_, i) => ({ ...hub.artists[0], artistSlug: `artist-${i}`, artistName: `Artist ${i}`, path: `/artists/artist-${i}`, showCount: 20 - i }));
+  const bigHub = { ...hub, artists: many, artistCount: many.length };
+  const body = renderToursHubBody({ path: TOURS_HUB_PATH, hub: bigHub, breadcrumb: [] });
+  const top = body.match(/<p class="tours-hub-top">[^]*?<\/p>/)?.[0] || "";
+  assert(top.includes("Artist 0</a> (20 dates)") && top.includes('href="/artists/artist-0"'), "the lead names and links the artist with most dates");
+  assert(body.indexOf("tours-hub-top") < body.indexOf('id="toursHubArtistsTitle"') && top.includes('href="#toursHubArtistsTitle"'), "the names sit above the list and jump to it");
+  assert((top.match(/<a /g) || []).length === 9 && !top.includes("Artist 8") && top.includes("See all 10 artists"), "at most eight names plus the jump link");
+  assert(!renderToursHubBody({ path: TOURS_HUB_PATH, hub, breadcrumb: [] }).includes("tours-hub-top"), "fewer than three artists: no name line");
+}
 const empty = renderToursHubBody({ path: TOURS_HUB_PATH, hub: deriveToursHub([], catalog, 2027, NOW_MS), breadcrumb: [] });
 assert(empty.includes("No tracked artist has upcoming dates in 2027 yet"), "an empty hub says so");
 
@@ -133,6 +144,21 @@ const withReport = renderToursHubBody({
   breadcrumb: []
 });
 assert(withReport.includes("Prices were lower at 54% of comparisons.") && withReport.includes("not a forecast") && withReport.includes("Dec 1, 2026"), "the price box quotes the published report with its date and caveat");
+assert(withReport.indexOf('id="toursHubPriceTitle"') < withReport.indexOf("Filter artists by name"), "the research appears before the long artist list");
+assert(withReport.includes('href="/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed"'), "the original report stays directly linked");
+assert(!withReport.includes('href="#toursHubCityRuns"'), "no city comparison link when there are no runs");
+const withReportAndRuns = renderToursHubBody({
+  path: TOURS_HUB_PATH,
+  hub: {
+    ...hub,
+    countryChoices: [{ country: "United Kingdom", artistCount: 5 }],
+    priceReport: { path: "/blog/report", summary: "A published comparison.", dateModified: "2026-12-01" },
+    cityRuns: [{ artistSlug: first.artistSlug, city: "London", country: "United Kingdom", path: first.path + "/london", showCount: 3, venueCount: 1 }]
+  },
+  breadcrumb: []
+});
+assert(withReportAndRuns.indexOf("data-country-chooser") < withReportAndRuns.indexOf('id="toursHubPriceTitle"'), "country controls remain ahead of the research");
+assert(withReportAndRuns.includes('href="#toursHubCityRuns"') && withReportAndRuns.includes('id="toursHubCityRuns"') && withReportAndRuns.includes('href="' + first.path + '/london"'), "research jumps to real city comparison links when available");
 assert(!withChips.includes("toursHubPriceTitle") && !empty.includes("toursHubPriceTitle"), "no price box without a published report");
 
 // "Next on sale" strip (/tours/2027): same gating as the artist-page cards.
@@ -164,7 +190,9 @@ assert(renderToursHubNextOnSale(stripEvents.slice(0, 3), sgEnv, stripSlugs, 2027
 assert(renderToursHubNextOnSale(stripEvents, {}, stripSlugs, 2027, stripNow) === "", "no live seller lane omits the block");
 assert(renderToursHubNextOnSale(stripEvents, sgEnv, [], 2027, stripNow) === "", "an empty hub list omits the block");
 const withStrip = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, nextOnSaleHtml: strip }, breadcrumb: [] });
-assert(withStrip.includes('id="next-on-sale"') && withStrip.indexOf("next-on-sale") < withStrip.indexOf("Artists with 2027 dates"), "the strip sits above the artist list");
+assert(withStrip.includes('id="next-on-sale"') && withStrip.includes("<h2>Upcoming shows"), "retains the old anchor and labels this as show dates");
+assert(withStrip.indexOf('id="toursHubArtistsTitle"') < withStrip.indexOf('id="next-on-sale"'), "the artists and filters come before the show strip");
+assert(withStrip.indexOf("Filter artists by name") < withStrip.indexOf('id="next-on-sale"'), "the name filter is available before the show strip");
 assert(!body.includes("next-on-sale"), "no strip without data");
 
 console.log(`tours-hub: ${passed} assertions passed`);

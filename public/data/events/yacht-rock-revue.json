@@ -3096,5 +3096,58 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412641"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-las-vegas-z7r9jz1aakdob",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Bel-Aire Backyard",
+    "datetime_iso": "2027-08-22T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkdOb",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdOb",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdOb",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkdOb",
+        "discovery_event_id": "Z7r9jZ1AAkdOb",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdOb",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkdOb",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

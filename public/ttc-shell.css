@@ -208,3 +208,20 @@ body .jump{margin:0 0 var(--s5)}
 .home-features__list li{background:var(--paper);border-radius:12px;box-shadow:var(--shadow);padding:var(--s4,16px);display:flex;flex-direction:column;gap:var(--s2,8px)}
 .home-features__list h3{margin:0;font-size:1.05rem}
 .home-features__list p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}
+/* ---- Spacing and sizing pass 2 (14 Dec): one top gap, one panel inset, even home rhythm ---- */
+/* Top of every page: 16px under the assurance bar. The page section no longer adds its own 24-32px on top. */
+body .page-shell{padding-top:var(--s4)}
+body main .content-page,body main .content-page.artist-page{padding-top:0}
+/* Panel inset: 16px on phones, 24px on desktop, on artist pages too (they had 22px 24px on phones). */
+body .artist-page .nested-panel,body .artist-page .faq-panel{padding:var(--s4)}
+@media(min-width:760px){body .artist-page .nested-panel,body .artist-page .faq-panel{padding:var(--s5)}}
+/* Glance row: stop one long cell from stretching the short ones. */
+@media(min-width:900px){body .glance:has(> div:nth-child(4):last-child){grid-template-columns:minmax(110px,.6fr) minmax(110px,.6fr) minmax(0,1.5fr) minmax(0,1.2fr)}}
+body .glance div{min-width:0}
+/* Home: every block sits one step apart, whether or not it is a card. */
+.ttc-home{display:flex;flex-direction:column;gap:var(--s5)}
+.ttc-home .home-features{margin:0}
+body .ttc-home .home-section{padding-top:var(--s4);padding-bottom:var(--s4)}
+@media(max-width:620px){body .ttc-home .home-section{padding-left:0;padding-right:0}}
+.glance > div:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:900px){body .glance > div:last-child:nth-child(odd){grid-column:auto}}

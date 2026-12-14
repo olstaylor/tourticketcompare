@@ -48,7 +48,7 @@ For UK readers, 10:00 Pacific on 28, 29 and 30 October is 17:00 in London. The c
 
 ## The other nights are already on sale
 
-The new January nights are not the only way in. Ticketmaster already lists twelve other Eagles nights at Sphere as on sale: 13 and 14 November, 27 and 28 November, 4 and 5 December, 11 and 12 December 2026, then 15, 16, 22 and 23 January 2027. Those nights have resale listings now, so a search for "Eagles Sphere tickets" mixes the new dates with dates that have been on sale for months.
+The new January nights are not the only way in. Ticketmaster listed twelve other Eagles nights at Sphere as on sale: 13 and 14 November, 27 and 28 November, 4 and 5 December and 11 and 12 December 2026 (all now past), then 15, 16, 22 and 23 January 2027. Those nights had resale listings, so a search for "Eagles Sphere tickets" mixes the new dates with dates that have been on sale for months.
 
 On a residency, the venue and the show name are the same on every listing. The date is the only field that tells two listings apart, so check it on the listing and again on the order summary before you pay. The [guide to reading a ticket listing](/guides/how-to-read-a-ticket-listing) covers the other fields worth checking, and the [Eagles page](/artists/eagles) lists every tracked night with its own ticket buttons.
 

@@ -129,10 +129,12 @@ export function renderPriceChartSvg(points, label) {
   const prices = series.map((p) => p.price);
   const min = Math.min(...prices);
   const max = Math.max(...prices);
-  const width = 280;
-  const height = 64;
-  const x = (t) => 4 + ((width - 8) * (t - t0)) / span;
-  const y = (price) => (max > min ? 6 + (height - 12) * (1 - (price - min) / (max - min)) : height / 2);
+  const width = 320;
+  const height = 112;
+  const padX = 8;
+  const padY = 10;
+  const x = (t) => padX + ((width - 2 * padX) * (t - t0)) / span;
+  const y = (price) => (max > min ? padY + (height - 2 * padY) * (1 - (price - min) / (max - min)) : height / 2);
   const runs = [];
   let run = [];
   series.forEach((p, i) => {
@@ -143,13 +145,26 @@ export function renderPriceChartSvg(points, label) {
     run.push([x(times[i]), y(p.price)]);
   });
   runs.push(run);
+  // Faint guides at the highest and lowest recorded price (labelled in HTML
+  // beside the chart), then each run as a line, then a dot on every recorded
+  // day so a day with no check shows as a gap, never as an invented point.
+  const guides = [padY, height - padY]
+    .filter((gy, i) => max > min || i === 0)
+    .map((gy) => `<line class="price-chart-grid" x1="${padX}" x2="${width - padX}" y1="${gy}" y2="${gy}"/>`)
+    .join("");
   const lines = runs
-    .map((r) => (r.length > 1 ? `<polyline class="price-history-spark-line" fill="none" points="${r.map(([px, py]) => `${px.toFixed(1)},${py.toFixed(1)}`).join(" ")}"/>` : ""))
+    .map((r) => (r.length > 1 ? `<polyline class="price-history-spark-line" fill="none" stroke-linejoin="round" points="${r.map(([px, py]) => `${px.toFixed(1)},${py.toFixed(1)}`).join(" ")}"/>` : ""))
     .join("");
   const lastRun = runs[runs.length - 1];
   const [lx, ly] = lastRun[lastRun.length - 1];
+  const dots = runs
+    .flat()
+    .slice(0, -1)
+    .filter((_, i, all) => all.length <= 60 || i % Math.ceil(all.length / 60) === 0)
+    .map(([px, py]) => `<circle class="price-chart-point" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="2"/>`)
+    .join("");
   const safeLabel = String(label || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  return `<svg class="price-history-spark price-chart" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="${safeLabel}">${lines}<circle class="price-history-spark-dot" cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.5"/></svg>`;
+  return `<svg class="price-history-spark price-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="${safeLabel}">${guides}${lines}${dots}<circle class="price-history-spark-dot" cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="4"/></svg>`;
 }
 
 /**

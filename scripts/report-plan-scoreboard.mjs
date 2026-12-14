@@ -273,16 +273,19 @@ export const MONTHLY_TARGET_GBP = 500;
 export function revenuePerClick(rows, weeks, pool = 4) {
   if (!Array.isArray(rows)) return null;
   const mondayOf = (d) => (d ? weekStart(new Date(`${String(d).slice(0, 10)}T00:00:00Z`)).toISOString().slice(0, 10) : null);
-  const perWeek = new Map(weeks.map((w) => [w.week, { week: w.week, clicks: w.realClicks, orders: 0, payout: 0, matchedOrders: 0, matchedPayout: 0 }]));
+  const perWeek = new Map(weeks.map((w) => [w.week, { week: w.week, clicks: w.realClicks, orders: 0, payout: 0, matchedOrders: 0, matchedPayout: 0, missing: 0, matchedMissing: 0 }]));
   let otherCurrency = 0;
   for (const r of rows) {
     if (!r.provider || String(r.state).toUpperCase() === "REVERSED") continue;
     const cell = perWeek.get(mondayOf(r.event_date));
     if (!cell) continue;
     if ((r.currency || "").toUpperCase() !== "GBP") { otherCurrency += 1; continue; }
-    const payout = r.payout !== null && Number.isFinite(Number(r.payout)) ? Number(r.payout) : 0;
+    // Unknown commission (NULL payout) is never counted as zero: it makes the rate incomplete.
+    const known = r.payout !== null && r.payout !== undefined && Number.isFinite(Number(r.payout));
+    const payout = known ? Number(r.payout) : 0;
     cell.orders += 1; cell.payout += payout;
-    if (r.attribution === "matched") { cell.matchedOrders += 1; cell.matchedPayout += payout; }
+    if (!known) cell.missing += 1;
+    if (r.attribution === "matched") { cell.matchedOrders += 1; cell.matchedPayout += payout; if (!known) cell.matchedMissing += 1; }
   }
   const list = [...perWeek.values()];
   const used = list.slice(-pool);
@@ -291,10 +294,13 @@ export function revenuePerClick(rows, weeks, pool = 4) {
   const rate = (payout) => (clicks > 0 ? payout / clicks : null);
   const weeklyNeed = (MONTHLY_TARGET_GBP * 12) / 52;
   const need = (r) => (r && r > 0 ? Math.ceil(weeklyNeed / r) : null);
-  const attested = rate(sum("payout")), matched = rate(sum("matchedPayout"));
+  const missingPayouts = sum("missing");
+  // Incomplete numerator: no rate rather than an understated one.
+  const attested = missingPayouts ? null : rate(sum("payout"));
+  const matched = sum("matchedMissing") ? null : rate(sum("matchedPayout"));
   return { weeks: list, pooledWeeks: used.length, clicks, orders: sum("orders"), attestedRate: attested, matchedRate: matched,
     weeklyNeed, clicksNeededAttested: need(attested), clicksNeededMatched: need(matched),
-    avgWeeklyClicks: used.length ? clicks / used.length : 0, otherCurrency };
+    avgWeeklyClicks: used.length ? clicks / used.length : 0, otherCurrency, missingPayouts };
 }
 
 export function buildScoreboard(results, { starts }, now = new Date(), catalog = null, extras = {}) {
@@ -462,7 +468,8 @@ export function renderScoreboard(board) {
       ...rv.weeks.map((w) => `| ${w.week} | ${fmt(w.clicks)} | ${fmt(w.orders)} | £${w.payout.toFixed(2)} | ${fmt(w.matchedOrders)} (£${w.matchedPayout.toFixed(2)}) | ${w.clicks ? gbp(w.payout / w.clicks) : "n/a"} |`),
       ""
     );
-    if (rv.attestedRate === null) lines.push("Not enough page-backed clicks in the window to state a rate.");
+    if (rv.missingPayouts) lines.push(`${rv.missingPayouts} order(s) in the window have no commission amount yet, so the per-click rate and the £${MONTHLY_TARGET_GBP}/month click target are unavailable rather than understated.`);
+    else if (rv.attestedRate === null) lines.push("Not enough page-backed clicks in the window to state a rate.");
     else {
       const x = (n) => (n && rv.avgWeeklyClicks ? `${(n / rv.avgWeeklyClicks).toFixed(1)}x` : "n/a");
       lines.push(
@@ -743,6 +750,8 @@ function selfTest() {
   ], rpcWeeks);
   assert.equal(rpc.orders, 2); assert.equal(rpc.attestedRate, 0.2); assert.equal(rpc.matchedRate, 0.05);
   assert.equal(rpc.otherCurrency, 1); assert.equal(rpc.clicksNeededAttested, Math.ceil((500 * 12 / 52) / 0.2));
+  const rpcNull = revenuePerClick([{ provider: "vivid-seats", state: "PENDING", attribution: "matched", currency: "GBP", payout: null, event_date: "2026-11-24" }], rpcWeeks);
+  assert.equal(rpcNull.missingPayouts, 1); assert.equal(rpcNull.attestedRate, null, "NULL payout is not treated as zero");
   assert.equal(revenuePerClick(null, rpcWeeks), null, "unreadable ledger gives no rate");
   assert.equal(revenuePerClick([], rpcWeeks).clicksNeededAttested, null, "no orders: no invented rate");
   const rpcMd = renderScoreboard({ ...buildScoreboard({}, range, new Date("2026-11-21T12:00:00Z")), revenue: rpc });

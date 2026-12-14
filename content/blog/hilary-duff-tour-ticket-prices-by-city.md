@@ -2,9 +2,9 @@
 title: "Hilary Duff tour tickets: listed prices city by city"
 seo_title: "Hilary Duff tour ticket prices by city"
 description: "Hilary Duff tour: the next date in 19 cities, $54.05 in Sunrise at the low end, $200.10 in Uncasville at the high end."
-summary: "TicketNetwork's lowest listed price for the next Hilary Duff date in each of 19 cities, each figure with the time it was captured. Snapshots 13 December 2026."
+summary: "TicketNetwork's lowest listed price for the next Hilary Duff date in each of 19 cities, each figure with the time it was captured. Snapshots 14 December 2026."
 date: 2026-10-26
-updated: 2026-12-13
+updated: 2026-12-14
 status: published
 tags:
   - tour-data
@@ -20,25 +20,25 @@ Hilary Duff's the lucky me tour has 37 dates that TourTicketCompare tracks. In t
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Sunrise](/artists/hilary-duff/tickets/sunrise-united-states) | 1 October 2027 | Amerant Bank Arena | $54.05 | TicketNetwork | 13 December, 02:57 UTC |
-| [Tulsa](/artists/hilary-duff/tickets/tulsa-united-states) | 8 November 2027 | BOK Center | $62.10 | TicketNetwork | 13 December, 02:56 UTC |
-| [Cleveland](/artists/hilary-duff/tickets/cleveland-united-states) | 13 October 2027 | Rocket Arena | $67.85 | TicketNetwork | 13 December, 02:57 UTC |
-| [San Antonio](/artists/hilary-duff/tickets/san-antonio-united-states) | 5 November 2027 | Frost Bank Center | $67.85 | TicketNetwork | 13 December, 02:56 UTC |
-| [Buffalo](/artists/hilary-duff/tickets/buffalo-united-states) | 11 October 2027 | KeyBank Center | $75.90 | TicketNetwork | 13 December, 02:56 UTC |
-| [Pittsburgh](/artists/hilary-duff/tickets/pittsburgh-united-states) | 16 October 2027 | PPG Paints Arena | $75.90 | TicketNetwork | 13 December, 02:56 UTC |
-| [Baltimore](/artists/hilary-duff/tickets/baltimore-united-states) | 6 October 2027 | CFG Bank Arena | $78.20 | TicketNetwork | 13 December, 02:56 UTC |
-| [Orlando](/artists/hilary-duff/tickets/orlando-united-states) | 2 October 2027 | Kia Center | $79.35 | TicketNetwork | 13 December, 02:56 UTC |
-| [Omaha](/artists/hilary-duff/tickets/omaha-united-states) | 10 November 2027 | CHI Health Center Omaha | $80.50 | TicketNetwork | 13 December, 02:56 UTC |
-| [Anaheim](/artists/hilary-duff/tickets/anaheim-united-states) | 20 November 2027 | Honda Center | $87.40 | TicketNetwork | 13 December, 02:56 UTC |
-| [Columbus](/artists/hilary-duff/tickets/columbus-united-states) | 15 October 2027 | Schottenstein Center | $87.40 | TicketNetwork | 13 December, 02:56 UTC |
-| [Milwaukee](/artists/hilary-duff/tickets/milwaukee-united-states) | 12 November 2027 | Fiserv Forum | $92 | TicketNetwork | 13 December, 02:56 UTC |
-| [Denver](/artists/hilary-duff/tickets/denver-united-states) | 17 November 2027 | Ball Arena | $96.60 | TicketNetwork | 13 December, 02:56 UTC |
-| [Des Moines](/artists/hilary-duff/tickets/des-moines-united-states) | 14 November 2027 | Casey's Center | $96.60 | TicketNetwork | 13 December, 02:57 UTC |
-| [Raleigh](/artists/hilary-duff/tickets/raleigh-united-states) | 4 October 2027 | Lenovo Center | $98.90 | TicketNetwork | 13 December, 02:56 UTC |
-| [Kansas City](/artists/hilary-duff/tickets/kansas-city-united-states) | 15 November 2027 | T-Mobile Center | $101.20 | TicketNetwork | 13 December, 02:56 UTC |
-| [Fort Worth](/artists/hilary-duff/tickets/fort-worth-united-states) | 6 November 2027 | Ariat Arena | $103.50 | TicketNetwork | 13 December, 02:56 UTC |
-| [Hershey](/artists/hilary-duff/tickets/hershey-united-states) | 9 October 2027 | GIANT Center | $155.25 | TicketNetwork | 13 December, 02:56 UTC |
-| [Uncasville](/artists/hilary-duff/tickets/uncasville-united-states) | 8 October 2027 | Mohegan Sun Arena | $200.10 | TicketNetwork | 13 December, 02:56 UTC |
+| [Sunrise](/artists/hilary-duff/tickets/sunrise-united-states) | 1 October 2027 | Amerant Bank Arena | $54.05 | TicketNetwork | 14 December, 02:11 UTC |
+| [Tulsa](/artists/hilary-duff/tickets/tulsa-united-states) | 8 November 2027 | BOK Center | $62.10 | TicketNetwork | 14 December, 02:10 UTC |
+| [Cleveland](/artists/hilary-duff/tickets/cleveland-united-states) | 13 October 2027 | Rocket Arena | $67.85 | TicketNetwork | 14 December, 02:11 UTC |
+| [San Antonio](/artists/hilary-duff/tickets/san-antonio-united-states) | 5 November 2027 | Frost Bank Center | $67.85 | TicketNetwork | 14 December, 02:10 UTC |
+| [Buffalo](/artists/hilary-duff/tickets/buffalo-united-states) | 11 October 2027 | KeyBank Center | $75.90 | TicketNetwork | 14 December, 02:10 UTC |
+| [Pittsburgh](/artists/hilary-duff/tickets/pittsburgh-united-states) | 16 October 2027 | PPG Paints Arena | $75.90 | TicketNetwork | 14 December, 02:10 UTC |
+| [Baltimore](/artists/hilary-duff/tickets/baltimore-united-states) | 6 October 2027 | CFG Bank Arena | $78.20 | TicketNetwork | 14 December, 02:10 UTC |
+| [Orlando](/artists/hilary-duff/tickets/orlando-united-states) | 2 October 2027 | Kia Center | $79.35 | TicketNetwork | 14 December, 02:10 UTC |
+| [Omaha](/artists/hilary-duff/tickets/omaha-united-states) | 10 November 2027 | CHI Health Center Omaha | $80.50 | TicketNetwork | 14 December, 02:10 UTC |
+| [Anaheim](/artists/hilary-duff/tickets/anaheim-united-states) | 20 November 2027 | Honda Center | $87.40 | TicketNetwork | 14 December, 02:10 UTC |
+| [Columbus](/artists/hilary-duff/tickets/columbus-united-states) | 15 October 2027 | Schottenstein Center | $87.40 | TicketNetwork | 14 December, 02:10 UTC |
+| [Milwaukee](/artists/hilary-duff/tickets/milwaukee-united-states) | 12 November 2027 | Fiserv Forum | $92 | TicketNetwork | 14 December, 02:10 UTC |
+| [Denver](/artists/hilary-duff/tickets/denver-united-states) | 17 November 2027 | Ball Arena | $96.60 | TicketNetwork | 14 December, 02:10 UTC |
+| [Des Moines](/artists/hilary-duff/tickets/des-moines-united-states) | 14 November 2027 | Casey's Center | $96.60 | TicketNetwork | 14 December, 02:11 UTC |
+| [Raleigh](/artists/hilary-duff/tickets/raleigh-united-states) | 4 October 2027 | Lenovo Center | $98.90 | TicketNetwork | 14 December, 02:10 UTC |
+| [Kansas City](/artists/hilary-duff/tickets/kansas-city-united-states) | 15 November 2027 | T-Mobile Center | $101.20 | TicketNetwork | 14 December, 02:10 UTC |
+| [Fort Worth](/artists/hilary-duff/tickets/fort-worth-united-states) | 6 November 2027 | Ariat Arena | $103.50 | TicketNetwork | 14 December, 02:10 UTC |
+| [Hershey](/artists/hilary-duff/tickets/hershey-united-states) | 9 October 2027 | GIANT Center | $155.25 | TicketNetwork | 14 December, 02:10 UTC |
+| [Uncasville](/artists/hilary-duff/tickets/uncasville-united-states) | 8 October 2027 | Mohegan Sun Arena | $200.10 | TicketNetwork | 14 December, 02:10 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -48,25 +48,25 @@ StubHub International also had a recent listed price for the next date in 19 of 
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Sunrise](/artists/hilary-duff/tickets/sunrise-united-states) | 1 October 2027 | Amerant Bank Arena | $42.97 | StubHub International | 13 December, 02:57 UTC |
-| [Orlando](/artists/hilary-duff/tickets/orlando-united-states) | 2 October 2027 | Kia Center | $57 | StubHub International | 13 December, 02:57 UTC |
-| [Raleigh](/artists/hilary-duff/tickets/raleigh-united-states) | 4 October 2027 | Lenovo Center | $68.59 | StubHub International | 13 December, 02:57 UTC |
-| [Baltimore](/artists/hilary-duff/tickets/baltimore-united-states) | 6 October 2027 | CFG Bank Arena | $59.25 | StubHub International | 13 December, 02:57 UTC |
-| [Uncasville](/artists/hilary-duff/tickets/uncasville-united-states) | 8 October 2027 | Mohegan Sun Arena | $216 | StubHub International | 13 December, 02:57 UTC |
-| [Hershey](/artists/hilary-duff/tickets/hershey-united-states) | 9 October 2027 | GIANT Center | $113 | StubHub International | 13 December, 02:57 UTC |
-| [Buffalo](/artists/hilary-duff/tickets/buffalo-united-states) | 11 October 2027 | KeyBank Center | $49.50 | StubHub International | 13 December, 02:57 UTC |
-| [Cleveland](/artists/hilary-duff/tickets/cleveland-united-states) | 13 October 2027 | Rocket Arena | $49.94 | StubHub International | 13 December, 02:57 UTC |
-| [Columbus](/artists/hilary-duff/tickets/columbus-united-states) | 15 October 2027 | Schottenstein Center | $74.22 | StubHub International | 13 December, 02:57 UTC |
-| [Pittsburgh](/artists/hilary-duff/tickets/pittsburgh-united-states) | 16 October 2027 | PPG Paints Arena | $66.52 | StubHub International | 13 December, 02:57 UTC |
-| [San Antonio](/artists/hilary-duff/tickets/san-antonio-united-states) | 5 November 2027 | Frost Bank Center | $45.19 | StubHub International | 13 December, 02:57 UTC |
-| [Fort Worth](/artists/hilary-duff/tickets/fort-worth-united-states) | 6 November 2027 | Ariat Arena | $71.90 | StubHub International | 13 December, 02:57 UTC |
-| [Tulsa](/artists/hilary-duff/tickets/tulsa-united-states) | 8 November 2027 | BOK Center | $60.34 | StubHub International | 13 December, 02:57 UTC |
-| [Omaha](/artists/hilary-duff/tickets/omaha-united-states) | 10 November 2027 | CHI Health Center Omaha | $67.11 | StubHub International | 13 December, 02:57 UTC |
-| [Milwaukee](/artists/hilary-duff/tickets/milwaukee-united-states) | 12 November 2027 | Fiserv Forum | $91.59 | StubHub International | 13 December, 02:57 UTC |
-| [Des Moines](/artists/hilary-duff/tickets/des-moines-united-states) | 14 November 2027 | Casey's Center | $67.77 | StubHub International | 13 December, 02:57 UTC |
-| [Kansas City](/artists/hilary-duff/tickets/kansas-city-united-states) | 15 November 2027 | T-Mobile Center | $72.18 | StubHub International | 13 December, 02:57 UTC |
-| [Denver](/artists/hilary-duff/tickets/denver-united-states) | 17 November 2027 | Ball Arena | $79.68 | StubHub International | 13 December, 02:57 UTC |
-| [Anaheim](/artists/hilary-duff/tickets/anaheim-united-states) | 20 November 2027 | Honda Center | $82.43 | StubHub International | 13 December, 02:57 UTC |
+| [Sunrise](/artists/hilary-duff/tickets/sunrise-united-states) | 1 October 2027 | Amerant Bank Arena | $42.97 | StubHub International | 14 December, 03:26 UTC |
+| [Orlando](/artists/hilary-duff/tickets/orlando-united-states) | 2 October 2027 | Kia Center | $57 | StubHub International | 14 December, 03:26 UTC |
+| [Raleigh](/artists/hilary-duff/tickets/raleigh-united-states) | 4 October 2027 | Lenovo Center | $68.59 | StubHub International | 14 December, 03:26 UTC |
+| [Baltimore](/artists/hilary-duff/tickets/baltimore-united-states) | 6 October 2027 | CFG Bank Arena | $59.25 | StubHub International | 14 December, 03:26 UTC |
+| [Uncasville](/artists/hilary-duff/tickets/uncasville-united-states) | 8 October 2027 | Mohegan Sun Arena | $216 | StubHub International | 14 December, 03:26 UTC |
+| [Hershey](/artists/hilary-duff/tickets/hershey-united-states) | 9 October 2027 | GIANT Center | $113 | StubHub International | 14 December, 03:26 UTC |
+| [Buffalo](/artists/hilary-duff/tickets/buffalo-united-states) | 11 October 2027 | KeyBank Center | $50.88 | StubHub International | 14 December, 03:26 UTC |
+| [Cleveland](/artists/hilary-duff/tickets/cleveland-united-states) | 13 October 2027 | Rocket Arena | $50.62 | StubHub International | 14 December, 03:26 UTC |
+| [Columbus](/artists/hilary-duff/tickets/columbus-united-states) | 15 October 2027 | Schottenstein Center | $74.22 | StubHub International | 14 December, 03:26 UTC |
+| [Pittsburgh](/artists/hilary-duff/tickets/pittsburgh-united-states) | 16 October 2027 | PPG Paints Arena | $66.52 | StubHub International | 14 December, 03:26 UTC |
+| [San Antonio](/artists/hilary-duff/tickets/san-antonio-united-states) | 5 November 2027 | Frost Bank Center | $45.19 | StubHub International | 14 December, 03:26 UTC |
+| [Fort Worth](/artists/hilary-duff/tickets/fort-worth-united-states) | 6 November 2027 | Ariat Arena | $71.90 | StubHub International | 14 December, 03:26 UTC |
+| [Tulsa](/artists/hilary-duff/tickets/tulsa-united-states) | 8 November 2027 | BOK Center | $60.34 | StubHub International | 14 December, 03:26 UTC |
+| [Omaha](/artists/hilary-duff/tickets/omaha-united-states) | 10 November 2027 | CHI Health Center Omaha | $67.11 | StubHub International | 14 December, 03:26 UTC |
+| [Milwaukee](/artists/hilary-duff/tickets/milwaukee-united-states) | 12 November 2027 | Fiserv Forum | $93 | StubHub International | 14 December, 03:26 UTC |
+| [Des Moines](/artists/hilary-duff/tickets/des-moines-united-states) | 14 November 2027 | Casey's Center | $67.77 | StubHub International | 14 December, 03:26 UTC |
+| [Kansas City](/artists/hilary-duff/tickets/kansas-city-united-states) | 15 November 2027 | T-Mobile Center | $72.18 | StubHub International | 14 December, 03:26 UTC |
+| [Denver](/artists/hilary-duff/tickets/denver-united-states) | 17 November 2027 | Ball Arena | $79.68 | StubHub International | 14 December, 03:26 UTC |
+| [Anaheim](/artists/hilary-duff/tickets/anaheim-united-states) | 20 November 2027 | Honda Center | $82.43 | StubHub International | 14 December, 03:26 UTC |
 
 ## How this was worked out
 

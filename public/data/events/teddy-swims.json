@@ -4251,7 +4251,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/teddy-swims-rho-07-07-2027/event/yymmdncex1s3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4286,6 +4286,7 @@
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1dv1",
     "timezone": "Europe/Rome",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   }
 ]

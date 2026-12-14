@@ -28924,7 +28924,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-inglewood-kia-forum-12-18-2026--concerts-alternative/production/7091535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-18-2026/event/090064BBE484EE0D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -28984,13 +28984,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002242",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-18-2026/event/107198463",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002242/Gracie-Abrams-tickets-Fri-Dec-18-2026-The-Kia-Forum",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-05T16:00:00Z",
-        "end": "2026-12-14T20:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -54425,7 +54418,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-ontario-california-10-29-2026/event/090064AFE55AB260",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -54494,7 +54487,7 @@
       {
         "name": "VIP Packages Onsale",
         "start": "2026-05-22T17:00:00Z",
-        "end": "2027-03-08T06:00:00Z"
+        "end": "2027-03-11T01:00:00Z"
       }
     ]
   },
@@ -56261,7 +56254,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-orlando-kia-center-3-14-2027/production/7198514",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-orlando-florida-03-14-2027/event/220064D1F7106C87",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -56326,6 +56319,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-03-07T22:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -63900,7 +63898,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-san-diego-california-12-20-2026/event/0A0064FA21D5253A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -63953,11 +63951,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184448",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184448/Pentatonix-tickets-Sun-Dec-20-2026-Viejas-Arena-At-Aztec-Bowl",
     "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-08-14T17:00:00Z",
-        "end": "2026-12-14T06:00:00Z"
-      },
       {
         "name": "Official Platinum Onsale",
         "start": "2026-08-14T17:00:00Z",
@@ -107073,7 +107066,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-minneapolis-minnesota-12-27-2026/event/06006518ABE7B1FE",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -107123,13 +107116,6 @@
     "ticketmaster_discovery_event_id": "vv1AkZkfbGkelyD6X",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "T-Mobile Concert Perks",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-14T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -345819,7 +345805,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-15-2026--concerts-country-and-folk/production/7382392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-montreal-quebec-12-15-2026/event/310064FCAF0F8481",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345883,14 +345869,7 @@
       "EVENKO CO-PRO NON-LN"
     ],
     "ticket_limit": 6,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Vente Flash Sale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-lord-huron-2026-montreal-17g8v0g62wr7i3a",
@@ -345908,7 +345887,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-montreal-mtelus-12-16-2026--concerts-country-and-folk/production/7382402",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-montreal-quebec-12-16-2026/event/310064FCAF128489",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345970,13 +345949,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-tickets-montreal-mtelus-12-16-2026/event/107476116",
     "organizer_names": [
       "EVENKO CO-PRO NON-LN"
-    ],
-    "presales": [
-      {
-        "name": "Vente Flash Sale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      }
     ],
     "ticket_limit": 6,
     "genre": "Rock"
@@ -369905,7 +369877,7 @@
     "vividseats_url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-20-2026--concerts-rb/production/7465261",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-charlotte-north-carolina-12-20-2026/event/2D006514E1E2B3CE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -369959,13 +369931,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231624/Jodeci-tickets-Sun-Dec-20-2026-Ovens-Auditorium",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-28T14:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      }
     ],
     "ticket_limit": 8,
     "genre": "R&B"
@@ -429012,7 +428977,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-new-york-madison-square-garden-6-15-2027/production/7880091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -429075,7 +429040,7 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
+        "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-05-19T02:00:00Z"
       },
@@ -429196,7 +429161,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-alpharetta-ameris-bank-amphitheatre-6-18-2027/production/7880137",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-alpharetta-georgia-06-18-2027/event/0E00656A9443AAD8",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -429268,6 +429233,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-06-05T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-14T15:00:00Z",
+        "end": "2027-05-22T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373291",
@@ -429837,7 +429807,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-9-11-2027/production/7879975",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-virginia-beach-virginia-09-11-2027/event/0100656AD57DFCA3",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -429894,14 +429864,14 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T15:00:00Z",
-        "end": "2027-08-15T02:00:00Z"
-      },
-      {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-08-29T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-14T15:00:00Z",
+        "end": "2027-08-15T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373304",
@@ -430358,7 +430328,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-milwaukee-wisconsin-09-21-2027/event/0700656BCEBB8E46",
-    "last_verified_at": "2026-12-12",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -430415,11 +430385,6 @@
     "ticket_limit": 8,
     "genre": "Metal",
     "presales": [
-      {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T16:00:00Z",
-        "end": "2027-08-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T16:00:00Z",
@@ -440238,7 +440203,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/alex-warren-rho-11-07-2027/event/1vakzvg8pe0m",
-    "last_verified_at": "2026-11-26",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -440273,7 +440238,8 @@
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZae7k",
     "timezone": "Europe/Rome",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-remi-wolf-2027-phoenix-1av0z_pgkubifhc",
@@ -466697,7 +466663,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -466760,7 +466726,14 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Special - 25% OFF",
+        "start": "2026-12-14T17:00:00Z",
+        "end": "2027-01-05T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",
@@ -486589,7 +486562,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-14-2027--concerts-rock/production/7998553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-miami-florida-08-14-2027/event/0D0065716BED1B03",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -486645,24 +486618,13 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9AlDoid",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-14T15:00:00Z",
@@ -486689,7 +486651,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-30-2027--concerts-rock/production/7998545",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-east-rutherford-new-jersey-08-30-2027/event/00006579A4295FCA",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -486745,23 +486707,12 @@
     },
     "ticketmaster_discovery_event_id": "k7vGF_9J014T1",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-14T15:00:00Z",
@@ -486788,7 +486739,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-11-2027--concerts-rock/production/7998557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-ontario-09-11-2027/event/1000657DEE29B5A3",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -486823,8 +486774,7 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_9GkMm1hpN",
     "timezone": "America/Toronto",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC"
@@ -486832,16 +486782,6 @@
     "ticket_limit": 4,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-14T15:00:00Z",
@@ -486865,7 +486805,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-17-2027--concerts-rock/production/7998563",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-17-2027/event/0100657CF0F165AE",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -486921,24 +486861,13 @@
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkSYHppm",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-11T15:00:00Z",
-        "end": "2026-12-14T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-14T15:00:00Z",
@@ -486965,7 +486894,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-5-2027--concerts-rock/production/7998567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-inglewood-california-10-05-2027/event/0A0065733A9DA83D",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -487021,24 +486950,13 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_9GBEQOW",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-11T18:00:00Z",
-        "end": "2026-12-14T06:00:00Z"
-      },
-      {
-        "name": "VIP Package Presale",
-        "start": "2026-12-11T18:00:00Z",
-        "end": "2026-12-14T06:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-14T18:00:00Z",
@@ -490857,7 +490775,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/bruno-mars-the-romantic-tour-manchester-08-07-2027/event/3E006582AFBC4678",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -490892,8 +490810,7 @@
     },
     "ticketmaster_discovery_event_id": "G5dzZ_b1RR7_z",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-14T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SJM LIMITED (NEW)"
     ],
@@ -493325,8 +493242,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/1499379984?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-14",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1499379984",
@@ -493361,7 +493278,11 @@
     "ticketmaster_discovery_event_id": "Z698xZQpZ16v3_uyJ7",
     "timezone": "Europe/Warsaw",
     "status": "announced",
-    "public_onsale_at": "2026-12-15T08:00:00Z"
+    "public_onsale_at": "2026-12-15T08:00:00Z",
+    "organizer_names": [
+      "Live Nation sp. z o.o."
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-teddy-swims-2027-rho-zg9rmiynyz1dv1",
@@ -493379,7 +493300,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/teddy-swims-rho-07-07-2027/event/yymmdncex1s3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493414,7 +493335,8 @@
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1dv1",
     "timezone": "Europe/Rome",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-morat-2027-london-1adjz_bgkmmh4y6",
@@ -493432,7 +493354,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493467,7 +493389,12 @@
     },
     "ticketmaster_discovery_event_id": "1AdjZ_bGkmMH4y6",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-morat-2027-amsterdam-z698xzbpz16vb4zp-a",
@@ -493485,8 +493412,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/morat-tickets/1615025845?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-14",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1615025845",
@@ -493591,8 +493518,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-14",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1937760291",
@@ -493627,7 +493554,23 @@
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16v0MqO1o",
     "timezone": "Europe/Vienna",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T09:00:00Z"
+    "public_onsale_at": "2026-12-16T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Austria GmbH"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-15T09:00:00Z",
+        "end": "2026-12-16T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-15T11:00:00Z",
+        "end": "2026-12-16T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-rod-stewart-2027-hollywood-vvg1vz_bxjwazv",
@@ -493645,7 +493588,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rod-stewart-hollywood-florida-03-13-2027/event/0D0065889CF45001",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493681,7 +493624,36 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_bxjWAZv",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Rod Stewart Fan Club Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Ticket + Rod Stewart Fan Club Membership",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Casino Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Social Media Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-maryland-heights-vv1akzkpfgkexpjpu",
@@ -493699,7 +493671,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-maryland-heights-missouri-06-09-2027/event/06006588A25A65B6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493735,7 +493707,39 @@
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkexpJpU",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Hollywood Casino Sponsor Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-06-03T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-indianapolis-vv1aazkp6gkebw49m",
@@ -493753,7 +493757,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-indianapolis-indiana-06-11-2027/event/05006587BAC955F7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493789,7 +493793,49 @@
     "ticketmaster_discovery_event_id": "vv1AAZkp6GkeBw49M",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-15T16:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Everwise Employee Offer",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-15T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-05T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-cincinnati-1apzkp7gkew7ggv",
@@ -493807,7 +493853,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cincinnati-ohio-06-12-2027/event/16006584BD10CD74",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493843,7 +493889,29 @@
     "ticketmaster_discovery_event_id": "1ApZkp7GkeW7GgV",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-huber-heights-1apzkp7gkdghc9s",
@@ -493861,7 +493929,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-huber-heights-ohio-06-15-2027/event/16006584CCF0E5F3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493897,7 +493965,26 @@
     "ticketmaster_discovery_event_id": "1ApZkp7GkdGHC9S",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-06T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-cuyahoga-falls-vv17fz_bgkcnmxfn",
@@ -493915,7 +494002,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cuyahoga-falls-ohio-06-16-2027/event/0500658B6ABA2523",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -493951,7 +494038,34 @@
     "ticketmaster_discovery_event_id": "vv17fZ_bGkcnmxfN",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Blossom Music Center Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-10T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-detroit-vv1afzkpagkds55bb",
@@ -493969,7 +494083,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494005,7 +494119,39 @@
     "ticketmaster_discovery_event_id": "vv1AFZkpaGkds55bb",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "313 Presents Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-13T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-wantagh-g5vvz_b3xunqp",
@@ -494023,7 +494169,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494059,7 +494205,39 @@
     "ticketmaster_discovery_event_id": "G5vVZ_b3xUNQP",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Northwell Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-18T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brswmw1",
@@ -494077,7 +494255,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494113,7 +494291,53 @@
     "ticketmaster_discovery_event_id": "G5diZ_bRSWMw1",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "City National Bank Cardholder Preferred",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-01-18T15:00:00Z"
+      },
+      {
+        "name": "VIP Packages",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-19T02:00:00Z"
+      },
+      {
+        "name": "City National Bank Cardholder Preferred",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-26T00:30:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brst9w8",
@@ -494131,7 +494355,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494167,7 +494391,53 @@
     "ticketmaster_discovery_event_id": "G5diZ_bRST9w8",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "City National Bank Cardholder Preferred",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Verizon Shine Featured Venues",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-01-18T15:00:00Z"
+      },
+      {
+        "name": "VIP Packages",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-20T02:00:00Z"
+      },
+      {
+        "name": "City National Bank Cardholder Preferred",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-27T00:30:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-uncasville-g5vvz_bn_kj5l",
@@ -494185,7 +494455,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-uncasville-connecticut-06-30-2027/event/1D006588D94E62EB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494221,7 +494491,31 @@
     "ticketmaster_discovery_event_id": "G5vVZ_bN_KJ5l",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "ticket_limit": 6,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Mohegan Sun Presales",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-06-24T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-phoenix-1a_zkpfgkdve4-h",
@@ -494239,7 +494533,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494275,7 +494569,44 @@
     "ticketmaster_discovery_event_id": "1A_ZkpFGkdvE4-h",
     "timezone": "America/Phoenix",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z"
+    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-14T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-07-21T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-08-11T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-west-valley-city-g5vzz_blvta__",
@@ -494293,7 +494624,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-west-valley-city-utah-08-25-2027/event/1E006587C1A45659",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494329,7 +494660,38 @@
     "ticketmaster_discovery_event_id": "G5vzZ_bLvtA__",
     "timezone": "America/Denver",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z"
+    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "Canyon View Credit Union Presale",
+        "start": "2026-12-16T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-08-19T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-ridgefield-vvg1hz_bknxdoc",
@@ -494347,7 +494709,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-ridgefield-washington-08-27-2027/event/0F006584EAFBB46D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494383,7 +494745,36 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_bKnXDoc",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "VIP Package Presales",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T17:59:00Z"
+      },
+      {
+        "name": "Tribal Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T17:59:00Z"
+      },
+      {
+        "name": "Forever Rewards Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T17:59:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-08-21T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-bend-vvg1hz_b192g-n",
@@ -494401,7 +494792,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-bend-oregon-09-01-2027/event/0F006582973F586A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494437,7 +494828,49 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_b192g-n",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Hayden Homes Sponsor Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-08-26T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-lincoln-g5vyz_b3_vq0t",
@@ -494455,7 +494888,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-lincoln-california-09-04-2027/event/1C0065849905A929",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494491,7 +494924,26 @@
     "ticketmaster_discovery_event_id": "G5vYZ_b3_vQ0t",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-08-29T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-berkeley-g5vyz_b76xf8e",
@@ -494509,7 +494961,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494545,7 +494997,39 @@
     "ticketmaster_discovery_event_id": "G5vYZ_b76xf8E",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "ANOTHER PLANET"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "APE Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-08-30T05:00:00Z"
+      },
+      {
+        "name": "Official Platinum Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-09-06T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-paso-robles-vv1aazkpfgkdjbgiy",
@@ -494563,7 +495047,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-paso-robles-california-09-08-2027/event/09006588E6E8CB30",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494599,7 +495083,39 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkdJBGiY",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "NEDERLANDER CONCERTS"
+    ],
+    "ticket_limit": 8,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Wine Club Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Internet Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-09-02T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkcdkie",
@@ -494617,7 +495133,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-14-2027/event/0A0065818E0D3A02",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494653,7 +495169,34 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_bkCdKIe",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "GOLDENVOICE (AEG)"
+    ],
+    "ticket_limit": 6,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "ARTIST PRESALE",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "PECHANGA VENUE PRESALE",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T08:00:00Z",
+        "end": "2027-09-01T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkc7nic",
@@ -494671,7 +495214,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-15-2027/event/0A0065818E123A0E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494707,7 +495250,34 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_bkC7NIC",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "GOLDENVOICE (AEG)"
+    ],
+    "ticket_limit": 6,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "ARTSIT PRESALE",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "PECHANGA VENUE PRESALE",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-16T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T08:00:00Z",
+        "end": "2027-09-02T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-earth-wind-fire-2027-rancho-mirage-vv1aazkpfgkemofdo",
@@ -494725,7 +495295,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494761,7 +495331,31 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkeMOFDo",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "ticket_limit": 4,
+    "genre": "R&B",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-17T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-15T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "ACE Club Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-17T06:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-09-11T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-beck-2027-montreal-z7r9jz1aaasqa",
@@ -494779,7 +495373,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -494814,7 +495408,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAsqA",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Alternative"
   },
   {
     "id": "tm-turnpike-troubadours-2027-oklahoma-city-vvg1yz_blkfcj0",
@@ -494832,7 +495427,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494868,7 +495463,25 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_blKFcj0",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale Offer",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Promoter Presale Offer",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale Offers",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-turnpike-troubadours-2027-the-woodlands-g5diz_bkiwj4x",
@@ -494886,7 +495499,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494922,7 +495535,44 @@
     "ticketmaster_discovery_event_id": "G5dIZ_bKiwj4X",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Support Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Turnpike Troubadours Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Huntsman Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Woodforest Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",
@@ -494940,7 +495590,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494976,7 +495626,40 @@
     "ticketmaster_discovery_event_id": "1AyZk4zGkdC6pZh",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Caesars Rewards Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Radio Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Social Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-air-supply-2027-prior-lake-vv1akzkp7gkeln1hm",
@@ -494994,7 +495677,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495030,7 +495713,36 @@
     "ticketmaster_discovery_event_id": "vv1AkZkp7Gkeln1hM",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Mystic Email Presale",
+        "start": "2026-12-16T17:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Social Media Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-03-27T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-hershey-vv17fz_bgkbrepqh",
@@ -495048,7 +495760,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-hershey-pennsylvania-05-04-2027/event/0200658EAF0966BC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495084,7 +495796,38 @@
     "ticketmaster_discovery_event_id": "vv17FZ_bGkBRepQH",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-28T02:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-spartanburg-g5evz_brq6u2e",
@@ -495102,7 +495845,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-50-years-spartanburg-south-carolina-05-09-2027/event/2D00658BDD1CD3E7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495138,7 +495881,25 @@
     "ticketmaster_discovery_event_id": "G5eVZ_bRq6u2E",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-north-charleston-g5evz_bowki49",
@@ -495156,7 +495917,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-north-charleston-south-carolina-05-11-2027/event/2D0065883D1AC557",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495192,7 +495953,26 @@
     "ticketmaster_discovery_event_id": "G5eVZ_bOWki49",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-columbia-g5evz_bncdmgr",
@@ -495210,7 +495990,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-columbia-south-carolina-05-12-2027/event/2D00658A8EEF732F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495246,7 +496026,25 @@
     "ticketmaster_discovery_event_id": "G5eVZ_bnCDMGR",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Promoter Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale - Internet Only!!",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-bethlehem-vv17fz_bgkmjhju4",
@@ -495264,7 +496062,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-08-2027/event/0200658B9CF1CD95",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495300,7 +496098,43 @@
     "ticketmaster_discovery_event_id": "vv17FZ_bGkmjHjU4",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Fan Club Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "First Access Membership Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "St. Luke's University HN Presale",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Wind Creek Event Center Presale",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-bethlehem-vv17fz_bgkmxpwsa",
@@ -495318,7 +496152,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-09-2027/event/0200658BA25BDCC5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495354,7 +496188,43 @@
     "ticketmaster_discovery_event_id": "vv17FZ_bGkmxpWSA",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Fan Club Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "First Access Membership Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "St. Luke's University HN Presale",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Wind Creek Event Center Presale",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-foreigner-2027-atlantic-city-vv17fz_bgki6vj_x",
@@ -495372,7 +496242,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-atlantic-city-new-jersey-07-11-2027/event/0200658B07D2667E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495408,6 +496278,38 @@
     "ticketmaster_discovery_event_id": "vv17FZ_bGki6VJ_X",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Hard Rock Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-07-05T02:00:00Z"
+      }
+    ]
   }
 ]

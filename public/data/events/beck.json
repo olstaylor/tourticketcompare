@@ -1782,7 +1782,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1817,6 +1817,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAsqA",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Alternative"
   }
 ]

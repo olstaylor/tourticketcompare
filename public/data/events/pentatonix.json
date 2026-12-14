@@ -2007,7 +2007,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-san-diego-california-12-20-2026/event/0A0064FA21D5253A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2060,11 +2060,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184448",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184448/Pentatonix-tickets-Sun-Dec-20-2026-Viejas-Arena-At-Aztec-Bowl",
     "presales": [
-      {
-        "name": "VIP Packages Public Onsale",
-        "start": "2026-08-14T17:00:00Z",
-        "end": "2026-12-14T06:00:00Z"
-      },
       {
         "name": "Official Platinum Onsale",
         "start": "2026-08-14T17:00:00Z",

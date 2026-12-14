@@ -600,7 +600,10 @@ Date.now = realNow;
     "real data: with the flag on, an eligible event is indexable exactly when its key is in the pilot or a staged batch",
     eligible.every((decision) => eventPageIndexingDecision(decision, { EVENT_PAGES_INDEXING: "pilot" }).indexable === pilotKeys.has(decision.key))
   );
-  assert("real data: every pilot key names exactly one event", policy.EVENT_INDEXING_PILOT_KEYS.every((key) => eventPages.buildEventKeyIndex(events).byKey.has(key)));
+  // A frozen pilot member whose event the owner removed and tombstoned is retired (never replaced), as for staged batches.
+  const retiredIds = new Set(readJson("data/deleted-events.json").deleted_events.map((entry) => entry.id));
+  const retiredPilotKeys = new Set((readJson("data/event-indexing-pilot.json").members || []).filter((member) => retiredIds.has(member.event_id)).map((member) => member.key));
+  assert("real data: every pilot key names exactly one event (or is retired by tombstone)", policy.EVENT_INDEXING_PILOT_KEYS.every((key) => retiredPilotKeys.has(key) || eventPages.buildEventKeyIndex(events).byKey.has(key)));
 }
 
 // ─── pre-pilot data integrity (2026-09-27 cleanup) ──────────────────────────

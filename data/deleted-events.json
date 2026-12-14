@@ -441,6 +441,166 @@
       "timezone": "Europe/London",
       "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed on owner approval 2026-12-14 after weekend audit. Its indexing key 60c8b214130615f5 stays in the frozen batch record and is retired, not replaced.",
       "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "alex-warren",
+      "id": "tm-alex-warren-2027-exeter-g5vhz_3je-wlb",
+      "ticketmaster_discovery_event_id": "G5vHZ_3JE-wlB",
+      "ticketmaster_event_id": "1F006529A7872AFA",
+      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "mariah-carey",
+      "id": "tm-mariah-carey-2027-exeter-g5vhz_f0acb90",
+      "ticketmaster_discovery_event_id": "G5vHZ_f0ACb90",
+      "ticketmaster_event_id": "1F006549053985E4",
+      "reason": "Transport add-on, not concert admission (\"Mariah Carey Transport\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "fall-out-boy",
+      "id": "tm-fall-out-boy-2027-boston-vv1avzk4ngkenvma1",
+      "ticketmaster_discovery_event_id": "vv1AvZk4NGkeNvMA1",
+      "ticketmaster_event_id": "01006563A307714A",
+      "reason": "Premium package (\"Platinum Tickets\"), not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "james-blunt",
+      "id": "tm-james-blunt-2027-gloucestershire-16mzk4yjeza8ddu2",
+      "ticketmaster_discovery_event_id": "16MZk4YJeZA8ddu2",
+      "ticketmaster_event_id": "37006570982F22CE",
+      "reason": "Bus add-on, not concert admission (\"- Bus\"). Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "five-finger-death-punch",
+      "id": "tm-five-finger-death-punch-2027-amsterdam-z698xzbpz1kaijyjk",
+      "ticketmaster_discovery_event_id": "Z698xZbpZ1kaIjYjK",
+      "ticketmaster_event_id": "268730713",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "brandi-carlile",
+      "id": "tm-brandi-carlile-2027-amsterdam-z698xzbpz1kas-kos",
+      "ticketmaster_discovery_event_id": "Z698xZbpZ1kAs-kOs",
+      "ticketmaster_event_id": "171846831",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "megadeth",
+      "id": "tm-megadeth-2027-amsterdam-z698xzbpz1kf9p_-z",
+      "ticketmaster_discovery_event_id": "Z698xZbpZ1kF9P_-Z",
+      "ticketmaster_event_id": "217959840",
+      "reason": "Sky Lounge hospitality product, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows (sweep of upcoming rows). Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "tyla",
+      "id": "tm-tyla-2026-las-vegas-17ayv0g629nf-rw",
+      "ticketmaster_discovery_event_id": "17AYv0G629nF-rw",
+      "ticketmaster_event_id": "170064F5EA2217B2",
+      "venue": "Fontainebleau Las Vegas",
+      "datetime_iso": "2026-12-20T05:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-torrensville-177yv0g61te6f3g",
+      "ticketmaster_discovery_event_id": "177Yv0G61Te6F3G",
+      "ticketmaster_event_id": "130064AFC21C848C",
+      "venue": "Thebarton Theatre",
+      "datetime_iso": "2027-01-26T08:45:00Z",
+      "timezone": "Australia/Adelaide",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-west-melbourne-177yv0g61tqsnpg",
+      "ticketmaster_discovery_event_id": "177Yv0G61TqsnPG",
+      "ticketmaster_event_id": "130064AFDDC6A94C",
+      "venue": "Festival Hall Melbourne",
+      "datetime_iso": "2027-01-28T07:00:00Z",
+      "timezone": "Australia/Melbourne",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "beartooth",
+      "id": "tm-beartooth-2027-brisbane-177yv0g61drwqfa",
+      "ticketmaster_discovery_event_id": "177Yv0G61DRwqFa",
+      "ticketmaster_event_id": "130064AEEFC9D209",
+      "venue": "The Fortitude Music Hall",
+      "datetime_iso": "2027-01-31T08:00:00Z",
+      "timezone": "Australia/Brisbane",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "dylan-scott",
+      "id": "tm-dylan-scott-2027-park-city-vv17bz_3gkmnbnzl",
+      "ticketmaster_discovery_event_id": "vv17bZ_3GkmnBnZL",
+      "ticketmaster_event_id": "0600652BAAEAA01F",
+      "venue": "Heartland Credit Union Arena",
+      "datetime_iso": "2027-02-21T01:30:00Z",
+      "timezone": "America/Chicago",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwqpcc",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWqpCC",
+      "ticketmaster_event_id": "170062F0FD75638E",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-18T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwrkco",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWrkCo",
+      "ticketmaster_event_id": "170062F0FD786391",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-19T04:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "barry-manilow",
+      "id": "tm-barry-manilow-2026-las-vegas-17ayvxg62dwlkck",
+      "ticketmaster_discovery_event_id": "17AYvxG62dWLkCK",
+      "ticketmaster_event_id": "170062F0FD7C6393",
+      "venue": "Westgate Las Vegas International Theater",
+      "datetime_iso": "2026-12-20T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "charli-xcx",
+      "id": "tm-charli-xcx-2027-glasgow-1auzkftgkez7jxt",
+      "ticketmaster_discovery_event_id": "1AUZkftGkez7Jxt",
+      "ticketmaster_event_id": "36006529B81268A9",
+      "reason": "Venue Premium hospitality listing, not general concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows. Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "grupo-frontera",
+      "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
+      "ticketmaster_discovery_event_id": "G5dIZ_9LnIuyw",
+      "ticketmaster_event_id": "3A006577EAA0DE72",
+      "reason": "VIP DECK add-on, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows. Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
+      "deleted_at": "2026-12-14"
     }
   ]
 }

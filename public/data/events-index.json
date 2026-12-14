@@ -46208,18 +46208,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-katseye-2026-ciudad-de-mexico-17azv0g61m2a3xe",
-    "artist_slug": "katseye",
-    "artist_name": "KATSEYE",
-    "country": "Mexico",
-    "city": "Ciudad de México",
-    "venue": "Palacio de los Deportes",
-    "datetime_iso": "2027-11-29T02:00:00Z",
-    "timezone": "America/Mexico_City",
-    "tour_name": "THE WILDWORLD TOUR",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-ricky-martin-2026-thackerville-z7r9jz1a7jax9",
     "artist_slug": "ricky-martin",
     "artist_name": "Ricky Martin",
@@ -75896,18 +75884,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-foo-fighters-2027-boston-vv1avzk4mgkehpqrv",
-    "artist_slug": "foo-fighters",
-    "artist_name": "Foo Fighters",
-    "country": "United States Of America",
-    "city": "Boston",
-    "venue": "Fenway Park",
-    "datetime_iso": "2027-07-27T21:00:00Z",
-    "timezone": "America/New_York",
-    "tour_name": "TAKE COVER TOUR 2027 - Platinum Tickets",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-foo-fighters-2027-missoula-g5vzz_9dtry6o",
     "artist_slug": "foo-fighters",
     "artist_name": "Foo Fighters",
@@ -78137,18 +78113,6 @@
     "datetime_iso": "2027-04-18T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "RIDE LONESOME TOUR",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-beck-2027-montreal-1kg8vpooga1bhwj",
-    "artist_slug": "beck",
-    "artist_name": "Beck",
-    "country": "Canada",
-    "city": "Montreal",
-    "venue": "Wilfrid-Pelletier",
-    "datetime_iso": "2027-04-19T23:30:00Z",
-    "timezone": "America/Montreal",
-    "tour_name": "RIDE LONESOME TOUR - Sièges platine officiels",
     "status": "on-sale"
   },
   {

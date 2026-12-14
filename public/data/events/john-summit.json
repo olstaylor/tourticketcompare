@@ -1798,11 +1798,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8204658",
-        "url": "https://www.ticketnetwork.com/en/p/8204658",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8204658",
@@ -1822,7 +1822,7 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_2TeSLQM",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8204658",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8204658/John-Summit-tickets-Sat-Dec-12-2026-Los-Angeles-Memorial-Coliseum",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -2018,7 +2018,7 @@
         "event_id": "8310401",
         "url": "https://www.ticketnetwork.com/en/p/8310401",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2091,7 +2091,7 @@
         "event_id": "8310402",
         "url": "https://www.ticketnetwork.com/en/p/8310402",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2171,7 +2171,7 @@
         "event_id": "8310259",
         "url": "https://www.ticketnetwork.com/en/p/8310259",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2252,7 +2252,7 @@
         "event_id": "8310113",
         "url": "https://www.ticketnetwork.com/en/p/8310113",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2324,7 +2324,7 @@
         "event_id": "8310405",
         "url": "https://www.ticketnetwork.com/en/p/8310405",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

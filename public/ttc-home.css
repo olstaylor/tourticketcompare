@@ -409,7 +409,7 @@
 .ttc-home .hero-search-input{min-height:56px;padding:0 18px;border:1.5px solid var(--ttc-border-strong);border-radius:var(--ttc-radius);font:600 1rem var(--ttc-font-ui);background:#fff}
 #ttc-main .hero-search-submit,.ttc-home .hero-search-submit{min-height:56px;background:var(--ttc-accent);color:#fff;border:1px solid var(--ttc-accent-hover);box-shadow:0 3px 0 var(--ttc-accent-hover),0 10px 22px -12px rgba(166,62,34,.85)}
 #ttc-main .hero-search-submit:hover,#ttc-main .hero-search-submit:focus-visible,.ttc-home .hero-search-submit:hover,.ttc-home .hero-search-submit:focus-visible{background:var(--ttc-accent-hover);border-color:var(--ttc-accent-hover)}
-@media(max-width:620px){.ttc-home .hero-panel{padding:32px 20px 28px}.ttc-home .hero-title{font-size:2.7rem}.ttc-home .hero-search-form{grid-template-columns:1fr}.ttc-home .hero-search-submit{width:100%}}
+@media (max-width:620px){.ttc-home .hero-panel{padding:32px 20px 28px}.ttc-home .hero-title{font-size:2.7rem}.ttc-home .hero-search-form{grid-template-columns:1fr}.ttc-home .hero-search-submit{width:100%}}
 
 /* Compact homepage (2026-09-24): search and results first, one-line artist
    rows, title-only guide links, explainer folded into one <details>. */
@@ -451,7 +451,7 @@
 .ttc-home .home-about .trust-section h2{font-size:1.15rem;margin-bottom:8px}
 .ttc-home .home-about .trust-section p+p{margin-top:8px}
 .ttc-home .home-about .action-row{margin-top:14px}
-@media(max-width:620px){
+@media (max-width:620px){
   .ttc-home .hero-panel{padding:22px 16px 20px}
   .ttc-home .hero-title{font-size:2.05rem}
   .ttc-home .hero-subcopy{font-size:1rem}
@@ -488,13 +488,13 @@
 .ttc-home .tile { background: #fff; }
 .ttc-home .tile-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .ttc-home .home-trust-line { padding-inline: 20px; }
-@media(max-width:620px) {
+@media (max-width:620px) {
   .ttc-home .hero-title { font-size: clamp(2.3rem, 10vw, 3.2rem); }
   .ttc-home .hero-subcopy { font-size: 1rem; }
   .ttc-home .home-section { padding: 28px 10px; }
   .ttc-home .tile-list { grid-template-columns: minmax(0, 1fr); }
 }
-@media(min-width:621px) and (max-width:920px) { .ttc-home .tile-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width:621px) and (max-width:920px) { .ttc-home .tile-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .ttc-hd__in { height: 72px; }
 .ttc-home .hero-search-input:focus-visible, .ttc-home .hero-search-submit:focus-visible { outline: 3px solid #e8ba87; outline-offset: 4px; }
-@media(max-width:620px) { .ttc-hd__in { height: 64px; } }
+@media (max-width:620px) { .ttc-hd__in { height: 64px; } }

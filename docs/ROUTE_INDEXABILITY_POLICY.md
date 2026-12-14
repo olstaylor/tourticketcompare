@@ -418,7 +418,10 @@ that record. A member that is cancelled, postponed, passes, loses coverage or
 becomes ambiguous drops out of indexing and discovery on the next render and
 is **never replaced**; it stays in the record so the original cohort can be
 reconstructed. Growing, shrinking or swapping the cohort is a new, reviewed
-experiment, not maintenance. No automation may set the flag or touch the list.
+experiment, not maintenance. A member whose event the owner removes and tombstones in
+`data/deleted-events.json` (a non-concert or wrong row) is retired the same way:
+its key stays in the record, is never replaced, and the audit and cohort test
+skip it instead of failing. No automation may set the flag or touch the list.
 
 **Discovery.** `/sitemaps/events.xml` (a segment of `/sitemap-index.xml`, and
 part of `/sitemap.xml`) lists exactly the active pilot, once each; its

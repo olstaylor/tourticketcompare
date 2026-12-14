@@ -374,7 +374,7 @@
           var checked = low && Date.parse(low.checked_at);
           if (low && typeof low.amount === "number" && low.currency && low.provider && isFinite(checked)) {
             var minutes = Math.max(0, Math.round((Date.now() - checked) / 60000));
-            var age = minutes < 60 ? "under an hour ago" : (minutes < 2880 ? Math.round(minutes / 60) + " hours ago" : Math.round(minutes / 1440) + " days ago");
+            var age = minutes < 60 ? "under an hour ago" : (minutes < 2880 ? (function (h) { return h + (h === 1 ? " hour ago" : " hours ago"); })(Math.round(minutes / 60)) : Math.round(minutes / 1440) + " days ago");
             var amount = low.currency + " " + (low.amount % 1 === 0 ? String(low.amount) : low.amount.toFixed(2));
             var note = document.createElement("span");
             note.className = "muted";

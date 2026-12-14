@@ -428,7 +428,8 @@ async function selfTest() {
   check(calls[0].url === TOKEN_URL && form.get("grant_type") === "urn:ietf:params:oauth:grant-type:jwt-bearer" && form.get("assertion").split(".").length === 3, "token request uses the JWT bearer grant");
   const queryCalls = calls.slice(1).map((call) => ({ ...JSON.parse(call.init.body), auth: call.init.headers.Authorization, url: call.url, method: call.init.method }));
   check(queryCalls.every((q) => q.method === "POST" && q.url === QUERY_URL && q.auth === `Bearer ${TOKEN}` && q.type === "web" && q.rowLimit === 1000 && q.startDate === "2026-09-16" && q.endDate === "2026-10-13"), "queries are bearer-authorised web queries over the window");
-  check(fetched.pages.length === 5000 && queryCalls.filter((q) => q.dimensions[0] === "page").map((q) => q.startRow).join() === "0,1000,2000,3000,4000", "pages stop at 5000 rows");
+  check(fetched.pages.length === 5000 && queryCalls.filter((q) => q.dimensions[0] === "page" && !q.scope).map((q) => q.startRow).join() === "0,1000,2000,3000,4000", "pages stop at 5000 rows");
+  check(fetched.aiPages.length === 5000 && queryCalls.filter((q) => q.scope === "generativeAi").every((q) => q.dimensions[0] === "page" && q.type === "web"), "AI pages are the page pull with scope generativeAi");
   check(fetched.queries.length === 1003 && queryCalls.filter((q) => q.dimensions[0] === "query").map((q) => q.startRow).join() === "0,1000", "queries page until a short page");
   for (const [status, step] of [[401, TOKEN_URL], [403, QUERY_URL]]) {
     const failFetch = async (url, init) => (url === step ? { ok: false, status, json: async () => ({ error: `body with ${TOKEN}` }) } : mockFetch(url, init));

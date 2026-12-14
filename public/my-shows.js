@@ -28,7 +28,7 @@
     var t = Date.parse(iso);
     if (!isFinite(t)) return "";
     var m = Math.max(0, Math.round((Date.now() - t) / 60000));
-    return m < 60 ? "under an hour ago" : (m < 2880 ? Math.round(m / 60) + " hours ago" : Math.round(m / 1440) + " days ago");
+    return m < 60 ? "under an hour ago" : (m < 2880 ? (function (h) { return h + (h === 1 ? " hour ago" : " hours ago"); })(Math.round(m / 60)) : Math.round(m / 1440) + " days ago");
   }
   // Show dates use the venue's timezone, as the artist card does; the saved-at
   // date (no timezone given) uses the visitor's own.

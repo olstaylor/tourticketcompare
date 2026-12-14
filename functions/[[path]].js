@@ -9867,8 +9867,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261214a" defer></script>',
-    '<script src="/shell.js?v=20261214a" defer></script>'
+    '<script src="/app.js?v=20261214b" defer></script>',
+    '<script src="/shell.js?v=20261214b" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.
@@ -9895,7 +9895,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
   if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261214g" defer></script></body>`);
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261214h" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

@@ -1565,11 +1565,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980237",
-        "url": "https://www.ticketnetwork.com/en/p/7980237",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7980237",
@@ -1582,7 +1582,7 @@
     "ticketmaster_discovery_event_id": "G5vzZ_1w63kAm",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980237",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980237/Beartooth-tickets-Sun-Dec-13-2026-The-Union-Event-Center",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1642,7 +1642,7 @@
         "event_id": "7980239",
         "url": "https://www.ticketnetwork.com/en/p/7980239",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1716,7 +1716,7 @@
         "event_id": "7980240",
         "url": "https://www.ticketnetwork.com/en/p/7980240",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1798,7 +1798,7 @@
         "event_id": "7980241",
         "url": "https://www.ticketnetwork.com/en/p/7980241",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2164,7 +2164,7 @@
         "event_id": "7980238",
         "url": "https://www.ticketnetwork.com/en/p/7980238",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

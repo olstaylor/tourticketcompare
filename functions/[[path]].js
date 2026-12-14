@@ -7806,7 +7806,14 @@ function renderArtistGlanceHtml(shows, cheapestRows) {
     ["Cities", String(cities.size)]
   ];
   if (pick && amount) {
-    cells.push(["Lowest listed", `${escapeHtml(amount)} <span class="glance-note">on ${escapeHtml(pick.lane.name)}</span>`, true]);
+    const showForPick = shows.find((show) => String(show.id || "") === String(pick.row.showId));
+    const when = formatShowDateServer(pick.row.datetimeISO, pick.row.timezone);
+    const where = showForPick?.city ? `, ${showForPick.city}` : "";
+    cells.push([
+      "Lowest listed on any date",
+      `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(`${pick.lane.name}, ${when}${where}`)}</span>`,
+      true
+    ]);
     cells.push(["Last checked", checkedTimeHtml(pick.lane.fetchedAt, formatServerSnapshotTime(pick.lane.fetchedAt), true), true]);
   }
   return `<dl class="glance">${cells

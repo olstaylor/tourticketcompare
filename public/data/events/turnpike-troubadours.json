@@ -376,7 +376,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -412,7 +412,25 @@
     "ticketmaster_discovery_event_id": "vvG1YZ_blKFcj0",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale Offer",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Promoter Presale Offer",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale Offers",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-turnpike-troubadours-2027-the-woodlands-g5diz_bkiwj4x",
@@ -430,7 +448,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -466,7 +484,44 @@
     "ticketmaster_discovery_event_id": "G5dIZ_bKiwj4X",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Support Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Turnpike Troubadours Presale",
+        "start": "2026-12-16T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Huntsman Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      },
+      {
+        "name": "Woodforest Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",
@@ -484,7 +539,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -520,6 +575,39 @@
     "ticketmaster_discovery_event_id": "1AyZk4zGkdC6pZh",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Caesars Rewards Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Radio Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Social Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      }
+    ]
   }
 ]

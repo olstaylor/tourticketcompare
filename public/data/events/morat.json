@@ -2109,7 +2109,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2144,7 +2144,12 @@
     },
     "ticketmaster_discovery_event_id": "1AdjZ_bGkmMH4y6",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG PRESENTS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   },
   {
     "id": "tm-morat-2027-amsterdam-z698xzbpz16vb4zp-a",
@@ -2162,8 +2167,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/morat-tickets/1615025845?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-14",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1615025845",

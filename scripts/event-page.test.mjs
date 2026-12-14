@@ -295,7 +295,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   // Revenue-per-visitor test 1 (2026-10-23): the cheapest listed price as a
   // button right under the lead, above the card, with its own cta_location.
   const answer = meta(page.html, /(<section[^>]*aria-labelledby="eventAnswerTitle"[\s\S]*?<\/section>)/);
-  assert(answer && mainOf(page.html).indexOf("eventAnswerTitle") < mainOf(page.html).indexOf("eventTicketsTitle"), "a priced date opens with its cheapest-price answer, above the card");
+  assert(answer && mainOf(page.html).indexOf("eventAnswerTitle") < mainOf(page.html).indexOf(`id="eventTicketsTitle"`), "a priced date opens with its cheapest-price answer, above the card");
   assert(/Cheapest listed price for this date/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
   const sentence = meta(page.html, /(<p class="lead event-price-sentence"[\s\S]*?<\/p>)/);
   assert(sentence && /lowest listed starting price we have is USD\s+182/.test(text(sentence)) && /Vivid Seats/.test(text(sentence)) && /checked .* UTC/.test(text(sentence)) && !/cheapest|save/i.test(text(sentence)), `a priced date states one dated, attributed price in plain words (got ${text(sentence || "").slice(0, 200)})`);

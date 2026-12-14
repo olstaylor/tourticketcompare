@@ -11,7 +11,7 @@
 (function () {
   "use strict";
 
-  if (!document.querySelector("[data-price-history]")) return;
+  if (!document.querySelector("[data-price-history], form[data-price-alert-interest]")) return;
 
   // Clone the page's single interest form into this panel, bound to this
   // card's artist and event. Returns null when the page carries no template.

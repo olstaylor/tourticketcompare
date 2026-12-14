@@ -86,15 +86,15 @@ export async function fetchAccessToken(account, { fetchImpl = globalThis.fetch, 
   return token;
 }
 
-async function queryDimension(dimension, { token, window, fetchImpl }) {
+async function queryDimension(dimension, { token, window, fetchImpl, scope = null }) {
   const rows = [];
   for (let startRow = 0; startRow < MAX_ROWS; startRow += ROW_LIMIT) {
     const res = await fetchImpl(QUERY_URL, {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ ...window, dimensions: [dimension], type: "web", rowLimit: ROW_LIMIT, startRow })
+      body: JSON.stringify({ ...window, dimensions: [dimension], type: "web", ...(scope ? { scope } : {}), rowLimit: ROW_LIMIT, startRow })
     });
-    if (!res.ok) throw new Error(`Search Console ${dimension} query failed (HTTP ${res.status})`);
+    if (!res.ok) throw new Error(`Search Console ${dimension}${scope ? ` (${scope})` : ""} query failed (HTTP ${res.status})`);
     let page;
     try {
       page = (await res.json())?.rows || [];
@@ -108,7 +108,11 @@ async function queryDimension(dimension, { token, window, fetchImpl }) {
 }
 
 /**
- * { pages, queries, window } for the domain property. `json` is the
+ * { pages, queries, aiPages, window } for the domain property. `aiPages` is the
+ * same page pull with `scope: "generativeAi"` (added by Google 2026-12-09):
+ * clicks and impressions from AI Overviews and AI Mode only, data from
+ * 2026-05-18, no position. A page missing from it had too few AI impressions
+ * to report, not none. `json` is the
  * service-account key (the GSC_SERVICE_ACCOUNT_JSON value).
  */
 export async function fetchSearchConsole(json, { fetchImpl = globalThis.fetch, now = Date.now() } = {}) {
@@ -117,5 +121,6 @@ export async function fetchSearchConsole(json, { fetchImpl = globalThis.fetch, n
   const window = reportWindow(now);
   const pages = await queryDimension("page", { token, window, fetchImpl });
   const queries = await queryDimension("query", { token, window, fetchImpl });
-  return { pages, queries, window };
+  const aiPages = await queryDimension("page", { token, window, fetchImpl, scope: "generativeAi" });
+  return { pages, queries, aiPages, window };
 }

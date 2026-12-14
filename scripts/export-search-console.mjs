@@ -34,7 +34,14 @@ function table(title, rows, limit) {
   return lines.join("\n");
 }
 
-export function renderExport({ pages, queries, window }, generatedAt = new Date().toISOString()) {
+function aiTable(rows, limit) {
+  const top = topRows(rows, limit);
+  const lines = [`## Pages in Google AI features (top ${top.length} of ${rows.length} by clicks)`, "", "AI Overviews and AI Mode only (\`scope: generativeAi\`). Google returns no position here, and a page missing from this table had too few AI impressions to report, not none.", "", "| Clicks | Impressions | CTR | Key |", "|---:|---:|---:|---|"];
+  for (const r of top) lines.push(`| ${r.clicks} | ${r.impressions} | ${pct(r.ctr)} | ${cell(r.key)} |`);
+  return lines.join("\n");
+}
+
+export function renderExport({ pages, queries, aiPages = [], window }, generatedAt = new Date().toISOString()) {
   const sum = (rows, k) => rows.reduce((s, r) => s + r[k], 0);
   return [
     `# ${ISSUE_TITLE}`,
@@ -46,6 +53,8 @@ export function renderExport({ pages, queries, window }, generatedAt = new Date(
     table("Pages", pages, TOP_PAGES),
     "",
     table("Queries", queries, TOP_QUERIES),
+    "",
+    aiTable(aiPages, TOP_PAGES),
     ""
   ].join("\n");
 }
@@ -77,7 +86,8 @@ async function selfTest() {
     { key: "mid", clicks: 1, impressions: 80, ctr: 0.0125, position: 9 }
   ];
   assert.deepEqual(topRows(rows, 2).map((r) => r.key), ["top", "mid"], "ranks by clicks then impressions");
-  const md = renderExport({ pages: rows, queries: rows, window: { startDate: "2026-10-01", endDate: "2026-10-28" } }, "t");
+  const md = renderExport({ pages: rows, queries: rows, aiPages: rows, window: { startDate: "2026-10-01", endDate: "2026-10-28" } }, "t");
+  assert.ok(md.includes("Pages in Google AI features") && md.includes("| 9 | 100 | 9.00% | top |"), "AI page table, without position");
   assert.ok(md.includes("a \\| b"), "pipes in keys are escaped");
   assert.ok(md.includes("| 9 | 100 | 9.00% | 1.0 | top |"), "row format");
   assert.ok(md.includes("2026-10-01 to 2026-10-28"));

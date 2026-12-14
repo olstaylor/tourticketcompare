@@ -70,7 +70,7 @@ Options:
 Environment (test and send modes):
   RESEND_API_KEY        Resend API key
   ALERT_EMAIL_FROM      From header, e.g. "TourTicketCompare <alerts@tourticketcompare.com>"
-  ALERT_POSTAL_ADDRESS  Sender postal address printed in every email
+  ALERT_POSTAL_ADDRESS  Sender postal address printed in every email (optional for date alerts)
   ALERT_REPLY_TO        Optional Reply-To address
 
 Environment (all modes except --self-test):
@@ -255,7 +255,10 @@ export function buildEmail({ artist, dates, token, postalAddress, now = Date.now
 
 // ── Sending ────────────────────────────────────────────────────────────────
 
-export function readSendConfig(env = process.env) {
+// requirePostal: the weekly digest and outreach need a postal address; date
+// alerts (double opt-in, requested by the recipient) and price alerts do not
+// (owner decision 2026-12-14). The address is printed whenever it is set.
+export function readSendConfig(env = process.env, { requirePostal = true } = {}) {
   const config = {
     apiKey: String(env.RESEND_API_KEY || "").trim(),
     from: String(env.ALERT_EMAIL_FROM || "").trim(),
@@ -265,7 +268,7 @@ export function readSendConfig(env = process.env) {
   const missing = [
     ["RESEND_API_KEY", config.apiKey],
     ["ALERT_EMAIL_FROM", config.from],
-    ["ALERT_POSTAL_ADDRESS", config.postalAddress]
+    ...(requirePostal ? [["ALERT_POSTAL_ADDRESS", config.postalAddress]] : [])
   ].filter(([, v]) => !v).map(([k]) => k);
   if (missing.length) throw new Error(`Sending needs ${missing.join(", ")}. Nothing was sent.`);
   return config;
@@ -360,7 +363,7 @@ async function run(options) {
   const repo = await readRepoData();
 
   if (options.mode === "test") {
-    const config = readSendConfig();
+    const config = readSendConfig(process.env, { requirePostal: false });
     const state = await readSubscriberState(options);
     const plan = planAlerts({ ...state, ...repo });
     const slug = options.artist || plan.due[0]?.artist.slug;
@@ -381,7 +384,7 @@ async function run(options) {
     return;
   }
 
-  const config = readSendConfig();
+  const config = readSendConfig(process.env, { requirePostal: false });
   await runD1([...EMAIL_ALERT_SCHEMA_STATEMENTS], options);
   const plan = planAlerts({ ...(await readSubscriberState(options)), ...repo });
   printPlan(plan, options.limit);
@@ -507,6 +510,8 @@ function selfTest() {
   assert.throws(() => parseD1Results('[{"Total queries executed":2,"success":true}]', 2), /Expected 2/, "an import-style summary is rejected, not read as rows");
   assert.equal(sqlString("o'brien@x.test"), "'o''brien@x.test'");
   assert.throws(() => readSendConfig({}), /RESEND_API_KEY, ALERT_EMAIL_FROM, ALERT_POSTAL_ADDRESS/);
+  assert.equal(readSendConfig({ RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }, { requirePostal: false }).postalAddress, "", "date alerts send without a postal address");
+  assert.throws(() => readSendConfig({ RESEND_API_KEY: "k", ALERT_EMAIL_FROM: "a <a@b.test>" }), /ALERT_POSTAL_ADDRESS/, "the digest still requires one");
   assert.equal(parseArgs([]).mode, "preview");
   assert.throws(() => parseArgs(["--mode", "test"]), /--test-to/);
   assert.throws(() => parseArgs(["--mode", "blast"]), /Unknown --mode/);

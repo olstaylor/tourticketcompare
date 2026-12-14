@@ -2870,6 +2870,20 @@ function renderHomepagePriceAnswers(route, catalog, events, env) {
   return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}</section>`;
 }
 
+// What the site does, right under the search: each card links to a page where
+// the feature already works. No claims about prices, only where to find things.
+function renderHomepageFeaturesHtml() {
+  const cards = [
+    ["Compare sellers side by side", "Each date lines up the ticket sites, with listed prices and the time they were checked where available.", "/compare-concert-ticket-prices", "See how it compares"],
+    ["Price history and drop alerts", "Open any artist or show to see how listed prices have moved, and ask for an email if one drops.", "/artists", "Pick an artist"],
+    ["On sale this week", "Presales and general sales opening soon, in each venue's local time.", "/on-sale", "See what is on sale"],
+    ["Save the shows you want", "Keep a short list of dates in this browser and come back to check them.", "/my-shows", "Open My shows"]
+  ];
+  return `<section class="home-features" aria-labelledby="homeFeaturesTitle"><h2 id="homeFeaturesTitle" class="sr-only">What you can do here</h2><ul class="home-features__list">${cards
+    .map(([title, body, href, label]) => `<li><h3>${escapeHtml(title)}</h3><p>${escapeHtml(body)}</p><a class="text-link" href="${href}">${escapeHtml(label)}</a></li>`)
+    .join("")}</ul></section>`;
+}
+
 // Home "Top artists of 2026" (redesign step 2): ranked ONLY by how many 2026
 // dates we track (past and upcoming), and the page says so. Not sales, streams
 // or charts. No prices here: each artist page owns its own dated prices.
@@ -9715,7 +9729,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   // second. Search and its results sit in the hero; the artist list is compact;
   // the explainer copy is kept, word for word, in one closed <details> at the
   // foot so it stays in the HTML without pushing the lists down the page.
-  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" aria-label="Search by artist, city, country, venue, or tour" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form></div><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section></section>${renderHomepagePriceAnswers(route, catalog, events, env)}${renderHomepageTopArtists(catalog, events)}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
+  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" aria-label="Search by artist, city, country, venue, or tour" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form></div><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section></section>${renderHomepageFeaturesHtml()}${renderHomepagePriceAnswers(route, catalog, events, env)}${renderHomepageTopArtists(catalog, events)}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
     "All artists",
     HOME_PRIMARY_CTA_HREF,
     "text-link"

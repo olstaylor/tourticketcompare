@@ -202,3 +202,9 @@ body .jump{margin:0 0 var(--s5)}
 .ttc-search button{min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--accent);color:#fff;font:700 .95rem var(--body);cursor:pointer}
 .ttc-search--menu{display:none}
 @media(max-width:920px){.ttc-nav[data-open] .ttc-search--menu{display:flex;padding:var(--s2,8px) 0}.ttc-search--menu input{flex:1;width:auto}}
+/* Home: what you can do here */
+.home-features{margin:var(--s5,24px) 0}
+.home-features__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s3,12px)}
+.home-features__list li{background:var(--paper);border-radius:12px;box-shadow:var(--shadow);padding:var(--s4,16px);display:flex;flex-direction:column;gap:var(--s2,8px)}
+.home-features__list h3{margin:0;font-size:1.05rem}
+.home-features__list p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}

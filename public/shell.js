@@ -374,7 +374,7 @@
           var checked = low && Date.parse(low.checked_at);
           if (low && typeof low.amount === "number" && low.currency && low.provider && isFinite(checked)) {
             var minutes = Math.max(0, Math.round((Date.now() - checked) / 60000));
-            var age = minutes < 60 ? "under an hour ago" : (minutes < 2880 ? Math.round(minutes / 60) + " hours ago" : Math.round(minutes / 1440) + " days ago");
+            var age = minutes < 60 ? "under an hour ago" : (minutes < 2880 ? (function (h) { return h + (h === 1 ? " hour ago" : " hours ago"); })(Math.round(minutes / 60)) : Math.round(minutes / 1440) + " days ago");
             var amount = low.currency + " " + (low.amount % 1 === 0 ? String(low.amount) : low.amount.toFixed(2));
             var note = document.createElement("span");
             note.className = "muted";
@@ -397,7 +397,7 @@
   // the /my-shows list. Loaded only where one of them exists.
   if (document.querySelector("[data-my-shows]") || (/^\/artists\//.test(window.location.pathname) && document.querySelector("article.show-card[data-event-id]"))) {
     var mine = document.createElement("script");
-    mine.src = "/my-shows.js?v=20261202a";
+    mine.src = "/my-shows.js?v=20261214a";
     mine.defer = true;
     document.body.appendChild(mine);
   }

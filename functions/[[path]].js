@@ -8562,7 +8562,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
       const day = (d) => formatObservationDate(`${d}T00:00:00Z`);
       const now = `${fmt(trend.to.price, site.currency)} on ${day(trend.to.day)}`;
       const then = `${fmt(trend.from.price, site.currency)} on ${day(trend.from.day)}`;
-      const change = trend.direction === "level" ? `about the same as ${then}` : `${trend.direction} ${trend.percent}% from ${then}`;
+      const change = trend.direction === "level" ? `about the same as ${then}` : [trend.direction, `${trend.percent}%`, "from", then].join(" ");
       return `<li>${escapeHtml(`${site.name}: lowest listed price ${now}, ${change}.`)}</li>`;
     })
     .filter(Boolean)

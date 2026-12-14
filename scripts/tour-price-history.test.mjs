@@ -91,6 +91,7 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
   assert.deepEqual([down.direction, down.percent, down.from.price, down.to.price], ["down", 12, 100, 88], "down 12% from the price a week earlier");
   assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 101]]), { now: T }).direction, "level", "under 2% is level");
   assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 130]]), { now: T }).direction, "up");
+  assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 101.5]]), { now: T }).direction, "level", "1.5% is level even though it would round to 2");
   assert.equal(deriveWeekTrend(site([["2026-12-11", 100], ["2026-12-14", 90]]), { now: T }), null, "no recorded day about a week earlier, no trend");
   assert.equal(deriveWeekTrend(site([["2026-12-01", 100], ["2026-12-08", 90]]), { now: T }), null, "a stale latest reading gives no trend");
   assert.equal(deriveWeekTrend({ points: [] }, { now: T }), null);

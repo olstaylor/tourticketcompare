@@ -144,8 +144,9 @@ export function deriveWeekTrend(site, { now = Date.now() } = {}) {
     if (gap >= 6 && gap <= 8 && (!from || Math.abs(gap - 7) < Math.abs(fromGap - 7))) { from = pt; fromGap = gap; }
   }
   if (!from || !(from.price > 0) || !(to.price > 0)) return null;
-  const percent = Math.round(Math.abs(to.price - from.price) / from.price * 100);
-  const direction = percent < 2 ? "level" : to.price < from.price ? "down" : "up";
+  const change = Math.abs(to.price - from.price) / from.price * 100;
+  const direction = change < 2 ? "level" : to.price < from.price ? "down" : "up";
+  const percent = Math.round(change);
   return { from: { day: from.day, price: from.price }, to: { day: to.day, price: to.price }, direction, percent };
 }
 

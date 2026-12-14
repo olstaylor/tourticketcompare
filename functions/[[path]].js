@@ -1345,6 +1345,19 @@ async function resolveRoute(pathname, env) {
     const artistMetaRecord = artistsMeta.find((m) => slugify(m.slug) === presaleMatch[1]) || {};
     const artistEvents = await loadArtistEvents(env, artist.slug);
     const presales = deriveArtistPresales(artistEvents, artist.slug);
+    const priceGuideLive =
+      priceGuideRouteDecision(derivePriceGuide(artistEvents, artist.slug), {
+        registered: priceGuideRegistered(artist.slug),
+        artistEditoriallyIndexable: artistMetaRecord.indexing_status === "indexable_with_substantial_content"
+      }) === "render";
+    // Expired presale page (owner decision 2026-12-14): with no presale window
+    // and no public on-sale still to come, the page has nothing left to say
+    // about buying early, so it 301s to the artist's ticket prices (or the
+    // artist page while no price guide is live). It renders again once the
+    // nightly sync lists a new window or on-sale time.
+    if (!presales.windowCount && !presales.publicOnsales.length) {
+      return { type: "redirect", location: priceGuideLive ? `/artists/${artist.slug}/ticket-prices` : `/artists/${artist.slug}` };
+    }
     return {
       type: "presale",
       path,
@@ -1355,11 +1368,7 @@ async function resolveRoute(pathname, env) {
       artist: { ...artist, indexing_status: artistMetaRecord.indexing_status || "" },
       presales,
       // Linked on the same condition the artist and event pages use.
-      priceGuideLive:
-        priceGuideRouteDecision(derivePriceGuide(artistEvents, artist.slug), {
-          registered: priceGuideRegistered(artist.slug),
-          artistEditoriallyIndexable: artistMetaRecord.indexing_status === "indexable_with_substantial_content"
-        }) === "render",
+      priceGuideLive,
       catalog,
       events: artistEvents,
       breadcrumb: [

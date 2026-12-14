@@ -156,7 +156,7 @@
         "event_id": 18612862,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/englewood-new-jersey-bergen-performing-arts-center-2027-01-07-8-pm/concert/18612862",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -449,7 +449,7 @@
         "event_id": 18618566,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/key-west-florida-coffee-butler-amphitheater-2027-01-20-7-30-pm/concert/18618566",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -592,7 +592,7 @@
         "event_id": 18621507,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/fort-myers-florida-caloosa-sound-amphitheater-2027-01-22-7-30-pm/concert/18621507",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -661,7 +661,7 @@
         "event_id": 18699569,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/clearwater-florida-ruth-eckerd-hall-2027-01-23-8-pm/concert/18699569",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -730,7 +730,7 @@
         "event_id": 18618051,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/melbourne-florida-maxwell-c-king-center-for-the-performing-arts-2027-01-27-7-30-pm/concert/18618051",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1167,7 +1167,7 @@
         "event_id": 18621818,
         "url": "https://seatgeek.com/yacht-rock-revue-tickets/jacksonville-florida-florida-theatre-jacksonville-2027-01-29-7-30-pm/concert/18621818",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1965,7 +1965,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1D006583BD6442E6",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/lewiston-new-york-artpark-outdoor-amphitheater-2027-07-25-7-30-pm/concert/19042951",
     "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lewiston-new-york-07-25-2027/event/1D006583BD6442E6",
@@ -1981,11 +1981,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042951,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/lewiston-new-york-artpark-outdoor-amphitheater-2027-07-25-7-30-pm/concert/19042951",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001011,
@@ -2798,7 +2798,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAkeZN",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZN",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-05-15-8-pm/concert/19038912",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZN",
@@ -2814,11 +2814,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038912,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-05-15-8-pm/concert/19038912",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2859,7 +2859,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAypk",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypk",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/south-deerfield-massachusetts-tree-house-brewing-company-deerfield-2027-07-22-7-pm/concert/19070236",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAypk",
@@ -2875,11 +2875,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19070236,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/south-deerfield-massachusetts-tree-house-brewing-company-deerfield-2027-07-22-7-pm/concert/19070236",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2920,7 +2920,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAgf0",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgf0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/new-york-new-york-the-rooftop-at-pier-17-2027-07-29-7-30-pm/concert/19042568",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgf0",
@@ -2936,11 +2936,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042568,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/new-york-new-york-the-rooftop-at-pier-17-2027-07-29-7-30-pm/concert/19042568",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2984,7 +2984,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAgfP",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfP",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/new-york-new-york-the-rooftop-at-pier-17-2027-07-30-7-30-pm/concert/19042566",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfP",
@@ -3000,11 +3000,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042566,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/new-york-new-york-the-rooftop-at-pier-17-2027-07-30-7-30-pm/concert/19042566",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3048,7 +3048,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAkZj_",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZj_",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/pittsburgh-pennsylvania-stage-ae-2027-08-06-8-pm/concert/19038921",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZj_",
@@ -3064,11 +3064,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038921,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/pittsburgh-pennsylvania-stage-ae-2027-08-06-8-pm/concert/19038921",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

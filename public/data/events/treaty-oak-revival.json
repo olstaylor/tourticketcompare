@@ -2460,7 +2460,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAwed",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-02-18-8-pm/concert/19007624",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwed",
@@ -2476,11 +2476,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007624,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-02-18-8-pm/concert/19007624",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2514,7 +2514,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVAz",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/charlottesville-virginia-john-paul-jones-arena-2027-02-20-8-pm/concert/19007625",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVAz",
@@ -2530,11 +2530,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007625,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/charlottesville-virginia-john-paul-jones-arena-2027-02-20-8-pm/concert/19007625",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2596,7 +2596,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2700,7 +2700,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzqF",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/lubbock-texas-cook-s-garage-2027-04-01-7-pm/concert/19007633",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzqF",
@@ -2716,11 +2716,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007633,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/lubbock-texas-cook-s-garage-2027-04-01-7-pm/concert/19007633",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2762,7 +2762,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVk8",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/peoria-illinois-peoria-civic-center-arena-2027-04-08-8-pm/concert/19007636",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk8",
@@ -2778,11 +2778,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007636,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/peoria-illinois-peoria-civic-center-arena-2027-04-08-8-pm/concert/19007636",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2824,7 +2824,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVk4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/albany-new-york-mvp-arena-2027-04-23-8-pm/concert/19007638",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk4",
@@ -2840,11 +2840,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007638,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/albany-new-york-mvp-arena-2027-04-23-8-pm/concert/19007638",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2886,7 +2886,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVk9",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/penticton-canada-south-okanagan-events-centre-2027-06-04-7-30-pm/concert/19007639",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVk9",
@@ -2902,11 +2902,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007639,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/penticton-canada-south-okanagan-events-centre-2027-06-04-7-30-pm/concert/19007639",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2968,7 +2968,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3064,7 +3064,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAw7A",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/fresno-california-save-mart-center-2027-06-25-7-pm/concert/19007650",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw7A",
@@ -3080,11 +3080,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007650,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/fresno-california-save-mart-center-2027-06-25-7-pm/concert/19007650",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3146,7 +3146,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,

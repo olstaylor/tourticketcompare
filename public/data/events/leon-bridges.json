@@ -3258,7 +3258,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzje",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/portland-oregon-stumptown-music-hall-2027-08-10-7-30-pm/concert/19036274",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
@@ -3274,11 +3274,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036274,
+        "url": "https://seatgeek.com/leon-bridges-tickets/portland-oregon-stumptown-music-hall-2027-08-10-7-30-pm/concert/19036274",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

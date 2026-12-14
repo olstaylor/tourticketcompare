@@ -1518,7 +1518,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAgfI",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/brooklyn-new-york-kings-theatre-brooklyn-2027-04-16-7-30-pm/concert/19036434",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI",
@@ -1534,11 +1534,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036434,
+        "url": "https://seatgeek.com/beck-tickets/brooklyn-new-york-kings-theatre-brooklyn-2027-04-16-7-30-pm/concert/19036434",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1583,7 +1583,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAgfY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/new-orleans-louisiana-saenger-theatre-new-orleans-2027-04-29-7-30-pm/concert/19036442",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY",
@@ -1599,11 +1599,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036442,
+        "url": "https://seatgeek.com/beck-tickets/new-orleans-louisiana-saenger-theatre-new-orleans-2027-04-29-7-30-pm/concert/19036442",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1648,7 +1648,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAgfs",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/san-antonio-texas-majestic-theatre-san-antonio-2027-05-01-7-30-pm/concert/19036444",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs",
@@ -1664,11 +1664,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036444,
+        "url": "https://seatgeek.com/beck-tickets/san-antonio-texas-majestic-theatre-san-antonio-2027-05-01-7-30-pm/concert/19036444",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1713,7 +1713,7 @@
     "tour_name": "RIDE LONESOME TOUR",
     "ticketmaster_event_id": "Z7r9jZ1AAAMCZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/austin-texas-bass-concert-hall-2027-05-03-7-30-pm/concert/19036450",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ",
@@ -1729,11 +1729,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036450,
+        "url": "https://seatgeek.com/beck-tickets/austin-texas-bass-concert-hall-2027-05-03-7-30-pm/concert/19036450",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

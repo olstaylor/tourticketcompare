@@ -2866,7 +2866,7 @@
     "tour_name": "The Dandelion Tour",
     "ticketmaster_event_id": "1B006583DF383D24",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/nashville-tennessee-bridgestone-arena-2027-05-08-7-pm/concert/19052204",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-nashville-tennessee-05-08-2027/event/1B006583DF383D24",
@@ -2882,11 +2882,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19052204,
+        "url": "https://seatgeek.com/ella-langley-tickets/nashville-tennessee-bridgestone-arena-2027-05-08-7-pm/concert/19052204",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

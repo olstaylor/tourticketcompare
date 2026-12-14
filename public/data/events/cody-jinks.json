@@ -30,7 +30,7 @@
         "event_id": 18754087,
         "url": "https://seatgeek.com/cody-jinks-tickets/hollywood-florida-hard-rock-live-hollywood-2027-02-03-8-pm/concert/18754087",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -108,7 +108,7 @@
         "event_id": 18754085,
         "url": "https://seatgeek.com/cody-jinks-tickets/cocoa-florida-cocoa-riverfront-park-2027-02-05-6-pm/concert/18754085",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -178,7 +178,7 @@
         "event_id": 18754088,
         "url": "https://seatgeek.com/cody-jinks-tickets/apopka-florida-apopka-amphitheater-2027-02-06-6-pm/concert/18754088",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -248,7 +248,7 @@
         "event_id": 18754089,
         "url": "https://seatgeek.com/cody-jinks-tickets/macon-georgia-macon-city-auditorium-2027-02-07-8-pm/concert/18754089",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -973,7 +973,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "070065822E8CA43C",
     "ticketmaster_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/cody-jinks-tickets/springfield-illinois-illinois-state-fairgrounds-2027-08-17-8-pm/concert/19038054",
     "vividseats_url": "https://www.vividseats.com/cody-jinks-tickets-springfield-illinois-state-fairgrounds-8-17-2027/production/8000058",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-jinks-springfield-illinois-08-17-2027/event/070065822E8CA43C",
@@ -989,11 +989,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038054,
+        "url": "https://seatgeek.com/cody-jinks-tickets/springfield-illinois-illinois-state-fairgrounds-2027-08-17-8-pm/concert/19038054",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8000058,

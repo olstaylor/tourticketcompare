@@ -322,7 +322,7 @@
     "tour_name": "The Gentlemen's Club Tour - Ages 18+",
     "ticketmaster_event_id": "Z7r9jZ1AAkZQf",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZQf",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yg-tickets/phoenix-arizona-9th-jackson-2027-02-19-8-pm/concert/19069467",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZQf",
@@ -338,11 +338,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19069467,
+        "url": "https://seatgeek.com/yg-tickets/phoenix-arizona-9th-jackson-2027-02-19-8-pm/concert/19069467",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

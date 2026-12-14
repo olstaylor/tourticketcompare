@@ -8442,8 +8442,13 @@ function priceChartFigureHtml(chart, site, pts, caption) {
   const first = pts[0];
   const last = pts[pts.length - 1];
   const fmt = (amount) => formatServerPrice(amount, site.currency);
+  // Axis labels come from the plotted points, so they match the chart's scale
+  // (the summary line may also fold in today's live price).
+  const plotted = pts.map((point) => point.price);
+  const axisHigh = Math.max(...plotted);
+  const axisLow = Math.min(...plotted);
   const day = (d) => escapeHtml(formatObservationDate(`${d}T00:00:00Z`));
-  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-now">${escapeHtml(fmt(last.price))} <small>on ${day(last.day)}</small></span></div><div class="price-chart-plot"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(site.high))}</span>${chart}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(site.low))}</span></div><div class="price-chart-axis"><span>${day(first.day)}</span><span>${day(last.day)}</span></div><figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure>`;
+  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-now">${escapeHtml(fmt(last.price))} <small>on ${day(last.day)}</small></span></div><div class="price-chart-plot"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(axisHigh))}</span>${chart}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(axisLow))}</span></div><div class="price-chart-axis"><span>${day(first.day)}</span><span>${day(last.day)}</span></div><figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure>`;
 }
 
 // Event section: each displayable site's listed-price span since tracking began

@@ -340,7 +340,7 @@
       .then(function (result) {
         if (!result.ok) {
           if (status && result.data.status === "invalid_target") status.textContent = "That target price didn't look right. Enter a whole number, or leave it blank.";
-          else if (status && result.data.status === "rate_limited") status.textContent = "Too many tries just now. Please try again in a few minutes.";
+          else if (status && result.data.status === "rate_limited") status.textContent = "Too many attempts just now. Please try again in a few minutes.";
           if (status && (result.data.status === "invalid_target" || result.data.status === "rate_limited")) {
             form.dataset.submitting = "";
             if (submit) submit.disabled = false;

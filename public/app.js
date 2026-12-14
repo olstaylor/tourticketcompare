@@ -49,27 +49,27 @@ const HOW_IT_WORKS_LEAD =
 const providerCopy = {
   ticketmaster: {
     name: "Ticketmaster",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   seatgeek: {
     name: "SeatGeek",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "vivid-seats": {
     name: "Vivid Seats",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   ticketnetwork: {
     name: "TicketNetwork",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "ticket-liquidator": {
     name: "Ticket Liquidator",
-    label: "Check provider"
+    label: "Check ticket site"
   },
   "stubhub-international": {
     name: "StubHub International",
-    label: "Check provider"
+    label: "Check ticket site"
   }
 };
 
@@ -966,7 +966,7 @@ function renderProviderButtons(artist, surface) {
   actions.className = "provider-actions";
   links.forEach((item) => {
     const providerSlug = slugify(item.provider);
-    const copy = providerCopy[providerSlug] || { name: item.provider, label: "Check provider" };
+    const copy = providerCopy[providerSlug] || { name: item.provider, label: "Check ticket site" };
     const card = document.createElement("article");
     card.className = "provider-card";
     text(card, "p", "Artist-level provider page", "eyebrow");
@@ -2738,7 +2738,7 @@ function renderShowBoardEmptyState(artistName = "", artistSlug = "", pastShows =
   const name = String(artistName || "").trim() || "artist";
   const wrap = document.createElement("div");
   wrap.className = "empty-state";
-  text(wrap, "h3", "No upcoming dates listed on TTC");
+  text(wrap, "h3", "No upcoming dates listed");
   text(
     wrap,
     "p",
@@ -4934,7 +4934,7 @@ document.addEventListener("submit", async (event) => {
         : "Request noted, but price emails aren't switched on yet.");
       if (emailInput) emailInput.value = "";
     } else {
-      setStatus(data?.status === "rate_limited" ? "Too many tries just now. Please try again in a few minutes." : "That couldn't be saved just now — please try again later.");
+      setStatus(data?.status === "rate_limited" ? "Too many attempts just now. Please try again in a few minutes." : "That could not be saved just now. Please try again in a few minutes.");
       delete form.dataset.submitting;
       if (submitButton) submitButton.disabled = false;
     }

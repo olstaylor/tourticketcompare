@@ -4692,12 +4692,16 @@ function renderLocationPageNotesHtml(summary, coverageNote) {
 // use. Counts only; no prices (a city or venue mixes artists, so a single
 // lowest price would compare unlike shows).
 function renderLocationGlanceHtml(shows, { venueCount = false } = {}) {
-  const list = (Array.isArray(shows) ? shows : []).filter(Boolean);
+  // Held (cancelled or postponed) dates are not upcoming: leave them out, as
+  // summaryShows does for the page's other counts.
+  const list = (Array.isArray(shows) ? shows : []).filter((show) => show && !show.held);
   if (!list.length) return "";
   const isoOf = (show) => String(show.datetime_iso || show.datetimeISO || "");
   const artists = new Set(list.map((show) => String(show.artist_slug || show.artistSlug || "")).filter(Boolean));
   const venues = new Set(list.map((show) => String(show.venue_slug || show.venueSlug || show.venue || "")).filter(Boolean));
-  const dated = list.filter((show) => Number.isFinite(Date.parse(isoOf(show)))).sort((a, b) => Date.parse(isoOf(a)) - Date.parse(isoOf(b)));
+  // Same ordering the location pages use: the venue-timezone instant (ts).
+  const instantOf = (show) => (Number.isFinite(show.ts) ? show.ts : Date.parse(isoOf(show)));
+  const dated = list.filter((show) => Number.isFinite(instantOf(show))).sort((a, b) => instantOf(a) - instantOf(b));
   const cells = [["Upcoming dates", String(list.length)]];
   if (artists.size) cells.push(["Artists", String(artists.size)]);
   if (venueCount && venues.size > 1) cells.push(["Venues", String(venues.size)]);

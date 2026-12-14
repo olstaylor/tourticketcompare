@@ -8434,6 +8434,23 @@ function renderEventContextHtml(route, artist, show, held, now = Date.now()) {
   return sections.join("");
 }
 
+// One price chart with plain-HTML labels around the textless SVG: the site and
+// its latest recorded figure on top, the highest and lowest recorded price down
+// the side, and the first and last recorded day underneath. Labels state only
+// recorded figures; gaps in the line are days without a check.
+function priceChartFigureHtml(chart, site, pts, caption) {
+  const first = pts[0];
+  const last = pts[pts.length - 1];
+  const fmt = (amount) => formatServerPrice(amount, site.currency);
+  // Axis labels come from the plotted points, so they match the chart's scale
+  // (the summary line may also fold in today's live price).
+  const plotted = pts.map((point) => point.price);
+  const axisHigh = Math.max(...plotted);
+  const axisLow = Math.min(...plotted);
+  const day = (d) => escapeHtml(formatObservationDate(`${d}T00:00:00Z`));
+  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-now">${escapeHtml(fmt(last.price))} <small>on ${day(last.day)}</small></span></div><div class="price-chart-plot"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(axisHigh))}</span>${chart}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(axisLow))}</span></div><div class="price-chart-axis"><span>${day(first.day)}</span><span>${day(last.day)}</span></div><figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure>`;
+}
+
 // Event section: each displayable site's listed-price span since tracking began
 // and, with two or more sites, the spread today. Figures are the lowest listed
 // price at each day's last capture (see functions/_event-price-range.js), shown
@@ -8454,7 +8471,7 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
       const first = pts[0];
       const last = pts[pts.length - 1];
       const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
-      return `<li>${escapeHtml(text)}<figure class="price-chart-figure">${chart}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure></li>`;
+      return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption)}</li>`;
     })
     .join("");
   return `<section class="nested-panel" aria-labelledby="eventPriceRangeTitle"><h2 id="eventPriceRangeTitle">Listed price range since tracking began</h2><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
@@ -8479,7 +8496,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
       const last = pts[pts.length - 1];
       const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
       const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
-      return `<li>${escapeHtml(text)}<figure class="price-chart-figure">${chart}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure></li>`;
+      return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption)}</li>`;
     })
     .filter(Boolean)
     .join("");
@@ -9809,8 +9826,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261202a" defer></script>',
-    '<script src="/shell.js?v=20261213a" defer></script>'
+    '<script src="/app.js?v=20261214a" defer></script>',
+    '<script src="/shell.js?v=20261214a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.

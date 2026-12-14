@@ -82,40 +82,74 @@
     } catch (error) { return ""; }
   }
 
-  function sparkline(points, currency) {
-    var series = (Array.isArray(points) ? points : []).filter(function (point) { return Number.isFinite(Number(point && point.price)); });
+  // A chart for one site. X is real time, so uneven spacing shows as uneven
+  // spacing. Daily checks more than 3 days apart are drawn as a break, never
+  // joined (a missing check is not a price). Change-only series hold the last
+  // listed price flat until the next recorded change. No point is invented.
+  // Returns {svg, min, max} so the caller can label the axes in plain HTML.
+  function sparkline(points, currency, daily) {
+    var series = (Array.isArray(points) ? points : []).filter(function (point) {
+      return Number.isFinite(Number(point && point.price)) && Number.isFinite(new Date(point.observedAt).getTime());
+    });
     if (series.length < 2) return null;
+    var times = series.map(function (point) { return new Date(point.observedAt).getTime(); });
     var prices = series.map(function (point) { return Number(point.price); });
     var min = Math.min.apply(Math, prices);
     var max = Math.max.apply(Math, prices);
-    var span = max - min;
-    var width = 260;
-    var height = 56;
-    var coordinates = series.map(function (point, index) {
-      var x = 4 + ((width - 8) * index / (series.length - 1));
-      var y = span ? 6 + ((height - 12) * (1 - ((Number(point.price) - min) / span))) : height / 2;
-      return [x, y];
-    });
+    var t0 = times[0];
+    var tSpan = times[times.length - 1] - t0;
+    if (!(tSpan > 0)) return null;
+    var width = 320;
+    var height = 112;
+    var pad = 10;
+    function px(t) { return 8 + (width - 16) * (t - t0) / tSpan; }
+    function py(v) { return max > min ? pad + (height - 2 * pad) * (1 - (v - min) / (max - min)) : height / 2; }
     var ns = "http://www.w3.org/2000/svg";
     var svg = document.createElementNS(ns, "svg");
-    svg.setAttribute("class", "price-history-spark");
+    svg.setAttribute("class", "price-history-spark price-chart");
     svg.setAttribute("viewBox", "0 0 " + width + " " + height);
-    svg.setAttribute("preserveAspectRatio", "none");
     svg.setAttribute("role", "img");
     svg.setAttribute("aria-label", "Listed-price snapshots between " + (formatPrice(min, currency) || min) + " and " + (formatPrice(max, currency) || max) + ".");
-    var line = document.createElementNS(ns, "polyline");
-    line.setAttribute("class", "price-history-spark-line");
-    line.setAttribute("fill", "none");
-    line.setAttribute("points", coordinates.map(function (pair) { return pair[0].toFixed(1) + "," + pair[1].toFixed(1); }).join(" "));
-    svg.appendChild(line);
-    var last = coordinates[coordinates.length - 1];
+    [pad, height - pad].forEach(function (gy, i) {
+      if (i === 1 && !(max > min)) return;
+      var grid = document.createElementNS(ns, "line");
+      grid.setAttribute("class", "price-chart-grid");
+      grid.setAttribute("x1", "8"); grid.setAttribute("x2", String(width - 8));
+      grid.setAttribute("y1", String(gy)); grid.setAttribute("y2", String(gy));
+      svg.appendChild(grid);
+    });
+    var runs = [];
+    var run = [];
+    series.forEach(function (point, i) {
+      if (daily && run.length && times[i] - times[i - 1] > 3 * 86400000) { runs.push(run); run = []; }
+      if (!daily && run.length) run.push([px(times[i]), run[run.length - 1][1]]);
+      run.push([px(times[i]), py(prices[i])]);
+    });
+    runs.push(run);
+    runs.forEach(function (r) {
+      if (r.length < 2) return;
+      var line = document.createElementNS(ns, "polyline");
+      line.setAttribute("class", "price-history-spark-line");
+      line.setAttribute("fill", "none");
+      line.setAttribute("stroke-linejoin", "round");
+      line.setAttribute("points", r.map(function (pair) { return pair[0].toFixed(1) + "," + pair[1].toFixed(1); }).join(" "));
+      svg.appendChild(line);
+    });
+    var step = Math.max(1, Math.ceil(series.length / 60));
+    series.forEach(function (point, i) {
+      if (i === series.length - 1 || i % step) return;
+      var c = document.createElementNS(ns, "circle");
+      c.setAttribute("class", "price-chart-point");
+      c.setAttribute("cx", px(times[i]).toFixed(1)); c.setAttribute("cy", py(prices[i]).toFixed(1)); c.setAttribute("r", "2");
+      svg.appendChild(c);
+    });
     var dot = document.createElementNS(ns, "circle");
     dot.setAttribute("class", "price-history-spark-dot");
-    dot.setAttribute("cx", last[0].toFixed(1));
-    dot.setAttribute("cy", last[1].toFixed(1));
-    dot.setAttribute("r", "2.5");
+    dot.setAttribute("cx", px(times[times.length - 1]).toFixed(1));
+    dot.setAttribute("cy", py(prices[prices.length - 1]).toFixed(1));
+    dot.setAttribute("r", "4");
     svg.appendChild(dot);
-    return svg;
+    return { svg: svg, min: min, max: max };
   }
 
   function appendText(parent, tag, value, className) {
@@ -168,8 +202,6 @@
       var block = document.createElement("div");
       block.className = "price-history-provider";
       appendText(block, "h5", String(series.provider || "Provider"), "price-history-provider-name");
-      var chart = sparkline(points, series.currency);
-      if (chart) block.appendChild(chart);
       var first = points[0];
       var last = points[points.length - 1];
       var latest = formatPrice(last.price, series.currency);
@@ -179,6 +211,23 @@
       var counts = daily
         ? points.length + " daily checks, " + Number(series.priceChanges || 0) + " price changes"
         : points.length + " price changes";
+      var chart = sparkline(points, series.currency, daily);
+      if (chart) {
+        var fig = document.createElement("div");
+        fig.className = "price-chart-figure";
+        var plot = document.createElement("div");
+        plot.className = "price-chart-plot";
+        appendText(plot, "span", formatPrice(chart.max, series.currency), "price-chart-y price-chart-y--hi");
+        plot.appendChild(chart.svg);
+        appendText(plot, "span", formatPrice(chart.min, series.currency), "price-chart-y price-chart-y--lo");
+        fig.appendChild(plot);
+        var axis = document.createElement("div");
+        axis.className = "price-chart-axis";
+        appendText(axis, "span", daily ? formatSnapshotDay(first.observedAt) : formatSnapshotTime(first.observedAt).replace(/, \d+:\d+.*$/, ""));
+        appendText(axis, "span", daily ? formatSnapshotDay(last.observedAt) : formatSnapshotTime(last.observedAt).replace(/, \d+:\d+.*$/, ""));
+        fig.appendChild(axis);
+        block.appendChild(fig);
+      }
       appendText(block, "p", latest && firstAt && lastAt
         ? counts + " · " + firstAt + " – " + lastAt + ". Latest: " + latest + "."
         : counts + ".", "price-history-caption muted");

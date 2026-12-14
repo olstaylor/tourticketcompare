@@ -1035,14 +1035,18 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     for (const key of ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international"]) e.provider_links[key] = { ...e.provider_links[key], verified: false };
     return e;
   })();
-  const weekEvents = [WEEK_A, WEEK_FAR, WEEK_NOPRICE, WEEK_HELD, WEEK_ONE];
+  const WEEK_RUN1 = fixtureEvent({ id: "fixture-week-run1", city: "Runville", venue: VENUE, iso: inDays(0.5) });
+  const WEEK_RUN2 = fixtureEvent({ id: "fixture-week-run2", city: "Runville", venue: VENUE, iso: inDays(1) });
+  const weekEvents = [WEEK_A, WEEK_FAR, WEEK_NOPRICE, WEEK_HELD, WEEK_ONE, WEEK_RUN1, WEEK_RUN2];
   const row = (id, provider, low, source) => ({ event_id: id, provider, low_price: low, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source });
   const weekRows = [
     row(WEEK_A.id, "vivid-seats", 150, "vividseats_impact_marketplace_api"),
     row(WEEK_A.id, "ticketnetwork", 170, "ticketnetwork_impact_marketplace_api"),
     row(WEEK_FAR.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
     row(WEEK_HELD.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
-    row(WEEK_ONE.id, "vivid-seats", 99, "vividseats_impact_marketplace_api")
+    row(WEEK_ONE.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
+    row(WEEK_RUN1.id, "vivid-seats", 120, "vividseats_impact_marketplace_api"),
+    row(WEEK_RUN1.id, "ticketnetwork", 130, "ticketnetwork_impact_marketplace_api")
   ];
   const page = await render("/concert-tickets-this-week", { events: weekEvents, priceRows: weekRows });
   assert(page.status === 200, "the this-week page renders");
@@ -1058,7 +1062,10 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(CTA_LOCATIONS.includes("this_week_answer"), "this_week_answer is in the allowlist, or /api/out discards it");
   assert(!/cheapest|save |guarantee/i.test(body), "no cheapest, savings or guarantee wording");
   assert(page.main.split("About prices, seller order").length === 2, "one money disclosure for the page");
-  assert(!page.main.includes("Jump to a day"), "one day of dates needs no day links");
+  
+  const cityLinks = [...page.main.matchAll(/href="(\/artists\/[^"\/]+\/tickets\/[^"]+)"/g)].map((m) => m[1]);
+  assert(cityLinks.every((href) => !/weekville/i.test(href)), "a single-date city is not linked as an artist-city page");
+assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links to the artist's city page");
   const unpriced = await render("/concert-tickets-this-week", { events: weekEvents, withDb: false });
   assert(unpriced.status === 200 && !unpriced.main.includes("/api/out") && unpriced.main.includes("No dates with a listed price"), "with no price on record the page links to no ticket site");
   const none = await render("/concert-tickets-this-week", { events: [] });

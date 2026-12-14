@@ -16604,18 +16604,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-charli-xcx-2027-glasgow-1auzkftgkez7jxt",
-    "artist_slug": "charli-xcx",
-    "artist_name": "Charli xcx",
-    "country": "Great Britain",
-    "city": "Glasgow",
-    "venue": "OVO Hydro",
-    "datetime_iso": "2027-02-15T18:30:00Z",
-    "timezone": "Europe/London",
-    "tour_name": "Music, Fashion, Film Tour",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-charli-xcx-2027-manchester-1amzkfegkdf5asp",
     "artist_slug": "charli-xcx",
     "artist_name": "Charli xcx",
@@ -78978,18 +78966,6 @@
     "timezone": "America/Denver",
     "tour_name": "",
     "status": "on-sale"
-  },
-  {
-    "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
-    "artist_slug": "grupo-frontera",
-    "artist_name": "Grupo Frontera",
-    "country": "United States Of America",
-    "city": "McAllen",
-    "venue": "McAllen Convention Center",
-    "datetime_iso": "2027-05-01T18:00:00Z",
-    "timezone": "America/Chicago",
-    "tour_name": "",
-    "status": "announced"
   },
   {
     "id": "tm-yg-2027-phoenix-z7r9jz1aakzqf",

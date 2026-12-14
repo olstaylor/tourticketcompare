@@ -606,6 +606,28 @@
       "timezone": "America/Los_Angeles",
       "reason": "Ticketmaster status is cancelled; links already hidden by the nightly sync. Removed 2026-12-14 under owner's standing permission to remove cancelled rows.",
       "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "charli-xcx",
+      "id": "tm-charli-xcx-2027-glasgow-1auzkftgkez7jxt",
+      "ticketmaster_discovery_event_id": "1AUZkftGkez7Jxt",
+      "ticketmaster_event_id": "36006529B81268A9",
+      "venue": "OVO Hydro",
+      "datetime_iso": "2027-02-15T18:30:00Z",
+      "timezone": "Europe/London",
+      "reason": "Venue Premium hospitality listing, not general concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows.",
+      "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "grupo-frontera",
+      "id": "tm-grupo-frontera-2027-mcallen-g5diz_9lniuyw",
+      "ticketmaster_discovery_event_id": "G5dIZ_9LnIuyw",
+      "ticketmaster_event_id": "3A006577EAA0DE72",
+      "venue": "McAllen Convention Center",
+      "datetime_iso": "2027-05-01T18:00:00Z",
+      "timezone": "America/Chicago",
+      "reason": "VIP DECK add-on, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows.",
+      "deleted_at": "2026-12-14"
     }
   ]
 }

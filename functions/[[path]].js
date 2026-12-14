@@ -4393,7 +4393,7 @@ function renderPriceGuideBody(route, events, env) {
     route.yearLabel ? ` for ${escapeHtml(route.yearLabel)}` : ""
   }</h1><p class="lead">${escapeHtml(
     currentAnswer
-  )}</p>${nextDatesHtml}${renderPriceGuideUkLine(artist, guide, rowById, route.indexableCitySlugs || new Set())}${renderArtistPresaleLinkHtml(artist, deriveArtistPresales(events, artist.slug))}${renderCityReportLinkHtml(artist, route.cityReport)}<p>${escapeHtml(
+  )}</p>${artistUsesRedesignLead(artist.slug) ? renderArtistGlanceHtml(view.shows, priceAnswer.rows) : ""}${nextDatesHtml}${renderPriceGuideUkLine(artist, guide, rowById, route.indexableCitySlugs || new Set())}${renderArtistPresaleLinkHtml(artist, deriveArtistPresales(events, artist.slug))}${renderCityReportLinkHtml(artist, route.cityReport)}<p>${escapeHtml(
     `${guide.showCount} upcoming ${guide.showCount === 1 ? "date" : "dates"} in ${guide.cityCount} ${guide.cityCount === 1 ? "city" : "cities"}${
       range ? ` (${range})` : ""
     }. These are resale listings, not face value.`

@@ -813,8 +813,17 @@ function resolveNothing(events, key) {
     return match ? `${match[3]}-${MON[match[1]]}-${match[2].padStart(2, "0")}` : "";
   };
   const failures = [];
+  // A frozen member whose event the owner removed and tombstoned is retired: its
+  // key stays in the record and is never replaced, and it has no page to check.
+  const tombstonedIds = new Set(readJson("data/deleted-events.json").deleted_events.map((entry) => entry.id));
+  const recordedEventId = new Map();
+  for (const member of readJson("data/event-indexing-pilot.json").members || []) recordedEventId.set(member.key, member.event_id);
+  for (const batch of readJson("data/event-indexing-batches.json").batches || []) {
+    for (const member of batch.members || []) recordedEventId.set(member.key, member.event_id);
+  }
   for (const member of runtime.members) {
     if (!member.path) {
+      if (tombstonedIds.has(recordedEventId.get(member.key))) continue;
       failures.push(`${member.key}: no path`);
       continue;
     }

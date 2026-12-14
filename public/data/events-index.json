@@ -58844,18 +58844,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-shania-twain-2027-exeter-g5vhz_kjtg0ag",
-    "artist_slug": "shania-twain",
-    "artist_name": "Shania Twain",
-    "country": "Great Britain",
-    "city": "Exeter",
-    "venue": "Powderham Castle",
-    "datetime_iso": "2027-06-24T13:00:00Z",
-    "timezone": "Europe/London",
-    "tour_name": "the Places I'll Go Tour - Transport",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-shania-twain-2027-dublin-1abzk4pgkenqubp",
     "artist_slug": "shania-twain",
     "artist_name": "Shania Twain",

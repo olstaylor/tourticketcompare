@@ -2092,5 +2092,111 @@
       "Papuchi Events, S.L."
     ],
     "ticketnetwork_url": ""
+  },
+  {
+    "id": "tm-morat-2027-london-1adjz_bgkmmh4y6",
+    "artist_slug": "morat",
+    "artist_name": "Morat",
+    "event_name": "Morat",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "British Airways ARC",
+    "datetime_iso": "2027-07-04T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3700658BB7F15E47",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3700658BB7F15E47",
+        "discovery_event_id": "1AdjZ_bGkmMH4y6",
+        "url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdjZ_bGkmMH4y6",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-morat-2027-amsterdam-z698xzbpz16vb4zp-a",
+    "artist_slug": "morat",
+    "artist_name": "Morat",
+    "event_name": "Morat",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "venue": "Melkweg",
+    "datetime_iso": "2027-07-07T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1615025845",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/morat-tickets/1615025845?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/morat-tickets/1615025845?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1615025845",
+        "discovery_event_id": "Z698xZbpZ16vb4ZP-A",
+        "url": "https://www.ticketmaster.nl/event/morat-tickets/1615025845?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ16vb4ZP-A",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale"
   }
 ]

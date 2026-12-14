@@ -4412,5 +4412,59 @@
         "end": "2027-04-26T03:00:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-backstreet-boys-2027-vienna-z698xz5rz16v0mqo1o",
+    "artist_slug": "backstreet-boys",
+    "artist_name": "Backstreet Boys",
+    "event_name": "Backstreet Boys: Into The Millennium - Homecoming",
+    "city": "Vienna",
+    "country": "Austria",
+    "venue": "Ernst-Happel-Stadion",
+    "datetime_iso": "2027-06-26T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1937760291",
+    "ticketmaster_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1937760291",
+        "discovery_event_id": "Z698xZ5rZ16v0MqO1o",
+        "url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ5rZ16v0MqO1o",
+    "timezone": "Europe/Vienna",
+    "status": "announced",
+    "public_onsale_at": "2026-12-16T09:00:00Z"
   }
 ]

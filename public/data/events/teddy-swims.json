@@ -4234,5 +4234,58 @@
       "Live Nation Norway AS"
     ],
     "genre": "Rock"
+  },
+  {
+    "id": "tm-teddy-swims-2027-rho-zg9rmiynyz1dv1",
+    "artist_slug": "teddy-swims",
+    "artist_name": "Teddy Swims",
+    "event_name": "TEDDY SWIMS",
+    "city": "Rho",
+    "country": "Italy",
+    "venue": "Fiera Milano Live",
+    "datetime_iso": "2027-07-07T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "yymmdncex1s3",
+    "ticketmaster_url": "https://www.ticketmaster.it/biglietti/teddy-swims-rho-07-07-2027/event/yymmdncex1s3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.it/biglietti/teddy-swims-rho-07-07-2027/event/yymmdncex1s3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "yymmdncex1s3",
+        "discovery_event_id": "ZG9rmIYnyZ1dv1",
+        "url": "https://www.ticketmaster.it/biglietti/teddy-swims-rho-07-07-2027/event/yymmdncex1s3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1dv1",
+    "timezone": "Europe/Rome",
+    "status": "on-sale"
   }
 ]

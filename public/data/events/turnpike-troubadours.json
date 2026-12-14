@@ -359,5 +359,167 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329463/Turnpike-Troubadours-tickets-Fri-May-14-2027-Red-Rocks-Amphitheatre",
     "genre": "Country",
     "stubhub_international_url": "https://www.stubhub.ie/turnpike-troubadours-morrison-tickets-5-14-2027/event/107686383"
+  },
+  {
+    "id": "tm-turnpike-troubadours-2027-oklahoma-city-vvg1yz_blkfcj0",
+    "artist_slug": "turnpike-troubadours",
+    "artist_name": "Turnpike Troubadours",
+    "event_name": "Turnpike Troubadours",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-04-03T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C00658AD322D724",
+    "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C00658AD322D724",
+        "discovery_event_id": "vvG1YZ_blKFcj0",
+        "url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_blKFcj0",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "tm-turnpike-troubadours-2027-the-woodlands-g5diz_bkiwj4x",
+    "artist_slug": "turnpike-troubadours",
+    "artist_name": "Turnpike Troubadours",
+    "event_name": "Turnpike Troubadours",
+    "city": "The Woodlands",
+    "country": "United States Of America",
+    "venue": "The Cynthia Woods Mitchell Pavilion sponsored by Huntsman",
+    "datetime_iso": "2027-04-04T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006584ECC9C57E",
+    "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006584ECC9C57E",
+        "discovery_event_id": "G5dIZ_bKiwj4X",
+        "url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_bKiwj4X",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",
+    "artist_slug": "turnpike-troubadours",
+    "artist_name": "Turnpike Troubadours",
+    "event_name": "Turnpike Troubadours",
+    "city": "Laughlin",
+    "country": "United States Of America",
+    "venue": "Rio Vista Outdoor Amphitheater at Harrah's Laughlin",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "39006578CE1D601B",
+    "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "39006578CE1D601B",
+        "discovery_event_id": "1AyZk4zGkdC6pZh",
+        "url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AyZk4zGkdC6pZh",
+    "timezone": "America/Los_Angeles",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T18:00:00Z"
   }
 ]

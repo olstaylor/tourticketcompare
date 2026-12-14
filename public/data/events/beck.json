@@ -684,7 +684,7 @@
         "event_id": "8410042",
         "url": "https://www.ticketnetwork.com/en/p/8410042",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -764,7 +764,7 @@
         "event_id": "8410045",
         "url": "https://www.ticketnetwork.com/en/p/8410045",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -845,7 +845,7 @@
         "event_id": "8410047",
         "url": "https://www.ticketnetwork.com/en/p/8410047",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -991,7 +991,7 @@
         "event_id": "8410050",
         "url": "https://www.ticketnetwork.com/en/p/8410050",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1071,7 +1071,7 @@
         "event_id": "8410051",
         "url": "https://www.ticketnetwork.com/en/p/8410051",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1145,7 +1145,7 @@
         "event_id": "8410052",
         "url": "https://www.ticketnetwork.com/en/p/8410052",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1226,7 +1226,7 @@
         "event_id": "8410055",
         "url": "https://www.ticketnetwork.com/en/p/8410055",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1307,7 +1307,7 @@
         "event_id": "8410057",
         "url": "https://www.ticketnetwork.com/en/p/8410057",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1388,7 +1388,7 @@
         "event_id": "8410058",
         "url": "https://www.ticketnetwork.com/en/p/8410058",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1469,7 +1469,7 @@
         "event_id": "8410059",
         "url": "https://www.ticketnetwork.com/en/p/8410059",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1553,6 +1553,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410044",
+        "url": "https://www.ticketnetwork.com/en/p/8410044",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfI",
@@ -1561,7 +1568,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410044"
   },
   {
     "id": "tm-beck-2027-new-orleans-z7r9jz1aaagfy",
@@ -1610,6 +1618,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410053",
+        "url": "https://www.ticketnetwork.com/en/p/8410053",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfY",
@@ -1618,7 +1633,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410053"
   },
   {
     "id": "tm-beck-2027-san-antonio-z7r9jz1aaagfs",
@@ -1667,6 +1683,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410054",
+        "url": "https://www.ticketnetwork.com/en/p/8410054",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfs",
@@ -1675,7 +1698,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410054"
   },
   {
     "id": "tm-beck-2027-austin-z7r9jz1aaamcz",
@@ -1724,6 +1748,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410056",
+        "url": "https://www.ticketnetwork.com/en/p/8410056",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMCZ",
@@ -1732,6 +1763,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410056"
   }
 ]

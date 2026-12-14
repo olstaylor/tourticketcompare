@@ -5,7 +5,7 @@ description: The ticket sites linked from TourTicketCompare, what each publishes
 status: published
 date_published: 2026-12-14
 sources:
-  - name: SeatGeek Buyer Guarantee (Can I trust tickets sold on SeatGeek?)
+  - name: SeatGeek help centre: can I trust tickets sold on SeatGeek (published terms)
     publisher: SeatGeek Help Center
     url: https://support.seatgeek.com/hc/en-us/articles/360007200174-Can-I-trust-tickets-sold-on-SeatGeek
     last_checked: 2026-09-25

@@ -1156,7 +1156,6 @@ export const OG_CARDS = {
   "/venues/rogers-arena-vancouver": {"url":"/og/venues-rogers-arena-vancouver.png","alt":"Concerts at: Rogers Arena"},
   "/venues/ruoff-music-center-noblesville": {"url":"/og/venues-ruoff-music-center-noblesville.png","alt":"Concerts at: Ruoff Music Center"},
   "/venues/rupp-arena-lexington": {"url":"/og/venues-rupp-arena-lexington.png","alt":"Concerts at: Rupp Arena"},
-  "/venues/san-jose-civic-san-jose": {"url":"/og/venues-san-jose-civic-san-jose.png","alt":"Concerts at: San Jose Civic"},
   "/venues/sasktel-centre-saskatoon": {"url":"/og/venues-sasktel-centre-saskatoon.png","alt":"Concerts at: SaskTel Centre"},
   "/venues/scarborough-open-air-theatre-scarborough": {"url":"/og/venues-scarborough-open-air-theatre-scarborough.png","alt":"Concerts at: Scarborough Open Air Theatre"},
   "/venues/scotiabank-saddledome-calgary": {"url":"/og/venues-scotiabank-saddledome-calgary.png","alt":"Concerts at: Scotiabank Saddledome"},

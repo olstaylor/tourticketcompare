@@ -1488,7 +1488,7 @@
         "event_id": 18758115,
         "url": "https://seatgeek.com/garth-brooks-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-02-05-8-pm/concert/18758115",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1562,7 +1562,7 @@
         "event_id": 18758119,
         "url": "https://seatgeek.com/garth-brooks-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-02-06-8-pm/concert/18758119",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1764,7 +1764,7 @@
         "event_id": 18867376,
         "url": "https://seatgeek.com/garth-brooks-tickets/lexington-kentucky-rupp-arena-2027-02-12-8-pm/concert/18867376",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1838,7 +1838,7 @@
         "event_id": 18867378,
         "url": "https://seatgeek.com/garth-brooks-tickets/lexington-kentucky-rupp-arena-2027-02-13-8-pm/concert/18867378",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2335,7 +2335,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "2D006587E0281D7B",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-19-8-pm/concert/19036347",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
@@ -2351,11 +2351,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036347,
+        "url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-19-8-pm/concert/19036347",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7998435,
@@ -2410,7 +2410,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "2D006587E02F1DA5",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-20-8-pm/concert/19036346",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-20-2027/production/7998437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
@@ -2426,11 +2426,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036346,
+        "url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-20-8-pm/concert/19036346",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7998437,
@@ -2635,7 +2635,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "1E006588F4B3A1B5",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-14-2027/event/1E006588F4B3A1B5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-14-2-pm/concert/19070344",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-14-2027/event/1E006588F4B3A1B5",
@@ -2651,11 +2651,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19070344,
+        "url": "https://seatgeek.com/garth-brooks-tickets/boise-idaho-extramile-arena-2027-03-14-2-pm/concert/19070344",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

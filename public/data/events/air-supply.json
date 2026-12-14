@@ -695,7 +695,7 @@
         "event_id": 18472478,
         "url": "https://seatgeek.com/air-supply-tickets/fort-pierce-florida-sunrise-theatre-2027-01-21-8-pm/concert/18472478",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -839,7 +839,7 @@
         "event_id": 18355670,
         "url": "https://seatgeek.com/air-supply-tickets/sarasota-florida-van-wezel-performing-arts-hall-2027-01-24-7-pm/concert/18355670",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -909,7 +909,7 @@
         "event_id": 18631706,
         "url": "https://seatgeek.com/air-supply-tickets/hollywood-florida-hard-rock-live-hollywood-2027-01-29-8-pm/concert/18631706",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1077,7 +1077,7 @@
         "event_id": 18472935,
         "url": "https://seatgeek.com/air-supply-tickets/rockford-illinois-hard-rock-live-rockford-2027-02-05-7-pm/concert/18472935",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1156,7 +1156,7 @@
         "event_id": 18200030,
         "url": "https://seatgeek.com/air-supply-tickets/wisconsin-dells-wisconsin-crystal-grand-music-theatre-2027-02-06-8-pm/concert/18200030",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1226,7 +1226,7 @@
         "event_id": 18529210,
         "url": "https://seatgeek.com/air-supply-tickets/waukegan-illinois-genesee-theatre-2027-02-07-7-pm/concert/18529210",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1304,7 +1304,7 @@
         "event_id": 18533274,
         "url": "https://seatgeek.com/air-supply-tickets/rancho-mirage-california-agua-caliente-casino-rancho-mirage-2027-02-13-8-pm/concert/18533274",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2018,7 +2018,7 @@
         "event_id": 18653998,
         "url": "https://seatgeek.com/air-supply-tickets/saint-louis-missouri-river-city-casino-2027-05-23-7-pm/concert/18653998",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2237,7 +2237,7 @@
         "event_id": 18753736,
         "url": "https://seatgeek.com/air-supply-tickets/wallingford-connecticut-toyota-oakdale-theatre-2027-01-31-7-pm/concert/18753736",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2323,7 +2323,7 @@
         "event_id": 18753735,
         "url": "https://seatgeek.com/air-supply-tickets/valley-center-california-harrah-s-resort-socal-the-events-center-2027-02-12-8-pm/concert/18753735",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2687,7 +2687,7 @@
         "event_id": 19035917,
         "url": "https://seatgeek.com/air-supply-tickets/auburn-washington-muckleshoot-events-center-2027-07-16-8-pm/concert/19035917",
         "verified": true,
-        "last_verified_at": "2026-12-09",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2732,7 +2732,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006583EB874FC4",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-28-2027/event/17006583EB874FC4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-28-7-pm/concert/19038163",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-28-2027/event/17006583EB874FC4",
@@ -2748,11 +2748,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038163,
+        "url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-28-7-pm/concert/19038163",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2802,7 +2802,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006583EB8C4FF2",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-29-2027/event/17006583EB8C4FF2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-29-7-pm/concert/19038162",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-05-29-2027/event/17006583EB8C4FF2",
@@ -2818,11 +2818,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038162,
+        "url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-05-29-7-pm/concert/19038162",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2872,7 +2872,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006583EB91500F",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-03-2027/event/17006583EB91500F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-09-03-7-pm/concert/19038161",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-03-2027/event/17006583EB91500F",
@@ -2888,11 +2888,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038161,
+        "url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-09-03-7-pm/concert/19038161",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2942,7 +2942,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006583EB995046",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-04-2027/event/17006583EB995046",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-09-04-7-pm/concert/19038160",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-las-vegas-nevada-09-04-2027/event/17006583EB995046",
@@ -2958,11 +2958,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038160,
+        "url": "https://seatgeek.com/air-supply-tickets/las-vegas-nevada-westgate-las-vegas-resort-casino-2027-09-04-7-pm/concert/19038160",
+        "verified": true,
+        "last_verified_at": "2026-12-14",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

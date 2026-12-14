@@ -256,7 +256,9 @@ const mainOf = (html) => html.slice(html.indexOf("<main"), html.indexOf("</main>
 const graphOf = (html) => JSON.parse(meta(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/) || "{}")["@graph"] || [];
 const musicEventOf = (html) => graphOf(html).filter((node) => node?.["@type"] === "MusicEvent");
 function card(html, eventId) {
-  const at = html.indexOf(`data-event-id="${eventId}"`);
+  // The card is the <article> carrying the id (the price-alert form also carries it).
+  const m = new RegExp(`<article[^>]*data-event-id="${eventId}"`).exec(html);
+  const at = m ? m.index + m[0].length - 1 : -1;
   if (at < 0) return "";
   return html.slice(html.lastIndexOf("<article", at), html.indexOf("</article>", at));
 }

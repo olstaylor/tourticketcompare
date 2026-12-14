@@ -8554,6 +8554,20 @@ function renderVenueFactsHtml(show) {
   )}${anchor(record.sourceNote, record.sourceUrl, "text-link", 'target="_blank" rel="noopener nofollow"')}.</p></section>`;
 }
 
+// Price-drop signup shown in the open on the event page (an MVP feature), not
+// only behind each date card's history button. It posts through the same
+// handler as the card form (public/price-history.js). The optional target is
+// offered only when every listed site prices this date in one currency.
+function renderEventAlertHtml(artist, show, row, held) {
+  if (held) return "";
+  const currencies = [...new Set((row?.lanes || []).map((lane) => String(lane?.currency || "").toUpperCase()).filter((c) => /^[A-Z]{3}$/.test(c)))];
+  const currency = currencies.length === 1 ? currencies[0] : "";
+  const target = currency
+    ? `<div class="price-alert-target"><label for="eventAlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="eventAlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
+    : "";
+  return `<section class="nested-panel event-alert" id="eventAlert" aria-labelledby="eventAlertTitle"><h2 id="eventAlertTitle">Get an email if the price drops</h2><p>Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.</p><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="${escapeAttr(artist.slug)}" data-event-id="${escapeAttr(String(show.id || ""))}"${currency ? ` data-target-currency="${escapeAttr(currency)}"` : ""}><div class="price-alert-interest-row"><label class="sr-only" for="eventAlertEmail">Email address</label><input type="email" id="eventAlertEmail" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Email me price drops</button></div>${target}<p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></section>`;
+}
+
 // One event: the facts, the same show card every board renders (so the same
 // CTA gates, /api/out links, price snapshots and lifecycle hold), the recorded
 // low and latest move for the same date where there is one, the per-show
@@ -8575,7 +8589,7 @@ function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
     const days = Math.ceil((startMs - now) / 86400000);
     cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl><nav class="jump" aria-label="On this page"><a href="#eventTicketsTitle">Compare ticket sites</a><a href="#eventFactsTitle">Event details</a><a href="#eventKnowTitle">Before you buy</a></nav>`;
+  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl><nav class="jump" aria-label="On this page"><a href="#eventTicketsTitle">Compare ticket sites</a>${held ? "" : '<a href="#eventAlertTitle">Price alert</a>'}<a href="#eventFactsTitle">Event details</a><a href="#eventKnowTitle">Before you buy</a></nav>`;
 }
 
 function renderEventPageBody(route, events, env) {
@@ -8783,7 +8797,7 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount) }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerSentenceHtml}${verdictHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerSentenceHtml}${verdictHtml}${answerHtml}${renderEventAlertHtml(artist, show, row, held)}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
   )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}${linksHtml}</section></main>`;
 }
@@ -9839,8 +9853,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
-  if (next.includes("data-price-history=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261214a" defer></script></body>`);
+  if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=")) {
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261214g" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

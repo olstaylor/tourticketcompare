@@ -18,6 +18,25 @@
   var readingContents = document.querySelector("[data-reading-contents]");
   if (readingContents && window.matchMedia("(max-width: 800px)").matches) readingContents.open = false;
 
+  // Search on every page except home (home has its own search). The form
+  // opens the home page search with the query filled in.
+  if (window.location.pathname !== "/") {
+    var makeSearch = function (cls, idSuffix) {
+      var f = document.createElement("form");
+      f.className = cls;
+      f.action = "/";
+      f.method = "get";
+      f.setAttribute("role", "search");
+      f.innerHTML = '<label class="sr-only" for="hd-q-' + idSuffix + '">Search artists, cities or venues</label>' +
+        '<input id="hd-q-' + idSuffix + '" name="q" type="search" placeholder="Search artist, city or venue" autocomplete="off" enterkeyhint="search" maxlength="80">' +
+        '<button type="submit" aria-label="Search">Search</button>';
+      return f;
+    };
+    var slot = document.getElementById("ttc-hd-search");
+    if (slot) slot.appendChild(makeSearch("ttc-search", "hd"));
+    if (navLinks) navLinks.insertBefore(makeSearch("ttc-search ttc-search--menu", "menu"), navLinks.firstChild);
+  }
+
   if (navLinks) {
     navLinks.querySelectorAll("a").forEach(function (item) {
       var href = item.getAttribute("href");

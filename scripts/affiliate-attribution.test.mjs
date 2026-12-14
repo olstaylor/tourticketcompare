@@ -65,6 +65,30 @@ const event = {
 };
 const campaigns = new Map([['9012', 'seatgeek'], ['2322', 'ticketnetwork']]);
 
+test('click receipts record the visit source only with a valid intent token and never change the redirect', async () => {
+  const { db, env, request } = fixture();
+  try {
+    const id = '0123456789abcdef0123456789abcdef';
+    const base = `showId=${event.id}&provider=seatgeek`;
+    const withToken = await onRequestGet({ request: request(`${base}&browserIntentId=${id}&visitRef=${encodeURIComponent('https://chatgpt.com')}&visitUtmSource=x`), env });
+    const plain = await onRequestGet({ request: request(base), env });
+    const spoof = await onRequestGet({ request: request(`${base}&visitRef=${encodeURIComponent('https://chatgpt.com')}`), env });
+    const own = await onRequestGet({ request: request(`${base}&browserIntentId=${id}&visitRef=${encodeURIComponent('https://tourticketcompare.com')}`), env });
+    const junk = await onRequestGet({ request: request(`${base}&browserIntentId=${id}&visitRef=javascript:alert(1)&visitUtmMedium=%3Cscript%3E`), env });
+    const dests = [withToken, plain, spoof, own, junk].map(r => new URL(r.headers.get('Location')).searchParams.toString());
+    for (const d of dests) assert.equal(d.includes('visit'), false);
+    const rows = db.prepare("SELECT acquisition_source, utm_source, utm_medium, metadata_json FROM analytics_events WHERE event_name='outbound_click' ORDER BY id").all();
+    assert.equal(rows[0].acquisition_source, 'ai_assistant');
+    assert.equal(rows[0].utm_source, 'x');
+    assert.equal(JSON.parse(rows[0].metadata_json).visitReferrer, 'https://chatgpt.com');
+    assert.equal(rows[1].acquisition_source, null);
+    assert.equal(rows[2].acquisition_source, null);
+    assert.equal(rows[3].acquisition_source, 'direct');
+    assert.equal(rows[4].acquisition_source, 'direct');
+    assert.equal(rows[4].utm_medium, null);
+  } finally { db.close(); }
+});
+
 test('intent tokens stay TTC-only and cannot alter an approved destination', async () => {
   const { db, env, request } = fixture();
   try {

@@ -487,7 +487,7 @@ async function githubApi(pathname, { method = "GET", body } = {}) {
 }
 
 function parseArgs(argv) {
-  const options = { report: "", artist: "", allApproved: false, outDir: "", writePr: false, noPr: false, autoMerge: false, selfTest: false, help: false };
+  const options = { report: "", artist: "", allApproved: false, outDir: "", writePr: false, noPr: false, autoMerge: false, deferMerge: false, finishPr: false, selfTest: false, help: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     switch (arg) {
@@ -498,6 +498,8 @@ function parseArgs(argv) {
       case "--write-pr": options.writePr = true; break;
       case "--no-pr": options.noPr = true; break;
       case "--auto-merge": options.autoMerge = true; break;
+      case "--defer-merge": options.deferMerge = true; break;
+      case "--finish-pr": options.finishPr = true; break;
       case "--self-test": options.selfTest = true; break;
       case "-h":
       case "--help": options.help = true; break;
@@ -518,6 +520,8 @@ function usage() {
     "  --write-pr          apply events + commit + open PR (default is preview only)",
     "  --no-pr             with --write-pr: commit locally but do not open the GitHub PR",
     "  --auto-merge        with --write-pr: squash-merge the PR immediately after opening it",
+    "  --defer-merge       with --auto-merge: open the PR but leave the merge to a later --finish-pr run",
+    "  --finish-pr         merge the PR a --defer-merge run left open (needs --out-dir with its coverage.json)",
     "                      (owner-approved 2026-07-07; safe because the full validation",
     "                      suite ran in this process on exactly this content — on any",
     "                      merge failure the PR is left open for a human instead)",
@@ -727,6 +731,113 @@ function selfTest() {
 
 // ─── Main ─────────────────────────────────────────────────────────────────
 
+// The auto-merge phase: earn the `test-mvp` check on the PR head, then merge.
+// Split out of main() so a scheduled run can open the PR in one workflow step
+// and finish it in the next with a freshly minted App token (--defer-merge /
+// --finish-pr): the validation wait alone outlasts what is left of the first
+// token's hour once the in-job suite has run. Returns the process exit code.
+async function finishAutoMerge({ owner, name, branch, pr, prTitle, coverage, coveragePath }) {
+  // Owner-approved narrow auto-publish exception (2026-07-07, see
+  // SAFE_PUBLISHING_RULES.md): new shows of registry-verified, sync-enabled
+  // artists may merge without a human once the full validation suite has
+  // passed in this same process on exactly this content.
+  // Withheld rows were never written.
+  //
+  // `main` additionally requires the `test-mvp` check on the commit being
+  // published, and a bot-opened PR raises no pull_request run to produce it,
+  // so the real validation workflow is dispatched against this branch and
+  // waited on before the merge is attempted.
+  const leaveForHuman = async (reason) => {
+    coverage.pr.merged = false;
+    await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
+    console.error(`PR #${pr.number} was not merged: ${reason}`);
+    await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/comments`, {
+      method: "POST",
+      body: { body: `Auto-merge withheld (\`${String(reason).slice(0, 300)}\`). The in-run validation suite passed, but this PR now needs a human to resolve and merge it.` },
+    }).catch((commentErr) => {
+      console.warn(`Could not comment on PR #${pr.number}: ${commentErr.message}`);
+    });
+    return 1;
+  };
+
+  // Kill switch, read live before the validation wait and again right before
+  // the merge (scripts/lib/autopublish-guard.mjs). A deliberate pause returns
+  // 0; an unreadable switch is a fault and returns 1. Either way no merge.
+  const heldBySwitch = async () => {
+    const decision = await checkAutopublish({ repo: `${owner}/${name}` });
+    if (decision.allowed) return null;
+    coverage.pr.merged = false;
+    coverage.pr.held = decision.reason;
+    await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
+    console.warn(`PR #${pr.number} held: ${decision.reason}`);
+    await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/labels`, { method: "POST", body: { labels: [HELD_LABEL] } }).catch((err) => {
+      console.warn(`Could not add label ${HELD_LABEL}: ${err.message}`);
+    });
+    await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/comments`, { method: "POST", body: { body: heldComment(decision) } }).catch((err) => {
+      console.warn(`Could not comment on PR #${pr.number}: ${err.message}`);
+    });
+    return decision.fault ? 1 : 0;
+  };
+  const heldBefore = await heldBySwitch();
+  if (heldBefore !== null) return heldBefore;
+
+  const verdict = await earnRequiredCheck({
+    request: (method, pathname, body) => githubApi(pathname, { method, body }),
+    repo: `${owner}/${name}`,
+    branch,
+    sha: pr.head.sha,
+  });
+  if (!verdict.ok) {
+    return leaveForHuman(`${verdict.detail}${verdict.url ? ` (${verdict.url})` : ""}`);
+  }
+  console.log(`Required check earned on ${pr.head.sha.slice(0, 7)}${verdict.url ? `: ${verdict.url}` : ""}`);
+
+  // Read-only: names the validation run GitHub stranded on this SHA so the red
+  // on the Actions tab has an explanation beside it. It cannot be cancelled —
+  // see reportStrandedPrValidation. Never throws, so it sits outside the try
+  // that reports a withheld merge.
+  await reportStrandedPrValidation({
+    request: (method, pathname, body) => githubApi(pathname, { method, body }),
+    repo: `${owner}/${name}`,
+    sha: pr.head.sha,
+  });
+
+  const heldAtMerge = await heldBySwitch();
+  if (heldAtMerge !== null) return heldAtMerge;
+  // The ledger label the digest reads; a merge that cannot be recorded is withheld.
+  try {
+    await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/labels`, { method: "POST", body: { labels: [LEDGER_LABEL] } });
+  } catch (err) {
+    return leaveForHuman(`could not record the ${LEDGER_LABEL} ledger label: ${err.message}`);
+  }
+
+  try {
+    await mergeWithRetry(() => githubApi(`/repos/${owner}/${name}/pulls/${pr.number}/merge`, {
+      method: "PUT",
+      // `sha` binds the merge to the head the verdict was earned on: time
+      // passes between `earnRequiredCheck` and here, and without it GitHub
+      // would merge whatever the branch points at now, publishing a commit
+      // no check ever ran against. SAFE_PUBLISHING_RULES.md requires the
+      // check on *that exact PR head*. A moved head returns 409 ("Head
+      // branch was modified") and lands in the withheld-merge path below,
+      // which is the right answer: the verdict no longer describes it.
+      body: { merge_method: "squash", commit_title: `${prTitle} (#${pr.number})`, sha: pr.head.sha },
+    }));
+    coverage.pr.merged = true;
+    await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
+    console.log(`Auto-merged PR #${pr.number} (squash).`);
+    await githubApi(`/repos/${owner}/${name}/git/refs/heads/${branch}`, { method: "DELETE" }).catch((err) => {
+      console.warn(`Could not delete merged branch ${branch}: ${err.message}`);
+    });
+  } catch (err) {
+    // Fallback path: never force it. Leave the PR open for a human, say why,
+    // and fail the run so a stuck PR is reported instead of sitting unseen.
+    return leaveForHuman(err.message || String(err));
+  }
+
+  return 0;
+}
+
 async function main() {
   const options = parseArgs(process.argv.slice(2));
   if (options.help) {
@@ -735,6 +846,33 @@ async function main() {
   }
   if (options.selfTest) {
     return selfTest();
+  }
+
+  if (options.finishPr) {
+    // Second half of a deferred merge. Safe to run on every scheduled run: it
+    // does nothing unless the first step left an open PR in coverage.json.
+    if (!options.outDir) {
+      console.error("ERROR: --finish-pr needs --out-dir (the directory holding coverage.json).");
+      return 2;
+    }
+    const coveragePath = path.join(path.resolve(REPO_ROOT, options.outDir), "coverage.json");
+    let coverage;
+    try {
+      coverage = await readJson(coveragePath);
+    } catch {
+      console.log("--finish-pr: no coverage.json, nothing to finish.");
+      return 0;
+    }
+    const pending = coverage.pr;
+    if (!pending?.number || !pending.headSha || !pending.branch || pending.merged !== undefined || pending.held !== undefined) {
+      console.log("--finish-pr: no open deferred PR, nothing to finish.");
+      return 0;
+    }
+    const { owner, name } = getRepoInfo();
+    return finishAutoMerge({
+      owner, name, branch: pending.branch, pr: { number: pending.number, html_url: pending.url, head: { sha: pending.headSha } },
+      prTitle: pending.title, coverage, coveragePath,
+    });
   }
 
   const targets = [];
@@ -926,104 +1064,14 @@ async function main() {
   await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
   console.log(`\nCreated PR #${pr.number} for ${slugs.join(", ")}.`);
 
+  if (options.autoMerge && options.deferMerge) {
+    coverage.pr = { ...coverage.pr, branch, title: prTitle, headSha: pr.head.sha };
+    await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
+    console.log(`Merge deferred: the next workflow step finishes PR #${pr.number} with a fresh token (--finish-pr).`);
+    return 0;
+  }
   if (options.autoMerge) {
-    // Owner-approved narrow auto-publish exception (2026-07-07, see
-    // SAFE_PUBLISHING_RULES.md): new shows of registry-verified, sync-enabled
-    // artists may merge without a human once the full validation suite has
-    // passed in this same process on exactly this content.
-    // Withheld rows were never written.
-    //
-    // `main` additionally requires the `test-mvp` check on the commit being
-    // published, and a bot-opened PR raises no pull_request run to produce it,
-    // so the real validation workflow is dispatched against this branch and
-    // waited on before the merge is attempted.
-    const leaveForHuman = async (reason) => {
-      coverage.pr.merged = false;
-      await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
-      console.error(`PR #${pr.number} was not merged: ${reason}`);
-      await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/comments`, {
-        method: "POST",
-        body: { body: `Auto-merge withheld (\`${String(reason).slice(0, 300)}\`). The in-run validation suite passed, but this PR now needs a human to resolve and merge it.` },
-      }).catch((commentErr) => {
-        console.warn(`Could not comment on PR #${pr.number}: ${commentErr.message}`);
-      });
-      return 1;
-    };
-
-    // Kill switch, read live before the validation wait and again right before
-    // the merge (scripts/lib/autopublish-guard.mjs). A deliberate pause returns
-    // 0; an unreadable switch is a fault and returns 1. Either way no merge.
-    const heldBySwitch = async () => {
-      const decision = await checkAutopublish({ repo: `${owner}/${name}` });
-      if (decision.allowed) return null;
-      coverage.pr.merged = false;
-      coverage.pr.held = decision.reason;
-      await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
-      console.warn(`PR #${pr.number} held: ${decision.reason}`);
-      await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/labels`, { method: "POST", body: { labels: [HELD_LABEL] } }).catch((err) => {
-        console.warn(`Could not add label ${HELD_LABEL}: ${err.message}`);
-      });
-      await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/comments`, { method: "POST", body: { body: heldComment(decision) } }).catch((err) => {
-        console.warn(`Could not comment on PR #${pr.number}: ${err.message}`);
-      });
-      return decision.fault ? 1 : 0;
-    };
-    const heldBefore = await heldBySwitch();
-    if (heldBefore !== null) return heldBefore;
-
-    const verdict = await earnRequiredCheck({
-      request: (method, pathname, body) => githubApi(pathname, { method, body }),
-      repo: `${owner}/${name}`,
-      branch,
-      sha: pr.head.sha,
-    });
-    if (!verdict.ok) {
-      return leaveForHuman(`${verdict.detail}${verdict.url ? ` (${verdict.url})` : ""}`);
-    }
-    console.log(`Required check earned on ${pr.head.sha.slice(0, 7)}${verdict.url ? `: ${verdict.url}` : ""}`);
-
-    // Read-only: names the validation run GitHub stranded on this SHA so the red
-    // on the Actions tab has an explanation beside it. It cannot be cancelled —
-    // see reportStrandedPrValidation. Never throws, so it sits outside the try
-    // that reports a withheld merge.
-    await reportStrandedPrValidation({
-      request: (method, pathname, body) => githubApi(pathname, { method, body }),
-      repo: `${owner}/${name}`,
-      sha: pr.head.sha,
-    });
-
-    const heldAtMerge = await heldBySwitch();
-    if (heldAtMerge !== null) return heldAtMerge;
-    // The ledger label the digest reads; a merge that cannot be recorded is withheld.
-    try {
-      await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/labels`, { method: "POST", body: { labels: [LEDGER_LABEL] } });
-    } catch (err) {
-      return leaveForHuman(`could not record the ${LEDGER_LABEL} ledger label: ${err.message}`);
-    }
-
-    try {
-      await mergeWithRetry(() => githubApi(`/repos/${owner}/${name}/pulls/${pr.number}/merge`, {
-        method: "PUT",
-        // `sha` binds the merge to the head the verdict was earned on: time
-        // passes between `earnRequiredCheck` and here, and without it GitHub
-        // would merge whatever the branch points at now, publishing a commit
-        // no check ever ran against. SAFE_PUBLISHING_RULES.md requires the
-        // check on *that exact PR head*. A moved head returns 409 ("Head
-        // branch was modified") and lands in the withheld-merge path below,
-        // which is the right answer: the verdict no longer describes it.
-        body: { merge_method: "squash", commit_title: `${prTitle} (#${pr.number})`, sha: pr.head.sha },
-      }));
-      coverage.pr.merged = true;
-      await fs.writeFile(coveragePath, `${JSON.stringify(coverage, null, 2)}\n`, "utf8");
-      console.log(`Auto-merged PR #${pr.number} (squash).`);
-      await githubApi(`/repos/${owner}/${name}/git/refs/heads/${branch}`, { method: "DELETE" }).catch((err) => {
-        console.warn(`Could not delete merged branch ${branch}: ${err.message}`);
-      });
-    } catch (err) {
-      // Fallback path: never force it. Leave the PR open for a human, say why,
-      // and fail the run so a stuck PR is reported instead of sitting unseen.
-      return leaveForHuman(err.message || String(err));
-    }
+    return finishAutoMerge({ owner, name, branch, pr, prTitle, coverage, coveragePath });
   }
   return 0;
 }

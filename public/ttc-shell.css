@@ -209,3 +209,7 @@ body .jump{margin:0 0 var(--s5)}
 .home-features__list h3{margin:0;font-size:1.05rem}
 .home-features__list p{margin:0;color:var(--ink-soft);font-size:.95rem;flex:1}
 @media (prefers-reduced-motion: reduce){.ttc-hd,.ttc-ft,.ttc-hd *,.ttc-ft *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}}
+/* Home: the mount wrapper must not paint a second panel behind the hero, feature strip and date boxes. */
+body .ttc.ttc-home{background:transparent}
+.home-next-dates .nested-panel{margin:0 0 16px}
+.home-next-dates > p:not([class]){margin:12px 0 0}

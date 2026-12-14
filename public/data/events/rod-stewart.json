@@ -2560,7 +2560,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rod-stewart-hollywood-florida-03-13-2027/event/0D0065889CF45001",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2596,6 +2596,35 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_bxjWAZv",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z"
+    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Rod Stewart Fan Club Presale",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Ticket + Rod Stewart Fan Club Membership",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Casino Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Social Media Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "Venue Presale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      }
+    ]
   }
 ]

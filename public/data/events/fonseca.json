@@ -698,7 +698,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-miami-florida-04-10-2027/event/0D00654CC2857453",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -761,7 +761,14 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Special - 25% OFF",
+        "start": "2026-12-14T17:00:00Z",
+        "end": "2027-01-05T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-orlando-1aefz_fgkush0fe",

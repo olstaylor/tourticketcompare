@@ -2425,7 +2425,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-new-york-madison-square-garden-6-15-2027/production/7880091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2488,7 +2488,7 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
+        "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-05-19T02:00:00Z"
       },
@@ -2609,7 +2609,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-alpharetta-ameris-bank-amphitheatre-6-18-2027/production/7880137",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-alpharetta-georgia-06-18-2027/event/0E00656A9443AAD8",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2681,6 +2681,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-06-05T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-14T15:00:00Z",
+        "end": "2027-05-22T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373291",
@@ -3250,7 +3255,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-9-11-2027/production/7879975",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-virginia-beach-virginia-09-11-2027/event/0100656AD57DFCA3",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3307,14 +3312,14 @@
     "genre": "Metal",
     "presales": [
       {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T15:00:00Z",
-        "end": "2027-08-15T02:00:00Z"
-      },
-      {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-08-29T02:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-14T15:00:00Z",
+        "end": "2027-08-15T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373304",
@@ -3771,7 +3776,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-milwaukee-wisconsin-09-21-2027/event/0700656BCEBB8E46",
-    "last_verified_at": "2026-12-12",
+    "last_verified_at": "2026-12-14",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3828,11 +3833,6 @@
     "ticket_limit": 8,
     "genre": "Metal",
     "presales": [
-      {
-        "name": "Citi® Strata Elite Preferred Tickets",
-        "start": "2026-11-20T16:00:00Z",
-        "end": "2027-08-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T16:00:00Z",

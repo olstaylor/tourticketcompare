@@ -78029,7 +78029,7 @@
     "datetime_iso": "2027-08-14T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-east-rutherford-k7vgf_9j014t1",
@@ -78041,7 +78041,7 @@
     "datetime_iso": "2027-08-30T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-toronto-1avzz_9gkmm1hpn",
@@ -78053,7 +78053,7 @@
     "datetime_iso": "2027-09-11T23:30:00Z",
     "timezone": "America/Toronto",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-foxborough-vv177z_9gksyhppm",
@@ -78065,7 +78065,7 @@
     "datetime_iso": "2027-09-17T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-inglewood-vvg1iz_9gbeqow",
@@ -78077,7 +78077,7 @@
     "datetime_iso": "2027-10-06T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "The Greatest Show on Earth World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-beck-2027-albany-k7v17_bcbg7df73",
@@ -78725,7 +78725,7 @@
     "datetime_iso": "2027-07-08T16:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Romantic Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bruno-mars-2027-barcelona-z698xz2qz1kfz4sox",

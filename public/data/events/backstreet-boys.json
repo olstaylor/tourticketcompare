@@ -4429,8 +4429,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-14",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1937760291",
@@ -4465,6 +4465,22 @@
     "ticketmaster_discovery_event_id": "Z698xZ5rZ16v0MqO1o",
     "timezone": "Europe/Vienna",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T09:00:00Z"
+    "public_onsale_at": "2026-12-16T09:00:00Z",
+    "organizer_names": [
+      "Live Nation Austria GmbH"
+    ],
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "BSB Army Presale",
+        "start": "2026-12-15T09:00:00Z",
+        "end": "2026-12-16T09:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Presale",
+        "start": "2026-12-15T11:00:00Z",
+        "end": "2026-12-16T09:00:00Z"
+      }
+    ]
   }
 ]

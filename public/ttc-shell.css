@@ -246,3 +246,7 @@ body .event-page .show-card .provider-cta-group .provider-cta{border:0;border-ra
 body .event-page .show-card .provider-cta-group .provider-cta:last-child{border-bottom:0}
 body .event-page .show-card .provider-cta-group .provider-cta:hover{background:var(--bg)}
 body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--ink);font-size:1.05rem;font-weight:700}
+/* Home trust strip: three plain statements in a row, no cards. */
+.home-trust__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s4) var(--s5);border-top:1px solid var(--line-strong);padding-top:var(--s4)}
+.home-trust__list h3{margin:0 0 var(--s1);font-size:1rem}
+.home-trust__list p{margin:0;color:var(--ink-soft);font-size:.95rem}

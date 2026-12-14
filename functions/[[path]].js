@@ -80,7 +80,7 @@ import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, event
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
 import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg } from "./_event-price-range.js";
-import { deriveTourPriceHistory, fetchTourPriceHistory, fetchFinalListedPrices } from "./_tour-price-history.js";
+import { deriveTourPriceHistory, deriveWeekTrend, fetchTourPriceHistory, fetchFinalListedPrices } from "./_tour-price-history.js";
 import { venueFactsFor } from "./_venue-facts.js";
 import { EVENT_INDEXED_COHORT_KEYS, deriveEventIndexingPilot, eventPagesIndexingEnabled } from "./_event-indexability.js";
 import { organizerNames, eventEndDate, validTicketLimit } from "./_event-metadata.js";
@@ -8554,10 +8554,24 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
     .filter(Boolean)
     .join("");
   if (!items) return "";
+  // One plain line per site, only where a recorded day about a week earlier exists.
+  const trendItems = sites
+    .map((site) => {
+      const trend = deriveWeekTrend(site);
+      if (!trend) return "";
+      const day = (d) => formatObservationDate(`${d}T00:00:00Z`);
+      const now = `${fmt(trend.to.price, site.currency)} on ${day(trend.to.day)}`;
+      const then = `${fmt(trend.from.price, site.currency)} on ${day(trend.from.day)}`;
+      const change = trend.direction === "level" ? `about the same as ${then}` : [trend.direction, `${trend.percent}%`, "from", then].join(" ");
+      return `<li>${escapeHtml(`${site.name}: lowest listed price ${now}, ${change}.`)}</li>`;
+    })
+    .filter(Boolean)
+    .join("");
+  const trendHtml = trendItems ? `<ul class="price-trend-list">${trendItems}</ul>` : "";
   const scope = upcomingCount > 0 ? `${artist.name}'s ${upcomingCount} upcoming ${upcomingCount === 1 ? "date" : "dates"}` : `${artist.name}'s upcoming dates`;
   return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
     `${artist.name} ticket prices over time`
-  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p>${trendHtml}<ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
     "Each site's lowest listed price at its last check of the day. Listed prices may not include all fees, so check the seller's final total before you pay. Only dates still upcoming are included. A price far below another site's price for the same date that day is left out as a likely feed error. Gaps are days without a check, not price changes. Each site is charted in its own currency and sites are not compared here."
   )}</p></section>`;
 }

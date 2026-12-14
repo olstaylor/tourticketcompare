@@ -2,7 +2,7 @@
 // provider_pricing_daily, then the per-site derivation.
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { TOUR_HISTORY_DAYS, deriveTourPriceHistory, fetchTourPriceHistory, fetchFinalListedPrices } from "../functions/_tour-price-history.js";
+import { TOUR_HISTORY_DAYS, deriveTourPriceHistory, deriveWeekTrend, fetchTourPriceHistory, fetchFinalListedPrices } from "../functions/_tour-price-history.js";
 
 const sqlite = new DatabaseSync(":memory:");
 sqlite.exec(`CREATE TABLE provider_pricing_daily (event_id TEXT, provider TEXT, source TEXT, currency TEXT, observed_date TEXT, low_price_last REAL)`);
@@ -81,5 +81,19 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
   assert.equal((await fetchFinalListedPrices(null, [{ id: "a", day: day(0) }], lanes)).size, 0, "no database, nothing");
   const gbp = await fetchFinalListedPrices(db, [{ id: "c", day: day(-1) }], lanes);
   assert.deepEqual(gbp.get("c").map((e) => `${e.currency} ${e.price}`), ["GBP 150"], "each currency is kept in its own currency");
+}
+
+// Week trend: only from recorded days 6 to 8 days apart, never guessed.
+{
+  const T = Date.parse("2026-12-14T12:00:00Z");
+  const site = (pts) => ({ currency: "USD", points: pts.map(([d, price]) => ({ day: d, price, shows: 1 })) });
+  const down = deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-10", 95], ["2026-12-14", 88]]), { now: T });
+  assert.deepEqual([down.direction, down.percent, down.from.price, down.to.price], ["down", 12, 100, 88], "down 12% from the price a week earlier");
+  assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 101]]), { now: T }).direction, "level", "under 2% is level");
+  assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 130]]), { now: T }).direction, "up");
+  assert.equal(deriveWeekTrend(site([["2026-12-07", 100], ["2026-12-14", 101.5]]), { now: T }).direction, "level", "1.5% is level even though it would round to 2");
+  assert.equal(deriveWeekTrend(site([["2026-12-11", 100], ["2026-12-14", 90]]), { now: T }), null, "no recorded day about a week earlier, no trend");
+  assert.equal(deriveWeekTrend(site([["2026-12-01", 100], ["2026-12-08", 90]]), { now: T }), null, "a stale latest reading gives no trend");
+  assert.equal(deriveWeekTrend({ points: [] }, { now: T }), null);
 }
 console.log("tour-price-history tests passed");

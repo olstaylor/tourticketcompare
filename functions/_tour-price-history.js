@@ -120,6 +120,36 @@ export function deriveTourPriceHistory(series, lanes) {
   return out.sort((a, b) => a.name.localeCompare(b.name) || a.currency.localeCompare(b.currency));
 }
 
+/**
+ * One site's change over about a week, from its own recorded days only.
+ * Compares the latest recorded day with a recorded day 6 to 8 days earlier,
+ * never a guess between points, never across currencies. Returns null when no
+ * such earlier day exists or the latest reading is more than 3 days old.
+ *
+ * @param {{points: Array<{day: string, price: number}>, currency: string}} site
+ * @param {{now?: number}} [options]
+ * @returns {{from: {day: string, price: number}, to: {day: string, price: number}, direction: "down"|"up"|"level", percent: number} | null}
+ */
+export function deriveWeekTrend(site, { now = Date.now() } = {}) {
+  const pts = Array.isArray(site?.points) ? site.points : [];
+  if (pts.length < 2) return null;
+  const to = pts[pts.length - 1];
+  const dayMs = 86400000;
+  const toTs = Date.parse(`${to.day}T00:00:00Z`);
+  if (!Number.isFinite(toTs) || now - toTs > 4 * dayMs) return null;
+  let from = null;
+  let fromGap = 0;
+  for (const pt of pts) {
+    const gap = Math.round((toTs - Date.parse(`${pt.day}T00:00:00Z`)) / dayMs);
+    if (gap >= 6 && gap <= 8 && (!from || Math.abs(gap - 7) < Math.abs(fromGap - 7))) { from = pt; fromGap = gap; }
+  }
+  if (!from || !(from.price > 0) || !(to.price > 0)) return null;
+  const change = Math.abs(to.price - from.price) / from.price * 100;
+  const direction = change < 2 ? "level" : to.price < from.price ? "down" : "up";
+  const percent = Math.round(change);
+  return { from: { day: from.day, price: from.price }, to: { day: to.day, price: to.price }, direction, percent };
+}
+
 // Finished-tour recap (coordinator go 2026-12-05 under the owner's standing
 // mandate, Google recovery plan step 3): for each of an artist's recent past
 // dates, the lowest listed price at the last check on a day (UTC) that ended

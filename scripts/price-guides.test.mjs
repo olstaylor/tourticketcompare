@@ -600,6 +600,17 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(!none.main.includes("priceGuideHistoryTitle"), "no recorded history, no section");
 }
 
+// Week trend line: from recorded days only; stale recordings (the July fixture above) show none.
+{
+  const recent = (n) => new Date(Date.now() - (11 - n) * 86400000).toISOString().slice(0, 10);
+  const tourRows = [];
+  for (let n = 0; n < 12; n += 1) tourRows.push({ provider: "vivid-seats", currency: "GBP", observed_date: recent(n), low: 200 - n * 2, shows: 2 });
+  const page = await render(GUIDE_PATH, { withDb: true, dbOptions: { tourRows } });
+  const section = page.main.match(/<section[^>]*priceGuideHistoryTitle[^]*?<\/section>/)?.[0] || "";
+  assert(/Vivid Seats: lowest listed price GBP 178 on [^,]+, \d{4}, down 7% from GBP 192 on /.test(text(section)), "the history section states the week change from two recorded days");
+  assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "the trend line adds no cheapest/save wording");
+}
+
 for (const dbOptions of [{ historyRows: [] }, { historyFails: true }]) {
   const page = await render(GUIDE_PATH, { withDb: true, dbOptions });
   const body = text(page.main);

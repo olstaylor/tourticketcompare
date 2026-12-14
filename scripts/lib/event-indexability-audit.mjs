@@ -103,6 +103,28 @@ export function renderedCtaProviders(html) {
   return [...new Set([...main.matchAll(/<a class="provider-cta(?: [^"]*)?"[^>]*data-cta-provider="([^"]+)"/g)].map((match) => match[1]))];
 }
 
+// Frozen-cohort keys (pilot + staged batches) whose event id is tombstoned.
+async function retiredCohortKeys(root) {
+  const readJson = async (relativePath) => {
+    try {
+      return JSON.parse(await fs.readFile(path.join(root, relativePath), "utf8"));
+    } catch {
+      return null;
+    }
+  };
+  const tombstoned = new Set(
+    ((await readJson("data/deleted-events.json"))?.deleted_events || []).map((entry) => entry?.id).filter(Boolean)
+  );
+  const keyToEvent = new Map();
+  const pilot = await readJson("data/event-indexing-pilot.json");
+  for (const member of pilot?.members || []) keyToEvent.set(member.key, member.event_id);
+  const batches = await readJson("data/event-indexing-batches.json");
+  for (const batch of batches?.batches || []) for (const member of batch.members || []) keyToEvent.set(member.key, member.event_id);
+  const retired = new Set();
+  for (const [key, eventId] of keyToEvent) if (tombstoned.has(eventId)) retired.add(key);
+  return retired;
+}
+
 /**
  * The env (stub env plus wrangler.toml vars and stub credentials) and renderer
  * this audit uses for event pages. Shared with scripts/prewarm-route-cache.mjs
@@ -322,8 +344,14 @@ export async function auditEventIndexability(site, options) {
 
   // Pilot keys must each name exactly one event.
   const keyIndex = eventPages.buildEventKeyIndex(events);
+  // A member whose event the owner deliberately removed (tombstoned in
+  // data/deleted-events.json) is retired, not broken: its key stays in the
+  // frozen record, is never replaced, and its page no longer exists.
+  const retiredKeys = await retiredCohortKeys(root);
   for (const key of pilotKeys) {
-    if (!keyIndex.byKey.has(key)) problems.push(`pilot key ${key} does not resolve to exactly one event`);
+    if (!keyIndex.byKey.has(key) && retiredKeys.has(key)) {
+      warnings.push(`pilot key ${key} is retired: its event was removed and tombstoned; the key stays in the frozen record and is not replaced`);
+    } else if (!keyIndex.byKey.has(key)) problems.push(`pilot key ${key} does not resolve to exactly one event`);
     else if (!eligible.some((decision) => decision.key === key)) {
       const decision = decisions.find((candidate) => candidate.key === key);
       warnings.push(`pilot key ${key} is not eligible today (${decision?.reasons.join(", ") || "unknown"}), so its page stays noindex and out of discovery; it is not replaced`);

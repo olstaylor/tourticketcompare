@@ -430,6 +430,17 @@
       "timezone": "America/Montreal",
       "reason": "Premium seating package (\"Sièges platine officiels\"), not concert admission. Removed on owner approval 2026-12-14 after weekend audit.",
       "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "shania-twain",
+      "id": "tm-shania-twain-2027-exeter-g5vhz_kjtg0ag",
+      "ticketmaster_discovery_event_id": "G5vHZ_KJtg0ag",
+      "ticketmaster_event_id": "1F006539A9D64275",
+      "venue": "Powderham Castle",
+      "datetime_iso": "2027-06-24T13:00:00Z",
+      "timezone": "Europe/London",
+      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed on owner approval 2026-12-14 after weekend audit. Its indexing key 60c8b214130615f5 stays in the frozen batch record and is retired, not replaced.",
+      "deleted_at": "2026-12-14"
     }
   ]
 }

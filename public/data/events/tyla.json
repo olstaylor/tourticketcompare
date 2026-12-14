@@ -1915,7 +1915,7 @@
         "event_id": "107463079",
         "url": "https://www.stubhub.ie/tyla-phoenix-tickets-12-14-2026/event/107463079",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       }
     },
@@ -2071,7 +2071,7 @@
         "event_id": "107460141",
         "url": "https://www.stubhub.ie/tyla-inglewood-tickets-12-16-2026/event/107460141",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-14",
         "availability_status": "listed"
       }
     },
@@ -2150,11 +2150,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107460142",
-        "url": "https://www.stubhub.ie/tyla-las-vegas-tickets-12-19-2026/event/107460142",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AYv0G629nF-rw",
@@ -2167,7 +2167,7 @@
     ],
     "ticket_limit": 4,
     "genre": "Pop",
-    "stubhub_international_url": "https://www.stubhub.ie/tyla-las-vegas-tickets-12-19-2026/event/107460142",
+    "stubhub_international_url": "",
     "ticketmaster_status_code": "cancelled"
   },
   {

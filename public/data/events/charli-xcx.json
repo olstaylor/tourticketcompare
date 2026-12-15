@@ -1304,5 +1304,58 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ]
+  },
+  {
+    "id": "tm-charli-xcx-2027-glasgow-1kuovp1bgacpxio",
+    "artist_slug": "charli-xcx",
+    "artist_name": "Charli xcx",
+    "event_name": "Charli xcx - Music, Fashion, Film Tour",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "OVO Hydro",
+    "datetime_iso": "2027-02-15T18:30:00Z",
+    "tour_name": "Music, Fashion, Film Tour",
+    "ticketmaster_event_id": "360065298E962A11",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "360065298E962A11",
+        "discovery_event_id": "1kuOvP1bGACPxIo",
+        "url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kuOvP1bGACPxIo",
+    "timezone": "Europe/London",
+    "status": "on-sale"
   }
 ]

@@ -2901,5 +2901,58 @@
     "timezone": "Europe/Rome",
     "status": "on-sale",
     "genre": "Pop"
+  },
+  {
+    "id": "tm-alex-warren-2027-exeter-g5vhz_3napnmz",
+    "artist_slug": "alex-warren",
+    "artist_name": "Alex Warren",
+    "event_name": "Alex Warren",
+    "city": "Exeter",
+    "country": "Great Britain",
+    "venue": "Powderham Castle",
+    "datetime_iso": "2027-06-26T16:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F006528C55A3B80",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/alex-warren-exeter-26-06-2027/event/1F006528C55A3B80",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/alex-warren-exeter-26-06-2027/event/1F006528C55A3B80",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F006528C55A3B80",
+        "discovery_event_id": "G5vHZ_3NApNmZ",
+        "url": "https://www.ticketmaster.co.uk/alex-warren-exeter-26-06-2027/event/1F006528C55A3B80",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_3NApNmZ",
+    "timezone": "Europe/London",
+    "status": "on-sale"
   }
 ]

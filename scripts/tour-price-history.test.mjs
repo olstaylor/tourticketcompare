@@ -1,5 +1,6 @@
 // Tour price history: the real SQL against an in-memory SQLite copy of
 // provider_pricing_daily, then the per-site derivation.
+import { deriveLowestAcrossSites } from "../functions/_event-price-range.js";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { TOUR_HISTORY_DAYS, deriveTourPriceHistory, deriveWeekTrend, deriveReadingNear, fetchTourPriceHistory, fetchFinalListedPrices } from "../functions/_tour-price-history.js";
@@ -105,3 +106,28 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
   assert.equal(deriveReadingNear([], "2026-11-15"), null);
 }
 console.log("tour-price-history tests passed");
+
+{
+  const mk = (name, currency, prices, start = 1) => ({
+    name,
+    currency,
+    points: prices.map((price, n) => ({ day: `2026-08-${String(start + n).padStart(2, "0")}`, price }))
+  });
+  const a = mk("Site A", "USD", [100, 90, 95, 99, 98, 97, 96, 95]);
+  const b = mk("Site B", "USD", [110, 85, 120, 80, 130, 90, 140, 100]);
+  const both = deriveLowestAcrossSites([a, b]);
+  assert.equal(both.points.length, 8);
+  assert.equal(both.points[1].price, 85);
+  assert.equal(both.points[1].by, "Site B");
+  assert.equal(both.points[0].by, "Site A");
+  // A site that starts late: only days where every site has a point count.
+  const late = mk("Site C", "USD", [50, 50, 50, 50, 50, 50, 50, 50], 2);
+  const partial = deriveLowestAcrossSites([a, late]);
+  assert.equal(partial.points.length, 7);
+  assert.equal(partial.points[0].day, "2026-08-02");
+  // Under 7 shared days, other currencies, and a single site make no series.
+  assert.equal(deriveLowestAcrossSites([a, mk("Site D", "USD", [1, 1, 1], 6)]), null);
+  assert.equal(deriveLowestAcrossSites([a, mk("Site E", "GBP", [1, 1, 1, 1, 1, 1, 1, 1])]), null);
+  assert.equal(deriveLowestAcrossSites([a]), null);
+  console.log("lowest-across-sites tests passed");
+}

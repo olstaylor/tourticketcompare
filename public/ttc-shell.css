@@ -271,3 +271,8 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
 .price-chart-tip{position:absolute;top:-6px;transform:translate(-50%,-100%);background:var(--ink);color:#fff;border-radius:6px;padding:4px 8px;font:600 .78rem/1.3 var(--ttc-mono);white-space:nowrap;pointer-events:none;z-index:2}
 .price-chart-note{margin:var(--s2) 0 0;font-size:.8rem}
 @media(max-width:420px){.price-readings{grid-template-columns:repeat(3,minmax(0,1fr))}.price-readings dd{font-size:.9rem}.price-readings > div{padding:var(--s2)}}
+
+/* Event page: seller history folded under the one lowest-listed chart (15 Dec) */
+.price-compare-details { margin: var(--s4) 0 0; }
+.price-compare-details > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.price-compare-details[open] > summary { margin-bottom: var(--s3); }

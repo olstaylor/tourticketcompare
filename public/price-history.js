@@ -32,7 +32,7 @@
       var currency = plot.getAttribute("data-currency") || "USD";
       var pts = String(plot.getAttribute("data-chart-points") || "").split(",").map(function (item) {
         var parts = item.split(":");
-        return { day: parts[0], t: Date.parse(parts[0] + "T00:00:00Z"), price: Number(parts[1]) };
+        return { day: parts[0], t: Date.parse(parts[0] + "T00:00:00Z"), price: Number(parts[1]), by: parts[2] || "" };
       }).filter(function (p) { return isFinite(p.t) && isFinite(p.price); });
       if (pts.length < 2) return;
       var svg = plot.querySelector("svg");
@@ -59,7 +59,7 @@
         var left = box.left - host.left + box.width * (0.025 + 0.95 * frac);
         marker.style.left = left + "px";
         tip.style.left = Math.max(48, Math.min(host.width - 48, left)) + "px";
-        tip.textContent = dayLabel(pts[index].day) + ": " + money(pts[index].price, currency);
+        tip.textContent = dayLabel(pts[index].day) + ": " + money(pts[index].price, currency) + (pts[index].by ? " (" + pts[index].by + ")" : "");
         live.textContent = tip.textContent;
         marker.hidden = tip.hidden = false;
       }
@@ -98,7 +98,7 @@
         var button = event.target.closest("button[data-range]");
         if (button) select(button.getAttribute("data-range"));
       });
-      select("30d");
+      select(switcher.querySelector('button[data-range="30d"]') ? "30d" : "all");
     });
   })();
 

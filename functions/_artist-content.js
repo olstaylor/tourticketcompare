@@ -337,6 +337,14 @@ export function artistTicketHelp() {
 // Artists whose empty page leads with the date-alert signup.
 const ALERT_FIRST_ARTIST_SLUGS = new Set(["beyonce"]);
 
+// "15 Dec 2026" in UTC, so a no-dates page states the day it was rendered and
+// an AI answer can quote "as of" rather than an undated absence.
+function emptyBoardDateLabel(now = Date.now()) {
+  const date = new Date(now);
+  if (Number.isNaN(date.getTime())) return "today";
+  return date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+}
+
 /**
  * Empty-board copy for an artist with no verified upcoming dates. States the
  * position plainly, explains what has to happen for a date to appear, and
@@ -370,7 +378,7 @@ export function artistEmptyBoardCopy(artist, options = {}) {
   return {
     heading: "No upcoming dates listed",
     body: pastShowCount
-      ? `The ${name} dates tracked by TTC have passed. TTC has not verified any new upcoming dates.`
+      ? `The ${name} dates tracked by TTC have passed. As of ${emptyBoardDateLabel(options.now)}, TTC has not verified any new upcoming dates.`
       : `No ${name} dates are listed yet.`,
     next: `New dates appear here once they're listed, and ticket buttons once their links are checked.`
   };

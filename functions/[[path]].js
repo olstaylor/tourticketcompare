@@ -3991,7 +3991,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         ? options?.count && cardHref
           ? `${anchor(optionsLabel, cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
               row.lowest ? `<span class="price-answer-asof muted">${row.comparedCount} ${row.comparedCount === 1 ? "site priced" : "sites priced"}</span>` : ""
-            }`
+            }${primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer")}`
           : `<span class="muted">${escapeHtml(options?.status || "No ticket links for this date yet.")}</span>`
         : row.lowest ? otherSitesCellHtml(row) + otherSitesLinkHtml(artist, row, cardHref, placeFor(row), dateLabel) : "—";
       // data-label carries each cell's column name for the narrow-screen
@@ -4030,6 +4030,19 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
   }<div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(caption)}</caption><thead><tr><th scope="col">Date</th>${
     singleVenue ? "" : '<th scope="col">Venue</th>'
   }${showPrices ? '<th scope="col">Starting price</th>' : ""}<th scope="col">${ticketOptions ? "Ticket links" : "Other sites"}</th></tr></thead><tbody>${body}</tbody></table></div></section>`;
+}
+
+// "Primary seller: Ticketmaster" beside a date's resale links. The link is the
+// same tracked destination as that date's Ticketmaster button (a plain,
+// unmonetised link source). The date is the event record's own date, not a
+// claim that availability or price was checked; price check times stay on the
+// price above.
+function primaryLineHtml(primary, artist, showId, ctaLocation) {
+  if (!primary?.href) return "";
+  const trackedHref = withCtaLocation(primary.href, ctaLocation);
+  const link = `<a class="text-link" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}" data-cta-provider="ticketmaster" data-cta-artist="${escapeAttr(artist.slug || "")}" data-cta-show-id="${escapeAttr(showId || "")}" data-cta-price-snapshot="absent" data-cta-location="${escapeAttr(ctaLocation)}">Ticketmaster</a>`;
+  const record = primary.recordDate ? ` · event record dated ${escapeHtml(primary.recordDate)}` : "";
+  return `<span class="price-answer-asof muted">Primary seller: ${link}${record}. Other links here are resale.</span>`;
 }
 
 // In-page link from the other sites' text prices to the date's card, where every
@@ -6514,7 +6527,14 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     placeFor: (row) => placeById.get(row.showId) || row.venue,
     cardHrefFor: surface.cardHrefFor,
     ctaLocation: surface.ctaLocation,
-    headingLevel: surface.headingLevel
+    headingLevel: surface.headingLevel,
+    // The primary seller's own link for each date, beside the resale links
+    // (ChatGPT buyer-search audit, 15 Dec 2026). Same Ticketmaster spec the
+    // date's card button uses, so no new link and no new destination.
+    primaryByShowId: new Map(nextShows.map((show) => {
+      const spec = specsFor(show).find((item) => item.provider === "ticketmaster");
+      return [String(show.id || ""), spec ? { href: spec.href, recordDate: formatObservationDate(show.last_verified_at) } : null];
+    }))
   });
 }
 

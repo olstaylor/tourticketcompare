@@ -259,7 +259,7 @@ async function probeStatus(url) {
 
 // Fetches what the screen needs for one row: the attraction's upcoming
 // Ticketmaster events (one Discovery call) and both artist pages' status.
-async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, delayMs, requestedNames = new Set() }) {
+async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, delayMs, requestedNames = new Set(), credentials = null }) {
   let tmEvents = [];
   if (tm && tmApiKey) {
     await sleep(delayMs);
@@ -280,6 +280,20 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     }
   }
   const urlStatus = { seatgeek: await probeStatus(sg?.match?.url), ticketmaster: await probeStatus(tm?.url) };
+  // D6: upcoming SeatGeek events for this performer id that carry a listed
+  // lowest price. A failed lookup stays null, which the screen holds.
+  let sgPricedEvents = null;
+  if (sg?.match?.performer_id && credentials?.clientId) {
+    await sleep(delayMs);
+    try {
+      const params = new URLSearchParams({ 'performers.id': String(sg.match.performer_id), per_page: '50', client_id: credentials.clientId });
+      if (credentials.clientSecret) params.set('client_secret', credentials.clientSecret);
+      const data = await fetchJson(`https://api.seatgeek.com/2/events?${params.toString()}`);
+      sgPricedEvents = (data?.events || []).filter((e) => Number(e?.stats?.lowest_price) > 0).length;
+    } catch (err) {
+      console.error(`  (seatgeek price lookup failed for "${row.name}": ${redact(err.message)})`);
+    }
+  }
   return screenCandidate({
     name: row.name,
     slug: row.slug,
@@ -289,7 +303,8 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     denylist,
     urlStatus,
     existingTitles,
-    requested: requestedNames.has(normalizeName(row.name))
+    requested: requestedNames.has(normalizeName(row.name)),
+    sgPricedEvents
   });
 }
 
@@ -440,7 +455,8 @@ async function main() {
     denylist: parseDenylist(await fs.readFile(path.join(root, 'data/artist-denylist.json'), 'utf8')),
     existingTitles: new Set((catalog.artists || []).map((a) => a?.seo_title).filter(Boolean)),
     delayMs: args.delayMs,
-    requestedNames
+    requestedNames,
+    credentials
   };
 
   const rows = [];
@@ -464,7 +480,7 @@ async function main() {
       }
     }
     const row = buildRow(name, existingSlugs, sg, tm);
-    // Auto-promote screen (criteria D1–D5). Informational in this propose-only
+    // Auto-promote screen (criteria D1–D6). Informational in this propose-only
     // script: it records whether the row would qualify, and never promotes.
     if (!row.exclusion) row.screen = await screenRow(row, sg, tm, tmApiKey, screenContext);
     if (requestedNames.has(normalizeName(name)) || requestedNames.has(normalizeName(row.name))) row.requested = true;

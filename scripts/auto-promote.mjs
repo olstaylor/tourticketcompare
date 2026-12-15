@@ -24,17 +24,19 @@ const P = {
   out: path.join(root, "functions/api/out.js"),
   registry: path.join(root, "data/provider-identities.json"),
 };
-export const MAX_PER_DAY = 3;
-export const MAX_PER_WEEK = 21;
-// Owner decision 2026-11-26 raised the cap to 8/day, 56/rolling week from 1 Dec; held at 3/day, 21/week until 16 Dec pending the 15 Dec review of how the auto-promoted pages earn (owner asked for a review before the raise, 2026-11-29).
-export const RAISED_FROM = "2026-12-16";
-export const RAISED_PER_DAY = 8;
-export const RAISED_PER_WEEK = 56;
-// Owner decision 2026-12-02: no new auto-promoted artists while the site recovers from the
-// 29 Nov 2026 sitewide Google ranking drop. Scheduled runs still screen and list candidates,
-// but promote none. Set to false to resume (the caps above then apply again).
-export const AUTO_PROMOTE_PAUSED = true;
-const caps = (today) => (today >= RAISED_FROM ? [RAISED_PER_DAY, RAISED_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
+// Owner decision 2026-12-15 (restart at the 17 Dec review after the 2 Dec pause): capped at
+// 2 a day and 10 a rolling week, and only for artists with a priced SeatGeek event (screen D6).
+// Was 3/day, 21/week (2026-11-21); the 8/day, 56/week raise (2026-11-26) is withdrawn.
+export const MAX_PER_DAY = 2;
+export const MAX_PER_WEEK = 10;
+// Owner decision 2026-12-02 paused new auto-promoted artists during the recovery from the
+// 29 Nov 2026 Google ranking drop; lifted by owner decision 2026-12-15. Set to true to pause
+// again: runs then still screen and list candidates, but promote none. Runs before
+// RESUME_FROM (Thursday 17 Dec, the owner's chosen start) stay paused.
+export const AUTO_PROMOTE_PAUSED = false;
+export const RESUME_FROM = "2026-12-17";
+export const isPaused = (today) => AUTO_PROMOTE_PAUSED || today < RESUME_FROM;
+const caps = () => [MAX_PER_DAY, MAX_PER_WEEK];
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
 const PLACEHOLDER = /\[OWNER COPY|placeholder|lorem|tbd|todo|example\.com/i;
@@ -89,7 +91,7 @@ export function shellProblems(record, catalog) {
   return problems;
 }
 
-/** How many more auto promotions today's run may make (3/day, 21/rolling week from owner decision 2026-11-21; 8/day, 56/week from 2026-12-01, owner decision 2026-11-26; was 12 and 84 from 2026-11-06). */
+/** How many more auto promotions today's run may make (2/day, 10/rolling week, owner decision 2026-12-15; was 3/21 from 2026-11-21, 12/84 from 2026-11-06). */
 export function remainingQuota(artists, today) {
   const since = (days) => new Date(Date.parse(`${today}T00:00:00Z`) - days * 86400000).toISOString().slice(0, 10);
   const auto = artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at);
@@ -140,7 +142,7 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
     if (!row.screen?.eligible) { held.push({ slug: row.slug, reasons: row.screen?.reasons?.length ? row.screen.reasons : ["not screened"] }); continue; }
     const recapture = recaptureProblems(row, recaptured.get(row.slug));
     if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); continue; }
-    if (quota <= 0) { held.push({ slug: row.slug, reasons: [paused ? "auto-promote paused (owner decision 2026-12-02)" : "daily/weekly cap reached"] }); continue; }
+    if (quota <= 0) { held.push({ slug: row.slug, reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] }); continue; }
     const shell = shellRecords(row, row.screen.seo_title);
     const problems = shellProblems(shell.catalogArtist, data.catalog);
     if (data.artists.some((a) => a.slug === row.slug)) problems.push("slug already in artists.json");
@@ -204,7 +206,7 @@ async function main(argv) {
   for (const row of (manifest.artists || []).filter((r) => !r.exclusion && r.screen?.eligible)) {
     recaptured.set(row.slug, await recaptureById(row));
   }
-  const result = planRun(manifest, data, today, recaptured, { paused: AUTO_PROMOTE_PAUSED });
+  const result = planRun(manifest, data, today, recaptured, { paused: isPaused(today) });
   for (const p of result.promoted) console.log(`  + ${p.slug} (${p.providers.join(", ")}) · ${p.seo_title}`);
   for (const h of result.held) console.log(`  - ${h.slug}: held (${h.reasons.join("; ")})`);
   if (arg("--json")) await fs.writeFile(arg("--json"), `${JSON.stringify(result, null, 2)}\n`);
@@ -267,15 +269,14 @@ function selfTest() {
   check(summary === "ONE is listed by Ticketmaster under Country. The dates on this page come from Ticketmaster and are checked nightly for changes.", "shell copy states only API facts");
   check(!/\d{4}|born|album|award/i.test(JSON.stringify(d.catalog.artists[0])), "shell copy carries no biographical claim");
   const dupeRow = row("three", { screen: { eligible: true, seo_title: d.catalog.artists[0].seo_title } });
-  const dupe = planRun({ artists: [dupeRow] }, d, "2026-10-01", recap(dupeRow));
+  const dupe = planRun({ artists: [dupeRow] }, d, "2026-10-02", recap(dupeRow));
   check(dupe.held[0]?.reasons.includes("D5: title already used"), "a duplicate title holds the candidate");
   const full = { artists: Array.from({ length: MAX_PER_DAY }, (_, i) => ({ slug: `s${i}`, promotion_source: "auto", auto_promoted_at: "2026-10-01" })) };
   check(remainingQuota(full.artists, "2026-10-01") === 0 && remainingQuota(full.artists, "2026-10-02") === MAX_PER_DAY, `${MAX_PER_DAY} per day`);
   const week = Array.from({ length: MAX_PER_WEEK }, (_, i) => ({ slug: `w${i}`, promotion_source: "auto", auto_promoted_at: `2026-09-${25 + (i % 5)}` }));
   check(remainingQuota(week, "2026-10-01") === 0 && remainingQuota(week, "2026-10-06") === MAX_PER_DAY, `${MAX_PER_WEEK} per rolling week`);
-  const dec = Array.from({ length: RAISED_PER_DAY }, (_, i) => ({ slug: `d${i}`, promotion_source: "auto", auto_promoted_at: RAISED_FROM }));
-  check(remainingQuota(dec, RAISED_FROM) === 0 && remainingQuota(dec.slice(0, 3), RAISED_FROM) === RAISED_PER_DAY - 3 && remainingQuota([], RAISED_FROM) === RAISED_PER_DAY, `${RAISED_PER_DAY} per day from ${RAISED_FROM}`);
-  check(remainingQuota([], "2026-11-30") === MAX_PER_DAY, "3 per day before the raise");
+  check(isPaused("2026-12-16") && !isPaused("2026-12-17") && !isPaused("2027-01-15"), "promotion resumes on 17 Dec, not before");
+  check(remainingQuota([], "2026-12-17") === 2 && remainingQuota([], "2027-03-01") === 2, "2 per day, with no scheduled raise");
   check(shellRecords(row("x", { ticketmaster: { genre: "Undefined" } }), "t").catalogArtist.factual_summary.startsWith("X is listed by Ticketmaster."), "a catch-all genre is not stated");
   for (const f of failures) console.error(`  FAIL ${f}`);
   console.log(`[auto-promote] self-test: ${failures.length ? `${failures.length} failure(s)` : "all assertions passed"}`);

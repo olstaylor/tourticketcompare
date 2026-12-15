@@ -79,8 +79,8 @@ import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, 
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
-import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg } from "./_event-price-range.js";
-import { deriveTourPriceHistory, deriveWeekTrend, fetchTourPriceHistory, fetchFinalListedPrices } from "./_tour-price-history.js";
+import { deriveEventPriceRange, fetchEventPriceRange, renderPriceChartSvg, PRICE_RANGE_MIN_DAYS } from "./_event-price-range.js";
+import { deriveTourPriceHistory, deriveWeekTrend, deriveReadingNear, fetchTourPriceHistory, fetchFinalListedPrices } from "./_tour-price-history.js";
 import { venueFactsFor } from "./_venue-facts.js";
 import { EVENT_INDEXED_COHORT_KEYS, deriveEventIndexingPilot, eventPagesIndexingEnabled } from "./_event-indexability.js";
 import { organizerNames, eventEndDate, validTicketLimit } from "./_event-metadata.js";
@@ -8507,14 +8507,49 @@ function renderEventContextHtml(route, artist, show, held, now = Date.now()) {
 function priceChartFigureHtml(chart, site, pts, caption) {
   const first = pts[0];
   const last = pts[pts.length - 1];
-  const fmt = (amount) => formatServerPrice(amount, site.currency);
-  // Axis labels come from the plotted points, so they match the chart's scale
-  // (the summary line may also fold in today's live price).
-  const plotted = pts.map((point) => point.price);
-  const axisHigh = Math.max(...plotted);
-  const axisLow = Math.min(...plotted);
+  const currency = site.currency;
+  const fmt = (amount) => formatServerPrice(amount, currency);
   const day = (d) => escapeHtml(formatObservationDate(`${d}T00:00:00Z`));
-  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-now">${escapeHtml(fmt(last.price))} <small>on ${day(last.day)}</small></span></div><div class="price-chart-plot"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(axisHigh))}</span>${chart}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(axisLow))}</span></div><div class="price-chart-axis"><span>${day(first.day)}</span><span>${day(last.day)}</span></div><figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption></figure>`;
+  const dayMs = 86400000;
+  const lastTs = Date.parse(`${last.day}T00:00:00Z`);
+  const back = (n) => new Date(lastTs - n * dayMs).toISOString().slice(0, 10);
+  // "Now vs a week ago vs a month ago": each from a recorded check within two
+  // days of the target, never filled in between points.
+  // A series whose last check is more than four days old is labelled as the
+  // last check, not "Now", so an old price is never presented as current.
+  const stale = Date.now() - lastTs > 4 * dayMs + dayMs;
+  const labels = stale ? ["Last check", "A week before", "A month before"] : ["Now", "A week ago", "A month ago"];
+  const reading = (label, n) => {
+    if (n === 0) return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(last.price))}</dd><dd class="price-reading-note">${day(last.day)}</dd></div>`;
+    const point = deriveReadingNear(pts, back(n));
+    if (!point) return `<div><dt>${label}</dt><dd class="price-reading-none">No check</dd><dd class="price-reading-note">near ${day(back(n))}</dd></div>`;
+    const change = (last.price - point.price) / point.price * 100;
+    const word = stale ? "last check" : "now";
+    const note = Math.abs(change) < 2 ? `${word} about the same` : `${word} ${change < 0 ? "down" : "up"} ${Math.round(Math.abs(change))}%`;
+    return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(point.price))}</dd><dd class="price-reading-note">${day(point.day)} · ${note}</dd></div>`;
+  };
+  const readings = `<dl class="price-readings">${reading(labels[0], 0)}${reading(labels[1], 7)}${reading(labels[2], 30)}</dl>`;
+  const midDay = (list) => {
+    const a = Date.parse(`${list[0].day}T00:00:00Z`);
+    const b = Date.parse(`${list[list.length - 1].day}T00:00:00Z`);
+    return new Date(a + (b - a) / 2).toISOString().slice(0, 10);
+  };
+  // Axis labels come from the plotted points, so they match the chart's scale.
+  const plot = (svg, list, range) => {
+    const prices = list.map((point) => point.price);
+    const data = list.map((point) => `${point.day}:${point.price}`).join(",");
+    return `<div class="price-chart-view" data-range="${range}"><div class="price-chart-plot" data-chart-points="${escapeAttr(data)}" data-currency="${escapeAttr(currency)}" tabindex="0"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(Math.max(...prices)))}</span>${svg}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(Math.min(...prices)))}</span></div><div class="price-chart-axis"><span>${day(list[0].day)}</span><span>${day(midDay(list))}</span><span>${day(list[list.length - 1].day)}</span></div></div>`;
+  };
+  const recent = pts.filter((point) => point.day >= back(30));
+  const recentSvg = recent.length >= PRICE_RANGE_MIN_DAYS && recent.length < pts.length
+    ? renderPriceChartSvg(recent, `${site.name} lowest listed price, last 30 days, ${recent[0].day} to ${last.day}`)
+    : "";
+  const gaps = pts.some((point, i) => i > 0 && (Date.parse(`${point.day}T00:00:00Z`) - Date.parse(`${pts[i - 1].day}T00:00:00Z`)) / dayMs > 3);
+  const views = recentSvg
+    ? `<div class="price-chart-range" hidden><button type="button" data-range="30d" aria-pressed="true">Last 30 days</button><button type="button" data-range="all" aria-pressed="false">Since tracking began</button></div>${plot(recentSvg, recent, "30d")}${plot(chart, pts, "all")}`
+    : plot(chart, pts, "all");
+  const note = `${pts.length} recorded ${pts.length === 1 ? "day" : "days"}, ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)}. ${gaps ? "Gaps are days with no check, left blank. " : "Days with no check are left blank. "}Tap or hover the chart for a day's price.`;
+  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption><p class="price-chart-note muted">${escapeHtml(note)}</p></figure>`;
 }
 
 // Event section: each displayable site's listed-price span since tracking began
@@ -9933,8 +9968,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
-  if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261214h" defer></script></body>`);
+  if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=") || next.includes("data-chart-points=")) {
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215b" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

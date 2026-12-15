@@ -150,6 +150,30 @@ export function deriveWeekTrend(site, { now = Date.now() } = {}) {
   return { from: { day: from.day, price: from.price }, to: { day: to.day, price: to.price }, direction, percent };
 }
 
+/**
+ * The recorded point nearest to a target day, only if it is within a couple of
+ * days of it. Never interpolates: no check near that day means no reading.
+ *
+ * @param {Array<{day: string, price: number}>} points
+ * @param {string} targetDay YYYY-MM-DD
+ * @param {number} [toleranceDays]
+ * @returns {{day: string, price: number} | null}
+ */
+export function deriveReadingNear(points, targetDay, toleranceDays = 2) {
+  const target = Date.parse(`${targetDay}T00:00:00Z`);
+  if (!Number.isFinite(target) || !Array.isArray(points)) return null;
+  let best = null;
+  let bestGap = Infinity;
+  for (const pt of points) {
+    const gap = Math.abs(Date.parse(`${pt.day}T00:00:00Z`) - target) / 86400000;
+    if (gap <= toleranceDays && gap < bestGap && pt.price > 0) {
+      best = pt;
+      bestGap = gap;
+    }
+  }
+  return best;
+}
+
 // Finished-tour recap (coordinator go 2026-12-05 under the owner's standing
 // mandate, Google recovery plan step 3): for each of an artist's recent past
 // dates, the lowest listed price at the last check on a day (UTC) that ended

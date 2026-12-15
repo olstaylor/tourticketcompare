@@ -11,6 +11,97 @@
 (function () {
   "use strict";
 
+  // Price charts (artist, price guide, event): range switch and tap or hover
+  // values. Runs on any page with a server-rendered chart; nothing here is
+  // needed to read the chart, it only adds the value under a finger or cursor.
+  (function initCharts() {
+    var plots = document.querySelectorAll(".price-chart-plot[data-chart-points]");
+    if (!plots.length) return;
+    function money(value, currency) {
+      try {
+        return new Intl.NumberFormat("en-US", { style: "currency", currency: currency, maximumFractionDigits: value % 1 ? 2 : 0 }).format(value);
+      } catch (e) {
+        return currency + " " + value;
+      }
+    }
+    function dayLabel(day) {
+      var d = new Date(day + "T00:00:00Z");
+      return isNaN(d) ? day : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+    }
+    Array.prototype.forEach.call(plots, function (plot) {
+      var currency = plot.getAttribute("data-currency") || "USD";
+      var pts = String(plot.getAttribute("data-chart-points") || "").split(",").map(function (item) {
+        var parts = item.split(":");
+        return { day: parts[0], t: Date.parse(parts[0] + "T00:00:00Z"), price: Number(parts[1]) };
+      }).filter(function (p) { return isFinite(p.t) && isFinite(p.price); });
+      if (pts.length < 2) return;
+      var svg = plot.querySelector("svg");
+      var marker = document.createElement("div");
+      marker.className = "price-chart-marker";
+      var tip = document.createElement("div");
+      tip.className = "price-chart-tip";
+      marker.hidden = tip.hidden = true;
+      var live = document.createElement("div");
+      live.className = "sr-only";
+      live.setAttribute("role", "status");
+      live.setAttribute("aria-live", "polite");
+      plot.appendChild(live);
+      plot.appendChild(marker);
+      plot.appendChild(tip);
+      var index = pts.length - 1;
+      function show(i) {
+        index = Math.max(0, Math.min(pts.length - 1, i));
+        var span = pts[pts.length - 1].t - pts[0].t;
+        // The drawing pads 8 of 320 units on each side, so map time into that band.
+        var box = svg ? svg.getBoundingClientRect() : plot.getBoundingClientRect();
+        var host = plot.getBoundingClientRect();
+        var frac = span > 0 ? (pts[index].t - pts[0].t) / span : 0;
+        var left = box.left - host.left + box.width * (0.025 + 0.95 * frac);
+        marker.style.left = left + "px";
+        tip.style.left = Math.max(48, Math.min(host.width - 48, left)) + "px";
+        tip.textContent = dayLabel(pts[index].day) + ": " + money(pts[index].price, currency);
+        live.textContent = tip.textContent;
+        marker.hidden = tip.hidden = false;
+      }
+      function fromPointer(event) {
+        var box = svg ? svg.getBoundingClientRect() : plot.getBoundingClientRect();
+        var frac = (event.clientX - box.left) / box.width;
+        frac = Math.max(0, Math.min(1, (frac - 0.025) / 0.95));
+        var target = pts[0].t + frac * (pts[pts.length - 1].t - pts[0].t);
+        var best = 0;
+        for (var i = 1; i < pts.length; i += 1) if (Math.abs(pts[i].t - target) < Math.abs(pts[best].t - target)) best = i;
+        show(best);
+      }
+      plot.addEventListener("pointermove", fromPointer);
+      plot.addEventListener("pointerdown", fromPointer);
+      plot.addEventListener("pointerleave", function (event) { if (event.pointerType === "mouse") marker.hidden = tip.hidden = true; });
+      plot.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowLeft") { show(index - 1); event.preventDefault(); }
+        else if (event.key === "ArrowRight") { show(index + 1); event.preventDefault(); }
+        else if (event.key === "Escape") marker.hidden = tip.hidden = true;
+      });
+      plot.setAttribute("role", "group");
+      plot.setAttribute("aria-label", "Price chart. Use the left and right arrow keys to read each day's price.");
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".price-chart-figure"), function (figure) {
+      var switcher = figure.querySelector(".price-chart-range");
+      if (!switcher) return;
+      var views = figure.querySelectorAll(".price-chart-view");
+      function select(range) {
+        Array.prototype.forEach.call(views, function (view) { view.hidden = view.getAttribute("data-range") !== range; });
+        Array.prototype.forEach.call(switcher.querySelectorAll("button"), function (button) {
+          button.setAttribute("aria-pressed", button.getAttribute("data-range") === range ? "true" : "false");
+        });
+      }
+      switcher.hidden = false;
+      switcher.addEventListener("click", function (event) {
+        var button = event.target.closest("button[data-range]");
+        if (button) select(button.getAttribute("data-range"));
+      });
+      select("30d");
+    });
+  })();
+
   if (!document.querySelector("[data-price-history], form[data-price-alert-interest]")) return;
 
   // Clone the page's single interest form into this panel, bound to this

@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "artistSlug": "lizzy-mcalpine",
   "artist": "Lizzy McAlpine",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-14T07:56:49.914Z",
-  "capturedTo": "2026-12-14T11:26:15.884Z",
+  "capturedFrom": "2026-12-15T08:26:28.782Z",
+  "capturedTo": "2026-12-15T10:26:27.817Z",
   "tourDates": 40,
   "coverage": {
     "marketCities": 25,
@@ -53,14 +53,14 @@
     ]
   },
   "low": {
-    "city": "Seattle",
+    "city": "Austin",
     "country": "United States",
-    "venue": "Climate Pledge Arena",
-    "eventId": "tm-lizzy-mcalpine-2027-seattle-vvg1hz_kf6i_hn",
-    "localDate": "2027-07-17",
-    "price": 64.4,
+    "venue": "Moody Center ATX",
+    "eventId": "tm-lizzy-mcalpine-2027-austin-g5diz_k1qabc1",
+    "localDate": "2027-07-02",
+    "price": 50.6,
     "currency": "USD",
-    "capturedAt": "2026-12-14T07:56:50.827Z"
+    "capturedAt": "2026-12-15T08:26:30.344Z"
   },
   "high": {
     "city": "Oklahoma City",
@@ -68,13 +68,24 @@
     "venue": "Thelma Gaylord Performing Arts Theatre",
     "eventId": "tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p",
     "localDate": "2027-05-18",
-    "price": 336.95,
+    "price": 350.75,
     "currency": "USD",
-    "capturedAt": "2026-12-14T11:26:15.714Z"
+    "capturedAt": "2026-12-15T10:26:27.663Z"
   },
   "median": 120.75,
-  "ratio": 5.2,
+  "ratio": 6.9,
   "cities": [
+    {
+      "city": "Austin",
+      "country": "United States",
+      "venue": "Moody Center ATX",
+      "eventId": "tm-lizzy-mcalpine-2027-austin-g5diz_k1qabc1",
+      "localDate": "2027-07-02",
+      "price": 50.6,
+      "currency": "USD",
+      "capturedAt": "2026-12-15T08:26:30.344Z",
+      "path": "/artists/lizzy-mcalpine/tickets/austin-united-states"
+    },
     {
       "city": "Seattle",
       "country": "United States",
@@ -83,7 +94,7 @@
       "localDate": "2027-07-17",
       "price": 64.4,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.827Z",
+      "capturedAt": "2026-12-15T08:26:30.849Z",
       "path": "/artists/lizzy-mcalpine/tickets/seattle-united-states"
     },
     {
@@ -94,19 +105,8 @@
       "localDate": "2027-06-16",
       "price": 65.55,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.272Z",
+      "capturedAt": "2026-12-15T08:26:29.150Z",
       "path": "/artists/lizzy-mcalpine/tickets/nashville-united-states"
-    },
-    {
-      "city": "Austin",
-      "country": "United States",
-      "venue": "Moody Center ATX",
-      "eventId": "tm-lizzy-mcalpine-2027-austin-g5diz_k1qabc1",
-      "localDate": "2027-07-02",
-      "price": 72.45,
-      "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.558Z",
-      "path": "/artists/lizzy-mcalpine/tickets/austin-united-states"
     },
     {
       "city": "Portland",
@@ -116,19 +116,8 @@
       "localDate": "2027-07-15",
       "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.827Z",
+      "capturedAt": "2026-12-15T08:26:30.344Z",
       "path": "/artists/lizzy-mcalpine/tickets/portland-united-states"
-    },
-    {
-      "city": "San Diego",
-      "country": "United States",
-      "venue": "The Rady Shell at Jacobs Park",
-      "eventId": "tm-lizzy-mcalpine-2027-san-diego-vvg1iz_k_8qjmi",
-      "localDate": "2027-07-09",
-      "price": 78.2,
-      "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.558Z",
-      "path": "/artists/lizzy-mcalpine/tickets/san-diego-united-states"
     },
     {
       "city": "San Francisco",
@@ -138,8 +127,19 @@
       "localDate": "2027-07-13",
       "price": 79.35,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.827Z",
+      "capturedAt": "2026-12-15T08:26:30.344Z",
       "path": "/artists/lizzy-mcalpine/tickets/san-francisco-united-states"
+    },
+    {
+      "city": "San Diego",
+      "country": "United States",
+      "venue": "The Rady Shell at Jacobs Park",
+      "eventId": "tm-lizzy-mcalpine-2027-san-diego-vvg1iz_k_8qjmi",
+      "localDate": "2027-07-09",
+      "price": 80.5,
+      "currency": "USD",
+      "capturedAt": "2026-12-15T08:26:30.344Z",
+      "path": "/artists/lizzy-mcalpine/tickets/san-diego-united-states"
     },
     {
       "city": "Columbia",
@@ -149,8 +149,19 @@
       "localDate": "2027-06-25",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.558Z",
+      "capturedAt": "2026-12-15T08:26:29.786Z",
       "path": "/artists/lizzy-mcalpine/tickets/columbia-united-states"
+    },
+    {
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "United Center",
+      "eventId": "tm-lizzy-mcalpine-2027-chicago-vv1a7zkfggkenm_sz",
+      "localDate": "2027-06-29",
+      "price": 90.85,
+      "currency": "USD",
+      "capturedAt": "2026-12-15T08:26:29.786Z",
+      "path": "/artists/lizzy-mcalpine/tickets/chicago-united-states"
     },
     {
       "city": "Morrison",
@@ -158,9 +169,9 @@
       "venue": "Red Rocks Amphitheatre",
       "eventId": "tm-lizzy-mcalpine-2027-morrison-z7r9jz1aaeax6",
       "localDate": "2027-07-06",
-      "price": 87.4,
+      "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2026-12-14T11:26:15.884Z",
+      "capturedAt": "2026-12-15T10:26:27.817Z",
       "path": "/artists/lizzy-mcalpine/tickets/morrison-united-states"
     },
     {
@@ -171,30 +182,8 @@
       "localDate": "2027-07-10",
       "price": 95.45,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.827Z",
+      "capturedAt": "2026-12-15T08:26:30.344Z",
       "path": "/artists/lizzy-mcalpine/tickets/inglewood-united-states"
-    },
-    {
-      "city": "New York",
-      "country": "United States",
-      "venue": "Madison Square Garden",
-      "eventId": "tm-lizzy-mcalpine-2027-new-york-g5diz_kr8e3se",
-      "localDate": "2027-06-24",
-      "price": 101.2,
-      "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.558Z",
-      "path": "/artists/lizzy-mcalpine/tickets/new-york-united-states"
-    },
-    {
-      "city": "Chicago",
-      "country": "United States",
-      "venue": "United Center",
-      "eventId": "tm-lizzy-mcalpine-2027-chicago-vv1a7zkfggkenm_sz",
-      "localDate": "2027-06-29",
-      "price": 102.35,
-      "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.558Z",
-      "path": "/artists/lizzy-mcalpine/tickets/chicago-united-states"
     },
     {
       "city": "Saint Louis",
@@ -204,7 +193,7 @@
       "localDate": "2027-05-15",
       "price": 118.45,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.272Z",
+      "capturedAt": "2026-12-15T08:26:29.150Z",
       "path": "/artists/lizzy-mcalpine/tickets/saint-louis-united-states"
     },
     {
@@ -215,8 +204,19 @@
       "localDate": "2027-05-01",
       "price": 120.75,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:49.914Z",
+      "capturedAt": "2026-12-15T08:26:28.782Z",
       "path": "/artists/lizzy-mcalpine/tickets/houston-united-states"
+    },
+    {
+      "city": "New York",
+      "country": "United States",
+      "venue": "Madison Square Garden",
+      "eventId": "tm-lizzy-mcalpine-2027-new-york-g5diz_kr8e3se",
+      "localDate": "2027-06-24",
+      "price": 120.75,
+      "currency": "USD",
+      "capturedAt": "2026-12-15T08:26:29.786Z",
+      "path": "/artists/lizzy-mcalpine/tickets/new-york-united-states"
     },
     {
       "city": "Philadelphia",
@@ -224,21 +224,10 @@
       "venue": "Xfinity Mobile Arena",
       "eventId": "tm-lizzy-mcalpine-2027-philadelphia-1ayzkfsgkdubyxp",
       "localDate": "2027-06-18",
-      "price": 126.5,
+      "price": 132.25,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.272Z",
+      "capturedAt": "2026-12-15T08:26:29.786Z",
       "path": "/artists/lizzy-mcalpine/tickets/philadelphia-united-states"
-    },
-    {
-      "city": "Boston",
-      "country": "United States",
-      "venue": "Agganis Arena",
-      "eventId": "tm-lizzy-mcalpine-2027-boston-vv1a8vpuzga1bapr",
-      "localDate": "2027-06-20",
-      "price": 139.15,
-      "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.272Z",
-      "path": "/artists/lizzy-mcalpine/tickets/boston-united-states"
     },
     {
       "city": "Dallas",
@@ -246,10 +235,21 @@
       "venue": "The Bomb Factory",
       "eventId": "tm-lizzy-mcalpine-2027-dallas-z7r9jz1aaekq3",
       "localDate": "2027-04-30",
-      "price": 140.3,
+      "price": 161,
       "currency": "USD",
-      "capturedAt": "2026-12-14T11:26:15.714Z",
+      "capturedAt": "2026-12-15T10:26:27.374Z",
       "path": "/artists/lizzy-mcalpine/tickets/dallas-united-states"
+    },
+    {
+      "city": "Minneapolis",
+      "country": "United States",
+      "venue": "State Theatre",
+      "eventId": "tm-lizzy-mcalpine-2027-minneapolis-vv1akzkfsgkdlvc7g",
+      "localDate": "2027-05-12",
+      "price": 165.6,
+      "currency": "USD",
+      "capturedAt": "2026-12-15T08:26:29.150Z",
+      "path": "/artists/lizzy-mcalpine/tickets/minneapolis-united-states"
     },
     {
       "city": "Milwaukee",
@@ -259,7 +259,7 @@
       "localDate": "2027-05-10",
       "price": 169.05,
       "currency": "USD",
-      "capturedAt": "2026-12-14T11:26:15.714Z",
+      "capturedAt": "2026-12-15T10:26:27.663Z",
       "path": "/artists/lizzy-mcalpine/tickets/milwaukee-united-states"
     },
     {
@@ -270,19 +270,19 @@
       "localDate": "2027-05-03",
       "price": 170.2,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:57:09.655Z",
+      "capturedAt": "2026-12-15T08:27:02.543Z",
       "path": "/artists/lizzy-mcalpine/tickets/atlanta-united-states"
     },
     {
-      "city": "Minneapolis",
+      "city": "Boston",
       "country": "United States",
-      "venue": "State Theatre",
-      "eventId": "tm-lizzy-mcalpine-2027-minneapolis-vv1akzkfsgkdlvc7g",
-      "localDate": "2027-05-12",
+      "venue": "Agganis Arena",
+      "eventId": "tm-lizzy-mcalpine-2027-boston-vv1a8vpuzga1bapr",
+      "localDate": "2027-06-20",
       "price": 170.2,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:50.272Z",
-      "path": "/artists/lizzy-mcalpine/tickets/minneapolis-united-states"
+      "capturedAt": "2026-12-15T08:26:29.786Z",
+      "path": "/artists/lizzy-mcalpine/tickets/boston-united-states"
     },
     {
       "city": "Detroit",
@@ -292,7 +292,7 @@
       "localDate": "2027-05-07",
       "price": 171.35,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:49.914Z",
+      "capturedAt": "2026-12-15T08:26:29.150Z",
       "path": "/artists/lizzy-mcalpine/tickets/detroit-united-states"
     },
     {
@@ -303,7 +303,7 @@
       "localDate": "2027-05-09",
       "price": 186.3,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:49.914Z",
+      "capturedAt": "2026-12-15T08:26:29.150Z",
       "path": "/artists/lizzy-mcalpine/tickets/indianapolis-united-states"
     },
     {
@@ -312,9 +312,9 @@
       "venue": "DPAC",
       "eventId": "tm-lizzy-mcalpine-2027-durham-g5evz_klljeql",
       "localDate": "2027-05-04",
-      "price": 196.65,
+      "price": 201.25,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:56:49.914Z",
+      "capturedAt": "2026-12-15T08:26:28.782Z",
       "path": "/artists/lizzy-mcalpine/tickets/durham-united-states"
     },
     {
@@ -325,7 +325,7 @@
       "localDate": "2027-05-06",
       "price": 278.3,
       "currency": "USD",
-      "capturedAt": "2026-12-14T11:26:15.714Z",
+      "capturedAt": "2026-12-15T10:26:27.663Z",
       "path": "/artists/lizzy-mcalpine/tickets/columbus-united-states"
     },
     {
@@ -336,7 +336,7 @@
       "localDate": "2027-05-17",
       "price": 308.2,
       "currency": "USD",
-      "capturedAt": "2026-12-14T07:57:09.655Z",
+      "capturedAt": "2026-12-15T08:27:02.543Z",
       "path": "/artists/lizzy-mcalpine/tickets/kansas-city-united-states"
     },
     {
@@ -345,9 +345,9 @@
       "venue": "Thelma Gaylord Performing Arts Theatre",
       "eventId": "tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p",
       "localDate": "2027-05-18",
-      "price": 336.95,
+      "price": 350.75,
       "currency": "USD",
-      "capturedAt": "2026-12-14T11:26:15.714Z",
+      "capturedAt": "2026-12-15T10:26:27.663Z",
       "path": "/artists/lizzy-mcalpine/tickets/oklahoma-city-united-states"
     }
   ],
@@ -363,7 +363,7 @@
         "localDate": "2027-04-30",
         "price": 193,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/dallas-united-states"
       },
       {
@@ -374,7 +374,7 @@
         "localDate": "2027-05-01",
         "price": 117,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/houston-united-states"
       },
       {
@@ -385,7 +385,7 @@
         "localDate": "2027-05-03",
         "price": 242,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/atlanta-united-states"
       },
       {
@@ -396,7 +396,7 @@
         "localDate": "2027-05-06",
         "price": 322,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/columbus-united-states"
       },
       {
@@ -407,7 +407,7 @@
         "localDate": "2027-05-07",
         "price": 159,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/detroit-united-states"
       },
       {
@@ -418,7 +418,7 @@
         "localDate": "2027-05-09",
         "price": 195,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/indianapolis-united-states"
       },
       {
@@ -429,7 +429,7 @@
         "localDate": "2027-05-10",
         "price": 230,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/milwaukee-united-states"
       },
       {
@@ -440,7 +440,7 @@
         "localDate": "2027-05-12",
         "price": 219,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/minneapolis-united-states"
       },
       {
@@ -451,7 +451,7 @@
         "localDate": "2027-05-17",
         "price": 363,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/kansas-city-united-states"
       },
       {
@@ -462,7 +462,7 @@
         "localDate": "2027-06-16",
         "price": 70,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/nashville-united-states"
       },
       {
@@ -473,7 +473,7 @@
         "localDate": "2027-06-18",
         "price": 103,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/philadelphia-united-states"
       },
       {
@@ -484,7 +484,7 @@
         "localDate": "2027-06-20",
         "price": 154,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/boston-united-states"
       },
       {
@@ -495,7 +495,7 @@
         "localDate": "2027-06-24",
         "price": 165,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/new-york-united-states"
       },
       {
@@ -506,7 +506,7 @@
         "localDate": "2027-06-25",
         "price": 78,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/columbia-united-states"
       },
       {
@@ -517,7 +517,7 @@
         "localDate": "2027-06-29",
         "price": 78,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/chicago-united-states"
       },
       {
@@ -528,7 +528,7 @@
         "localDate": "2027-07-02",
         "price": 63,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/austin-united-states"
       },
       {
@@ -539,7 +539,7 @@
         "localDate": "2027-07-06",
         "price": 112,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/morrison-united-states"
       },
       {
@@ -550,7 +550,7 @@
         "localDate": "2027-07-09",
         "price": 74,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/san-diego-united-states"
       },
       {
@@ -561,7 +561,7 @@
         "localDate": "2027-07-10",
         "price": 79,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/inglewood-united-states"
       },
       {
@@ -572,7 +572,7 @@
         "localDate": "2027-07-13",
         "price": 65,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/san-francisco-united-states"
       },
       {
@@ -583,7 +583,7 @@
         "localDate": "2027-07-15",
         "price": 80,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/portland-united-states"
       },
       {
@@ -594,7 +594,7 @@
         "localDate": "2027-07-17",
         "price": 65,
         "currency": "USD",
-        "capturedAt": "2026-12-14T12:26:53.595Z",
+        "capturedAt": "2026-12-15T09:26:42.265Z",
         "path": "/artists/lizzy-mcalpine/tickets/seattle-united-states"
       }
     ]

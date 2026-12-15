@@ -87,7 +87,129 @@
         "medianPct": -26.9
       }
     ],
-    "note": "The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
+    "note": "The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates.",
+    "readings": [
+      {
+        "show": "2026-10-18",
+        "city": "Las Vegas",
+        "site": "TicketNetwork",
+        "monthOut": {
+          "date": "2026-09-26",
+          "daysOut": 22,
+          "price": 1242
+        },
+        "twoDaysOut": {
+          "date": "2026-10-16",
+          "daysOut": 2,
+          "price": 908.5
+        }
+      },
+      {
+        "show": "2026-10-25",
+        "city": "Las Vegas",
+        "site": "TicketNetwork",
+        "monthOut": {
+          "date": "2026-09-26",
+          "daysOut": 29,
+          "price": 1163.8
+        },
+        "twoDaysOut": {
+          "date": "2026-10-23",
+          "daysOut": 2,
+          "price": 983.25
+        }
+      },
+      {
+        "show": "2026-10-25",
+        "city": "Las Vegas",
+        "site": "Vivid Seats",
+        "monthOut": {
+          "date": "2026-09-29",
+          "daysOut": 26,
+          "price": 922
+        },
+        "twoDaysOut": {
+          "date": "2026-10-23",
+          "daysOut": 2,
+          "price": 608
+        }
+      },
+      {
+        "show": "2026-11-01",
+        "city": "Las Vegas",
+        "site": "TicketNetwork",
+        "monthOut": {
+          "date": "2026-10-02",
+          "daysOut": 30,
+          "price": 1173
+        },
+        "twoDaysOut": {
+          "date": "2026-10-30",
+          "daysOut": 2,
+          "price": 359.95
+        }
+      },
+      {
+        "show": "2026-11-01",
+        "city": "Las Vegas",
+        "site": "Vivid Seats",
+        "monthOut": {
+          "date": "2026-10-02",
+          "daysOut": 30,
+          "price": 838
+        },
+        "twoDaysOut": {
+          "date": "2026-10-30",
+          "daysOut": 2,
+          "price": 352
+        }
+      },
+      {
+        "show": "2026-11-08",
+        "city": "Las Vegas",
+        "site": "TicketNetwork",
+        "monthOut": {
+          "date": "2026-10-09",
+          "daysOut": 30,
+          "price": 1075.25
+        },
+        "twoDaysOut": {
+          "date": "2026-11-06",
+          "daysOut": 2,
+          "price": 753.25
+        }
+      },
+      {
+        "show": "2026-11-08",
+        "city": "Las Vegas",
+        "site": "Vivid Seats",
+        "monthOut": {
+          "date": "2026-10-09",
+          "daysOut": 30,
+          "price": 806
+        },
+        "twoDaysOut": {
+          "date": "2026-11-06",
+          "daysOut": 2,
+          "price": 597
+        }
+      },
+      {
+        "show": "2026-11-20",
+        "city": "Uncasville",
+        "site": "TicketNetwork",
+        "monthOut": {
+          "date": "2026-10-21",
+          "daysOut": 30,
+          "price": 592.25
+        },
+        "twoDaysOut": {
+          "date": "2026-11-18",
+          "daysOut": 2,
+          "price": 794.65
+        }
+      }
+    ]
   },
   "sql": {
     "current": "provider_pricing_cache: USD rows, verified_at >= 2026-12-08T00:00Z minus one day, shows after 2026-12-08 only (venue-local), low_price >= 10; Vivid Seats and TicketNetwork only; read 2026-12-08",

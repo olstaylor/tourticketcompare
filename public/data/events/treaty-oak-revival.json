@@ -3293,5 +3293,59 @@
     ],
     "ticket_limit": 6,
     "genre": "Country"
+  },
+  {
+    "id": "tm-treaty-oak-revival-2027-savannah-vvg1zz_brlxt5d",
+    "artist_slug": "treaty-oak-revival",
+    "artist_name": "Treaty Oak Revival",
+    "event_name": "Treaty Oak Revival - Best Behavior World Tour",
+    "city": "Savannah",
+    "country": "United States Of America",
+    "venue": "Enmarket Arena",
+    "datetime_iso": "2027-02-26T00:00:00Z",
+    "tour_name": "Best Behavior World Tour",
+    "ticketmaster_event_id": "0E00658BDF8BF2FB",
+    "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00658BDF8BF2FB",
+        "discovery_event_id": "vvG1zZ_bRLxT5D",
+        "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_bRLxT5D",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-16T15:00:00Z"
   }
 ]

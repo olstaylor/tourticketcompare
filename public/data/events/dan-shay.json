@@ -471,5 +471,275 @@
     ],
     "ticket_limit": 8,
     "genre": "Country"
+  },
+  {
+    "id": "tm-dan-shay-2027-bristol-g5dzz_blh_pwm",
+    "artist_slug": "dan-shay",
+    "artist_name": "Dan + Shay",
+    "event_name": "Dan + Shay",
+    "city": "Bristol",
+    "country": "Great Britain",
+    "venue": "O2 Academy Bristol",
+    "datetime_iso": "2027-05-03T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3E00658ADB665F6E",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-bristol-03-05-2027/event/3E00658ADB665F6E",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dan-shay-bristol-03-05-2027/event/3E00658ADB665F6E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E00658ADB665F6E",
+        "discovery_event_id": "G5dzZ_blh_PWm",
+        "url": "https://www.ticketmaster.co.uk/dan-shay-bristol-03-05-2027/event/3E00658ADB665F6E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_blh_PWm",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "tm-dan-shay-2027-birmingham-g5dzz_blriu6o",
+    "artist_slug": "dan-shay",
+    "artist_name": "Dan + Shay",
+    "event_name": "Dan + Shay",
+    "city": "Birmingham",
+    "country": "Great Britain",
+    "venue": "O2 Academy Birmingham",
+    "datetime_iso": "2027-05-04T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3E00658ADEB361E0",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E00658ADEB361E0",
+        "discovery_event_id": "G5dzZ_blriU6O",
+        "url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_blriU6O",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "tm-dan-shay-2027-glasgow-g5dzz_bmalsdo",
+    "artist_slug": "dan-shay",
+    "artist_name": "Dan + Shay",
+    "event_name": "Dan + Shay",
+    "city": "Glasgow",
+    "country": "Great Britain",
+    "venue": "O2 Academy Glasgow",
+    "datetime_iso": "2027-05-05T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3E00658B89AF1ED1",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-glasgow-05-05-2027/event/3E00658B89AF1ED1",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dan-shay-glasgow-05-05-2027/event/3E00658B89AF1ED1",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3E00658B89AF1ED1",
+        "discovery_event_id": "G5dzZ_bmalsDo",
+        "url": "https://www.ticketmaster.co.uk/dan-shay-glasgow-05-05-2027/event/3E00658B89AF1ED1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dzZ_bmalsDo",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "tm-dan-shay-2027-manchester-g5vhz_blmx9lf",
+    "artist_slug": "dan-shay",
+    "artist_name": "Dan + Shay",
+    "event_name": "Dan + Shay",
+    "city": "Manchester",
+    "country": "Great Britain",
+    "venue": "Manchester Academy",
+    "datetime_iso": "2027-05-07T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F00658AF7897AC8",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-manchester-07-05-2027/event/1F00658AF7897AC8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dan-shay-manchester-07-05-2027/event/1F00658AF7897AC8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F00658AF7897AC8",
+        "discovery_event_id": "G5vHZ_blMx9lF",
+        "url": "https://www.ticketmaster.co.uk/dan-shay-manchester-07-05-2027/event/1F00658AF7897AC8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_blMx9lF",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "tm-dan-shay-2027-london-g5vhz_blbs6u9",
+    "artist_slug": "dan-shay",
+    "artist_name": "Dan + Shay",
+    "event_name": "Dan + Shay",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Roundhouse",
+    "datetime_iso": "2027-05-09T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1F00658AFACC7D97",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F00658AFACC7D97",
+        "discovery_event_id": "G5vHZ_blBS6U9",
+        "url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_blBS6U9",
+    "timezone": "Europe/London",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T10:00:00Z"
   }
 ]

@@ -3871,5 +3871,58 @@
     ],
     "ticket_limit": 6,
     "genre": "Pop"
+  },
+  {
+    "id": "tm-calvin-harris-2027-rho-zg9rmiynyz176a",
+    "artist_slug": "calvin-harris",
+    "artist_name": "Calvin Harris",
+    "event_name": "CALVIN HARRIS",
+    "city": "Rho",
+    "country": "Italy",
+    "venue": "Fiera Milano Live",
+    "datetime_iso": "2027-06-26T19:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "fv5wvyq5piyq",
+    "ticketmaster_url": "https://www.ticketmaster.it/biglietti/calvin-harris-rho-26-06-2027/event/fv5wvyq5piyq",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.it/biglietti/calvin-harris-rho-26-06-2027/event/fv5wvyq5piyq",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "fv5wvyq5piyq",
+        "discovery_event_id": "ZG9rmIYnyZ176a",
+        "url": "https://www.ticketmaster.it/biglietti/calvin-harris-rho-26-06-2027/event/fv5wvyq5piyq",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "ZG9rmIYnyZ176a",
+    "timezone": "Europe/Rome",
+    "status": "on-sale"
   }
 ]

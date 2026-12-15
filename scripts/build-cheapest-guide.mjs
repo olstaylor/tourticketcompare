@@ -64,6 +64,34 @@ export function renderGuide(figures) {
     lines.push(`Before ${runUp.shows} ${artist} shows that have already played, a site's lowest price two days out was lower than a month out in ${runUpLower} of ${runUpTotal} comparisons and higher in ${runUpHigher}.`);
   }
 
+  // Opens with the question buyers ask and every reading behind the answer
+  // (ChatGPT buyer-search audit, 2026-12-15). Only when the figures carry the
+  // per-show readings; guides without them keep the aggregate section below.
+  const readings = Array.isArray(runUp.readings) ? runUp.readings : [];
+  if (readings.length) {
+    lines.push(`## Did ${artist} tickets get cheaper closer to the show?`);
+    lines.push(
+      `${runUpLower > runUpHigher ? "Mostly yes" : runUpLower === runUpHigher ? "No clear pattern" : "Mostly no"}, at the ${runUp.shows} shows TourTicketCompare has price history for. ` +
+        `A site's lowest listed price two days before the show was lower than its own price about a month earlier in ${runUpLower} of ${runUpTotal} comparisons, and higher in ${runUpHigher}. ` +
+        `${runUp.shows} shows in ${runUp.showCities.length === 1 ? "one city" : "two cities"} are a record, not a forecast, and say little about the upcoming dates.`
+    );
+    const readHead = "| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|";
+    const readBody = readings
+      .map((row) => {
+        const change = ((row.twoDaysOut.price - row.monthOut.price) / row.monthOut.price) * 100;
+        return `| ${row.city}, ${longDate(row.show)} | ${row.site} | ${money(row.monthOut.price, "USD")} (${shortDay(row.monthOut.date)}, ${row.monthOut.daysOut} days out) | ${money(row.twoDaysOut.price, "USD")} (${shortDay(row.twoDaysOut.date)}) | ${pct(change)} |`;
+      })
+      .join("\n");
+    lines.push(`${readHead}\n${readBody}`);
+    lines.push(
+      `Each row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. ` +
+        runUp.bySeller.map((row) => `${row.site} had both readings for ${row.comparisons} show${row.comparisons === 1 ? "" : "s"}`).join(" and ") +
+        `; a site with a missing reading is left out. The typical change was ` +
+        runUp.bySeller.map((row) => `${pct(row.medianPct)} on ${row.site}`).join(" and ") +
+        `. ${runUp.note}`
+    );
+  }
+
   if (first) {
     lines.push(`## Cheapest dates on ${nextDate}`);
     lines.push(
@@ -88,14 +116,19 @@ export function renderGuide(figures) {
     );
   }
 
-  lines.push(`## How prices moved before shows that have played`);
-  lines.push(
-    `For ${runUp.shows} ${artist} shows held between ${longDate(runUp.firstShow)} and ${longDate(runUp.lastShow)} in ${runUp.showCities.join(", ")}, each site's lowest listed price about a month out was compared with its own lowest listed price two days before the same show.`
-  );
-  const head = "| Site | Shows | Lower | Higher | About the same | Typical change |\n|---|---|---|---|---|---|";
-  const body = runUp.bySeller.map((row) => `| ${row.site} | ${row.comparisons} | ${row.lower} | ${row.higher} | ${row.same} | ${pct(row.medianPct)} |`).join("\n");
-  lines.push(`${head}\n${body}`);
-  lines.push(`${runUp.note} "About the same" means within 2% either way, and "typical change" is the median of the comparisons. This is a record of these shows, not a forecast.`);
+  if (readings.length) {
+    lines.push(`## What the history does and doesn't say`);
+    lines.push(`"About a month out" is the reading closest to 30 days before the show, within 21 to 40 days. "Two days out" is the reading closest to 2 days before, within 0 to 4 days. Price history runs ${longDate(runUp.firstObserved)} to ${longDate(runUp.lastObserved)}. This is a record of these shows, not a forecast.`);
+  } else {
+    lines.push(`## How prices moved before shows that have played`);
+    lines.push(
+      `For ${runUp.shows} ${artist} shows held between ${longDate(runUp.firstShow)} and ${longDate(runUp.lastShow)} in ${runUp.showCities.join(", ")}, each site's lowest listed price about a month out was compared with its own lowest listed price two days before the same show.`
+    );
+    const head = "| Site | Shows | Lower | Higher | About the same | Typical change |\n|---|---|---|---|---|---|";
+    const body = runUp.bySeller.map((row) => `| ${row.site} | ${row.comparisons} | ${row.lower} | ${row.higher} | ${row.same} | ${pct(row.medianPct)} |`).join("\n");
+    lines.push(`${head}\n${body}`);
+    lines.push(`${runUp.note} "About the same" means within 2% either way, and "typical change" is the median of the comparisons. This is a record of these shows, not a forecast.`);
+  }
 
   lines.push(`## What to do with this`);
   lines.push(

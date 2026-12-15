@@ -24,11 +24,16 @@
       "relatedArtists": [
         "metallica"
       ],
-      "wordCount": 681,
+      "wordCount": 911,
       "sections": [
         {
           "type": "intro",
           "content": "On 8 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for Metallica was $64.40 on TicketNetwork, for Fayetteville on 26 May 2027. Before 5 Metallica shows that have already played, a site's lowest price two days out was lower than a month out in 7 of 8 comparisons and higher in 1. This page sets out both."
+        },
+        {
+          "type": "section",
+          "title": "Did Metallica tickets get cheaper closer to the show?",
+          "content": "Mostly yes, at the 5 shows TourTicketCompare has price history for. A site's lowest listed price two days before the show was lower than its own price about a month earlier in 7 of 8 comparisons, and higher in 1. 5 shows in two cities are a record, not a forecast, and say little about the upcoming dates.\n\n| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|\n| Las Vegas, 18 October 2026 | TicketNetwork | $1,242 (26 September, 22 days out) | $908.50 (16 October) | −26.9% |\n| Las Vegas, 25 October 2026 | TicketNetwork | $1,163.80 (26 September, 29 days out) | $983.25 (23 October) | −15.5% |\n| Las Vegas, 25 October 2026 | Vivid Seats | $922 (29 September, 26 days out) | $608 (23 October) | −34.1% |\n| Las Vegas, 1 November 2026 | TicketNetwork | $1,173 (2 October, 30 days out) | $359.95 (30 October) | −69.3% |\n| Las Vegas, 1 November 2026 | Vivid Seats | $838 (2 October, 30 days out) | $352 (30 October) | −58.0% |\n| Las Vegas, 8 November 2026 | TicketNetwork | $1,075.25 (9 October, 30 days out) | $753.25 (6 November) | −29.9% |\n| Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |\n| Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |\n\nEach row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
         },
         {
           "type": "section",
@@ -37,8 +42,8 @@
         },
         {
           "type": "section",
-          "title": "How prices moved before shows that have played",
-          "content": "For 5 Metallica shows held between 18 October 2026 and 20 November 2026 in Las Vegas (4 shows), Uncasville (1 show), each site's lowest listed price about a month out was compared with its own lowest listed price two days before the same show.\n\n| Site | Shows | Lower | Higher | About the same | Typical change |\n|---|---|---|---|---|---|\n| Vivid Seats | 3 | 3 | 0 | 0 | −34.1% |\n| TicketNetwork | 5 | 4 | 1 | 0 | −26.9% |\n\nThe four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates. \"About the same\" means within 2% either way, and \"typical change\" is the median of the comparisons. This is a record of these shows, not a forecast."
+          "title": "What the history does and doesn't say",
+          "content": "\"About a month out\" is the reading closest to 30 days before the show, within 21 to 40 days. \"Two days out\" is the reading closest to 2 days before, within 0 to 4 days. Price history runs 26 September 2026 to 18 November 2026. This is a record of these shows, not a forecast."
         },
         {
           "type": "section",

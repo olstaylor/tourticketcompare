@@ -8545,7 +8545,7 @@ function priceChartFigureHtml(chart, site, pts, caption) {
   const windows = [[7, "7d", "Last 7 days", 4], [30, "30d", "Last 30 days", PRICE_RANGE_MIN_DAYS]]
     .map(([n, key, text, need]) => {
       const list = pts.filter((point) => point.day >= back(n));
-      const svg = list.length >= need && list.length < pts.length ? renderPriceChartSvg(list, `${site.name} lowest listed price, ${text.toLowerCase()}, ${list[0].day} to ${last.day}`) : "";
+      const svg = list.length >= need && list.length < pts.length ? renderPriceChartSvg(list, `${site.name} lowest listed price, ${text.toLowerCase()}, ${list[0].day} to ${last.day}`, need) : "";
       return svg ? { key, text, list, svg } : null;
     })
     .filter(Boolean);
@@ -9989,7 +9989,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
   if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=") || next.includes("data-chart-points=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215c" defer></script></body>`);
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215d" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

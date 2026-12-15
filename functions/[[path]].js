@@ -3882,17 +3882,39 @@ function cityOfPlace(place) {
   return match ? match[1].trim() : "";
 }
 
-function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null }) {
+function isUkOrIreland(country) {
+  return /^(united kingdom|uk|great britain|gb|england|scotland|wales|northern ireland|ireland|republic of ireland)$/i.test(String(country || "").trim());
+}
+
+function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null }) {
   const picks = cheapestAcrossDates(rows).slice(0, 2);
   if (!picks.length) return "";
-  const lines = picks.map((pick) => ({ ...pick, prefix: `Cheapest listed price of ${pick.pricedDates} priced dates` }));
-  if (regional && regional.rows.length && !picks.some((pick) => regional.rows.includes(pick.row))) {
-    const regionalPick = cheapestAcrossDates(regional.rows)[0];
-    if (regionalPick) lines.splice(1, 0, { ...regionalPick, prefix: `${regional.label}, ${regionalPick.pricedDates} priced dates` });
+  const regions = (regionals || (regional ? [regional] : [])).filter((region) => region?.rows?.length);
+  // Each region gets its own line (US and Canada, UK and Ireland), side by
+  // side, so a visitor in either market finds their own cheapest date without
+  // reading the whole board. A region whose pick is already the overall pick
+  // names itself on that line instead of repeating. Same picker, gates and
+  // button as the overall line; a region needs two or more priced dates in one
+  // currency, like the overall line, or it is left out.
+  const lines = [];
+  const used = new Set();
+  for (const pick of picks) {
+    const region = regions.find((candidate) => candidate.rows.includes(pick.row));
+    if (region) used.add(region);
+    lines.push({
+      ...pick,
+      prefix: `Cheapest listed price of ${pick.pricedDates} priced dates`,
+      suffix: region?.alsoLabel ? ` This is also the cheapest in ${region.alsoLabel}.` : ""
+    });
+  }
+  for (const region of regions) {
+    if (used.has(region)) continue;
+    const regionalPick = cheapestAcrossDates(region.rows)[0];
+    if (regionalPick) lines.push({ ...regionalPick, prefix: `${region.label}, ${regionalPick.pricedDates} priced dates` });
   }
   const items = lines
-    .slice(0, 2)
-    .map(({ row, lane, prefix }) => {
+    .slice(0, 3)
+    .map(({ row, lane, prefix, suffix = "" }) => {
       const amount = formatServerPrice(lane.price, lane.currency);
       const date = formatShowDateServer(row.datetimeISO, row.timezone);
       if (!amount || !date) return "";
@@ -3909,7 +3931,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         dateLabel: cityOfPlace(place) ? `${date} \u00b7 ${cityOfPlace(place)}` : date
       });
       return `<p>${escapeHtml(
-        `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.`
+        `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}`
       )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(lowestFeeNote(lane.provider))}</span></p><div class="action-row">${button}</div>`;
     })
     .join("");
@@ -3991,7 +4013,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         ? options?.count && cardHref
           ? `${anchor(optionsLabel, cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
               row.lowest ? `<span class="price-answer-asof muted">${row.comparedCount} ${row.comparedCount === 1 ? "site priced" : "sites priced"}</span>` : ""
-            }`
+            }${row.lowest && rows.length > 1 && !surface?.quietSummary ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}`
           : `<span class="muted">${escapeHtml(options?.status || "No ticket links for this date yet.")}</span>`
         : row.lowest ? otherSitesCellHtml(row) + otherSitesLinkHtml(artist, row, cardHref, placeFor(row), dateLabel) : "—";
       // data-label carries each cell's column name for the narrow-screen
@@ -4030,6 +4052,19 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
   }<div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(caption)}</caption><thead><tr><th scope="col">Date</th>${
     singleVenue ? "" : '<th scope="col">Venue</th>'
   }${showPrices ? '<th scope="col">Starting price</th>' : ""}<th scope="col">${ticketOptions ? "Ticket links" : "Other sites"}</th></tr></thead><tbody>${body}</tbody></table></div></section>`;
+}
+
+// "Primary seller: Ticketmaster" beside a date's resale links. The link is the
+// same tracked destination as that date's Ticketmaster button (a plain,
+// unmonetised link source). The date is the event record's own date, not a
+// claim that availability or price was checked; price check times stay on the
+// price above.
+function primaryLineHtml(primary, artist, showId, ctaLocation) {
+  if (!primary?.href) return "";
+  const trackedHref = withCtaLocation(primary.href, ctaLocation);
+  const link = `<a class="text-link" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}" data-cta-provider="ticketmaster" data-cta-artist="${escapeAttr(artist.slug || "")}" data-cta-show-id="${escapeAttr(showId || "")}" data-cta-price-snapshot="absent" data-cta-location="${escapeAttr(ctaLocation)}">Ticketmaster</a>`;
+  const record = primary.recordDate ? ` · event record dated ${escapeHtml(primary.recordDate)}` : "";
+  return `<span class="price-answer-asof muted">Primary seller: ${link}${record}. Other links here are resale.</span>`;
 }
 
 // In-page link from the other sites' text prices to the date's card, where every
@@ -4167,6 +4202,48 @@ function renderCityReportLinkHtml(artist, report, upcomingCount = null) {
     ? `How ${artist.name} ticket prices compared city by city on the last tour`
     : `Which ${artist.name} city has the lowest listed price? Compare the tour city by city`;
   return `<p class="artist-city-report-link">${anchor(text, report.path, "text-link")}</p>`;
+}
+
+// Lowest listed ticket we checked in each city, lowest first within one
+// currency (owner request 2026-12-15, after a ChatGPT buyer search for "Harry
+// Styles cheapest city" cited a competitor's ranked table). It ranks only the
+// one cheapest date per city, only against other cities priced in the same
+// currency, and says so; it is a listing, not an average paid, a forecast or
+// advice on where to go. Text only: no new outbound link. Needs three cities
+// priced in a currency to render that currency's table.
+function renderPriceGuideCityRanking(artist, guide, rowById) {
+  const byCurrency = new Map();
+  for (const city of guide.cities) {
+    const priced = city.shows.map((show) => rowById.get(show.id)).filter((row) => row?.lowest);
+    if (!priced.length) continue;
+    // One currency per city so a city is never compared across currencies.
+    const best = priced.reduce((a, b) => (b.lowest.price < a.lowest.price ? b : a));
+    const sameCurrency = priced.filter((row) => row.lowest.currency === best.lowest.currency);
+    const key = best.lowest.currency;
+    if (!byCurrency.has(key)) byCurrency.set(key, []);
+    byCurrency.get(key).push({ city, best, pricedDates: sameCurrency.length });
+  }
+  const tables = [...byCurrency.entries()]
+    .filter(([, entries]) => entries.length >= 3)
+    .map(([currency, entries]) => {
+      const sorted = entries.slice().sort((a, b) => a.best.lowest.price - b.best.lowest.price).slice(0, 15);
+      const rows = sorted
+        .map(({ city, best, pricedDates }) => {
+          const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
+          const date = formatShowDateServer(best.datetimeISO, best.timezone);
+          if (!amount || !date) return "";
+          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td></tr>`;
+        })
+        .join("");
+      if (!rows) return "";
+      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    })
+    .filter(Boolean)
+    .join("");
+  if (!tables) return "";
+  return `<section class="nested-panel" aria-labelledby="priceGuideCityRankTitle"><h2 id="priceGuideCityRankTitle">${escapeHtml(`${artist.name} lowest listed ticket by city`)}</h2><p>${escapeHtml(
+    "One row per city: the lowest listed resale ticket we checked on any of its dates, lowest first, compared only with cities priced in the same currency. It is a listing, not an average price paid, and fees are not confirmed. Seats differ by date, so check the date and your own total before choosing where to go."
+  )}</p>${tables}</section>`;
 }
 
 function renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, indexableCitySlugs) {
@@ -4542,7 +4619,7 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${glanceHtml}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${glanceHtml}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
@@ -6514,7 +6591,14 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     placeFor: (row) => placeById.get(row.showId) || row.venue,
     cardHrefFor: surface.cardHrefFor,
     ctaLocation: surface.ctaLocation,
-    headingLevel: surface.headingLevel
+    headingLevel: surface.headingLevel,
+    // The primary seller's own link for each date, beside the resale links
+    // (ChatGPT buyer-search audit, 15 Dec 2026). Same Ticketmaster spec the
+    // date's card button uses, so no new link and no new destination.
+    primaryByShowId: new Map(nextShows.map((show) => {
+      const spec = specsFor(show).find((item) => item.provider === "ticketmaster");
+      return [String(show.id || ""), spec ? { href: spec.href, recordDate: formatObservationDate(show.last_verified_at) } : null];
+    }))
   });
 }
 
@@ -9164,6 +9248,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         }).rows
       : [];
     const regionalRows = cheapestRows.filter((row) => northAmericanIds.has(row.showId));
+    const ukIds = new Set(shows.filter((show) => isUkOrIreland(show.country)).map((show) => String(show.id || "")));
+    const ukRows = cheapestRows.filter((row) => ukIds.has(row.showId));
     const artistMoveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
     const artistMoves = cheapestRows
       .filter((row) => row.lowest)
@@ -9186,7 +9272,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
           artist,
           cheapestRows,
           {
-            regional: { rows: regionalRows, label: "Cheapest in the US and Canada" },
+            regionals: [
+              { rows: regionalRows, label: "Cheapest in the US and Canada" },
+              { rows: ukRows, label: "Cheapest in the UK and Ireland", alsoLabel: "the UK and Ireland" }
+            ],
             heading: `Cheapest ${artist.name} tickets`,
             titleId: "artistCheapestTitle",
             placeFor: (row) => {

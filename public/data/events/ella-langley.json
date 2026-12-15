@@ -2944,7 +2944,7 @@
     "tour_name": "The Dandelion Tour",
     "ticketmaster_event_id": "3B006582EDA65B7F",
     "ticketmaster_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/ella-langley-tickets/new-york-new-york-madison-square-garden-2027-05-28-7-pm/concert/19012434",
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-new-york-madison-square-garden-5-28-2027--concerts-country-and-folk/production/7973584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
@@ -2960,11 +2960,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012434,
+        "url": "https://seatgeek.com/ella-langley-tickets/new-york-new-york-madison-square-garden-2027-05-28-7-pm/concert/19012434",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973584,

@@ -1912,11 +1912,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107463079",
-        "url": "https://www.stubhub.ie/tyla-phoenix-tickets-12-14-2026/event/107463079",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17k8v0G62LjFF-N",
@@ -1924,7 +1924,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164852/Tyla-tickets-Mon-Dec-14-2026-Arizona-Financial-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/tyla-phoenix-tickets-12-14-2026/event/107463079",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2071,7 +2071,7 @@
         "event_id": "107460141",
         "url": "https://www.stubhub.ie/tyla-inglewood-tickets-12-16-2026/event/107460141",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       }
     },

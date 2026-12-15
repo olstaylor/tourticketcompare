@@ -884,7 +884,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     const abroad = EVENTS.map((event) => (String(event.id) === cheapestId ? { ...event, country: "United Kingdom" } : event));
     const regionalPanel = panelOf((await render(artistPath, { events: abroad })).main);
     const ids = showIdsOf(regionalPanel);
-    assert(/Cheapest listed price of \d+ priced dates(, also the cheapest in the UK and Ireland)?: USD/.test(text(regionalPanel)) && /Cheapest in the US and Canada, \d+ priced dates: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
+    assert(/Cheapest listed price of \d+ priced dates: USD/.test(text(regionalPanel)) && /Cheapest in the US and Canada, \d+ priced dates: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
     assert(ids.length === 2 && ids[0] === cheapestId && ids[1] !== cheapestId, `each line is its own date's tracked button (got ${ids})`);
     assert(regionalPanel.replace(/&amp;/g, "&").split("ctaLocation=artist_cheapest").length === 3, "both lines keep the artist_cheapest location");
   }

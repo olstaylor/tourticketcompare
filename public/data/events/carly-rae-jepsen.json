@@ -2113,7 +2113,7 @@
     "ticketmaster_event_id": "10006544C72C8970",
     "ticketmaster_url": "https://www.ticketmaster.ca/carly-rae-jepsen-day-and-night-toronto-ontario-05-26-2027/event/10006544C72C8970",
     "seatgeek_url": "https://seatgeek.com/carly-rae-jepsen-tickets/toronto-canada-history-2027-05-26-6-30-pm/concert/18657110",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/carly-rae-jepsen-tickets-toronto-history-toronto-5-26-2027--concerts-pop/production/7661633",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/carly-rae-jepsen-day-and-night-toronto-ontario-05-26-2027/event/10006544C72C8970",
     "last_verified_at": "2026-11-07",
@@ -2135,11 +2135,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7661633,
+        "url": "https://www.vividseats.com/carly-rae-jepsen-tickets-toronto-history-toronto-5-26-2027--concerts-pop/production/7661633",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2368,7 +2368,7 @@
         "event_id": 7636625,
         "url": "https://www.vividseats.com/carly-rae-jepsen-tickets-salt-lake-city-the-complex---rockwell-4-27-2027--concerts-pop/production/7636625",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "stubhub": {

@@ -2425,5 +2425,58 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Alternative"
+  },
+  {
+    "id": "tm-fall-out-boy-2027-boston-z7r9jz1aa7m8e",
+    "artist_slug": "fall-out-boy",
+    "artist_name": "Fall Out Boy",
+    "event_name": "Fall Out Boy: Twilight Of The Punks",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Fenway Park",
+    "datetime_iso": "2027-07-30T21:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7M8e",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M8e",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M8e",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7M8e",
+        "discovery_event_id": "Z7r9jZ1AA7M8e",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M8e",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7M8e",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

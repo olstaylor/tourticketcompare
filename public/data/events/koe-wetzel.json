@@ -682,5 +682,111 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7zjf",
     "timezone": "America/Los_Angeles",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-koe-wetzel-2027-north-platte-z7r9jz1aak74m",
+    "artist_slug": "koe-wetzel",
+    "artist_name": "Koe Wetzel",
+    "event_name": "Koe Wetzel w/ Josh Ross",
+    "city": "North Platte",
+    "country": "United States Of America",
+    "venue": "Wild West Arena",
+    "datetime_iso": "2027-06-26T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk74M",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk74M",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk74M",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk74M",
+        "discovery_event_id": "Z7r9jZ1AAk74M",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk74M",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk74M",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-koe-wetzel-2027-cheyenne-z7r9jz1aakdgz",
+    "artist_slug": "koe-wetzel",
+    "artist_name": "Koe Wetzel",
+    "event_name": "Cheyenne Frontier Days - Koe Wetzel",
+    "city": "Cheyenne",
+    "country": "United States Of America",
+    "venue": "Cheyenne Frontier Days",
+    "datetime_iso": "2027-07-29T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkdGZ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdGZ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdGZ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkdGZ",
+        "discovery_event_id": "Z7r9jZ1AAkdGZ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdGZ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkdGZ",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

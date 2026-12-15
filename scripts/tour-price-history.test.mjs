@@ -2,7 +2,7 @@
 // provider_pricing_daily, then the per-site derivation.
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { TOUR_HISTORY_DAYS, deriveTourPriceHistory, deriveWeekTrend, fetchTourPriceHistory, fetchFinalListedPrices } from "../functions/_tour-price-history.js";
+import { TOUR_HISTORY_DAYS, deriveTourPriceHistory, deriveWeekTrend, deriveReadingNear, fetchTourPriceHistory, fetchFinalListedPrices } from "../functions/_tour-price-history.js";
 
 const sqlite = new DatabaseSync(":memory:");
 sqlite.exec(`CREATE TABLE provider_pricing_daily (event_id TEXT, provider TEXT, source TEXT, currency TEXT, observed_date TEXT, low_price_last REAL)`);
@@ -95,5 +95,13 @@ assert.equal((await fetchTourPriceHistory(null, ["a"], lanes, { now: NOW })).siz
   assert.equal(deriveWeekTrend(site([["2026-12-11", 100], ["2026-12-14", 90]]), { now: T }), null, "no recorded day about a week earlier, no trend");
   assert.equal(deriveWeekTrend(site([["2026-12-01", 100], ["2026-12-08", 90]]), { now: T }), null, "a stale latest reading gives no trend");
   assert.equal(deriveWeekTrend({ points: [] }, { now: T }), null);
+}
+
+// Nearest recorded reading: within 2 days only, never interpolated.
+{
+  const pts = [{ day: "2026-11-14", price: 90 }, { day: "2026-11-20", price: 80 }, { day: "2026-12-14", price: 70 }];
+  assert.equal(deriveReadingNear(pts, "2026-11-15").price, 90, "a recorded day within two days counts");
+  assert.equal(deriveReadingNear(pts, "2026-11-17"), null, "no recorded day within two days gives no reading");
+  assert.equal(deriveReadingNear([], "2026-11-15"), null);
 }
 console.log("tour-price-history tests passed");

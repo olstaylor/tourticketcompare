@@ -782,7 +782,7 @@
         "event_id": "8178925",
         "url": "https://www.ticketnetwork.com/en/p/8178925",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -859,7 +859,7 @@
         "event_id": "8262219",
         "url": "https://www.ticketnetwork.com/en/p/8262219",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -930,7 +930,7 @@
         "event_id": "8307212",
         "url": "https://www.ticketnetwork.com/en/p/8307212",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1026,7 +1026,7 @@
         "event_id": "8307213",
         "url": "https://www.ticketnetwork.com/en/p/8307213",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1108,7 +1108,7 @@
         "event_id": "8310384",
         "url": "https://www.ticketnetwork.com/en/p/8310384",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1178,7 +1178,7 @@
         "event_id": "8307214",
         "url": "https://www.ticketnetwork.com/en/p/8307214",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1258,7 +1258,7 @@
         "event_id": "8307215",
         "url": "https://www.ticketnetwork.com/en/p/8307215",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1349,7 +1349,7 @@
         "event_id": "8307216",
         "url": "https://www.ticketnetwork.com/en/p/8307216",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1442,7 +1442,7 @@
         "event_id": "8307217",
         "url": "https://www.ticketnetwork.com/en/p/8307217",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1528,7 +1528,7 @@
         "event_id": "8307218",
         "url": "https://www.ticketnetwork.com/en/p/8307218",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1636,7 +1636,7 @@
         "event_id": "8307219",
         "url": "https://www.ticketnetwork.com/en/p/8307219",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       }
     },
@@ -1719,7 +1719,7 @@
         "event_id": "8310351",
         "url": "https://www.ticketnetwork.com/en/p/8310351",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1790,7 +1790,7 @@
         "event_id": "8355694",
         "url": "https://www.ticketnetwork.com/en/p/8355694",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1860,7 +1860,7 @@
         "event_id": "8406579",
         "url": "https://www.ticketnetwork.com/en/p/8406579",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       }
     },
@@ -1917,6 +1917,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419478",
+        "url": "https://www.ticketnetwork.com/en/p/8419478",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkexpJpU",
@@ -1954,7 +1961,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-06-03T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419478"
   },
   {
     "id": "tm-earth-wind-fire-2027-indianapolis-vv1aazkp6gkebw49m",
@@ -2003,6 +2011,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419479",
+        "url": "https://www.ticketnetwork.com/en/p/8419479",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkp6GkeBw49M",
@@ -2050,7 +2065,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-05T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419479"
   },
   {
     "id": "tm-earth-wind-fire-2027-cincinnati-1apzkp7gkew7ggv",
@@ -2099,6 +2115,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419480",
+        "url": "https://www.ticketnetwork.com/en/p/8419480",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkeW7GgV",
@@ -2126,7 +2149,8 @@
         "start": "2026-12-16T15:00:00Z",
         "end": "2026-12-18T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419480"
   },
   {
     "id": "tm-earth-wind-fire-2027-huber-heights-1apzkp7gkdghc9s",
@@ -2248,6 +2272,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419482",
+        "url": "https://www.ticketnetwork.com/en/p/8419482",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_bGkcnmxfN",
@@ -2280,7 +2311,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-10T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419482"
   },
   {
     "id": "tm-earth-wind-fire-2027-detroit-vv1afzkpagkds55bb",
@@ -2329,6 +2361,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419484",
+        "url": "https://www.ticketnetwork.com/en/p/8419484",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpaGkds55bb",
@@ -2366,7 +2405,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-13T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419484"
   },
   {
     "id": "tm-earth-wind-fire-2027-wantagh-g5vvz_b3xunqp",
@@ -2415,6 +2455,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419485",
+        "url": "https://www.ticketnetwork.com/en/p/8419485",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b3xUNQP",
@@ -2452,7 +2499,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-18T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419485"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brswmw1",
@@ -2501,6 +2549,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419486",
+        "url": "https://www.ticketnetwork.com/en/p/8419486",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRSWMw1",
@@ -2552,7 +2607,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-26T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419486"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brst9w8",
@@ -2601,6 +2657,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419487",
+        "url": "https://www.ticketnetwork.com/en/p/8419487",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRST9w8",
@@ -2652,7 +2715,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-27T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419487"
   },
   {
     "id": "tm-earth-wind-fire-2027-uncasville-g5vvz_bn_kj5l",
@@ -2701,6 +2765,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419488",
+        "url": "https://www.ticketnetwork.com/en/p/8419488",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bN_KJ5l",
@@ -2730,7 +2801,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-24T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419488"
   },
   {
     "id": "tm-earth-wind-fire-2027-phoenix-1a_zkpfgkdve4-h",
@@ -2779,6 +2851,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419489",
+        "url": "https://www.ticketnetwork.com/en/p/8419489",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpFGkdvE4-h",
@@ -2821,7 +2900,8 @@
         "start": "2026-12-18T17:00:00Z",
         "end": "2027-08-11T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419489"
   },
   {
     "id": "tm-earth-wind-fire-2027-west-valley-city-g5vzz_blvta__",
@@ -2870,6 +2950,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419490",
+        "url": "https://www.ticketnetwork.com/en/p/8419490",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bLvtA__",
@@ -2906,7 +2993,8 @@
         "start": "2026-12-18T17:00:00Z",
         "end": "2027-08-19T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419490"
   },
   {
     "id": "tm-earth-wind-fire-2027-ridgefield-vvg1hz_bknxdoc",
@@ -2955,6 +3043,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419491",
+        "url": "https://www.ticketnetwork.com/en/p/8419491",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bKnXDoc",
@@ -2989,7 +3084,8 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-08-21T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419491"
   },
   {
     "id": "tm-earth-wind-fire-2027-bend-vvg1hz_b192g-n",
@@ -3038,6 +3134,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419493",
+        "url": "https://www.ticketnetwork.com/en/p/8419493",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b192g-n",
@@ -3085,7 +3188,8 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-08-26T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419493"
   },
   {
     "id": "tm-earth-wind-fire-2027-lincoln-g5vyz_b3_vq0t",
@@ -3134,6 +3238,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419494",
+        "url": "https://www.ticketnetwork.com/en/p/8419494",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3_vQ0t",
@@ -3158,7 +3269,8 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-08-29T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419494"
   },
   {
     "id": "tm-earth-wind-fire-2027-berkeley-g5vyz_b76xf8e",
@@ -3207,6 +3319,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419496",
+        "url": "https://www.ticketnetwork.com/en/p/8419496",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b76xf8E",
@@ -3244,7 +3363,8 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-09-06T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419496"
   },
   {
     "id": "tm-earth-wind-fire-2027-paso-robles-vv1aazkpfgkdjbgiy",
@@ -3379,6 +3499,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419498",
+        "url": "https://www.ticketnetwork.com/en/p/8419498",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkCdKIe",
@@ -3411,7 +3538,8 @@
         "start": "2026-12-18T08:00:00Z",
         "end": "2027-09-01T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419498"
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkc7nic",
@@ -3460,6 +3588,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419499",
+        "url": "https://www.ticketnetwork.com/en/p/8419499",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkC7NIC",
@@ -3492,7 +3627,8 @@
         "start": "2026-12-18T08:00:00Z",
         "end": "2027-09-02T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419499"
   },
   {
     "id": "tm-earth-wind-fire-2027-rancho-mirage-vv1aazkpfgkemofdo",
@@ -3541,6 +3677,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419500",
+        "url": "https://www.ticketnetwork.com/en/p/8419500",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkeMOFDo",
@@ -3570,6 +3713,7 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-09-11T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419500"
   }
 ]

@@ -1,4 +1,4 @@
-// Auto-promote screen: criteria D1–D5 of the owner-approved auto-ingest plan
+// Auto-promote screen: criteria D1–D6 of the owner-approved auto-ingest plan
 // (BACKLOG.md → Engineering track). Pure: every input is fetched by the caller,
 // so the thresholds are testable against the batch evidence they came from.
 // This only decides eligibility; nothing here writes data or promotes anyone.
@@ -17,6 +17,7 @@ export const THRESHOLDS = {
   minQualifyingEvents: 3, // Oasis had 0 TM upcoming (2026-09-22)
   minCities: 2,
   minSeatGeekUpcoming: 1, // system-of-a-down / laura-pausini held at 1 and 0
+  minSeatGeekPricedEvents: 1, // D6, owner decision 2026-12-15: no page without a real seller price
   maxTitleLength: 60, // TSO (65) and The Psychedelic Furs (61) overflowed at Promote
 };
 
@@ -65,7 +66,7 @@ export function parseDenylist(text) {
 // tour" — so those volume thresholds relax to "has at least one upcoming date
 // on either provider". Identity (D1), brand safety and music classification
 // (D2), link liveness and the title (D5) are never relaxed.
-export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = {}, urlStatus = {}, existingTitles = new Set(), now = Date.now(), requested = false }) {
+export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = {}, urlStatus = {}, existingTitles = new Set(), now = Date.now(), requested = false, sgPricedEvents = null }) {
   const reasons = [];
   // D1 — exact identity on both APIs.
   if (!sg?.performer_id || normalizeName(sg.api_name) !== normalizeName(name)) reasons.push("D1: no exact SeatGeek performer match");
@@ -125,12 +126,19 @@ export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = 
   if (!seo_title) reasons.push("D5: no title form fits 60 characters");
   else if (existingTitles.has(seo_title)) reasons.push("D5: title already used by another page");
 
+  // D6 — at least one upcoming SeatGeek event with a listed price (owner decision
+  // 2026-12-15, restart after the recovery pause: real touring artists with real
+  // seller prices only). Never relaxed for requests; an unfetched count fails closed.
+  if (!(Number(sgPricedEvents) >= THRESHOLDS.minSeatGeekPricedEvents)) {
+    reasons.push(sgPricedEvents === null ? "D6: SeatGeek prices could not be checked" : "D6: no upcoming SeatGeek event with a listed price");
+  }
+
   return {
     eligible: reasons.length === 0,
     reasons,
     seo_title,
     requested,
-    stats: { upcoming: upcoming.length, primary_share: Math.round(share * 100) / 100, qualifying: qualifying.length, cities: cities.size, link_blocked: blocked },
+    stats: { upcoming: upcoming.length, primary_share: Math.round(share * 100) / 100, qualifying: qualifying.length, cities: cities.size, link_blocked: blocked, sg_priced_events: sgPricedEvents },
   };
 }
 
@@ -146,7 +154,7 @@ function selfTest() {
     name: "Kenny Chesney", slug: "kenny-chesney",
     sg: { performer_id: 1, api_name: "Kenny Chesney", num_upcoming_events: 12 },
     tm: { attraction_id: "K1", api_name: "Kenny Chesney", segment: "Music", sub_type: "" },
-    tmEvents: events(20), urlStatus: { seatgeek: 200, ticketmaster: 200 }, now,
+    tmEvents: events(20), urlStatus: { seatgeek: 200, ticketmaster: 200 }, sgPricedEvents: 4, now,
   };
   const run = (overrides) => screenCandidate({ ...good, ...overrides });
   const failures = [];
@@ -184,6 +192,9 @@ function selfTest() {
   check(!run({ requested: true, tm: { ...good.tm, api_name: "Someone Else" } }).eligible, "a request never overrides identity (D1)");
   check(!run({ tm: { ...good.tm, segment: "" } }).eligible, "a missing Ticketmaster classification fails closed");
   check(!run({ tm: { ...good.tm, sub_type: "Tribute Band" } }).eligible, "a Ticketmaster tribute band is rejected");
+  check(!run({ sgPricedEvents: 0 }).eligible, "an artist with no priced SeatGeek event is held (D6)");
+  check(!run({ sgPricedEvents: null }).eligible && run({ sgPricedEvents: null }).reasons.some((r) => /could not be checked/.test(r)), "an unchecked price count fails closed (D6)");
+  check(!run({ requested: true, sgPricedEvents: 0 }).eligible, "a request never overrides the price rule (D6)");
   const throws = (fn) => { try { fn(); return false; } catch { return true; } };
   check(throws(() => parseDenylist("")) && throws(() => parseDenylist("{}")) && throws(() => parseDenylist('{"names":[]}')), "a missing or malformed denylist fails closed");
   check(parseDenylist('{"names":["X"],"slugs":["x"]}').slugs[0] === "x", "a well-formed denylist parses");

@@ -256,7 +256,7 @@
         "event_id": "8329462",
         "url": "https://www.ticketnetwork.com/en/p/8329462",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -334,7 +334,7 @@
         "event_id": "8329463",
         "url": "https://www.ticketnetwork.com/en/p/8329463",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -407,6 +407,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419933",
+        "url": "https://www.ticketnetwork.com/en/p/8419933",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_blKFcj0",
@@ -430,7 +437,8 @@
         "start": "2026-12-16T16:00:00Z",
         "end": "2026-12-18T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419933"
   },
   {
     "id": "tm-turnpike-troubadours-2027-the-woodlands-g5diz_bkiwj4x",
@@ -479,6 +487,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419931",
+        "url": "https://www.ticketnetwork.com/en/p/8419931",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bKiwj4X",
@@ -521,7 +536,8 @@
         "start": "2026-12-17T16:00:00Z",
         "end": "2026-12-18T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419931"
   },
   {
     "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",
@@ -570,6 +586,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419932",
+        "url": "https://www.ticketnetwork.com/en/p/8419932",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4zGkdC6pZh",
@@ -608,6 +631,7 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419932"
   }
 ]

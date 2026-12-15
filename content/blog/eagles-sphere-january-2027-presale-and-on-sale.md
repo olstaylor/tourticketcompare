@@ -5,7 +5,7 @@ description: Eagles added 8 and 9 January 2027 at Sphere. Presales open 28 and 2
 summary: Two more Eagles nights at Sphere in Las Vegas, Friday 8 and Saturday 9 January 2027, go on general sale on Friday 30 October at 10:00 Pacific time, after two days of presales. The other residency nights are already on sale, which shapes what you see on resale sites.
 date: 2026-10-23
 status: published
-updated: 2026-12-14
+updated: 2026-12-15
 tags:
   - tour-buying
 related_artists:
@@ -25,7 +25,7 @@ sources:
     url: https://news.pollstar.com/2026/08/04/eagles-add-january-shows-at-the-sphere-due-to-overwhelming-demand/
 ---
 
-**Update, 24 November 2026:** the presales and the general on-sale described below have taken place. The sale times are kept as a record of how the sale ran. If you are buying now, see "Buying after the on-sale" below.
+**Buying now (updated 15 December 2026):** the presales and general on-sale for 8 and 9 January 2027 are over, so tickets now come from Ticketmaster's remaining primary stock or from resale. The [Eagles page](/artists/eagles) lists each upcoming Sphere night with its own Ticketmaster link and each tracked site's lowest listed resale price, with the time it was checked. Those prices are cached listings, not face value or a final total, and fees are not confirmed. Nights that have already played are not shown there. The sale times below are kept as a record of how the sale ran.
 
 Eagles have added two more nights to their Sphere residency in Las Vegas: Friday 8 January 2027 and Saturday 9 January 2027. Ticketmaster lists both with a public on-sale of Friday 30 October 2026 at 10:00 Pacific time, after presales on the two days before. The announcement, as reported on 21 October, puts the residency at 74 performances in total.
 

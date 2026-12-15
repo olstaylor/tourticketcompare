@@ -3882,16 +3882,37 @@ function cityOfPlace(place) {
   return match ? match[1].trim() : "";
 }
 
-function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null }) {
+function isUkOrIreland(country) {
+  return /^(united kingdom|uk|great britain|gb|england|scotland|wales|northern ireland|ireland|republic of ireland)$/i.test(String(country || "").trim());
+}
+
+function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null }) {
   const picks = cheapestAcrossDates(rows).slice(0, 2);
   if (!picks.length) return "";
-  const lines = picks.map((pick) => ({ ...pick, prefix: `Cheapest listed price of ${pick.pricedDates} priced dates` }));
-  if (regional && regional.rows.length && !picks.some((pick) => regional.rows.includes(pick.row))) {
-    const regionalPick = cheapestAcrossDates(regional.rows)[0];
-    if (regionalPick) lines.splice(1, 0, { ...regionalPick, prefix: `${regional.label}, ${regionalPick.pricedDates} priced dates` });
+  const regions = (regionals || (regional ? [regional] : [])).filter((region) => region?.rows?.length);
+  // Each region gets its own line (US and Canada, UK and Ireland), side by
+  // side, so a visitor in either market finds their own cheapest date without
+  // reading the whole board. A region whose pick is already the overall pick
+  // names itself on that line instead of repeating. Same picker, gates and
+  // button as the overall line; a region needs two or more priced dates in one
+  // currency, like the overall line, or it is left out.
+  const lines = [];
+  const used = new Set();
+  for (const pick of picks) {
+    const region = regions.find((candidate) => candidate.rows.includes(pick.row));
+    if (region) used.add(region);
+    lines.push({
+      ...pick,
+      prefix: `Cheapest listed price of ${pick.pricedDates} priced dates${region?.alsoLabel ? `, also the cheapest in ${region.alsoLabel}` : ""}`
+    });
+  }
+  for (const region of regions) {
+    if (used.has(region)) continue;
+    const regionalPick = cheapestAcrossDates(region.rows)[0];
+    if (regionalPick) lines.push({ ...regionalPick, prefix: `${region.label}, ${regionalPick.pricedDates} priced dates` });
   }
   const items = lines
-    .slice(0, 2)
+    .slice(0, 3)
     .map(({ row, lane, prefix }) => {
       const amount = formatServerPrice(lane.price, lane.currency);
       const date = formatShowDateServer(row.datetimeISO, row.timezone);
@@ -9164,6 +9185,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         }).rows
       : [];
     const regionalRows = cheapestRows.filter((row) => northAmericanIds.has(row.showId));
+    const ukIds = new Set(shows.filter((show) => isUkOrIreland(show.country)).map((show) => String(show.id || "")));
+    const ukRows = cheapestRows.filter((row) => ukIds.has(row.showId));
     const artistMoveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
     const artistMoves = cheapestRows
       .filter((row) => row.lowest)
@@ -9186,7 +9209,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
           artist,
           cheapestRows,
           {
-            regional: { rows: regionalRows, label: "Cheapest in the US and Canada" },
+            regionals: [
+              { rows: regionalRows, label: "Cheapest in the US and Canada" },
+              { rows: ukRows, label: "Cheapest in the UK and Ireland", alsoLabel: "the UK and Ireland" }
+            ],
             heading: `Cheapest ${artist.name} tickets`,
             titleId: "artistCheapestTitle",
             placeFor: (row) => {

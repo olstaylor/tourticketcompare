@@ -4012,7 +4012,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         ? options?.count && cardHref
           ? `${anchor(optionsLabel, cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
               row.lowest ? `<span class="price-answer-asof muted">${row.comparedCount} ${row.comparedCount === 1 ? "site priced" : "sites priced"}</span>` : ""
-            }${primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer")}`
+            }${row.lowest ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}`
           : `<span class="muted">${escapeHtml(options?.status || "No ticket links for this date yet.")}</span>`
         : row.lowest ? otherSitesCellHtml(row) + otherSitesLinkHtml(artist, row, cardHref, placeFor(row), dateLabel) : "—";
       // data-label carries each cell's column name for the narrow-screen

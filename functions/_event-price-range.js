@@ -251,3 +251,53 @@ export function deriveEventPriceRange(lanes, series) {
   }
   return { sites, overall, spread };
 }
+
+/**
+ * One "lowest listed across sites" series for a single event: per recorded day,
+ * the lowest of the sites' lowest listed prices, in one currency. A day counts
+ * only when EVERY site in that currency has a recorded point for it, so the
+ * line never moves just because a site appeared or dropped out. Needs two or
+ * more sites in the currency and at least PRICE_RANGE_MIN_DAYS such days.
+ * Nothing is converted; each point names the site that set it.
+ * @param {PriceRangeSite[]} sites
+ * @returns {null|{name: string, currency: string, points: Array<{day: string, price: number, by: string}>, sites: string[], days: number, low: number, high: number, firstDay: string, lastDay: string}}
+ */
+export function deriveLowestAcrossSites(sites) {
+  const list = Array.isArray(sites) ? sites.filter((site) => site && Array.isArray(site.points) && site.points.length) : [];
+  const byCurrency = new Map();
+  for (const site of list) {
+    if (!byCurrency.has(site.currency)) byCurrency.set(site.currency, []);
+    byCurrency.get(site.currency).push(site);
+  }
+  // Only a single-currency group is charted as one line.
+  if (byCurrency.size !== 1) return null;
+  const [currency, group] = [...byCurrency.entries()][0];
+  if (group.length < 2) return null;
+  const perDay = new Map();
+  for (const site of group) {
+    for (const point of site.points) {
+      if (!perDay.has(point.day)) perDay.set(point.day, []);
+      perDay.get(point.day).push({ by: site.name, price: point.price });
+    }
+  }
+  const points = [];
+  for (const day of [...perDay.keys()].sort()) {
+    const entries = perDay.get(day);
+    if (entries.length !== group.length) continue;
+    const best = entries.reduce((a, b) => (b.price < a.price ? b : a));
+    points.push({ day, price: best.price, by: best.by });
+  }
+  if (points.length < PRICE_RANGE_MIN_DAYS) return null;
+  const prices = points.map((point) => point.price);
+  return {
+    name: "Lowest across sites",
+    currency,
+    points,
+    sites: group.map((site) => site.name),
+    days: points.length,
+    low: Math.min(...prices),
+    high: Math.max(...prices),
+    firstDay: points[0].day,
+    lastDay: points[points.length - 1].day
+  };
+}

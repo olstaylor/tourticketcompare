@@ -699,7 +699,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(body.includes("not final totals"), "the range is qualified as listed prices, not totals");
   const pilotMain = mainOf(page.html);
   const charts = pilotMain.match(/<svg class="price-history-spark price-chart"/g) || [];
-  assert(charts.length === 2, `one site with enough tracked days gets two views of its chart, the last 30 days and since tracking began (got ${charts.length})`);
+  assert(charts.length === 3, `one site with enough tracked days gets three views of its chart, the last 7 days, the last 30 days and all days (got ${charts.length})`);
   assert(/<polyline[^>]*points="/.test(pilotMain) && (pilotMain.match(/<polyline/g) || []).length >= 2, "a multi-day gap breaks the line into separate segments instead of joining it");
   assert(!/<svg[^>]*price-chart[^>]*>[^]*?<text/.test(pilotMain.replace(/<\/svg>[^]*/, "")), "the chart carries no text of its own");
   assert(/Vivid Seats · USD · /.test(text(pilotMain)) && /at last check/.test(text(pilotMain)), "the chart is captioned with site, currency, dates and the first and last figures");

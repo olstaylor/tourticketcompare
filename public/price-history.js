@@ -58,10 +58,11 @@
         var frac = span > 0 ? (pts[index].t - pts[0].t) / span : 0;
         var left = box.left - host.left + box.width * (0.025 + 0.95 * frac);
         marker.style.left = left + "px";
-        tip.style.left = Math.max(48, Math.min(host.width - 48, left)) + "px";
         tip.textContent = dayLabel(pts[index].day) + ": " + money(pts[index].price, currency) + (pts[index].by ? " (" + pts[index].by + ")" : "");
         live.textContent = tip.textContent;
         marker.hidden = tip.hidden = false;
+        var half = tip.offsetWidth / 2 + 4;
+        tip.style.left = Math.max(half, Math.min(host.width - half, left)) + "px";
       }
       function fromPointer(event) {
         var box = svg ? svg.getBoundingClientRect() : plot.getBoundingClientRect();

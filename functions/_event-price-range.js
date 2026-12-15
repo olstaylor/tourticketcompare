@@ -119,9 +119,9 @@ const DAY_MS = 24 * 60 * 60 * 1000;
  * @param {string} label accessible description
  * @returns {string}
  */
-export function renderPriceChartSvg(points, label) {
+export function renderPriceChartSvg(points, label, minPoints = PRICE_RANGE_MIN_DAYS) {
   const series = (Array.isArray(points) ? points : []).filter((p) => p && Number.isFinite(p.price) && Number.isFinite(Date.parse(`${p.day}T00:00:00Z`)));
-  if (series.length < PRICE_RANGE_MIN_DAYS) return "";
+  if (series.length < minPoints) return "";
   const times = series.map((p) => Date.parse(`${p.day}T00:00:00Z`));
   const t0 = times[0];
   const span = times[times.length - 1] - t0;

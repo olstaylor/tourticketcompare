@@ -8515,15 +8515,20 @@ function priceChartFigureHtml(chart, site, pts, caption) {
   const back = (n) => new Date(lastTs - n * dayMs).toISOString().slice(0, 10);
   // "Now vs a week ago vs a month ago": each from a recorded check within two
   // days of the target, never filled in between points.
+  // A series whose last check is more than four days old is labelled as the
+  // last check, not "Now", so an old price is never presented as current.
+  const stale = Date.now() - lastTs > 4 * dayMs + dayMs;
+  const labels = stale ? ["Last check", "A week before", "A month before"] : ["Now", "A week ago", "A month ago"];
   const reading = (label, n) => {
     if (n === 0) return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(last.price))}</dd><dd class="price-reading-note">${day(last.day)}</dd></div>`;
     const point = deriveReadingNear(pts, back(n));
     if (!point) return `<div><dt>${label}</dt><dd class="price-reading-none">No check</dd><dd class="price-reading-note">near ${day(back(n))}</dd></div>`;
     const change = (last.price - point.price) / point.price * 100;
-    const note = Math.abs(change) < 2 ? "now about the same" : `now ${change < 0 ? "down" : "up"} ${Math.round(Math.abs(change))}%`;
+    const word = stale ? "last check" : "now";
+    const note = Math.abs(change) < 2 ? `${word} about the same` : `${word} ${change < 0 ? "down" : "up"} ${Math.round(Math.abs(change))}%`;
     return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(point.price))}</dd><dd class="price-reading-note">${day(point.day)} · ${note}</dd></div>`;
   };
-  const readings = `<dl class="price-readings">${reading("Now", 0)}${reading("A week ago", 7)}${reading("A month ago", 30)}</dl>`;
+  const readings = `<dl class="price-readings">${reading(labels[0], 0)}${reading(labels[1], 7)}${reading(labels[2], 30)}</dl>`;
   const midDay = (list) => {
     const a = Date.parse(`${list[0].day}T00:00:00Z`);
     const b = Date.parse(`${list[list.length - 1].day}T00:00:00Z`);
@@ -9964,7 +9969,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
   if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=") || next.includes("data-chart-points=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215a" defer></script></body>`);
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215b" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

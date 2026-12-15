@@ -41,6 +41,11 @@
       var tip = document.createElement("div");
       tip.className = "price-chart-tip";
       marker.hidden = tip.hidden = true;
+      var live = document.createElement("div");
+      live.className = "sr-only";
+      live.setAttribute("role", "status");
+      live.setAttribute("aria-live", "polite");
+      plot.appendChild(live);
       plot.appendChild(marker);
       plot.appendChild(tip);
       var index = pts.length - 1;
@@ -55,6 +60,7 @@
         marker.style.left = left + "px";
         tip.style.left = Math.max(48, Math.min(host.width - 48, left)) + "px";
         tip.textContent = dayLabel(pts[index].day) + ": " + money(pts[index].price, currency);
+        live.textContent = tip.textContent;
         marker.hidden = tip.hidden = false;
       }
       function fromPointer(event) {

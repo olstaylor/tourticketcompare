@@ -1782,11 +1782,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107667943",
-        "url": "https://www.stubhub.ie/victoria-monet-seattle-tickets-12-14-2026/event/107667943",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_31fTEps",
@@ -1794,7 +1794,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/victoria-monet-seattle-tickets-12-14-2026/event/107667943",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1867,7 +1867,7 @@
         "event_id": "107668337",
         "url": "https://www.stubhub.ie/victoria-monet-sacramento-tickets-12-16-2026/event/107668337",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       }
     },
@@ -1949,7 +1949,7 @@
         "event_id": "107667972",
         "url": "https://www.stubhub.ie/victoria-monet-san-francisco-tickets-12-17-2026/event/107667972",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-15",
         "availability_status": "listed"
       }
     },

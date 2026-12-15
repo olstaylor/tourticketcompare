@@ -113,6 +113,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691680",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-atlanta-tickets-12-19-2026/event/107691680",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_oECoCX5",
@@ -123,7 +130,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-atlanta-tickets-12-19-2026/event/107691680"
   },
   {
     "id": "tm-yacht-rock-revue-2027-englewood-k7vgf_k9ovli-",
@@ -186,6 +194,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691665",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-englewood-tickets-1-7-2027/event/107691665",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_K9OVLi-",
@@ -194,7 +209,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284472",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284472/Yacht-Rock-Revue-tickets-Thu-Jan-7-2027-Bergen-Performing-Arts-Center",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-englewood-tickets-1-7-2027/event/107691665"
   },
   {
     "id": "tm-yacht-rock-revue-2027-huntington-k7vgf_31y4afw",
@@ -257,6 +273,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691653",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-8-2027/event/107691653",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_31y4afW",
@@ -268,7 +291,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284473",
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284473/Yacht-Rock-Revue-tickets-Fri-Jan-8-2027-Paramount-Theatre-Huntington"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284473/Yacht-Rock-Revue-tickets-Fri-Jan-8-2027-Paramount-Theatre-Huntington",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-8-2027/event/107691653"
   },
   {
     "id": "tm-yacht-rock-revue-2027-huntington-k7vgf_31ykyfq",
@@ -331,6 +355,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691679",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-9-2027/event/107691679",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_31yKyfq",
@@ -342,7 +373,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284474",
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284474/Yacht-Rock-Revue-tickets-Sat-Jan-9-2027-Paramount-Theatre-Huntington"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284474/Yacht-Rock-Revue-tickets-Sat-Jan-9-2027-Paramount-Theatre-Huntington",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-9-2027/event/107691679"
   },
   {
     "id": "tm-yacht-rock-revue-2027-huntington-k7vgf_31y3tkt",
@@ -405,6 +437,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691652",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-10-2027/event/107691652",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_31y3tKt",
@@ -416,7 +455,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284475",
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284475/Yacht-Rock-Revue-tickets-Sun-Jan-10-2027-Paramount-Theatre-Huntington"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284475/Yacht-Rock-Revue-tickets-Sun-Jan-10-2027-Paramount-Theatre-Huntington",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-huntington-tickets-1-10-2027/event/107691652"
   },
   {
     "id": "tm-yacht-rock-revue-2027-key-west-z7r9jz1aaeefv",
@@ -479,6 +519,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691676",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-key-west-tickets-1-20-2027/event/107691676",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeefV",
@@ -488,7 +535,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284476/Yacht-Rock-Revue-tickets-Wed-Jan-20-2027-Coffee-Butler-Amphitheater",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-key-west-tickets-1-20-2027/event/107691676"
   },
   {
     "id": "tm-yacht-rock-revue-2027-ft-lauderdale-vvg1vz_3t9jx1c",
@@ -691,13 +739,21 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691670",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-clearwater-tickets-1-23-2027/event/107691670",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAevfZ",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284479",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284479/Yacht-Rock-Revue-tickets-Sat-Jan-23-2027-Ruth-Eckerd-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284479/Yacht-Rock-Revue-tickets-Sat-Jan-23-2027-Ruth-Eckerd-Hall",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-clearwater-tickets-1-23-2027/event/107691670"
   },
   {
     "id": "tm-yacht-rock-revue-2027-melbourne-z7r9jz1aaee4f",
@@ -824,6 +880,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691648",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-atlantic-city-tickets-3-5-2027/event/107691648",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfsGkeEDrnG",
@@ -835,7 +898,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-atlantic-city-tickets-3-5-2027/event/107691648"
   },
   {
     "id": "tm-yacht-rock-revue-2027-bethlehem-vv17fz_3gkblhlrj",
@@ -971,6 +1035,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691704",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-nashville-tickets-3-12-2027/event/107691704",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_3GkTkIH3j",
@@ -981,7 +1052,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-nashville-tickets-3-12-2027/event/107691704"
   },
   {
     "id": "tm-yacht-rock-revue-2027-nashville-g5viz_k26z3ab",
@@ -1197,13 +1269,21 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691651",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-jacksonville-tickets-1-29-2027/event/107691651",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeebg",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8284483",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284483/Yacht-Rock-Revue-tickets-Fri-Jan-29-2027-Florida-Theatre-Jacksonville"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8284483/Yacht-Rock-Revue-tickets-Fri-Jan-29-2027-Florida-Theatre-Jacksonville",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-jacksonville-tickets-1-29-2027/event/107691651"
   },
   {
     "id": "tm-yacht-rock-revue-2027-athens-z7r9jz1aa7oam",
@@ -1335,13 +1415,21 @@
         "verified": true,
         "last_verified_at": "2026-12-15",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691650",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-atlanta-tickets-2-27-2027/event/107691650",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7oAU",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8312038/Yacht-Rock-Revue-tickets-Sat-Feb-27-2027-The-Eastern-GA",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8312038"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8312038",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-atlanta-tickets-2-27-2027/event/107691650"
   },
   {
     "id": "tm-yacht-rock-revue-2027-alpharetta-vvg1zz_9bevaot",
@@ -1485,6 +1573,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691693",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-san-antonio-tickets-5-14-2027/event/107691693",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b5SLnAw",
@@ -1496,7 +1591,8 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411196",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411196/Yacht-Rock-Revue-tickets-Fri-May-14-2027-The-Aztec-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411196/Yacht-Rock-Revue-tickets-Fri-May-14-2027-The-Aztec-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-san-antonio-tickets-5-14-2027/event/107691693"
   },
   {
     "id": "tm-yacht-rock-revue-2027-houston-g5diz_bfrgwhh",
@@ -1559,6 +1655,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691698",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-houston-tickets-5-16-2027/event/107691698",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bFrGWhh",
@@ -1577,7 +1680,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411197",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411197/Yacht-Rock-Revue-tickets-Sun-May-16-2027-House-Of-Blues-Houston"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411197/Yacht-Rock-Revue-tickets-Sun-May-16-2027-House-Of-Blues-Houston",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-houston-tickets-5-16-2027/event/107691698"
   },
   {
     "id": "tm-yacht-rock-revue-2027-uncasville-g5vvz_b2xhuhx",
@@ -1852,6 +1956,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691683",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-boston-tickets-7-23-2027/event/107691683",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkD1lh6b",
@@ -1870,7 +1981,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411208",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411208/Yacht-Rock-Revue-tickets-Fri-Jul-23-2027-Leader-Bank-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411208/Yacht-Rock-Revue-tickets-Fri-Jul-23-2027-Leader-Bank-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-boston-tickets-7-23-2027/event/107691683"
   },
   {
     "id": "tm-yacht-rock-revue-2027-boston-vv177z_9gkd3zg1h",
@@ -1933,6 +2045,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691702",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-boston-tickets-7-24-2027/event/107691702",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkD3zG1H",
@@ -1951,7 +2070,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411209",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411209/Yacht-Rock-Revue-tickets-Sat-Jul-24-2027-Leader-Bank-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411209/Yacht-Rock-Revue-tickets-Sat-Jul-24-2027-Leader-Bank-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-boston-tickets-7-24-2027/event/107691702"
   },
   {
     "id": "tm-yacht-rock-revue-2027-lewiston-g5vvz_bcw_75j",
@@ -2223,6 +2343,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691688",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-hampton-tickets-8-3-2027/event/107691688",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16vZkpAj4ZA2d628",
@@ -2230,7 +2357,8 @@
     "status": "on-sale",
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411219",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411219/Yacht-Rock-Revue-tickets-Tue-Aug-3-2027-Hampton-Beach-Casino-Ballroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411219/Yacht-Rock-Revue-tickets-Tue-Aug-3-2027-Hampton-Beach-Casino-Ballroom",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-hampton-tickets-8-3-2027/event/107691688"
   },
   {
     "id": "tm-yacht-rock-revue-2027-hampton-beach-vv1a8vp-9gv18vc",
@@ -2293,6 +2421,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691685",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-hampton-tickets-8-4-2027/event/107691685",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1a8vP-9Gv18vC",
@@ -2300,7 +2435,8 @@
     "status": "on-sale",
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411220",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411220/Yacht-Rock-Revue-tickets-Wed-Aug-4-2027-Hampton-Beach-Casino-Ballroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411220/Yacht-Rock-Revue-tickets-Wed-Aug-4-2027-Hampton-Beach-Casino-Ballroom",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-hampton-tickets-8-4-2027/event/107691685"
   },
   {
     "id": "tm-yacht-rock-revue-2027-wantagh-g5vvz_b3l8kks",
@@ -2363,6 +2499,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691703",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-wantagh-tickets-8-7-2027/event/107691703",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b3L8Kks",
@@ -2374,7 +2517,8 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411222",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411222/Yacht-Rock-Revue-tickets-Sat-Aug-7-2027-Northwell-at-Jones-Beach-Theater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411222/Yacht-Rock-Revue-tickets-Sat-Aug-7-2027-Northwell-at-Jones-Beach-Theater",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-wantagh-tickets-8-7-2027/event/107691703"
   },
   {
     "id": "tm-yacht-rock-revue-2027-louisville-1apzkpegkduxtmd",
@@ -2584,6 +2728,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691687",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-san-diego-tickets-8-19-2027/event/107691687",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_b7G3yzy",
@@ -2592,7 +2743,8 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411228",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411228/Yacht-Rock-Revue-tickets-Thu-Aug-19-2027-Humphreys-Concerts-By-The-Bay"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411228/Yacht-Rock-Revue-tickets-Thu-Aug-19-2027-Humphreys-Concerts-By-The-Bay",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-san-diego-tickets-8-19-2027/event/107691687"
   },
   {
     "id": "tm-yacht-rock-revue-2027-birmingham-1kfzvp-ega2aakz",
@@ -2962,6 +3114,13 @@
         "verified": true,
         "last_verified_at": "2026-12-15",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691694",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-new-york-tickets-7-29-2027/event/107691694",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgf0",
@@ -2970,7 +3129,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411215"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411215",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-new-york-tickets-7-29-2027/event/107691694"
   },
   {
     "id": "tm-yacht-rock-revue-2027-new-york-z7r9jz1aaagfp",
@@ -3026,6 +3186,13 @@
         "verified": true,
         "last_verified_at": "2026-12-15",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691701",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-new-york-tickets-7-30-2027/event/107691701",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgfP",
@@ -3034,7 +3201,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412635"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412635",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-new-york-tickets-7-30-2027/event/107691701"
   },
   {
     "id": "tm-yacht-rock-revue-2027-pittsburgh-z7r9jz1aakzj_",
@@ -3090,12 +3258,20 @@
         "verified": true,
         "last_verified_at": "2026-12-15",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691684",
+        "url": "https://www.stubhub.ie/yacht-rock-revue-pittsburgh-tickets-8-6-2027/event/107691684",
+        "verified": true,
+        "last_verified_at": "2026-12-15",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZj_",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412641"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412641",
+    "stubhub_international_url": "https://www.stubhub.ie/yacht-rock-revue-pittsburgh-tickets-8-6-2027/event/107691684"
   },
   {
     "id": "tm-yacht-rock-revue-2027-las-vegas-z7r9jz1aakdob",

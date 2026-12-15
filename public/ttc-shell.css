@@ -276,3 +276,12 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
 .price-compare-details { margin: var(--s4) 0 0; }
 .price-compare-details > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
 .price-compare-details[open] > summary { margin-bottom: var(--s3); }
+
+/* Tap targets on phones (15 Dec): real actions get a comfortable hit area. Links inside sentences are left alone. */
+@media (max-width: 760px) {
+  button.text-link, .ttc-ft__consent { min-height: 44px; display: inline-flex; align-items: center; }
+  .ttc-ft__cols nav { gap: 0; }
+  .ttc-ft__cols nav a, .ttc-ft__legal a { display: inline-flex; align-items: center; min-height: 40px; }
+  .ttc-ft__legal { gap: 0 20px; }
+  .guide-card-link { display: inline-flex; align-items: center; min-height: 44px; }
+}

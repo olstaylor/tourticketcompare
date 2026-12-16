@@ -1223,6 +1223,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424876",
+        "url": "https://www.ticketnetwork.com/en/p/8424876",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwuEIF",
@@ -1242,7 +1249,8 @@
         "start": "2026-12-17T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876"
   },
   {
     "id": "tm-interpol-2027-vancouver-1aozkpaxe4azeg5",
@@ -1291,6 +1299,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8425707",
+        "url": "https://www.ticketnetwork.com/en/p/8425707",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1aoZkpaxe4AZeG5",
@@ -1321,7 +1336,8 @@
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425707"
   },
   {
     "id": "tm-interpol-2027-reno-1fayvpx_obz7gdvc",
@@ -1370,6 +1386,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8425810",
+        "url": "https://www.ticketnetwork.com/en/p/8425810",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1FAYvPx_obZ7GdvC",
@@ -1397,6 +1420,7 @@
         "start": "2026-12-17T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810"
   }
 ]

@@ -1887,11 +1887,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8173206",
-        "url": "https://www.ticketnetwork.com/en/p/8173206",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8173206",
@@ -1904,7 +1904,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZ3FU",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173206",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173206/Jodeci-tickets-Tue-Dec-15-2026-Florida-Theatre-Jacksonville",
     "organizer_names": [
       "LIVE NATION MUSIC"

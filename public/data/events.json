@@ -11006,11 +11006,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7921675",
-        "url": "https://www.ticketnetwork.com/en/p/7921675",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7921675",
@@ -11031,7 +11031,7 @@
     "status": "on-sale",
     "verification_status": "human_verified",
     "ticketmaster_discovery_event_id": "G5vYZ_awltSfI",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7921675",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7921675/Olivia-Rodrigo-tickets-Tue-Dec-15-2026-Golden-1-Center",
     "stubhub_international_url": "",
     "organizer_names": [
@@ -63607,11 +63607,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184790",
-        "url": "https://www.ticketnetwork.com/en/p/8184790",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8184790",
@@ -63631,7 +63631,7 @@
     "ticketmaster_discovery_event_id": "G5dIZ_8KmjslP",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184790",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184790/Pentatonix-tickets-Tue-Dec-15-2026-Moody-Center-ATX",
     "stubhub_international_url": "",
     "organizer_names": [
@@ -66017,11 +66017,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8164857",
-        "url": "https://www.ticketnetwork.com/en/p/8164857",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8164857",
@@ -66034,7 +66034,7 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_CiLYEB0",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8164857",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8164857/Tyla-tickets-Tue-Dec-15-2026-Viejas-Arena-At-Aztec-Bowl",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -70153,11 +70153,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8359228",
-        "url": "https://www.ticketnetwork.com/en/p/8359228",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8359228",
@@ -70170,7 +70170,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZd_Z",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8359228",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8359228/Trivium-tickets-Tue-Dec-15-2026-Tulsa-Theater",
     "genre": "Rock"
   },
@@ -75253,11 +75253,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8324859",
-        "url": "https://www.ticketnetwork.com/en/p/8324859",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8324859",
@@ -75275,7 +75275,7 @@
       "LIVE NATION MUSIC UK LTD",
       "ACADEMY MUSIC GROUP (O2 ACADEMY BRIXTON)"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324859",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324859/Polyphia-tickets-Wed-Dec-16-2026-O2-Academy-Brixton",
     "ticket_limit": 4,
     "genre": "Rock"
@@ -83584,18 +83584,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8200513",
-        "url": "https://www.ticketnetwork.com/en/p/8200513",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvf",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200513/Missio-tickets-Tue-Dec-15-2026-Knitting-Factory-Concert-House-Boise",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200513"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-missio-2027-chicago-z7r9jz1aazivb",
@@ -142669,11 +142669,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980238",
-        "url": "https://www.ticketnetwork.com/en/p/7980238",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7980238",
@@ -142686,7 +142686,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A70I3o",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980238",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980238/Beartooth-tickets-Tue-Dec-15-2026-Revel-Entertainment-Center",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -268999,11 +268999,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214382",
-        "url": "https://www.ticketnetwork.com/en/p/8214382",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214382",
@@ -269016,7 +269016,7 @@
     "ticketmaster_discovery_event_id": "vv17OZ_8GkByzDvo",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214382",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214382/Jonas-Brothers-tickets-Tue-Dec-15-2026-Van-Andel-Arena",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -296119,11 +296119,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8121699",
-        "url": "https://www.ticketnetwork.com/en/p/8121699",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17k8v0G6Ch4_JYt",
@@ -296133,7 +296133,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8121699",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Religious"
   },
@@ -314496,11 +314496,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8293187",
-        "url": "https://www.ticketnetwork.com/en/p/8293187",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8293187",
@@ -314516,7 +314516,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8293187",
+    "ticketnetwork_url": "",
     "ticket_limit": 4,
     "legal_age_enforced": true,
     "genre": "Rock",
@@ -345214,11 +345214,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8180374",
-        "url": "https://www.ticketnetwork.com/en/p/8180374",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8180374",
@@ -345238,7 +345238,7 @@
     "ticketmaster_discovery_event_id": "17G8v0G62wRdz3v",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180374",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180374/Lord-Huron-tickets-Tue-Dec-15-2026-MTelus",
     "stubhub_international_url": "",
     "organizer_names": [
@@ -369065,11 +369065,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8173206",
-        "url": "https://www.ticketnetwork.com/en/p/8173206",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8173206",
@@ -369082,7 +369082,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZ3FU",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173206",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173206/Jodeci-tickets-Tue-Dec-15-2026-Florida-Theatre-Jacksonville",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -444585,11 +444585,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8238948",
-        "url": "https://www.ticketnetwork.com/en/p/8238948",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8238948",
@@ -444602,7 +444602,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv34I",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238948",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238948/Chris-Tomlin-tickets-Tue-Dec-15-2026-Fisher-Theatre-MI",
     "genre": "Pop"
   },
@@ -453206,11 +453206,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7503539",
-        "url": "https://www.ticketnetwork.com/en/p/7503539",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7503539",
@@ -453238,7 +453238,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7503539",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7503539/Rush-tickets-Tue-Dec-15-2026-Rogers-Arena",
     "stubhub_international_url": ""
   },
@@ -488554,6 +488554,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8417402",
+        "url": "https://www.ticketnetwork.com/en/p/8417402",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpaGkdLRcmU",
@@ -488570,7 +488577,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-02-14T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417402"
   },
   {
     "id": "tm-yacht-rock-revue-2027-charlotte-z7r9jz1aaay4_",
@@ -496352,6 +496360,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424876",
+        "url": "https://www.ticketnetwork.com/en/p/8424876",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwuEIF",
@@ -496371,7 +496386,8 @@
         "start": "2026-12-17T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876"
   },
   {
     "id": "tm-interpol-2027-vancouver-1aozkpaxe4azeg5",
@@ -496420,6 +496436,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8425707",
+        "url": "https://www.ticketnetwork.com/en/p/8425707",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1aoZkpaxe4AZeG5",
@@ -496450,7 +496473,8 @@
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425707"
   },
   {
     "id": "tm-interpol-2027-reno-1fayvpx_obz7gdvc",
@@ -496499,6 +496523,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8425810",
+        "url": "https://www.ticketnetwork.com/en/p/8425810",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1FAYvPx_obZ7GdvC",
@@ -496526,7 +496557,8 @@
         "start": "2026-12-17T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810"
   },
   {
     "id": "tm-james-blunt-2027-gloucestershire-1adjz_pgkt8teb0",

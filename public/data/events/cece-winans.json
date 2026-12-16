@@ -608,11 +608,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8121699",
-        "url": "https://www.ticketnetwork.com/en/p/8121699",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "17k8v0G6Ch4_JYt",
@@ -622,7 +622,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8121699",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Religious"
   },

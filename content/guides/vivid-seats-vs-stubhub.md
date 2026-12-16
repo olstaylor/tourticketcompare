@@ -75,6 +75,14 @@ A like-for-like check:
 - The final order total in the same currency, including taxes and delivery.
 - The listed delivery method and timing.
 
+## How do you avoid ticket fees on Vivid Seats or StubHub?
+
+**Short answer:** on resale there is usually no fee-free route, so the aim is to compare the full order total for the same seats on both. Fees are part of the price you pay, and the amount can differ by listing and by site.
+
+- **What TourTicketCompare shows:** each seller's lowest listed price with its currency and the time it was checked. Those are listed resale prices, not checkout totals, and whether fees are included in them is not confirmed here. One seller's listed price next to another's is not proof of which is cheaper after fees.
+- **How to compare:** open the same event on both sellers (the [comparison guide](/guides/how-to-compare-concert-ticket-prices) shows how), pick the same quantity and section, and compare the final total in the same currency at checkout.
+- **Check before paying:** whether the total includes fees, taxes and delivery, and which StubHub site the listing is on.
+
 ## Buyer protection
 
 **Vivid Seats' Buyer Guarantee** promises a secure transaction, delivery before the event, and valid, authentic tickets.

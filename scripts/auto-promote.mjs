@@ -131,18 +131,43 @@ export function recaptureProblems(row, recaptured = {}) {
 const autoProvenance = (today) => (plan) =>
   `Auto-promoted ${today} (sanctioned path D): SeatGeek performer ${plan.sgId} and Ticketmaster attraction ${plan.tmId} captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check.`;
 
+/**
+ * Commercial score (owner decision 2026-12-16, "commercial artist discovery"): which
+ * screen-passing candidates use the capped slots first. Owner requests always come
+ * first. Otherwise: priced SeatGeek events (affiliate inventory, capped at 20) x the
+ * median listed price (order value, so likely commission; capped at $400) x the share
+ * of on-sale Ticketmaster dates in the US or UK (our buyers; floor 0.25). New artists
+ * have no sales history of their own, so price stands in for commission.
+ */
+export function commercialScore(row) {
+  const s = row?.screen?.stats || {};
+  if (row?.screen?.requested || row?.requested) return Number.MAX_SAFE_INTEGER;
+  const inventory = Math.min(Number(s.sg_priced_events) || 0, 20);
+  const value = Math.min(Number(s.sg_median_price) || 0, 400);
+  const usUkShare = s.qualifying ? Math.min(1, (Number(s.us_uk) || 0) / s.qualifying) : 0;
+  return Math.round(inventory * value * Math.max(0.25, usUkShare));
+}
+
+/** Eligible rows best-first by commercial score (ties by slug); every other row keeps its place. */
+export function rankRows(rows = []) {
+  const eligible = rows.filter((r) => !r.exclusion && r.screen?.eligible);
+  const rest = rows.filter((r) => !(!r.exclusion && r.screen?.eligible));
+  eligible.sort((a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug)));
+  return [...eligible, ...rest];
+}
+
 export function planRun(manifest, data, today, recaptured = new Map(), { paused = false } = {}) {
   const promoted = [];
   const held = [];
   let quota = paused ? 0 : remainingQuota(data.artists, today);
-  for (const row of manifest.artists || []) {
+  for (const row of rankRows(manifest.artists || [])) {
     // Every row the job looked at is accounted for, so a same-job screen
     // failure is visible in the PR summary and the candidates issue.
     if (row.exclusion) { held.push({ slug: row.slug || row.name, reasons: [row.exclusion] }); continue; }
     if (!row.screen?.eligible) { held.push({ slug: row.slug, reasons: row.screen?.reasons?.length ? row.screen.reasons : ["not screened"] }); continue; }
     const recapture = recaptureProblems(row, recaptured.get(row.slug));
     if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); continue; }
-    if (quota <= 0) { held.push({ slug: row.slug, reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] }); continue; }
+    if (quota <= 0) { held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] }); continue; }
     const shell = shellRecords(row, row.screen.seo_title);
     const problems = shellProblems(shell.catalogArtist, data.catalog);
     if (data.artists.some((a) => a.slug === row.slug)) problems.push("slug already in artists.json");
@@ -161,7 +186,7 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
     const applied = applyPlans([evaluation.plan], { ...data, provenanceNote: autoProvenance(today) });
     data.outSource = applied.outSource;
     Object.assign(evaluation.plan.artist, { promotion_source: "auto", auto_promoted_at: today });
-    promoted.push({ slug: row.slug, name: row.name, seo_title: row.screen.seo_title, providers: evaluation.plan.providers });
+    promoted.push({ slug: row.slug, name: row.name, score: commercialScore(row), seo_title: row.screen.seo_title, providers: evaluation.plan.providers });
     quota -= 1;
   }
   return { promoted, held };
@@ -207,7 +232,7 @@ async function main(argv) {
     recaptured.set(row.slug, await recaptureById(row));
   }
   const result = planRun(manifest, data, today, recaptured, { paused: isPaused(today) });
-  for (const p of result.promoted) console.log(`  + ${p.slug} (${p.providers.join(", ")}) · ${p.seo_title}`);
+  for (const p of result.promoted) console.log(`  + ${p.slug} (${p.providers.join(", ")}) · score ${p.score} · ${p.seo_title}`);
   for (const h of result.held) console.log(`  - ${h.slug}: held (${h.reasons.join("; ")})`);
   if (arg("--json")) await fs.writeFile(arg("--json"), `${JSON.stringify(result, null, 2)}\n`);
   if (argv.includes("--write") && result.promoted.length) {
@@ -276,6 +301,15 @@ function selfTest() {
   const week = Array.from({ length: MAX_PER_WEEK }, (_, i) => ({ slug: `w${i}`, promotion_source: "auto", auto_promoted_at: `2026-09-${25 + (i % 5)}` }));
   check(remainingQuota(week, "2026-10-01") === 0 && remainingQuota(week, "2026-10-06") === MAX_PER_DAY, `${MAX_PER_WEEK} per rolling week`);
   check(isPaused("2026-12-16") && !isPaused("2026-12-17") && !isPaused("2027-01-15"), "promotion resumes on 17 Dec, not before");
+  const scored = (slug, stats, extra = {}) => row(slug, { screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | TourTicketCompare`, stats }, ...extra });
+  const big = scored("big", { sg_priced_events: 30, sg_median_price: 150, qualifying: 10, us_uk: 10 });
+  const euro = scored("euro", { sg_priced_events: 30, sg_median_price: 150, qualifying: 10, us_uk: 0 });
+  const small = scored("small", { sg_priced_events: 2, sg_median_price: 60, qualifying: 4, us_uk: 4 });
+  const asked = scored("asked", { sg_priced_events: 1, sg_median_price: 40, qualifying: 1, us_uk: 0 }, { requested: true });
+  check(commercialScore(big) === 3000 && commercialScore(euro) === 750 && commercialScore(small) === 120, "score = priced events (cap 20) x median price x US/UK share (floor 0.25)");
+  check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "asked,big,euro,small,held", "requests first, then best score; held rows keep their place after");
+  const ranked = planRun({ artists: [small, euro, big] }, data(), "2026-12-17", recap(small, euro, big));
+  check(ranked.promoted.map((p) => p.slug).join() === "big,euro" && ranked.held[0]?.slug === "small" && /cap/.test(ranked.held[0].reasons[0]), "the cap goes to the two best-scoring artists");
   check(remainingQuota([], "2026-12-17") === 2 && remainingQuota([], "2027-03-01") === 2, "2 per day, with no scheduled raise");
   check(shellRecords(row("x", { ticketmaster: { genre: "Undefined" } }), "t").catalogArtist.factual_summary.startsWith("X is listed by Ticketmaster."), "a catch-all genre is not stated");
   for (const f of failures) console.error(`  FAIL ${f}`);

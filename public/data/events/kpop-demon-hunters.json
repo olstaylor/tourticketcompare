@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "15006564DFB4AC25",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-baltimore-maryland-06-05-2027/event/15006564DFB4AC25",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-baltimore-cfg-bank-arena-6-5-2027--theater-family/production/7870477",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-baltimore-maryland-06-05-2027/event/15006564DFB4AC25",
     "last_verified_at": "2026-11-21",
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870477,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-baltimore-cfg-bank-arena-6-5-2027--theater-family/production/7870477",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -293,7 +293,7 @@
     "ticketmaster_event_id": "0400656612CD2D30",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-19-2027/event/0400656612CD2D30",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-19-2027/production/7870475",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-19-2027/event/0400656612CD2D30",
     "last_verified_at": "2026-11-21",
@@ -315,11 +315,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870475,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-19-2027/production/7870475",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -756,7 +756,7 @@
     "ticketmaster_event_id": "16006565BB0383F1",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-pittsburgh-pennsylvania-07-03-2027/event/16006565BB0383F1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-pittsburgh-ppg-paints-arena-7-3-2027--theater-family/production/7870490",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-pittsburgh-pennsylvania-07-03-2027/event/16006565BB0383F1",
     "last_verified_at": "2026-11-21",
@@ -778,11 +778,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870490,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-pittsburgh-ppg-paints-arena-7-3-2027--theater-family/production/7870490",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -944,7 +944,7 @@
     "ticketmaster_event_id": "0E006565CE724E36",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-atlanta-georgia-07-10-2027/event/0E006565CE724E36",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-atlanta-state-farm-arena-7-10-2027--theater-family/production/7870491",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-atlanta-georgia-07-10-2027/event/0E006565CE724E36",
     "last_verified_at": "2026-11-21",
@@ -966,11 +966,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870491,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-atlanta-state-farm-arena-7-10-2027--theater-family/production/7870491",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1035,7 +1035,7 @@
     "ticketmaster_event_id": "22006566DC554FD5",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-orlando-florida-07-17-2027/event/22006566DC554FD5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-orlando-kia-center-7-17-2027--theater-family/production/7870495",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-orlando-florida-07-17-2027/event/22006566DC554FD5",
     "last_verified_at": "2026-11-21",
@@ -1057,11 +1057,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870495,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-orlando-kia-center-7-17-2027--theater-family/production/7870495",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1324,7 +1324,7 @@
     "ticketmaster_event_id": "1900656997AF3352",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-phoenix-arizona-07-24-2027/event/1900656997AF3352",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-phoenix-mortgage-matchup-center-7-24-2027--theater-family/production/7870497",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-phoenix-arizona-07-24-2027/event/1900656997AF3352",
     "last_verified_at": "2026-11-21",
@@ -1346,11 +1346,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870497,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-phoenix-mortgage-matchup-center-7-24-2027--theater-family/production/7870497",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1415,7 +1415,7 @@
     "ticketmaster_event_id": "0F006565CE4DCA3C",
     "ticketmaster_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-tacoma-washington-08-14-2027/event/0F006565CE4DCA3C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-tacoma-tacoma-dome-8-14-2027/production/7870453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-tacoma-washington-08-14-2027/event/0F006565CE4DCA3C",
     "last_verified_at": "2026-11-21",
@@ -1437,11 +1437,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870453,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-tacoma-tacoma-dome-8-14-2027/production/7870453",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1972,7 +1972,7 @@
     "ticketmaster_event_id": "2300656DC49610E0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/kpop-demon-hunters-golden-world-tour-birmingham-16-10-2027/event/2300656DC49610E0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-birmingham-utilita-arena-birmingham-10-16-2027--theater-family/production/7870502",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/kpop-demon-hunters-golden-world-tour-birmingham-16-10-2027/event/2300656DC49610E0",
     "last_verified_at": "2026-11-20",
@@ -1994,11 +1994,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870502,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-birmingham-utilita-arena-birmingham-10-16-2027--theater-family/production/7870502",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2112,7 +2112,7 @@
     "ticketmaster_event_id": "3500656DC67D6E5B",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/kpop-demon-hunters-golden-world-tour-london-23-10-2027/event/3500656DC67D6E5B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-london-the-o2---london-10-23-2027--theater-family/production/7870505",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/kpop-demon-hunters-golden-world-tour-london-23-10-2027/event/3500656DC67D6E5B",
     "last_verified_at": "2026-11-20",
@@ -2134,11 +2134,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870505,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-london-the-o2---london-10-23-2027--theater-family/production/7870505",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2869,7 +2869,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA_kp",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_kp",
     "seatgeek_url": "https://seatgeek.com/kpop-demon-hunters-tickets/las-vegas-nevada-t-mobile-arena-2027-08-07-2-pm/concert/18772710",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-las-vegas-t-mobile-arena-8-7-2027--theater-family/production/7870543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_kp",
     "last_verified_at": "2026-11-21",
@@ -2891,11 +2891,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870543,
+        "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-las-vegas-t-mobile-arena-8-7-2027--theater-family/production/7870543",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

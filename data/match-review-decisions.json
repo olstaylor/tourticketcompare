@@ -143,6 +143,86 @@
       "candidate": "7136374",
       "reviewed_at": "2026-12-16",
       "evidence": "Public Vivid Seats page production/7136374: structured data startDate 2026-12-21T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-21T21:00:00Z (America/Chicago). Other candidate: 7144529 starts 2026-12-21T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870477",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870477: structured data startDate 2027-06-05T14:00:00 venue-local, equal to the Ticketmaster start 2027-06-05T18:00:00Z (America/New_York). Other candidate: 7870478 starts 2027-06-05T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870475",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870475: structured data startDate 2027-06-19T14:00:00 venue-local, equal to the Ticketmaster start 2027-06-19T19:00:00Z (America/Chicago). Other candidate: 7870443 starts 2027-06-19T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-pittsburgh-1apzk4pgkedzz2s",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870490",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870490: structured data startDate 2027-07-03T14:00:00 venue-local, equal to the Ticketmaster start 2027-07-03T18:00:00Z (America/New_York). Other candidate: 7870451 starts 2027-07-03T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870491",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870491: structured data startDate 2027-07-10T14:00:00 venue-local, equal to the Ticketmaster start 2027-07-10T18:00:00Z (America/New_York). Other candidate: 7870492 starts 2027-07-10T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870495",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870495: structured data startDate 2027-07-17T13:00:00 venue-local, equal to the Ticketmaster start 2027-07-17T17:00:00Z (America/New_York). Other candidate: 7870496 starts 2027-07-17T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-phoenix-16v0z_pj9g7lsu3",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870497",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870497: structured data startDate 2027-07-24T14:00:00 venue-local, equal to the Ticketmaster start 2027-07-24T21:00:00Z (America/Phoenix). Other candidate: 7870498 starts 2027-07-24T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870453",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870453: structured data startDate 2027-08-14T14:00:00 venue-local, equal to the Ticketmaster start 2027-08-14T21:00:00Z (America/Los_Angeles). Other candidate: 7870465 starts 2027-08-14T19:30:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870502",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870502: structured data startDate 2027-10-16T12:00:00 venue-local, equal to the Ticketmaster start 2027-10-16T11:00:00Z (Europe/London). Other candidate: 7870501 starts 2027-10-16T18:00:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-london-1adfz_pgkmklpyh",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870505",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870505: structured data startDate 2027-10-23T12:30:00 venue-local, equal to the Ticketmaster start 2027-10-23T11:30:00Z (Europe/London). Other candidate: 7870504 starts 2027-10-23T18:00:00."
+    },
+    {
+      "show_id": "tm-kpop-demon-hunters-2027-las-vegas-z7r9jz1aaa_kp",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7870543",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7870543: structured data startDate 2027-08-07T14:00:00 venue-local, equal to the Ticketmaster start 2027-08-07T21:00:00Z (America/Los_Angeles). Other candidate: 7870542 starts 2027-08-07T19:30:00."
     }
   ]
 }

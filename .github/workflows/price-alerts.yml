@@ -1,8 +1,10 @@
 name: Price-drop alerts
 
 # Price-drop emails to confirmed subscribers (scripts/send-price-alerts.mjs).
-# Manual only: there is deliberately no schedule until the owner has reviewed a
-# test send and decided to run it automatically.
+# Runs daily in send mode (owner approved automatic alerts after a reviewed
+# production test, 16 Dec 2026); also dispatchable by hand. Only confirmed
+# opt-ins are emailed, at most 2 a week each, once per real price drop. Each
+# send run also deletes sign-up requests nobody confirmed within 30 days.
 #
 # preview  counts due alerts; sends and writes nothing
 # test     sends one clearly marked sample to test_to; records nothing
@@ -12,6 +14,8 @@ name: Price-drop alerts
 # variable) and the secrets below exist; otherwise test and send are a dry run.
 
 on:
+  schedule:
+    - cron: "37 17 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -60,7 +64,7 @@ jobs:
           ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM || 'TourTicketCompare <alerts@tourticketcompare.com>' }}
           ALERT_POSTAL_ADDRESS: ${{ secrets.ALERT_POSTAL_ADDRESS }}
           ALERT_REPLY_TO: ${{ secrets.ALERT_REPLY_TO }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || 'send' }}
           TEST_TO: ${{ inputs.test_to }}
           LIMIT: ${{ inputs.limit }}
         run: |

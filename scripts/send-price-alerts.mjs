@@ -36,6 +36,7 @@ import { detectPriceDrops } from "./lib/price-drop-posts.mjs";
 import { latestReadings, targetHitsFor } from "./lib/price-target-hits.mjs";
 import { PRICE_MOVE_SITES } from "./lib/data-stories.mjs";
 import { runD1, sqlString, parseD1Results } from "./send-date-alerts.mjs";
+import { PENDING_RETENTION_DAYS } from "../functions/_subscriber.js";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_D1_DATABASE = "tourticketcompare-demand";
@@ -223,6 +224,12 @@ async function run(options) {
   printPlan(plan, options.limit);
   if (options.mode === "preview") { console.log("Preview only: nothing was sent or written."); return; }
   if (!canSend) { console.log(`Provider is ${provider.name} or settings are incomplete: dry run, nothing sent or recorded.`); return; }
+
+  // Housekeeping on every send run (the site only sweeps on a small share of
+  // sign-ups, which is too rare at low volume): requests nobody confirmed are
+  // deleted after PENDING_RETENTION_DAYS, as the privacy policy says.
+  const staleBefore = new Date(now - PENDING_RETENTION_DAYS * 86400000).toISOString();
+  await runD1([...EMAIL_ALERT_SCHEMA_STATEMENTS, ...PRICE_ALERT_SCHEMA_STATEMENTS, `DELETE FROM price_alert_subscriptions WHERE status = 'pending' AND created_at < ${sqlString(staleBefore)}`], options);
 
   const batch = plan.due.slice(0, options.limit);
   if (!batch.length) return;

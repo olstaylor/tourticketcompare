@@ -1,0 +1,18 @@
+{
+  "description": "Free public RSS feeds read by scripts/fetch-tour-news.mjs for tour-announcement headlines. The result is a ranking SIGNAL only (which named artists have fresh announcement news); it never creates a page, a date or a CTA. Dates and sellers still come only from the approved provider lanes. Only feeds the publisher offers for general reading; no scraping, no paid services.",
+  "feeds": [
+    { "id": "billboard", "url": "https://www.billboard.com/c/music/feed/", "enabled": true },
+    { "id": "rolling-stone", "url": "https://www.rollingstone.com/music/music-news/feed/", "enabled": true },
+    { "id": "consequence", "url": "https://consequence.net/category/music/feed/", "enabled": true },
+    { "id": "nme", "url": "https://www.nme.com/news/music/feed", "enabled": true },
+    { "id": "udiscover", "url": "https://www.udiscovermusic.com/feed/", "enabled": true },
+    { "id": "brooklynvegan", "url": "https://www.brooklynvegan.com/feed/", "enabled": true },
+    { "id": "ultimate-classic-rock", "url": "https://ultimateclassicrock.com/feed/", "enabled": true },
+    {
+      "id": "google-news-announces-tour",
+      "url": "https://news.google.com/rss/search?q=%22announces%22+tour+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "enabled": false,
+      "note": "Off by default: Google's feed terms limit it to personal, non-commercial feed readers. Owner may enable it."
+    }
+  ]
+}

@@ -57,6 +57,7 @@ functions/
   sitemap.xml.js / llms.txt.js  Generated discovery endpoints
   sitemap-index.xml.js, sitemaps/  Per-type sitemaps behind a sitemap index (robots.txt)
   blog/rss.xml.js            Blog RSS feed, gated like the sitemap
+  feeds/[[path]].js          Atom feeds: price drops + on-sales, site-wide and per artist (_feeds.js)
   [named route shims]        Fallback re-exports from [[path]].js
   api/
     out.js                   Fail-closed outbound redirect and provider policy

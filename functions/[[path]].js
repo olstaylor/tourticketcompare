@@ -10093,6 +10093,20 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
       '<link rel="alternate" type="application/rss+xml" title="TourTicketCompare blog" href="/blog/rss.xml" /></head>'
     );
   }
+  // Autodiscovery for the price-drop and on-sale Atom feeds (functions/_feeds.js).
+  const feedLinks = [];
+  if (route.type === "price-movers") feedLinks.push(["Price drops", "/feeds/price-drops.xml"]);
+  if (route.type === "onsale-calendar") feedLinks.push(["On-sales", "/feeds/on-sale.xml"]);
+  if (route.type === "artist" && /^\/artists\/[a-z0-9-]+$/.test(String(route.path || ""))) {
+    const feedSlug = route.path.slice("/artists/".length);
+    feedLinks.push(["Price drops", `/feeds/artists/${feedSlug}/price-drops.xml`], ["On-sales", `/feeds/artists/${feedSlug}/on-sale.xml`]);
+  }
+  if (feedLinks.length) {
+    next = next.replace(
+      "</head>",
+      `${feedLinks.map(([label, href]) => `<link rel="alternate" type="application/atom+xml" title="TourTicketCompare ${label}" href="${href}" />`).join("")}</head>`
+    );
+  }
   // The board module also runs the grouped city/venue boards and the filter box
   // on the artist, city and venue indexes (2026-09-24).
   if (

@@ -1485,7 +1485,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "010065752E938458",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-bangor-maine-07-20-2027/event/010065752E938458",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/bangor-maine-maine-savings-amphitheater-2027-07-20-5-pm/concert/19007305",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-bangor-maine-savings-amphitheater-7-20-2027--concerts-rock/production/7962235",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-bangor-maine-07-20-2027/event/010065752E938458",
@@ -1501,11 +1501,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007305,
+        "url": "https://seatgeek.com/foo-fighters-tickets/bangor-maine-maine-savings-amphitheater-2027-07-20-5-pm/concert/19007305",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962235,
@@ -1560,7 +1560,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "3100657ADC488EB4",
     "ticketmaster_url": "https://www.ticketmaster.ca/foo-fighters-take-cover-tour-2027-moncton-new-brunswick-07-22-2027/event/3100657ADC488EB4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/moncton-canada-croix-bleue-medavie-stadium-2027-07-22-5-30-pm/concert/19007307",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-moncton-croix-bleue-medavie-stadium-7-22-2027/production/7962359",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/foo-fighters-take-cover-tour-2027-moncton-new-brunswick-07-22-2027/event/3100657ADC488EB4",
@@ -1576,11 +1576,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007307,
+        "url": "https://seatgeek.com/foo-fighters-tickets/moncton-canada-croix-bleue-medavie-stadium-2027-07-22-5-30-pm/concert/19007307",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962359,
@@ -1720,7 +1720,7 @@
     "tour_name": "TAKE COVER TOUR 2027",
     "ticketmaster_event_id": "1E00657EE9BF91D1",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-missoula-montana-08-12-2027/event/1E00657EE9BF91D1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/missoula-montana-washington-grizzly-stadium-2027-08-12-5-30-pm/concert/19007310",
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-missoula-washington-grizzly-stadium-8-12-2027--concerts-rock/production/7962247",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-missoula-montana-08-12-2027/event/1E00657EE9BF91D1",
@@ -1736,11 +1736,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007310,
+        "url": "https://seatgeek.com/foo-fighters-tickets/missoula-montana-washington-grizzly-stadium-2027-08-12-5-30-pm/concert/19007310",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962247,

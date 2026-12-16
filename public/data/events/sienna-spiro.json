@@ -1445,7 +1445,7 @@
     "event_name": "SIENNA SPIRO",
     "city": "Edinburgh",
     "country": "Great Britain",
-    "venue": "Edinburgh Corn Exchange",
+    "venue": "O2 Corn Exchange Edinburgh",
     "datetime_iso": "2027-02-22T19:00:00Z",
     "tour_name": "My House Tour",
     "ticketmaster_event_id": "3E0064C4A2AF43A9",
@@ -1454,7 +1454,7 @@
     "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-edinburgh-edinburgh-corn-exchange-2-22-2027--concerts-pop/production/7166302",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/sienna-spiro-edinburgh-22-02-2027/event/3E0064C4A2AF43A9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1528,7 +1528,7 @@
     "event_name": "SIENNA SPIRO",
     "city": "Edinburgh",
     "country": "Great Britain",
-    "venue": "Edinburgh Corn Exchange",
+    "venue": "O2 Corn Exchange Edinburgh",
     "datetime_iso": "2027-02-23T19:00:00Z",
     "tour_name": "My House Tour",
     "ticketmaster_event_id": "3E0064C4A6FF476D",
@@ -1537,7 +1537,7 @@
     "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-edinburgh-edinburgh-corn-exchange-2-23-2027--concerts-pop/production/7175307",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/sienna-spiro-edinburgh-23-02-2027/event/3E0064C4A6FF476D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

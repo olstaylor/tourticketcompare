@@ -2918,7 +2918,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/alex-warren-exeter-26-06-2027/event/1F006528C55A3B80",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2953,6 +2953,11 @@
     },
     "ticketmaster_discovery_event_id": "G5vHZ_3NApNmZ",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "CUFFE & TAYLOR (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   }
 ]

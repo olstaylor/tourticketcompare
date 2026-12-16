@@ -3888,7 +3888,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/calvin-harris-rho-26-06-2027/event/fv5wvyq5piyq",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3923,6 +3923,7 @@
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ176a",
     "timezone": "Europe/Rome",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   }
 ]

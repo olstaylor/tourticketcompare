@@ -371,7 +371,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-saskatoon-sasktel-centre-2-1-2027/production/7658273",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-saskatoon-saskatchewan-02-01-2027/event/1100653DD302D2A1",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -434,6 +434,11 @@
         "name": "Amex Reserved Tickets",
         "start": "2026-10-09T16:00:00Z",
         "end": "2027-01-19T04:00:00Z"
+      },
+      {
+        "name": "Boxing Week Deal",
+        "start": "2026-12-26T15:00:00Z",
+        "end": "2027-01-01T04:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -455,7 +460,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-winnipeg-canada-life-centre-2-2-2027/production/7658692",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-winnipeg-manitoba-02-02-2027/event/11006542800E35EF",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -514,7 +519,14 @@
       "LIVE NATION CANADA-ROGERS"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Simple Plan - Boxing Week Deal",
+        "start": "2026-12-26T14:00:00Z",
+        "end": "2027-01-01T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-simple-plan-2027-toronto-1a8zk4e0eqizeug",

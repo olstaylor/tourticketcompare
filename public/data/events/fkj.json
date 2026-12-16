@@ -1196,7 +1196,7 @@
     "id": "tm-fkj-2027-austin-z7r9jz1a7pdvn",
     "artist_slug": "fkj",
     "artist_name": "FKJ",
-    "event_name": "FKJ",
+    "event_name": "FKJ - TYBER TOUR",
     "city": "Austin",
     "country": "United States Of America",
     "venue": "Austin City Limits Live at The Moody Theater",
@@ -1208,7 +1208,7 @@
     "vividseats_url": "https://www.vividseats.com/fkj-tickets-austin-austin-city-limits-live-at-the-moody-theater-6-12-2027/production/7105819",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PdvN",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1251,7 +1251,10 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7PdvN",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8012975"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8012975",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ]
   },
   {
     "id": "tm-fkj-2027-dallas-vvg1yz_5ry7uyw",

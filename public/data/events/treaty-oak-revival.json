@@ -2147,7 +2147,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2192,7 +2192,8 @@
     "status": "on-sale",
     "organizer_names": [
       "AEG PRESENTS",
-      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)"
+      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)",
+      "MARSHALL ARTS LTD"
     ],
     "ticket_limit": 6,
     "genre": "Country",
@@ -3251,7 +3252,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-08-11-2027/event/3E006587EC8A626A",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3289,7 +3290,8 @@
     "status": "on-sale",
     "organizer_names": [
       "AEG PRESENTS",
-      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)"
+      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)",
+      "MARSHALL ARTS LTD"
     ],
     "ticket_limit": 6,
     "genre": "Country"
@@ -3310,7 +3312,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3346,6 +3348,17 @@
     "ticketmaster_discovery_event_id": "vvG1zZ_bRLxT5D",
     "timezone": "America/New_York",
     "status": "announced",
-    "public_onsale_at": "2026-12-16T15:00:00Z"
+    "public_onsale_at": "2026-12-16T15:00:00Z",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-16T15:00:00Z",
+        "end": "2027-02-15T22:00:00Z"
+      }
+    ]
   }
 ]

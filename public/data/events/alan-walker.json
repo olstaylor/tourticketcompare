@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/alan-walker-tickets-austin-austin-city-limits-live-at-the-moody-theater-1-21-2027--concerts-dance-electronica/production/7554813",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvtfx",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -58,7 +58,10 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvtfx",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8265244"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8265244",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ]
   },
   {
     "id": "tm-alan-walker-2027-irving-vvg1yz_3nb2d-j",

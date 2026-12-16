@@ -1321,7 +1321,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1356,6 +1356,11 @@
     },
     "ticketmaster_discovery_event_id": "1kuOvP1bGACPxIo",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "DF CONCERTS LIMITED",
+      "SCOTTISH EVENT CAMPUS LIMITED"
+    ],
+    "genre": "Pop"
   }
 ]

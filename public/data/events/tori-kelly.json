@@ -638,7 +638,7 @@
     "id": "tm-tori-kelly-2027-austin-z7r9jz1aaafaz",
     "artist_slug": "tori-kelly",
     "artist_name": "Tori Kelly",
-    "event_name": "Tori Kelly",
+    "event_name": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
     "city": "Austin",
     "country": "United States Of America",
     "venue": "Austin City Limits Live at The Moody Theater",
@@ -650,7 +650,7 @@
     "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-24-2027--concerts-pop/production/7880774",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfaZ",
-    "last_verified_at": "2026-11-23",
+    "last_verified_at": "2026-12-16",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -694,7 +694,10 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381783",
-    "genre": "Pop"
+    "genre": "Pop",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ]
   },
   {
     "id": "tm-tori-kelly-2027-houston-g5diz_prlk7d5",

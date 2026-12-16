@@ -139,7 +139,7 @@
     "city": "Auckland",
     "country": "New Zealand",
     "venue": "Spark Arena",
-    "datetime_iso": "2026-12-20T05:35:00Z",
+    "datetime_iso": "2026-12-20T04:35:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "240064E9BD91332A",
     "ticketmaster_url": "https://www.ticketmaster.co.nz/queens-of-the-stone-age-auckland-20-12-2026/event/240064E9BD91332A",
@@ -147,7 +147,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/queens-of-the-stone-age-auckland-20-12-2026/event/240064E9BD91332A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

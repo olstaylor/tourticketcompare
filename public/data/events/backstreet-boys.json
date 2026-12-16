@@ -4344,7 +4344,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-homecoming-ciudad-de-mexico-25-04-2027/event/1400658B8A66796D",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4386,33 +4386,12 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_bGkm1_EPc",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-15T20:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Preventa Banamex",
-        "start": "2026-12-14T20:00:00Z",
-        "end": "2026-12-15T05:00:00Z"
-      },
-      {
-        "name": "Preventa Banamex Paquetes VIP",
-        "start": "2026-12-14T20:00:00Z",
-        "end": "2026-12-15T05:00:00Z"
-      },
-      {
-        "name": "Venta Backstreet Army Fan Club",
-        "start": "2026-12-14T20:00:00Z",
-        "end": "2026-12-15T05:00:00Z"
-      },
-      {
-        "name": "Venta Backstreet Army Fan Club Paq VIP",
-        "start": "2026-12-14T20:00:00Z",
-        "end": "2026-12-15T05:00:00Z"
-      },
       {
         "name": "Venta General Paquetes VIP",
         "start": "2026-12-15T20:00:00Z",

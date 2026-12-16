@@ -24,7 +24,9 @@ assert.ok(!run(item({ email: "b@example.com" }), { log: [sent("a@example.com", "
 const many = Array.from({ length: 10 }, (_, i) => sent(`w${i}@o${i}.com`, "2026-12-05T00:00:00Z"));
 assert.ok(!run(item(), { log: many }).ok, "weekly cap");
 assert.ok(run(item(), { log: many.map((m) => ({ ...m, at: "2026-11-20T00:00:00Z" })) }).ok, "cap is per rolling week");
-const mail = buildEmail(item(), { from: "hello@tourticketcompare.com", replyTo: "owner@example.com" });
+const mail = buildEmail(item(), { from: "hello@tourticketcompare.com", replyTo: "owner@example.com", postalAddress: "1 Test Street, Testville AB1 2CD" });
+assert.match(mail.text, /1 Test Street, Testville AB1 2CD\n$/);
+assert.throws(() => buildEmail(item(), { from: "hello@tourticketcompare.com", replyTo: "o@example.com" }), /postal address/);
 assert.equal(mail.from, "TTC data desk <hello@tourticketcompare.com>");
 assert.ok(mail.headers["List-Unsubscribe"].includes("STOP"));
 assert.ok(mail.text.includes("TTC data desk") && !/ollie/i.test(mail.text));

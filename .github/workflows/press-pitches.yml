@@ -1,0 +1,70 @@
+name: Press pitches (TTC data desk)
+
+# Manual only. Runs scripts/send-press-pitches.mjs with the repo's Resend secrets.
+# The queue, do-not-contact list, opt-outs and sent log hold journalists' addresses
+# and live in the project folder, not the repository, so they are passed in as inputs.
+# Dry run by default; `send` must be ticked, and `max` caps the sends in this run.
+# Rules: docs/BACKLINK_CAMPAIGN.md ("News-moment pitches from the TTC data desk").
+
+on:
+  workflow_dispatch:
+    inputs:
+      queue_json:
+        description: "Queue JSON (array of pitches)"
+        required: true
+      dnc_text:
+        description: "Do-not-contact list text"
+        required: true
+      optouts:
+        description: "Opted-out addresses, one per line (optional)"
+        required: false
+        default: ""
+      sent_log:
+        description: "Previous sent-log JSONL (optional)"
+        required: false
+        default: ""
+      max:
+        description: "Maximum pitches to send in this run"
+        required: true
+        default: "1"
+      send:
+        description: "Tick to really send (otherwise dry run)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  pitches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run sender
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM || 'TourTicketCompare <alerts@tourticketcompare.com>' }}
+          ALERT_REPLY_TO: ${{ secrets.ALERT_REPLY_TO }}
+          ALERT_POSTAL_ADDRESS: ${{ secrets.ALERT_POSTAL_ADDRESS }}
+          QUEUE_JSON: ${{ inputs.queue_json }}
+          DNC_TEXT: ${{ inputs.dnc_text }}
+          OPTOUTS: ${{ inputs.optouts }}
+          SENT_LOG: ${{ inputs.sent_log }}
+          MAX: ${{ inputs.max }}
+          SEND: ${{ inputs.send }}
+        run: |
+          set -eu
+          d="$RUNNER_TEMP/pitch"; mkdir -p "$d"
+          printf '%s' "$QUEUE_JSON" > "$d/queue.json"
+          printf '%s\n' "$DNC_TEXT" > "$d/dnc.md"
+          printf '%s\n' "$OPTOUTS" > "$d/optouts.txt"
+          printf '%s\n' "$SENT_LOG" > "$d/log.jsonl"
+          flag=""
+          if [ "$SEND" = "true" ]; then flag="--send"; fi
+          node scripts/send-press-pitches.mjs --queue "$d/queue.json" --dnc "$d/dnc.md" --suppress "$d/optouts.txt" --log "$d/log.jsonl" --max "$MAX" $flag
+          echo "--- sent log (copy into the project folder) ---"
+          cat "$d/log.jsonl"

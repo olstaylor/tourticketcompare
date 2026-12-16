@@ -8268,6 +8268,16 @@ function priceGuideSnippet(route, events, env) {
   // type; the same one date, site and check time follow.
   const plainHead = `${route.artist.name}${year} ticket prices: soonest ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`;
   const focused = PRICE_GUIDE_FOCUS_PATHS.has(route.path);
+  // When the cheapest priced date is a different date from the soonest, the
+  // title quotes the cheapest and the snippet the soonest, which reads like a
+  // conflict. Name both, in one currency, each with its own date and place; the
+  // check time is the older of the two captures.
+  const cheapest = cheapestAcrossDates(view.priceAnswer.rows)[0];
+  const cheapestShow = cheapest && cheapest.row.showId !== row.showId && cheapest.currency === lane.currency ? view.guideShowsById.get(cheapest.row.showId) : null;
+  const cheapestCaptured = cheapestShow ? new Date(cheapest.lane.fetchedAt) : null;
+  const bothHead = cheapestShow && Number.isFinite(cheapestCaptured.getTime())
+    ? `${route.artist.name}${year} ticket prices: cheapest date ${formatShortDateServer(cheapest.row.datetimeISO, cheapest.row.timezone)}, ${cheapestShow.city}, ${formatServerPrice(cheapest.lane.price, cheapest.lane.currency)} on ${cheapest.lane.name}; soonest ${date}, ${price}. Checked ${(cheapestCaptured < captured ? cheapestCaptured : captured).toISOString().slice(0, 16).replace("T", " ")} UTC. Check fees.`
+    : "";
   const head = focused
     ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`
     : plainHead;
@@ -8276,6 +8286,7 @@ function priceGuideSnippet(route, events, env) {
   // A focus guide with a long artist name falls back to the shorter plain head
   // (same one date, site and check time) before giving the price up.
   const candidates = [
+    ...(bothHead && !focused ? [bothHead] : []),
     `${head} ${view.priceAnswer.pricedRowCount} of ${route.guide.showCount} dates priced.`,
     head,
     ...(focused ? [plainHead] : [])

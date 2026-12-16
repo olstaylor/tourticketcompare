@@ -469,6 +469,15 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     `the snippet answers how much with one dated, attributed, timestamped example (got ${page.description})`
   );
   assert(!/minimum|cheapest/i.test(page.description), "the snippet never claims a minimum across dates");
+  // Where the cheapest date is not the soonest, the snippet names both, each
+  // with its own date, place and site, so it cannot read as contradicting the
+  // title's cheapest figure.
+  const split = await render(GUIDE_PATH, { withDb: true, dbOptions: { priceRows: [snapshot("pg-man-1", "vivid-seats", 200), snapshot("pg-lon-1", "vivid-seats", 150)] } });
+  assert(split.title === "Oasis Ticket Prices 2026: Cheapest GBP 150, Checked Aug 9", `the title names the cheapest date's price (got ${split.title})`);
+  assert(
+    /ticket prices: cheapest date Sep 18, 2026, London, GBP\s150 on Vivid Seats; soonest Sep 11, 2026, GBP\s200\. Checked 2026-08-09 09:00 UTC\. Check fees\./.test(split.description) && split.description.length <= 160,
+    `a guide whose cheapest date is not its soonest names both (got ${split.description})`
+  );
   const unpricedTitle = (await render(GUIDE_PATH, { withDb: false })).title;
   assert(text(unpricedTitle).includes("How Much Are Tickets?") && !/cheapest/i.test(unpricedTitle), "with no fresh price the title falls back to the price-question form");
   assert(page.description.startsWith("Oasis 2026 ticket prices:") && !page.description.includes("face value"), "metadata leads with the artist and year and describes the sourced listed prices");

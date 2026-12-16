@@ -652,7 +652,7 @@
     "id": "tm-julieta-venegas-2027-austin-z7r9jz1aa7kfe",
     "artist_slug": "julieta-venegas",
     "artist_name": "Julieta Venegas",
-    "event_name": "Julieta Venegas",
+    "event_name": "Julieta Venegas - Nortena Us Tour 2027",
     "city": "Austin",
     "country": "United States Of America",
     "venue": "Austin City Limits Live at The Moody Theater",
@@ -664,7 +664,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-austin-austin-city-limits-live-at-the-moody-theater-3-26-2027/production/7689915",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KFE",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-16",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -708,7 +708,10 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318673",
-    "genre": "World"
+    "genre": "World",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ]
   },
   {
     "id": "tm-julieta-venegas-2027-mcallen-g5diz_kslbp81",

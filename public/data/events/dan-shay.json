@@ -488,7 +488,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-bristol-03-05-2027/event/3E00658ADB665F6E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -524,7 +524,30 @@
     "ticketmaster_discovery_event_id": "G5dzZ_blh_PWm",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z"
+    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC UK LTD",
+      "ACADEMY MUSIC GROUP (O2 ACADEMY BRISTOL)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-dan-shay-2027-birmingham-g5dzz_blriu6o",
@@ -542,7 +565,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -578,7 +601,29 @@
     "ticketmaster_discovery_event_id": "G5dzZ_blriU6O",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z"
+    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "organizer_names": [
+      "LIVE NATION MUSIC UK LTD",
+      "ACADEMY MUSIC GROUP (O2 ACADEMY BIRMINGHAM)"
+    ],
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-dan-shay-2027-glasgow-g5dzz_bmalsdo",
@@ -596,7 +641,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-glasgow-05-05-2027/event/3E00658B89AF1ED1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -632,7 +677,35 @@
     "ticketmaster_discovery_event_id": "G5dzZ_bmalsDo",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z"
+    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "organizer_names": [
+      "DF CONCERTS",
+      "ACADEMY MUSIC GROUP (O2 ACADEMY GLASGOW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Gigs in Scotland Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-dan-shay-2027-manchester-g5vhz_blmx9lf",
@@ -650,7 +723,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-manchester-07-05-2027/event/1F00658AF7897AC8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -686,7 +759,21 @@
     "ticketmaster_discovery_event_id": "G5vHZ_blMx9lF",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z"
+    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-dan-shay-2027-london-g5vhz_blbs6u9",
@@ -704,7 +791,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -740,6 +827,20 @@
     "ticketmaster_discovery_event_id": "G5vHZ_blBS6U9",
     "timezone": "Europe/London",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z"
+    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "ticket_limit": 6,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Priority from O2",
+        "start": "2026-12-16T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2026-12-17T10:00:00Z",
+        "end": "2026-12-18T09:00:00Z"
+      }
+    ]
   }
 ]

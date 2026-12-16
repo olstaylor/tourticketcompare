@@ -3162,7 +3162,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-nashville-bridgestone-arena-9-9-2027/production/7880079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-nashville-tennessee-09-09-2027/event/1B00656B80835028",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3233,6 +3233,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-11-20T16:00:00Z",
         "end": "2027-08-27T03:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2027-08-13T03:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373301",

@@ -21061,7 +21061,7 @@
     "artist_name": "Sienna Spiro",
     "country": "Great Britain",
     "city": "Edinburgh",
-    "venue": "Edinburgh Corn Exchange",
+    "venue": "O2 Corn Exchange Edinburgh",
     "datetime_iso": "2027-02-22T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "My House Tour",
@@ -21073,7 +21073,7 @@
     "artist_name": "Sienna Spiro",
     "country": "Great Britain",
     "city": "Edinburgh",
-    "venue": "Edinburgh Corn Exchange",
+    "venue": "O2 Corn Exchange Edinburgh",
     "datetime_iso": "2027-02-23T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "My House Tour",
@@ -57361,7 +57361,7 @@
     "artist_name": "Black Stone Cherry",
     "country": "Great Britain",
     "city": "Edinburgh",
-    "venue": "Edinburgh Corn Exchange",
+    "venue": "O2 Corn Exchange Edinburgh",
     "datetime_iso": "2027-02-06T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
@@ -58166,7 +58166,7 @@
     "country": "New Zealand",
     "city": "Auckland",
     "venue": "Spark Arena",
-    "datetime_iso": "2026-12-20T05:35:00Z",
+    "datetime_iso": "2026-12-20T04:35:00Z",
     "timezone": "Pacific/Auckland",
     "tour_name": "",
     "status": "on-sale"
@@ -78653,7 +78653,7 @@
     "datetime_iso": "2027-04-26T03:00:00Z",
     "timezone": "America/Mexico_City",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-leon-bridges-2027-portland-z7r9jz1aaazje",
@@ -78989,7 +78989,7 @@
     "datetime_iso": "2027-07-24T15:00:00Z",
     "timezone": "Europe/Warsaw",
     "tour_name": "The Romantic Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-teddy-swims-2027-rho-zg9rmiynyz1dv1",

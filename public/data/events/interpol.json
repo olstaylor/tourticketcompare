@@ -1192,7 +1192,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-08-2027/event/0F00658A32367A08",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1228,7 +1228,21 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwuEIF",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Local Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-interpol-2027-vancouver-1aozkpaxe4azeg5",
@@ -1246,7 +1260,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/interpol-north-america-tour-2027-vancouver-british-columbia-05-10-2027/event/11006589882545BA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1282,7 +1296,32 @@
     "ticketmaster_discovery_event_id": "1aoZkpaxe4AZeG5",
     "timezone": "America/Vancouver",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z"
+    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "Front Of The Line Amex Presale Tickets",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      },
+      {
+        "name": "LIVE NATION PRESALE",
+        "start": "2026-12-17T17:00:00Z",
+        "end": "2026-12-18T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-interpol-2027-reno-1fayvpx_obz7gdvc",
@@ -1300,7 +1339,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-reno-nevada-05-12-2027/event/170065899458B20D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1336,6 +1375,28 @@
     "ticketmaster_discovery_event_id": "1FAYvPx_obZ7GdvC",
     "timezone": "America/Los_Angeles",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z"
+    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "organizer_names": [
+      "ANOTHER PLANET"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-16T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "APE Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      },
+      {
+        "name": "Infinity Rewards Presale",
+        "start": "2026-12-17T18:00:00Z",
+        "end": "2026-12-18T06:00:00Z"
+      }
+    ]
   }
 ]

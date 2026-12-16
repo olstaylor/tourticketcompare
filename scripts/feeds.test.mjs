@@ -42,6 +42,10 @@ assert(!xml.includes("/api/out"), "feed never carries redirect links");
 assert(/<updated>2026-11-24T09:00:00.000Z<\/updated>/.test(xml.split("<entry>")[0]) || xml.includes("<updated>"), "feed has updated");
 assert(artistFeedPath("on-sale", "amy") === "/feeds/artists/amy/on-sale.xml", "artist feed path");
 
+const { renderPriceMoversBody, renderOnsaleCalendarBody } = await load("functions/[[path]].js");
+assert(renderPriceMoversBody({ path: "/price-movers", movers: { movers: [], total: 0 } }).includes('href="/feeds/price-drops.xml"'), "/price-movers shows a visible feed link");
+assert(renderOnsaleCalendarBody({ path: "/on-sale", calendar: {} }).includes('href="/feeds/on-sale.xml"'), "/on-sale shows a visible feed link");
+
 // Handler: routing, 404 for unknown artist, 503 without data.
 const { onRequestGet } = await load("functions/feeds/[[path]].js");
 const assets = {

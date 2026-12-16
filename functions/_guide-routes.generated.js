@@ -257,7 +257,7 @@ export const GUIDE_ROUTES = {
     description: "The ticket sites linked from TourTicketCompare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.",
     fullContent: true,
     datePublished: "2026-12-14",
-    lastmod: "2026-12-14"
+    lastmod: "2026-12-16"
   }
 };
 

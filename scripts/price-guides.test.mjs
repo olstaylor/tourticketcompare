@@ -475,7 +475,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   const split = await render(GUIDE_PATH, { withDb: true, dbOptions: { priceRows: [snapshot("pg-man-1", "vivid-seats", 200), snapshot("pg-lon-1", "vivid-seats", 150)] } });
   assert(split.title === "Oasis Ticket Prices 2026: Cheapest GBP 150, Checked Aug 9", `the title names the cheapest date's price (got ${split.title})`);
   assert(
-    /ticket prices: cheapest date Sep 18, 2026, London, GBP\s150 on Vivid Seats; soonest Sep 11, 2026, GBP\s200\. Checked 2026-08-09 09:00 UTC\. Check fees\./.test(split.description) && split.description.length <= 160,
+    /ticket prices: cheapest Sep 18, 2026, London, GBP\s150 on Vivid Seats; soonest Sep 11, 2026, GBP\s200\. Checked 2026-08-09 09:00 UTC\. Check fees\./.test(split.description) && split.description.length <= 160,
     `a guide whose cheapest date is not its soonest names both (got ${split.description})`
   );
   const unpricedTitle = (await render(GUIDE_PATH, { withDb: false })).title;

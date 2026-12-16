@@ -8275,9 +8275,17 @@ function priceGuideSnippet(route, events, env) {
   const cheapest = cheapestAcrossDates(view.priceAnswer.rows)[0];
   const cheapestShow = cheapest && cheapest.row.showId !== row.showId && cheapest.currency === lane.currency ? view.guideShowsById.get(cheapest.row.showId) : null;
   const cheapestCaptured = cheapestShow ? new Date(cheapest.lane.fetchedAt) : null;
-  const bothHead = cheapestShow && Number.isFinite(cheapestCaptured.getTime())
-    ? `${route.artist.name}${year} ticket prices: cheapest date ${formatShortDateServer(cheapest.row.datetimeISO, cheapest.row.timezone)}, ${cheapestShow.city}, ${formatServerPrice(cheapest.lane.price, cheapest.lane.currency)} on ${cheapest.lane.name}; soonest ${date}, ${price}. Checked ${(cheapestCaptured < captured ? cheapestCaptured : captured).toISOString().slice(0, 16).replace("T", " ")} UTC. Check fees.`
-    : "";
+  // Longest first; a long artist name or place drops the year range, then the
+  // soonest date's year, before the whole sentence falls back to soonest-only.
+  const bothHeads = cheapestShow && Number.isFinite(cheapestCaptured.getTime())
+    ? (() => {
+        const cheapDate = formatShortDateServer(cheapest.row.datetimeISO, cheapest.row.timezone);
+        const cheapPrice = formatServerPrice(cheapest.lane.price, cheapest.lane.currency);
+        const older = (cheapestCaptured < captured ? cheapestCaptured : captured).toISOString().slice(0, 16).replace("T", " ");
+        const make = (label, soonest) => `${route.artist.name}${label} ticket prices: cheapest ${cheapDate}, ${cheapestShow.city}, ${cheapPrice} on ${cheapest.lane.name}; soonest ${soonest}, ${price}. Checked ${older} UTC. Check fees.`;
+        return [make(year, date), make("", date), make("", date.replace(/, \d{4}$/, ""))];
+      })()
+    : [];
   const head = focused
     ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`
     : plainHead;
@@ -8286,7 +8294,7 @@ function priceGuideSnippet(route, events, env) {
   // A focus guide with a long artist name falls back to the shorter plain head
   // (same one date, site and check time) before giving the price up.
   const candidates = [
-    ...(bothHead && !focused ? [bothHead] : []),
+    ...(!focused ? bothHeads : []),
     `${head} ${view.priceAnswer.pricedRowCount} of ${route.guide.showCount} dates priced.`,
     head,
     ...(focused ? [plainHead] : [])

@@ -2208,7 +2208,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-50-years-spartanburg-south-carolina-05-09-2027/event/2D00658BDD1CD3E7",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2268,6 +2268,16 @@
         "name": "Venue Presale",
         "start": "2026-12-17T15:00:00Z",
         "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-03T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419978"
@@ -2369,7 +2379,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-columbia-south-carolina-05-12-2027/event/2D00658A8EEF732F",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2429,6 +2439,16 @@
         "name": "Venue Presale - Internet Only!!",
         "start": "2026-12-17T15:00:00Z",
         "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-06T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419983"
@@ -2449,7 +2469,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-08-2027/event/0200658B9CF1CD95",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2519,6 +2539,11 @@
         "end": "2026-12-18T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
         "name": "St. Luke's University HN Presale",
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T03:00:00Z"
@@ -2527,6 +2552,11 @@
         "name": "Wind Creek Event Center Presale",
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-07-02T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419986"
@@ -2547,7 +2577,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-09-2027/event/0200658BA25BDCC5",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2617,6 +2647,11 @@
         "end": "2026-12-18T03:00:00Z"
       },
       {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
         "name": "St. Luke's University HN Presale",
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T03:00:00Z"
@@ -2625,6 +2660,11 @@
         "name": "Wind Creek Event Center Presale",
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-07-03T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419988"

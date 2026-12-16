@@ -1594,7 +1594,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-denver-ball-arena-2-3-2027/production/7198540",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-denver-colorado-02-03-2027/event/1E0064D3DB77EEBF",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1651,6 +1651,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T16:00:00Z",
         "end": "2027-01-28T00:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T17:00:00Z",
+        "end": "2027-01-02T05:00:00Z"
       }
     ],
     "organizer_names": [

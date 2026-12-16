@@ -1718,11 +1718,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184790",
-        "url": "https://www.ticketnetwork.com/en/p/8184790",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8184790",
@@ -1742,7 +1742,7 @@
     "ticketmaster_discovery_event_id": "G5dIZ_8KmjslP",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184790",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184790/Pentatonix-tickets-Tue-Dec-15-2026-Moody-Center-ATX",
     "stubhub_international_url": "",
     "organizer_names": [

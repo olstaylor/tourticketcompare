@@ -1,0 +1,7 @@
+-- Final-week / month-out / show-day price moves. Run read-only against D1 on 2026-12-16.
+-- One row per show and site; the share lower, medians and artist-clustered intervals are computed from these rows
+-- (per show: median change across sites; "same" = within 2%; bootstrap over artists, 2,000 draws).
+-- Show day D = venue-local date (event_date hours 00-06 UTC read as the previous evening). US only, USD, $5 <= price < $1,200.
+WITH p AS (SELECT d.event_id, d.artist_slug a, d.provider prov, date(d.event_date, CASE WHEN strftime('%H',d.event_date)<'07' THEN '-1 day' ELSE '+0 day' END) D, d.observed_date od, d.low_price_last pr FROM provider_pricing_daily d JOIN event_price_timing_events t ON t.event_id=d.event_id WHERE d.currency='USD' AND t.country='United States Of America' AND d.low_price_last>=5 AND d.low_price_last<1200 AND d.event_date>='2026-07-23' AND d.event_date<'2026-12-15' AND d.provider IN ('vivid-seats','ticketnetwork','stubhub-international')),
+x AS (SELECT event_id, a, prov, D, MAX(CASE WHEN od=date(D,'-1 day') THEN pr END) p1, MAX(CASE WHEN od=D THEN pr END) p0, COALESCE(MAX(CASE WHEN od=date(D,'-7 day') THEN pr END),MAX(CASE WHEN od=date(D,'-8 day') THEN pr END),MAX(CASE WHEN od=date(D,'-6 day') THEN pr END)) p7, COALESCE(MAX(CASE WHEN od=date(D,'-30 day') THEN pr END),MAX(CASE WHEN od=date(D,'-31 day') THEN pr END),MAX(CASE WHEN od=date(D,'-29 day') THEN pr END)) p30 FROM p GROUP BY 1,2,3,4)
+SELECT event_id e, a, prov, D, p30, p7, p1, p0 FROM x WHERE p1 IS NOT NULL;

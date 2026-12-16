@@ -36,13 +36,16 @@ export function checkPitch(item, { dnc = [], suppressed = [], log = [], now = Da
   return { ok: reasons.length === 0, reasons };
 }
 
-export function buildEmail(item, { from, replyTo }) {
+export function buildEmail(item, { from, replyTo, postalAddress }) {
+  const address = String(postalAddress || "").trim();
+  if (!address) throw new Error("buildEmail needs a postal address for the footer");
+  const addr = String(from).match(/<([^>]+)>/)?.[1] || String(from).trim();
   return {
-    from: `TTC data desk <${from}>`,
+    from: `TTC data desk <${addr}>`,
     to: [item.email],
     reply_to: replyTo,
     subject: item.subject,
-    headers: { "List-Unsubscribe": `<mailto:${from}?subject=STOP>` },
-    text: `${item.text.trim()}\n\n--\nTTC data desk\nTourTicketCompare: independent concert ticket research\nhttps://tourticketcompare.com\n`,
+    headers: { "List-Unsubscribe": `<mailto:${addr}?subject=STOP>` },
+    text: `${item.text.trim()}\n\n--\nTTC data desk\nTourTicketCompare: independent concert ticket research\nhttps://tourticketcompare.com\n${address}\n`,
   };
 }

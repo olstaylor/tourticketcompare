@@ -777,7 +777,7 @@
         "event_id": 18753400,
         "url": "https://seatgeek.com/fall-out-boy-tickets/arlington-texas-globe-life-field-2027-07-13-5-30-pm/concert/18753400",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -866,7 +866,7 @@
         "event_id": 18753402,
         "url": "https://seatgeek.com/fall-out-boy-tickets/atlanta-georgia-truist-park-2027-07-16-5-30-pm/concert/18753402",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -955,7 +955,7 @@
         "event_id": 18753401,
         "url": "https://seatgeek.com/fall-out-boy-tickets/washington-district-of-columbia-nationals-park-2027-07-18-5-30-pm/concert/18753401",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1124,7 +1124,7 @@
         "event_id": 18753404,
         "url": "https://seatgeek.com/fall-out-boy-tickets/toronto-canada-rogers-stadium-toronto-2027-07-22-5-30-pm/concert/18753404",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2438,7 +2438,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7M8e",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M8e",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fall-out-boy-tickets/boston-massachusetts-fenway-park-2027-07-30-5-pm/concert/18753413",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M8e",
@@ -2454,11 +2454,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18753413,
+        "url": "https://seatgeek.com/fall-out-boy-tickets/boston-massachusetts-fenway-park-2027-07-30-5-pm/concert/18753413",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

@@ -1060,7 +1060,7 @@
         "event_id": 18996539,
         "url": "https://seatgeek.com/chris-tomlin-tickets/birmingham-alabama-alabama-theatre-birmingham-2027-12-02-7-pm/concert/18996539",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1115,7 +1115,7 @@
         "event_id": 19024172,
         "url": "https://seatgeek.com/chris-tomlin-tickets/pensacola-florida-saenger-theatre-pensacola-2027-11-30-7-pm/concert/19024172",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1150,7 +1150,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006584CA93891E",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/knoxville-tennessee-tennessee-theatre-2027-12-03-7-pm/concert/19038550",
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-tennessee-theatre-12-3-2027/production/8004948",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-knoxville-tennessee-12-03-2027/event/1B006584CA93891E",
@@ -1166,11 +1166,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038550,
+        "url": "https://seatgeek.com/chris-tomlin-tickets/knoxville-tennessee-tennessee-theatre-2027-12-03-7-pm/concert/19038550",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8004948,

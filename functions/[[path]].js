@@ -6814,6 +6814,18 @@ export function renderOnsaleCalendarBody(route) {
     "date",
     "dates"
   )} went on sale in the last ${ONSALE_RECENT_DAYS}. Times are from Ticketmaster, in each venue's local time.`;
+  // Dated, quotable answer for "what's on sale / just announced / artist presale"
+  // searches. Counts and the next time come straight from the calendar and
+  // presale derivations above; nothing is estimated or priced here.
+  const nextOnsale = upcoming[0]?.artists?.[0];
+  const nextShow = nextOnsale?.shows?.[0];
+  const presaleSummary = (route.presales?.windowCount || 0)
+    ? ` ${plural(route.presales.windowCount, "presale is", "presales are")} open or opening soon for ${plural(route.presales.artistCount, "artist", "artists")}, listed below.`
+    : "";
+  const answerText = `As of ${new Date().toISOString().slice(0, 10)}: ${plural(upcomingCount, "date goes", "dates go")} on general sale in the next ${ONSALE_LOOKAHEAD_DAYS} days${
+    nextShow ? `, the next being ${nextOnsale.artistName} on ${presaleTimeLabel(nextShow.onsaleMs, nextShow.timezone)}` : ""
+  }. ${plural(recentCount, "date", "dates")} went on sale in the last ${ONSALE_RECENT_DAYS} days.${presaleSummary} Source: Ticketmaster's listed times.`;
+  const answerHtml = `<p class="quick-answer"><strong>Quick answer.</strong> ${escapeHtml(answerText)} Presale names and times are per date; no codes are shown.</p>`;
   const upcomingHtml = upcoming.length
     ? renderOnsaleDayGroups(upcoming)
     : `<p>Nothing here goes on general sale in the next ${ONSALE_LOOKAHEAD_DAYS} days. New dates are added as tours are announced; ${anchor(
@@ -6834,7 +6846,7 @@ export function renderOnsaleCalendarBody(route) {
     : "";
   return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${renderFeedFollowHtml([["Follow new on-sales", "/feeds/on-sale.xml"]])}${route.thisWeekHtml || ""}${route.playingSoonHtml || ""}${route.onsalePriceHtml || ""}${presaleHtml}<section aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p>Before its on-sale time, a date's artist page shows the time and no Ticketmaster button. Resale sites can list tickets earlier, and those listings can sit above face value.</p>${upcomingHtml}</section>${recentHtml}${collapsedGroupHtml(
+  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${answerHtml}${renderFeedFollowHtml([["Follow new on-sales", "/feeds/on-sale.xml"]])}${route.thisWeekHtml || ""}${route.playingSoonHtml || ""}${route.onsalePriceHtml || ""}${presaleHtml}<section aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p>Before its on-sale time, a date's artist page shows the time and no Ticketmaster button. Resale sites can list tickets earlier, and those listings can sit above face value.</p>${upcomingHtml}</section>${recentHtml}${collapsedGroupHtml(
     "About this calendar",
     `<section class="nested-panel"><h2>Where these times come from</h2><div class="card-grid"><article class="info-card"><h3>Ticketmaster's public on-sale</h3><p>Each time is the public on-sale Ticketmaster lists for that exact date, carried on the same reviewed event record the artist page uses. Nothing is estimated.</p></article><article class="info-card"><h3>Presales from Ticketmaster</h3><p>Fan-club, card and venue presales are listed where Ticketmaster's record for a date names them, with their start and end times. Codes are never shown: they come from the artist, the card issuer or the venue.</p></article><article class="info-card"><h3>Times can change</h3><p>Promoters move on-sales. Confirm the time on Ticketmaster before the sale, and be signed in and ready a few minutes early.</p></article></div><div class="mini-link-grid">${anchor(
       "How to prepare for a ticket on-sale",

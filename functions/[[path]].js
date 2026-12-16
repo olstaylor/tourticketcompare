@@ -6817,8 +6817,20 @@ export function renderOnsaleCalendarBody(route) {
   // Dated, quotable answer for "what's on sale / just announced / artist presale"
   // searches. Counts and the next time come straight from the calendar and
   // presale derivations above; nothing is estimated or priced here.
-  const nextOnsale = upcoming[0]?.artists?.[0];
-  const nextShow = nextOnsale?.shows?.[0];
+  // Earliest by timestamp: day groups are keyed by each venue's local date, so the
+  // first group is not necessarily the first sale across time zones.
+  let nextOnsale = null;
+  let nextShow = null;
+  for (const day of upcoming) {
+    for (const artist of day.artists || []) {
+      for (const show of artist.shows || []) {
+        if (!nextShow || show.onsaleMs < nextShow.onsaleMs) {
+          nextOnsale = artist;
+          nextShow = show;
+        }
+      }
+    }
+  }
   const presaleSummary = (route.presales?.windowCount || 0)
     ? ` ${plural(route.presales.windowCount, "presale is", "presales are")} open or opening soon for ${plural(route.presales.artistCount, "artist", "artists")}, listed below.`
     : "";

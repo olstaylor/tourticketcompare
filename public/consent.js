@@ -20,6 +20,9 @@
   var CONSENT_VERSION = 1;
   var GTM_ID = "GTM-MZ42TPMM";
   var IMPACT_TAG_SRC = "/impact-publisher-tag.js?v=20260714a";
+  // Microsoft Clarity project ID. Loads only inside loadTags(), so only after the
+  // visitor accepts. Empty keeps Clarity off.
+  var CLARITY_ID = "ztxjfkcuc9";
   var loaded = false;
 
   function readChoice() {
@@ -57,9 +60,29 @@
       window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
       addScript("https://www.googletagmanager.com/gtm.js?id=" + GTM_ID);
       addScript(IMPACT_TAG_SRC);
+      loadClarity();
     };
     if (document.readyState === "complete") start();
     else window.addEventListener("load", start, { once: true });
+  }
+
+  function loadClarity() {
+    if (!/^[a-z0-9]{8,12}$/i.test(CLARITY_ID)) return;
+    // Mask every form field (the email boxes) on top of Clarity's defaults.
+    Array.prototype.forEach.call(document.querySelectorAll("input, textarea, select"), function (field) {
+      field.setAttribute("data-clarity-mask", "True");
+    });
+    window.clarity =
+      window.clarity ||
+      function () {
+        (window.clarity.q = window.clarity.q || []).push(arguments);
+      };
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.clarity.ms/tag/" + CLARITY_ID;
+    document.head.appendChild(script);
+    // Analytics storage granted, ad storage never.
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
   }
 
   // Withdrawing consent: stop further analytics storage and clear the cookies
@@ -69,7 +92,7 @@
     var names = document.cookie
       .split(";")
       .map(function (part) { return part.split("=")[0].trim(); })
-      .filter(function (name) { return /^(_ga|_gid|_gat|IR_)/.test(name); });
+      .filter(function (name) { return /^(_ga|_gid|_gat|IR_|_clck|_clsk|CLID|ANONCHK)/.test(name); });
     var host = window.location.hostname;
     var domains = ["", host, "." + host, "." + host.replace(/^www\./, "")];
     names.forEach(function (name) {
@@ -118,7 +141,7 @@
     text.className = "cookie-consent__text";
     text.appendChild(
       document.createTextNode(
-        "Allow Google Analytics and Impact affiliate cookies? Neither loads unless you accept. "
+        "Allow Google Analytics, Microsoft Clarity and Impact affiliate cookies? None load unless you accept. "
       )
     );
     var policy = document.createElement("a");

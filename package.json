@@ -12,6 +12,7 @@
     "test:lanes": "node scripts/validate-test-lanes.mjs",
     "test:quick": "npm run test:lanes && node scripts/run-test-lane.mjs quick",
     "test:units": "npm run test:lanes && node scripts/run-test-lane.mjs units",
+    "report:revenue:self-test": "node scripts/report-revenue-by-page.mjs --self-test",
     "test:artist-content": "node scripts/artist-content.test.mjs",
     "test:artist-presentation": "node scripts/artist-presentation.test.mjs",
     "test:artist-cities": "node scripts/artist-cities.test.mjs",

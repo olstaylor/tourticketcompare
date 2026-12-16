@@ -88,6 +88,17 @@ jobs:
           [ -s "$RUNNER_TEMP/ledger.md" ] && cat "$RUNNER_TEMP/ledger.md" >> "$GITHUB_STEP_SUMMARY"
           exit $code
 
+      - name: Revenue by source and page
+        # Read-only (one D1 SELECT over the ledger just written). Step summary only.
+        if: always()
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          node scripts/report-revenue-by-page.mjs --self-test
+          node scripts/report-revenue-by-page.mjs --since 2026-12-01 --markdown "$RUNNER_TEMP/revenue.md" >/dev/null
+          cat "$RUNNER_TEMP/revenue.md" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Summarise
         if: always()
         run: |

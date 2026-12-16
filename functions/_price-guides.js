@@ -171,7 +171,11 @@ export const PRICE_GUIDE_ARTISTS = Object.freeze([
   "gorillaz",
   "eros-ramazzotti",
   "hayley-williams",
-  "lionel-richie"
+  "lionel-richie",
+  // 2026-12-16 (coordinator OK 2026-12-05; 44 seller clicks on the artist page since
+  // Sep): 7 upcoming dates in 6 cities, 4 with snapshot-ready prices. Below the
+  // indexing gate (no same-date price comparison yet), so it renders noindex.
+  "katseye"
 ]);
 
 export const PRICE_GUIDE_SEGMENT = "ticket-prices";

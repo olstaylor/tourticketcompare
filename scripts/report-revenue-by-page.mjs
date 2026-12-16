@@ -44,6 +44,34 @@ WHERE l.event_date >= '${since}'
 ORDER BY l.event_date, l.action_id`;
 }
 
+// AI-assistant referral line: visitors (distinct request_key, as in
+// plans/ai-referral-report-query.sql), those who clicked a seller, matched orders
+// and commission by state. Observed only; small samples, no projection.
+export function buildAiQuery(since) {
+  assert.match(since, ISO_DAY);
+  return `WITH ai AS (
+  SELECT request_key FROM analytics_events
+  WHERE event_name = 'page_view' AND acquisition_source = 'ai_assistant' AND created_at >= '${since}' GROUP BY request_key),
+clk AS (
+  SELECT DISTINCT request_key, click_id FROM analytics_events
+  WHERE event_name = 'outbound_click' AND created_at >= '${since}' AND request_key IN (SELECT request_key FROM ai))
+SELECT (SELECT COUNT(*) FROM ai) visitors,
+  COUNT(DISTINCT clk.request_key) clickers,
+  COUNT(DISTINCT l.action_id) orders,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'PENDING' THEN l.payout END), 0), 2) pending_gbp,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'APPROVED' THEN l.payout END), 0), 2) locked_gbp
+FROM clk LEFT JOIN impact_action_ledger l ON l.click_id = clk.click_id`;
+}
+
+export function renderAi(row, since) {
+  const v = Number(row.visitors || 0);
+  const total = Number(row.pending_gbp || 0) + Number(row.locked_gbp || 0);
+  return ["", `### AI-assistant referrals (visits from ${since}, observed only)`, "",
+    "| AI visitors | Visitors who clicked a seller | Attributed orders | Pending | Locked (approved) | Commission per visitor |", "|---|---|---|---|---|---|",
+    `| ${v} | ${row.clickers || 0} | ${row.orders || 0} | ${money(row.pending_gbp)} | ${money(row.locked_gbp)} | ${v ? money(total / v) : "n/a"} |`, "",
+    `Sample sizes are small (${v} visitors, ${row.orders || 0} orders): treat as observed, not a rate or forecast. A visitor is one request key, not a person. Source capture began 14 Dec, so earlier AI visits may be undercounted.`, ""].join("\n");
+}
+
 const HOSTS = [
   [/chatgpt\.com|openai\.com/, "ChatGPT"], [/perplexity/, "Perplexity"], [/gemini\.google|bard\./, "Gemini"],
   [/copilot\.microsoft/, "Copilot"], [/claude\.ai/, "Claude"], [/duckduckgo/, "DuckDuckGo"],
@@ -107,6 +135,8 @@ function selfTest() {
   const s = summarise(rows).get("ChatGPT");
   assert.deepEqual([s.orders, s.PENDING, s.APPROVED, s.REVERSED], [3, 50.48, 10, 5]);
   assert.throws(() => buildQuery("x'; DROP"));
+  assert.throws(() => buildAiQuery("x'; DROP"));
+  assert.match(renderAi({ visitors: 44, clickers: 5, orders: 3, pending_gbp: 67.54, locked_gbp: 0 }, "2026-12-01"), /£1\.54/);
   console.log("revenue-by-page self-test ok");
 }
 
@@ -115,11 +145,12 @@ async function main() {
   if (argv.includes("--self-test")) return selfTest();
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
-  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }] });
+  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }] });
   const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
   const parsed = JSON.parse(stdout);
   if (!parsed[0] || parsed[0].success !== true) throw new Error("revenue query failed");
-  const md = renderMarkdown(parsed[0].results, since);
+  if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
+  const md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since);
   const out = arg("--markdown");
   if (out) writeFileSync(out, md);
   console.log(md);

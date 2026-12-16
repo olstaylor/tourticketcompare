@@ -3249,6 +3249,7 @@ code {
 }
 .show-card .provider-cta {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   align-items: baseline;
 }

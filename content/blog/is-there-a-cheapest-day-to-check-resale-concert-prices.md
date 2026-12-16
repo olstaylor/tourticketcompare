@@ -48,7 +48,7 @@ So this is not advice to wait for Friday. Which show you want, and how close it 
 
 ## Where the bigger moves are
 
-Two timing patterns in the site's data were larger and met a stricter evidence bar. For US shows, the lowest listed price the day before a show was [lower than a week earlier at 59% of 421 shows](/blog/do-concert-ticket-prices-drop-in-the-last-week). Two weeks after TourTicketCompare first recorded a price for a new tour's shows, it was [lower at 49% of 1,608 shows and higher at 24%](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale). Both are records of past shows, not forecasts.
+Two timing patterns in the site's data were larger and met a stricter evidence bar. For US shows, the lowest listed price the day before a show was [lower than a week earlier at 57% of 1,177 shows](/blog/do-concert-ticket-prices-drop-in-the-last-week). Two weeks after TourTicketCompare first recorded a price for a new tour's shows, it was [lower at 49% of 1,608 shows and higher at 24%](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale). Both are records of past shows, not forecasts.
 
 ## What this does and doesn't say
 

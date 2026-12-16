@@ -1,9 +1,10 @@
 ---
 title: "Do resale concert ticket prices drop in the last week?"
 seo_title: "Do ticket prices drop in the last week?"
-description: "At 6 in 10 of 421 US concerts, the lowest resale listing fell in the final week. On show day itself, prices fell at half and rose at nearly 4 in 10."
-summary: "Across 421 US concerts between late July and October 2026, the lowest listed resale price was lower the day before the show than a week earlier at about 6 in 10 of them. Waiting until show day itself was closer to a coin flip."
+description: "At 57% of 1,177 US concerts, the lowest resale listing fell in the final week. On show day itself, prices fell at 49% and rose at 36%."
+summary: "Across 1,177 US concerts between late July and mid-December 2026, the lowest listed resale price was lower the day before the show than a week earlier at 57% of them. Waiting until show day itself was closer to a coin flip."
 date: 2026-10-30
+updated: 2026-12-16
 status: published
 tags:
   - tour-data
@@ -17,9 +18,9 @@ related_artists:
   - ariana-grande
 ---
 
-Waiting until the final week paid off more often than not. TourTicketCompare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International for the shows it tracks. For 421 US concerts by 68 artists, held between 28 July and 29 October 2026, the lowest listed price the day before the show was lower than seven days before at 250 of them (59%). It was higher at 133 (32%) and about the same at 38. The typical change was a fall of 6.7%, about $6.
+Waiting until the final week paid off more often than not, but not by a wide margin. TourTicketCompare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International for the shows it tracks. For 1,177 US concerts by 143 artists, held between 28 July and 13 December 2026, the lowest listed price the day before the show was lower than seven days before at 666 of them (57%). It was higher at 397 (34%) and about the same at 114. The typical change was a fall of 5.9%, about $4.60.
 
-That is a record of what happened at these shows, not a forecast. At almost a third of them, the price went the other way.
+That is a record of what happened at these shows, not a forecast. At a third of them, the price went the other way. This page was first published on 30 October 2026 with 421 shows and updated on 16 December 2026; the result held as the sample grew almost threefold (it was 59% of 421 shows).
 
 ## Site by site
 
@@ -27,27 +28,33 @@ Each row compares one site with itself, for the same show, seven days out and th
 
 | Site | Shows | Lower | Higher | About the same |
 |---|---|---|---|---|
-| Vivid Seats | 367 | 218 | 114 | 35 |
-| TicketNetwork | 365 | 218 | 133 | 14 |
-| StubHub International | 259 | 155 | 69 | 35 |
+| Vivid Seats | 976 | 561 | 310 | 105 |
+| TicketNetwork | 1,061 | 583 | 395 | 83 |
+| StubHub International | 550 | 319 | 165 | 66 |
 
-The three sites point the same way: on each, the lowest listing fell before about 6 in 10 shows. Sites list different seats with different fees, so this does not compare one site with another.
+The three sites point the same way: on each, the lowest listing fell before 55% to 58% of shows. Sites list different seats with different fees, so this does not compare one site with another.
 
 ## How big the moves were
 
-Most changes were modest. At 23% of shows the lowest listing fell by a quarter or more in the final week, and at 14% it rose by a quarter or more. A big drop was more common than a big rise, but neither was the norm.
+Most changes were modest. At 24% of shows the lowest listing fell by a quarter or more in the final week, and at 14% it rose by a quarter or more. A big drop was more common than a big rise, but neither was the norm.
 
 ## Show day itself is a gamble
 
-From the day before the show to the day of it, the picture is much less clear. For 521 US shows by 89 artists, the lowest listed price on show day was lower at 258 (50%), higher at 198 (38%) and about the same at 65. The typical change was a fall of 1.6%, about $1.50.
+From the day before the show to the day of it, the picture is much less clear. For 1,324 US shows by 151 artists, the lowest listed price on show day was lower at 643 (49%), higher at 472 (36%) and about the same at 209. The typical change was a fall of 1.3%, about $1.15.
 
 | Site | Shows | Lower | Higher | About the same |
 |---|---|---|---|---|
-| Vivid Seats | 461 | 216 | 167 | 78 |
-| TicketNetwork | 446 | 219 | 188 | 39 |
-| StubHub International | 300 | 153 | 94 | 53 |
+| Vivid Seats | 1,114 | 539 | 376 | 199 |
+| TicketNetwork | 1,198 | 547 | 456 | 195 |
+| StubHub International | 611 | 313 | 187 | 111 |
 
 So holding out for the day itself was close to a coin flip, and it leaves little time to sort out a transfer or a sign-in problem before the doors open.
+
+## A month out to the day before
+
+Comparing the lowest listed price about 30 days before the show with the day before it covers 666 US shows by 88 artists, held between 21 August and 13 December 2026. The price was lower at 420 of them (63%), higher at 211 (32%) and about the same at 35. The typical change was a fall of 12.7%, about $10. At 31% of these shows the price fell by a quarter or more; at 16% it rose by a quarter or more.
+
+Over the first part of that month, from 30 days out to 7 days out, the lowest listing was lower at 367 of 666 shows (55%) and higher at 244 (37%), too close to an even split to call a pattern. These are different sets of shows from the final-week table above, so the two periods are not added together.
 
 ## Three shows, day by day
 
@@ -60,9 +67,10 @@ Each figure is the lowest listed price on that site at its last check of the day
 ## What this does and doesn't say
 
 - **It is the lowest listed price, not every seat.** A lower starting price can mean a cheaper listing appeared further back, not that every ticket got cheaper.
-- **It is not a rule.** Prices rose in the final week at about a third of these shows, and the post covers summer and autumn 2026 only.
+- **It is not a rule.** Prices rose in the final week at about a third of these shows, and the post covers late July to mid-December 2026 only.
 - **It is US shows only.** TourTicketCompare tracks too few shows elsewhere to say anything yet.
-- **Earlier than a week out, there is no clear pattern.** Over the month before a show, the direction depended mostly on the artist, so this post makes no claim about buying a month ahead.
+- **Earlier than a week out, there is no clear pattern.** From 30 days out to 7 days out the split was close to even, so this post makes no claim about when to buy a month ahead.
+- **Shows that sold out are missing.** A show needs a listed price on the day before to be counted, so shows with no listings left on those days are not in these figures.
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites. Check the full total on the ticket site before you pay.
 
 For the current listed price of any show, with the time it was checked, open the artist's page. The [guide to when to buy concert tickets](/guides/when-is-the-best-time-to-buy-concert-tickets) covers the trade-offs beyond price: seat choice, group seating and delivery time.

@@ -105732,7 +105732,7 @@
     "ticketmaster_event_id": "020065188D2D8218",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-hershey-pennsylvania-12-18-2026/event/020065188D2D8218",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/hershey-pennsylvania-giant-center-2026-12-18-3-pm/concert/18573472",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-hershey-giant-center-12-18-2026--concerts-world-music/production/7536595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-hershey-pennsylvania-12-18-2026/event/020065188D2D8218",
     "last_verified_at": "2026-12-05",
@@ -105754,11 +105754,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536595,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-hershey-giant-center-12-18-2026--concerts-world-music/production/7536595",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -105894,7 +105894,7 @@
     "ticketmaster_event_id": "2200650DC5CE36DD",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-orlando-florida-12-19-2026/event/2200650DC5CE36DD",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/orlando-florida-kia-center-2026-12-19-2-30-pm/concert/18573474",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-orlando-florida-12-19-2026/event/2200650DC5CE36DD",
     "last_verified_at": "2026-11-22",
@@ -105916,11 +105916,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536589,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536589",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -105967,7 +105967,7 @@
     "ticketmaster_event_id": "16006503A6666A07",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-pittsburgh-pennsylvania-12-19-2026/event/16006503A6666A07",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/pittsburgh-pennsylvania-ppg-paints-arena-2026-12-19-2-30-pm/concert/18573477",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536581",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-pittsburgh-pennsylvania-12-19-2026/event/16006503A6666A07",
     "last_verified_at": "2026-11-22",
@@ -105989,11 +105989,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536581,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536581",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106041,7 +106041,7 @@
     "ticketmaster_event_id": "3000650EA5605BDF",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-philadelphia-pennsylvania-12-20-2026/event/3000650EA5605BDF",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/philadelphia-pennsylvania-xfinity-mobile-arena-2026-12-20-3-pm/concert/18573484",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-philadelphia-xfinity-mobile-arena-12-20-2026/production/7536557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-philadelphia-pennsylvania-12-20-2026/event/3000650EA5605BDF",
     "last_verified_at": "2026-12-07",
@@ -106063,11 +106063,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536557,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-philadelphia-xfinity-mobile-arena-12-20-2026/production/7536557",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106114,7 +106114,7 @@
     "ticketmaster_event_id": "0D0065118D3F3D8C",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-tampa-florida-12-20-2026/event/0D0065118D3F3D8C",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/tampa-florida-benchmark-international-arena-2026-12-20-3-pm/concert/18573485",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-tampa-benchmark-international-arena-12-20-2026/production/7536539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-tampa-florida-12-20-2026/event/0D0065118D3F3D8C",
     "last_verified_at": "2026-12-07",
@@ -106136,11 +106136,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536539,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-tampa-benchmark-international-arena-12-20-2026/production/7536539",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106187,7 +106187,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvx-d",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvx-d",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/cleveland-ohio-rocket-arena-2026-12-22-3-pm/concert/18368862",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-cleveland-rocket-arena-12-22-2026/production/7536515",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvx-d",
     "last_verified_at": "2026-11-07",
@@ -106209,11 +106209,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536515,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-cleveland-rocket-arena-12-22-2026/production/7536515",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106260,7 +106260,7 @@
     "ticketmaster_event_id": "0500650B3269C68A",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-indianapolis-indiana-12-22-2026/event/0500650B3269C68A",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/indianapolis-indiana-gainbridge-fieldhouse-2026-12-22-3-pm/concert/18573492",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-indianapolis-gainbridge-fieldhouse-12-22-2026/production/7536509",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-indianapolis-indiana-12-22-2026/event/0500650B3269C68A",
     "last_verified_at": "2026-12-09",
@@ -106282,11 +106282,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536509,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-indianapolis-gainbridge-fieldhouse-12-22-2026/production/7536509",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106334,7 +106334,7 @@
     "ticketmaster_event_id": "0800650C01D5B80D",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-detroit-michigan-12-23-2026/event/0800650C01D5B80D",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/detroit-michigan-little-caesars-arena-2026-12-23-3-pm/concert/18573495",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-detroit-little-caesars-arena-12-23-2026/production/7536458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-detroit-michigan-12-23-2026/event/0800650C01D5B80D",
     "last_verified_at": "2026-12-10",
@@ -106356,11 +106356,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536458,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-detroit-little-caesars-arena-12-23-2026/production/7536458",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106407,7 +106407,7 @@
     "ticketmaster_event_id": "04006514F18898A2",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-rosemont-illinois-12-23-2026/event/04006514F18898A2",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/rosemont-illinois-allstate-arena-2026-12-23-2-45-pm/concert/18573496",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-rosemont-allstate-arena-12-23-2026--concerts-world-music/production/7536573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-rosemont-illinois-12-23-2026/event/04006514F18898A2",
     "last_verified_at": "2026-12-10",
@@ -106429,11 +106429,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536573,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-rosemont-allstate-arena-12-23-2026--concerts-world-music/production/7536573",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106488,7 +106488,7 @@
     "ticketmaster_event_id": "02006519F7F4D054",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-newark-new-jersey-12-26-2026/event/02006519F7F4D054",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/newark-new-jersey-prudential-center-2026-12-26-3-pm/concert/18573503",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-newark-prudential-center-12-26-2026/production/7536431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-newark-new-jersey-12-26-2026/event/02006519F7F4D054",
     "last_verified_at": "2026-11-29",
@@ -106510,11 +106510,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536431,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-newark-prudential-center-12-26-2026/production/7536431",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106558,7 +106558,7 @@
     "ticketmaster_event_id": "07006511DA5B60C1",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5B60C1",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/milwaukee-wisconsin-fiserv-forum-2026-12-26-3-pm/concert/18573505",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-milwaukee-fiserv-forum-12-26-2026/production/7536381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5B60C1",
     "last_verified_at": "2026-11-29",
@@ -106580,11 +106580,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536381,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-milwaukee-fiserv-forum-12-26-2026/production/7536381",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106633,7 +106633,7 @@
     "ticketmaster_event_id": "150064F6326AC910",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-washington-district-of-columbia-12-27-2026/event/150064F6326AC910",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/washington-district-of-columbia-capital-one-arena-2026-12-27-3-pm/concert/18573509",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-washington-capital-one-arena-12-27-2026/production/7536405",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-washington-district-of-columbia-12-27-2026/event/150064F6326AC910",
     "last_verified_at": "2026-11-30",
@@ -106655,11 +106655,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536405,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-washington-capital-one-arena-12-27-2026/production/7536405",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -106714,7 +106714,7 @@
     "ticketmaster_event_id": "06006518ABE7B1FE",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-minneapolis-minnesota-12-27-2026/event/06006518ABE7B1FE",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/minneapolis-minnesota-target-center-2026-12-27-3-pm/concert/18573514",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-minneapolis-target-center-12-27-2026/production/7536395",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-minneapolis-minnesota-12-27-2026/event/06006518ABE7B1FE",
     "last_verified_at": "2026-12-14",
@@ -106736,11 +106736,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536395,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-minneapolis-target-center-12-27-2026/production/7536395",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -214216,7 +214216,7 @@
     "ticketmaster_event_id": "1000650DC30A3737",
     "ticketmaster_url": "https://www.ticketmaster.ca/transsiberian-orchestra-the-ghosts-of-christmas-toronto-ontario-12-29-2026/event/1000650DC30A3737",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/toronto-canada-scotiabank-arena-2026-12-29-3-pm/concert/18573520",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-toronto-scotiabank-arena-12-29-2026--concerts-world-music/production/7536551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/transsiberian-orchestra-the-ghosts-of-christmas-toronto-ontario-12-29-2026/event/1000650DC30A3737",
     "last_verified_at": "2026-11-07",
@@ -214238,11 +214238,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536551,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-toronto-scotiabank-arena-12-29-2026--concerts-world-music/production/7536551",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -214277,7 +214277,7 @@
     "ticketmaster_event_id": "060065198EC83CB6",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-kansas-city-missouri-12-29-2026/event/060065198EC83CB6",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-kansas-city-t-mobile-center-12-29-2026/production/7536271",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-kansas-city-missouri-12-29-2026/event/060065198EC83CB6",
     "last_verified_at": "2026-12-16",
@@ -214299,11 +214299,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536271,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-kansas-city-t-mobile-center-12-29-2026/production/7536271",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -214357,7 +214357,7 @@
     "ticketmaster_event_id": "00006514DBEFF80C",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-buffalo-new-york-12-30-2026/event/00006514DBEFF80C",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/buffalo-new-york-keybank-center-2026-12-30-3-pm/concert/18573528",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-buffalo-keybank-center-12-30-2026/production/7536245",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-buffalo-new-york-12-30-2026/event/00006514DBEFF80C",
     "last_verified_at": "2026-12-03",
@@ -214379,11 +214379,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7536245,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-buffalo-keybank-center-12-30-2026/production/7536245",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -357982,7 +357982,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7P0p9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0p9",
     "seatgeek_url": "https://seatgeek.com/lady-a-tickets/nashville-tennessee-ryman-auditorium-2026-12-21-3-pm/concert/18295865",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0p9",
     "last_verified_at": "2026-11-07",
@@ -358004,11 +358004,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7136374,
+        "url": "https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

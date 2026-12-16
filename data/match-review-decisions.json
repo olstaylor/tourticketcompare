@@ -1,1 +1,148 @@
-{"decisions":[{"show_id":"tm-trans-siberian-orchestra-2026-portland-vvg1hz_8rkn5r8","provider":"stubhub-international","decision":"approved_match","candidate":"107667926","reviewed_at":"2026-11-24","evidence":"Public StubHub page event/107667926: Moda Center at the Rose Quarter, structured data startDate 2026-11-28T15:30:00-08:00, equal to the Ticketmaster start 23:30Z. The other candidate 107666312 starts 20:00 local."}]}
+{
+  "decisions": [
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-portland-vvg1hz_8rkn5r8",
+      "provider": "stubhub-international",
+      "decision": "approved_match",
+      "candidate": "107667926",
+      "reviewed_at": "2026-11-24",
+      "evidence": "Public StubHub page event/107667926: Moda Center at the Rose Quarter, structured data startDate 2026-11-28T15:30:00-08:00, equal to the Ticketmaster start 23:30Z. The other candidate 107666312 starts 20:00 local."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-hershey-vv1aovpkfgau5bfb",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536595",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536595: structured data startDate 2026-12-18T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-18T20:00:00Z (America/New_York). Other candidate: 7536605 starts 2026-12-18T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-orlando-1aefz_8gkmasnhq",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536589",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536589: structured data startDate 2026-12-19T14:30:00 venue-local, equal to the Ticketmaster start 2026-12-19T19:30:00Z (America/New_York). Other candidate: 7536577 starts 2026-12-19T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-pittsburgh-1apzkfdgkej_ji6",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536581",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536581: structured data startDate 2026-12-19T14:30:00 venue-local, equal to the Ticketmaster start 2026-12-19T19:30:00Z (America/New_York). Other candidate: 7536587 starts 2026-12-19T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-philadelphia-1adzz_8gkbpbarl",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536557",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536557: structured data startDate 2026-12-20T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-20T20:00:00Z (America/New_York). Other candidate: 7536543 starts 2026-12-20T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-tampa-vvg1vz_oku2sug",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536539",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536539: structured data startDate 2026-12-20T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-20T20:00:00Z (America/New_York). Other candidate: 7536563 starts 2026-12-20T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-cleveland-z7r9jz1aavx-d",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536515",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536515: structured data startDate 2026-12-22T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-22T20:00:00Z (America/New_York). Other candidate: 7536495 starts 2026-12-22T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536509",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536509: structured data startDate 2026-12-22T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-22T20:00:00Z (America/Indiana/Indianapolis). Other candidate: 7536499 starts 2026-12-22T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-detroit-vv17oz_8gkyvghou",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536458",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536458: structured data startDate 2026-12-23T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-23T20:00:00Z (America/New_York). Other candidate: 7536440 starts 2026-12-23T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-rosemont-vv1a7zkffgkdsxaxx",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536573",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536573: structured data startDate 2026-12-23T14:45:00 venue-local, equal to the Ticketmaster start 2026-12-23T20:45:00Z (America/Chicago). Other candidate: 7536460 starts 2026-12-23T20:00:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-newark-vv1aezkf_gkdmwuvf",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536431",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536431: structured data startDate 2026-12-26T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-26T20:00:00Z (America/New_York). Other candidate: 7536383 starts 2026-12-26T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-milwaukee-vv1a6zkfogkdqpudv",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536381",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536381: structured data startDate 2026-12-26T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-26T21:00:00Z (America/Chicago). Other candidate: 7536403 starts 2026-12-26T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-washington-17a8v0g62bwqi08",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536405",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536405: structured data startDate 2026-12-27T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-27T20:00:00Z (America/New_York). Other candidate: 7536387 starts 2026-12-27T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-minneapolis-vv1akzkfbgkelyd6x",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536395",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536395: structured data startDate 2026-12-27T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-27T21:00:00Z (America/Chicago). Other candidate: 7536407 starts 2026-12-27T19:00:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-toronto-1avzz_8gkmdenjm",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536551",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536551: structured data startDate 2026-12-29T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-29T20:00:00Z (America/New_York). Other candidate: 7536553 starts 2026-12-29T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-kansas-city-vv1kvovpkbgacwdwu",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536271",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536271: structured data startDate 2026-12-29T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-29T21:00:00Z (America/Chicago). Other candidate: 7536263 starts 2026-12-29T19:30:00."
+    },
+    {
+      "show_id": "tm-trans-siberian-orchestra-2026-buffalo-k7vgf_okhdtog",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7536245",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7536245: structured data startDate 2026-12-30T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-30T20:00:00Z (America/New_York). Other candidate: 7536257 starts 2026-12-30T19:30:00."
+    },
+    {
+      "show_id": "tm-lady-a-2026-nashville-z7r9jz1a7p0p9",
+      "provider": "vivid-seats",
+      "decision": "approved_match",
+      "candidate": "7136374",
+      "reviewed_at": "2026-12-16",
+      "evidence": "Public Vivid Seats page production/7136374: structured data startDate 2026-12-21T15:00:00 venue-local, equal to the Ticketmaster start 2026-12-21T21:00:00Z (America/Chicago). Other candidate: 7144529 starts 2026-12-21T19:30:00."
+    }
+  ]
+}

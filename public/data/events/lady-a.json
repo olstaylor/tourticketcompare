@@ -465,7 +465,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7P0p9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0p9",
     "seatgeek_url": "https://seatgeek.com/lady-a-tickets/nashville-tennessee-ryman-auditorium-2026-12-21-3-pm/concert/18295865",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0p9",
     "last_verified_at": "2026-11-07",
@@ -487,11 +487,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7136374,
+        "url": "https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -3886,7 +3886,17 @@ function isUkOrIreland(country) {
   return /^(united kingdom|uk|great britain|gb|england|scotland|wales|northern ireland|ireland|republic of ireland)$/i.test(String(country || "").trim());
 }
 
-function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null }) {
+// "Compare all sellers for this show": a plain link to the date's own event
+// page, under the cheapest line, so an answer that quotes that line can send a
+// visitor to every seller's price for that exact show.
+function compareLinkHtml(eventLinkFor, row, artist, place, date) {
+  const href = typeof eventLinkFor === "function" ? eventLinkFor(row.showId) : "";
+  if (!href) return "";
+  const label = `${artist.name}${place ? `, ${place}` : ""}, ${date}`;
+  return `<p>${anchor("Compare all sellers for this show", href, "text-link", `aria-label="${escapeAttr(`Compare all sellers for ${label}`)}"`)}</p>`;
+}
+
+function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null, eventLinkFor = null }) {
   const picks = cheapestAcrossDates(rows).slice(0, 2);
   if (!picks.length) return "";
   const regions = (regionals || (regional ? [regional] : [])).filter((region) => region?.rows?.length);
@@ -3904,17 +3914,18 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
     lines.push({
       ...pick,
       prefix: `Cheapest listed price of ${pick.pricedDates} priced dates`,
-      suffix: region?.alsoLabel ? ` This is also the cheapest in ${region.alsoLabel}.` : ""
+      suffix: region?.alsoLabel ? ` This is also the cheapest in ${region.alsoLabel}.` : "",
+      uk: region?.alsoLabel === "the UK and Ireland"
     });
   }
   for (const region of regions) {
     if (used.has(region)) continue;
     const regionalPick = cheapestAcrossDates(region.rows)[0];
-    if (regionalPick) lines.push({ ...regionalPick, prefix: `${region.label}, ${regionalPick.pricedDates} priced dates` });
+    if (regionalPick) lines.push({ ...regionalPick, prefix: `${region.label}, ${regionalPick.pricedDates} priced dates`, uk: region.alsoLabel === "the UK and Ireland" });
   }
   const items = lines
     .slice(0, 3)
-    .map(({ row, lane, prefix, suffix = "" }) => {
+    .map(({ row, lane, prefix, suffix = "", uk = false }) => {
       const amount = formatServerPrice(lane.price, lane.currency);
       const date = formatShowDateServer(row.datetimeISO, row.timezone);
       if (!amount || !date) return "";
@@ -3931,8 +3942,8 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         dateLabel: cityOfPlace(place) ? `${date} \u00b7 ${cityOfPlace(place)}` : date
       });
       return `<p>${escapeHtml(
-        `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}`
-      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(lowestFeeNote(lane.provider))}</span></p><div class="action-row">${button}</div>`;
+        `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}${uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : ""}`
+      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(lowestFeeNote(lane.provider))}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
     })
     .join("");
   if (!items) return "";
@@ -4013,7 +4024,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         ? options?.count && cardHref
           ? `${anchor(optionsLabel, cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
               row.lowest ? `<span class="price-answer-asof muted">${row.comparedCount} ${row.comparedCount === 1 ? "site priced" : "sites priced"}</span>` : ""
-            }${row.lowest && rows.length > 1 && !surface?.quietSummary ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}`
+            }${row.lowest && rows.length > 1 && !surface?.quietSummary ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}${rows.length > 1 && !surface?.quietSummary && typeof surface?.eventLinkFor === "function" && surface.eventLinkFor(row.showId) ? `<br>${anchor("Compare all sellers for this show", surface.eventLinkFor(row.showId), "text-link price-answer-more", `aria-label="${escapeAttr(`Compare all sellers for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}` : ""}`
           : `<span class="muted">${escapeHtml(options?.status || "No ticket links for this date yet.")}</span>`
         : row.lowest ? otherSitesCellHtml(row) + otherSitesLinkHtml(artist, row, cardHref, placeFor(row), dateLabel) : "—";
       // data-label carries each cell's column name for the narrow-screen
@@ -6592,6 +6603,7 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     cardHrefFor: surface.cardHrefFor,
     ctaLocation: surface.ctaLocation,
     headingLevel: surface.headingLevel,
+    eventLinkFor: surface.eventLinkFor,
     // The primary seller's own link for each date, beside the resale links
     // (ChatGPT buyer-search audit, 15 Dec 2026). Same Ticketmaster spec the
     // date's card button uses, so no new link and no new destination.
@@ -9233,7 +9245,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       seatGeekAvailable,
       vividSeatsAvailable,
       marketplaceAvailability
-    }, { preferPriced: true }) : "";
+    }, { preferPriced: true, eventLinkFor: eventPageLinker(route.events || events, [artist]) }) : "";
     // The cheapest of the dates' own lowest listed prices, with its site, date and
     // check time, right under the intro so it sits on a phone's first screen.
     // Same component, gates and wording as the price guide's "Cheapest <artist>
@@ -9282,7 +9294,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
               const city = showCityById.get(row.showId);
               return city ? `${city} (${row.venue})` : row.venue;
             },
-            ctaLocation: "artist_cheapest"
+            ctaLocation: "artist_cheapest",
+            eventLinkFor: eventPageLinker(route.events || events, [artist])
           }
         )
       : "";

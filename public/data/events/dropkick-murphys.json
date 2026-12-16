@@ -2370,7 +2370,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.it/biglietti/dropkick-murphys-agnostic-front-grade2-opener-sesto-san-giovanni-22-06-2027/event/dcu6hq9bphy9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2406,6 +2406,7 @@
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1761",
     "timezone": "Europe/Rome",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T09:00:00Z"
+    "public_onsale_at": "2026-12-18T09:00:00Z",
+    "genre": "Rock"
   }
 ]

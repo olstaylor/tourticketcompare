@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/morat-tickets-inglewood-intuit-dome-2-26-2027/production/7047204",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/morat-yem-world-tour-2027-inglewood-california-02-26-2027/event/090064AFF1A0DF67",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-16",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -83,7 +83,7 @@
       },
       {
         "name": "Holiday Offer",
-        "start": "2026-12-24T18:00:00Z",
+        "start": "2026-12-18T18:00:00Z",
         "end": "2027-01-02T06:00:00Z"
       }
     ],

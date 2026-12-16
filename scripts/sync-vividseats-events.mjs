@@ -282,7 +282,7 @@ function evaluateCandidate(event, candidate, eventLocalDateVal) {
   if (!venueMatchesSlug(event.venue, locationBlob, event.city)) {
     reasons.push(`venue mismatch: '${clean(event.venue)}' not found in the production slug`);
   }
-  return { ok: reasons.length === 0, reasons, url: candidate?.normalizedUrl || "", sku: candidate?.sku ?? null, name: candidate?.name || "" };
+  return { ok: reasons.length === 0, reasons, url: candidate?.normalizedUrl || "", sku: candidate?.sku ?? null, name: candidate?.name || "", catalogShape: candidate?.catalogShape || "" };
 }
 
 // Vivid Seats lists a multi-night package ("Metallica - 2 Day Pass") as its own
@@ -543,7 +543,22 @@ function toCandidate(item) {
   if (!Number.isInteger(sku) || !originalUrl) return null;
   const normalizedUrl = normalizeVividSeatsUrl(originalUrl);
   if (!normalizedUrl) return null;
-  return { sku, normalizedUrl, parsedSlug: parseProductionSlug(normalizedUrl), name: clean(item?.Name, 200) };
+  return { sku, normalizedUrl, parsedSlug: parseProductionSlug(normalizedUrl), name: clean(item?.Name, 200), catalogShape: describeCatalogShape(item, offer) };
+}
+
+// Read-only diagnostic (16 Dec 2026): which fields does a Vivid catalog row
+// carry, and does any of them hold a show time? Names plus time-looking
+// strings only; it never influences matching. Used to decide whether
+// two-show days can be told apart from the catalog alone.
+function describeCatalogShape(item, offer) {
+  const strings = [];
+  const walk = (value, depth) => {
+    if (typeof value === "string") strings.push(value);
+    else if (Array.isArray(value) && depth < 2) value.forEach((entry) => walk(entry, depth + 1));
+  };
+  for (const source of [item, offer]) for (const value of Object.values(source || {})) walk(value, 0);
+  const timeLike = [...new Set(strings.filter((value) => /\d{1,2}:\d{2}/.test(value)).map((value) => clean(value, 40)))].slice(0, 3);
+  return `item[${Object.keys(item || {}).sort().join(",")}] offer[${Object.keys(offer || {}).sort().join(",")}] time-like[${timeLike.join("|")}]`;
 }
 
 // Fetch one artist's full Marketplace Products catalog. Returns
@@ -785,6 +800,10 @@ function selfTest() {
     const candidate = toCandidate({ Name: "Morgan Wallen", Offers: [{ Sku: "18211723", OriginalUrl: "https://vividseats.com/morgan-wallen-tickets-nashville-bridgestone-arena-7-9-2026--floor/production/18211723?utm_term=x" }] });
     return candidate?.sku === 18211723 && candidate.normalizedUrl === "https://vividseats.com/morgan-wallen-tickets-nashville-bridgestone-arena-7-9-2026--floor/production/18211723" && candidate.parsedSlug?.localDate.month === 7;
   })());
+  assert("toCandidate records field names and time-like strings, never values of other fields", (() => {
+    const candidate = toCandidate({ Name: "TSO", Bullets: ["2026-12-18T15:00", "Hershey"], Offers: [{ Sku: "7536595", OriginalUrl: "https://vividseats.com/tso-tickets-hershey-giant-center-12-18-2026/production/7536595", Price: 99 }] });
+    return candidate.catalogShape.includes("item[Bullets,Name,Offers]") && candidate.catalogShape.includes("time-like[2026-12-18T15:00]") && !candidate.catalogShape.includes("Hershey");
+  })());
   assert("toCandidate rejects a row with no offers", toCandidate({ Name: "X", Offers: [] }) === null);
   assert("toCandidate rejects a non-numeric Sku", toCandidate({ Offers: [{ Sku: "abc", OriginalUrl: "https://vividseats.com/x/production/1" }] }) === null);
   assert("Impact Marketplace requests ask for JSON", basicAuthHeader("sid", "token").Accept === "application/json");
@@ -982,6 +1001,7 @@ async function main() {
       // Name the listings an ambiguity is between, so the log shows what a
       // tie-break would have to tell apart. Nothing is written from this.
       if (discovery && discovery.candidates.length > 1 && (outcome.action === "conflict" || outcome.action === "clear")) {
+        if (discovery.candidates[0]?.catalogShape) outcome.notes.push(`catalog fields (diagnostic): ${discovery.candidates[0].catalogShape}`);
         outcome.notes.push(`candidates: ${discovery.candidates.map((candidate) => `${candidate.url || candidate.sku}${candidate.name ? ` ("${candidate.name}")` : ""}`).join(", ")}`);
       }
       results.push({

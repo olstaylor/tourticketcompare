@@ -186,7 +186,7 @@ export const GUIDE_ROUTES = {
     description: "Both are resale marketplaces where sellers set the price, so the lower one depends on the listing. Guarantees, cancelled shows, delivery and which StubHub site.",
     fullContent: true,
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-16"
   },
   "/guides/is-vivid-seats-legit": {
     title: "Is Vivid Seats Legit? Is It Safe to Buy From?",

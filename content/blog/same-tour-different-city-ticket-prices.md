@@ -5,7 +5,7 @@ description: "For 10 big tours, one resale site's lowest listed price for the ne
 summary: "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026."
 date: 2026-10-18
 status: published
-updated: 2026-12-14
+updated: 2026-12-15
 tags:
   - tour-data
 related_guides:
@@ -162,7 +162,7 @@ On TicketNetwork, the lowest listed price for the next date in each of 23 cities
 | Denver | 13 December 2026 (has passed) | Mission Ballroom | $42.55 | TicketNetwork | 18 October, 05:57 UTC |
 | St Petersburg | 5 November 2026 (has passed) | Jannus Live | $95.45 | TicketNetwork | 18 October, 05:57 UTC |
 | New Haven | 11 November 2026 (has passed) | College Street Music Hall | $103.50 | TicketNetwork | 18 October, 05:57 UTC |
-| Tulsa | 15 December 2026 | Tulsa Theater | $105.80 | TicketNetwork | 18 October, 05:57 UTC |
+| Tulsa | 15 December 2026 (has passed) | Tulsa Theater | $105.80 | TicketNetwork | 18 October, 05:57 UTC |
 
 The 17 cities in between are on the [Trivium page](/artists/trivium/ticket-prices).
 

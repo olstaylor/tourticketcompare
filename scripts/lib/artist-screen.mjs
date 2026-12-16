@@ -66,7 +66,7 @@ export function parseDenylist(text) {
 // tour" — so those volume thresholds relax to "has at least one upcoming date
 // on either provider". Identity (D1), brand safety and music classification
 // (D2), link liveness and the title (D5) are never relaxed.
-export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = {}, urlStatus = {}, existingTitles = new Set(), now = Date.now(), requested = false, sgPricedEvents = null }) {
+export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = {}, urlStatus = {}, existingTitles = new Set(), now = Date.now(), requested = false, sgPricedEvents = null, sgMedianPrice = null }) {
   const reasons = [];
   // D1 — exact identity on both APIs.
   if (!sg?.performer_id || normalizeName(sg.api_name) !== normalizeName(name)) reasons.push("D1: no exact SeatGeek performer match");
@@ -101,6 +101,7 @@ export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = 
     const publicStart = Date.parse(e?.sales?.public?.startDateTime || "");
     return code === "offsale" && Number.isFinite(publicStart) && publicStart > now;
   });
+  const usUk = qualifying.filter((e) => ["US", "GB"].includes(String(e?._embedded?.venues?.[0]?.country?.countryCode || "").toUpperCase())).length;
   const cities = new Set(qualifying.map((e) => normalizeName(e?._embedded?.venues?.[0]?.city?.name)).filter(Boolean));
   const sgUpcoming = Number(sg?.num_upcoming_events) || 0;
   if (requested) {
@@ -138,7 +139,7 @@ export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = 
     reasons,
     seo_title,
     requested,
-    stats: { upcoming: upcoming.length, primary_share: Math.round(share * 100) / 100, qualifying: qualifying.length, cities: cities.size, link_blocked: blocked, sg_priced_events: sgPricedEvents },
+    stats: { upcoming: upcoming.length, primary_share: Math.round(share * 100) / 100, qualifying: qualifying.length, cities: cities.size, link_blocked: blocked, us_uk: usUk, sg_priced_events: sgPricedEvents, sg_median_price: sgMedianPrice },
   };
 }
 

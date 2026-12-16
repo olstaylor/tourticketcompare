@@ -79734,5 +79734,17 @@
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "announced"
+  },
+  {
+    "id": "tm-dropkick-murphys-2027-sesto-san-giovanni-zg9rmiynyz1761",
+    "artist_slug": "dropkick-murphys",
+    "artist_name": "Dropkick Murphys",
+    "country": "Italy",
+    "city": "Sesto San Giovanni",
+    "venue": "Kozel Carroponte",
+    "datetime_iso": "2027-06-22T13:30:00Z",
+    "timezone": "Europe/Rome",
+    "tour_name": "",
+    "status": "announced"
   }
 ]

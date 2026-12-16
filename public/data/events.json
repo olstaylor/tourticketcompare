@@ -497348,5 +497348,59 @@
       "DEAG"
     ],
     "genre": "Rock"
+  },
+  {
+    "id": "tm-dropkick-murphys-2027-sesto-san-giovanni-zg9rmiynyz1761",
+    "artist_slug": "dropkick-murphys",
+    "artist_name": "Dropkick Murphys",
+    "event_name": "DROPKICK MURPHYS + Agnostic Front + Grade2 + Opener",
+    "city": "Sesto San Giovanni",
+    "country": "Italy",
+    "venue": "Kozel Carroponte",
+    "datetime_iso": "2027-06-22T13:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "dcu6hq9bphy9",
+    "ticketmaster_url": "https://www.ticketmaster.it/biglietti/dropkick-murphys-agnostic-front-grade2-opener-sesto-san-giovanni-22-06-2027/event/dcu6hq9bphy9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.it/biglietti/dropkick-murphys-agnostic-front-grade2-opener-sesto-san-giovanni-22-06-2027/event/dcu6hq9bphy9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "dcu6hq9bphy9",
+        "discovery_event_id": "ZG9rmIYnyZ1761",
+        "url": "https://www.ticketmaster.it/biglietti/dropkick-murphys-agnostic-front-grade2-opener-sesto-san-giovanni-22-06-2027/event/dcu6hq9bphy9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "ZG9rmIYnyZ1761",
+    "timezone": "Europe/Rome",
+    "status": "announced",
+    "public_onsale_at": "2026-12-18T09:00:00Z"
   }
 ]

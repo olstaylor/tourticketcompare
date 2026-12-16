@@ -283,13 +283,17 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
   // D6: upcoming SeatGeek events for this performer id that carry a listed
   // lowest price. A failed lookup stays null, which the screen holds.
   let sgPricedEvents = null;
+  let sgMedianPrice = null;
   if (sg?.match?.performer_id && credentials?.clientId) {
     await sleep(delayMs);
     try {
       const params = new URLSearchParams({ 'performers.id': String(sg.match.performer_id), per_page: '50', client_id: credentials.clientId });
       if (credentials.clientSecret) params.set('client_secret', credentials.clientSecret);
       const data = await fetchJson(`https://api.seatgeek.com/2/events?${params.toString()}`);
-      sgPricedEvents = (data?.events || []).filter((e) => Number(e?.stats?.lowest_price) > 0).length;
+      const prices = (data?.events || []).map((e) => Number(e?.stats?.lowest_price)).filter((n) => n > 0).sort((a, b) => a - b);
+      sgPricedEvents = prices.length;
+      // Median listed lowest price: the order-value side of the commercial score.
+      if (prices.length) sgMedianPrice = prices[Math.floor((prices.length - 1) / 2)];
     } catch (err) {
       console.error(`  (seatgeek price lookup failed for "${row.name}": ${redact(err.message)})`);
     }
@@ -304,7 +308,8 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     urlStatus,
     existingTitles,
     requested: requestedNames.has(normalizeName(row.name)),
-    sgPricedEvents
+    sgPricedEvents,
+    sgMedianPrice
   });
 }
 

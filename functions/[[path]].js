@@ -3584,11 +3584,19 @@ function renderArtistPriceMovementHtml(artist, rows, moves, guideHref) {
   return `<section class="nested-panel" aria-labelledby="artistPriceDataTitle"><h2 id="artistPriceDataTitle">Last ${PRICE_MOVE_WINDOW_DAYS} days</h2><p>${escapeHtml(parts.join(" "))}<span class="muted">${escapeHtml(" Same-site listed prices, not a forecast.")}</span>${guide}</p></section>`;
 }
 
+// Visible links to the Atom feeds (functions/_feeds.js), for fan sites, bots and feed readers.
+function renderFeedFollowHtml(links) {
+  return `<p class="disclosure-note feed-follow" data-feed-follow>Follow in any feed reader: ${links
+    .map(([label, href]) => `<a class="text-link" href="${href}" type="application/atom+xml" rel="alternate">${escapeHtml(label)}</a>`)
+    .join(" · ")}</p>`;
+}
+
 function renderArtistExtraContentHtml(model, events, artist, lowestByShowId, related = []) {
   const inner = [
     renderArtistTourSummariesHtml(model.tours, artist),
     renderArtistLocationLinksHtml(events, artist, lowestByShowId),
-    renderRelatedArtistsHtml(related, artist)
+    renderRelatedArtistsHtml(related, artist),
+    artist?.slug ? renderFeedFollowHtml([[`${artist.name} price drops`, `/feeds/artists/${artist.slug}/price-drops.xml`], [`${artist.name} on-sales`, `/feeds/artists/${artist.slug}/on-sale.xml`]]) : ""
   ].join("");
   return `<div data-artist-extra-content>${inner}</div>`;
 }
@@ -6826,7 +6834,7 @@ export function renderOnsaleCalendarBody(route) {
     : "";
   return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${route.thisWeekHtml || ""}${route.playingSoonHtml || ""}${route.onsalePriceHtml || ""}${presaleHtml}<section aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p>Before its on-sale time, a date's artist page shows the time and no Ticketmaster button. Resale sites can list tickets earlier, and those listings can sit above face value.</p>${upcomingHtml}</section>${recentHtml}${collapsedGroupHtml(
+  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${renderFeedFollowHtml([["Follow new on-sales", "/feeds/on-sale.xml"]])}${route.thisWeekHtml || ""}${route.playingSoonHtml || ""}${route.onsalePriceHtml || ""}${presaleHtml}<section aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p>Before its on-sale time, a date's artist page shows the time and no Ticketmaster button. Resale sites can list tickets earlier, and those listings can sit above face value.</p>${upcomingHtml}</section>${recentHtml}${collapsedGroupHtml(
     "About this calendar",
     `<section class="nested-panel"><h2>Where these times come from</h2><div class="card-grid"><article class="info-card"><h3>Ticketmaster's public on-sale</h3><p>Each time is the public on-sale Ticketmaster lists for that exact date, carried on the same reviewed event record the artist page uses. Nothing is estimated.</p></article><article class="info-card"><h3>Presales from Ticketmaster</h3><p>Fan-club, card and venue presales are listed where Ticketmaster's record for a date names them, with their start and end times. Codes are never shown: they come from the artist, the card issuer or the venue.</p></article><article class="info-card"><h3>Times can change</h3><p>Promoters move on-sales. Confirm the time on Ticketmaster before the sale, and be signed in and ready a few minutes early.</p></article></div><div class="mini-link-grid">${anchor(
       "How to prepare for a ticket on-sale",
@@ -7027,7 +7035,7 @@ export function renderPriceMoversBody(route) {
     route
   )}<h1 id="priceMoversTitle">Ticket price drops this week</h1><p class="lead">${escapeHtml(
     "Shows where a ticket site's lowest listed price has fallen over the last week, with the exact prices and when they were checked."
-  )}</p>${body}${collapsedGroupHtml(
+  )}</p>${renderFeedFollowHtml([["Follow price drops", "/feeds/price-drops.xml"]])}${body}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell can rise again, and listings can sell out.</li><li><strong>It is the lowest listed price on one site, not a checkout total.</strong> Fees, delivery and seat location differ by listing. The ticket site confirms the final price.</li><li><strong>Sites are not ranked.</strong> A drop on one site says nothing about another site's price.</li><li><strong>Only tracked shows and sites are covered.</strong> A show missing here may simply have had no qualifying fall.</li></ul></section>`
   )}<div class="action-row">${anchor("My shows", MY_SHOWS_PATH, "button button-secondary")}${anchor("Is it worth waiting?", WORTH_WAITING_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;

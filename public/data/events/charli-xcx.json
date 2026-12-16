@@ -958,7 +958,7 @@
         "event_id": "8259353",
         "url": "https://www.ticketnetwork.com/en/p/8259353",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1047,7 +1047,7 @@
         "event_id": "8267813",
         "url": "https://www.ticketnetwork.com/en/p/8267813",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1125,7 +1125,7 @@
         "event_id": "8272391",
         "url": "https://www.ticketnetwork.com/en/p/8272391",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1196,7 +1196,7 @@
         "event_id": "8267859",
         "url": "https://www.ticketnetwork.com/en/p/8267859",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1352,6 +1352,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8267812",
+        "url": "https://www.ticketnetwork.com/en/p/8267812",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kuOvP1bGACPxIo",
@@ -1361,6 +1368,7 @@
       "DF CONCERTS LIMITED",
       "SCOTTISH EVENT CAMPUS LIMITED"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8267812"
   }
 ]

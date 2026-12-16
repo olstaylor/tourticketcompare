@@ -2557,7 +2557,7 @@
     "ticketmaster_event_id": "0D0065889CF45001",
     "ticketmaster_url": "https://www.ticketmaster.com/rod-stewart-hollywood-florida-03-13-2027/event/0D0065889CF45001",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rod-stewart-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-3-13-2027/production/8046075",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rod-stewart-hollywood-florida-03-13-2027/event/0D0065889CF45001",
     "last_verified_at": "2026-12-14",
@@ -2579,11 +2579,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8046075,
+        "url": "https://www.vividseats.com/rod-stewart-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-3-13-2027/production/8046075",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

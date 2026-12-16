@@ -2520,7 +2520,7 @@
     "ticketmaster_event_id": "3B00658BF3F77C8A",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-25-2027/production/8041673",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
     "last_verified_at": "2026-12-14",
@@ -2542,11 +2542,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041673,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-25-2027/production/8041673",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2636,7 +2636,7 @@
     "ticketmaster_event_id": "3B00658BF3FD7C90",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-26-2027/production/8041675",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
     "last_verified_at": "2026-12-14",
@@ -2658,11 +2658,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041675,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-26-2027/production/8041675",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

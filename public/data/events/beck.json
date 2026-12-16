@@ -670,7 +670,7 @@
         "event_id": 7999142,
         "url": "https://www.vividseats.com/beck-tickets-albany-palace-theatre-albany-4-15-2027/production/7999142",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -750,7 +750,7 @@
         "event_id": 7999326,
         "url": "https://www.vividseats.com/beck-tickets-wallingford-toyota-oakdale-theatre-4-18-2027--concerts-alternative/production/7999326",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -831,7 +831,7 @@
         "event_id": 7999196,
         "url": "https://www.vividseats.com/beck-tickets-columbus-wexner-center-for-the-arts---mershon-auditorium-4-21-2027--concerts-alternative/production/7999196",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -977,7 +977,7 @@
         "event_id": 7999208,
         "url": "https://www.vividseats.com/beck-tickets-indianapolis-murat-theatre-at-old-national-centre-4-24-2027--concerts-alternative/production/7999208",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1057,7 +1057,7 @@
         "event_id": 7999158,
         "url": "https://www.vividseats.com/beck-tickets-cincinnati-andrew-j-brady-music-center-4-25-2027/production/7999158",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1212,7 +1212,7 @@
         "event_id": 7999260,
         "url": "https://www.vividseats.com/beck-tickets-dallas-music-hall-at-fair-park-5-2-2027--concerts-alternative/production/7999260",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1293,7 +1293,7 @@
         "event_id": 7999272,
         "url": "https://www.vividseats.com/beck-tickets-phoenix-arizona-financial-theatre-5-6-2027--concerts-alternative/production/7999272",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1374,7 +1374,7 @@
         "event_id": 7999276,
         "url": "https://www.vividseats.com/beck-tickets-las-vegas-fontainebleau-las-vegas-5-7-2027--concerts-alternative/production/7999276",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1455,7 +1455,7 @@
         "event_id": 7999310,
         "url": "https://www.vividseats.com/beck-tickets-hollywood-dolby-theatre-5-8-2027--concerts-alternative/production/7999310",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-16",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1779,7 +1779,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAsqA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
     "seatgeek_url": "https://seatgeek.com/beck-tickets/montreal-canada-place-des-arts-2027-04-19-7-30-pm/concert/19036459",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-montreal-place-des-arts---salle-wilfrid-pelletier-4-19-2027--concerts-alternative/production/7999314",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsqA",
     "last_verified_at": "2026-12-14",
@@ -1801,11 +1801,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999314,
+        "url": "https://www.vividseats.com/beck-tickets-montreal-place-des-arts---salle-wilfrid-pelletier-4-19-2027--concerts-alternative/production/7999314",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

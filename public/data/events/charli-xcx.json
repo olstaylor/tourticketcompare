@@ -1318,7 +1318,7 @@
     "ticketmaster_event_id": "360065298E962A11",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/charli-xcx-tickets-glasgow-ovo-hydro-2-15-2027--concerts-pop/production/7552865",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-glasgow-15-02-2027/event/360065298E962A11",
     "last_verified_at": "2026-12-16",
@@ -1340,11 +1340,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7552865,
+        "url": "https://www.vividseats.com/charli-xcx-tickets-glasgow-ovo-hydro-2-15-2027--concerts-pop/production/7552865",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

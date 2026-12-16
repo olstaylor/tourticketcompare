@@ -696,7 +696,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk74M",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk74M",
     "seatgeek_url": "https://seatgeek.com/nebraskaland-days-festival-tickets/north-platte-nebraska-wild-west-arena-2027-06-25-7-pm/concert/18809938",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/nebraskaland-days-festival-tickets-north-platte-nebraskaland-grounds---wild-west-arena-6-25-2027--concerts-music-festivals/production/7795117",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk74M",
     "last_verified_at": null,
@@ -718,11 +718,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7795117,
+        "url": "https://www.vividseats.com/nebraskaland-days-festival-tickets-north-platte-nebraskaland-grounds---wild-west-arena-6-25-2027--concerts-music-festivals/production/7795117",
+        "verified": true,
+        "last_verified_at": "2026-12-16",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

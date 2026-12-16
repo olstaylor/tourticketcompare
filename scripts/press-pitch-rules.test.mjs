@@ -31,3 +31,7 @@ assert.equal(mail.from, "TTC data desk <hello@tourticketcompare.com>");
 assert.ok(mail.headers["List-Unsubscribe"].includes("STOP"));
 assert.ok(mail.text.includes("TTC data desk") && !/ollie/i.test(mail.text));
 console.log("press-pitch-rules tests passed");
+
+const named = buildEmail(item(), { from: "TourTicketCompare <alerts@tourticketcompare.com>", replyTo: "o@example.com", postalAddress: "1 Test Street" });
+assert.equal(named.from, "TTC data desk <alerts@tourticketcompare.com>");
+assert.equal(named.headers["List-Unsubscribe"], "<mailto:alerts@tourticketcompare.com?subject=STOP>");

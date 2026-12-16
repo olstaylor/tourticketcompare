@@ -4,7 +4,7 @@
 //
 //   node scripts/send-press-pitches.mjs --queue q.json --dnc do-not-contact.md --suppress optouts.txt --log sent-log.jsonl [--send] [--max 1]
 //
-// Env for --send: RESEND_API_KEY, PITCH_FROM (address on a Resend-verified domain), PITCH_REPLY_TO (owner inbox), ALERT_POSTAL_ADDRESS (footer).
+// Env for --send: RESEND_API_KEY, ALERT_EMAIL_FROM (address on a Resend-verified domain), ALERT_REPLY_TO (owner inbox), ALERT_POSTAL_ADDRESS (footer).
 // Queue, lists and log stay in the project folder, not the repository (they hold journalists' addresses).
 import { readFile, appendFile } from "node:fs/promises";
 import { buildEmail, checkPitch, parseList } from "./lib/press-pitch-rules.mjs";
@@ -23,8 +23,8 @@ const queue = JSON.parse(await read(args.queue, "[]"));
 const dnc = parseList((await read(args.dnc)).split("\n").filter((l) => !/^(#|Never pitch|Also|If unsure)/.test(l)).join("\n"));
 const suppressed = parseList(await read(args.suppress));
 const log = (await read(args.log)).split("\n").filter(Boolean).map((l) => JSON.parse(l));
-const { RESEND_API_KEY: key, PITCH_FROM: from, PITCH_REPLY_TO: replyTo, ALERT_POSTAL_ADDRESS: postalAddress } = process.env;
-if (args.send && !(key && from && replyTo && postalAddress)) throw new Error("--send needs RESEND_API_KEY, PITCH_FROM, PITCH_REPLY_TO and ALERT_POSTAL_ADDRESS");
+const { RESEND_API_KEY: key, ALERT_EMAIL_FROM: from, ALERT_REPLY_TO: replyTo, ALERT_POSTAL_ADDRESS: postalAddress } = process.env;
+if (args.send && !(key && from && replyTo && postalAddress)) throw new Error("--send needs RESEND_API_KEY, ALERT_EMAIL_FROM, ALERT_REPLY_TO and ALERT_POSTAL_ADDRESS");
 
 let sentNow = 0;
 for (const item of queue) {

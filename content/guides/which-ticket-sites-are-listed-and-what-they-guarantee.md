@@ -46,6 +46,22 @@ sources:
 
 None of these guarantees covers a change of plans, buying the wrong date, or paying more than face value. For detail on each, see [Is SeatGeek legit?](/guides/is-seatgeek-legit), [Is Vivid Seats legit?](/guides/is-vivid-seats-legit), [Is TicketNetwork legit?](/guides/is-ticketnetwork-legit), [Is Ticket Liquidator legit?](/guides/is-ticket-liquidator-legit) and [StubHub International explained](/guides/stubhub-international-explained).
 
+## How to choose a seller for your show
+
+The table above covers what each site publishes. These are the checks that decide which site suits one particular show, and what TourTicketCompare can and cannot confirm for each.
+
+| Check | What to look at | What TourTicketCompare confirms |
+|---|---|---|
+| Same event | Date, venue and event name match on both sites | The link goes to the page for that artist, date and venue, or the button is withheld |
+| Same seats | Section, row and quantity match | Nothing. Seat-level listings are not compared here |
+| Price | The final order total in one currency | A listed price with its currency and the time it was captured. Not a checkout total |
+| Fees | Whether fees, taxes and delivery are in the total shown | Not confirmed. Check at checkout |
+| Delivery | The delivery method and timing named on the listing | Not confirmed. It varies by listing and by venue |
+| Protection | The guarantee on the site, and whether it covers cancelled and postponed shows | What each site publishes, in the table above. The terms at checkout govern |
+| Which site | For StubHub, whether the listing is StubHub International | Every StubHub button here is a StubHub International link |
+
+If two sites are close on the order total, choose on delivery timing and the terms you are more comfortable with. A listed price on one site next to a listed price on another does not show which is cheaper after fees.
+
 ## How links are checked
 
 A ticket button appears only when its destination has been confirmed as the page for that artist, date and venue. If it cannot be confirmed, the button is withheld. The site does not sell tickets, handle orders or issue refunds. For a purchase or refund, contact the seller named on your confirmation email.

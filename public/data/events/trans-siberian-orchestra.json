@@ -2380,7 +2380,7 @@
     "tour_name": "The Ghosts of Christmas Eve – 30th Anniversary Winter Tour",
     "ticketmaster_event_id": "0100651CDD7E5A42",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlottesville-virginia-12-16-2026/event/0100651CDD7E5A42",
-    "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/charlottesville-virginia-john-paul-jones-arena-2026-12-16-7-30-pm/concert/18573461",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-charlottesville-john-paul-jones-arena-12-16-2026--concerts-world-music/production/7536731",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-charlottesville-virginia-12-16-2026/event/0100651CDD7E5A42",
@@ -2396,11 +2396,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18573461,
-        "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/charlottesville-virginia-john-paul-jones-arena-2026-12-16-7-30-pm/concert/18573461",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7536731,
@@ -2453,7 +2453,7 @@
     "tour_name": "The Ghosts of Christmas Eve – 30th Anniversary Winter Tour",
     "ticketmaster_event_id": "2000651393381D8C",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-birmingham-alabama-12-16-2026/event/2000651393381D8C",
-    "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2026-12-16-7-pm/concert/18573466",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-birmingham-legacy-arena-at-the-bjcc-12-16-2026/production/7536607",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-birmingham-alabama-12-16-2026/event/2000651393381D8C",
@@ -2469,11 +2469,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18573466,
-        "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2026-12-16-7-pm/concert/18573466",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7536607,
@@ -2555,7 +2555,7 @@
         "event_id": 18573467,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/jacksonville-florida-vystar-veterans-memorial-arena-2026-12-17-7-pm/concert/18573467",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2629,7 +2629,7 @@
         "event_id": 18573470,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/albany-new-york-mvp-arena-2026-12-17-7-30-pm/concert/18573470",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2700,7 +2700,7 @@
         "event_id": 18573472,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/hershey-pennsylvania-giant-center-2026-12-18-3-pm/concert/18573472",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2781,7 +2781,7 @@
         "event_id": 18410573,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/sunrise-florida-amerant-bank-arena-2026-12-18-7-pm/concert/18410573",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2862,7 +2862,7 @@
         "event_id": 18573474,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/orlando-florida-kia-center-2026-12-19-2-30-pm/concert/18573474",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2935,7 +2935,7 @@
         "event_id": 18573477,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/pittsburgh-pennsylvania-ppg-paints-arena-2026-12-19-2-30-pm/concert/18573477",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3009,7 +3009,7 @@
         "event_id": 18573484,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/philadelphia-pennsylvania-xfinity-mobile-arena-2026-12-20-3-pm/concert/18573484",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3082,7 +3082,7 @@
         "event_id": 18573485,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/tampa-florida-benchmark-international-arena-2026-12-20-3-pm/concert/18573485",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3155,7 +3155,7 @@
         "event_id": 18368862,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/cleveland-ohio-rocket-arena-2026-12-22-3-pm/concert/18368862",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3228,7 +3228,7 @@
         "event_id": 18573492,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/indianapolis-indiana-gainbridge-fieldhouse-2026-12-22-3-pm/concert/18573492",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3302,7 +3302,7 @@
         "event_id": 18573495,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/detroit-michigan-little-caesars-arena-2026-12-23-3-pm/concert/18573495",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3375,7 +3375,7 @@
         "event_id": 18573496,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/rosemont-illinois-allstate-arena-2026-12-23-2-45-pm/concert/18573496",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3456,7 +3456,7 @@
         "event_id": 18573503,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/newark-new-jersey-prudential-center-2026-12-26-3-pm/concert/18573503",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3526,7 +3526,7 @@
         "event_id": 18573505,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/milwaukee-wisconsin-fiserv-forum-2026-12-26-3-pm/concert/18573505",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3601,7 +3601,7 @@
         "event_id": 18573509,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/washington-district-of-columbia-capital-one-arena-2026-12-27-3-pm/concert/18573509",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3682,7 +3682,7 @@
         "event_id": 18573514,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/minneapolis-minnesota-target-center-2026-12-27-3-pm/concert/18573514",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3909,7 +3909,7 @@
         "event_id": 18573520,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/toronto-canada-scotiabank-arena-2026-12-29-3-pm/concert/18573520",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3970,7 +3970,7 @@
         "event_id": 18573521,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {

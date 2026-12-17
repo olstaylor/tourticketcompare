@@ -660,7 +660,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0500651BA0706A1F",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-indianapolis-indiana-12-16-2026/event/0500651BA0706A1F",
-    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2026-12-16-7-pm/concert/18543195",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-indianapolis-murat-theatre-at-old-national-centre-12-16-2026/production/7491170",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-indianapolis-indiana-12-16-2026/event/0500651BA0706A1F",
@@ -676,11 +676,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18543195,
-        "url": "https://seatgeek.com/chris-tomlin-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2026-12-16-7-pm/concert/18543195",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7491170,
@@ -753,7 +753,7 @@
         "event_id": 18549322,
         "url": "https://seatgeek.com/chris-tomlin-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2026-12-17-7-pm/concert/18549322",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -823,7 +823,7 @@
         "event_id": 18542963,
         "url": "https://seatgeek.com/chris-tomlin-tickets/cincinnati-ohio-taft-theatre-2026-12-18-7-pm/concert/18542963",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {

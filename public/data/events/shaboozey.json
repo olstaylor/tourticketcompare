@@ -88,7 +88,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAkdjM",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/shaboozey-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-06-3-30-pm/concert/18796257",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
@@ -104,11 +104,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18796257,
+        "url": "https://seatgeek.com/shaboozey-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-06-3-30-pm/concert/18796257",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

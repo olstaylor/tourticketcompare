@@ -1036,7 +1036,7 @@
         "event_id": 19007287,
         "url": "https://seatgeek.com/foo-fighters-tickets/kansas-city-missouri-kauffman-stadium-2027-05-14-5-30-pm/concert/19007287",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1118,7 +1118,7 @@
         "event_id": 19007290,
         "url": "https://seatgeek.com/foo-fighters-tickets/minneapolis-minnesota-target-field-2027-05-19-5-30-pm/concert/19007290",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1200,7 +1200,7 @@
         "event_id": 19007289,
         "url": "https://seatgeek.com/foo-fighters-tickets/houston-texas-daikin-park-2027-05-22-5-30-pm/concert/19007289",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1282,7 +1282,7 @@
         "event_id": 19007294,
         "url": "https://seatgeek.com/foo-fighters-tickets/atlanta-georgia-truist-park-2027-05-24-5-30-pm/concert/19007294",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2139,7 +2139,7 @@
         "event_id": 18778332,
         "url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -1967,7 +1967,7 @@
     "city": "Brisbane",
     "country": "Australia",
     "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-19T09:00:00Z",
+    "datetime_iso": "2027-09-18T09:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "130065558E0E302E",
     "ticketmaster_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
@@ -1975,7 +1975,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2015,7 +2015,10 @@
       "FRONTIER TOURING COMPANY"
     ],
     "legal_age_enforced": true,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-01-19T09:00:00Z",
+    "previous_start_timezone": "Australia/Brisbane"
   },
   {
     "id": "tm-dinosaur-jr-2027-auckland-1a0zk4fgkei-ffe",
@@ -2284,7 +2287,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2319,6 +2322,8 @@
     },
     "ticketmaster_discovery_event_id": "1Ae8Z_bGkXw_fob",
     "timezone": "Pacific/Auckland",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Rock"
   }
 ]

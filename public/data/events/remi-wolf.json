@@ -2445,5 +2445,58 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8383030/Remi-Wolf-tickets-Tue-May-4-2027-The-Van-Buren",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383030",
     "stubhub_international_url": "https://www.stubhub.ie/remi-wolf-phoenix-tickets-5-4-2027/event/107690522"
+  },
+  {
+    "id": "tm-remi-wolf-2027-portland-z7r9jz1aakk-a",
+    "artist_slug": "remi-wolf",
+    "artist_name": "Remi Wolf",
+    "event_name": "Remi Wolf",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-24T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkk-a",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkk-a",
+        "discovery_event_id": "Z7r9jZ1AAkk-a",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkk-a",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

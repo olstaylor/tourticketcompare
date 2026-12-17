@@ -323,6 +323,61 @@ const text = (html) =>
 
 const GUIDE_PATH = "/artists/oasis/ticket-prices";
 
+// An answer to a recent-drop query must name its observation times and sample,
+// preserve missing history as unknown, and say the same thing in HTML and FAQ
+// data. It must never turn another seller's change into the displayed change.
+{
+  const answerFor = (page, name = "Oasis") => {
+    const nodes = [...page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap((match) => {
+        const parsed = JSON.parse(match[1]);
+        return parsed["@graph"] || [parsed];
+      });
+    const faq = nodes.find((node) => node["@type"] === "FAQPage");
+    const answer = faq?.mainEntity?.find((entry) => entry.name === `Have ${name} ticket prices dropped recently?`)?.acceptedAnswer?.text || "";
+    assert(Boolean(answer) && text(page.main).includes(text(answer)), "the recent-drop answer is identical in visible copy and FAQ data");
+    return answer;
+  };
+  const page = await render(GUIDE_PATH);
+  const answer = answerFor(page);
+  assert(answer.includes("2 of the 2 priced Oasis dates") && answer.includes("1 lower and 1 higher"), "the answer uses priced dates, not all tracked shows, as its denominator");
+  assert(answer.includes("Listed prices checked Aug 9, 2026, 9:00 AM UTC"), "the summary carries the actual price-capture time");
+  assert(answer.includes("same date, ticket site and currency") && answer.includes("not a comparison with the price exactly 30 days earlier"), "latest recorded changes cannot be mistaken for a fixed-period or cross-seller comparison");
+  const section = page.main.match(/<section[^>]*aria-labelledby="priceGuideMovesTitle"[\s\S]*?<\/section>/)?.[0] || "";
+  assert(text(section).includes(text(answer)), "the movement section and FAQ share the full dated answer");
+  const artistAnswer = answerFor(await render("/artists/oasis"));
+  assert(artistAnswer === answer, "the artist board and its price guide use the same movement evidence");
+  for (const [slug, name] of [["eagles", "Eagles"], ["katseye", "KATSEYE"]]) {
+    const artistEvents = EVENTS.map((show) => ({ ...show, artist_slug: slug, artist_name: name, event_name: `${name}: Fixture Tour` }));
+    const artistPage = await render(`/artists/${slug}`, { withDb: true, events: artistEvents });
+    const artistAnswer = answerFor(artistPage, name);
+    assert(artistPage.status === 200 && artistAnswer.includes(`2 of the 2 priced ${name} dates`) && artistAnswer.includes("1 lower and 1 higher"), "a focus artist can answer recent-drop queries on its own board without needing a price-guide route");
+  }
+
+  const partial = answerFor(await render(GUIDE_PATH, { withDb: true, dbOptions: { historyRows: HISTORY_ROWS.filter((row) => row.event_id === "pg-man-1") } }));
+  assert(partial.includes("1 of the 2 priced Oasis dates") && partial.includes("1 lower and 0 higher"), "a partially covered sample counts only the known move");
+  assert(partial.includes("The other 1 date has no qualifying change to show") && partial.includes("history may be missing or unchanged"), "an uncovered priced date is not silently counted as unchanged");
+
+  const differentChecks = PRICE_ROWS.map((row) => row.event_id === "pg-lon-1" ? { ...row, verified_at: "2026-08-09T10:00:00Z" } : row);
+  const ranged = answerFor(await render(GUIDE_PATH, { withDb: true, dbOptions: { priceRows: differentChecks } }));
+  assert(ranged.includes("between Aug 9, 2026, 9:00 AM UTC and Aug 9, 2026, 10:00 AM UTC"), "different capture times stay a range rather than one invented common check time");
+
+  for (const dbOptions of [{ historyRows: [] }, { historyFails: true }]) {
+    const unknown = answerFor(await render(GUIDE_PATH, { withDb: true, dbOptions }));
+    assert(unknown.includes("No recent price move can be shown") && !unknown.includes("0 lower and 0 higher"), "absent and failed history both produce unknown movement, never measured zero");
+  }
+  const otherSeller = [
+    { event_id: "pg-man-1", provider: "ticketnetwork", currency: "GBP", low_price: 210, observed_at: "2026-08-05T09:00:00Z" },
+    { event_id: "pg-man-1", provider: "ticketnetwork", currency: "GBP", low_price: 300, observed_at: "2026-08-01T09:00:00Z" }
+  ];
+  assert(answerFor(await render(GUIDE_PATH, { withDb: true, dbOptions: { historyRows: otherSeller } })).includes("No recent price move can be shown"), "a cheaper currently displayed seller cannot inherit another seller's fall");
+
+  for (const priceRows of [[], PRICE_ROWS.map((row) => ({ ...row, expires_at: "2026-08-08T09:00:00Z" }))]) {
+    const hidden = answerFor(await render(GUIDE_PATH, { withDb: true, dbOptions: { priceRows } }));
+    assert(hidden.startsWith("Without a usable listed resale price") && !hidden.includes("Listed prices checked"), "missing or expired prices withhold the movement answer and its timestamp");
+  }
+}
+
 // The Lizzy artist winner receives price queries even when its next few dates
 // have no snapshot. Reuse the guide's chronological answer above the board.
 {

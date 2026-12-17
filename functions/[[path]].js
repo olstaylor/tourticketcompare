@@ -3381,15 +3381,32 @@ function artistBoardModel(route, events, env) {
   // the last run's cities and venues are real, useful context for a fan
   // waiting on the next one. Never shown beside upcoming dates.
   const pastShows = shows.length ? [] : recentPastShowsForArtist(events, artist.slug, RECENT_PAST_SHOW_LIMIT);
+  const priceAnswer = deriveCityDatePrices(shows, {
+    ctaSpecsFor: (show) => isIndexableArtist ? serverShowCtaSpecs(show, availability) : [],
+    wasChecked: pricesWereChecked
+  });
+  const moveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
+  const priceMoves = priceAnswer.rows
+    .filter((row) => row.lowest)
+    .map((row) => derivePriceMove(row.lowest, moveSeries.get(`${row.showId}|${row.lowest.provider}`) || []))
+    .filter(Boolean);
+  const content = buildArtistContentModel(artist, shows, {
+    formatDate: (iso, timezone) => formatShowDateServer(iso, timezone),
+    formatShortDate: (iso, timezone) => formatShortDateServer(iso, timezone),
+    relativeDay: (iso, timezone) => relativeShowDay(iso, timezone),
+    pastShowCount: pastShows.length
+  });
+  if (isIndexableArtist && shows.length) {
+    const question = `Have ${artist.name} ticket prices dropped recently?`;
+    content.faq = content.faq.filter(([existing]) => existing !== question);
+    content.faq.push([question, priceGuideMovementAnswer(artist, priceAnswer, priceMoves).answer]);
+  }
   const model = {
     shows,
     pastShows,
-    content: buildArtistContentModel(artist, shows, {
-      formatDate: (iso, timezone) => formatShowDateServer(iso, timezone),
-      formatShortDate: (iso, timezone) => formatShortDateServer(iso, timezone),
-      relativeDay: (iso, timezone) => relativeShowDay(iso, timezone),
-      pastShowCount: pastShows.length
-    })
+    content,
+    priceAnswer,
+    priceMoves
   };
   ARTIST_BOARD_MODELS.set(route, model);
   return model;
@@ -4311,17 +4328,43 @@ function renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, indexab
 // Latest recorded moves, newest change first. Ordered by when the price moved,
 // never by the price itself, and each line is one date on one provider.
 const PRICE_GUIDE_MOVES_SHOWN = 8;
-function renderPriceGuideMoves(artist, moves, pricedRowCount, guideShowsById) {
+// One dated answer for the movement section, summary card and FAQ. Counts use
+// the same currently displayable lane as each date's lowest-price button. A
+// missing change is unknown, not a claim that the price stayed the same.
+function priceGuideMovementAnswer(artist, priceAnswer, moves) {
+  const priced = priceAnswer.rows.filter((row) => row.lowest);
+  if (!priced.length) {
+    const answer = "Without a usable listed resale price on this page, the recorded history cannot establish whether these ticket prices have dropped recently.";
+    return { summary: answer, checkedLabel: "", answer };
+  }
+  const checks = priced.map((row) => Date.parse(row.lowest.fetchedAt)).filter(Number.isFinite).sort((a, b) => a - b);
+  const first = checks.length ? formatServerSnapshotTime(checks[0]) : "";
+  const last = checks.length ? formatServerSnapshotTime(checks.at(-1)) : "";
+  const checkedLabel = first && last
+    ? `Listed prices checked ${first === last ? first : `between ${first} and ${last}`}.`
+    : "";
+  const down = moves.filter((move) => move.direction === "down").length;
+  const summary = moves.length
+    ? `${moves.length} of the ${priced.length} priced ${artist.name} ${priced.length === 1 ? "date" : "dates"} ${moves.length === 1 ? "has" : "have"} a recorded change in the last ${PRICE_MOVE_WINDOW_DAYS} days: ${down} lower and ${moves.length - down} higher.`
+    : `No recent price move can be shown from the recorded history for the ${priced.length} priced ${artist.name} ${priced.length === 1 ? "date" : "dates"}.`;
+  const missing = priced.length - moves.length;
+  const uncoveredDates = missing === priced.length
+    ? (priced.length === 1 ? "This date has" : "These dates have")
+    : `The other ${missing} ${missing === 1 ? "date has" : "dates have"}`;
+  const coverage = missing
+    ? `${uncoveredDates} no qualifying change to show; history may be missing or unchanged. This does not establish that prices stayed the same.`
+    : "";
+  const basis = `Each date is counted once, using the latest recorded change on the ticket site now showing its lowest listed price. Each comparison keeps the same date, ticket site and currency. This is not a comparison with the price exactly ${PRICE_MOVE_WINDOW_DAYS} days earlier, or a forecast.`;
+  return { summary, checkedLabel, answer: [summary, checkedLabel, coverage, basis].filter(Boolean).join(" ") };
+}
+
+function renderPriceGuideMoves(artist, moves, pricedRowCount, guideShowsById, movementAnswer) {
   if (!pricedRowCount) return "";
   const heading = `<h2 id="priceGuideMovesTitle">How ${escapeHtml(artist.name)} resale prices have moved</h2>`;
   if (!moves.length) {
-    return `<section class="nested-panel" aria-labelledby="priceGuideMovesTitle">${heading}<p>No recent price move can be shown from the recorded history for the prices above. History may be missing or unchanged; this does not mean prices have stayed the same.</p></section>`;
+    return `<section class="nested-panel" aria-labelledby="priceGuideMovesTitle">${heading}<p>${escapeHtml(movementAnswer.answer)}</p></section>`;
   }
-  const down = moves.filter((move) => move.direction === "down").length;
-  const up = moves.length - down;
-  const summary = `${moves.length} of the ${pricedRowCount} ${
-    pricedRowCount === 1 ? "date" : "dates"
-  } showing a price have a recorded change in the last ${PRICE_MOVE_WINDOW_DAYS} days: ${down} lower and ${up} higher than that ticket site's previous recorded figure for the same date.`;
+  const summary = movementAnswer.answer;
   const items = [...moves]
     .sort((a, b) => Date.parse(b.changedAt) - Date.parse(a.changedAt))
     .slice(0, PRICE_GUIDE_MOVES_SHOWN)
@@ -4405,8 +4448,9 @@ function derivePriceGuideView(route, events, env) {
     : "";
 
   const nextOnsale = guide.nextOnsaleAt ? formatServerSnapshotTime(guide.nextOnsaleAt) : "";
+  const movementAnswer = priceGuideMovementAnswer(artist, priceAnswer, moves);
   return {
-    cheapestAnswer, priceAnswer, rowById, lowByShowId, moves, linkCounts, range, artistHref, checkedCount, currentAnswer, guideShowsById, nextOnsale,
+    cheapestAnswer, priceAnswer, rowById, lowByShowId, moves, movementAnswer, linkCounts, range, artistHref, checkedCount, currentAnswer, guideShowsById, nextOnsale,
     shows, availability: { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }
   };
 }
@@ -4440,11 +4484,12 @@ function priceGuideFaqEntries(route, view) {
     `Are ${name} resale tickets more than face value?`,
     `Sometimes, but not always. Face value is the price the organiser sets in the official sale. A resale price is set by the seller and can be higher or lower than face value. This page shows resale listings only and doesn't print face value.`
   ]);
-  const moveSentence = view.moves.length
-    ? (() => {
-        const down = view.moves.filter((move) => move.direction === "down").length;
-        return ` Across the ${name} dates showing a price, ${view.moves.length} have a recorded change in the last ${PRICE_MOVE_WINDOW_DAYS} days: ${down} lower and ${view.moves.length - down} higher.`;
-      })()
+  entries.push([
+    `Have ${name} ticket prices dropped recently?`,
+    view.movementAnswer.answer
+  ]);
+  const moveSentence = view.priceAnswer.pricedRowCount
+    ? ` ${[view.movementAnswer.summary, view.movementAnswer.checkedLabel].filter(Boolean).join(" ")}`
     : "";
   entries.push([
     `When is the best time to buy ${name} tickets?`,
@@ -4550,12 +4595,7 @@ function renderPriceGuideBody(route, events, env) {
     ],
     [
       "Recent price changes",
-      moves.length
-        ? (() => {
-            const down = moves.filter((move) => move.direction === "down").length;
-            return `${moves.length} ${moves.length === 1 ? "date has" : "dates have"} a price change in the last ${PRICE_MOVE_WINDOW_DAYS} days: ${down} down, ${moves.length - down} up.`;
-          })()
-        : "No price changes to show yet."
+      [view.movementAnswer.summary, view.movementAnswer.checkedLabel].filter(Boolean).join(" ")
     ]
   ];
   // The summary sits straight after the lead (owner review, 2026-10-06): a
@@ -4595,7 +4635,7 @@ function renderPriceGuideBody(route, events, env) {
     `Find your city and date. Each row shows the lowest listed price and the site listing it. "Sites priced" is how many ticket sites had a price for that date.`
   )}</p>${renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, route.indexableCitySlugs || new Set())}</section>`;
 
-  const movesHtml = renderPriceGuideMoves(artist, moves, priceAnswer.pricedRowCount, guideShowsById);
+  const movesHtml = renderPriceGuideMoves(artist, moves, priceAnswer.pricedRowCount, guideShowsById, view.movementAnswer);
   const missingPricesHtml = `<section class="nested-panel" aria-labelledby="priceGuideMissingTitle"><h2 id="priceGuideMissingTitle">Why a date may have no displayed price</h2><p>Not every ticket site shares its prices with this site. A fresh, verified SeatGeek price may be shown with its source and check time, but Ticketmaster and Ticket Liquidator links don’t include a price here. Stale or unavailable prices are hidden rather than guessed, so a date with no displayed price can still have tickets. Use “Compare this show” to check that date on each site.</p></section>`;
 
   const linkItems = [...linkCounts.entries()]
@@ -9228,16 +9268,13 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       ? `<section class="nested-panel"><h2>Related guides</h2><p>How to compare prices, tell primary from resale, spot a scam, and pick your moment:</p><ul class="guide-link-list">${relatedGuideLinks}</ul></section>`
       : "";
     const isIndexableArtist = artist.indexing_status === "indexable_with_substantial_content";
-    const { shows, content: contentModel, pastShows } = artistBoardModel(route, events, env);
+    const { shows, content: contentModel, pastShows, priceAnswer: artistPriceData, priceMoves: artistMoves } = artistBoardModel(route, events, env);
     // Same-event lowest per date, reusing the artist-city derivation over the
     // whole board. onRequest already priced every one of these shows, so this
     // costs no extra query; the by-city link list uses it to name the next
     // date's price without ranking one city against another.
     const artistLowestByShowId = new Map(
-      deriveCityDatePrices(shows, {
-        ctaSpecsFor: (show) =>
-          serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability })
-      }).rows
+      artistPriceData.rows
         .filter((row) => row.lowest)
         .map((row) => [row.showId, row.lowest])
     );
@@ -9304,20 +9341,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // dates have a price, so it never reads as a bare "from <price>".
     const showCityById = new Map(shows.map((show) => [String(show.id || ""), show.city || ""]));
     const northAmericanIds = new Set(shows.filter((show) => isUsOrCanada(show.country)).map((show) => String(show.id || "")));
-    const cheapestRows = isIndexableArtist && shows.length
-      ? deriveCityDatePrices(shows, {
-          ctaSpecsFor: (show) => serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }),
-          wasChecked: pricesWereChecked
-        }).rows
-      : [];
+    const cheapestRows = artistPriceData.rows;
     const regionalRows = cheapestRows.filter((row) => northAmericanIds.has(row.showId));
     const ukIds = new Set(shows.filter((show) => isUkOrIreland(show.country)).map((show) => String(show.id || "")));
     const ukRows = cheapestRows.filter((row) => ukIds.has(row.showId));
-    const artistMoveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
-    const artistMoves = cheapestRows
-      .filter((row) => row.lowest)
-      .map((row) => derivePriceMove(row.lowest, artistMoveSeries.get(`${row.showId}|${row.lowest.provider}`) || []))
-      .filter(Boolean);
     const artistExtraContentHtml = renderArtistExtraContentHtml(
       contentModel,
       events,

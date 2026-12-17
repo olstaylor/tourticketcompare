@@ -697,11 +697,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8238843",
-        "url": "https://www.ticketnetwork.com/en/p/8238843",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8238843",
@@ -714,7 +714,7 @@
     "ticketmaster_discovery_event_id": "vv17fZ_oGkmOjkIL",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238843",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238843/Chris-Tomlin-tickets-Wed-Dec-16-2026-Murat-Theatre-at-Old-National-Centre",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -774,7 +774,7 @@
         "event_id": "8238949",
         "url": "https://www.ticketnetwork.com/en/p/8238949",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -844,7 +844,7 @@
         "event_id": "8238845",
         "url": "https://www.ticketnetwork.com/en/p/8238845",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -927,7 +927,7 @@
         "event_id": "7850295",
         "url": "https://www.ticketnetwork.com/en/p/7850295",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1000,7 +1000,7 @@
         "event_id": "8379101",
         "url": "https://www.ticketnetwork.com/en/p/8379101",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1131,12 +1131,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424035",
+        "url": "https://www.ticketnetwork.com/en/p/8424035",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b1U9jZe",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424035"
   },
   {
     "id": "tm-chris-tomlin-2027-knoxville-g5viz_bk10z0r",
@@ -1190,7 +1198,7 @@
         "event_id": "8410729",
         "url": "https://www.ticketnetwork.com/en/p/8410729",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

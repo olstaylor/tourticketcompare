@@ -1,9 +1,10 @@
 ---
-title: "Which US tours got cheaper on resale this month? December 2026"
-seo_title: "Tours that got cheaper: Dec 2026"
+title: "Which US tours got cheaper? October to November 2026"
+seo_title: "US resale price changes to 19 Nov 2026"
 description: "Resale price falls stalled across 1,530 upcoming US concert dates in the month to 19 November 2026. Zach Bryan's 2027 dates fell most; Olivia Rodrigo's rose."
-summary: "TourTicketCompare compared the lowest listed resale price for 1,530 upcoming US concert dates in mid-October and mid-November 2026, each site against itself. Falls and rises were almost level, 1,246 to 1,162, after falls outnumbered rises two to one the month before. Zach Bryan, Stella Lefty and Jonas Brothers dates fell most; Fontaines D.C., Luke Combs and Olivia Rodrigo dates rose."
+summary: "Zach Bryan, Stella Lefty and Jonas Brothers dates had the largest falls in this US resale-price comparison, from 18 to 20 October to 17 to 19 November 2026. Across 1,530 dates, falls and rises were almost level: 1,246 to 1,162 site-and-date comparisons. These are historical readings, not December prices."
 date: 2026-11-20
+updated: 2026-12-17
 status: published
 tags:
   - tour-data
@@ -17,9 +18,13 @@ related_artists:
   - gracie-abrams
 ---
 
-TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both 18 to 20 October and 17 to 19 November 2026, and compared each one with itself a month earlier. That gave 3,220 comparisons across 1,530 dates by 93 artists. The lowest listed price was lower at 1,246 of them, higher at 1,162, and within 2% at the other 812. The typical move was 0%.
+Zach Bryan, Stella Lefty and Jonas Brothers dates had the largest falls among the tours meeting this report's coverage rules. The comparison is between 18 to 20 October and 17 to 19 November 2026; it does not measure December prices.
 
-That is a change from [last month's report](/blog/which-tours-got-cheaper-on-resale-november-2026), when falls outnumbered rises by about two to one. This month the market was roughly level, and Vivid Seats went the other way.
+For more recent changes, use [Is it worth waiting?](/is-it-worth-waiting), which states the dates being compared. For the latest listed price of a particular show, open the relevant artist's page and read the check time beside it.
+
+TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both observation windows, and compared each one with itself. That gave 3,220 comparisons across 1,530 dates by 93 artists. The lowest listed price was lower at 1,246 of them, higher at 1,162, and within 2% at the other 812. The typical move was 0%.
+
+That is a change from the [earlier October-to-November comparison](/blog/which-tours-got-cheaper-on-resale-november-2026), when falls outnumbered rises by about two to one. In this later comparison the tracked dates were roughly level, and Vivid Seats went the other way.
 
 ## Site by site
 
@@ -31,7 +36,7 @@ Each row compares one site only with its own listings a month earlier. Sites lis
 | TicketNetwork | 1,417 | 632 | 337 | 448 | -1.1% |
 | StubHub International | 545 | 234 | 207 | 104 | -0.3% |
 
-On Vivid Seats, rises outnumbered falls by about three to two. On TicketNetwork, falls outnumbered rises by about two to one. StubHub International was close to even. Last month all three sites showed more falls than rises.
+On Vivid Seats, rises outnumbered falls by about three to two. On TicketNetwork, falls outnumbered rises by about two to one. StubHub International was close to even. In the earlier comparison all three sites showed more falls than rises.
 
 ## The tours that got cheaper
 
@@ -62,17 +67,17 @@ Gracie Abrams dates, which run from December 2026 to March 2027, fell for a seco
 | [Luke Combs](/artists/luke-combs) | 10 | 2 | 18 | +8.0% |
 | [Olivia Rodrigo](/artists/olivia-rodrigo) | 28 | 22 | 50 | +5.8% |
 
-Olivia Rodrigo's 28 US dates, from December 2026 to March 2027, rose on Vivid Seats (a typical 8.1%) and StubHub International (5.8%) and was about level on TicketNetwork (0.6%). Across all sites the median lowest listed price was $366 in mid-October and $394 in mid-November. Last month her tour had no clear direction.
+Olivia Rodrigo's 28 US dates, from December 2026 to March 2027, rose on Vivid Seats (a typical 8.1%) and StubHub International (5.8%) and was about level on TicketNetwork (0.6%). Across all sites the median lowest listed price was $366 in mid-October and $394 in mid-November. In the earlier comparison her tour had no clear direction.
 
 ## Tours that did not make the list
 
-- **Greta Van Fleet**, last month's biggest faller at -43%, was flat this month: across 35 dates the typical move was 0%, with a median lowest listed price of $71 at both ends.
+- **Greta Van Fleet**, the earlier comparison's biggest faller at -43%, was flat in this comparison: across 35 dates the typical move was 0%, with a median lowest listed price of $71 at both ends.
 - **Nickelback**'s 30 dates moved in different directions on different sites: down 6.2% on TicketNetwork, up 7.8% on Vivid Seats and up 10.6% on StubHub International.
 - **Metallica**'s 23 dates had a typical move of -2.9%, below this report's 5% bar.
 
 ## What this does and doesn't say
 
-- **It is a record of one month, not a forecast.** A tour that fell this month can rise next month. Every date was a month closer to the show at the second reading, which is part of what this measures.
+- **It is a historical comparison, not a forecast.** A tour that fell over this period can rise later. Every date was a month closer to the show at the second reading, which is part of what this measures.
 - **It is the lowest listed price, not every seat.** A big move can be one cheap listing appearing or selling.
 - **It is US dates only,** in US dollars, and only dates still more than a week away on 20 November 2026. Cities that share a name with a non-US city were left out.
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
@@ -86,4 +91,4 @@ For the current listed price of any date, with the time it was captured, open th
 
 The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.
 
-To cite: TourTicketCompare, "Which US tours got cheaper on resale this month? December 2026", tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026.
+To cite: TourTicketCompare, "Which US tours got cheaper? October to November 2026", readings from 18 to 20 October and 17 to 19 November 2026, tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026.

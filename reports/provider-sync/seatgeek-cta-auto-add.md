@@ -1,6 +1,6 @@
 # SeatGeek CTA auto-add log
 
-Generated: 2026-12-16T08:36:15.062Z
+Generated: 2026-12-17T00:07:51.770Z
 
 ## Run summary
 
@@ -8,41 +8,41 @@ Generated: 2026-12-16T08:36:15.062Z
 - SeatGeek client ID present: true
 - SeatGeek client secret present: false
 - API access with client ID only: HTTP 200
-- Total events in data: 6645
-- Enrichment-eligible events (Ticketmaster-verified, or machine_high_confidence with a Ticketmaster identity): 6643
-- Events already carrying a valid SeatGeek URL: 4087
-- Enrichment-eligible events already carrying a valid SeatGeek URL: 4087
-- Enrichment-eligible events still missing a valid SeatGeek URL before this run: 2556
-- Eligible (upcoming, resolvable local date) after pre-API filtering: 1500
-- Skipped before any API call: 1066 (past_event: 1066)
+- Total events in data: 6646
+- Enrichment-eligible events (Ticketmaster-verified, or machine_high_confidence with a Ticketmaster identity): 6644
+- Events already carrying a valid SeatGeek URL: 4091
+- Enrichment-eligible events already carrying a valid SeatGeek URL: 4091
+- Enrichment-eligible events still missing a valid SeatGeek URL before this run: 2553
+- Eligible (upcoming, resolvable local date) after pre-API filtering: 1488
+- Skipped before any API call: 1069 (past_event: 1069)
 - Events this run can check (window size): 400
 - Rotation: window 4 of 4 (key 20803)
 - Runs needed to check every eligible event once: 4
-- Events selected/logged by this run: 300
-- Events checked by this run: 300
-- API calls made: 416
+- Events selected/logged by this run: 288
+- Events checked by this run: 288
+- API calls made: 384
 - Rate-limit responses: 0
-- URLs added: 10
-- Events skipped: 290
-- no_candidates_returned: 271
+- URLs added: 4
+- Events skipped: 284
+- no_candidates_returned: 264
 - rate_limited_not_checked: 0
 - Stopped early: no
 - Next resume showId:
 - Next recommended resume command:
 - Accepted venue mismatches: 3
-- Conflicts found: 6
+- Conflicts found: 7
 
 ## Skipped reasons
 
-- no_candidates_returned: 271
-- conflicting_same_date_city_candidates: 6
+- conflicting_same_date_city_candidates: 7
+- no_candidates_returned: 264
 - city_or_metro_match_failed: 13
 
 ## Interpretation
 
-- `URLs added: 10` refers only to new links added by this run; it does not mean the data set has no SeatGeek links.
-- 4087 event(s) already carried valid SeatGeek URLs before this run, including 4087 enrichment-eligible event(s).
-- This run queried only the 2556 enrichment-eligible event(s) that were still missing a valid `seatgeek_url`.
+- `URLs added: 4` refers only to new links added by this run; it does not mean the data set has no SeatGeek links.
+- 4091 event(s) already carried valid SeatGeek URLs before this run, including 4091 enrichment-eligible event(s).
+- This run queried only the 2553 enrichment-eligible event(s) that were still missing a valid `seatgeek_url`.
 - SeatGeek returned no API candidates for those remaining event/date/city searches, so no additional event-level URLs were safe to apply automatically.
 
 ## URLs added
@@ -51,16 +51,10 @@ This section lists only URLs newly added by this run. Events that already had va
 
 | showId | artist | date | city | SeatGeek URL |
 | --- | --- | --- | --- | --- |
-| tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob | Foo Fighters | 2027-07-20 | Bangor | https://seatgeek.com/foo-fighters-tickets/bangor-maine-maine-savings-amphitheater-2027-07-20-5-pm/concert/19007305 |
-| tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv | Foo Fighters | 2027-07-22 | Moncton | https://seatgeek.com/foo-fighters-tickets/moncton-canada-croix-bleue-medavie-stadium-2027-07-22-5-30-pm/concert/19007307 |
-| tm-foo-fighters-2027-missoula-g5vzz_9dtry6o | Foo Fighters | 2027-08-12 | Missoula | https://seatgeek.com/foo-fighters-tickets/missoula-montana-washington-grizzly-stadium-2027-08-12-5-30-pm/concert/19007310 |
-| tm-chris-tomlin-2027-knoxville-g5viz_bk10z0r | Chris Tomlin | 2027-12-03 | Knoxville | https://seatgeek.com/chris-tomlin-tickets/knoxville-tennessee-tennessee-theatre-2027-12-03-7-pm/concert/19038550 |
 | tm-yacht-rock-revue-2027-huntington-k7vgf_31y4afw | Yacht Rock Revue | 2027-01-08 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-08-8-pm/concert/18612961 |
 | tm-yacht-rock-revue-2027-huntington-k7vgf_31ykyfq | Yacht Rock Revue | 2027-01-09 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-09-8-pm/concert/18612966 |
 | tm-yacht-rock-revue-2027-huntington-k7vgf_31y3tkt | Yacht Rock Revue | 2027-01-10 | Huntington | https://seatgeek.com/yacht-rock-revue-tickets/huntington-new-york-the-paramount-huntington-2027-01-10-7-pm/concert/18612962 |
-| tm-yacht-rock-revue-2027-nashville-vv17fz_3gktkih3j | Yacht Rock Revue | 2027-03-12 | Nashville | https://seatgeek.com/yacht-rock-revue-tickets/nashville-indiana-brown-county-music-center-2027-03-12-8-pm/concert/18613108 |
 | tm-warren-zeiders-2027-hollywood-vvg1vz_fkapkzq | Warren Zeiders | 2027-03-26 | Hollywood | https://seatgeek.com/warren-zeiders-tickets/hollywood-florida-daer-nightclub-at-the-seminole-hard-rock-hotel-casino-2027-03-26-7-pm/concert/18649740 |
-| tm-u2-2027-foxborough-vv177z_9gksyhppm | U2 | 2027-09-17 | Foxborough | https://seatgeek.com/u2-tickets/foxborough-massachusetts-gillette-stadium-2027-09-17-7-30-pm/concert/19036338 |
 
 ## Events skipped
 
@@ -68,13 +62,7 @@ Skipped rows are only the enrichment-eligible events that were still missing a v
 
 | showId | artist | date | city | reason | best candidate |
 | --- | --- | --- | --- | --- | --- |
-| tm-oasis-2027-barcelona-z698xz2qz1kvz7a4m | Oasis | 2027-07-11 | Barcelona | no_candidates_returned | - |
-| tm-bruno-mars-2027-munich-z698xzc2z16vz318b0 | Bruno Mars | 2027-07-13 | Munich | no_candidates_returned | - |
-| tm-bruno-mars-2027-munich-z698xzc2z1kay03-- | Bruno Mars | 2027-07-14 | Munich | no_candidates_returned | - |
-| tm-stray-kids-2027-vienna-z698xz5rz16vofpore | Stray Kids | 2027-07-21 | Vienna | no_candidates_returned | - |
-| tm-stray-kids-2027-barcelona-z698xz2qz16vod48ea | Stray Kids | 2027-07-24 | Barcelona | no_candidates_returned | - |
-| tm-stray-kids-2027-arnhem-z698xzbpz1k4kc30n | Stray Kids | 2027-07-27 | Arnhem | no_candidates_returned | - |
-| tm-stray-kids-2027-arnhem-z698xzbpz16vp04wpo | Stray Kids | 2027-07-28 | Arnhem | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih | KPop Demon Hunters | 2027-08-14 | Tacoma | conflicting_same_date_city_candidates | https://seatgeek.com/kpop-demon-hunters-tickets/tacoma-washington-tacoma-dome-2027-08-14-7-30-pm/concert/18772721 |
 | tm-simply-red-2027-colchester-1adfz_3gkmn5keu | Simply Red | 2027-08-18 | Colchester | no_candidates_returned | - |
 | tm-mat-kearney-2027-phoenix-1av0z_4gknhdgeg | Mat Kearney | 2027-08-19 | Phoenix | no_candidates_returned | - |
 | tm-ella-langley-2027-glasgow-16dbz_bc6g7xx3y | Ella Langley | 2027-08-22 | Glasgow | no_candidates_returned | - |
@@ -82,7 +70,7 @@ Skipped rows are only the enrichment-eligible events that were still missing a v
 | tm-kpop-demon-hunters-2027-amsterdam-z698xzbpz1krbj60f | KPop Demon Hunters | 2027-09-09 | Amsterdam | no_candidates_returned | - |
 | tm-eros-ramazzotti-2027-boston-vv1avzk1fgkd0riv2 | Eros Ramazzotti | 2027-09-29 | Boston | conflicting_same_date_city_candidates | https://seatgeek.com/eros-ramazzotti-tickets/boston-massachusetts-boch-center-wang-theatre-2027-09-29-8-pm/concert/18663233 |
 | tm-bon-jovi-2027-south-bend-vv1kv8vp_zga5o3gv | Bon Jovi | 2027-10-02 | South Bend | city_or_metro_match_failed | https://seatgeek.com/bon-jovi-tickets/notre-dame-indiana-notre-dame-stadium-2027-10-02-6-30-pm/concert/18744634 |
-| tm-polyphia-2026-london-g5dzz_gljhn6p | Polyphia | 2026-12-16 | London | no_candidates_returned | - |
+| tm-kpop-demon-hunters-2027-london-1adfz_pgkmklpyh | KPop Demon Hunters | 2027-10-23 | London | no_candidates_returned | - |
 | tm-culture-club-2026-sheffield-17u8v0g659uvycg | Culture Club | 2026-12-17 | Sheffield | no_candidates_returned | - |
 | tm-beartooth-2026-hollywood-vvg10z_1ikgdyb | Beartooth | 2026-12-18 | Hollywood | city_or_metro_match_failed | https://seatgeek.com/beartooth-tickets/los-angeles-california-hollywood-palladium-2026-12-18-5-30-pm/concert/18253075 |
 | tm-culture-club-2026-london-17u8v0g659y9_dw | Culture Club | 2026-12-19 | London | no_candidates_returned | - |
@@ -369,6 +357,8 @@ Skipped rows are only the enrichment-eligible events that were still missing a v
 
 ## Conflicts found
 
+- tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih (KPop Demon Hunters, 2027-08-14, Tacoma)
+  - 100: https://seatgeek.com/kpop-demon-hunters-tickets/tacoma-washington-tacoma-dome-2027-08-14-2-pm/concert/18772720
 - tm-eros-ramazzotti-2027-boston-vv1avzk1fgkd0riv2 (Eros Ramazzotti, 2027-09-29, Boston)
   - 100: https://seatgeek.com/eros-ramazzotti-tickets/boston-massachusetts-boch-center-wang-theatre-2027-09-29-8-pm/concert/17481896
 - tm-phish-2026-new-york-g5diz_kv3gvwh (Phish, 2026-12-30, New York)
@@ -810,6 +800,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-polyphia-2026-oberhausen-z698xzc2z16vk8v9xd | polyphia | 2026-12-06T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-polyphia-2026-birmingham-g5dzz_gsc9wjr | polyphia | 2026-12-11T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-polyphia-2026-manchester-g5vhz_gr4jgl2 | polyphia | 2026-12-12T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-polyphia-2026-leeds-g5dzz_gl9y_6t | polyphia | 2026-12-15T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-stella-lefty-2026-west-hollywood-z7r9jz1a70e4e | stella-lefty | 2026-11-02T03:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-stella-lefty-2026-dallas-vvg1yz_1xpakgv | stella-lefty | 2026-11-07T01:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-stella-lefty-2026-toronto-177zv0g61mkytjo | stella-lefty | 2026-11-13T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
@@ -862,6 +853,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-blondshell-2026-amsterdam-z698xzbpz16evuaf-z | blondshell | 2026-12-06T18:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-blondshell-2026-manchester-g5dzz_anefaed | blondshell | 2026-12-12T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-blondshell-2026-glasgow-17uov0g616cnj6j | blondshell | 2026-12-13T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-blondshell-2026-london-g5vhz_adn7kja | blondshell | 2026-12-15T19:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-pink-martini-2026-redding-z7r9jz1a7ps3o | pink-martini | 2026-12-05T03:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-pink-martini-2026-lebanon-z7r9jz1a7pwba | pink-martini | 2026-12-13T00:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-pink-martini-2026-philadelphia-z7r9jz1a70ppv | pink-martini | 2026-12-15T00:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
@@ -1451,6 +1443,7 @@ Enrichment-eligible events missing a SeatGeek URL that this run deliberately did
 | tm-culture-club-2026-liverpool-17uyv0g659ybvks | culture-club | 2026-12-11T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-culture-club-2026-leeds-g5vhz_59ybb3y | culture-club | 2026-12-12T18:00:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-culture-club-2026-newcastle-upon-tyne-g5vhz_59ybf3i | culture-club | 2026-12-13T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
+| tm-culture-club-2026-glasgow-17uov0g659z_cry | culture-club | 2026-12-15T18:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-rush-2026-atlanta-vvg1zzbgd3i_ac | rush | 2026-11-26T00:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-rush-2026-atlanta-vvg1zzbgq3ik-i | rush | 2026-11-28T00:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |
 | tm-rush-2026-glendale-1a_zku3gkdjwfxj | rush | 2026-12-02T02:30:00Z | past_event | event is in the past — SeatGeek delists finished shows; no API call spent |

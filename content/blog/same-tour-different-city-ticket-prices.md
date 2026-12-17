@@ -5,7 +5,7 @@ description: "For 10 big tours, one resale site's lowest listed price for the ne
 summary: "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026."
 date: 2026-10-18
 status: published
-updated: 2026-12-15
+updated: 2026-12-16
 tags:
   - tour-data
 related_guides:
@@ -101,7 +101,7 @@ On TicketNetwork, the lowest listed price for the next date in each of 26 cities
 | Lincoln | 12 November 2026 (has passed) | Pinnacle Bank Arena | $41.40 | TicketNetwork | 18 October, 05:56 UTC |
 | North Little Rock | 12 December 2026 (has passed) | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |
 | Baltimore | 3 December 2026 (has passed) | CFG Bank Arena | $90.85 | TicketNetwork | 18 October, 05:56 UTC |
-| Fort Worth | 16 December 2026 | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |
+| Fort Worth | 16 December 2026 (has passed) | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |
 | Lubbock | 17 December 2026 | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |
 
 The 20 cities in between are on the [Pentatonix page](/artists/pentatonix/ticket-prices).

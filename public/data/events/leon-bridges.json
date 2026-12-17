@@ -2846,7 +2846,7 @@
     "ticketmaster_event_id": "3600656D78681C34",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/leon-bridges-london-17-06-2027/event/3600656D78681C34",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-17-2027/production/7879414",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/leon-bridges-london-17-06-2027/event/3600656D78681C34",
     "last_verified_at": "2026-11-20",
@@ -2868,11 +2868,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7879414,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-17-2027/production/7879414",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

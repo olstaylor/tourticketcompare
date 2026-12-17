@@ -533,7 +533,7 @@
     "ticketmaster_event_id": "350064B5F6D39B4C",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/culture-club-sheffield-17-12-2026/event/350064B5F6D39B4C",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/culture-club-tickets-sheffield-utilita-arena-sheffield-12-17-2026/production/7095837",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/culture-club-sheffield-17-12-2026/event/350064B5F6D39B4C",
     "last_verified_at": "2026-11-25",
@@ -555,11 +555,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7095837,
-        "url": "https://www.vividseats.com/culture-club-tickets-sheffield-utilita-arena-sheffield-12-17-2026/production/7095837",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -642,7 +642,7 @@
         "event_id": 7067987,
         "url": "https://www.vividseats.com/culture-club-tickets-birmingham-utilita-arena-birmingham-12-18-2026/production/7067987",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -716,7 +716,7 @@
         "event_id": 7068034,
         "url": "https://www.vividseats.com/culture-club-tickets-london-the-o2---london-12-19-2026/production/7068034",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {

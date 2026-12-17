@@ -100,7 +100,7 @@
         "event_id": 18758661,
         "url": "https://seatgeek.com/travis-tritt-tickets/oxford-alabama-oxford-performing-arts-center-2027-04-16-7-30-pm/concert/18758661",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -530,7 +530,7 @@
         "event_id": 18758688,
         "url": "https://seatgeek.com/travis-tritt-tickets/kettering-ohio-fraze-pavilion-2027-06-26-8-pm/concert/18758688",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -671,7 +671,7 @@
         "event_id": 18757839,
         "url": "https://seatgeek.com/travis-tritt-tickets/bristol-virginia-hard-rock-hotel-and-casino-bristol-2027-07-30-8-pm/concert/18757839",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -743,7 +743,7 @@
         "event_id": 18757687,
         "url": "https://seatgeek.com/travis-tritt-tickets/new-haven-kentucky-the-amp-at-log-still-2027-07-31-7-15-pm/concert/18757687",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -813,7 +813,7 @@
         "event_id": 18757703,
         "url": "https://seatgeek.com/travis-tritt-tickets/gary-indiana-hard-rock-live-northern-indiana-2027-08-14-7-pm/concert/18757703",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -962,7 +962,7 @@
         "event_id": 18756203,
         "url": "https://seatgeek.com/travis-tritt-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-09-11-8-30-pm/concert/18756203",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1032,7 +1032,7 @@
         "event_id": 18757416,
         "url": "https://seatgeek.com/travis-tritt-tickets/nashville-indiana-brown-county-music-center-2027-09-30-8-pm/concert/18757416",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1105,7 +1105,7 @@
         "event_id": 18758683,
         "url": "https://seatgeek.com/travis-tritt-tickets/mount-pleasant-michigan-soaring-eagle-casino-resort-2027-10-01-8-pm/concert/18758683",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1175,7 +1175,7 @@
         "event_id": 18854687,
         "url": "https://seatgeek.com/travis-tritt-tickets/lake-charles-louisiana-grand-event-center-golden-nugget-lake-charles-2027-10-09-8-pm/concert/18854687",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1428,7 +1428,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00658ECCE3B9E7",
     "ticketmaster_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/corinth-mississippi-crossroads-arena-2027-09-25-7-pm/concert/19093155",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
@@ -1444,11 +1444,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19093155,
+        "url": "https://seatgeek.com/travis-tritt-tickets/corinth-mississippi-crossroads-arena-2027-09-25-7-pm/concert/19093155",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

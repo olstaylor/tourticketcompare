@@ -452,7 +452,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A006584ECC9C57E",
     "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/turnpike-troubadours-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-04-03-7-pm/concert/19079386",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-the-woodlands-texas-04-03-2027/event/3A006584ECC9C57E",
@@ -468,11 +468,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19079386,
+        "url": "https://seatgeek.com/turnpike-troubadours-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-04-03-7-pm/concert/19079386",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -551,7 +551,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "39006578CE1D601B",
     "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/turnpike-troubadours-tickets/laughlin-nevada-harrahs-rio-vista-outdoor-amphitheater-2027-04-23-8-pm/concert/19079390",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-laughlin-nevada-04-23-2027/event/39006578CE1D601B",
@@ -567,11 +567,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19079390,
+        "url": "https://seatgeek.com/turnpike-troubadours-tickets/laughlin-nevada-harrahs-rio-vista-outdoor-amphitheater-2027-04-23-8-pm/concert/19079390",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

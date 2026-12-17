@@ -20,7 +20,7 @@ export const GUIDE_ROUTES = {
     description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-17"
   },
   "/guides/vivid-seats-vs-ticketmaster": {
     title: "Vivid Seats vs Ticketmaster 2026: Fees and Which Is Better",
@@ -64,7 +64,7 @@ export const GUIDE_ROUTES = {
     description: "Compare ticket sites side by side to find cheap concert tickets, then check final fees, seat location, seller terms and delivery timing before you buy.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-17"
   },
   "/guides/when-is-the-best-time-to-buy-concert-tickets": {
     title: "When to Buy Concert Tickets | TourTicketCompare",
@@ -72,7 +72,7 @@ export const GUIDE_ROUTES = {
     description: "Learn how to choose when to buy concert tickets by weighing certainty, seat choice, group seating, budget, delivery timing, provider terms, and risk tolerance.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-12-16"
+    lastmod: "2026-12-17"
   },
   "/guides/primary-vs-resale-concert-tickets": {
     title: "Primary vs Resale Concert Tickets: Which to Buy?",
@@ -249,7 +249,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-17"
   },
   "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
     title: "Which Ticket Sites Are Listed Here and What They Guarantee",
@@ -279,5 +279,5 @@ export const PRICE_GUIDE_FALLBACK = {
   description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
   fullContent: true,
   datePublished: "2026-06-11",
-  lastmod: "2026-11-26"
+  lastmod: "2026-12-17"
 };

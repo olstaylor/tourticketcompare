@@ -893,7 +893,7 @@
     "city": "Northampton",
     "country": "Great Britain",
     "venue": "Royal and Derngate",
-    "datetime_iso": "2027-03-18T19:00:00Z",
+    "datetime_iso": "2027-03-18T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F0064EFFD3C9A71",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-northampton-18-03-2027/event/1F0064EFFD3C9A71",
@@ -901,7 +901,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-northampton-18-03-2027/event/1F0064EFFD3C9A71",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

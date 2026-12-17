@@ -634,7 +634,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blondshell-scaring-strangers-tour-detroit-michigan-05-17-2027/event/08006537CC738AB0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -694,6 +694,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-05-15T02:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [

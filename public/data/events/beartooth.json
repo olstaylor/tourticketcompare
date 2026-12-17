@@ -1702,7 +1702,7 @@
         "event_id": 7052895,
         "url": "https://www.vividseats.com/beartooth-tickets-los-angeles-hollywood-palladium-12-18-2026--concerts-hard-rock/production/7052895",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1951,7 +1951,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A70I3o",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70I3o",
     "seatgeek_url": "https://seatgeek.com/beartooth-tickets/albuquerque-new-mexico-revel-entertainment-center-2026-12-15-6-30-pm/concert/18253073",
-    "vividseats_url": "https://www.vividseats.com/beartooth-tickets-albuquerque-revel-entertainment-center-12-15-2026--concerts-hard-rock/production/7052893",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70I3o",
     "last_verified_at": "2026-11-07",
@@ -1973,11 +1973,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7052893,
-        "url": "https://www.vividseats.com/beartooth-tickets-albuquerque-revel-entertainment-center-12-15-2026--concerts-hard-rock/production/7052893",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

@@ -144,12 +144,14 @@ const ALLOWED_COMPARISON_PROVIDERS = new Set([
 ]);
 
 // Route shapes a guide body may link to, as complete patterns. Guides link to
-// each other, to the browsing indexes and to the comparison hub. Individual
+// each other, to registered artist price guides, to the browsing indexes and
+// to the comparison and waiting hubs. Individual
 // city and venue routes are calendar-dependent and are not linkable from
 // evergreen copy; their durable indexes remain useful as the roster changes.
 const INTERNAL_LINK_SHAPES = [
   { pattern: /^\/guides\/[a-z0-9-]+$/, kind: "guide" },
   { pattern: /^\/artists\/[a-z0-9-]+$/, kind: "artist" },
+  { pattern: /^\/artists\/[a-z0-9-]+\/ticket-prices$/, kind: "price-guide" },
   { pattern: /^\/blog\/[a-z0-9-]+$/, kind: "blog-post" }
 ];
 const INTERNAL_LINK_EXACT = new Set([
@@ -160,6 +162,7 @@ const INTERNAL_LINK_EXACT = new Set([
   "/guides",
   "/blog",
   "/compare-concert-ticket-prices",
+  "/is-it-worth-waiting",
   "/on-sale",
   "/how-it-works",
   "/currency-converter",
@@ -445,6 +448,9 @@ export function validateGuide(guide, context) {
     }
     if (shape?.kind === "artist" && !context.artistSlugs.has(clean.split("/")[2])) {
       problems.push(`${where}: internal link "${href}" points at an unknown artist slug`);
+    }
+    if (shape?.kind === "price-guide" && (!context.artistSlugs.has(clean.split("/")[2]) || !context.priceGuideArtists.has(clean.split("/")[2]))) {
+      problems.push(`${where}: internal link "${href}" points at an unregistered artist price guide`);
     }
   }
 
@@ -771,12 +777,13 @@ async function readGuides() {
 
 export async function buildGuideOutputs({ write = true } = {}) {
   const { guides, problems } = await readGuides();
-  const [provenance, linkChecksDoc, order, metadata, artists] = await Promise.all([
+  const [provenance, linkChecksDoc, order, metadata, artists, priceGuides] = await Promise.all([
     readJson(PROVENANCE_PATH, { routes: {}, guide_publication: {} }),
     readJson(LINK_CHECKS_PATH, { guides: {} }),
     readJson(ORDER_PATH, { order: [] }),
     import(pathToFileURL(ROUTE_METADATA_PATH)),
-    readJson(path.join(root, "public", "data", "artists.json"), [])
+    readJson(path.join(root, "public", "data", "artists.json"), []),
+    import(pathToFileURL(path.join(root, "functions", "_price-guides.js")))
   ]);
 
   const publishedGuides = guides.filter((guide) => guide.status === "published");
@@ -786,6 +793,7 @@ export async function buildGuideOutputs({ write = true } = {}) {
     allPaths: new Set(guides.map((guide) => guide.path)),
     publishedPaths: new Set(publishedGuides.map((guide) => guide.path)),
     artistSlugs: new Set(asList(artists).map((artist) => trimmed(artist?.slug)).filter(Boolean)),
+    priceGuideArtists: new Set(priceGuides.PRICE_GUIDE_ARTISTS),
     legacyArticleSlugs: LEGACY_ARTICLE_SLUGS
   };
 
@@ -918,6 +926,7 @@ function baseContext(overrides = {}) {
     allPaths: new Set(["/guides/example"]),
     publishedPaths: new Set(["/guides/example"]),
     artistSlugs: new Set(["harry-styles"]),
+    priceGuideArtists: new Set(["harry-styles"]),
     legacyArticleSlugs: new Set(["how-to-avoid-ticket-scams"]),
     ...overrides
   };
@@ -1092,6 +1101,16 @@ function selfTest() {
     baseContext()
   );
   assert(!browsingLinks.some((problem) => /internal link/.test(problem)), "durable city and venue indexes are valid guide destinations");
+  const researchLink = (href, context = baseContext()) => validateGuide(
+    baseGuide({ sections: [{ type: "intro", content: `See [research](${href}).` }, { type: "section", title: "A", content: "B." }, { type: "section", title: "FAQ", content: "**Q?**\n\nA." }] }),
+    context
+  );
+  for (const href of ["/artists/harry-styles/ticket-prices", "/artists/harry-styles/ticket-prices#history", "/is-it-worth-waiting"]) {
+    assert(!researchLink(href).some((problem) => /internal link/.test(problem)), "registered price guides and the existing waiting hub are valid destinations");
+  }
+  assert(researchLink("/artists/harry-styles/ticket-prices", baseContext({ priceGuideArtists: new Set() })).some((problem) => /unregistered artist price guide/.test(problem)), "an existing artist's unregistered price guide is rejected");
+  assert(researchLink("/artists/missing/ticket-prices", baseContext({ priceGuideArtists: new Set(["missing"]) })).some((problem) => /unregistered artist price guide/.test(problem)), "a registry entry cannot authorize an unknown artist");
+  assert(researchLink("/is-it-worth-waiting/missing").some((problem) => /internal link/.test(problem)), "the waiting hub does not authorize arbitrary child routes");
   for (const calendarPath of ["/cities/london-united-kingdom", "/venues/the-o2-london"]) {
     const calendarLink = validateGuide(
       baseGuide({ sections: [{ type: "intro", content: `See [dates](${calendarPath}).` }, { type: "section", title: "A", content: "B." }, { type: "section", title: "FAQ", content: "**Q?**\n\nA." }] }),

@@ -26,7 +26,9 @@ sources:
     last_checked: 2026-10-02
 ---
 
-Most Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. Vivid Seats shows all-in prices, so the number on an event page already includes its service and delivery charges, and the honest test of any code is the total on the final checkout screen. TourTicketCompare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time.
+Vivid Seats says the prices shown once you start shopping on its own site include service and delivery charges. Check the final order summary for taxes and your exact ticket quantity; a Vivid Seats listed price supplied to TourTicketCompare is a separate figure whose included fees are not confirmed.
+
+Most Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. TourTicketCompare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time.
 
 ## How Vivid Seats promo codes work
 
@@ -49,9 +51,11 @@ When a code is accepted but the total barely moves, or it is rejected, the cause
 
 If a code fails, decide on the full total. Searching for another code while the seats sit in your basket is how people end up paying more for a worse listing.
 
-## What the Vivid Seats price includes
+## Are Vivid Seats prices before or after fees?
 
 Vivid Seats uses all-in pricing. Its fees article says a service charge and a delivery charge are included in every ticket price you see once you start shopping, so the number on the event page is not a base price waiting for fees to be added. Taxes are not mentioned there; check the order summary for them in your area.
+
+That describes shopping on Vivid Seats itself. TTC records a starting price supplied through an approved partner source; its fee basis is not confirmed, and the seats or quantity behind it may differ from your order. Do not treat that figure as an all-in quote. Open the matched Vivid Seats event and compare the final total for the tickets you select.
 
 What the all-in price does not tell you is whether the listing is good value. Sellers set resale prices on Vivid Seats, not Vivid Seats itself. Compare the final total for the same section and row on another site, and on the primary seller if anything is left there. [Concert ticket fees explained](/guides/concert-ticket-fees-explained) covers how other sites present their charges.
 
@@ -84,7 +88,7 @@ The minimum is counted on the ticket cost before service and delivery charges. I
 
 **Does the Vivid Seats price include fees?**
 
-Yes. Vivid Seats uses all-in pricing, and says a service charge and delivery charge are included in every ticket price shown once you start shopping. Check the order summary for any taxes.
+On Vivid Seats itself, its help page says service and delivery charges are included once you start shopping. Check the order summary for any taxes. A Vivid Seats price recorded on TTC has an unconfirmed fee basis and is not an all-in checkout quote.
 
 **How do I use a Vivid Seats discount from an email?**
 

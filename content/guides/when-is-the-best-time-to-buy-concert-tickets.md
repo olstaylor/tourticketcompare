@@ -29,6 +29,24 @@ Often, but not reliably. Across 1,177 US concerts TourTicketCompare tracked betw
 
 These are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show. Fees and seat choice change what you pay. See the [full breakdown by site](/blog/do-concert-ticket-prices-drop-in-the-last-week), then [compare sellers for your date](/compare-concert-ticket-prices) at the same quantity before you buy.
 
+The [study of newly tracked tours](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale) found a lower listed price after two weeks at 788 of 1,608 US shows (49%), a higher one at 390 (24%) and little change at 430. The starting point was the first day TTC recorded a price between 9 August and 19 October 2026, not necessarily the official on-sale day.
+
+Both studies compare a ticket site with itself for the same concert. They do not identify a cheapest seller or guarantee that waiting will save money. If the current total fits your budget and you need specific seats or reliable delivery time, those needs matter alongside the price history.
+
+## Check your artist before deciding to buy or wait
+
+For more recent changes, [Is it worth waiting?](/is-it-worth-waiting) compares the same US shows on the same ticket site over a stated period and gives the sample for each tour. It can have no result for an artist with too little comparable data.
+
+For your exact date, open the artist's listed prices and then its show history where offered:
+
+- [Eagles at Sphere: dates and price history](/artists/eagles)
+- [Metallica ticket prices and history](/artists/metallica/ticket-prices)
+- [Zach Bryan ticket prices and history](/artists/zach-bryan)
+- [KATSEYE dates and price history](/artists/katseye)
+- [Hilary Duff ticket prices and history](/artists/hilary-duff/ticket-prices)
+
+A price checked this week can be for a concert months away. Confirm both the concert date and the price's check time. A previous fall does not predict another one, and a tour-wide lowest price can come from a different show than the one you want.
+
 ## Decide what you're optimising for
 
 The timing question really comes down to one earlier question: what would you most regret missing? Pick the one that matters most before you start looking.
@@ -49,7 +67,7 @@ Buying then makes most sense when you want certainty, need several seats togethe
 
 Waiting suits flexible plans, a tolerance for uncertainty, and a willingness to keep checking back. It isn't a reliable way to pay less. What waiting can bring is more supply. SeatGeek's help page on high-demand sales notes that not all tickets are released at once: depending on the event, more may appear during a presale, the onsale, or the days leading up to the show, as the organiser, venue, promoter or seller decides. Likewise, the US Federal Trade Commission's advice for sold-out events is to check back, because promoters may release more tickets after the first sale or add another show.
 
-Resale prices don't move in a predictable direction. Hold off and you might find a better price; you might equally find fewer suitable seats, a tighter delivery window, or a higher total than the one you passed up. [How resale ticket pricing works](/guides/how-resale-ticket-pricing-works) explains why there is no pattern to lean on.
+Resale prices don't move in a predictable direction for an individual show. Hold off and you might find a better price; you might equally find fewer suitable seats, a tighter delivery window, or a higher total than the one you passed up. [How resale ticket pricing works](/guides/how-resale-ticket-pricing-works) explains the factors behind those changes.
 
 ## Why buying late raises the stakes
 

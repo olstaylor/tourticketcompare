@@ -25,6 +25,14 @@ The simplest way to find cheap concert tickets is to compare ticket sites before
 
 Prices on TourTicketCompare are snapshots, not live stock or what you'll pay. The ticket site sets the final price at checkout: mandatory fees may already be included in the listed price, while taxes, selected delivery and optional extras can still change it. The rest of this guide covers what to check on that screen.
 
+## Where can I find cheap tickets for a sold-out tour?
+
+Start with the official ticket page for the exact date, then compare checked resale links for that same show. If the primary seller has no suitable tickets, that does not establish which resale site is cheapest or whether the whole tour is sold out. Availability must be checked on each seller's page.
+
+Use [TourTicketCompare's comparison page](/compare-concert-ticket-prices) to find the artist and date. Where prices are supplied, it shows each site's listed starting price and check time; where no usable price is supplied, it can still provide a checked ticket link. Open more than one seller and compare the final totals for similar seats and the same quantity before choosing.
+
+If you can travel or change nights, compare dates on the artist's price page too. Include travel and accommodation in the budget: the lowest ticket price alone does not identify the cheapest trip. The [guide to comparing concert prices](/guides/how-to-compare-concert-ticket-prices) explains those checks, and [no tickets left on Ticketmaster](/guides/no-tickets-left-on-ticketmaster) covers the next steps when the primary sale has no suitable listing.
+
 ## Compare ticket sites on TourTicketCompare first
 
 Checking one ticket site and buying there is the easiest way to pay more than you needed to for a cheap seat. TourTicketCompare puts the sites side by side so you don't have to open each one to find a starting point.

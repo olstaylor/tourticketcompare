@@ -47,6 +47,28 @@ Pin down the show first: artist, local date and venue. Then compare each ticket 
 
 Where a ticket site supplies one, TourTicketCompare shows its listed price for a date, with when it was checked. To see it on a real show, open the [event comparison hub](/compare-concert-ticket-prices), or go to an [artist page](/artists) and pick a date.
 
+## Which is cheapest: TicketNetwork, Vivid Seats or StubHub?
+
+TourTicketCompare's data does not establish one resale site as the cheapest for every concert. Compare the exact show, similar seats and the same quantity on each site, then decide on the complete order total in the same currency. A lower starting price can lead to a higher total or a different seat.
+
+The site's price records cover Vivid Seats, TicketNetwork and **StubHub International**, where each supplies a usable listed price. StubHub International is separate from StubHub in the US and Canada. These records cannot establish whether stubhub.com is cheaper than the other two sites, and the figures on TTC are not verified checkout totals.
+
+Use the [ticket sites and guarantees guide](/guides/which-ticket-sites-are-listed-and-what-they-guarantee) for each marketplace's published protections, the [StubHub International explanation](/guides/stubhub-international-explained) to check which business a link opens, and the [comparison page](/compare-concert-ticket-prices) to find checked links for your show.
+
+## Where can I see concert ticket price history?
+
+Open the artist's page, choose your concert and look for "Show price history". Where enough records exist, it shows that exact show's recorded listed prices by ticket site. Artist price pages also show a separate tour-wide history; the show setting that day's lowest price can change, so a falling tour-wide line is not proof that your chosen concert got cheaper.
+
+| Artist | Listed prices and history |
+|---|---|
+| Hilary Duff | [Hilary Duff ticket prices](/artists/hilary-duff/ticket-prices) |
+| Eagles at Sphere | [Eagles dates and price history](/artists/eagles) |
+| Zach Bryan | [Zach Bryan dates and price history](/artists/zach-bryan) |
+| Metallica | [Metallica ticket prices](/artists/metallica/ticket-prices) |
+| Olivia Rodrigo | [Olivia Rodrigo ticket prices](/artists/olivia-rodrigo/ticket-prices) |
+
+Read the observation dates and currency beside each series. A gap means there was no usable reading, not that the price stayed flat. The [price-record explanation](/blog/what-a-price-snapshot-actually-is) sets out the difference between one show's history, the tour-wide chart and a historical research article.
+
 ## Where can you compare prices for different concert venues?
 
 Start on the [artist's dates page](/artists) to find that artist's shows in different cities and venues. If your destination is fixed, browse [concerts by city](/cities) or [by venue](/venues) instead, then choose the artist and exact date. Open the checked ticket links on each date card to compare that show's listings.

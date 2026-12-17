@@ -2221,7 +2221,7 @@
     "ticketmaster_event_id": "1F00650D96FD2F55",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-manchester-08-07-2027/event/1F00650D96FD2F55",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/amble-tickets-manchester-castlefield-bowl-7-8-2027/production/7453486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-manchester-08-07-2027/event/1F00650D96FD2F55",
     "last_verified_at": "2026-11-07",
@@ -2243,11 +2243,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7453486,
+        "url": "https://www.vividseats.com/amble-tickets-manchester-castlefield-bowl-7-8-2027/production/7453486",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

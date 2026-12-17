@@ -2267,5 +2267,58 @@
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400722",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400722/Dinosaur-Jr-tickets-Tue-Mar-2-2027-The-Truman-Kansas-City"
+  },
+  {
+    "id": "tm-dinosaur-jr-2027-auckland-1ae8z_bgkxw_fob",
+    "artist_slug": "dinosaur-jr",
+    "artist_name": "Dinosaur Jr.",
+    "event_name": "Dinosaur Jr.",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "venue": "The Powerstation",
+    "datetime_iso": "2027-09-16T07:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2400658FB2654458",
+    "ticketmaster_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2400658FB2654458",
+        "discovery_event_id": "1Ae8Z_bGkXw_fob",
+        "url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Ae8Z_bGkXw_fob",
+    "timezone": "Pacific/Auckland",
+    "status": "on-sale"
   }
 ]

@@ -362,5 +362,58 @@
     "ticket_limit": 6,
     "genre": "Hip-Hop/Rap",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7810663/Lil-Wayne-tickets-Fri-Feb-26-2027-Santander-Arena"
+  },
+  {
+    "id": "tm-lil-wayne-2027-charleston-1apzkoygkdzgubk",
+    "artist_slug": "lil-wayne",
+    "artist_name": "Lil Wayne",
+    "event_name": "LIL WAYNE: 20 YEARS OF CARTER CLASSICS",
+    "city": "Charleston",
+    "country": "United States Of America",
+    "venue": "Charleston Coliseum",
+    "datetime_iso": "2027-04-17T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006470F830D606",
+    "ticketmaster_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-charleston-west-virginia-04-16-2027/event/16006470F830D606",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-charleston-west-virginia-04-16-2027/event/16006470F830D606",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006470F830D606",
+        "discovery_event_id": "1ApZkoYGkdzGubk",
+        "url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-charleston-west-virginia-04-16-2027/event/16006470F830D606",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkoYGkdzGubk",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

@@ -132,7 +132,7 @@
         "event_id": "8072651",
         "url": "https://www.ticketnetwork.com/en/p/8072651",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -213,7 +213,7 @@
         "event_id": "8220574",
         "url": "https://www.ticketnetwork.com/en/p/8220574",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -346,6 +346,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8426331",
+        "url": "https://www.ticketnetwork.com/en/p/8426331",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZG2Z1kopjxf_",
@@ -354,7 +361,8 @@
     "organizer_names": [
       "Greenhouse Talent"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426331"
   },
   {
     "id": "tm-hayley-williams-2027-glasgow-1auzkf-gkd-5zto",

@@ -1403,7 +1403,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-rosemont-allstate-arena-1-28-2027--concerts-country-and-folk/production/7637006",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-rosemont-illinois-01-28-2027/event/0400653CE0E2CC77",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1476,6 +1476,11 @@
         "name": "TM 2026 Holiday Promotion: 2 for 1",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300895/The-Red-Clay-Strays-tickets-Thu-Jan-28-2027-Allstate-Arena",
@@ -1928,7 +1933,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-saskatoon-sasktel-centre-3-11-2027/production/7636516",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-red-clay-strays-saskatoon-saskatchewan-03-11-2027/event/1100653C9439544A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1989,6 +1994,11 @@
         "name": "2 For 1 Tickets Special Offer",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300890/The-Red-Clay-Strays-tickets-Thu-Mar-11-2027-SaskTel-Centre",
@@ -2014,7 +2024,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-edmonton-rogers-place-3-12-2027--concerts-country-and-folk/production/7637030",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-red-clay-strays-edmonton-alberta-03-12-2027/event/1100653CDA80BD24",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2075,6 +2085,11 @@
         "name": "Ticketmaster 2026 Holiday Promotion",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300891/The-Red-Clay-Strays-tickets-Fri-Mar-12-2027-Rogers-Place",

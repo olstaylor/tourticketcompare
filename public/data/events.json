@@ -29088,7 +29088,7 @@
     "vividseats_url": "https://www.vividseats.com/gracie-abrams-tickets-inglewood-kia-forum-12-20-2026--concerts-alternative/production/7091543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-20-2026/event/090064BBE49DEE4D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -29148,13 +29148,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8002244",
     "stubhub_international_url": "https://www.stubhub.ie/gracie-abrams-inglewood-tickets-12-20-2026/event/107198465",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8002244/Gracie-Abrams-tickets-Sun-Dec-20-2026-The-Kia-Forum",
-    "presales": [
-      {
-        "name": "VIP Packages Onsale",
-        "start": "2026-06-05T16:00:00Z",
-        "end": "2026-12-16T20:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -81748,7 +81741,7 @@
     "vividseats_url": "https://www.vividseats.com/morat-tickets-el-paso-don-haskins-center-2-28-2027/production/7047161",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/morat-yem-world-tour-2027-el-paso-texas-02-28-2027/event/0C0064AFA338822A",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -81813,6 +81806,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-05-28T16:00:00Z",
         "end": "2027-02-22T00:00:00Z"
+      },
+      {
+        "name": "Holiday Promotion",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-01-02T05:00:00Z"
       }
     ],
     "organizer_names": [
@@ -82158,7 +82156,7 @@
     "vividseats_url": "https://www.vividseats.com/morat-tickets-hidalgo-payne-arena-3-14-2027/production/7047159",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/morat-yem-world-tour-2027-hidalgo-texas-03-14-2027/event/3A0064AE96BE7CBC",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -82226,7 +82224,7 @@
       },
       {
         "name": "Holidays Offer",
-        "start": "2026-12-24T16:00:00Z",
+        "start": "2026-12-18T16:00:00Z",
         "end": "2027-01-02T04:00:00Z"
       }
     ],
@@ -82248,7 +82246,7 @@
     "vividseats_url": "https://www.vividseats.com/morat-tickets-orlando-kia-center-3-18-2027/production/7047153",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/morat-yem-world-tour-2027-orlando-florida-03-18-2027/event/220064AF8C665BDB",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -82316,7 +82314,7 @@
       },
       {
         "name": "Holidays Offer",
-        "start": "2026-12-24T15:00:00Z",
+        "start": "2026-12-18T15:00:00Z",
         "end": "2027-01-02T03:00:00Z"
       }
     ],
@@ -125339,7 +125337,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lukas-graham-detroit-michigan-04-07-2027/event/08006532FB50D043",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -125394,6 +125392,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-09-25T14:00:00Z",
         "end": "2027-04-05T02:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -148878,7 +148881,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-lemonheads-the-love-chant-tour-detroit-michigan-03-25-2027/event/0800652AC6A97287",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -148933,6 +148936,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-09-18T14:00:00Z",
         "end": "2027-01-11T05:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -165111,7 +165119,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-detroit-michigan-02-18-2027/event/08006536ABF34D64",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -165171,6 +165179,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-02-16T03:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -167160,7 +167173,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-rosemont-allstate-arena-1-28-2027--concerts-country-and-folk/production/7637006",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-red-clay-strays-rosemont-illinois-01-28-2027/event/0400653CE0E2CC77",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167233,6 +167246,11 @@
         "name": "TM 2026 Holiday Promotion: 2 for 1",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300895/The-Red-Clay-Strays-tickets-Thu-Jan-28-2027-Allstate-Arena",
@@ -167685,7 +167703,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-saskatoon-sasktel-centre-3-11-2027/production/7636516",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-red-clay-strays-saskatoon-saskatchewan-03-11-2027/event/1100653C9439544A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167746,6 +167764,11 @@
         "name": "2 For 1 Tickets Special Offer",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300890/The-Red-Clay-Strays-tickets-Thu-Mar-11-2027-SaskTel-Centre",
@@ -167771,7 +167794,7 @@
     "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-edmonton-rogers-place-3-12-2027--concerts-country-and-folk/production/7637030",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-red-clay-strays-edmonton-alberta-03-12-2027/event/1100653CDA80BD24",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -167832,6 +167855,11 @@
         "name": "Ticketmaster 2026 Holiday Promotion",
         "start": "2026-11-27T14:00:00Z",
         "end": "2027-01-01T04:00:00Z"
+      },
+      {
+        "name": "Red Clay Strays Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8300891/The-Red-Clay-Strays-tickets-Fri-Mar-12-2027-Rogers-Place",
@@ -172697,7 +172725,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blondshell-scaring-strangers-tour-detroit-michigan-05-17-2027/event/08006537CC738AB0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -172757,6 +172785,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-05-15T02:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -195213,7 +195246,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-tucson-linda-ronstadt-music-hall-2-13-2027--concerts-world-music/production/7593512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-tucson-arizona-02-13-2027/event/1900652E81BD370C",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -195268,7 +195301,14 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-24T17:00:00Z",
+        "end": "2026-12-27T05:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-flans-2027-atlanta-vvg1zz_k5zjmuk",
@@ -195852,7 +195892,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-mcallen-mcallen-performing-arts-center-5-30-2027--concerts-world-music/production/7593630",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-mcallen-texas-05-30-2027/event/3A00652F75893EB2",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -195907,7 +195947,14 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "HOLIDAY",
+        "start": "2026-12-24T16:00:00Z",
+        "end": "2026-12-27T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-flans-2027-san-jose-g5vyz_k6lhlxq",
@@ -214431,7 +214478,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-saint-louis-missouri-12-30-2026/event/06006518DECC3331",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -214481,13 +214528,6 @@
     "ticketmaster_discovery_event_id": "vv1AkZkfbGkdrSdGs",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "T-Mobile® Concert Perks",
-        "start": "2026-09-18T15:00:00Z",
-        "end": "2026-12-17T04:00:00Z"
-      }
-    ],
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -224643,7 +224683,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-airborne-toxic-event-the-way-detroit-michigan-05-25-2027/event/0800649DE0392D8C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -224700,7 +224740,14 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7977955",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7977955/The-Airborne-Toxic-Event-tickets-Tue-May-25-2027-Saint-Andrews-Hall-Detroit"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7977955/The-Airborne-Toxic-Event-tickets-Tue-May-25-2027-Saint-Andrews-Hall-Detroit",
+    "presales": [
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-airborne-toxic-event-2027-minneapolis-vvg1bz_1fhethg",
@@ -226905,7 +226952,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -226961,6 +227008,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-06-30T14:00:00Z",
         "end": "2027-03-31T02:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -283321,15 +283373,15 @@
     "city": "Savannah",
     "country": "United States Of America",
     "venue": "Enmarket Arena",
-    "datetime_iso": "2026-12-06T00:00:00Z",
+    "datetime_iso": "2027-04-17T23:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "0E00652A99D38572",
     "ticketmaster_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572",
-    "seatgeek_url": "https://seatgeek.com/lil-wayne-tickets/savannah-georgia-enmarket-arena-2026-12-05-7-pm/concert/18649583",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/lil-wayne-tickets-savannah-enmarket-arena-12-5-2026--concerts-rap-hip-hop/production/7654768",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572",
-    "last_verified_at": "2026-12-03",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -283341,11 +283393,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18649583,
-        "url": "https://seatgeek.com/lil-wayne-tickets/savannah-georgia-enmarket-arena-2026-12-05-7-pm/concert/18649583",
-        "verified": true,
-        "last_verified_at": "2026-12-02",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": 7654768,
@@ -283386,7 +283438,9 @@
     "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Hip-Hop/Rap",
-    "ticketmaster_status_code": "postponed"
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2026-12-06T00:00:00Z",
+    "previous_start_timezone": "America/New_York"
   },
   {
     "id": "tm-lil-wayne-2027-reading-vv17fz_kgkwwyiai",
@@ -295246,7 +295300,7 @@
     "city": "Brisbane",
     "country": "Australia",
     "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-19T09:00:00Z",
+    "datetime_iso": "2027-09-18T09:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "130065558E0E302E",
     "ticketmaster_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
@@ -295254,7 +295308,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -295294,7 +295348,10 @@
       "FRONTIER TOURING COMPANY"
     ],
     "legal_age_enforced": true,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-01-19T09:00:00Z",
+    "previous_start_timezone": "Australia/Brisbane"
   },
   {
     "id": "tm-zach-bryan-2027-vancouver-1k78vp4fgacgpjm",
@@ -309114,7 +309171,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/manilow-the-last-tampa-concert-tampa-florida-01-20-2027/event/0D006330A5FE1A50",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -309179,7 +309236,14 @@
       "OUTBACK CONCERTS"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "$50 ALL IN OFFER",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-23T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-barry-manilow-2027-orlando-1aefzbwgksczswf",
@@ -309197,7 +309261,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/manilow-the-last-orlando-concert-orlando-florida-01-21-2027/event/2200632CCE031F54",
-    "last_verified_at": "2026-12-04",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -309262,7 +309326,14 @@
       "OUTBACK CONCERTS"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "Special Offer",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-23T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-barry-manilow-2027-las-vegas-17ayvxg62dw5kgq",
@@ -325100,7 +325171,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-edmonton-rogers-place-1-29-2027/production/7658547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-edmonton-alberta-01-29-2027/event/1100653DD6A6D925",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -325159,7 +325230,14 @@
       "LIVE NATION CANADA-ROGERS"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Simple Plan Boxing Week Deal",
+        "start": "2026-12-26T15:00:00Z",
+        "end": "2027-01-01T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-simple-plan-2027-calgary-1av7z_kgkd2pi5n",
@@ -325177,7 +325255,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-calgary-scotiabank-saddledome-1-31-2027/production/7658543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-calgary-alberta-01-31-2027/event/1100653ECF5AC2E3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -325236,7 +325314,14 @@
       "LIVE NATION CANADA-RBC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "presales": [
+      {
+        "name": "Simple Plan Boxing Week Deal",
+        "start": "2026-12-26T15:00:00Z",
+        "end": "2027-01-01T04:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-simple-plan-2027-saskatoon-1av7z_kgkmkzc1-",
@@ -388860,7 +388945,7 @@
     "vividseats_url": "https://www.vividseats.com/breaking-benjamin-tickets-peoria-peoria-civic-center---prairie-home-alliance-theater-2-22-2027/production/7807712",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/breaking-benjamin-peoria-illinois-02-22-2027/event/070065579F5E59C0",
-    "last_verified_at": "2026-11-08",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -388927,6 +389012,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-11-06T16:00:00Z",
         "end": "2027-02-23T01:30:00Z"
+      },
+      {
+        "name": "Special Offer",
+        "start": "2026-12-16T19:00:00Z",
+        "end": "2027-02-23T00:30:00Z"
       }
     ]
   },
@@ -398394,7 +398484,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-toronto-scotiabank-arena-4-1-2027/production/7833319",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/marc-anthony-the-last-dance-toronto-ontario-04-01-2027/event/1000654ED0A53608",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -398440,6 +398530,16 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T15:00:00Z",
         "end": "2027-03-25T21:00:00Z"
+      },
+      {
+        "name": "Christmas Promotion",
+        "start": "2026-12-21T04:59:00Z",
+        "end": "2026-12-26T04:58:00Z"
+      },
+      {
+        "name": "New Year’s Promotion",
+        "start": "2026-12-26T04:59:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ]
   },
@@ -398799,7 +398899,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-chicago-united-center-4-17-2027/production/7833243",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/marc-anthony-the-last-dance-chicago-illinois-04-17-2027/event/04006550AFD1AD9E",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -398865,6 +398965,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T16:00:00Z",
         "end": "2027-04-10T22:00:00Z"
+      },
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-21T14:00:00Z",
+        "end": "2027-01-04T04:00:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361880/Marc-Anthony-tickets-Sat-Apr-17-2027-United-Center",
@@ -457419,7 +457524,7 @@
     "city": "Northampton",
     "country": "Great Britain",
     "venue": "Royal and Derngate",
-    "datetime_iso": "2027-03-18T19:00:00Z",
+    "datetime_iso": "2027-03-18T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F0064EFFD3C9A71",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-northampton-18-03-2027/event/1F0064EFFD3C9A71",
@@ -457427,7 +457532,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-northampton-18-03-2027/event/1F0064EFFD3C9A71",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -482750,7 +482855,7 @@
     "id": "tm-katseye-2027-hamburg-z698xzc2z16vpjf-pf",
     "artist_slug": "katseye",
     "artist_name": "KATSEYE",
-    "event_name": "KATSEYE",
+    "event_name": "KATSEYE - The Wildworld Tour",
     "city": "Hamburg",
     "country": "Germany",
     "venue": "TRB Open Air",
@@ -482762,7 +482867,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/katseye-tickets/1966221594?language=en-us",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -489531,7 +489636,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -489580,8 +489685,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxv5j",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -489623,7 +489727,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -489672,8 +489776,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5r",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -489715,7 +489818,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -489764,8 +489867,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5x",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -494455,7 +494557,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494503,19 +494605,9 @@
     "genre": "R&B",
     "presales": [
       {
-        "name": "Artist Presale",
-        "start": "2026-12-15T18:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-15T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
-      },
-      {
-        "name": "ACE Club Presale",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
       },
       {
         "name": "VIP Package Onsale",
@@ -495151,7 +495243,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-north-charleston-north-charleston-performing-arts-center-5-11-2027/production/8041453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-north-charleston-south-carolina-05-11-2027/event/2D0065883D1AC557",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495212,6 +495304,16 @@
         "name": "Venue Presale",
         "start": "2026-12-17T15:00:00Z",
         "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Presale",
+        "start": "2026-12-17T15:00:00Z",
+        "end": "2026-12-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-05T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419981"
@@ -496142,7 +496244,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-savannah-enmarket-arena-2-25-2027--concerts-country-and-folk/production/8051363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -496184,8 +496286,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_bRLxT5D",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -497362,7 +497463,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -497397,7 +497498,9 @@
     },
     "ticketmaster_discovery_event_id": "1Ae8Z_bGkXw_fob",
     "timezone": "Pacific/Auckland",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-the-red-clay-strays-2027-thackerville-z7r9jz1aak7va",
@@ -497468,7 +497571,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-charleston-west-virginia-04-16-2027/event/16006470F830D606",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -497503,7 +497606,20 @@
     },
     "ticketmaster_discovery_event_id": "1ApZkoYGkdzGubk",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketmaster_status_code": "rescheduled",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Hip-Hop/Rap",
+    "presales": [
+      {
+        "name": "Global Citizens/ Global Poverty Project",
+        "start": "2026-03-25T15:30:00Z",
+        "end": "2027-04-17T02:30:00Z"
+      }
+    ]
   },
   {
     "id": "tm-shaboozey-2027-plant-city-z7r9jz1aakdjm",
@@ -497521,7 +497637,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -497556,7 +497672,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkdjM",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-remi-wolf-2027-portland-z7r9jz1aakk-a",
@@ -497627,7 +497744,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Co",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -497662,7 +497779,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Co",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   },
   {
     "id": "tm-travis-tritt-2027-corinth-g5viz_bdgzdee",
@@ -497680,7 +497798,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -497716,6 +497834,15 @@
     "ticketmaster_discovery_event_id": "G5viZ_bDGzDEE",
     "timezone": "America/Chicago",
     "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z"
+    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "ticket_limit": 8,
+    "genre": "Country",
+    "presales": [
+      {
+        "name": "Artist Presale",
+        "start": "2026-12-17T16:00:00Z",
+        "end": "2026-12-18T05:45:00Z"
+      }
+    ]
   }
 ]

@@ -588,7 +588,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-detroit-michigan-02-18-2027/event/08006536ABF34D64",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -648,6 +648,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-02-16T03:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [

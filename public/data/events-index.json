@@ -45374,7 +45374,7 @@
     "country": "United States Of America",
     "city": "Savannah",
     "venue": "Enmarket Arena",
-    "datetime_iso": "2026-12-06T00:00:00Z",
+    "datetime_iso": "2027-04-17T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
@@ -47306,7 +47306,7 @@
     "country": "Australia",
     "city": "Brisbane",
     "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-19T09:00:00Z",
+    "datetime_iso": "2027-09-18T09:00:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "",
     "status": "on-sale"
@@ -73286,7 +73286,7 @@
     "country": "Great Britain",
     "city": "Northampton",
     "venue": "Royal and Derngate",
-    "datetime_iso": "2027-03-18T19:00:00Z",
+    "datetime_iso": "2027-03-18T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -78497,7 +78497,7 @@
     "datetime_iso": "2027-06-30T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
@@ -78509,7 +78509,7 @@
     "datetime_iso": "2027-07-02T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
@@ -78521,7 +78521,7 @@
     "datetime_iso": "2027-07-04T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bruno-mars-2027-manchester-g5dzz_b1rr7_z",
@@ -79541,7 +79541,7 @@
     "datetime_iso": "2027-02-26T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Best Behavior World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-koe-wetzel-2027-north-platte-z7r9jz1aak74m",

@@ -2494,7 +2494,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2543,8 +2543,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxv5j",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2586,7 +2585,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2635,8 +2634,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5r",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2678,7 +2676,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2727,8 +2725,7 @@
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgxo5x",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

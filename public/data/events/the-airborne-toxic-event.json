@@ -667,7 +667,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-airborne-toxic-event-the-way-detroit-michigan-05-25-2027/event/0800649DE0392D8C",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -724,7 +724,14 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7977955",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7977955/The-Airborne-Toxic-Event-tickets-Tue-May-25-2027-Saint-Andrews-Hall-Detroit"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7977955/The-Airborne-Toxic-Event-tickets-Tue-May-25-2027-Saint-Andrews-Hall-Detroit",
+    "presales": [
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-the-airborne-toxic-event-2027-minneapolis-vvg1bz_1fhethg",

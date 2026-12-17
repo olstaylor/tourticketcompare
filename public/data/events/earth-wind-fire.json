@@ -3647,7 +3647,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3695,19 +3695,9 @@
     "genre": "R&B",
     "presales": [
       {
-        "name": "Artist Presale",
-        "start": "2026-12-15T18:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
-      },
-      {
         "name": "VIP Package Presale",
         "start": "2026-12-15T18:00:00Z",
         "end": "2026-12-18T06:00:00Z"
-      },
-      {
-        "name": "ACE Club Presale",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-17T06:00:00Z"
       },
       {
         "name": "VIP Package Onsale",

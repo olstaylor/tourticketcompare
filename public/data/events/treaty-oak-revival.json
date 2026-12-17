@@ -3312,7 +3312,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-savannah-enmarket-arena-2-25-2027--concerts-country-and-folk/production/8051363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3354,8 +3354,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_bRLxT5D",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-16T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],

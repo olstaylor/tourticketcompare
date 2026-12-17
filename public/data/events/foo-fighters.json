@@ -953,7 +953,7 @@
         "event_id": 19007293,
         "url": "https://seatgeek.com/foo-fighters-tickets/milwaukee-wisconsin-american-family-field-2027-05-11-5-30-pm/concert/19007293",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2274,7 +2274,7 @@
         "event_id": 18838709,
         "url": "https://seatgeek.com/foo-fighters-tickets/sandy-utah-america-first-field-2027-08-14-5-30-pm/concert/18838709",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -372,7 +372,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C00658AD322D724",
     "ticketmaster_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/turnpike-troubadours-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-02-7-pm/concert/19079388",
     "vividseats_url": "https://www.vividseats.com/turnpike-troubadours-tickets-oklahoma-city-paycom-center-4-2-2027--concerts-country-and-folk/production/8042174",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/turnpike-troubadours-oklahoma-city-oklahoma-04-02-2027/event/0C00658AD322D724",
@@ -388,11 +388,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19079388,
+        "url": "https://seatgeek.com/turnpike-troubadours-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-02-7-pm/concert/19079388",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042174,

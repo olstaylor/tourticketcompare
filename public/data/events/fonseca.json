@@ -1020,7 +1020,7 @@
         "event_id": 18692038,
         "url": "https://seatgeek.com/fonseca-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2027-04-18-8-pm/concert/18692038",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1170,7 +1170,7 @@
         "event_id": 18688876,
         "url": "https://seatgeek.com/fonseca-tickets/san-jose-california-san-jose-civic-2027-04-21-8-pm/concert/18688876",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1232,7 +1232,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAka38",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/central-east-austin-texas-united-heritage-hall-2027-04-01-8-pm/concert/18692032",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
@@ -1248,11 +1248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18692032,
+        "url": "https://seatgeek.com/fonseca-tickets/central-east-austin-texas-united-heritage-hall-2027-04-01-8-pm/concert/18692032",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

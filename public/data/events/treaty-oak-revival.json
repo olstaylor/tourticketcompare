@@ -2480,7 +2480,7 @@
         "event_id": 19007624,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-02-18-8-pm/concert/19007624",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2534,7 +2534,7 @@
         "event_id": 19007625,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/charlottesville-virginia-john-paul-jones-arena-2027-02-20-8-pm/concert/19007625",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2720,7 +2720,7 @@
         "event_id": 19007633,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/lubbock-texas-cook-s-garage-2027-04-01-7-pm/concert/19007633",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2782,7 +2782,7 @@
         "event_id": 19007636,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/peoria-illinois-peoria-civic-center-arena-2027-04-08-8-pm/concert/19007636",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2844,7 +2844,7 @@
         "event_id": 19007638,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/albany-new-york-mvp-arena-2027-04-23-8-pm/concert/19007638",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3308,7 +3308,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "0E00658BDF8BF2FB",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/savannah-georgia-enmarket-arena-2027-02-25-7-pm/concert/19089341",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-savannah-enmarket-arena-2-25-2027--concerts-country-and-folk/production/8051363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
@@ -3324,11 +3324,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19089341,
+        "url": "https://seatgeek.com/treaty-oak-revival-tickets/savannah-georgia-enmarket-arena-2027-02-25-7-pm/concert/19089341",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8051363,

@@ -695,7 +695,7 @@
         "event_id": 18472478,
         "url": "https://seatgeek.com/air-supply-tickets/fort-pierce-florida-sunrise-theatre-2027-01-21-8-pm/concert/18472478",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -839,7 +839,7 @@
         "event_id": 18355670,
         "url": "https://seatgeek.com/air-supply-tickets/sarasota-florida-van-wezel-performing-arts-hall-2027-01-24-7-pm/concert/18355670",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -909,7 +909,7 @@
         "event_id": 18631706,
         "url": "https://seatgeek.com/air-supply-tickets/hollywood-florida-hard-rock-live-hollywood-2027-01-29-8-pm/concert/18631706",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1077,7 +1077,7 @@
         "event_id": 18472935,
         "url": "https://seatgeek.com/air-supply-tickets/rockford-illinois-hard-rock-live-rockford-2027-02-05-7-pm/concert/18472935",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1156,7 +1156,7 @@
         "event_id": 18200030,
         "url": "https://seatgeek.com/air-supply-tickets/wisconsin-dells-wisconsin-crystal-grand-music-theatre-2027-02-06-8-pm/concert/18200030",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1226,7 +1226,7 @@
         "event_id": 18529210,
         "url": "https://seatgeek.com/air-supply-tickets/waukegan-illinois-genesee-theatre-2027-02-07-7-pm/concert/18529210",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1304,7 +1304,7 @@
         "event_id": 18533274,
         "url": "https://seatgeek.com/air-supply-tickets/rancho-mirage-california-agua-caliente-casino-rancho-mirage-2027-02-13-8-pm/concert/18533274",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2237,7 +2237,7 @@
         "event_id": 18753736,
         "url": "https://seatgeek.com/air-supply-tickets/wallingford-connecticut-toyota-oakdale-theatre-2027-01-31-7-pm/concert/18753736",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2323,7 +2323,7 @@
         "event_id": 18753735,
         "url": "https://seatgeek.com/air-supply-tickets/valley-center-california-harrah-s-resort-socal-the-events-center-2027-02-12-8-pm/concert/18753735",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3012,7 +3012,7 @@
     "tour_name": "A Matter of Time Tour",
     "ticketmaster_event_id": "06006584ABA8A6F7",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/air-supply-tickets/prior-lake-minnesota-mystic-lake-casino-hotel-2027-04-02-8-pm/concert/19080652",
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-prior-lake-mystic-lake-casino-hotel-4-2-2027/production/8042250",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
@@ -3028,11 +3028,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080652,
+        "url": "https://seatgeek.com/air-supply-tickets/prior-lake-minnesota-mystic-lake-casino-hotel-2027-04-02-8-pm/concert/19080652",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042250,

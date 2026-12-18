@@ -67,17 +67,25 @@ export function openRequests(doc, artists) {
     .filter((request) => request.name && !onSite.has(normalizeName(request.name)) && !onSite.has(slugOf(request.name)));
 }
 
-/** Requests first (flagged), then forecast lines not already requested, capped. */
+/**
+ * Requests first (flagged), then forecast lines not already requested, capped.
+ * Since 2026-12-18 requests fill at most half the list (rounded up) while forecast lines
+ * remain, so the split daily cap in auto-promote.mjs has commercial candidates to rank;
+ * unused forecast room goes back to requests.
+ */
 export function mergeNames(requests, forecastText, limit = DEFAULT_LIMIT) {
-  const lines = requests.map((request) => `${request.name}\t${request.id}\trequested`);
+  const asked = requests.map((request) => `${request.name}\t${request.id}\trequested`);
   const requested = new Set(requests.map((request) => normalizeName(request.name)));
+  const forecast = [];
   for (const line of String(forecastText || "").split("\n")) {
     const trimmed = line.trim();
     if (!trimmed || trimmed.startsWith("#")) continue;
     if (requested.has(normalizeName(trimmed.split("\t")[0]))) continue;
-    lines.push(trimmed);
+    forecast.push(trimmed);
   }
-  return lines.slice(0, limit).join("\n") + (lines.length ? "\n" : "");
+  const forecastCount = Math.min(forecast.length, limit - Math.min(asked.length, Math.ceil(limit / 2)));
+  const lines = [...asked.slice(0, limit - forecastCount), ...forecast.slice(0, forecastCount)];
+  return lines.join("\n") + (lines.length ? "\n" : "");
 }
 
 async function readJson(file) {
@@ -92,6 +100,10 @@ function selfTest() {
   const merged = mergeNames(openRequests(doc, artists), "Kenny Chesney\tK1\nDua Lipa\tK2\n# comment\n\nHans Zimmer\t", 3);
   assert.equal(merged, "Dua Lipa\t\trequested\nFontaines D.C.\tK8vZ917abcD\trequested\nKenny Chesney\tK1\n", "requests lead, a forecast duplicate is dropped, the cap applies");
   assert.equal(mergeNames([], ""), "", "nothing in, nothing out");
+  const many = ["A", "B", "C", "D", "E"].map((name) => ({ name, id: "" }));
+  assert.equal(mergeNames(many, "F\nG\nH\nI\n", 4), "A\t\trequested\nB\t\trequested\nF\nG\n", "requests fill at most half while forecast names remain");
+  assert.equal(mergeNames(many, "F\n", 4), "A\t\trequested\nB\t\trequested\nC\t\trequested\nF\n", "unused forecast room goes back to requests");
+  assert.equal(mergeNames([], "F\nG\n", 4), "F\nG\n", "no requests, forecast only");
   assert.ok(validateRequests({ requests: [{ name: "A" }, { name: "a" }] }).some((p) => /twice/.test(p)), "duplicates are rejected");
   assert.ok(validateRequests({ requests: [{ name: "" }] }).some((p) => /no name/.test(p)));
   assert.ok(validateRequests({ requests: [{ name: "X", ticketmaster_attraction_id: "not an id!" }] }).some((p) => /not a Ticketmaster/.test(p)));

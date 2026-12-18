@@ -1,5 +1,5 @@
 {
-  "count": 6656,
+  "count": 6660,
   "shards": [
     {
       "path": "/data/events/_shards/000.json",
@@ -135,7 +135,7 @@
     },
     {
       "path": "/data/events/_shards/033.json",
-      "count": 56
+      "count": 60
     }
   ]
 }

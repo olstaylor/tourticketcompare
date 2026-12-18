@@ -66604,7 +66604,7 @@
     "ticketmaster_event_id": "360064B6A5CCB2E0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-the-stray-dogs-cardiff-08-02-2027/event/360064B6A5CCB2E0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/nothing-but-thieves-tickets-cardiff-utilita-arena-cardiff-2-8-2027/production/7096152",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/nothing-but-thieves-the-stray-dogs-cardiff-08-02-2027/event/360064B6A5CCB2E0",
     "last_verified_at": "2026-11-07",
@@ -66626,11 +66626,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7096152,
+        "url": "https://www.vividseats.com/nothing-but-thieves-tickets-cardiff-utilita-arena-cardiff-2-8-2027/production/7096152",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -283386,7 +283386,7 @@
     "ticketmaster_event_id": "0E00652A99D38572",
     "ticketmaster_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/lil-wayne-tickets-savannah-enmarket-arena-12-5-2026--concerts-rap-hip-hop/production/7654768",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lil-wayne-20-years-of-carter-savannah-georgia-12-05-2026/event/0E00652A99D38572",
     "last_verified_at": "2026-12-17",
@@ -283408,11 +283408,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7654768,
-        "url": "https://www.vividseats.com/lil-wayne-tickets-savannah-enmarket-arena-12-5-2026--concerts-rap-hip-hop/production/7654768",
-        "verified": true,
-        "last_verified_at": "2026-12-05",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -332635,7 +332635,7 @@
     "ticketmaster_event_id": "3E0064D2C2F37DD8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/kaleo-way-down-we-go-tour-birmingham-09-04-2027/event/3E0064D2C2F37DD8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kaleo-tickets-birmingham-o2-academy---birmingham-4-9-2027/production/7256342",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/kaleo-way-down-we-go-tour-birmingham-09-04-2027/event/3E0064D2C2F37DD8",
     "last_verified_at": "2026-11-07",
@@ -332657,11 +332657,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7256342,
+        "url": "https://www.vividseats.com/kaleo-tickets-birmingham-o2-academy---birmingham-4-9-2027/production/7256342",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -352534,7 +352534,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA70jA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70jA",
     "seatgeek_url": "https://seatgeek.com/interpol-tickets/san-antonio-texas-the-espee-2027-03-18-7-30-pm/concert/18710345",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/interpol-tickets-san-antonio-the-espee-pavilion-at-st-paul-square-3-18-2027--concerts-rock/production/7745549",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70jA",
     "last_verified_at": "2026-11-07",
@@ -352556,11 +352556,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7745549,
+        "url": "https://www.vividseats.com/interpol-tickets-san-antonio-the-espee-pavilion-at-st-paul-square-3-18-2027--concerts-rock/production/7745549",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -409524,7 +409524,7 @@
     "ticketmaster_event_id": "31006563E6836E33",
     "ticketmaster_url": "https://www.ticketmaster.ca/the-rankin-family-together-again-tour-ottawa-ontario-03-24-2027/event/31006563E6836E33",
     "seatgeek_url": "https://seatgeek.com/the-rankin-family-tickets/ottawa-canada-national-arts-centre-2027-03-24-7-30-pm/concert/18761508",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-rankin-family-together-again-tour-ottawa-ontario-03-24-2027/event/31006563E6836E33",
     "last_verified_at": "2026-11-14",
@@ -409546,11 +409546,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7859943,
+        "url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -418998,7 +418998,7 @@
     "ticketmaster_event_id": "3600656D78681C34",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/leon-bridges-london-17-06-2027/event/3600656D78681C34",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-17-2027/production/7879414",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/leon-bridges-london-17-06-2027/event/3600656D78681C34",
     "last_verified_at": "2026-11-20",
@@ -419020,11 +419020,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7879414,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-17-2027/production/7879414",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -457313,7 +457313,7 @@
     "ticketmaster_event_id": "1F0064EFFBA998EE",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-croydon-13-03-2027/event/1F0064EFFBA998EE",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-croydon-fairfield-halls-3-13-2027/production/7776255",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-croydon-13-03-2027/event/1F0064EFFBA998EE",
     "last_verified_at": "2026-11-27",
@@ -457335,11 +457335,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7776255,
+        "url": "https://www.vividseats.com/10cc-tickets-croydon-fairfield-halls-3-13-2027/production/7776255",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -484232,7 +484232,7 @@
     "ticketmaster_event_id": "16006582A48A5D10",
     "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/lexington-kentucky-manchester-music-hall-2027-06-24-8-pm/concert/19039670",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lexington-manchester-music-hall-6-24-2027--concerts-rock/production/8000980",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
     "last_verified_at": "2026-12-11",
@@ -484254,11 +484254,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000980,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lexington-manchester-music-hall-6-24-2027--concerts-rock/production/8000980",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497539,7 +497539,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7vA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7vA",
     "seatgeek_url": "https://seatgeek.com/the-red-clay-strays-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-06-18-8-pm/concert/19051869",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-6-18-2027/production/8042200",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7vA",
     "last_verified_at": null,
@@ -497561,11 +497561,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042200,
+        "url": "https://www.vividseats.com/the-red-clay-strays-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-6-18-2027/production/8042200",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497674,7 +497674,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkdjM",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
     "seatgeek_url": "https://seatgeek.com/shaboozey-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-06-3-30-pm/concert/18796257",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/shaboozey-tickets-plant-city-florida-strawberry-festival-grounds-3-6-2027--concerts-pop/production/7870298",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
     "last_verified_at": "2026-12-17",
@@ -497696,11 +497696,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870298,
+        "url": "https://www.vividseats.com/shaboozey-tickets-plant-city-florida-strawberry-festival-grounds-3-6-2027--concerts-pop/production/7870298",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497736,7 +497736,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkk-a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
     "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/portland-oregon-stumptown-music-hall-2027-05-23-8-pm/concert/19036271",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/remi-wolf-tickets-portland-stumptown-music-hall-5-23-2027--concerts-pop/production/7991777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
     "last_verified_at": null,
@@ -497758,11 +497758,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991777,
+        "url": "https://www.vividseats.com/remi-wolf-tickets-portland-stumptown-music-hall-5-23-2027--concerts-pop/production/7991777",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497797,7 +497797,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Co",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Co",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-plant-city-florida-strawberry-festival-grounds-3-9-2027--concerts-country-and-folk/production/7870323",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Co",
     "last_verified_at": "2026-12-17",
@@ -497819,11 +497819,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870323,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-plant-city-florida-strawberry-festival-grounds-3-9-2027--concerts-country-and-folk/production/7870323",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497859,7 +497859,7 @@
     "ticketmaster_event_id": "1B00658ECCE3B9E7",
     "ticketmaster_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
     "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/corinth-mississippi-crossroads-arena-2027-09-25-7-pm/concert/19093155",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-corinth-crossroads-arena-9-25-2027/production/8062041",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
     "last_verified_at": "2026-12-17",
@@ -497881,11 +497881,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8062041,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-corinth-crossroads-arena-9-25-2027/production/8062041",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

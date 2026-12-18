@@ -1767,7 +1767,7 @@
     "ticketmaster_event_id": "16006582A48A5D10",
     "ticketmaster_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/lexington-kentucky-manchester-music-hall-2027-06-24-8-pm/concert/19039670",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lexington-manchester-music-hall-6-24-2027--concerts-rock/production/8000980",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
     "last_verified_at": "2026-12-11",
@@ -1789,11 +1789,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000980,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lexington-manchester-music-hall-6-24-2027--concerts-rock/production/8000980",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

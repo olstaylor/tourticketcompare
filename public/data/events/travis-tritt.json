@@ -1367,7 +1367,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Co",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Co",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-plant-city-florida-strawberry-festival-grounds-3-9-2027--concerts-country-and-folk/production/7870323",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Co",
     "last_verified_at": "2026-12-17",
@@ -1389,11 +1389,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870323,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-plant-city-florida-strawberry-festival-grounds-3-9-2027--concerts-country-and-folk/production/7870323",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1429,7 +1429,7 @@
     "ticketmaster_event_id": "1B00658ECCE3B9E7",
     "ticketmaster_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
     "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/corinth-mississippi-crossroads-arena-2027-09-25-7-pm/concert/19093155",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-corinth-crossroads-arena-9-25-2027/production/8062041",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
     "last_verified_at": "2026-12-17",
@@ -1451,11 +1451,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8062041,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-corinth-crossroads-arena-9-25-2027/production/8062041",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

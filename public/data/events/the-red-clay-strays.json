@@ -4330,7 +4330,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7vA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7vA",
     "seatgeek_url": "https://seatgeek.com/the-red-clay-strays-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-06-18-8-pm/concert/19051869",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-red-clay-strays-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-6-18-2027/production/8042200",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7vA",
     "last_verified_at": null,
@@ -4352,11 +4352,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042200,
+        "url": "https://www.vividseats.com/the-red-clay-strays-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-6-18-2027/production/8042200",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

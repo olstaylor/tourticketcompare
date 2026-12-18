@@ -2459,7 +2459,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkk-a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
     "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/portland-oregon-stumptown-music-hall-2027-05-23-8-pm/concert/19036271",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/remi-wolf-tickets-portland-stumptown-music-hall-5-23-2027--concerts-pop/production/7991777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk-a",
     "last_verified_at": null,
@@ -2481,11 +2481,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991777,
+        "url": "https://www.vividseats.com/remi-wolf-tickets-portland-stumptown-music-hall-5-23-2027--concerts-pop/production/7991777",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

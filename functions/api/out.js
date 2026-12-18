@@ -5301,7 +5301,7 @@ async function trackClick({ request, env, link, sourcePath, destinationHost, cta
     acquisition_source: visitSource,
     utm_source: visitParams?.utmSource || null,
     utm_medium: visitParams?.utmMedium || null,
-    utm_campaign: null,
+    utm_campaign: visitParams?.utmCampaign || null,
     click_id: clickId || null,
     impact_reconciliation_eligible: impactReconciliationEligible ? 1 : 0
   });

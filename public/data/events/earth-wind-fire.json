@@ -789,7 +789,7 @@
         "event_id": "107672613",
         "url": "https://www.stubhub.ie/earth-wind-fire-thackerville-tickets-12-31-2026/event/107672613",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -852,7 +852,7 @@
         "event_id": "107672588",
         "url": "https://www.stubhub.ie/earth-wind-fire-west-palm-beach-tickets-3-6-2027/event/107672588",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -944,7 +944,7 @@
         "event_id": "107672596",
         "url": "https://www.stubhub.ie/earth-wind-fire-brandon-tickets-4-17-2027/event/107672596",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -1019,7 +1019,7 @@
         "event_id": "107672610",
         "url": "https://www.stubhub.ie/earth-wind-fire-southaven-tickets-4-20-2027/event/107672610",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1363,7 +1363,7 @@
         "event_id": "107672599",
         "url": "https://www.stubhub.ie/earth-wind-fire-columbia-tickets-4-27-2027/event/107672599",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -1456,7 +1456,7 @@
         "event_id": "107672591",
         "url": "https://www.stubhub.ie/earth-wind-fire-knoxville-tickets-4-28-2027/event/107672591",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -1542,7 +1542,7 @@
         "event_id": "107672619",
         "url": "https://www.stubhub.ie/earth-wind-fire-charlotte-tickets-4-30-2027/event/107672619",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -1629,7 +1629,7 @@
         "event_id": "107672611",
         "url": "https://www.stubhub.ie/earth-wind-fire-durham-tickets-5-1-2027/event/107672611",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1712,7 +1712,7 @@
         "event_id": "107672614",
         "url": "https://www.stubhub.ie/earth-wind-fire-saint-augustine-tickets-4-14-2027/event/107672614",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1924,6 +1924,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692653",
+        "url": "https://www.stubhub.ie/earth-wind-fire-maryland-heights-tickets-6-9-2027/event/107692653",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkexpJpU",
@@ -1942,7 +1949,8 @@
         "end": "2027-06-03T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419478"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419478",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-maryland-heights-tickets-6-9-2027/event/107692653"
   },
   {
     "id": "tm-earth-wind-fire-2027-indianapolis-vv1aazkp6gkebw49m",
@@ -2077,6 +2085,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692290",
+        "url": "https://www.stubhub.ie/earth-wind-fire-cincinnati-tickets-6-12-2027/event/107692290",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkeW7GgV",
@@ -2088,7 +2103,8 @@
     ],
     "ticket_limit": 8,
     "genre": "R&B",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419480"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419480",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-cincinnati-tickets-6-12-2027/event/107692290"
   },
   {
     "id": "tm-earth-wind-fire-2027-huber-heights-1apzkp7gkdghc9s",
@@ -2137,6 +2153,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692294",
+        "url": "https://www.stubhub.ie/earth-wind-fire-huber-heights-tickets-6-15-2027/event/107692294",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdGHC9S",
@@ -2151,7 +2174,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-06-06T02:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-huber-heights-tickets-6-15-2027/event/107692294"
   },
   {
     "id": "tm-earth-wind-fire-2027-cuyahoga-falls-vv17fz_bgkcnmxfn",
@@ -2207,6 +2231,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692642",
+        "url": "https://www.stubhub.ie/earth-wind-fire-cuyahoga-falls-tickets-6-16-2027/event/107692642",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_bGkcnmxfN",
@@ -2225,7 +2256,8 @@
         "end": "2027-06-10T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419482"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419482",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-cuyahoga-falls-tickets-6-16-2027/event/107692642"
   },
   {
     "id": "tm-earth-wind-fire-2027-detroit-vv1afzkpagkds55bb",
@@ -2281,6 +2313,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692301",
+        "url": "https://www.stubhub.ie/earth-wind-fire-detroit-tickets-6-19-2027/event/107692301",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpaGkds55bb",
@@ -2299,7 +2338,8 @@
         "end": "2027-06-13T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419484"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419484",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-detroit-tickets-6-19-2027/event/107692301"
   },
   {
     "id": "tm-earth-wind-fire-2027-wantagh-g5vvz_b3xunqp",
@@ -2355,6 +2395,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692292",
+        "url": "https://www.stubhub.ie/earth-wind-fire-wantagh-tickets-6-24-2027/event/107692292",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b3xUNQP",
@@ -2373,7 +2420,8 @@
         "end": "2027-06-18T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419485"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419485",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-wantagh-tickets-6-24-2027/event/107692292"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brswmw1",
@@ -2434,7 +2482,7 @@
         "event_id": "107691910",
         "url": "https://www.stubhub.ie/earth-wind-fire-tickets-new-york-beacon-theatre-25-6-2027/event/107691910",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -2525,7 +2573,7 @@
         "event_id": "107691911",
         "url": "https://www.stubhub.ie/earth-wind-fire-new-york-tickets-6-26-2027/event/107691911",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -2611,6 +2659,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692302",
+        "url": "https://www.stubhub.ie/earth-wind-fire-uncasville-tickets-6-30-2027/event/107692302",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bN_KJ5l",
@@ -2626,7 +2681,8 @@
         "end": "2027-06-24T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419488"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419488",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-uncasville-tickets-6-30-2027/event/107692302"
   },
   {
     "id": "tm-earth-wind-fire-2027-phoenix-1a_zkpfgkdve4-h",
@@ -2682,6 +2738,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692649",
+        "url": "https://www.stubhub.ie/earth-wind-fire-phoenix-tickets-8-17-2027/event/107692649",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpFGkdvE4-h",
@@ -2705,7 +2768,8 @@
         "end": "2027-08-11T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419489"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419489",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-phoenix-tickets-8-17-2027/event/107692649"
   },
   {
     "id": "tm-earth-wind-fire-2027-west-valley-city-g5vzz_blvta__",
@@ -2994,6 +3058,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692287",
+        "url": "https://www.stubhub.ie/earth-wind-fire-lincoln-tickets-9-4-2027/event/107692287",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3_vQ0t",
@@ -3009,7 +3080,8 @@
         "end": "2027-08-29T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419494"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419494",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-lincoln-tickets-9-4-2027/event/107692287"
   },
   {
     "id": "tm-earth-wind-fire-2027-berkeley-g5vyz_b76xf8e",
@@ -3065,6 +3137,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692293",
+        "url": "https://www.stubhub.ie/earth-wind-fire-berkeley-tickets-9-5-2027/event/107692293",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b76xf8E",
@@ -3088,7 +3167,8 @@
         "end": "2027-09-06T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419496"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419496",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-berkeley-tickets-9-5-2027/event/107692293"
   },
   {
     "id": "tm-earth-wind-fire-2027-paso-robles-vv1aazkpfgkdjbgiy",
@@ -3137,6 +3217,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692647",
+        "url": "https://www.stubhub.ie/earth-wind-fire-paso-robles-tickets-9-8-2027/event/107692647",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkdJBGiY",
@@ -3154,7 +3241,8 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-09-02T05:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-paso-robles-tickets-9-8-2027/event/107692647"
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkcdkie",
@@ -3210,6 +3298,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692650",
+        "url": "https://www.stubhub.ie/earth-wind-fire-temecula-tickets-9-14-2027/event/107692650",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkCdKIe",
@@ -3228,7 +3323,8 @@
         "end": "2027-09-01T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419498"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419498",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-temecula-tickets-9-14-2027/event/107692650"
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkc7nic",
@@ -3284,6 +3380,13 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692309",
+        "url": "https://www.stubhub.ie/earth-wind-fire-temecula-tickets-9-15-2027/event/107692309",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkC7NIC",
@@ -3302,7 +3405,8 @@
         "end": "2027-09-02T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419499"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419499",
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-temecula-tickets-9-15-2027/event/107692309"
   },
   {
     "id": "tm-earth-wind-fire-2027-rancho-mirage-vv1aazkpfgkemofdo",

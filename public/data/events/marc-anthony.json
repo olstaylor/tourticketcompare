@@ -2166,5 +2166,59 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8366923/Marc-Anthony-tickets-Fri-May-7-2027-Desert-Diamond-Arena",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8366923",
     "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-glendale-tickets-5-7-2027/event/107685147"
+  },
+  {
+    "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",
+    "artist_slug": "marc-anthony",
+    "artist_name": "Marc Anthony",
+    "event_name": "Marc Anthony",
+    "city": "Madrid",
+    "country": "Spain",
+    "venue": "Movistar Arena",
+    "datetime_iso": "2027-07-22T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "155569929",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "155569929",
+        "discovery_event_id": "Z698xZ2qZ1kA44t0t",
+        "url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ1kA44t0t",
+    "timezone": "Europe/Madrid",
+    "status": "announced",
+    "public_onsale_at": "2026-12-21T11:00:00Z"
   }
 ]

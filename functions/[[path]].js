@@ -6394,19 +6394,28 @@ function presalePageTitle(artist, presales) {
   ]);
 }
 
-function presalePageDescription(artist, presales) {
+export function presalePageDescription(artist, presales) {
   if (!presales.windowCount) {
     return fitMetaDescription(
       `There's no upcoming presale for ${artist.name}'s dates right now. Named presales and public on-sale times appear here when they are announced.`
     );
   }
-  const next = presales.nextWindow;
+  // VIP package sales are listed apart from presales on the page, so the
+  // description counts only real presales and never calls a package one.
+  const real = presales.windows.filter((window) => !presaleWindowIsPackage(window.name));
+  if (!real.length) {
+    return fitMetaDescription(
+      `${artist.name} presale and on-sale times from Ticketmaster. No presale is listed right now. VIP package sales are shown separately.`,
+      `${artist.name} presale and on-sale times from Ticketmaster. No presale is listed right now.`
+    );
+  }
+  const next = real.find((window) => !window.open) || null;
   const nextLine = next ? ` Next: ${next.name}, ${presaleTimeLabel(next.startMs, presaleWindowZone(next))}.` : " A presale is open now.";
   return fitMetaDescription(
     ...(PRESALE_FOCUS_PATHS.has(`/artists/${artist.slug}/presale`) && next
-      ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(presales.windowCount, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
+      ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
       : []),
-    `${presalePlural(presales.windowCount, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
+    `${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
     `${artist.name} presale times from Ticketmaster for every upcoming date, plus the public on-sale.`
   );
 }

@@ -367,6 +367,15 @@ const text = (html) =>
   const pkgPresale = render([mk("p6", { presales: [vipPresale] })]);
   assert(pkgPresale.includes("Presales open now") && !pkgPresale.includes("VIP package sales") && pkgPresale.includes("has 1 presale listed"), "a VIP package presale stays in the presale list");
 
+  const { presalePageDescription } = await load("functions/[[path]].js");
+  const descOf = (events) => presalePageDescription(artist, deriveArtistPresales(events, artist.slug));
+  const vipPresaleOpen = () => ({ name: "Artist Presale", start: iso(NOW_MS - DAY), end: iso(NOW_MS + DAY) });
+  const pkgOnlyDesc = descOf([mk("d1", { presales: [pkg] }), mk("d2", { presales: [pkg] })]);
+  assert(!/A presale is open now|\d+ presales? listed/.test(pkgOnlyDesc) && pkgOnlyDesc.includes("No presale is listed"), "meta description does not call a package-only artist's windows presales");
+  const mixedDesc = descOf([mk("d3", { presales: [future, pkg] })]);
+  assert(!mixedDesc.includes("2 presales") && !mixedDesc.includes("A presale is open now"), "meta description does not count the package or call it open");
+  assert(descOf([mk("d4", { presales: [vipPresaleOpen()] })]).includes("A presale is open now"), "a genuine open presale still reads as open");
+
   const plain = render([mk("p5", { presales: [future] })]);
   assert(plain.includes("Package Band has 1 presale listed on Ticketmaster, covering 1 upcoming date.") && plain.includes("The next opens"), "a genuine future presale lead is unchanged");
   assert(plain.includes("Presales coming up") && !plain.includes("VIP package sales") && !plain.includes("general sale as open"), "no package section or sale-status line without a package");

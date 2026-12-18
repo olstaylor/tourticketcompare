@@ -79830,5 +79830,41 @@
     "timezone": "America/Chicago",
     "tour_name": "",
     "status": "announced"
+  },
+  {
+    "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",
+    "artist_slug": "marc-anthony",
+    "artist_name": "Marc Anthony",
+    "country": "Spain",
+    "city": "Madrid",
+    "venue": "Movistar Arena",
+    "datetime_iso": "2027-07-22T18:00:00Z",
+    "timezone": "Europe/Madrid",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-foreigner-2027-ivins-z7r9jz1aaka_3",
+    "artist_slug": "foreigner",
+    "artist_name": "Foreigner",
+    "country": "United States Of America",
+    "city": "Ivins",
+    "venue": "The Tuacahn Amphitheatre",
+    "datetime_iso": "2027-03-10T02:30:00Z",
+    "timezone": "America/Denver",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-austin-z7r9jz1aaka38",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "country": "United States Of America",
+    "city": "Austin",
+    "venue": "United Heritage Hall",
+    "datetime_iso": "2027-04-02T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

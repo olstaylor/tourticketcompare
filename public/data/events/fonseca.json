@@ -1219,5 +1219,58 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin"
+  },
+  {
+    "id": "tm-fonseca-2027-austin-z7r9jz1aaka38",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Antes Que El Tiempo Se Vaya Tour",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "United Heritage Hall",
+    "datetime_iso": "2027-04-02T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAka38",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAka38",
+        "discovery_event_id": "Z7r9jZ1AAka38",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAka38",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

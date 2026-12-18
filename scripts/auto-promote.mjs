@@ -27,7 +27,7 @@ const P = {
   registry: path.join(root, "data/provider-identities.json"),
 };
 // Owner decision 2026-12-15 (restart at the 17 Dec review after the 2 Dec pause): capped at
-// 2 a day and 10 a rolling week, and only for artists with a priced SeatGeek event (screen D6).
+// 2 a day and 10 a rolling week, and only for artists with a real seller-feed price (screen D6).
 // Was 3/day, 21/week (2026-11-21); the 8/day, 56/week raise (2026-11-26) is withdrawn.
 export const MAX_PER_DAY = 2;
 export const MAX_PER_WEEK = 10;
@@ -136,7 +136,7 @@ const autoProvenance = (today) => (plan) =>
 /**
  * Commercial score (owner decision 2026-12-16, "commercial artist discovery"): which
  * screen-passing candidates use the capped slots first. Owner requests always come
- * first. Otherwise: priced SeatGeek events (affiliate inventory, capped at 20) x the
+ * first. Otherwise: priced seller-feed listings (affiliate inventory, capped at 20) x the
  * median listed price (order value, so likely commission; capped at $400) x the share
  * of on-sale Ticketmaster dates in the US or UK (our buyers; floor 0.25). New artists
  * have no sales history of their own, so price stands in for commission.
@@ -147,8 +147,8 @@ const autoProvenance = (today) => (plan) =>
 export function commercialScore(row) {
   const s = row?.screen?.stats || {};
   if (row?.screen?.requested || row?.requested) return Number.MAX_SAFE_INTEGER;
-  const inventory = Math.min(Number(s.sg_priced_events) || 0, 20);
-  const value = Math.min(Number(s.sg_median_price) || 0, 400);
+  const inventory = Math.min(Number(s.priced_listings) || 0, 20);
+  const value = Math.min(Number(s.median_price) || 0, 400);
   const usUkShare = s.qualifying ? Math.min(1, (Number(s.us_uk) || 0) / s.qualifying) : 0;
   const newsBoost = 1 + 0.25 * Math.min(3, Number(row?.tour_news_sources) || 0);
   return Math.round(inventory * value * Math.max(0.25, usUkShare) * newsBoost);
@@ -326,18 +326,18 @@ async function selfTest() {
   check(remainingQuota(week, "2026-10-01") === 0 && remainingQuota(week, "2026-10-06") === MAX_PER_DAY, `${MAX_PER_WEEK} per rolling week`);
   check(isPaused("2026-12-16") && !isPaused("2026-12-17") && !isPaused("2027-01-15"), "promotion resumes on 17 Dec, not before");
   const scored = (slug, stats, extra = {}) => row(slug, { screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | TourTicketCompare`, stats }, ...extra });
-  const big = scored("big", { sg_priced_events: 30, sg_median_price: 150, qualifying: 10, us_uk: 10 });
-  const euro = scored("euro", { sg_priced_events: 30, sg_median_price: 150, qualifying: 10, us_uk: 0 });
-  const small = scored("small", { sg_priced_events: 2, sg_median_price: 60, qualifying: 4, us_uk: 4 });
-  const asked = scored("asked", { sg_priced_events: 1, sg_median_price: 40, qualifying: 1, us_uk: 0 }, { requested: true });
+  const big = scored("big", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 10 });
+  const euro = scored("euro", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
+  const small = scored("small", { priced_listings: 2, median_price: 60, qualifying: 4, us_uk: 4 });
+  const asked = scored("asked", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 0 }, { requested: true });
   check(commercialScore(big) === 3000 && commercialScore(euro) === 750 && commercialScore(small) === 120, "score = priced events (cap 20) x median price x US/UK share (floor 0.25)");
   check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "asked,big,euro,small,held", "requests first, then best score; held rows keep their place after");
-  const newsy = scored("newsy", { sg_priced_events: 30, sg_median_price: 150, qualifying: 10, us_uk: 0 });
+  const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");
   check(rankRows([big, newsy, euro]).map((r) => r.slug).join() === "big,newsy,euro", "news lifts a candidate over a same-score peer but not past a stronger one");
   const fakeFeed = async () => new Response(`<rss><channel><item><title>Euro announces world tour</title><link>https://x.example</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`);
-  const rowsForNews = [scored("euro", { sg_priced_events: 1, sg_median_price: 10, qualifying: 1, us_uk: 1 })];
+  const rowsForNews = [scored("euro", { priced_listings: 1, median_price: 10, qualifying: 1, us_uk: 1 })];
   rowsForNews[0].name = "Euro";
   check((await attachTourNews(rowsForNews, fakeFeed)) >= 1 && rowsForNews[0].tour_news_sources >= 1, "feed headline marks the candidate");
   check((await attachTourNews(rowsForNews, async () => { throw new Error("down"); })) === 0, "a feed outage changes nothing");

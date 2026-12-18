@@ -76,9 +76,24 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
           SEATGEEK_CLIENT_SECRET: ${{ secrets.SEATGEEK_CLIENT_SECRET }}
+          # Screen D6 (owner decision 2026-12-18) reads listed prices from the
+          # TicketNetwork and StubHub International Impact catalogs through the
+          # same read-only, token-gated proxy impact-marketplace-provider-sync.yml
+          # uses. Read only: no link or price is written from here.
+          IMPACT_CATALOG_PROXY_URL: https://tourticketcompare.com/api/impact/products
+          IMPACT_CATALOG_PROXY_TOKEN: ${{ secrets.DEBUG_API_TOKEN }}
+          IMPACT_CATALOG_CREDENTIAL_SET: seatgeek
+          IMPACT_CATALOG_API_VERSION: '16'
+          IMPACT_TICKETNETWORK_CAMPAIGN_ID: ${{ secrets.IMPACT_TICKETNETWORK_CAMPAIGN_ID }}
+          IMPACT_TICKETNETWORK_CATALOG_ID: ${{ secrets.IMPACT_TICKETNETWORK_CATALOG_ID }}
+          IMPACT_TICKETNETWORK_PROGRAM_ID: ${{ secrets.IMPACT_TICKETNETWORK_PROGRAM_ID }}
+          IMPACT_STUBHUB_INTERNATIONAL_CAMPAIGN_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_CAMPAIGN_ID }}
+          IMPACT_STUBHUB_INTERNATIONAL_CATALOG_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_CATALOG_ID }}
+          IMPACT_STUBHUB_INTERNATIONAL_PROGRAM_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_PROGRAM_ID }}
         run: |
           set -euo pipefail
           node scripts/auto-promote.mjs --self-test
+          node scripts/lib/artist-price-check.mjs --self-test
           node scripts/report-demand-candidates.mjs --self-test
           node scripts/artist-watchlist.mjs --self-test
           mkdir -p artifacts/auto

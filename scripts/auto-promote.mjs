@@ -143,7 +143,7 @@ const autoProvenance = (today) => (plan) =>
  */
 // Fresh tour-announcement news (owner-approved 2026-12-16, scripts/lib/tour-news.mjs) is a small
 // tiebreak: +25% per separate feed carrying the headline, at most +75%. It only reorders candidates
-// that already passed the screen and never lifts one past the caps or an owner request.
+// that already passed the screen, within the non-requested pool, and never lifts one past the caps.
 export function commercialScore(row) {
   const s = row?.screen?.stats || {};
   if (row?.screen?.requested || row?.requested) return Number.MAX_SAFE_INTEGER;
@@ -170,12 +170,27 @@ export async function attachTourNews(rows, fetchImpl) {
   }
 }
 
-/** Eligible rows best-first by commercial score (ties by slug); every other row keeps its place. */
+const isRequested = (row) => Boolean(row?.screen?.requested || row?.requested);
+
+/**
+ * Eligible rows in the order the daily cap is spent; every other row keeps its place after.
+ * Split cap (2026-12-18, review 1 Jan): turns alternate between the best commercial score
+ * among non-requested artists (ties by slug) and the next owner request in queue order
+ * (data/artist-requests.json order), commercial first. When one pool runs out, the other
+ * takes the remaining turns, so the cap itself and every screen are unchanged.
+ */
 export function rankRows(rows = []) {
   const eligible = rows.filter((r) => !r.exclusion && r.screen?.eligible);
   const rest = rows.filter((r) => !(!r.exclusion && r.screen?.eligible));
-  eligible.sort((a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug)));
-  return [...eligible, ...rest];
+  const requests = eligible.filter(isRequested);
+  const commercial = eligible.filter((r) => !isRequested(r))
+    .sort((a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug)));
+  const ordered = [];
+  for (let i = 0; i < Math.max(requests.length, commercial.length); i += 1) {
+    if (i < commercial.length) ordered.push(commercial[i]);
+    if (i < requests.length) ordered.push(requests[i]);
+  }
+  return [...ordered, ...rest];
 }
 
 export function planRun(manifest, data, today, recaptured = new Map(), { paused = false } = {}) {
@@ -331,7 +346,12 @@ async function selfTest() {
   const small = scored("small", { priced_listings: 2, median_price: 60, qualifying: 4, us_uk: 4 });
   const asked = scored("asked", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 0 }, { requested: true });
   check(commercialScore(big) === 3000 && commercialScore(euro) === 750 && commercialScore(small) === 120, "score = priced events (cap 20) x median price x US/UK share (floor 0.25)");
-  check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "asked,big,euro,small,held", "requests first, then best score; held rows keep their place after");
+  check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "big,asked,euro,small,held", "best score and oldest request alternate; held rows keep their place after");
+  const asked2 = scored("asked-two", { priced_listings: 20, median_price: 400, qualifying: 1, us_uk: 1 }, { requested: true });
+  check(rankRows([asked2, asked, small]).map((r) => r.slug).join() === "small,asked-two,asked", "requests keep queue order, not score");
+  check(rankRows([asked, asked2]).map((r) => r.slug).join() === "asked,asked-two", "with no commercial candidate, requests take every turn");
+  const split = planRun({ artists: [asked, small, euro, big] }, data(), "2026-12-17", recap(asked, small, euro, big));
+  check(split.promoted.map((p) => p.slug).join() === "big,asked" && split.held.map((h) => h.slug).join() === "euro,small", "the 2 daily slots split: best commercial score, then oldest request");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");

@@ -3522,3 +3522,38 @@ code {
   border-radius: 999px;
   font: inherit;
 }
+
+/* Keep supporting price facts readable without changing their wording or values. */
+.artist-page .glance dd time,
+.event-page .glance dd time {
+  font-family: var(--body);
+  line-height: 1.5;
+}
+.glance .glance-note {
+  font: 400 .875rem/1.45 var(--body);
+}
+.price-answer-table .price-answer-asof {
+  font-family: var(--body);
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+.show-card .provider-cta-notes .disclosure-note {
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+
+/* Independent history/alert hit areas, including when labels wrap on phones. */
+.show-card .price-history {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+.show-card .price-history > .price-history-toggle {
+  min-height: 44px;
+  font-size: .875rem;
+}
+.show-card .price-history > .price-history-panel {
+  flex-basis: 100%;
+  min-width: 0;
+}

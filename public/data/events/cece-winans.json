@@ -745,11 +745,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8121811",
-        "url": "https://www.ticketnetwork.com/en/p/8121811",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8121811",
@@ -762,7 +762,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7JFjS",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8121811",
+    "ticketnetwork_url": "",
     "genre": "R&B",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8121811/CeCe-Winans-tickets-Thu-Dec-17-2026-Peacock-Theater-Los-Angeles"
   },
@@ -825,7 +825,7 @@
         "event_id": "8124362",
         "url": "https://www.ticketnetwork.com/en/p/8124362",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -899,7 +899,7 @@
         "event_id": "7854204",
         "url": "https://www.ticketnetwork.com/en/p/7854204",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },

@@ -1633,7 +1633,7 @@
         "event_id": "7987816",
         "url": "https://www.ticketnetwork.com/en/p/7987816",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1716,7 +1716,7 @@
         "event_id": "8090419",
         "url": "https://www.ticketnetwork.com/en/p/8090419",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1866,6 +1866,13 @@
         "verified": true,
         "last_verified_at": "2026-12-16",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8428252",
+        "url": "https://www.ticketnetwork.com/en/p/8428252",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZQpZ1k-o8Yj_",
@@ -1875,7 +1882,8 @@
     "organizer_names": [
       "Live Nation sp. z o.o."
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8428252"
   },
   {
     "id": "tm-five-finger-death-punch-2027-forest-brussels-z698xzg2z1asr3q7",
@@ -1986,7 +1994,7 @@
         "event_id": "8353347",
         "url": "https://www.ticketnetwork.com/en/p/8353347",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2131,7 +2139,7 @@
         "event_id": "8090424",
         "url": "https://www.ticketnetwork.com/en/p/8090424",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2279,7 +2287,7 @@
         "event_id": "8090423",
         "url": "https://www.ticketnetwork.com/en/p/8090423",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2352,7 +2360,7 @@
         "event_id": "8090422",
         "url": "https://www.ticketnetwork.com/en/p/8090422",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

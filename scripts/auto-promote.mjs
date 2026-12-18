@@ -179,12 +179,17 @@ const isRequested = (row) => Boolean(row?.screen?.requested || row?.requested);
  * (data/artist-requests.json order), commercial first. When one pool runs out, the other
  * takes the remaining turns, so the cap itself and every screen are unchanged.
  */
-export function rankRows(rows = []) {
+function pools(rows) {
   const eligible = rows.filter((r) => !r.exclusion && r.screen?.eligible);
-  const rest = rows.filter((r) => !(!r.exclusion && r.screen?.eligible));
   const requests = eligible.filter(isRequested);
   const commercial = eligible.filter((r) => !isRequested(r))
     .sort((a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug)));
+  return { commercial, requests };
+}
+
+export function rankRows(rows = []) {
+  const rest = rows.filter((r) => !(!r.exclusion && r.screen?.eligible));
+  const { commercial, requests } = pools(rows);
   const ordered = [];
   for (let i = 0; i < Math.max(requests.length, commercial.length); i += 1) {
     if (i < commercial.length) ordered.push(commercial[i]);
@@ -197,18 +202,20 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
   const promoted = [];
   const held = [];
   let quota = paused ? 0 : remainingQuota(data.artists, today);
-  for (const row of rankRows(manifest.artists || [])) {
-    // Every row the job looked at is accounted for, so a same-job screen
-    // failure is visible in the PR summary and the candidates issue.
-    if (row.exclusion) { held.push({ slug: row.slug || row.name, reasons: [row.exclusion] }); continue; }
-    if (!row.screen?.eligible) { held.push({ slug: row.slug, reasons: row.screen?.reasons?.length ? row.screen.reasons : ["not screened"] }); continue; }
+  const rows = manifest.artists || [];
+  // Every row the job looked at is accounted for, so a same-job screen
+  // failure is visible in the PR summary and the candidates issue.
+  for (const row of rows) {
+    if (row.exclusion) held.push({ slug: row.slug || row.name, reasons: [row.exclusion] });
+    else if (!row.screen?.eligible) held.push({ slug: row.slug, reasons: row.screen?.reasons?.length ? row.screen.reasons : ["not screened"] });
+  }
+  const tryPromote = (row) => {
     const recapture = recaptureProblems(row, recaptured.get(row.slug));
-    if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); continue; }
-    if (quota <= 0) { held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] }); continue; }
+    if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); return false; }
     const shell = shellRecords(row, row.screen.seo_title);
     const problems = shellProblems(shell.catalogArtist, data.catalog);
     if (data.artists.some((a) => a.slug === row.slug)) problems.push("slug already in artists.json");
-    if (problems.length) { held.push({ slug: row.slug, reasons: problems }); continue; }
+    if (problems.length) { held.push({ slug: row.slug, reasons: problems }); return false; }
     data.artists.push(shell.artist);
     data.catalog.artists.push(shell.catalogArtist);
     if (row.ticketmaster) data.catalog.ticket_links.push(shell.tmLink);
@@ -218,13 +225,24 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
       data.catalog.artists.pop();
       if (row.ticketmaster) data.catalog.ticket_links.pop();
       held.push({ slug: row.slug, reasons: evaluation.reasons });
-      continue;
+      return false;
     }
     const applied = applyPlans([evaluation.plan], { ...data, provenanceNote: autoProvenance(today) });
     data.outSource = applied.outSource;
     Object.assign(evaluation.plan.artist, { promotion_source: "auto", auto_promoted_at: today });
     promoted.push({ slug: row.slug, name: row.name, score: commercialScore(row), seo_title: row.screen.seo_title, providers: evaluation.plan.providers });
-    quota -= 1;
+    return true;
+  };
+  // Split cap: a pool keeps its turn until one of its candidates is promoted, then the
+  // turn passes to the other pool; an empty pool hands its turn over.
+  const { commercial, requests } = pools(rows);
+  let turn = 0;
+  while (quota > 0 && (commercial.length || requests.length)) {
+    const queue = [commercial, requests][turn].length ? [commercial, requests][turn] : [commercial, requests][1 - turn];
+    if (tryPromote(queue.shift())) { quota -= 1; turn = 1 - turn; }
+  }
+  for (const row of rankRows([...commercial, ...requests])) {
+    held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] });
   }
   return { promoted, held };
 }
@@ -352,6 +370,9 @@ async function selfTest() {
   check(rankRows([asked, asked2]).map((r) => r.slug).join() === "asked,asked-two", "with no commercial candidate, requests take every turn");
   const split = planRun({ artists: [asked, small, euro, big] }, data(), "2026-12-17", recap(asked, small, euro, big));
   check(split.promoted.map((p) => p.slug).join() === "big,asked" && split.held.map((h) => h.slug).join() === "euro,small", "the 2 daily slots split: best commercial score, then oldest request");
+  const asked3 = scored("asked-three", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 1 }, { requested: true });
+  const retry = planRun({ artists: [asked, asked3, small, big] }, data(), "2026-12-17", recap(asked3, small, big));
+  check(retry.promoted.map((p) => p.slug).join() === "big,asked-three" && retry.held.some((h) => h.slug === "asked" && !/cap reached/.test(h.reasons[0])) && retry.held.some((h) => h.slug === "small" && /cap reached/.test(h.reasons[0])), "a request that fails recapture passes its slot to the next request, not to a commercial candidate");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");

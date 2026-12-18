@@ -497908,5 +497908,165 @@
         "end": "2026-12-18T05:45:00Z"
       }
     ]
+  },
+  {
+    "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",
+    "artist_slug": "marc-anthony",
+    "artist_name": "Marc Anthony",
+    "event_name": "Marc Anthony",
+    "city": "Madrid",
+    "country": "Spain",
+    "venue": "Movistar Arena",
+    "datetime_iso": "2027-07-22T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "155569929",
+    "ticketmaster_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "155569929",
+        "discovery_event_id": "Z698xZ2qZ1kA44t0t",
+        "url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZ2qZ1kA44t0t",
+    "timezone": "Europe/Madrid",
+    "status": "announced",
+    "public_onsale_at": "2026-12-21T11:00:00Z"
+  },
+  {
+    "id": "tm-foreigner-2027-ivins-z7r9jz1aaka_3",
+    "artist_slug": "foreigner",
+    "artist_name": "Foreigner",
+    "event_name": "Foreigner",
+    "city": "Ivins",
+    "country": "United States Of America",
+    "venue": "The Tuacahn Amphitheatre",
+    "datetime_iso": "2027-03-10T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAka_3",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka_3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka_3",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAka_3",
+        "discovery_event_id": "Z7r9jZ1AAka_3",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka_3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAka_3",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-austin-z7r9jz1aaka38",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "event_name": "Antes Que El Tiempo Se Vaya Tour",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "United Heritage Hall",
+    "datetime_iso": "2027-04-02T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAka38",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAka38",
+        "discovery_event_id": "Z7r9jZ1AAka38",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAka38",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

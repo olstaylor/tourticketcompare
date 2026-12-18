@@ -10,7 +10,6 @@
 
 export const OG_CARDS = {
   "/artists/10cc": {"url":"/og/artists-10cc.png","alt":"Tickets & tour dates: 10cc"},
-  "/artists/10cc/presale": {"url":"/og/artists-10cc-presale.png","alt":"Presale: 10cc"},
   "/artists/10cc/ticket-prices": {"url":"/og/artists-10cc-ticket-prices.png","alt":"Ticket prices: 10cc"},
   "/artists/a-boogie-wit-da-hoodie": {"url":"/og/artists-a-boogie-wit-da-hoodie.png","alt":"Tickets & tour dates: A Boogie Wit Da Hoodie"},
   "/artists/a-boogie-wit-da-hoodie/tickets/london-united-kingdom": {"url":"/og/artists-a-boogie-wit-da-hoodie-tickets-london-united-kingdom.png","alt":"Tickets: A Boogie Wit Da Hoodie in London"},
@@ -182,7 +181,6 @@ export const OG_CARDS = {
   "/artists/cristian-castro/ticket-prices": {"url":"/og/artists-cristian-castro-ticket-prices.png","alt":"Ticket prices: Cristian Castro"},
   "/artists/culture-club": {"url":"/og/artists-culture-club.png","alt":"Tickets & tour dates: Culture Club"},
   "/artists/dan-shay": {"url":"/og/artists-dan-shay.png","alt":"Tickets & tour dates: Dan + Shay"},
-  "/artists/dan-shay/presale": {"url":"/og/artists-dan-shay-presale.png","alt":"Presale: Dan + Shay"},
   "/artists/daniel-caesar": {"url":"/og/artists-daniel-caesar.png","alt":"Tickets & tour dates: Daniel Caesar"},
   "/artists/daughtry": {"url":"/og/artists-daughtry.png","alt":"Tickets & tour dates: Daughtry"},
   "/artists/daughtry/ticket-prices": {"url":"/og/artists-daughtry-ticket-prices.png","alt":"Ticket prices: Daughtry"},

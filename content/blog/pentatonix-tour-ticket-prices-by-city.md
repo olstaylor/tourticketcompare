@@ -4,7 +4,7 @@ seo_title: "Pentatonix tour ticket prices by city"
 description: "Pentatonix tour: the next date in 8 cities, $25.30 in North Little Rock at the low end, $117.30 in Lubbock at the high end."
 summary: "TicketNetwork's lowest listed price for the next Pentatonix date in each of 8 cities, each figure with the time it was captured. Snapshots 11 December to 12 December 2026."
 date: 2026-10-24
-updated: 2026-12-16
+updated: 2026-12-18
 status: published
 tags:
   - tour-data
@@ -27,7 +27,7 @@ Pentatonix's Christmas in the City Tour has 8 dates that TourTicketCompare track
 | [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 12 December, 02:26 UTC |
 | [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 (has passed) | Ariat Arena | $93.15 | TicketNetwork | 12 December, 02:26 UTC |
 | [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $101.20 | TicketNetwork | 12 December, 02:26 UTC |
-| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $117.30 | TicketNetwork | 12 December, 02:26 UTC |
+| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $117.30 | TicketNetwork | 12 December, 02:26 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -40,7 +40,7 @@ Vivid Seats also had a recent listed price for the next date in 6 of these citie
 | [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $30 | Vivid Seats | 12 December, 05:26 UTC |
 | [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $49 | Vivid Seats | 12 December, 05:26 UTC |
 | [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $69 | Vivid Seats | 12 December, 05:26 UTC |
-| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 | United Supermarkets Arena | $76 | Vivid Seats | 12 December, 05:26 UTC |
+| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $76 | Vivid Seats | 12 December, 05:26 UTC |
 | [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 | Desert Diamond Arena | $99 | Vivid Seats | 12 December, 05:26 UTC |
 | [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $66 | Vivid Seats | 12 December, 05:26 UTC |
 

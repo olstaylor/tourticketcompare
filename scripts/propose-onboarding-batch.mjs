@@ -45,6 +45,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './lib/slugify.mjs';
 import { COLLISION_PATTERN, parseDenylist, screenCandidate } from './lib/artist-screen.mjs';
+import { checkArtistPrices } from './lib/artist-price-check.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARTISTS_PATH = path.join(root, 'public/data/artists.json');
@@ -280,24 +281,13 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     }
   }
   const urlStatus = { seatgeek: await probeStatus(sg?.match?.url), ticketmaster: await probeStatus(tm?.url) };
-  // D6: upcoming SeatGeek events for this performer id that carry a listed
-  // lowest price. A failed lookup stays null, which the screen holds.
-  let sgPricedEvents = null;
-  let sgMedianPrice = null;
-  if (sg?.match?.performer_id && credentials?.clientId) {
-    await sleep(delayMs);
-    try {
-      const params = new URLSearchParams({ 'performers.id': String(sg.match.performer_id), per_page: '50', client_id: credentials.clientId });
-      if (credentials.clientSecret) params.set('client_secret', credentials.clientSecret);
-      const data = await fetchJson(`https://api.seatgeek.com/2/events?${params.toString()}`);
-      const prices = (data?.events || []).map((e) => Number(e?.stats?.lowest_price)).filter((n) => n > 0).sort((a, b) => a - b);
-      sgPricedEvents = prices.length;
-      // Median listed lowest price: the order-value side of the commercial score.
-      if (prices.length) sgMedianPrice = prices[Math.floor((prices.length - 1) / 2)];
-    } catch (err) {
-      console.error(`  (seatgeek price lookup failed for "${row.name}": ${redact(err.message)})`);
-    }
-  }
+  // D6: real listed prices for this artist on the seller feeds the site prices
+  // from (Impact catalogs; SeatGeek's API returns no price stats for this
+  // account). A failed lookup stays null, which the screen holds.
+  let pricedListings = null;
+  let medianPrice = null;
+  const priced = await checkArtistPrices(row.name).catch(() => null);
+  if (priced) ({ count: pricedListings, median: medianPrice } = priced);
   return screenCandidate({
     name: row.name,
     slug: row.slug,
@@ -308,8 +298,8 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     urlStatus,
     existingTitles,
     requested: requestedNames.has(normalizeName(row.name)),
-    sgPricedEvents,
-    sgMedianPrice
+    pricedListings,
+    medianPrice
   });
 }
 

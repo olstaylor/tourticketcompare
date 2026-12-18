@@ -1930,7 +1930,7 @@
     "vividseats_url": "https://www.vividseats.com/sylvan-esso-tickets-nashville-brooklyn-bowl---nashville-3-13-2027--concerts-dance-electronica/production/7144326",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sylvan-esso-nashville-tennessee-03-13-2027/event/1B0064C4B440F267",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1984,6 +1984,11 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8042832",
     "presales": [
       {
+        "name": "T-Mobile® Concert Perks",
+        "start": "2026-06-12T15:00:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      },
+      {
         "name": "Mastercard Preferred Tickets",
         "start": "2026-06-12T15:00:00Z",
         "end": "2027-02-14T04:00:00Z"
@@ -1992,11 +1997,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-06-12T15:00:00Z",
         "end": "2027-03-06T18:00:00Z"
-      },
-      {
-        "name": "T-Mobile® Concert Perks",
-        "start": "2026-06-12T15:00:00Z",
-        "end": "2027-03-11T04:00:00Z"
       }
     ],
     "organizer_names": [

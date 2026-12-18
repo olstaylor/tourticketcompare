@@ -1432,7 +1432,7 @@
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-corinth-crossroads-arena-9-25-2027/production/8062041",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-corinth-mississippi-09-25-2027/event/1B00658ECCE3B9E7",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1470,13 +1470,6 @@
     "status": "announced",
     "public_onsale_at": "2026-12-18T16:00:00Z",
     "ticket_limit": 8,
-    "genre": "Country",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-17T16:00:00Z",
-        "end": "2026-12-18T05:45:00Z"
-      }
-    ]
+    "genre": "Country"
   }
 ]

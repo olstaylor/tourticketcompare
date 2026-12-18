@@ -1477,7 +1477,7 @@
     "vividseats_url": "https://www.vividseats.com/dinosaur-jr-tickets-nashville-brooklyn-bowl---nashville-2-26-2027/production/7491786",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dinosaur-jr-spring-tour-2027-nashville-tennessee-02-26-2027/event/1B006515D013A336",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1533,7 +1533,7 @@
       {
         "name": "T-Mobile® Concert Perks",
         "start": "2026-08-28T16:00:00Z",
-        "end": "2027-02-24T04:00:00Z"
+        "end": "2027-01-01T05:59:00Z"
       }
     ],
     "organizer_names": [

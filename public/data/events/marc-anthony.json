@@ -2183,8 +2183,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-18",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "155569929",
@@ -2219,6 +2219,10 @@
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1kA44t0t",
     "timezone": "Europe/Madrid",
     "status": "announced",
-    "public_onsale_at": "2026-12-21T11:00:00Z"
+    "public_onsale_at": "2026-12-21T11:00:00Z",
+    "organizer_names": [
+      "Éxito en Vena, A.I.E"
+    ],
+    "genre": "Latin"
   }
 ]

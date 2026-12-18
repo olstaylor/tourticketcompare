@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691305",
+        "url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-4-7-2027/event/107691305",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkp6GkdaLVvl",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8427253"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8427253",
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-4-7-2027/event/107691305"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
@@ -114,12 +122,20 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691215",
+        "url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-8-7-2027/event/107691215",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkeMmz5V",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403836"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403836",
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-8-7-2027/event/107691215"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
@@ -175,11 +191,19 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691222",
+        "url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-9-7-2027/event/107691222",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkddo_6I",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403837"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403837",
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-9-7-2027/event/107691222"
   }
 ]

@@ -771,11 +771,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8238949",
-        "url": "https://www.ticketnetwork.com/en/p/8238949",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8238949",
@@ -788,7 +788,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv4bE",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238949",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238949/Chris-Tomlin-tickets-Thu-Dec-17-2026-Riverside-Theater-WI",
     "genre": "Pop"
   },
@@ -844,7 +844,7 @@
         "event_id": "8238845",
         "url": "https://www.ticketnetwork.com/en/p/8238845",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -922,7 +922,7 @@
         "event_id": "7850295",
         "url": "https://www.ticketnetwork.com/en/p/7850295",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -995,7 +995,7 @@
         "event_id": "8379101",
         "url": "https://www.ticketnetwork.com/en/p/8379101",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1131,7 +1131,7 @@
         "event_id": "8424035",
         "url": "https://www.ticketnetwork.com/en/p/8424035",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       }
     },
@@ -1193,7 +1193,7 @@
         "event_id": "8410729",
         "url": "https://www.ticketnetwork.com/en/p/8410729",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

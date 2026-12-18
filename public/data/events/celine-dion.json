@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8427253",
+        "url": "https://www.ticketnetwork.com/en/p/8427253",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkp6GkdaLVvl",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8427253"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8403836",
+        "url": "https://www.ticketnetwork.com/en/p/8403836",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkeMmz5V",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403836"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
@@ -152,10 +168,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8403837",
+        "url": "https://www.ticketnetwork.com/en/p/8403837",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkddo_6I",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403837"
   }
 ]

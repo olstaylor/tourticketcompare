@@ -1318,7 +1318,7 @@
         "event_id": "8319776",
         "url": "https://www.ticketnetwork.com/en/p/8319776",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1404,7 +1404,7 @@
         "event_id": "8319777",
         "url": "https://www.ticketnetwork.com/en/p/8319777",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1490,7 +1490,7 @@
         "event_id": "8319778",
         "url": "https://www.ticketnetwork.com/en/p/8319778",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1576,7 +1576,7 @@
         "event_id": "8319779",
         "url": "https://www.ticketnetwork.com/en/p/8319779",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1662,7 +1662,7 @@
         "event_id": "8319780",
         "url": "https://www.ticketnetwork.com/en/p/8319780",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1929,6 +1929,13 @@
         "verified": true,
         "last_verified_at": "2026-12-16",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8428255",
+        "url": "https://www.ticketnetwork.com/en/p/8428255",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZQpZ1k06xAPf",
@@ -1938,7 +1945,8 @@
     "organizer_names": [
       "Live Nation sp. z o.o."
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8428255"
   },
   {
     "id": "tm-sting-2027-magdeburg-z698xzc2z16vzxvefv",
@@ -2396,7 +2404,7 @@
         "event_id": "8319784",
         "url": "https://www.ticketnetwork.com/en/p/8319784",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2482,7 +2490,7 @@
         "event_id": "8319785",
         "url": "https://www.ticketnetwork.com/en/p/8319785",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2568,7 +2576,7 @@
         "event_id": "8319786",
         "url": "https://www.ticketnetwork.com/en/p/8319786",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2654,7 +2662,7 @@
         "event_id": "8319788",
         "url": "https://www.ticketnetwork.com/en/p/8319788",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2740,7 +2748,7 @@
         "event_id": "8319789",
         "url": "https://www.ticketnetwork.com/en/p/8319789",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2826,7 +2834,7 @@
         "event_id": "8319790",
         "url": "https://www.ticketnetwork.com/en/p/8319790",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

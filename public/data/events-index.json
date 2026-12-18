@@ -79866,5 +79866,53 @@
     "timezone": "America/Chicago",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-anthony-santos-2027-newark-vv1aezk4sgkdqnkwj",
+    "artist_slug": "anthony-santos",
+    "artist_name": "Anthony Santos",
+    "country": "United States Of America",
+    "city": "Newark",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-05-30T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkp6gkdalvvl",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-04T13:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-08T13:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "country": "Great Britain",
+    "city": "London",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-09T13:00:00Z",
+    "timezone": "Europe/London",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

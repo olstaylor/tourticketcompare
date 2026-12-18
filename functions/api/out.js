@@ -4273,6 +4273,34 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-silvestre-dangond",
     redirectUrl: "https://seatgeek.com/silvestre-dangond-tickets",
     verified: true
+  },
+  "anthony-santos:ticketmaster": {
+    artistSlug: "anthony-santos",
+    provider: "ticketmaster",
+    linkId: "tm-artist-anthony-santos",
+    redirectUrl: "https://www.ticketmaster.com/anthony-santos-tickets/artist/1966245",
+    verified: true
+  },
+  "anthony-santos:seatgeek": {
+    artistSlug: "anthony-santos",
+    provider: "seatgeek",
+    linkId: "sg-artist-anthony-santos",
+    redirectUrl: "https://seatgeek.com/anthony-santos-tickets",
+    verified: true
+  },
+  "celine-dion:ticketmaster": {
+    artistSlug: "celine-dion",
+    provider: "ticketmaster",
+    linkId: "tm-artist-celine-dion",
+    redirectUrl: "https://www.ticketmaster.com/celine-dion-tickets/artist/734929",
+    verified: true
+  },
+  "celine-dion:seatgeek": {
+    artistSlug: "celine-dion",
+    provider: "seatgeek",
+    linkId: "sg-artist-celine-dion",
+    redirectUrl: "https://seatgeek.com/celine-dion-tickets",
+    verified: true
   }
 };
 

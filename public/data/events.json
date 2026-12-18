@@ -497413,5 +497413,217 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAka38",
     "timezone": "America/Chicago",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-anthony-santos-2027-newark-vv1aezk4sgkdqnkwj",
+    "artist_slug": "anthony-santos",
+    "artist_name": "Anthony Santos",
+    "event_name": "Anthony Santos",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-05-30T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "02006573DAA86CA6",
+    "ticketmaster_url": "https://www.ticketmaster.com/anthony-santos-newark-new-jersey-05-29-2027/event/02006573DAA86CA6",
+    "seatgeek_url": "https://seatgeek.com/anthony-santos-tickets/newark-new-jersey-prudential-center-2027-05-29-8-pm/concert/18842282",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/anthony-santos-newark-new-jersey-05-29-2027/event/02006573DAA86CA6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006573DAA86CA6",
+        "discovery_event_id": "vv1AeZk4SGkdQnkwJ",
+        "url": "https://www.ticketmaster.com/anthony-santos-newark-new-jersey-05-29-2027/event/02006573DAA86CA6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZk4SGkdQnkwJ",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkp6gkdalvvl",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "event_name": "American Express Presents BST Hyde Park - Celine Dion",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-04T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006587C97F406B",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-04-07-2027/event/37006587C97F406B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-04-07-2027/event/37006587C97F406B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006587C97F406B",
+        "discovery_event_id": "1AMZkp6GkdaLVvl",
+        "url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-04-07-2027/event/37006587C97F406B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZkp6GkdaLVvl",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "event_name": "American Express Presents BST Hyde Park - Celine Dion",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-08T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006582B7BB82F4",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-08-07-2027/event/37006582B7BB82F4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-08-07-2027/event/37006582B7BB82F4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006582B7BB82F4",
+        "discovery_event_id": "1AMZkpeGkeMmz5V",
+        "url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-08-07-2027/event/37006582B7BB82F4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZkpeGkeMmz5V",
+    "timezone": "Europe/London",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
+    "artist_slug": "celine-dion",
+    "artist_name": "Celine Dion",
+    "event_name": "American Express Presents BST Hyde Park - Celine Dion",
+    "city": "London",
+    "country": "Great Britain",
+    "venue": "Hyde Park",
+    "datetime_iso": "2027-07-09T13:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "37006582C34591E8",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-09-07-2027/event/37006582C34591E8",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-09-07-2027/event/37006582C34591E8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "37006582C34591E8",
+        "discovery_event_id": "1AMZkpeGkddo_6I",
+        "url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-09-07-2027/event/37006582C34591E8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AMZkpeGkddo_6I",
+    "timezone": "Europe/London",
+    "status": "on-sale"
   }
 ]

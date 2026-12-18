@@ -2304,7 +2304,7 @@
         "event_id": 7964586,
         "url": "https://www.vividseats.com/treaty-oak-revival-tickets-london-british-airways-arc-11-13-2027--concerts-country-and-folk/production/7964586",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3190,7 +3190,7 @@
     "ticketmaster_event_id": "1F006589E2B65385",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-manchester-manchester-academy-11-4-2027/production/8034893",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-manchester-04-11-2027/event/1F006589E2B65385",
     "last_verified_at": "2026-12-13",
@@ -3212,11 +3212,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8034893,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-manchester-manchester-academy-11-4-2027/production/8034893",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

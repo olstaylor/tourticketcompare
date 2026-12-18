@@ -2616,7 +2616,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAka_3",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka_3",
     "seatgeek_url": "https://seatgeek.com/foreigner-tickets/ivins-utah-tuacahn-amphitheatre-and-center-for-the-arts-2027-03-09-7-30-pm/concert/18796487",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foreigner-tickets-ivins-tuacahn-amphitheatre---outdoors-3-9-2027/production/7865849",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka_3",
     "last_verified_at": "2026-12-18",
@@ -2638,11 +2638,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7865849,
+        "url": "https://www.vividseats.com/foreigner-tickets-ivins-tuacahn-amphitheatre---outdoors-3-9-2027/production/7865849",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/kaleo-way-down-under-we-go-fremantle-10-02-2027/event/13006514DFB37DD2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -52,7 +52,10 @@
     "timezone": "Australia/Perth",
     "status": "on-sale",
     "ticket_limit": 10,
-    "genre": "Rock"
+    "genre": "Rock",
+    "organizer_names": [
+      "FACE TO FACE TOURING"
+    ]
   },
   {
     "id": "tm-kaleo-2027-brisbane-1akzkffgkemx7vu",

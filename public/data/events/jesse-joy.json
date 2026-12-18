@@ -147,7 +147,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -205,6 +205,11 @@
         "name": "Platinum Onsale",
         "start": "2026-11-05T18:00:00Z",
         "end": "2027-04-03T05:00:00Z"
+      },
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T18:00:00Z",
+        "end": "2026-12-27T06:00:00Z"
       }
     ]
   },
@@ -1375,7 +1380,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-y-joy-el-amor-de-rosemont-illinois-05-07-2027/event/0400655CC003A66D",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1427,7 +1432,14 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357186",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357186/Jesse-Joy-tickets-Fri-May-7-2027-Rosemont-Theatre",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "CHRISTMAS SALE PAIRS OF 2",
+        "start": "2026-12-24T16:00:00Z",
+        "end": "2026-12-27T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-charlotte-g5evz_4mvou5r",
@@ -1586,7 +1598,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1638,7 +1650,14 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356170",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8356170/Jesse-Joy-tickets-Sun-May-30-2027-United-Palace-Theatre",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2026-12-27T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-elizabeth-k7vgf_p2orw7r",
@@ -1656,7 +1675,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1692,7 +1711,14 @@
     "ticketmaster_discovery_event_id": "k7vGF_p2ORW7R",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2026-12-27T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-albuquerque-g5vzz_p3wvszt",

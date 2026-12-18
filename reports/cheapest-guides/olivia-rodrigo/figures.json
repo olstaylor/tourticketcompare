@@ -7,57 +7,58 @@
   "capturedTo": "2026-12-18T09:26:00Z",
   "pricePath": "/artists/olivia-rodrigo/ticket-prices",
   "current": {
-    "pricedDates": 42,
-    "vividSeatsDates": 36,
-    "ticketNetworkDates": 42,
+    "pricedDates": 21,
+    "vividSeatsDates": 21,
+    "ticketNetworkDates": 21,
+    "scope": "Dates are in the United States and Canada. UK and Europe dates are left out because Vivid Seats and TicketNetwork quote a different basis there",
     "cheapest": [
       {
-        "eventId": "tm-olivia-rodrigo-2027-london-1adfz_agkusg7f3",
-        "vividSeats": 302.0,
-        "ticketNetwork": 228.85,
-        "city": "London",
-        "country": "United Kingdom",
-        "venue": "The O2",
-        "localDate": "2027-04-06"
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mwte-",
+        "vividSeats": 443.0,
+        "ticketNetwork": 380.65,
+        "city": "Inglewood",
+        "country": "United States Of America",
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-28"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2027-barcelona-z698xz2qz1kf4gb0b",
-        "vividSeats": 261.08,
-        "ticketNetwork": 278.3,
-        "city": "Barcelona",
-        "country": "Spain",
-        "venue": "Palau Sant Jordi",
-        "localDate": "2027-05-01"
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mrtjd",
+        "vividSeats": 441.0,
+        "ticketNetwork": 395.6,
+        "city": "Inglewood",
+        "country": "United States Of America",
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-25"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2027-london-1adfz_agkdj-m1i",
-        "vividSeats": 354.0,
-        "ticketNetwork": 271.4,
-        "city": "London",
-        "country": "United Kingdom",
-        "venue": "The O2",
-        "localDate": "2027-04-20"
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mzliq",
+        "vividSeats": 478.0,
+        "ticketNetwork": 425.5,
+        "city": "Inglewood",
+        "country": "United States Of America",
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-29"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2027-barcelona-z698xz2qz16ezxvpe7",
-        "vividSeats": 277.88,
-        "ticketNetwork": 361.1,
-        "city": "Barcelona",
-        "country": "Spain",
-        "venue": "Palau Sant Jordi",
-        "localDate": "2027-05-05"
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vv170z_agkmikkku",
+        "vividSeats": 429.0,
+        "ticketNetwork": 755.55,
+        "city": "Inglewood",
+        "country": "United States Of America",
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-16"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2027-london-1adfz_agkdz-z3p",
-        "vividSeats": 415.0,
-        "ticketNetwork": 319.7,
-        "city": "London",
-        "country": "United Kingdom",
-        "venue": "The O2",
-        "localDate": "2027-05-09"
+        "eventId": "tm-olivia-rodrigo-2026-las-vegas-z7r9jz1a706kf",
+        "vividSeats": 433.0,
+        "ticketNetwork": 572.7,
+        "city": "Las Vegas",
+        "country": "United States Of America",
+        "venue": "T-Mobile Arena",
+        "localDate": "2026-12-20"
       }
     ],
-    "upcomingDates": 42
+    "upcomingDates": 22
   },
   "runUp": {
     "shows": 27,

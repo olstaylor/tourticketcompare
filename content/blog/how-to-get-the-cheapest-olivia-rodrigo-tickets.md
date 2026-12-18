@@ -15,23 +15,23 @@ related_guides:
   - when-is-the-best-time-to-buy-concert-tickets
 ---
 
-On 18 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for Olivia Rodrigo was $228.85 on TicketNetwork, for London on 6 April 2027. Before 27 Olivia Rodrigo shows that have already played, a site's lowest price two days out was lower than a month out in 20 of 49 comparisons and higher in 25. This page sets out both.
+On 18 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for Olivia Rodrigo was $380.65 on TicketNetwork, for Inglewood on 28 January 2027. Before 27 Olivia Rodrigo shows that have already played, a site's lowest price two days out was lower than a month out in 20 of 49 comparisons and higher in 25. This page sets out both.
 
 ## Cheapest dates on 18 December 2026
 
-TourTicketCompare tracks 42 upcoming Olivia Rodrigo dates. 42 had a recent price on Vivid Seats or TicketNetwork on 18 December 2026. The five with the lowest figure on either site:
+TourTicketCompare tracks 22 upcoming Olivia Rodrigo dates. 21 had a recent price on Vivid Seats or TicketNetwork on 18 December 2026. The five with the lowest figure on either site:
 
 | Date | City | Venue | Vivid Seats | TicketNetwork |
 |---|---|---|---|---|
-| 6 April 2027 | [London](/artists/olivia-rodrigo/tickets/london-united-kingdom) | The O2 | $302 | $228.85 |
-| 1 May 2027 | [Barcelona](/artists/olivia-rodrigo/tickets/barcelona-spain) | Palau Sant Jordi | $261.08 | $278.30 |
-| 20 April 2027 | [London](/artists/olivia-rodrigo/tickets/london-united-kingdom) | The O2 | $354 | $271.40 |
-| 5 May 2027 | [Barcelona](/artists/olivia-rodrigo/tickets/barcelona-spain) | Palau Sant Jordi | $277.88 | $361.10 |
-| 9 May 2027 | [London](/artists/olivia-rodrigo/tickets/london-united-kingdom) | The O2 | $415 | $319.70 |
+| 28 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $443 | $380.65 |
+| 25 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $441 | $395.60 |
+| 29 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $478 | $425.50 |
+| 16 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $429 | $755.55 |
+| 20 December 2026 | [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | T-Mobile Arena | $433 | $572.70 |
 
 Each figure is that site's lowest listed price for that one date, in US dollars, captured between 17 December, 03:34 UTC and 18 December, 09:26 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 
-Vivid Seats had a price for 36 of these dates and TicketNetwork for 42. In the table, Vivid Seats is lower on 2 dates and TicketNetwork on 3, so the cheaper site changes from date to date.
+Vivid Seats had a price for 21 of these dates and TicketNetwork for 21. In the table, Vivid Seats is lower on 2 dates and TicketNetwork on 3, so the cheaper site changes from date to date.
 
 ## How prices moved before shows that have played
 
@@ -58,5 +58,6 @@ Vivid Seats was split almost evenly, 12 lower against 11 higher. TicketNetwork w
 - **Price history:** a daily record of each site's lowest listed price, 26 August 2026 to 18 November 2026. For each show, the reading closest to 30 days out (within 21 to 40 days) against the reading closest to 2 days out (within 0 to 4 days). A single reading that jumped to under half or over double both its neighbours and reverted was dropped as a feed glitch.
 - **Sample:** 27 shows and 49 site-by-show comparisons. Each site is compared only with itself, and a show appears once for each site that had both readings. Others are left out.
 - **Limits:** these are listed asking prices for the cheapest seat, not sales, and the fee basis is not confirmed. Seller listings come and go, so the cheapest seat is a different seat from one day to the next.
+- **Scope:** Dates are in the United States and Canada. UK and Europe dates are left out because Vivid Seats and TicketNetwork quote a different basis there.
 
 More: [Olivia Rodrigo dates and sellers](/artists/olivia-rodrigo) · [Olivia Rodrigo ticket price guide](/artists/olivia-rodrigo/ticket-prices) · [compare prices for a specific show](/compare-concert-ticket-prices).

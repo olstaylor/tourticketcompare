@@ -3241,7 +3241,37 @@ code {
 .show-card .provider-cta-primary:last-child {
   grid-column: 1 / -1;
 }
-.show-card .provider-cta-group { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; gap: 8px; }
+.show-card .provider-cta-group {
+  /* Offer columns must fit the card, including on wide pages with small cards. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  margin: 0;
+  gap: 8px;
+}
+.show-card .provider-cta {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.show-card .provider-cta-name {
+  flex: 1 1 100px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.show-card .provider-cta-value {
+  margin-left: auto;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.show-card .provider-cta-role { order: 1; flex-basis: 100%; }
+
+/* Search status lives on the dark homepage hero; result tiles stay dark on white. */
+.ttc-home .hero-panel .home-search-title,
+.ttc-home .hero-panel .search-results > .muted,
+.ttc-home .hero-panel .search-results > .muted a {
+  color: #fbfaf8;
+}
 .show-card .show-details-link { min-height: 44px; display: inline-flex; align-items: center; font-weight: 750; }
 .show-card .copy-show-link { font-size: .8rem; }
 .event-page .show-card-grid { grid-template-columns: minmax(0, 1fr); }
@@ -3491,4 +3521,39 @@ code {
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   font: inherit;
+}
+
+/* Keep supporting price facts readable without changing their wording or values. */
+.artist-page .glance dd time,
+.event-page .glance dd time {
+  font-family: var(--body);
+  line-height: 1.5;
+}
+.glance .glance-note {
+  font: 400 .875rem/1.45 var(--body);
+}
+.price-answer-table .price-answer-asof {
+  font-family: var(--body);
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+.show-card .provider-cta-notes .disclosure-note {
+  font-size: .8125rem;
+  line-height: 1.45;
+}
+
+/* Independent history/alert hit areas, including when labels wrap on phones. */
+.show-card .price-history {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+.show-card .price-history > .price-history-toggle {
+  min-height: 44px;
+  font-size: .875rem;
+}
+.show-card .price-history > .price-history-panel {
+  flex-basis: 100%;
+  min-width: 0;
 }

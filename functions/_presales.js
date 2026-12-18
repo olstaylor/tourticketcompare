@@ -24,7 +24,7 @@
 // script, so none of them can disagree. Pure: no HTML, no I/O.
 
 import { showStartMs } from "./_upcoming.js";
-import { eventLifecycleHeld, presalePageGate, PRESALE_PAGE_FRESH_DAYS, PRESALE_PAGE_INDEX_DAYS } from "./_route-indexability.js";
+import { eventLifecycleHeld, presalePageGate, publicOnsalePending, PRESALE_PAGE_FRESH_DAYS, PRESALE_PAGE_INDEX_DAYS } from "./_route-indexability.js";
 
 const DAY_MS = 86400000;
 
@@ -70,6 +70,23 @@ export function presaleNamePublic(name) {
 export function presaleNameSafe(name) {
   const text = cleanName(name);
   return Boolean(text) && text.length <= PRESALE_NAME_MAX_LENGTH && !UNSAFE_NAME.test(text);
+}
+
+/**
+ * Whether a Ticketmaster sale window is a standing package sale (a VIP or
+ * hospitality package onsale) and not a presale. Ticketmaster lists these as "sales" next to real
+ * presales, and a package "onsale" stays open for months after the general sale
+ * starts, so the presale page shows them in their own section. Display-only:
+ * the stored window is unchanged.
+ *
+ * @param {unknown} name
+ * @returns {boolean}
+ */
+export function presaleWindowIsPackage(name) {
+  const text = cleanName(name);
+  // "VIP Package Presale" is a genuine, time-limited presale that happens to
+  // sell a package; only the standing "... Package Onsale" kind is set apart.
+  return /\bpackages?\b/i.test(text) && !/\bpre-?sales?\b/i.test(text);
 }
 
 export function presalePath(slug) {
@@ -177,8 +194,13 @@ export function deriveArtistPresales(events, artistSlug, now = Date.now()) {
   const indexWindowCount = windows.filter(
     (window) => window.startMs - now <= PRESALE_PAGE_INDEX_DAYS * DAY_MS && now - window.startMs <= PRESALE_PAGE_FRESH_DAYS * DAY_MS
   ).length;
+  // Dates whose own record says the general sale is open: TTC's stored sale
+  // state is on-sale and no public on-sale time is still ahead. This is the
+  // sale status only; it says nothing about whether seats are available.
+  const generalSaleOpenCount = own.filter((event) => trimmed(event.status).toLowerCase() === "on-sale" && !publicOnsalePending(event, now)).length;
   const view = {
     artistSlug: slug,
+    generalSaleOpenCount,
     windows,
     openCount: windows.filter((window) => window.open).length,
     upcomingWindowCount: windows.filter((window) => !window.open).length,

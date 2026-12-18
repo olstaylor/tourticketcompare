@@ -56,7 +56,7 @@ import {
   deriveWorthWaiting,
   dayOneSummary
 } from "./_worth-waiting.js";
-import { deriveArtistPresales, deriveUpcomingPresales, presalePath, PRESALE_SEGMENT, PRESALE_LOOKAHEAD_DAYS } from "./_presales.js";
+import { deriveArtistPresales, deriveUpcomingPresales, presalePath, presaleWindowIsPackage, PRESALE_SEGMENT, PRESALE_LOOKAHEAD_DAYS } from "./_presales.js";
 import {
   PRICE_GUIDE_SEGMENT,
   derivePriceGuide,
@@ -1597,9 +1597,13 @@ function foldName(value) {
 // ("SOLD OUT! ...", "Rescheduled - ..."). The stored name is left as the source
 // has it; only the display strips a leading status label, which goes stale.
 const TRANSIENT_NAME_PREFIX_RE = /^\s*(?:sold[\s-]*out|rescheduled)\s*[!:|\u2013\u2014-]+\s*/i;
+// Venue-change notes ("(MOVED TO X)", "- Moved to X", "Déplacé au / Moved to X")
+// are listing status text, not part of the show name. Display only; the data is untouched.
+const TRANSIENT_NAME_MOVED_RE = /\s*(?:\(\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b[^)]*\)|[-\u2013\u2014:|]\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b.*)\s*$/i;
+
 function displayEventName(value) {
   const raw = String(value || "").trim();
-  const stripped = raw.replace(TRANSIENT_NAME_PREFIX_RE, "").trim();
+  const stripped = raw.replace(TRANSIENT_NAME_PREFIX_RE, "").replace(TRANSIENT_NAME_MOVED_RE, "").trim();
   return stripped || raw;
 }
 
@@ -6367,13 +6371,15 @@ function presalePlural(count, one, many) {
   return `${count} ${count === 1 ? one : many}`;
 }
 
-function presalePageYear(presales) {
-  const first = presales.windows[0];
+function presalePageYear(presales, nowMs = Date.now()) {
+  // Use the next window that has not ended; an open window counts as "now".
+  const first = presales.windows.find((window) => !(window.endMs < nowMs)) || presales.windows[0];
   if (!first) return "";
+  const ms = Math.max(first.startMs, nowMs);
   try {
-    return new Intl.DateTimeFormat("en-US", { year: "numeric", timeZone: presaleWindowZone(first) }).format(new Date(first.startMs));
+    return new Intl.DateTimeFormat("en-US", { year: "numeric", timeZone: presaleWindowZone(first) }).format(new Date(ms));
   } catch (error) {
-    return new Date(first.startMs).toISOString().slice(0, 4);
+    return new Date(ms).toISOString().slice(0, 4);
   }
 }
 
@@ -6388,19 +6394,28 @@ function presalePageTitle(artist, presales) {
   ]);
 }
 
-function presalePageDescription(artist, presales) {
+export function presalePageDescription(artist, presales) {
   if (!presales.windowCount) {
     return fitMetaDescription(
       `There's no upcoming presale for ${artist.name}'s dates right now. Named presales and public on-sale times appear here when they are announced.`
     );
   }
-  const next = presales.nextWindow;
+  // VIP package sales are listed apart from presales on the page, so the
+  // description counts only real presales and never calls a package one.
+  const real = presales.windows.filter((window) => !presaleWindowIsPackage(window.name));
+  if (!real.length) {
+    return fitMetaDescription(
+      `${artist.name} presale and on-sale times from Ticketmaster. No presale is listed right now. VIP package sales are shown separately.`,
+      `${artist.name} presale and on-sale times from Ticketmaster. No presale is listed right now.`
+    );
+  }
+  const next = real.find((window) => !window.open) || null;
   const nextLine = next ? ` Next: ${next.name}, ${presaleTimeLabel(next.startMs, presaleWindowZone(next))}.` : " A presale is open now.";
   return fitMetaDescription(
     ...(PRESALE_FOCUS_PATHS.has(`/artists/${artist.slug}/presale`) && next
-      ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(presales.windowCount, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
+      ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
       : []),
-    `${presalePlural(presales.windowCount, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
+    `${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
     `${artist.name} presale times from Ticketmaster for every upcoming date, plus the public on-sale.`
   );
 }
@@ -6704,10 +6719,33 @@ export function renderPresalePageBody(route, events = [], env = {}) {
   const presales = route.presales;
   const artistHref = `/artists/${artist.slug}`;
   const ellaUkHtml = renderEllaLangleyRegistration(artist.slug);
-  const open = presales.windows.filter((window) => window.open);
-  const upcoming = presales.windows.filter((window) => !window.open);
+  // VIP and other package sales are not presales: Ticketmaster lists them as
+  // "sales" and a package onsale stays open long after the general sale starts.
+  // They get their own section and never count toward "presales open now".
+  const packageWindows = presales.windows.filter((window) => presaleWindowIsPackage(window.name));
+  const presaleWindows = presales.windows.filter((window) => !presaleWindowIsPackage(window.name));
+  const open = presaleWindows.filter((window) => window.open);
+  const upcoming = presaleWindows.filter((window) => !window.open);
   let lead;
-  if (!presales.windowCount) {
+  if (packageWindows.length) {
+    const sentences = [];
+    const generalOpen = presales.generalSaleOpenCount || 0;
+    if (generalOpen) {
+      sentences.push(
+        generalOpen === presales.showCount
+          ? `Ticketmaster lists the general sale as open for ${generalOpen === 1 ? "this upcoming date" : `all ${generalOpen} upcoming dates`}.`
+          : `Ticketmaster lists the general sale as open for ${generalOpen} of ${presales.showCount} upcoming dates.`,
+        "That is the sale status only, not a sign that seats are available."
+      );
+    }
+    if (open.length) sentences.push(open.length === 1 ? "One presale is open now." : `${open.length} presales are open now.`);
+    else if (!upcoming.length) sentences.push("No presale is listed.");
+    if (presales.nextWindow && !presaleWindowIsPackage(presales.nextWindow.name)) {
+      sentences.push(`The next presale opens ${presaleTimeLabel(presales.nextWindow.startMs, presaleWindowZone(presales.nextWindow))}.`);
+    }
+    sentences.push(`${presalePlural(packageWindows.length, "VIP package sale is", "VIP package sales are")} listed separately below, not as presales.`);
+    lead = sentences.join(" ");
+  } else if (!presales.windowCount) {
     lead = `There's no upcoming presale for ${artist.name}'s dates right now. When presales are announced, their names and times will show up here for each date.`;
   } else {
     const parts = [`${artist.name} has ${presalePlural(presales.windowCount, "presale", "presales")} listed on Ticketmaster, covering ${presalePlural(presales.coveredShowCount, "upcoming date", "upcoming dates")}.`];
@@ -6730,6 +6768,9 @@ export function renderPresalePageBody(route, events = [], env = {}) {
     : "";
   const upcomingHtml = upcoming.length
     ? `<section aria-labelledby="presaleUpcomingTitle"><h2 id="presaleUpcomingTitle">Presales coming up</h2>${upcoming.map((window) => renderPresaleWindowHtml(window, artist.slug)).join("")}</section>`
+    : "";
+  const packageHtml = packageWindows.length
+    ? `<section aria-labelledby="presalePackageTitle"><h2 id="presalePackageTitle">VIP package sales</h2><p>Packages are sold separately from presales and from the general sale. These are Ticketmaster's listed times; what a package includes and costs is on Ticketmaster.</p>${packageWindows.map((window) => renderPresaleWindowHtml(window, artist.slug)).join("")}</section>`
     : "";
   const onsales = presales.publicOnsales;
   const onsaleItems = (list) =>
@@ -6791,7 +6832,7 @@ export function renderPresalePageBody(route, events = [], env = {}) {
   )}${anchor("Primary vs resale concert tickets", "/guides/primary-vs-resale-concert-tickets", "mini-link")}</div></section>`;
   return `<main id="mainContent"><section class="content-page presale-page" aria-labelledby="presaleTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="presaleTitle">${escapeHtml(`${artist.name} presale times and ticket on-sale dates`)}</h1><p class="lead">${escapeHtml(ellaUkHtml ? "Find the official UK and Ireland sale details first, then browse other tracked shows below." : lead)}</p><p class="disclosure-note">Presale names and times are Ticketmaster's, for each exact date. Nothing is estimated, and no presale code is shown.</p>${ellaUkHtml}${ellaUkHtml && presales.windowCount ? `<p class="disclosure-note">Other tracked sales: ${escapeHtml(lead)}</p>` : ""}${nextDatesHtml}${openHtml}${upcomingHtml}${onsaleHtml}${resaleHtml}${ellaUkHtml ? "" : emptyHtml}${cityRunsHtml}${howHtml}<div class="action-row">${anchor(
+  )}<h1 id="presaleTitle">${escapeHtml(`${artist.name} presale times and ticket on-sale dates`)}</h1><p class="lead">${escapeHtml(ellaUkHtml ? "Find the official UK and Ireland sale details first, then browse other tracked shows below." : lead)}</p><p class="disclosure-note">Presale names and times are Ticketmaster's, for each exact date. Nothing is estimated, and no presale code is shown.</p>${ellaUkHtml}${ellaUkHtml && presales.windowCount ? `<p class="disclosure-note">Other tracked sales: ${escapeHtml(lead)}</p>` : ""}${nextDatesHtml}${openHtml}${upcomingHtml}${packageHtml}${onsaleHtml}${resaleHtml}${ellaUkHtml ? "" : emptyHtml}${cityRunsHtml}${howHtml}<div class="action-row">${anchor(
     `${artist.name} tickets and dates`,
     artistHref,
     "button button-primary"
@@ -7030,7 +7071,7 @@ export function renderMyShowsBody(route) {
     route
   )}<h1 id="myShowsTitle">My shows</h1><p class="lead">${escapeHtml(
     "Dates you saved on this device, with today's lowest listed price next to the one recorded when you saved them."
-  )}</p><div data-my-shows><p data-my-shows-status role="status">Loading your saved shows\u2026</p><div class="card-grid" data-my-shows-list></div><noscript><p>My shows needs JavaScript, because your saved dates are stored in this browser.</p></noscript></div>${renderMyShowsEmailBox()}<section class="nested-panel"><h2>How this works</h2><ul class="check-list"><li><strong>Saved on this device only, unless you choose email alerts.</strong> There is no account. Clearing your browser data, or using another device, starts a new list. If you use the email box above, the shows you saved are also kept with your email address so alerts can be sent.</li><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing, and the ticket site confirms the final price.</li><li><strong>Sites are compared with themselves.</strong> A change is only shown when the same ticket site listed the lowest price both times.</li></ul></section><div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}</div></section></main>`;
+  )}</p><div data-my-shows><p data-my-shows-status role="status">Loading your saved shows\u2026</p><div class="card-grid" data-my-shows-list></div><noscript><p>My shows needs JavaScript, because your saved dates are stored in this browser.</p></noscript></div><div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}</div>${renderMyShowsEmailBox()}<section class="nested-panel"><h2>How this works</h2><ul class="check-list"><li><strong>Saved on this device only, unless you choose email alerts.</strong> There is no account. Clearing your browser data, or using another device, starts a new list. If you choose email alerts, the shows you saved are also kept with your email address so alerts can be sent.</li><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing, and the ticket site confirms the final price.</li><li><strong>Sites are compared with themselves.</strong> A change is only shown when the same ticket site listed the lowest price both times.</li></ul></section></section></main>`;
 }
 
 export function renderPriceMoversBody(route) {
@@ -10172,8 +10213,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261202a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261202a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261216b" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261216b" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

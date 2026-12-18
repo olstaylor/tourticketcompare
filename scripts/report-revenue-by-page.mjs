@@ -20,6 +20,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { buildD1ReadArgs } from "./lib/d1-read.mjs";
+import { humanRedirectSql } from "./lib/human-clicks.mjs";
+import { classifyPageType } from "../functions/_funnel.js";
 
 const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -29,7 +31,7 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 export function buildQuery(since) {
   assert.match(since, ISO_DAY);
   return `SELECT l.action_id, l.provider, l.state, l.event_date, l.lock_date, l.payout, l.currency,
-  l.attribution, l.artist_slug, l.clicked_at,
+  l.attribution, l.artist_slug, l.clicked_at, l.source_path,
   COALESCE(v.lp, l.source_path) landing,
   v.lp visit_landing, v.ref referrer, v.src acquisition_source
 FROM impact_action_ledger l
@@ -42,6 +44,31 @@ LEFT JOIN (
 ) v ON v.click_id = l.click_id
 WHERE l.event_date >= '${since}'
 ORDER BY l.event_date, l.action_id`;
+}
+
+// Human-only seller clicks by page type: page-backed /api/out redirects
+// (scripts/lib/human-clicks.mjs), so crawler redirects never enter the table.
+export function buildHumanClicksQuery(since) {
+  assert.match(since, ISO_DAY);
+  return `SELECT COALESCE(page_type, 'other') page_type, COUNT(*) clicks, COUNT(DISTINCT request_key || '|' || substr(created_at, 1, 10)) clickers
+FROM analytics_events WHERE ${humanRedirectSql()} AND created_at >= '${since}' GROUP BY 1 ORDER BY clicks DESC`;
+}
+
+// Human clicks beside matched-order commission, by the page type the clicked
+// button sat on. Observed only: no rate, no projection.
+export function renderPageTypes(clickRows, orders, since) {
+  const by = new Map();
+  const row = (t) => { if (!by.has(t)) by.set(t, { clicks: 0, clickers: 0, orders: 0, gbp: 0 }); return by.get(t); };
+  for (const r of clickRows) { const x = row(r.page_type); x.clicks += Number(r.clicks || 0); x.clickers += Number(r.clickers || 0); }
+  for (const o of orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED")) {
+    const x = row(o.source_path ? classifyPageType(o.source_path) : "unknown"); x.orders += 1; x.gbp += Number(o.payout || 0);
+  }
+  const lines = ["", `### Human seller clicks and commission by page type (from ${since}, observed only)`, "",
+    "| Page type | Human seller clicks | Visitor-days that clicked | Matched orders | Commission (pending + approved) | Commission per click |", "|---|---|---|---|---|---|"];
+  for (const [t, x] of [...by.entries()].sort((a, b) => b[1].gbp - a[1].gbp || b[1].clicks - a[1].clicks))
+    lines.push(`| ${t} | ${x.clicks} | ${x.clickers} | ${x.orders} | ${money(x.gbp)} | ${x.clicks ? money(x.gbp / x.clicks) : "n/a"} |`);
+  lines.push("", "Clicks are page-backed redirects with suspected-bot home-page redirects removed (not proof of a person). Orders are Impact orders matched to a TTC click, reversed ones excluded. Samples are small: compare page types as observed, not as rates or forecasts.", "");
+  return lines.join("\n");
 }
 
 // AI-assistant referral line: visitors (distinct request_key, as in
@@ -137,6 +164,12 @@ function selfTest() {
   assert.throws(() => buildQuery("x'; DROP"));
   assert.throws(() => buildAiQuery("x'; DROP"));
   assert.match(renderAi({ visitors: 44, clickers: 5, orders: 3, pending_gbp: 67.54, locked_gbp: 0 }, "2026-12-01"), /£1\.54/);
+  assert.throws(() => buildHumanClicksQuery("x'; DROP"));
+  assert.match(buildHumanClicksQuery("2026-12-01"), /outbound_click/);
+  const pt = renderPageTypes([{ page_type: "artist", clicks: 10, clickers: 6 }, { page_type: "guide", clicks: 4, clickers: 3 }],
+    [{ attribution: "matched", state: "PENDING", payout: 5, source_path: "/artists/x" }, { attribution: "matched", state: "REVERSED", payout: 9, source_path: "/artists/x" }], "2026-12-01");
+  assert.match(pt, /\| artist \| 10 \| 6 \| 1 \| £5\.00 \| £0\.50 \|/);
+  assert.match(pt, /\| guide \| 4 \| 3 \| 0 \| £0\.00 \| £0\.00 \|/);
   console.log("revenue-by-page self-test ok");
 }
 
@@ -145,12 +178,13 @@ async function main() {
   if (argv.includes("--self-test")) return selfTest();
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
-  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }] });
+  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }] });
   const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
   const parsed = JSON.parse(stdout);
   if (!parsed[0] || parsed[0].success !== true) throw new Error("revenue query failed");
   if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
-  const md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since);
+  if (!parsed[2] || parsed[2].success !== true) throw new Error("human clicks query failed");
+  const md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since);
   const out = arg("--markdown");
   if (out) writeFileSync(out, md);
   console.log(md);

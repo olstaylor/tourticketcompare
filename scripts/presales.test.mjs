@@ -346,6 +346,7 @@ const text = (html) =>
   const render = (events) => renderPresalePageBody({ path: "/artists/package-band/presale", artist, presales: deriveArtistPresales(events, artist.slug) }, events);
   assert(presalesModule.presaleWindowIsPackage("On The List VIP Package Onsale") && presalesModule.presaleWindowIsPackage("Platinum Packages"), "package windows are recognised");
   assert(!presalesModule.presaleWindowIsPackage("Citi Cardmember Presale") && !presalesModule.presaleWindowIsPackage("VIP Presale"), "ordinary and fan-club presales are not packages");
+  assert(!presalesModule.presaleWindowIsPackage("VIP Package Presale") && !presalesModule.presaleWindowIsPackage("On The List VIP Package Presale"), "a package presale is still a presale");
 
   const packagesOnly = render([mk("p1", { presales: [pkg] }), mk("p2", { presales: [pkg] })]);
   assert(packagesOnly.includes("Ticketmaster lists the general sale as open for all 2 upcoming dates."), "lead gives the verified sale status first");
@@ -361,6 +362,10 @@ const text = (html) =>
   const mixed = render([mk("p4", { presales: [future, pkg] })]);
   assert(mixed.includes("Presales coming up") && mixed.includes("VIP package sales") && mixed.includes("The next presale opens"), "a genuine presale beside a package still displays");
   assert(!mixed.includes("Presales open now"), "the open package does not create an open presales section");
+
+  const vipPresale = { name: "VIP Package Presale", start: iso(NOW_MS - DAY), end: iso(NOW_MS + DAY) };
+  const pkgPresale = render([mk("p6", { presales: [vipPresale] })]);
+  assert(pkgPresale.includes("Presales open now") && !pkgPresale.includes("VIP package sales") && pkgPresale.includes("has 1 presale listed"), "a VIP package presale stays in the presale list");
 
   const plain = render([mk("p5", { presales: [future] })]);
   assert(plain.includes("Package Band has 1 presale listed on Ticketmaster, covering 1 upcoming date.") && plain.includes("The next opens"), "a genuine future presale lead is unchanged");

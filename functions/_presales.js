@@ -73,8 +73,8 @@ export function presaleNameSafe(name) {
 }
 
 /**
- * Whether a Ticketmaster sale window is a package offer (a VIP or hospitality
- * package) and not a presale. Ticketmaster lists these as "sales" next to real
+ * Whether a Ticketmaster sale window is a standing package sale (a VIP or
+ * hospitality package onsale) and not a presale. Ticketmaster lists these as "sales" next to real
  * presales, and a package "onsale" stays open for months after the general sale
  * starts, so the presale page shows them in their own section. Display-only:
  * the stored window is unchanged.
@@ -83,7 +83,10 @@ export function presaleNameSafe(name) {
  * @returns {boolean}
  */
 export function presaleWindowIsPackage(name) {
-  return /\bpackages?\b/i.test(cleanName(name));
+  const text = cleanName(name);
+  // "VIP Package Presale" is a genuine, time-limited presale that happens to
+  // sell a package; only the standing "... Package Onsale" kind is set apart.
+  return /\bpackages?\b/i.test(text) && !/\bpre-?sales?\b/i.test(text);
 }
 
 export function presalePath(slug) {

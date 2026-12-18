@@ -17,6 +17,7 @@ import {
   impactCredentials,
   productCandidates,
 } from "./impact-marketplace-providers.mjs";
+import { COLLISION_PATTERN } from "./artist-screen.mjs";
 
 export const PRICE_CHECK_PROVIDERS = ["ticketnetwork", "stubhub-international"];
 const PAGE_SIZE = 100;
@@ -28,44 +29,51 @@ const norm = (value) => String(value || "").normalize("NFKD").replace(/[̀-ͯ]/g
 export function pricedListings(candidates, artistName) {
   const name = norm(artistName);
   if (!name) return [];
-  return candidates.filter((c) => c.price > 0 && ` ${norm(c.name || c.searchableText)} `.includes(` ${name} `));
+  // Tribute, parking and other same-name collision listings never count.
+  return candidates.filter((c) => c.price > 0 && !COLLISION_PATTERN.test(`${c.name || ""} ${c.searchableText || ""}`) && ` ${norm(c.name || c.searchableText)} `.includes(` ${name} `));
 }
 
 /**
  * @returns {Promise<{ count: number, median: number|null, providers: string[] } | null>}
+ *   median is over USD listings only (null when none).
  *   null when no provider could be read (D6 then holds the artist).
  */
-export async function checkArtistPrices(artistName, { env = process.env, fetchImpl = globalThis.fetch, providers = PRICE_CHECK_PROVIDERS } = {}) {
+export async function checkArtistPrices(artistName, { env = process.env, fetchImpl = globalThis.fetch, providers = PRICE_CHECK_PROVIDERS, timeoutMs = TIMEOUT_MS } = {}) {
   const prices = [];
   const found = [];
+  let count = 0;
   let read = 0;
   for (const slug of providers) {
     const config = PROVIDERS[slug];
     try {
       const { programId } = impactCredentials(config, env);
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
-      let response;
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      let payload = null;
       try {
-        response = await fetchImpl(catalogItemsUrl(config, catalogArtistKeyword(artistName), 1, env, PAGE_SIZE), {
+        // The body is read under the same timeout, so a stalled stream aborts.
+        const response = await fetchImpl(catalogItemsUrl(config, catalogArtistKeyword(artistName), 1, env, PAGE_SIZE), {
           headers: { Accept: "application/json", ...catalogProxyHeaders(env) },
           signal: controller.signal,
         });
+        if (response?.ok) payload = await response.json();
       } finally { clearTimeout(timer); }
-      if (!response?.ok) continue;
-      const items = catalogItems(await response.json());
+      if (!payload) continue;
+      const items = catalogItems(payload);
       if (!items) continue;
       read += 1;
       const listed = pricedListings(items.flatMap((item) => productCandidates(config, item, programId)), artistName);
       if (listed.length) found.push(slug);
-      prices.push(...listed.map((c) => c.price));
+      count += listed.length;
+      // The median feeds a dollar-capped score, so only USD listings enter it.
+      prices.push(...listed.filter((c) => !c.currency || c.currency === "USD").map((c) => c.price));
     } catch {
       // One provider failing is not "no price"; the others may still answer.
     }
   }
   if (!read) return null;
   prices.sort((a, b) => a - b);
-  return { count: prices.length, median: prices.length ? prices[Math.floor((prices.length - 1) / 2)] : null, providers: found };
+  return { count, median: prices.length ? prices[Math.floor((prices.length - 1) / 2)] : null, providers: found };
 }
 
 async function selfTest() {
@@ -91,6 +99,19 @@ async function selfTest() {
   check(r4 && r4.count === 0, "one provider failing still reads the other");
   const r5 = await checkArtistPrices("Matchbox Twenty", { env: {}, fetchImpl: fetchOf({ [tn]: [item("Matchbox Twenty", 9)] }) });
   check(r5 === null, "missing proxy credentials fail closed");
+  const r6 = await checkArtistPrices("Oasis", { env, fetchImpl: fetchOf({ [tn]: [item("Supersonic - Oasis Tribute", 30), item("Oasis Parking Pass", 40)], [shi]: [] }) });
+  check(r6 && r6.count === 0, "tribute and parking listings never count (Supersonic - Oasis Tribute)");
+  const gbp = (name, price) => ({ ...item(name, price, "https://www.stubhub.co.uk/oasis-tickets/1"), CampaignId: "24092", Currency: "GBP" });
+  const r7 = await checkArtistPrices("Oasis", { env, fetchImpl: fetchOf({ [tn]: [item("Oasis - Chicago", 150)], [shi]: [gbp("Oasis - London", 900), gbp("Oasis - Leeds", 950)] }) });
+  check(r7 && r7.count === 3 && r7.median === 150, "every priced listing counts, but only USD enters the median");
+  const stallFirst = async (url, { signal }) => {
+    if (new URL(url).searchParams.get("catalogId") === tn) {
+      return { ok: true, status: 200, json: () => new Promise((_, reject) => signal.addEventListener("abort", () => reject(new Error("aborted")))) };
+    }
+    return { ok: true, status: 200, json: async () => ({ Items: [] }) };
+  };
+  const r8 = await checkArtistPrices("Oasis", { env, fetchImpl: stallFirst, timeoutMs: 50 });
+  check(r8 && r8.count === 0, "a stalled body times out and the next provider is still read");
   for (const f of failures) console.error(`  FAIL ${f}`);
   console.log(`[artist-price-check] self-test: ${failures.length ? `${failures.length} failure(s)` : "all assertions passed"}`);
   return failures.length ? 1 : 0;

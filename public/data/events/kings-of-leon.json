@@ -1046,7 +1046,7 @@
     "vividseats_url": "https://www.vividseats.com/kings-of-leon-tickets-bridgeport-hartford-healthcare-amphitheater-5-25-2027/production/7824336",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kings-of-leon-bridgeport-connecticut-05-25-2027/event/1D0065639FF31CFA",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1120,6 +1120,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-04-26T02:00:00Z"
+      },
+      {
+        "name": "OBV GA",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-26T00:30:00Z"
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bridgeport-tickets-5-25-2027/event/107680920"

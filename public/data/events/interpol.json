@@ -1192,7 +1192,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-8-2027/production/8054386",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-08-2027/event/0F00658A32367A08",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1238,18 +1238,6 @@
     "public_onsale_at": "2026-12-18T18:00:00Z",
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-18T06:00:00Z"
-      },
-      {
-        "name": "Local Presale",
-        "start": "2026-12-17T18:00:00Z",
-        "end": "2026-12-18T06:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876"
   },
   {
@@ -1268,7 +1256,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-vancouver-orpheum-theatre---vancouver-5-10-2027/production/8055892",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/interpol-north-america-tour-2027-vancouver-british-columbia-05-10-2027/event/11006589882545BA",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1320,23 +1308,6 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T17:00:00Z",
-        "end": "2026-12-18T05:00:00Z"
-      },
-      {
-        "name": "Front Of The Line Amex Presale Tickets",
-        "start": "2026-12-17T17:00:00Z",
-        "end": "2026-12-18T05:00:00Z"
-      },
-      {
-        "name": "LIVE NATION PRESALE",
-        "start": "2026-12-17T17:00:00Z",
-        "end": "2026-12-18T05:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425707"
   },
   {
@@ -1355,7 +1326,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-reno-grand-theatre-at-grand-sierra-resort-5-12-2027/production/8056306",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-reno-nevada-05-12-2027/event/170065899458B20D",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1404,23 +1375,6 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-18T06:00:00Z"
-      },
-      {
-        "name": "APE Presale",
-        "start": "2026-12-17T18:00:00Z",
-        "end": "2026-12-18T06:00:00Z"
-      },
-      {
-        "name": "Infinity Rewards Presale",
-        "start": "2026-12-17T18:00:00Z",
-        "end": "2026-12-18T06:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810"
   }
 ]

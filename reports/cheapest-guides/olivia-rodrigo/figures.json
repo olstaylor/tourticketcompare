@@ -1,65 +1,64 @@
 {
   "artistSlug": "olivia-rodrigo",
   "artist": "Olivia Rodrigo",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-18",
   "currency": "USD",
-  "capturedFrom": "2026-12-01T05:01:00Z",
-  "capturedTo": "2026-12-01T05:13:00Z",
+  "capturedFrom": "2026-12-17T03:34:00Z",
+  "capturedTo": "2026-12-18T09:26:00Z",
   "pricePath": "/artists/olivia-rodrigo/ticket-prices",
   "current": {
-    "pricedDates": 29,
-    "vividSeatsDates": 29,
-    "ticketNetworkDates": 29,
+    "pricedDates": 21,
+    "vividSeatsDates": 21,
+    "ticketNetworkDates": 21,
     "scope": "Dates are in the United States and Canada. UK and Europe dates are left out because Vivid Seats and TicketNetwork quote a different basis there",
     "cheapest": [
       {
-        "eventId": "tm-olivia-rodrigo-2026-vancouver-1av7z_agkueckzj",
-        "vividSeats": 291,
-        "ticketNetwork": 269.1,
-        "city": "Vancouver",
-        "country": "Canada",
-        "venue": "Rogers Arena",
-        "localDate": "2026-12-02"
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mwte-",
+        "vividSeats": 443.0,
+        "ticketNetwork": 380.65,
+        "city": "Inglewood",
+        "country": "United States Of America",
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-28"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2026-oakland-g5vyz_ambfsp1",
-        "vividSeats": 321,
-        "ticketNetwork": 285.2,
-        "city": "Oakland",
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mrtjd",
+        "vividSeats": 441.0,
+        "ticketNetwork": 395.6,
+        "city": "Inglewood",
         "country": "United States Of America",
-        "venue": "Oakland Arena",
-        "localDate": "2026-12-12"
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-25"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2026-seattle-vvg1hz_amegpa1",
-        "vividSeats": 353,
-        "ticketNetwork": 341.55,
-        "city": "Seattle",
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mzliq",
+        "vividSeats": 478.0,
+        "ticketNetwork": 425.5,
+        "city": "Inglewood",
         "country": "United States Of America",
-        "venue": "Climate Pledge Arena",
-        "localDate": "2026-12-08"
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-29"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2026-seattle-vvg1hz_amovxty",
-        "vividSeats": 385,
-        "ticketNetwork": 362.25,
-        "city": "Seattle",
+        "eventId": "tm-olivia-rodrigo-2027-inglewood-vv170z_agkmikkku",
+        "vividSeats": 429.0,
+        "ticketNetwork": 755.55,
+        "city": "Inglewood",
         "country": "United States Of America",
-        "venue": "Climate Pledge Arena",
-        "localDate": "2026-12-07"
+        "venue": "Intuit Dome",
+        "localDate": "2027-01-16"
       },
       {
-        "eventId": "tm-olivia-rodrigo-2026-sacramento-g5vyz_awlnnfy",
-        "vividSeats": 396,
-        "ticketNetwork": 362.25,
-        "city": "Sacramento",
+        "eventId": "tm-olivia-rodrigo-2026-las-vegas-z7r9jz1a706kf",
+        "vividSeats": 433.0,
+        "ticketNetwork": 572.7,
+        "city": "Las Vegas",
         "country": "United States Of America",
-        "venue": "Golden 1 Center",
-        "localDate": "2026-12-16"
+        "venue": "T-Mobile Arena",
+        "localDate": "2026-12-20"
       }
     ],
-    "scopeShort": "North America",
-    "upcomingDates": 50
+    "upcomingDates": 22
   },
   "runUp": {
     "shows": 27,
@@ -103,8 +102,7 @@
     "note": "Vivid Seats was split almost evenly, 12 lower against 11 higher. TicketNetwork was higher at more shows than lower, 14 against 8."
   },
   "sql": {
-    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-11-30T00:00Z (all rows read were verified 1 Dec 2026 05:00-05:14 UTC), shows after 2026-12-01 only, low_price >= 10 (MIN_PLAUSIBLE_LISTED_PRICE); Vivid Seats and TicketNetwork only; read 1 Dec 2026",
+    "current": "provider_pricing_cache: USD rows, verified_at >= 2026-12-18T00:00Z minus one day, shows after 2026-12-18 only (venue-local), low_price >= 10; Vivid Seats and TicketNetwork only; read 2026-12-18",
     "runUp": "provider_pricing_daily (low_price_last): Vivid Seats + TicketNetwork, USD, shows before 2026-11-21; isolated spikes dropped (functions/_price-outliers.js rule); reading nearest 30 days out within 21-40 days vs nearest 2 days out within 0-4 days; same show, same site"
-  },
-  "status": "draft"
+  }
 }

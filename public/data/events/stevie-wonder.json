@@ -1091,14 +1091,14 @@
         "event_id": 18570218,
         "url": "https://seatgeek.com/stevie-wonder-tickets/inglewood-california-intuit-dome-2026-12-19-8-pm/concert/18570218",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7530323,
         "url": "https://www.vividseats.com/stevie-wonder-tickets-inglewood-intuit-dome-12-19-2026--concerts-adult-contemporary/production/7530323",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1126,7 +1126,7 @@
         "event_id": "8252660",
         "url": "https://www.ticketnetwork.com/en/p/8252660",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },

@@ -7,6 +7,16 @@
       },
       {
         "type": "section",
+        "title": "Which is cheapest: TicketNetwork, Vivid Seats or StubHub?",
+        "content": "TourTicketCompare's data does not establish one resale site as the cheapest for every concert. Compare the exact show, similar seats and the same quantity on each site, then decide on the complete order total in the same currency. A lower starting price can lead to a higher total or a different seat.\n\nThe site's price records cover Vivid Seats, TicketNetwork and **StubHub International**, where each supplies a usable listed price. StubHub International is separate from StubHub in the US and Canada. These records cannot establish whether stubhub.com is cheaper than the other two sites, and the figures on TTC are not verified checkout totals.\n\nUse the [ticket sites and guarantees guide](/guides/which-ticket-sites-are-listed-and-what-they-guarantee) for each marketplace's published protections, the [StubHub International explanation](/guides/stubhub-international-explained) to check which business a link opens, and the [comparison page](/compare-concert-ticket-prices) to find checked links for your show."
+      },
+      {
+        "type": "section",
+        "title": "Where can I see concert ticket price history?",
+        "content": "Open the artist's page, choose your concert and look for \"Show price history\". Where enough records exist, it shows that exact show's recorded listed prices by ticket site. Artist price pages also show a separate tour-wide history; the show setting that day's lowest price can change, so a falling tour-wide line is not proof that your chosen concert got cheaper.\n\n| Artist | Listed prices and history |\n|---|---|\n| Hilary Duff | [Hilary Duff ticket prices](/artists/hilary-duff/ticket-prices) |\n| Eagles at Sphere | [Eagles dates and price history](/artists/eagles) |\n| Zach Bryan | [Zach Bryan dates and price history](/artists/zach-bryan) |\n| Metallica | [Metallica ticket prices](/artists/metallica/ticket-prices) |\n| Olivia Rodrigo | [Olivia Rodrigo ticket prices](/artists/olivia-rodrigo/ticket-prices) |\n\nRead the observation dates and currency beside each series. A gap means there was no usable reading, not that the price stayed flat. The [price-record explanation](/blog/what-a-price-snapshot-actually-is) sets out the difference between one show's history, the tour-wide chart and a historical research article."
+      },
+      {
+        "type": "section",
         "title": "Where can you compare prices for different concert venues?",
         "content": "Start on the [artist's dates page](/artists) to find that artist's shows in different cities and venues. If your destination is fixed, browse [concerts by city](/cities) or [by venue](/venues) instead, then choose the artist and exact date. Open the checked ticket links on each date card to compare that show's listings.\n\nDifferent venues and nights are separate purchases, so compare their complete trip costs rather than calling one a cheaper version of the other. Include the ticket quantity, seat or standing area, travel, accommodation and local transport in your budget. A lower listed ticket price can be outweighed by the cost of getting there."
       },
@@ -62,14 +72,14 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -83,7 +93,7 @@
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "All In Prices",
@@ -209,63 +219,63 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Are there additional fees? How are fees determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210524-are-there-additional-fees-how-are-fees-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats order protection terms",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210291-what-is-the-100-buyer-guarantee-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What is Electronic Transfer?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/11000005313-what-is-electronic-transfer-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Estimated Delivery Date",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000213827-estimated-delivery-date",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats Rewards",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/11000106875-vivid-seats-rewards",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -336,14 +346,14 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -357,7 +367,7 @@
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Can I trust tickets sold on SeatGeek?",
@@ -371,7 +381,7 @@
         "publisher": "Vivid Seats",
         "url": "https://www.vividseats.com/guarantee",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What is Deal Score?",
@@ -385,7 +395,7 @@
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/11000106875-vivid-seats-rewards",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -467,7 +477,7 @@
         "publisher": "Live Nation Entertainment",
         "url": "https://investors.livenationentertainment.com/",
         "lastChecked": "2026-09-30",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Can SeatGeek resend my tickets or transfer email?",
@@ -480,28 +490,28 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How do I sell tickets?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9672915828881-How-do-I-sell-tickets",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -590,35 +600,35 @@
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/about-us",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Policies",
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/policies",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -631,6 +641,11 @@
       {
         "type": "intro",
         "content": "The simplest way to find cheap concert tickets is to compare ticket sites before you buy, and that's what TourTicketCompare is for. [Find your artist](/artists), pick the date, and you'll see each ticket site's lowest listed price for that show side by side, with when each was checked. Open the lowest one first, then take it to the final checkout screen and confirm the total for your ticket quantity, seats and delivery.\n\nPrices on TourTicketCompare are snapshots, not live stock or what you'll pay. The ticket site sets the final price at checkout: mandatory fees may already be included in the listed price, while taxes, selected delivery and optional extras can still change it. The rest of this guide covers what to check on that screen."
+      },
+      {
+        "type": "section",
+        "title": "Where can I find cheap tickets for a sold-out tour?",
+        "content": "Start with the official ticket page for the exact date, then compare checked resale links for that same show. If the primary seller has no suitable tickets, that does not establish which resale site is cheapest or whether the whole tour is sold out. Availability must be checked on each seller's page.\n\nUse [TourTicketCompare's comparison page](/compare-concert-ticket-prices) to find the artist and date. Where prices are supplied, it shows each site's listed starting price and check time; where no usable price is supplied, it can still provide a checked ticket link. Open more than one seller and compare the final totals for similar seats and the same quantity before choosing.\n\nIf you can travel or change nights, compare dates on the artist's price page too. Include travel and accommodation in the budget: the lowest ticket price alone does not identify the cheapest trip. The [guide to comparing concert prices](/guides/how-to-compare-concert-ticket-prices) explains those checks, and [no tickets left on Ticketmaster](/guides/no-tickets-left-on-ticketmaster) covers the next steps when the primary sale has no suitable listing."
       },
       {
         "type": "section",
@@ -684,14 +699,14 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -717,7 +732,12 @@
       {
         "type": "section",
         "title": "Short answer: are last-minute tickets cheaper?",
-        "content": "Often, but not reliably. Across 1,177 US concerts TourTicketCompare tracked between late July and mid-December 2026 (data to 16 December 2026), the lowest listed resale price on Vivid Seats, TicketNetwork or StubHub International was lower the day before the show than a week earlier at 57% of them, higher at 34% and about the same at 10%. At about 1 in 7 shows the price rose by a quarter or more. On show day itself it was close to a coin flip: lower than the day before at 49%.\n\nThese are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show. Fees and seat choice change what you pay. See the [full breakdown by site](/blog/do-concert-ticket-prices-drop-in-the-last-week), then [compare sellers for your date](/compare-concert-ticket-prices) at the same quantity before you buy."
+        "content": "Often, but not reliably. Across 1,177 US concerts TourTicketCompare tracked between late July and mid-December 2026 (data to 16 December 2026), the lowest listed resale price on Vivid Seats, TicketNetwork or StubHub International was lower the day before the show than a week earlier at 57% of them, higher at 34% and about the same at 10%. At about 1 in 7 shows the price rose by a quarter or more. On show day itself it was close to a coin flip: lower than the day before at 49%.\n\nThese are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show. Fees and seat choice change what you pay. See the [full breakdown by site](/blog/do-concert-ticket-prices-drop-in-the-last-week), then [compare sellers for your date](/compare-concert-ticket-prices) at the same quantity before you buy.\n\nThe [study of newly tracked tours](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale) found a lower listed price after two weeks at 788 of 1,608 US shows (49%), a higher one at 390 (24%) and little change at 430. The starting point was the first day TTC recorded a price between 9 August and 19 October 2026, not necessarily the official on-sale day.\n\nBoth studies compare a ticket site with itself for the same concert. They do not identify a cheapest seller or guarantee that waiting will save money. If the current total fits your budget and you need specific seats or reliable delivery time, those needs matter alongside the price history."
+      },
+      {
+        "type": "section",
+        "title": "Check your artist before deciding to buy or wait",
+        "content": "For more recent changes, [Is it worth waiting?](/is-it-worth-waiting) compares the same US shows on the same ticket site over a stated period and gives the sample for each tour. It can have no result for an artist with too little comparable data.\n\nFor your exact date, open the artist's listed prices and then its show history where offered:\n\n- [Eagles at Sphere: dates and price history](/artists/eagles)\n- [Metallica ticket prices and history](/artists/metallica/ticket-prices)\n- [Zach Bryan ticket prices and history](/artists/zach-bryan)\n- [KATSEYE dates and price history](/artists/katseye)\n- [Hilary Duff ticket prices and history](/artists/hilary-duff/ticket-prices)\n\nA price checked this week can be for a concert months away. Confirm both the concert date and the price's check time. A previous fall does not predict another one, and a tour-wide lowest price can come from a different show than the one you want."
       },
       {
         "type": "section",
@@ -732,7 +752,7 @@
       {
         "type": "section",
         "title": "Waiting, and what resale really offers",
-        "content": "Waiting suits flexible plans, a tolerance for uncertainty, and a willingness to keep checking back. It isn't a reliable way to pay less. What waiting can bring is more supply. SeatGeek's help page on high-demand sales notes that not all tickets are released at once: depending on the event, more may appear during a presale, the onsale, or the days leading up to the show, as the organiser, venue, promoter or seller decides. Likewise, the US Federal Trade Commission's advice for sold-out events is to check back, because promoters may release more tickets after the first sale or add another show.\n\nResale prices don't move in a predictable direction. Hold off and you might find a better price; you might equally find fewer suitable seats, a tighter delivery window, or a higher total than the one you passed up. [How resale ticket pricing works](/guides/how-resale-ticket-pricing-works) explains why there is no pattern to lean on."
+        "content": "Waiting suits flexible plans, a tolerance for uncertainty, and a willingness to keep checking back. It isn't a reliable way to pay less. What waiting can bring is more supply. SeatGeek's help page on high-demand sales notes that not all tickets are released at once: depending on the event, more may appear during a presale, the onsale, or the days leading up to the show, as the organiser, venue, promoter or seller decides. Likewise, the US Federal Trade Commission's advice for sold-out events is to check back, because promoters may release more tickets after the first sale or add another show.\n\nResale prices don't move in a predictable direction for an individual show. Hold off and you might find a better price; you might equally find fewer suitable seats, a tighter delivery window, or a higher total than the one you passed up. [How resale ticket pricing works](/guides/how-resale-ticket-pricing-works) explains the factors behind those changes."
       },
       {
         "type": "section",
@@ -766,7 +786,7 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2021/01/cracking-down-ticket-bots-leave-you-out-cold",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What should I expect when buying tickets for prominent events?",
@@ -780,7 +800,7 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -842,14 +862,14 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How and when will my tickets be delivered?",
@@ -913,7 +933,7 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How to Spot Scams",
@@ -927,7 +947,7 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9641645631889-What-ticket-delivery-options-does-Ticketmaster-offer",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "schema": {
@@ -995,21 +1015,21 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1071,21 +1091,21 @@
         "publisher": "StubHub UK Support",
         "url": "https://support.stubhub.co.uk/en/support/solutions/articles/80000695369-what-s-the-difference-between-stubhub-north-america-and-stubhub-international-",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1165,6 +1185,11 @@
       },
       {
         "type": "section",
+        "title": "What each site says about its own fees",
+        "content": "This table repeats what the sites publish about their own checkout pages, with the date TourTicketCompare last read each source. It is not a comparison of which site is cheaper, and it does not describe the prices TourTicketCompare records.\n\n| Site | What it says about fees on its own site | Source | Last read |\n|---|---|---|---|\n| Ticketmaster | The upfront price covers the face value and required fees but generally not taxes; a facility charge is set by the venue; a delivery fee applies only if you choose a method such as mail or courier | Ticketmaster Help | 21 Sep 2026 |\n| SeatGeek | The displayed price includes all mandatory fees; taxes, shipping and optional services can be added at checkout | SeatGeek Help Center | 21 Sep 2026 |\n| Vivid Seats | A service charge and a delivery charge are included in every ticket price shown once you start shopping; check the order summary for taxes | Vivid Seats Customer Support | 2 Oct 2026 |\n| StubHub | Covered by the same US rule as every other seller: mandatory fees must be in the upfront total, which may still exclude taxes and shipping | FTC fees rule FAQ | 21 Sep 2026 |\n| TicketNetwork, Ticket Liquidator | Not stated in the sources checked, so no claim is made here; read the order summary | n/a | n/a |\n\nThe prices TourTicketCompare lists are starting prices supplied by approved partner sources. Whether a listed price includes fees is not confirmed for these sites, so a listed price on this site is never a checkout total. Open the matched event and compare the final total for the tickets you choose."
+      },
+      {
+        "type": "section",
         "title": "How to compare the total fairly",
         "content": "Compare the final checkout total for genuinely equivalent tickets, not the first displayed price.\n\n- Confirm the artist, local date, venue, section, ticket type and quantity match.\n- Bring each option to the order summary so required charges are visible before you compare.\n- Check delivery timing alongside the total: the lowest total may rely on a method that does not suit your plans.\n- Treat optional extras separately so you know whether they changed the result.\n\nIf you are still only looking at a generic provider page, return to the [artist index](/artists) and choose the event first. TourTicketCompare never says one ticket site is always cheaper. The listed price on a date's button helps you pick which pages to open; the comparison itself happens at checkout."
       },
@@ -1195,14 +1220,14 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices and fees determined?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9663528775313-How-are-ticket-prices-and-fees-determined",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -1210,6 +1235,12 @@
         "url": "https://support.seatgeek.com/hc/en-us/articles/360036685293-Does-SeatGeek-charge-a-fee-to-buy-tickets",
         "lastChecked": "2026-09-21",
         "linkCheckedAt": "2026-08-03"
+      },
+      {
+        "name": "Are there additional fees? How are fees determined?",
+        "publisher": "Vivid Seats Customer Support",
+        "url": "https://support.vividseats.com/support/solutions/articles/1000210524-are-there-additional-fees-how-are-fees-determined-",
+        "lastChecked": "2026-10-02"
       }
     ]
   },
@@ -1256,7 +1287,7 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9641645631889-What-ticket-delivery-options-does-Ticketmaster-offer",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What is mobile transfer ticket delivery?",
@@ -1270,7 +1301,7 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1327,14 +1358,14 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Does SeatGeek charge a fee to buy tickets?",
@@ -1388,7 +1419,7 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2021/01/cracking-down-ticket-bots-leave-you-out-cold",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What should I expect when buying tickets for prominent events?",
@@ -1452,14 +1483,14 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What ticket delivery options does Ticketmaster offer?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9641645631889-What-ticket-delivery-options-does-Ticketmaster-offer",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How and when will my tickets be delivered?",
@@ -1533,21 +1564,21 @@
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/categories/13919047702033-Event-Updates",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What are the signs of a scam?",
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1632,21 +1663,21 @@
         "publisher": "StubHub Newsroom",
         "url": "https://newsroom.stubhub.com/2026/07/29/fanprotect-guarantee-explained/",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What's the difference between StubHub North America and StubHub International?",
         "publisher": "StubHub UK Support",
         "url": "https://support.stubhub.co.uk/en/support/solutions/articles/80000695369-what-s-the-difference-between-stubhub-north-america-and-stubhub-international-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1718,35 +1749,35 @@
         "publisher": "Vivid Seats",
         "url": "https://www.vividseats.com/guarantee.html",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats order protection terms",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210291-what-is-the-100-buyer-guarantee-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Will I receive compensation if my event is rained out, postponed, or rescheduled?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210787-will-i-receive-compensation-if-my-event-is-rained-out-postponed-or-rescheduled-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How Vivid Seats Works",
         "publisher": "Vivid Seats",
         "url": "https://corporate.vividseats.com/how-vivid-seats-works/",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Can I trust tickets sold on SeatGeek?",
@@ -1840,56 +1871,56 @@
         "publisher": "Vivid Seats",
         "url": "https://www.vividseats.com/guarantee.html",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats order protection terms",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210291-what-is-the-100-buyer-guarantee-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Will I receive compensation if my event is rained out, postponed, or rescheduled?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210787-will-i-receive-compensation-if-my-event-is-rained-out-postponed-or-rescheduled-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How Vivid Seats Works",
         "publisher": "Vivid Seats",
         "url": "https://corporate.vividseats.com/how-vivid-seats-works/",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "FanProtect Guarantee Explained",
         "publisher": "StubHub Newsroom",
         "url": "https://newsroom.stubhub.com/2026/07/29/fanprotect-guarantee-explained/",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What's the difference between StubHub North America and StubHub International?",
         "publisher": "StubHub UK Support",
         "url": "https://support.stubhub.co.uk/en/support/solutions/articles/80000695369-what-s-the-difference-between-stubhub-north-america-and-stubhub-international-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   },
@@ -1951,49 +1982,49 @@
         "publisher": "Vivid Seats",
         "url": "https://www.vividseats.com/guarantee.html",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats order protection terms",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210291-what-is-the-100-buyer-guarantee-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Will I receive compensation if my event is rained out, postponed, or rescheduled?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210787-will-i-receive-compensation-if-my-event-is-rained-out-postponed-or-rescheduled-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What do I do if my event is cancelled? How do I get my compensation?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210801-what-do-i-do-if-my-event-is-cancelled-how-do-i-get-my-compensation-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How Vivid Seats Works",
         "publisher": "Vivid Seats",
         "url": "https://corporate.vividseats.com/how-vivid-seats-works/",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What are the signs of a scam?",
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2095,7 +2126,7 @@
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2156,28 +2187,28 @@
         "publisher": "Ticket Liquidator",
         "url": "https://www.ticketliquidator.com/company-info",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Frequently Asked Questions",
         "publisher": "Ticket Liquidator",
         "url": "https://www.ticketliquidator.com/page/faqs",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "COVID-19 FAQs",
         "publisher": "Ticket Liquidator",
         "url": "https://www.ticketliquidator.com/page/covid-19-faqs",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "About TicketNetwork",
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/about-us",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2243,28 +2274,28 @@
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/about-us",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Policies",
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/policies",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Attorney General James Announces Settlement With Ticket Resale Companies For Selling Tickets They Never Owned",
         "publisher": "New York State Attorney General",
         "url": "https://ag.ny.gov/press-release/2019/attorney-general-james-announces-settlement-ticket-resale-companies-selling",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "TicketNetwork to pay penalty to settle misleading advertising concerns in the ticket resale market",
         "publisher": "Competition Bureau Canada",
         "url": "https://www.canada.ca/en/competition-bureau/news/2023/11/ticketnetwork-to-pay-825000-penalty-to-settle-misleading-advertising-concerns-in-the-ticket-resale-market.html",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2331,28 +2362,28 @@
         "publisher": "Ticketmaster UK Help",
         "url": "https://help.ticketmaster.co.uk/hc/en-us/articles/360006537273-What-does-Tickets-not-currently-available-from-Ticketmaster-mean",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How does Ticketmaster's Face Value Exchange work?",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781464415249-How-does-Ticketmaster-s-Face-Value-Exchange-work",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How Face Value Exchange Works",
         "publisher": "Ticketmaster",
         "url": "https://blog.ticketmaster.com/face-value-exchange/",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Third-Party Resale Tickets: Everything You Need to Know",
         "publisher": "Ticketmaster Help",
         "url": "https://help.ticketmaster.com/hc/en-us/articles/9781090147985-Third-Party-Resale-Tickets-Everything-You-Need-to-Know",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2413,21 +2444,21 @@
         "publisher": "StubHub UK Support",
         "url": "https://support.stubhub.co.uk/en/support/solutions/articles/80000695369-what-s-the-difference-between-stubhub-north-america-and-stubhub-international-",
         "lastChecked": "2026-09-25",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Rule on Unfair or Deceptive Fees: Frequently Asked Questions",
         "publisher": "US Federal Trade Commission",
         "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What are the signs of a scam?",
         "publisher": "US Federal Trade Commission",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
         "lastChecked": "2026-09-21",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2439,7 +2470,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "Most Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. Vivid Seats shows all-in prices, so the number on an event page already includes its service and delivery charges, and the honest test of any code is the total on the final checkout screen. TourTicketCompare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time."
+        "content": "Vivid Seats says the prices shown once you start shopping on its own site include service and delivery charges. Check the final order summary for taxes and your exact ticket quantity; a Vivid Seats listed price supplied to TourTicketCompare is a separate figure whose included fees are not confirmed.\n\nMost Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. TourTicketCompare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time."
       },
       {
         "type": "section",
@@ -2453,8 +2484,8 @@
       },
       {
         "type": "section",
-        "title": "What the Vivid Seats price includes",
-        "content": "Vivid Seats uses all-in pricing. Its fees article says a service charge and a delivery charge are included in every ticket price you see once you start shopping, so the number on the event page is not a base price waiting for fees to be added. Taxes are not mentioned there; check the order summary for them in your area.\n\nWhat the all-in price does not tell you is whether the listing is good value. Sellers set resale prices on Vivid Seats, not Vivid Seats itself. Compare the final total for the same section and row on another site, and on the primary seller if anything is left there. [Concert ticket fees explained](/guides/concert-ticket-fees-explained) covers how other sites present their charges."
+        "title": "Are Vivid Seats prices before or after fees?",
+        "content": "Vivid Seats uses all-in pricing. Its fees article says a service charge and a delivery charge are included in every ticket price you see once you start shopping, so the number on the event page is not a base price waiting for fees to be added. Taxes are not mentioned there; check the order summary for them in your area.\n\nThat describes shopping on Vivid Seats itself. TTC records a starting price supplied through an approved partner source; its fee basis is not confirmed, and the seats or quantity behind it may differ from your order. Do not treat that figure as an all-in quote. Open the matched Vivid Seats event and compare the final total for the tickets you select.\n\nWhat the all-in price does not tell you is whether the listing is good value. Sellers set resale prices on Vivid Seats, not Vivid Seats itself. Compare the final total for the same section and row on another site, and on the primary seller if anything is left there. [Concert ticket fees explained](/guides/concert-ticket-fees-explained) covers how other sites present their charges."
       },
       {
         "type": "section",
@@ -2469,7 +2500,7 @@
       {
         "type": "section",
         "title": "FAQ",
-        "content": "**Do Vivid Seats promo codes work on fees?**\n\nNo. Vivid Seats says fixed-amount codes apply to the cost of the tickets only, and service and shipping fees are not affected.\n\n**Why does my Vivid Seats promo code say I have not reached the minimum?**\n\nThe minimum is counted on the ticket cost before service and delivery charges. If the tickets alone are under the threshold, the code will not apply, even when the total with fees is above it.\n\n**Does the Vivid Seats price include fees?**\n\nYes. Vivid Seats uses all-in pricing, and says a service charge and delivery charge are included in every ticket price shown once you start shopping. Check the order summary for any taxes.\n\n**How do I use a Vivid Seats discount from an email?**\n\nIf the email has no code, click its banner, choose your tickets in the window that opens, and check out there. Vivid Seats says the discount is then applied automatically.\n\n**How much is a Vivid Seats Reward Credit worth?**\n\nIt is the average value of the ten tickets that earned it, after taxes and processing costs are taken off. The credit expires on a timeline set by your membership level."
+        "content": "**Do Vivid Seats promo codes work on fees?**\n\nNo. Vivid Seats says fixed-amount codes apply to the cost of the tickets only, and service and shipping fees are not affected.\n\n**Why does my Vivid Seats promo code say I have not reached the minimum?**\n\nThe minimum is counted on the ticket cost before service and delivery charges. If the tickets alone are under the threshold, the code will not apply, even when the total with fees is above it.\n\n**Does the Vivid Seats price include fees?**\n\nOn Vivid Seats itself, its help page says service and delivery charges are included once you start shopping. Check the order summary for any taxes. A Vivid Seats price recorded on TTC has an unconfirmed fee basis and is not an all-in checkout quote.\n\n**How do I use a Vivid Seats discount from an email?**\n\nIf the email has no code, click its banner, choose your tickets in the window that opens, and check out there. Vivid Seats says the discount is then applied automatically.\n\n**How much is a Vivid Seats Reward Credit worth?**\n\nIt is the average value of the ten tickets that earned it, after taxes and processing costs are taken off. The credit expires on a timeline set by your membership level."
       },
       {
         "type": "section",
@@ -2483,28 +2514,28 @@
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210531-i-received-a-promotional-email-code-from-vivid-seats-but-i-can-t-apply-it-to-my-order-during-checkou",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Are there additional fees? How are fees determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210524-are-there-additional-fees-how-are-fees-determined-",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "Vivid Seats Rewards",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/11000106875-vivid-seats-rewards",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "How are ticket prices determined?",
         "publisher": "Vivid Seats Customer Support",
         "url": "https://support.vividseats.com/support/solutions/articles/1000210417-how-are-ticket-prices-determined-",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ],
     "comparisonProviders": [
@@ -2571,35 +2602,35 @@
         "publisher": "Vivid Seats",
         "url": "https://www.vividseats.com/guarantee.html",
         "lastChecked": "2026-11-27",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "About TicketNetwork",
         "publisher": "TicketNetwork",
         "url": "https://www.ticketnetwork.com/about-us",
         "lastChecked": "2026-10-02",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "About Ticket Liquidator",
         "publisher": "Ticket Liquidator",
         "url": "https://www.ticketliquidator.com/company-info",
         "lastChecked": "2026-11-27",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "FanProtect Guarantee Explained",
         "publisher": "StubHub Newsroom",
         "url": "https://newsroom.stubhub.com/2026/07/29/fanprotect-guarantee-explained/",
         "lastChecked": "2026-11-27",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       },
       {
         "name": "What's the difference between StubHub North America and StubHub International?",
         "publisher": "StubHub UK Support",
         "url": "https://support.stubhub.co.uk/en/support/solutions/articles/80000695369-what-s-the-difference-between-stubhub-north-america-and-stubhub-international-",
         "lastChecked": "2026-11-27",
-        "linkCheckedAt": "2026-12-15"
+        "linkCheckedAt": "2026-12-18"
       }
     ]
   }

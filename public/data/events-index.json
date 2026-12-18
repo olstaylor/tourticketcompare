@@ -18425,7 +18425,7 @@
     "datetime_iso": "2027-07-02T16:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "Oasis Live '27",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-oasis-2027-munich-z698xzc2z16ezoffov",
@@ -18437,7 +18437,7 @@
     "datetime_iso": "2027-07-03T16:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "Oasis Live '27",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-oasis-2027-munich-z698xzc2z16v7f7_4g",
@@ -18449,7 +18449,7 @@
     "datetime_iso": "2027-07-06T16:00:00Z",
     "timezone": "Europe/Berlin",
     "tour_name": "Oasis Live '27",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-hans-zimmer-2027-belmont-park-1adzz_3gkmrvuzw",
@@ -45374,7 +45374,7 @@
     "country": "United States Of America",
     "city": "Savannah",
     "venue": "Enmarket Arena",
-    "datetime_iso": "2026-12-06T00:00:00Z",
+    "datetime_iso": "2027-04-17T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
@@ -47306,7 +47306,7 @@
     "country": "Australia",
     "city": "Brisbane",
     "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-19T09:00:00Z",
+    "datetime_iso": "2027-09-18T09:00:00Z",
     "timezone": "Australia/Brisbane",
     "tour_name": "",
     "status": "on-sale"
@@ -66338,7 +66338,7 @@
     "country": "United States Of America",
     "city": "Fort Worth",
     "venue": "Billy Bob's",
-    "datetime_iso": "2027-04-03T02:00:00Z",
+    "datetime_iso": "2027-04-03T03:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
     "status": "on-sale"
@@ -73286,7 +73286,7 @@
     "country": "Great Britain",
     "city": "Northampton",
     "venue": "Royal and Derngate",
-    "datetime_iso": "2027-03-18T19:00:00Z",
+    "datetime_iso": "2027-03-18T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -78497,7 +78497,7 @@
     "datetime_iso": "2027-06-30T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5r",
@@ -78509,7 +78509,7 @@
     "datetime_iso": "2027-07-02T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgxo5x",
@@ -78521,7 +78521,7 @@
     "datetime_iso": "2027-07-04T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-bruno-mars-2027-manchester-g5dzz_b1rr7_z",
@@ -79541,7 +79541,7 @@
     "datetime_iso": "2027-02-26T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Best Behavior World Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-koe-wetzel-2027-north-platte-z7r9jz1aak74m",
@@ -79745,6 +79745,126 @@
     "datetime_iso": "2027-06-22T13:30:00Z",
     "timezone": "Europe/Rome",
     "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-dinosaur-jr-2027-auckland-1ae8z_bgkxw_fob",
+    "artist_slug": "dinosaur-jr",
+    "artist_name": "Dinosaur Jr.",
+    "country": "New Zealand",
+    "city": "Auckland",
+    "venue": "The Powerstation",
+    "datetime_iso": "2027-09-16T07:00:00Z",
+    "timezone": "Pacific/Auckland",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-the-red-clay-strays-2027-thackerville-z7r9jz1aak7va",
+    "artist_slug": "the-red-clay-strays",
+    "artist_name": "The Red Clay Strays",
+    "country": "United States Of America",
+    "city": "Thackerville",
+    "venue": "Lucas Oil Live at WinStar World Casino",
+    "datetime_iso": "2027-06-19T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-lil-wayne-2027-charleston-1apzkoygkdzgubk",
+    "artist_slug": "lil-wayne",
+    "artist_name": "Lil Wayne",
+    "country": "United States Of America",
+    "city": "Charleston",
+    "venue": "Charleston Coliseum",
+    "datetime_iso": "2027-04-17T00:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-shaboozey-2027-plant-city-z7r9jz1aakdjm",
+    "artist_slug": "shaboozey",
+    "artist_name": "Shaboozey",
+    "country": "United States Of America",
+    "city": "Plant City",
+    "venue": "Florida Strawberry Festival",
+    "datetime_iso": "2027-03-06T20:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-remi-wolf-2027-portland-z7r9jz1aakk-a",
+    "artist_slug": "remi-wolf",
+    "artist_name": "Remi Wolf",
+    "country": "United States Of America",
+    "city": "Portland",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-24T02:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-travis-tritt-2027-plant-city-z7r9jz1aak7co",
+    "artist_slug": "travis-tritt",
+    "artist_name": "Travis Tritt",
+    "country": "United States Of America",
+    "city": "Plant City",
+    "venue": "Florida Strawberry Festival",
+    "datetime_iso": "2027-03-10T00:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-travis-tritt-2027-corinth-g5viz_bdgzdee",
+    "artist_slug": "travis-tritt",
+    "artist_name": "Travis Tritt",
+    "country": "United States Of America",
+    "city": "Corinth",
+    "venue": "Crossroads Arena",
+    "datetime_iso": "2027-09-26T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
     "status": "announced"
+  },
+  {
+    "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",
+    "artist_slug": "marc-anthony",
+    "artist_name": "Marc Anthony",
+    "country": "Spain",
+    "city": "Madrid",
+    "venue": "Movistar Arena",
+    "datetime_iso": "2027-07-22T18:00:00Z",
+    "timezone": "Europe/Madrid",
+    "tour_name": "",
+    "status": "announced"
+  },
+  {
+    "id": "tm-foreigner-2027-ivins-z7r9jz1aaka_3",
+    "artist_slug": "foreigner",
+    "artist_name": "Foreigner",
+    "country": "United States Of America",
+    "city": "Ivins",
+    "venue": "The Tuacahn Amphitheatre",
+    "datetime_iso": "2027-03-10T02:30:00Z",
+    "timezone": "America/Denver",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-fonseca-2027-austin-z7r9jz1aaka38",
+    "artist_slug": "fonseca",
+    "artist_name": "Fonseca",
+    "country": "United States Of America",
+    "city": "Austin",
+    "venue": "United Heritage Hall",
+    "datetime_iso": "2027-04-02T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

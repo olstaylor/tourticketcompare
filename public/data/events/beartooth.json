@@ -1602,7 +1602,7 @@
     "tour_name": "Pure Ecstasy World Tour",
     "ticketmaster_event_id": "190064AB0B328FE2",
     "ticketmaster_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-phoenix-arizona-12-16-2026/event/190064AB0B328FE2",
-    "seatgeek_url": "https://seatgeek.com/beartooth-tickets/phoenix-arizona-the-van-buren-2026-12-16-6-30-pm/concert/18253074",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-phoenix-arizona-12-16-2026/event/190064AB0B328FE2",
@@ -1618,11 +1618,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18253074,
-        "url": "https://seatgeek.com/beartooth-tickets/phoenix-arizona-the-van-buren-2026-12-16-6-30-pm/concert/18253074",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1639,11 +1639,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980239",
-        "url": "https://www.ticketnetwork.com/en/p/7980239",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7980239",
@@ -1656,7 +1656,7 @@
     "ticketmaster_discovery_event_id": "17k8v0G61i5GITx",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980239",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980239/Beartooth-tickets-Wed-Dec-16-2026-The-Van-Buren",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -1702,7 +1702,7 @@
         "event_id": 7052895,
         "url": "https://www.vividseats.com/beartooth-tickets-los-angeles-hollywood-palladium-12-18-2026--concerts-hard-rock/production/7052895",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1716,7 +1716,7 @@
         "event_id": "7980240",
         "url": "https://www.ticketnetwork.com/en/p/7980240",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1777,7 +1777,7 @@
         "event_id": 18253079,
         "url": "https://seatgeek.com/beartooth-tickets/wheatland-california-hard-rock-live-sacramento-2026-12-19-6-30-pm/concert/18253079",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1798,7 +1798,7 @@
         "event_id": "7980241",
         "url": "https://www.ticketnetwork.com/en/p/7980241",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1951,7 +1951,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A70I3o",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70I3o",
     "seatgeek_url": "https://seatgeek.com/beartooth-tickets/albuquerque-new-mexico-revel-entertainment-center-2026-12-15-6-30-pm/concert/18253073",
-    "vividseats_url": "https://www.vividseats.com/beartooth-tickets-albuquerque-revel-entertainment-center-12-15-2026--concerts-hard-rock/production/7052893",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70I3o",
     "last_verified_at": "2026-11-07",
@@ -1973,11 +1973,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7052893,
-        "url": "https://www.vividseats.com/beartooth-tickets-albuquerque-revel-entertainment-center-12-15-2026--concerts-hard-rock/production/7052893",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

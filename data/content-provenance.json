@@ -3,8 +3,8 @@
   "note": "Content fingerprints for static routes. content_updated_at advances only when content_hash changes, so a published \"Updated\" date never moves without the copy moving. Do not hand-edit; run `npm run content:provenance`.",
   "routes": {
     "/guides/how-to-compare-concert-ticket-prices": {
-      "content_hash": "54745d5947451155",
-      "content_updated_at": "2026-11-26",
+      "content_hash": "70e3441a38f05e88",
+      "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-ticketmaster": {
@@ -28,13 +28,13 @@
       "fingerprint_scheme": 2
     },
     "/guides/how-to-avoid-overpaying-for-concert-tickets": {
-      "content_hash": "48e7f7b6118fdbf8",
-      "content_updated_at": "2026-11-20",
+      "content_hash": "5441a52f711b170e",
+      "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/when-is-the-best-time-to-buy-concert-tickets": {
-      "content_hash": "3076673caeaaca78",
-      "content_updated_at": "2026-12-16",
+      "content_hash": "ce14ca7eae9cbced",
+      "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/primary-vs-resale-concert-tickets": {
@@ -63,8 +63,8 @@
       "fingerprint_scheme": 2
     },
     "/guides/concert-ticket-fees-explained": {
-      "content_hash": "ed2aa68b411b79ac",
-      "content_updated_at": "2026-11-29",
+      "content_hash": "b2837ae7a6e29cab",
+      "content_updated_at": "2026-12-18",
       "fingerprint_scheme": 2
     },
     "/guides/ticket-delivery-and-transfer-timing": {
@@ -138,8 +138,8 @@
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-promo-codes-and-fees": {
-      "content_hash": "0e4ca05715ef035d",
-      "content_updated_at": "2026-11-20",
+      "content_hash": "1d65040f742b639c",
+      "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {

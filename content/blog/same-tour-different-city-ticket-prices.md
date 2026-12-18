@@ -5,7 +5,7 @@ description: "For 10 big tours, one resale site's lowest listed price for the ne
 summary: "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026."
 date: 2026-10-18
 status: published
-updated: 2026-12-15
+updated: 2026-12-18
 tags:
   - tour-data
 related_guides:
@@ -38,7 +38,7 @@ On Vivid Seats, the lowest listed price for the next date in each of 47 cities i
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
 | Irving | 27 November 2026 (has passed) | The Pavilion at Toyota Music Factory | $37 | Vivid Seats | 18 October, 06:38 UTC |
-| Corpus Christi | 17 December 2026 | Selena Auditorium | $39 | Vivid Seats | 18 October, 06:38 UTC |
+| Corpus Christi | 17 December 2026 (has passed) | Selena Auditorium | $39 | Vivid Seats | 18 October, 06:38 UTC |
 | Detroit | 30 October 2026 (has passed) | The Fillmore Detroit | $42 | Vivid Seats | 18 October, 06:38 UTC |
 | Philadelphia | 15 November 2026 (has passed) | The Fillmore Philadelphia | $110 | Vivid Seats | 18 October, 06:38 UTC |
 | Sacramento | 19 February 2027 | Channel 24 | $110 | Vivid Seats | 18 October, 06:38 UTC |
@@ -101,8 +101,8 @@ On TicketNetwork, the lowest listed price for the next date in each of 26 cities
 | Lincoln | 12 November 2026 (has passed) | Pinnacle Bank Arena | $41.40 | TicketNetwork | 18 October, 05:56 UTC |
 | North Little Rock | 12 December 2026 (has passed) | Simmons Bank Arena | $42.55 | TicketNetwork | 18 October, 05:56 UTC |
 | Baltimore | 3 December 2026 (has passed) | CFG Bank Arena | $90.85 | TicketNetwork | 18 October, 05:56 UTC |
-| Fort Worth | 16 December 2026 | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |
-| Lubbock | 17 December 2026 | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |
+| Fort Worth | 16 December 2026 (has passed) | Dickies Arena | $101.20 | TicketNetwork | 18 October, 05:56 UTC |
+| Lubbock | 17 December 2026 (has passed) | United Supermarkets Arena | $124.20 | TicketNetwork | 18 October, 05:56 UTC |
 
 The 20 cities in between are on the [Pentatonix page](/artists/pentatonix/ticket-prices).
 

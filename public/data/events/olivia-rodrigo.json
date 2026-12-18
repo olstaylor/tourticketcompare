@@ -2746,7 +2746,7 @@
     "ticketmaster_event_id": "1C00649CABA73528",
     "ticketmaster_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-sacramento-california-12-15-2026/event/1C00649CABA73528",
     "seatgeek_url": "https://seatgeek.com/olivia-rodrigo-tickets/sacramento-california-golden-1-center-2026-12-15-7-pm/concert/18211717",
-    "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-sacramento-golden-1-center-12-15-2026--concerts-pop/production/6969300",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-sacramento-california-12-15-2026/event/1C00649CABA73528",
     "last_verified_at": "2026-11-07",
@@ -2767,11 +2767,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 6969300,
-        "url": "https://www.vividseats.com/olivia-rodrigo-tickets-sacramento-golden-1-center-12-15-2026--concerts-pop/production/6969300",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -2827,7 +2827,7 @@
     "tour_name": "The Unraveled Tour",
     "ticketmaster_event_id": "1C00649CABAA3530",
     "ticketmaster_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-sacramento-california-12-16-2026/event/1C00649CABAA3530",
-    "seatgeek_url": "https://seatgeek.com/olivia-rodrigo-tickets/sacramento-california-golden-1-center-2026-12-16-7-pm/concert/18211719",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-sacramento-golden-1-center-12-16-2026--concerts-pop/production/6969304",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-sacramento-california-12-16-2026/event/1C00649CABAA3530",
@@ -2842,17 +2842,17 @@
         "discovery_event_id": "G5vYZ_awlnNfY"
       },
       "seatgeek": {
-        "event_id": 18211719,
-        "url": "https://seatgeek.com/olivia-rodrigo-tickets/sacramento-california-golden-1-center-2026-12-16-7-pm/concert/18211719",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 6969304,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-sacramento-golden-1-center-12-16-2026--concerts-pop/production/6969304",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2863,11 +2863,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7921676",
-        "url": "https://www.ticketnetwork.com/en/p/7921676",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7921676",
@@ -2888,7 +2888,7 @@
     "status": "on-sale",
     "verification_status": "human_verified",
     "ticketmaster_discovery_event_id": "G5vYZ_awlnNfY",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7921676",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7921676/Olivia-Rodrigo-tickets-Wed-Dec-16-2026-Golden-1-Center",
     "stubhub_international_url": "https://www.stubhub.ie/olivia-rodrigo-sacramento-tickets-12-16-2026/event/107164281",
     "organizer_names": [
@@ -2927,14 +2927,14 @@
         "event_id": 18211722,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-19-7-pm/concert/18211722",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969306,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-las-vegas-t-mobile-arena-12-19-2026--concerts-pop/production/6969306",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2948,7 +2948,7 @@
         "event_id": "7921677",
         "url": "https://www.ticketnetwork.com/en/p/7921677",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3004,14 +3004,14 @@
         "event_id": 18211723,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-20-7-pm/concert/18211723",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969308,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-las-vegas-t-mobile-arena-12-20-2026--concerts-pop/production/6969308",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3025,7 +3025,7 @@
         "event_id": "7921678",
         "url": "https://www.ticketnetwork.com/en/p/7921678",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3088,7 +3088,7 @@
         "event_id": 6969312,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-12-2027--concerts-pop/production/6969312",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3102,7 +3102,7 @@
         "event_id": "7921679",
         "url": "https://www.ticketnetwork.com/en/p/7921679",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3177,7 +3177,7 @@
         "event_id": 6969314,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-13-2027--concerts-pop/production/6969314",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3191,7 +3191,7 @@
         "event_id": "7921680",
         "url": "https://www.ticketnetwork.com/en/p/7921680",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3266,7 +3266,7 @@
         "event_id": 6969316,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-16-2027--concerts-pop/production/6969316",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3280,7 +3280,7 @@
         "event_id": "7921681",
         "url": "https://www.ticketnetwork.com/en/p/7921681",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3355,7 +3355,7 @@
         "event_id": 6969318,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-17-2027--concerts-pop/production/6969318",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3369,7 +3369,7 @@
         "event_id": "7921682",
         "url": "https://www.ticketnetwork.com/en/p/7921682",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3444,7 +3444,7 @@
         "event_id": 6998734,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-20-2027/production/6998734",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3458,7 +3458,7 @@
         "event_id": "7939456",
         "url": "https://www.ticketnetwork.com/en/p/7939456",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3533,7 +3533,7 @@
         "event_id": 6999304,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-21-2027/production/6999304",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3547,7 +3547,7 @@
         "event_id": "7940735",
         "url": "https://www.ticketnetwork.com/en/p/7940735",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3622,7 +3622,7 @@
         "event_id": 7000059,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-24-2027/production/7000059",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3636,7 +3636,7 @@
         "event_id": "7940980",
         "url": "https://www.ticketnetwork.com/en/p/7940980",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3711,7 +3711,7 @@
         "event_id": 7003825,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-25-2027/production/7003825",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3725,7 +3725,7 @@
         "event_id": "7943084",
         "url": "https://www.ticketnetwork.com/en/p/7943084",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3800,7 +3800,7 @@
         "event_id": 7004868,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-28-2027--concerts-pop/production/7004868",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3814,7 +3814,7 @@
         "event_id": "7946756",
         "url": "https://www.ticketnetwork.com/en/p/7946756",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3894,7 +3894,7 @@
         "event_id": 7008068,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-29-2027/production/7008068",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3908,7 +3908,7 @@
         "event_id": "7946757",
         "url": "https://www.ticketnetwork.com/en/p/7946757",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3988,7 +3988,7 @@
         "event_id": 6969320,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-11-2027--concerts-pop/production/6969320",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4002,7 +4002,7 @@
         "event_id": "7921683",
         "url": "https://www.ticketnetwork.com/en/p/7921683",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4070,7 +4070,7 @@
         "event_id": 6969322,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-12-2027--concerts-pop/production/6969322",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4084,7 +4084,7 @@
         "event_id": "7921684",
         "url": "https://www.ticketnetwork.com/en/p/7921684",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4152,7 +4152,7 @@
         "event_id": 6969324,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-15-2027--concerts-pop/production/6969324",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4166,7 +4166,7 @@
         "event_id": "7921685",
         "url": "https://www.ticketnetwork.com/en/p/7921685",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4234,7 +4234,7 @@
         "event_id": 6969326,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-16-2027--concerts-pop/production/6969326",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4248,7 +4248,7 @@
         "event_id": "7921686",
         "url": "https://www.ticketnetwork.com/en/p/7921686",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4316,7 +4316,7 @@
         "event_id": 6995575,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-19-2027/production/6995575",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4330,7 +4330,7 @@
         "event_id": "7939015",
         "url": "https://www.ticketnetwork.com/en/p/7939015",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4398,7 +4398,7 @@
         "event_id": 6999663,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-20-2027/production/6999663",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4412,7 +4412,7 @@
         "event_id": "7940856",
         "url": "https://www.ticketnetwork.com/en/p/7940856",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4480,7 +4480,7 @@
         "event_id": 7002913,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-23-2027/production/7002913",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4494,7 +4494,7 @@
         "event_id": "7942121",
         "url": "https://www.ticketnetwork.com/en/p/7942121",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4562,7 +4562,7 @@
         "event_id": 7003286,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-24-2027/production/7003286",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4576,7 +4576,7 @@
         "event_id": "7942272",
         "url": "https://www.ticketnetwork.com/en/p/7942272",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4644,7 +4644,7 @@
         "event_id": 7004406,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-27-2027/production/7004406",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4658,7 +4658,7 @@
         "event_id": "7944931",
         "url": "https://www.ticketnetwork.com/en/p/7944931",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4733,7 +4733,7 @@
         "event_id": 7007371,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-28-2027/production/7007371",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4747,7 +4747,7 @@
         "event_id": "7945595",
         "url": "https://www.ticketnetwork.com/en/p/7945595",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4836,7 +4836,7 @@
         "event_id": "7921730",
         "url": "https://www.ticketnetwork.com/en/p/7921730",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4917,7 +4917,7 @@
         "event_id": "7921731",
         "url": "https://www.ticketnetwork.com/en/p/7921731",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4998,7 +4998,7 @@
         "event_id": "7938168",
         "url": "https://www.ticketnetwork.com/en/p/7938168",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5079,7 +5079,7 @@
         "event_id": "7938169",
         "url": "https://www.ticketnetwork.com/en/p/7938169",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5160,7 +5160,7 @@
         "event_id": "7921732",
         "url": "https://www.ticketnetwork.com/en/p/7921732",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5241,7 +5241,7 @@
         "event_id": "7921733",
         "url": "https://www.ticketnetwork.com/en/p/7921733",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5308,7 +5308,7 @@
         "event_id": 6969351,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-5-2027--concerts-pop/production/6969351",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5329,7 +5329,7 @@
         "event_id": "7921734",
         "url": "https://www.ticketnetwork.com/en/p/7921734",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5392,7 +5392,7 @@
         "event_id": 6969354,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-6-2027--concerts-pop/production/6969354",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5413,7 +5413,7 @@
         "event_id": "7921735",
         "url": "https://www.ticketnetwork.com/en/p/7921735",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5476,7 +5476,7 @@
         "event_id": 6969356,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-8-2027--concerts-pop/production/6969356",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5497,7 +5497,7 @@
         "event_id": "7921736",
         "url": "https://www.ticketnetwork.com/en/p/7921736",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5560,7 +5560,7 @@
         "event_id": 6969358,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-9-2027--concerts-pop/production/6969358",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5581,7 +5581,7 @@
         "event_id": "7921737",
         "url": "https://www.ticketnetwork.com/en/p/7921737",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5644,7 +5644,7 @@
         "event_id": 6985270,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-12-2027--concerts-pop/production/6985270",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5665,7 +5665,7 @@
         "event_id": "7938197",
         "url": "https://www.ticketnetwork.com/en/p/7938197",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5728,7 +5728,7 @@
         "event_id": 6985274,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-14-2027--concerts-pop/production/6985274",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5749,7 +5749,7 @@
         "event_id": "7938198",
         "url": "https://www.ticketnetwork.com/en/p/7938198",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5812,7 +5812,7 @@
         "event_id": 6985497,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-15-2027--concerts-pop/production/6985497",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5833,7 +5833,7 @@
         "event_id": "7938199",
         "url": "https://www.ticketnetwork.com/en/p/7938199",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5896,7 +5896,7 @@
         "event_id": 6985492,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-19-2027--concerts-pop/production/6985492",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5917,7 +5917,7 @@
         "event_id": "7938200",
         "url": "https://www.ticketnetwork.com/en/p/7938200",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5980,7 +5980,7 @@
         "event_id": 7003083,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-20-2027/production/7003083",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6001,7 +6001,7 @@
         "event_id": "7942129",
         "url": "https://www.ticketnetwork.com/en/p/7942129",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6064,7 +6064,7 @@
         "event_id": 6969376,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-1-2027--concerts-pop/production/6969376",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6078,7 +6078,7 @@
         "event_id": "7921741",
         "url": "https://www.ticketnetwork.com/en/p/7921741",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6145,7 +6145,7 @@
         "event_id": 6969378,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-2-2027--concerts-pop/production/6969378",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6159,7 +6159,7 @@
         "event_id": "7921742",
         "url": "https://www.ticketnetwork.com/en/p/7921742",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6226,7 +6226,7 @@
         "event_id": 6985439,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-5-2027--concerts-pop/production/6985439",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6240,7 +6240,7 @@
         "event_id": "7938204",
         "url": "https://www.ticketnetwork.com/en/p/7938204",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6307,7 +6307,7 @@
         "event_id": 7001032,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-6-2027--concerts-pop/production/7001032",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6328,7 +6328,7 @@
         "event_id": "8127307",
         "url": "https://www.ticketnetwork.com/en/p/8127307",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6388,7 +6388,7 @@
         "event_id": 7005996,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-5-9-2027/production/7005996",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6409,7 +6409,7 @@
         "event_id": "7944496",
         "url": "https://www.ticketnetwork.com/en/p/7944496",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6472,7 +6472,7 @@
         "event_id": 7006033,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-5-10-2027/production/7006033",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6493,7 +6493,7 @@
         "event_id": "7944497",
         "url": "https://www.ticketnetwork.com/en/p/7944497",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

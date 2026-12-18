@@ -1176,7 +1176,7 @@
         "event_id": "8354481",
         "url": "https://www.ticketnetwork.com/en/p/8354481",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1240,7 +1240,7 @@
         "event_id": 7492603,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-12-2027--concerts-rock/production/7492603",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1294,7 +1294,7 @@
         "event_id": 7492607,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-silver-spring-the-fillmore-silver-spring-2-16-2027--concerts-rock/production/7492607",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1308,7 +1308,7 @@
         "event_id": "8244704",
         "url": "https://www.ticketnetwork.com/en/p/8244704",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1389,7 +1389,7 @@
         "event_id": "8256068",
         "url": "https://www.ticketnetwork.com/en/p/8256068",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1477,7 +1477,7 @@
     "vividseats_url": "https://www.vividseats.com/dinosaur-jr-tickets-nashville-brooklyn-bowl---nashville-2-26-2027/production/7491786",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dinosaur-jr-spring-tour-2027-nashville-tennessee-02-26-2027/event/1B006515D013A336",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1513,7 +1513,7 @@
         "event_id": "8239819",
         "url": "https://www.ticketnetwork.com/en/p/8239819",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1533,7 +1533,7 @@
       {
         "name": "T-Mobile® Concert Perks",
         "start": "2026-08-28T16:00:00Z",
-        "end": "2027-02-24T04:00:00Z"
+        "end": "2027-01-01T05:59:00Z"
       }
     ],
     "organizer_names": [
@@ -1594,7 +1594,7 @@
         "event_id": "8240020",
         "url": "https://www.ticketnetwork.com/en/p/8240020",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1715,7 +1715,7 @@
         "event_id": 7492664,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-chicago-vic-theatre-3-5-2027--concerts-rock/production/7492664",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1729,7 +1729,7 @@
         "event_id": "8245942",
         "url": "https://www.ticketnetwork.com/en/p/8245942",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1839,14 +1839,14 @@
         "event_id": 18540462,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/boston-massachusetts-citizens-house-of-blues-boston-2027-03-13-7-pm/concert/18540462",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7491258,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-boston-citizens-house-of-blues-boston-3-13-2027/production/7491258",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1860,7 +1860,7 @@
         "event_id": "8239627",
         "url": "https://www.ticketnetwork.com/en/p/8239627",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1941,7 +1941,7 @@
         "event_id": "8326607",
         "url": "https://www.ticketnetwork.com/en/p/8326607",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1967,7 +1967,7 @@
     "city": "Brisbane",
     "country": "Australia",
     "venue": "The Fortitude Music Hall",
-    "datetime_iso": "2027-01-19T09:00:00Z",
+    "datetime_iso": "2027-09-18T09:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "130065558E0E302E",
     "ticketmaster_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
@@ -1975,7 +1975,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/dinosaur-jr-brisbane-19-01-2027/event/130065558E0E302E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2015,7 +2015,10 @@
       "FRONTIER TOURING COMPANY"
     ],
     "legal_age_enforced": true,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-01-19T09:00:00Z",
+    "previous_start_timezone": "Australia/Brisbane"
   },
   {
     "id": "tm-dinosaur-jr-2027-auckland-1a0zk4fgkei-ffe",
@@ -2126,7 +2129,7 @@
         "event_id": "8412644",
         "url": "https://www.ticketnetwork.com/en/p/8412644",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2175,7 +2178,7 @@
         "event_id": 18540455,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/detroit-michigan-the-majestic-theatre-mi-2027-03-06-7-pm/concert/18540455",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2250,7 +2253,7 @@
         "event_id": "8400722",
         "url": "https://www.ticketnetwork.com/en/p/8400722",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2267,5 +2270,60 @@
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400722",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400722/Dinosaur-Jr-tickets-Tue-Mar-2-2027-The-Truman-Kansas-City"
+  },
+  {
+    "id": "tm-dinosaur-jr-2027-auckland-1ae8z_bgkxw_fob",
+    "artist_slug": "dinosaur-jr",
+    "artist_name": "Dinosaur Jr.",
+    "event_name": "Dinosaur Jr.",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "venue": "The Powerstation",
+    "datetime_iso": "2027-09-16T07:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2400658FB2654458",
+    "ticketmaster_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+    "last_verified_at": "2026-12-17",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2400658FB2654458",
+        "discovery_event_id": "1Ae8Z_bGkXw_fob",
+        "url": "https://www.ticketmaster.co.nz/dinosaur-jr-auckland-16-09-2027/event/2400658FB2654458",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Ae8Z_bGkXw_fob",
+    "timezone": "Pacific/Auckland",
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Rock"
   }
 ]

@@ -83,7 +83,7 @@ group A. See Schema and SEO.
 promote it in one auto-merged PR, only while the repo variable
 `AUTOPROMOTE_ENABLED` is `"true"` and `AUTOPUBLISH_ENABLED` is not `"false"`
 (both re-read before the merge). Every candidate must pass criteria D1–D5 in
-`BACKLOG.md`, plus D6 (at least one upcoming SeatGeek event with a listed price, never relaxed; owner decision 2026-12-15), on identities re-captured from the Ticketmaster and SeatGeek APIs
+`BACKLOG.md`, plus D6 (at least one real listed price on our TicketNetwork or StubHub International Impact catalog feeds, never relaxed; owner decisions 2026-12-15 and 2026-12-18), on identities re-captured from the Ticketmaster and SeatGeek APIs
 in the same job, including Ticketmaster classifying it as music and not as a
 tribute act; any failure leaves it a proposal in the
 `automation:roster-candidates` issue, never retried on looser criteria. **Owner requests (owner-approved 2026-09-24):** an artist the owner names in `data/artist-requests.json` is screened with the volume thresholds D3 and D4 relaxed to one upcoming date on either provider — the owner's naming is the judgement they stand in for — and nothing else relaxed: identity (D1), the denylist, collision pattern and music classification (D2), artist-page liveness and the title checks (D5) still hold, and the same daily and weekly caps apply. At most

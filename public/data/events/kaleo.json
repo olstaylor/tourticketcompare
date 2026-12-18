@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.au/kaleo-way-down-under-we-go-fremantle-10-02-2027/event/13006514DFB37DD2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -52,7 +52,10 @@
     "timezone": "Australia/Perth",
     "status": "on-sale",
     "ticket_limit": 10,
-    "genre": "Rock"
+    "genre": "Rock",
+    "organizer_names": [
+      "FACE TO FACE TOURING"
+    ]
   },
   {
     "id": "tm-kaleo-2027-brisbane-1akzkffgkemx7vu",
@@ -918,7 +921,7 @@
         "event_id": "8098853",
         "url": "https://www.ticketnetwork.com/en/p/8098853",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -985,7 +988,7 @@
         "event_id": 7256394,
         "url": "https://www.vividseats.com/kaleo-tickets-london-o2-academy-brixton-4-3-2027/production/7256394",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -999,7 +1002,7 @@
         "event_id": "8098553",
         "url": "https://www.ticketnetwork.com/en/p/8098553",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1069,7 +1072,7 @@
         "event_id": 7256336,
         "url": "https://www.vividseats.com/kaleo-tickets-manchester-o2-apollo-manchester-4-6-2027/production/7256336",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1083,7 +1086,7 @@
         "event_id": "8098554",
         "url": "https://www.ticketnetwork.com/en/p/8098554",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1153,7 +1156,7 @@
         "event_id": 7256348,
         "url": "https://www.vividseats.com/kaleo-tickets-glasgow-o2-academy-glasgow-4-8-2027/production/7256348",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1167,7 +1170,7 @@
         "event_id": "8098555",
         "url": "https://www.ticketnetwork.com/en/p/8098555",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1237,7 +1240,7 @@
         "event_id": 7256342,
         "url": "https://www.vividseats.com/kaleo-tickets-birmingham-o2-academy---birmingham-4-9-2027/production/7256342",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1251,7 +1254,7 @@
         "event_id": "8098851",
         "url": "https://www.ticketnetwork.com/en/p/8098851",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub-international": {

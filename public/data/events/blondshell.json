@@ -403,7 +403,7 @@
         "event_id": 7625188,
         "url": "https://www.vividseats.com/blondshell-tickets-vancouver-commodore-ballroom-3-6-2027/production/7625188",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -417,7 +417,7 @@
         "event_id": "8295784",
         "url": "https://www.ticketnetwork.com/en/p/8295784",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -481,14 +481,14 @@
         "event_id": 18633502,
         "url": "https://seatgeek.com/blondshell-tickets/asbury-park-new-jersey-the-stone-pony-2-2027-03-23-7-pm/concert/18633502",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7625132,
         "url": "https://www.vividseats.com/blondshell-tickets-asbury-park-stone-pony-3-23-2027/production/7625132",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -502,7 +502,7 @@
         "event_id": "8295777",
         "url": "https://www.ticketnetwork.com/en/p/8295777",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -569,7 +569,7 @@
         "event_id": 7626132,
         "url": "https://www.vividseats.com/blondshell-tickets-madison-majestic-theatre---madison-5-15-2027/production/7626132",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -583,7 +583,7 @@
         "event_id": "8295778",
         "url": "https://www.ticketnetwork.com/en/p/8295778",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -634,7 +634,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blondshell-scaring-strangers-tour-detroit-michigan-05-17-2027/event/08006537CC738AB0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-17",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -670,7 +670,7 @@
         "event_id": "8295780",
         "url": "https://www.ticketnetwork.com/en/p/8295780",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -694,6 +694,11 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-05-15T02:00:00Z"
+      },
+      {
+        "name": "NEW YEAR, NEW SHOWS",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -756,7 +761,7 @@
         "event_id": "8295782",
         "url": "https://www.ticketnetwork.com/en/p/8295782",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -837,7 +842,7 @@
         "event_id": "7976571",
         "url": "https://www.ticketnetwork.com/en/p/7976571",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -912,7 +917,7 @@
         "event_id": "7976572",
         "url": "https://www.ticketnetwork.com/en/p/7976572",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -994,7 +999,7 @@
         "event_id": "7976573",
         "url": "https://www.ticketnetwork.com/en/p/7976573",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1076,7 +1081,7 @@
         "event_id": "7976575",
         "url": "https://www.ticketnetwork.com/en/p/7976575",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1147,7 +1152,7 @@
         "event_id": "7976576",
         "url": "https://www.ticketnetwork.com/en/p/7976576",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1213,7 +1218,7 @@
         "event_id": 18251049,
         "url": "https://seatgeek.com/blondshell-tickets/chicago-illinois-vic-theatre-chicago-2027-03-12-8-pm/concert/18251049",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1234,7 +1239,7 @@
         "event_id": "7976577",
         "url": "https://www.ticketnetwork.com/en/p/7976577",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1284,7 +1289,7 @@
         "event_id": 18251054,
         "url": "https://seatgeek.com/blondshell-tickets/philadelphia-pennsylvania-union-transfer-philadelphia-2027-03-14-8-pm/concert/18251054",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1305,7 +1310,7 @@
         "event_id": "7976580",
         "url": "https://www.ticketnetwork.com/en/p/7976580",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1355,7 +1360,7 @@
         "event_id": 18251055,
         "url": "https://seatgeek.com/blondshell-tickets/washington-district-of-columbia-9-30-club-2027-03-15-7-pm/concert/18251055",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1376,7 +1381,7 @@
         "event_id": "7976581",
         "url": "https://www.ticketnetwork.com/en/p/7976581",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1427,7 +1432,7 @@
         "event_id": 18251060,
         "url": "https://seatgeek.com/blondshell-tickets/boston-massachusetts-citizens-house-of-blues-boston-2027-03-18-7-pm/concert/18251060",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1448,7 +1453,7 @@
         "event_id": "7976583",
         "url": "https://www.ticketnetwork.com/en/p/7976583",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1508,7 +1513,7 @@
         "event_id": 18251053,
         "url": "https://seatgeek.com/blondshell-tickets/montreal-canada-beanfield-theatre-2027-03-19-8-pm/concert/18251053",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1529,7 +1534,7 @@
         "event_id": "7976579",
         "url": "https://www.ticketnetwork.com/en/p/7976579",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1590,7 +1595,7 @@
         "event_id": 18251050,
         "url": "https://seatgeek.com/blondshell-tickets/toronto-canada-the-danforth-music-hall-2027-03-20-7-pm/concert/18251050",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1659,7 +1664,7 @@
         "event_id": 18251059,
         "url": "https://seatgeek.com/blondshell-tickets/brooklyn-new-york-brooklyn-steel-2027-03-22-8-pm/concert/18251059",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1680,7 +1685,7 @@
         "event_id": "7976582",
         "url": "https://www.ticketnetwork.com/en/p/7976582",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1745,7 +1750,7 @@
         "event_id": 7625476,
         "url": "https://www.vividseats.com/blondshell-tickets-columbus-newport-music-hall-5-20-2027/production/7625476",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1759,7 +1764,7 @@
         "event_id": "8295790",
         "url": "https://www.ticketnetwork.com/en/p/8295790",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -147,7 +147,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -162,7 +162,7 @@
         "event_id": 18745902,
         "url": "https://seatgeek.com/jesse-joy-tickets/stockton-california-bob-hope-theatre-2027-04-02-8-pm/concert/18745902",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -183,7 +183,7 @@
         "event_id": "8360705",
         "url": "https://www.ticketnetwork.com/en/p/8360705",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -205,6 +205,11 @@
         "name": "Platinum Onsale",
         "start": "2026-11-05T18:00:00Z",
         "end": "2027-04-03T05:00:00Z"
+      },
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T18:00:00Z",
+        "end": "2026-12-27T06:00:00Z"
       }
     ]
   },
@@ -239,7 +244,7 @@
         "event_id": 18723862,
         "url": "https://seatgeek.com/jesse-joy-tickets/denver-colorado-bellco-theatre-2027-04-09-8-pm/concert/18723862",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -260,7 +265,7 @@
         "event_id": "8344027",
         "url": "https://www.ticketnetwork.com/en/p/8344027",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -311,7 +316,7 @@
         "event_id": 18723469,
         "url": "https://seatgeek.com/jesse-joy-tickets/salt-lake-city-utah-the-union-event-center-salt-lake-city-2027-04-10-8-pm/concert/18723469",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -332,7 +337,7 @@
         "event_id": "8341828",
         "url": "https://www.ticketnetwork.com/en/p/8341828",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -402,7 +407,7 @@
         "event_id": 18723485,
         "url": "https://seatgeek.com/jesse-joy-tickets/vancouver-canada-queen-elizabeth-theatre-vancouver-2027-04-12-8-pm/concert/18723485",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -423,7 +428,7 @@
         "event_id": "8341840",
         "url": "https://www.ticketnetwork.com/en/p/8341840",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -486,7 +491,7 @@
         "event_id": 18723473,
         "url": "https://seatgeek.com/jesse-joy-tickets/seattle-washington-paramount-theatre-wa-2027-04-13-8-pm/concert/18723473",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -507,7 +512,7 @@
         "event_id": "8341830",
         "url": "https://www.ticketnetwork.com/en/p/8341830",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -572,7 +577,7 @@
         "event_id": 18723487,
         "url": "https://seatgeek.com/jesse-joy-tickets/portland-oregon-keller-auditorium-2027-04-14-7-pm/concert/18723487",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -593,7 +598,7 @@
         "event_id": "8341824",
         "url": "https://www.ticketnetwork.com/en/p/8341824",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -644,7 +649,7 @@
         "event_id": 18723470,
         "url": "https://seatgeek.com/jesse-joy-tickets/san-francisco-california-the-masonic-san-francisco-2027-04-16-8-pm/concert/18723470",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -665,7 +670,7 @@
         "event_id": "8341831",
         "url": "https://www.ticketnetwork.com/en/p/8341831",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -730,7 +735,7 @@
         "event_id": 18723471,
         "url": "https://seatgeek.com/jesse-joy-tickets/inglewood-california-youtube-theater-2027-04-17-8-pm/concert/18723471",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -751,7 +756,7 @@
         "event_id": "8341833",
         "url": "https://www.ticketnetwork.com/en/p/8341833",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -824,7 +829,7 @@
         "event_id": 18723474,
         "url": "https://seatgeek.com/jesse-joy-tickets/san-diego-california-petco-park-2027-04-18-7-pm/concert/18723474",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -845,7 +850,7 @@
         "event_id": "8341836",
         "url": "https://www.ticketnetwork.com/en/p/8341836",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -910,7 +915,7 @@
         "event_id": 18723472,
         "url": "https://seatgeek.com/jesse-joy-tickets/phoenix-arizona-arizona-financial-theatre-2027-04-23-8-pm/concert/18723472",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -931,7 +936,7 @@
         "event_id": "8341837",
         "url": "https://www.ticketnetwork.com/en/p/8341837",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1001,7 +1006,7 @@
         "event_id": 18723489,
         "url": "https://seatgeek.com/jesse-joy-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-04-27-7-pm/concert/18723489",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1022,7 +1027,7 @@
         "event_id": "8344038",
         "url": "https://www.ticketnetwork.com/en/p/8344038",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1065,7 +1070,7 @@
         "event_id": 18723491,
         "url": "https://seatgeek.com/jesse-joy-tickets/san-antonio-texas-boeing-center-at-tech-port-2027-04-28-7-pm/concert/18723491",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1086,7 +1091,7 @@
         "event_id": "8342260",
         "url": "https://www.ticketnetwork.com/en/p/8342260",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1137,7 +1142,7 @@
         "event_id": 18723481,
         "url": "https://seatgeek.com/jesse-joy-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-04-30-8-pm/concert/18723481",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1158,7 +1163,7 @@
         "event_id": "8341838",
         "url": "https://www.ticketnetwork.com/en/p/8341838",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1223,7 +1228,7 @@
         "event_id": 18723482,
         "url": "https://seatgeek.com/jesse-joy-tickets/hidalgo-texas-payne-arena-2027-05-01-8-pm/concert/18723482",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1244,7 +1249,7 @@
         "event_id": "8341839",
         "url": "https://www.ticketnetwork.com/en/p/8341839",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1313,7 +1318,7 @@
         "event_id": 18723493,
         "url": "https://seatgeek.com/jesse-joy-tickets/sugar-land-texas-smart-financial-centre-2027-05-02-7-pm/concert/18723493",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1334,7 +1339,7 @@
         "event_id": "8349736",
         "url": "https://www.ticketnetwork.com/en/p/8349736",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1375,7 +1380,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-y-joy-el-amor-de-rosemont-illinois-05-07-2027/event/0400655CC003A66D",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1390,7 +1395,7 @@
         "event_id": 18743940,
         "url": "https://seatgeek.com/jesse-joy-tickets/rosemont-illinois-rosemont-theatre-2027-05-07-8-pm/concert/18743940",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1411,7 +1416,7 @@
         "event_id": "8357186",
         "url": "https://www.ticketnetwork.com/en/p/8357186",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1427,7 +1432,14 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357186",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357186/Jesse-Joy-tickets-Fri-May-7-2027-Rosemont-Theatre",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "CHRISTMAS SALE PAIRS OF 2",
+        "start": "2026-12-24T16:00:00Z",
+        "end": "2026-12-27T05:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-charlotte-g5evz_4mvou5r",
@@ -1460,7 +1472,7 @@
         "event_id": 18743975,
         "url": "https://seatgeek.com/jesse-joy-tickets/charlotte-north-carolina-ovens-auditorium-2027-05-13-8-pm/concert/18743975",
         "verified": true,
-        "last_verified_at": "2026-12-11",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1481,7 +1493,7 @@
         "event_id": "8354519",
         "url": "https://www.ticketnetwork.com/en/p/8354519",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1552,7 +1564,7 @@
         "event_id": "8354518",
         "url": "https://www.ticketnetwork.com/en/p/8354518",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1586,7 +1598,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1622,7 +1634,7 @@
         "event_id": "8356170",
         "url": "https://www.ticketnetwork.com/en/p/8356170",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1638,7 +1650,14 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356170",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8356170/Jesse-Joy-tickets-Sun-May-30-2027-United-Palace-Theatre",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2026-12-27T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-elizabeth-k7vgf_p2orw7r",
@@ -1656,7 +1675,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
-    "last_verified_at": "2026-11-29",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1692,7 +1711,14 @@
     "ticketmaster_discovery_event_id": "k7vGF_p2ORW7R",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T15:00:00Z",
+        "end": "2026-12-27T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-albuquerque-g5vzz_p3wvszt",
@@ -1833,7 +1859,7 @@
         "event_id": 18870615,
         "url": "https://seatgeek.com/jesse-joy-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-09-17-8-pm/concert/18870615",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1854,7 +1880,7 @@
         "event_id": "8370609",
         "url": "https://www.ticketnetwork.com/en/p/8370609",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1923,7 +1949,7 @@
         "event_id": "8408050",
         "url": "https://www.ticketnetwork.com/en/p/8408050",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

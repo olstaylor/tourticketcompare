@@ -75,5 +75,67 @@
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
     "stubhub_international_url": ""
+  },
+  {
+    "id": "tm-shaboozey-2027-plant-city-z7r9jz1aakdjm",
+    "artist_slug": "shaboozey",
+    "artist_name": "Shaboozey",
+    "event_name": "Shaboozey",
+    "city": "Plant City",
+    "country": "United States Of America",
+    "venue": "Florida Strawberry Festival",
+    "datetime_iso": "2027-03-06T20:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkdjM",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
+    "seatgeek_url": "https://seatgeek.com/shaboozey-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-06-3-30-pm/concert/18796257",
+    "vividseats_url": "https://www.vividseats.com/shaboozey-tickets-plant-city-florida-strawberry-festival-grounds-3-6-2027--concerts-pop/production/7870298",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
+    "last_verified_at": "2026-12-17",
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkdjM",
+        "discovery_event_id": "Z7r9jZ1AAkdjM",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkdjM",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18796257,
+        "url": "https://seatgeek.com/shaboozey-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-06-3-30-pm/concert/18796257",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7870298,
+        "url": "https://www.vividseats.com/shaboozey-tickets-plant-city-florida-strawberry-festival-grounds-3-6-2027--concerts-pop/production/7870298",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8386285",
+        "url": "https://www.ticketnetwork.com/en/p/8386285",
+        "verified": true,
+        "last_verified_at": "2026-12-17",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkdjM",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "genre": "Country",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386285"
   }
 ]

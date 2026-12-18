@@ -442,7 +442,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1D0064C8E949C14D",
     "ticketmaster_url": "https://www.ticketmaster.com/pink-martini-allstars-present-a-season-red-bank-new-jersey-12-16-2026/event/1D0064C8E949C14D",
-    "seatgeek_url": "https://seatgeek.com/pink-martini-tickets/red-bank-new-jersey-hackensack-meridian-health-theatre-at-count-basie-center-2026-12-16-7-30-pm/concert/18325734",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/pink-martini-tickets-red-bank-hackensack-meridian-health-theatre-at-the-count-basie-center-12-16-2026/production/7200482",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pink-martini-allstars-present-a-season-red-bank-new-jersey-12-16-2026/event/1D0064C8E949C14D",
@@ -458,17 +458,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18325734,
-        "url": "https://seatgeek.com/pink-martini-tickets/red-bank-new-jersey-hackensack-meridian-health-theatre-at-count-basie-center-2026-12-16-7-30-pm/concert/18325734",
-        "verified": true,
-        "last_verified_at": "2026-12-13",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7200482,
         "url": "https://www.vividseats.com/pink-martini-tickets-red-bank-hackensack-meridian-health-theatre-at-the-count-basie-center-12-16-2026/production/7200482",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486,18 +486,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8072011",
-        "url": "https://www.ticketnetwork.com/en/p/8072011",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_GNt3jAu",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8072011/Pink-Martini-All-Stars-tickets-Wed-Dec-16-2026-Hackensack-Meridian-Health-Theatre-at-the-Count-Basie-Center-for-the-Arts",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8072011",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Rock"
   },
@@ -532,7 +532,7 @@
         "event_id": 18668809,
         "url": "https://seatgeek.com/pink-martini-tickets/boston-massachusetts-berklee-performance-center-2026-12-18-8-pm/concert/18668809",
         "verified": true,
-        "last_verified_at": "2026-12-13",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -553,7 +553,7 @@
         "event_id": "8110063",
         "url": "https://www.ticketnetwork.com/en/p/8110063",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -609,7 +609,7 @@
         "event_id": 7119551,
         "url": "https://www.vividseats.com/pink-martini-tickets-fort-worth-bass-performance-hall-1-8-2027/production/7119551",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -630,7 +630,7 @@
         "event_id": "7950714",
         "url": "https://www.ticketnetwork.com/en/p/7950714",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -679,7 +679,7 @@
         "event_id": 7321107,
         "url": "https://www.vividseats.com/pink-martini-tickets-jacksonville-florida-theatre-jacksonville-1-12-2027/production/7321107",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -693,7 +693,7 @@
         "event_id": "8372524",
         "url": "https://www.ticketnetwork.com/en/p/8372524",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -727,7 +727,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pink-martini-ft-lauderdale-florida-01-17-2027/event/0D00649CD8F15C3E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-18",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -763,7 +763,7 @@
         "event_id": "7945144",
         "url": "https://www.ticketnetwork.com/en/p/7945144",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -782,6 +782,11 @@
         "name": "Holiday Offer",
         "start": "2026-11-27T15:00:00Z",
         "end": "2027-01-01T03:00:00Z"
+      },
+      {
+        "name": "TD Bank Visa® Credit Card Offer",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-01-18T00:00:00Z"
       }
     ],
     "ticket_limit": 9,
@@ -902,7 +907,7 @@
         "event_id": "8043631",
         "url": "https://www.ticketnetwork.com/en/p/8043631",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -972,7 +977,7 @@
         "event_id": "8121295",
         "url": "https://www.ticketnetwork.com/en/p/8121295",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1035,7 +1040,7 @@
         "event_id": "8043657",
         "url": "https://www.ticketnetwork.com/en/p/8043657",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1091,7 +1096,7 @@
         "event_id": 6782207,
         "url": "https://www.vividseats.com/pink-martini-tickets-chicago-chicago-symphony-center-2-12-2027/production/6782207",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1105,7 +1110,7 @@
         "event_id": "7847496",
         "url": "https://www.ticketnetwork.com/en/p/7847496",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1161,7 +1166,7 @@
         "event_id": 7411457,
         "url": "https://www.vividseats.com/pink-martini-tickets-minneapolis-pantages-theatre---mn-2-13-2027/production/7411457",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1182,7 +1187,7 @@
         "event_id": "8194294",
         "url": "https://www.ticketnetwork.com/en/p/8194294",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1235,7 +1240,7 @@
         "event_id": 7411461,
         "url": "https://www.vividseats.com/pink-martini-tickets-minneapolis-pantages-theatre---mn-2-14-2027/production/7411461",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1256,7 +1261,7 @@
         "event_id": "8194295",
         "url": "https://www.ticketnetwork.com/en/p/8194295",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1323,7 +1328,7 @@
         "event_id": "8194296",
         "url": "https://www.ticketnetwork.com/en/p/8194296",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1384,7 +1389,7 @@
         "event_id": 7286670,
         "url": "https://www.vividseats.com/pink-martini-tickets-colorado-springs-pikes-peak-center-3-5-2027/production/7286670",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1405,7 +1410,7 @@
         "event_id": "8193669",
         "url": "https://www.ticketnetwork.com/en/p/8193669",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1454,7 +1459,7 @@
         "event_id": 7286665,
         "url": "https://www.vividseats.com/pink-martini-tickets-colorado-springs-pikes-peak-center-3-6-2027/production/7286665",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1475,7 +1480,7 @@
         "event_id": "8193668",
         "url": "https://www.ticketnetwork.com/en/p/8193668",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1517,14 +1522,14 @@
         "event_id": 18281445,
         "url": "https://seatgeek.com/pink-martini-tickets/toronto-canada-roy-thomson-hall-2027-03-16-8-pm/concert/18281445",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7120368,
         "url": "https://www.vividseats.com/pink-martini-tickets-toronto-roy-thomson-hall-3-16-2027/production/7120368",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1571,14 +1576,14 @@
         "event_id": 18238944,
         "url": "https://seatgeek.com/pink-martini-tickets/quebec-city-canada-theatre-capitole-2027-03-18-8-30-pm/concert/18238944",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7023392,
         "url": "https://www.vividseats.com/pink-martini-tickets-quebec-city-capitole-theatre-3-18-2027/production/7023392",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1599,7 +1604,7 @@
         "event_id": "8173902",
         "url": "https://www.ticketnetwork.com/en/p/8173902",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1642,14 +1647,14 @@
         "event_id": 18515284,
         "url": "https://seatgeek.com/pink-martini-tickets/houston-texas-sarofim-hall-at-the-hobby-center-2027-03-25-7-30-pm/concert/18515284",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7457827,
         "url": "https://www.vividseats.com/pink-martini-tickets-houston-sarofim-hall---hobby-center-3-25-2027/production/7457827",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1670,7 +1675,7 @@
         "event_id": "8223615",
         "url": "https://www.ticketnetwork.com/en/p/8223615",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       }
     },
@@ -1713,14 +1718,14 @@
         "event_id": 18670185,
         "url": "https://seatgeek.com/pink-martini-tickets/charlottesville-virginia-paramount-theater-charlottesville-2027-03-21-7-30-pm/concert/18670185",
         "verified": true,
-        "last_verified_at": "2026-12-12",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7440052,
         "url": "https://www.vividseats.com/pink-martini-tickets-charlottesville-paramount-theater-charlottesville-3-21-2027/production/7440052",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1734,7 +1739,7 @@
         "event_id": "8210508",
         "url": "https://www.ticketnetwork.com/en/p/8210508",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1980,7 +1985,7 @@
         "event_id": 8036197,
         "url": "https://www.vividseats.com/pink-martini-tickets-pittsburgh-carnegie-music-hall-3-8-2027/production/8036197",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-17",
         "availability_status": "listed"
       },
       "stubhub": {

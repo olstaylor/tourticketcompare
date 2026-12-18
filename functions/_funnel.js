@@ -197,12 +197,18 @@ export function classifyDestination(destinationHost) {
   if (isAffiliateTrackingHost(host)) {
     return "affiliate_network";
   }
+  // Keep in step with PROVIDERS.*.allowedDestinationHosts in functions/api/out.js
+  // (scripts/funnel-analytics.test.mjs fails if they drift). Reporting label only.
   // Only a reviewed provider host is a direct destination. This prevents an
   // Impact response or configuration mistake from being reported as a safe,
   // non-affiliate redirect.
   const providerHosts = [
     "ticketmaster.com", "ticketmaster.ca", "ticketmaster.co.uk", "ticketmaster.es", "ticketmaster.de",
     "ticketmaster.nl", "ticketmaster.se", "ticketmaster.pl", "ticketmaster.be", "ticketmaster.it",
+    "ticketmaster.com.au", "ticketmaster.ie", "ticketmaster.com.mx", "ticketmaster.co.nz", "ticketmaster.cz",
+    "ticketmaster.no", "ticketmaster.fi", "ticketmaster.ch", "ticketmaster.at", "ticketmaster.dk",
+    "ticketmaster.co.za", "ticketmaster.ae", "ticketmaster.com.br", "ticketmaster.sg",
+    "ticketweb.com", "ticketweb.ca",
     "seatgeek.com", "vividseats.com", "ticketnetwork.com", "ticketliquidator.com",
     "stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it",
     "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr",
@@ -279,7 +285,11 @@ export const ACQUISITION_SOURCES = Object.freeze([
 
 const SEARCH_HOST_PATTERNS = [/(^|\.)google\./, /(^|\.)bing\./, /(^|\.)duckduckgo\./, /(^|\.)yahoo\./, /(^|\.)ecosia\./, /(^|\.)brave\./, /(^|\.)yandex\./, /(^|\.)baidu\./, /(^|\.)startpage\./];
 const SOCIAL_HOST_PATTERNS = [/(^|\.)facebook\./, /(^|\.)instagram\./, /(^|\.)t\.co$/, /(^|\.)x\.com$/, /(^|\.)twitter\./, /(^|\.)reddit\./, /(^|\.)tiktok\./, /(^|\.)pinterest\./, /(^|\.)linkedin\./, /(^|\.)threads\./, /(^|\.)youtube\./];
-const AI_HOST_PATTERNS = [/(^|\.)chatgpt\.com$/, /(^|\.)openai\.com$/, /(^|\.)claude\.ai$/, /(^|\.)perplexity\.ai$/, /(^|\.)gemini\.google\.com$/, /(^|\.)copilot\.microsoft\.com$/];
+const AI_HOST_PATTERNS = [/(^|\.)chatgpt\.com$/, /(^|\.)openai\.com$/, /(^|\.)claude\.ai$/, /(^|\.)perplexity\.ai$/, /(^|\.)gemini\.google\.com$/, /(^|\.)copilot\.microsoft\.com$/, /(^|\.)copilot\.com$/, /(^|\.)meta\.ai$/, /(^|\.)mistral\.ai$/, /(^|\.)poe\.com$/, /(^|\.)grok\.com$/, /(^|\.)deepseek\.com$/];
+// Explicit utm_source values that AI assistants append to the links they cite
+// (ChatGPT adds utm_source=chatgpt.com). An explicit tag is stronger evidence
+// than a missing or generic referrer, so it classifies the visit as ai_assistant.
+const AI_UTM_SOURCES = new Set(["chatgpt.com", "chatgpt", "openai", "perplexity", "perplexity.ai", "copilot", "copilot.microsoft.com", "copilot.com", "claude", "claude.ai", "gemini", "gemini.google.com", "meta.ai"]);
 const PAID_MEDIUMS = new Set(["cpc", "ppc", "paid", "paidsearch", "paid_search", "display", "cpm", "banner"]);
 const EMAIL_MEDIUMS = new Set(["email", "newsletter"]);
 const SOCIAL_MEDIUMS = new Set(["social", "social-network", "social_network", "sm"]);
@@ -297,6 +307,8 @@ export function classifyAcquisitionSource({ referrer = "", utmMedium = "", utmSo
   if (PAID_MEDIUMS.has(medium)) return "paid";
   if (EMAIL_MEDIUMS.has(medium)) return "email";
   if (SOCIAL_MEDIUMS.has(medium)) return "social";
+
+  if (AI_UTM_SOURCES.has(String(utmSource || "").trim().toLowerCase())) return "ai_assistant";
 
   const host = referrerHostname(referrer);
   if (host) {

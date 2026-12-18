@@ -17,6 +17,10 @@ sources:
     publisher: SeatGeek Help Center
     url: https://support.seatgeek.com/hc/en-us/articles/360036685293-Does-SeatGeek-charge-a-fee-to-buy-tickets
     last_checked: 2026-09-21
+  - name: Are there additional fees? How are fees determined?
+    publisher: Vivid Seats Customer Support
+    url: https://support.vividseats.com/support/solutions/articles/1000210524-are-there-additional-fees-how-are-fees-determined-
+    last_checked: 2026-10-02
 ---
 
 A lower displayed price is useful only if it leads to a lower total for the same ticket. Fees, tax, delivery choices, currency conversion and extras can change that answer at checkout, so a fee comparison ends at the order summary, not a search result.
@@ -47,6 +51,20 @@ The price shown on a listing or a search result is often a starting figure rathe
 - Optional extras, such as certain delivery methods or add-ons, can change the figure when they are selected.
 
 Fees aren't always hidden or added late. But the headline price isn't a reliable number to compare on its own, so read through to the final order summary.
+
+## What each site says about its own fees
+
+This table repeats what the sites publish about their own checkout pages, with the date TourTicketCompare last read each source. It is not a comparison of which site is cheaper, and it does not describe the prices TourTicketCompare records.
+
+| Site | What it says about fees on its own site | Source | Last read |
+|---|---|---|---|
+| Ticketmaster | The upfront price covers the face value and required fees but generally not taxes; a facility charge is set by the venue; a delivery fee applies only if you choose a method such as mail or courier | Ticketmaster Help | 21 Sep 2026 |
+| SeatGeek | The displayed price includes all mandatory fees; taxes, shipping and optional services can be added at checkout | SeatGeek Help Center | 21 Sep 2026 |
+| Vivid Seats | A service charge and a delivery charge are included in every ticket price shown once you start shopping; check the order summary for taxes | Vivid Seats Customer Support | 2 Oct 2026 |
+| StubHub | Covered by the same US rule as every other seller: mandatory fees must be in the upfront total, which may still exclude taxes and shipping | FTC fees rule FAQ | 21 Sep 2026 |
+| TicketNetwork, Ticket Liquidator | Not stated in the sources checked, so no claim is made here; read the order summary | n/a | n/a |
+
+The prices TourTicketCompare lists are starting prices supplied by approved partner sources. Whether a listed price includes fees is not confirmed for these sites, so a listed price on this site is never a checkout total. Open the matched event and compare the final total for the tickets you choose.
 
 ## How to compare the total fairly
 

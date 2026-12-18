@@ -264,6 +264,121 @@ function healthyFunnelShape(days) {
   return { generatedAt: days.at(-1).day, days, latest: days.at(-1), providers: {} };
 }
 
+
+const AI_SOURCES = [
+  ["ChatGPT", ["chatgpt.com", "chat.openai.com"], ["chatgpt.com", "chatgpt"]],
+  ["Perplexity", ["perplexity.ai", "www.perplexity.ai"], ["perplexity.ai", "perplexity"]],
+  ["Copilot", ["copilot.microsoft.com"], ["copilot.microsoft.com", "copilot"]],
+  ["Claude", ["claude.ai"], ["claude.ai", "claude"]],
+  ["Gemini", ["gemini.google.com"], ["gemini.google.com", "gemini"]]
+];
+
+function metadataField(alias, field) {
+  return `json_extract(CASE WHEN json_valid(${alias}.metadata_json) THEN ${alias}.metadata_json ELSE '{}' END, '$.${field}')`;
+}
+
+export function aiReferralStatements({ since, until }) {
+  const signal = `CASE ${AI_SOURCES.map(([name, origins]) =>
+    `WHEN lower(e.referrer) IN (${origins.map((host) => `'https://${host}'`).join(", ")}) THEN '${name}'`
+  ).join(" ")} WHEN COALESCE(e.referrer, '') = '' THEN CASE ${AI_SOURCES.map(([name, , tags]) =>
+    `WHEN lower(e.utm_source) IN (${tags.map((tag) => `'${tag}'`).join(", ")}) THEN '${name}'`
+  ).join(" ")} END END`;
+  const source = `CASE WHEN e.acquisition_source IN ('ai_assistant', 'referral') THEN ${signal} END`;
+  const entries = `e.event_name = 'page_view' AND ${metadataField("e", "entry")} = 1
+    AND e.created_at >= '${since}' AND e.created_at < '${until}' AND e.request_key IS NOT NULL
+    AND e.landing_path IS NOT NULL AND e.source_path = e.landing_path`;
+  const intent = metadataField("b", "browserIntentId");
+  return [
+    { key: "entries", sql: `SELECT substr(e.created_at, 1, 10) AS day, ${source} AS source, e.landing_path, COUNT(*) AS entries
+FROM analytics_events e WHERE ${entries} AND (${source}) IS NOT NULL GROUP BY 1, 2, 3` },
+    // The anonymous request key is used only inside the database. Require one
+    // recent entry and one consented CTA beacon matching the server receipt.
+    // An ambiguous or missing join does not get assigned to AI.
+    { key: "redirects", sql: `SELECT r.click_id, MIN(r.provider) AS provider, MIN(substr(e.created_at, 1, 10)) AS day, MIN(e.landing_path) AS landing_path,
+MIN(${source}) AS source
+FROM analytics_events r
+JOIN analytics_events b ON b.request_key = r.request_key
+  AND b.event_name = 'provider_click' AND b.provider = r.provider AND b.source_path = r.source_path
+  AND COALESCE(b.event_id, '') = COALESCE(r.event_id, '')
+  AND length(${intent}) = 32 AND ${intent} NOT GLOB '*[^0-9a-f]*'
+  AND ${intent} = ${metadataField("r", "browserIntentId")}
+  AND abs(julianday(b.created_at) - julianday(r.created_at)) <= 10.0 / 1440
+JOIN analytics_events e ON e.request_key = r.request_key AND ${entries}
+  AND julianday(r.created_at) - julianday(e.created_at) BETWEEN 0 AND 30.0 / 1440
+WHERE ${humanRedirectSql("r")} AND r.created_at >= '${since}' AND r.created_at < '${until}'
+  AND ${metadataField("r", "receiptQualification")} IN ('fetch_user_v1', 'user_navigation_v2')
+  AND r.click_id IS NOT NULL
+GROUP BY r.click_id
+HAVING COUNT(*) = 1 AND MIN(e.landing_path) = MIN(b.landing_path) AND MIN(${source}) IS NOT NULL` }
+  ];
+}
+
+function aiReferralReport(result, matchedOrders, until) {
+  if (!result) return ["## Identifiable AI referrals", "", "Referral lookup unavailable."];
+  const groups = new Map();
+  const cutoff = new Date(until);
+  cutoff.setUTCDate(cutoff.getUTCDate() - (cutoff.getUTCDay() + 6) % 7);
+  const periodEnd = cutoff.toISOString().slice(0, 10);
+  cutoff.setUTCDate(cutoff.getUTCDate() - 7);
+  const periodStart = cutoff.toISOString().slice(0, 10);
+  cutoff.setUTCDate(cutoff.getUTCDate() - 7);
+  const previousStart = cutoff.toISOString().slice(0, 10);
+  const [entries, redirects] = [result.entries || [], result.redirects || []];
+  const clicksById = new Map(redirects.map((row) => [row.click_id, row]));
+  const get = ({ source, landing_path }) => {
+    const key = JSON.stringify([source, landing_path]);
+    if (!groups.has(key)) groups.set(key, {
+      source, landingPath: landing_path,
+      previousEntries: 0, previousRedirects: 0, entries: 0, redirects: 0,
+      orderCounts: { APPROVED: 0, PENDING: 0, REVERSED: 0, UNKNOWN: 0 },
+      approvedGbp: 0, excludedApproved: 0, providers: new Set()
+    });
+    return groups.get(key);
+  };
+  for (const entry of entries) {
+    if (entry.day >= periodStart && entry.day < periodEnd) get(entry).entries += Number(entry.entries);
+    if (entry.day >= previousStart && entry.day < periodStart) get(entry).previousEntries += Number(entry.entries);
+  }
+  for (const click of redirects) {
+    if (click.day >= previousStart && click.day < periodEnd) {
+      const group = get(click);
+      group[click.day >= periodStart ? "redirects" : "previousRedirects"]++;
+      group.providers.add(click.provider);
+    }
+  }
+  for (const order of matchedOrders || []) {
+    const click = clicksById.get(order.clickId);
+    if (!click) continue;
+    const group = get(click);
+    const state = Object.hasOwn(group.orderCounts, order.state) ? order.state : "UNKNOWN";
+    group.orderCounts[state]++;
+    group.providers.add(click.provider);
+    if (state === "APPROVED") {
+      if (order.currency === "GBP" && order.payoutKnown && Number.isFinite(order.payout)) group.approvedGbp += order.payout;
+      else group.excludedApproved++;
+    }
+  }
+  const lines = [
+    "## Identifiable AI referrals",
+    "",
+    `Entry-beacon and seller redirect counts for the complete UTC weeks starting ${periodStart} and ${previousStart}. Orders use the last 45 action-date days and their current Impact state. Rows require an explicit AI referrer or source tag. A redirect also requires a consented CTA token on the same page and one compatible recent entry. These counts cover observed evidence and do not estimate total sessions, unknown traffic or causal lift.`,
+    "",
+    "| AI source | Landing page | Entries / linked redirects (latest) | Entries / linked redirects (prior) | Linked sellers | Joined orders (approved / pending / reversed / unknown) | Approved/locked GBP |",
+    "|---|---|---:|---:|---|---:|---:|"
+  ];
+  const tableCell = (value) => String(value || "").replaceAll("|", "&#124;").replace(/[<>]/g, "").replace(/[\r\n]/g, "");
+  for (const group of groups.values()) {
+    const orders = matchedOrders ? Object.values(group.orderCounts).join(" / ") : "Unavailable";
+    const payout = matchedOrders
+      ? `£${group.approvedGbp.toFixed(2)}${group.excludedApproved ? ` (${group.excludedApproved} approved without known GBP payout)` : ""}`
+      : "Unavailable";
+    lines.push(`| ${group.source} | ${tableCell(group.landingPath)} | ${group.entries} / ${group.redirects} | ${group.previousEntries} / ${group.previousRedirects} | ${[...group.providers].map(tableCell).sort().join(", ") || "—"} | ${orders} | ${payout} |`);
+  }
+  if (!groups.size) lines.push("", "No identifiable entry beacons or joined orders in the reported windows.");
+  if (!matchedOrders) lines.push("", "Impact order attribution unavailable.");
+  return lines;
+}
+
 export function renderFunnel(funnel, flags) {
   const fmt = (n) => Number(n).toLocaleString("en-US");
   const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : "–");
@@ -333,6 +448,9 @@ export function renderFunnel(funnel, flags) {
       lines.push("", "Missing Sub IDs do not establish when tracking was enabled. A missing retained click may reflect retention or a different source; it does not prove a broken redirect. No unmatched commission is assigned to a page. Raw Sub IDs and order IDs are omitted.");
     }
   }
+  if (funnel.aiReferrals !== undefined) {
+    lines.push("", ...aiReferralReport(funnel.aiReferrals, impact?.matchedOrders, funnel.generatedAt));
+  }
   lines.push(
     "",
     "How it is counted: visitors and clickers are visitor-days, not verified people. Page-backed redirects are /api/out receipts whose visitor also sent a page event that day (an upper bound on people: browser automation can still qualify). \"No page evidence\" redirects are unproven, not shown to be bots. \"Forged home-page source\" redirects claim to come from the home page with a button it does not render; the redirect refuses them from 20 Nov, so older days still show them. Search visitors on desktop are shown but not used for the search_drop flag (see #2376 and the 13-17 Nov desktop surge in the audit). Orders, states and payout are Impact's own numbers, never estimated. Written by `scripts/report-funnel-daily.mjs`."
@@ -381,7 +499,7 @@ async function readImpact(range, local) {
     }
     const campaignToProvider = resolveCampaignProviderMap();
     const { matched, coverage } = matchSubIdAttribution(actions, indexClickRows(rows), campaignToProvider);
-    return summarizeImpact(actions, matched, { coverage, campaignToProvider });
+    return { ...summarizeImpact(actions, matched, { coverage, campaignToProvider }), matchedOrders: matched };
   } catch (err) {
     return summarizeImpact([], [], { error: err.message });
   }
@@ -396,6 +514,13 @@ async function main(argv) {
   const range = dayWindow(new Date(), Math.max(2, Math.min(31, Number(arg("--days", 8)) || 8)));
   const statements = buildStatements(range);
   const funnel = buildFunnel(await d1(statements, local), range, await readImpact(range, local));
+  const referralStatements = aiReferralStatements(dayWindow(new Date(range.until), ACTION_LOOKBACK_DAYS));
+  for (const { sql } of referralStatements) {
+    assertReadOnlySql(sql);
+    assertNoPersonalColumns(sql);
+  }
+  // Keep the rest of the scheduled report available if this lookup fails.
+  funnel.aiReferrals = await d1(referralStatements, local).catch(() => null);
   const flags = evaluateFlags(funnel);
   const body = renderFunnel(funnel, flags);
   const markdownPath = arg("--markdown", "");
@@ -421,6 +546,14 @@ function selfTest() {
   assert.deepEqual(statements.map((s) => s.key), ["daily", "realRedirects", "beacons"]);
   assert.ok(statements[1].sql.includes("event_name = 'outbound_click'") && statements[1].sql.includes("seen.event_name IN"), "real redirects are page-backed");
   assert.ok(statements.every((s) => s.sql.includes("created_at < '2026-10-23T00:00:00.000Z'")), "today is excluded");
+
+  const joined = aiReferralReport({
+    entries: [{ source: "ChatGPT", day: "2026-10-16", landing_path: "/artists/test", entries: 3 }],
+    redirects: [{ source: "ChatGPT", day: "2026-10-16", landing_path: "/artists/test", click_id: "private-click", provider: "seatgeek" }]
+  }, [{ clickId: "private-click", state: "APPROVED", payout: 18.88, payoutKnown: true, currency: "GBP" }], range.until).join("\n");
+  assert.ok(joined.includes("| ChatGPT | /artists/test | 3 / 1 | 0 / 0 | seatgeek | 1 / 0 / 0 / 0 | £18.88 |"));
+  assert.ok(!joined.includes("private-click"));
+  assert.ok(aiReferralReport(null, [], range.until).join("\n").includes("lookup unavailable"));
 
   // Shaped on 22 Oct 2026: ~1,800 redirects, 33 page-backed, Sub IDs intact.
   const results = {

@@ -53,11 +53,19 @@
         "verified": true,
         "last_verified_at": "2026-12-18",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107685781",
+        "url": "https://www.stubhub.ie/anthony-santos-newark-tickets-5-29-2027/event/107685781",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4SGkdQnkwJ",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383230"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383230",
+    "stubhub_international_url": "https://www.stubhub.ie/anthony-santos-newark-tickets-5-29-2027/event/107685781"
   }
 ]

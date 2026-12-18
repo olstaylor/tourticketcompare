@@ -286,11 +286,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107666091",
-        "url": "https://www.stubhub.ie/lady-a-new-york-tickets-12-17-2026/event/107666091",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_G2ZkgBB",
@@ -298,7 +298,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8034631/Lady-A-Country-Group-tickets-Thu-Dec-17-2026-Beacon-Theatre-NY",
-    "stubhub_international_url": "https://www.stubhub.ie/lady-a-new-york-tickets-12-17-2026/event/107666091",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

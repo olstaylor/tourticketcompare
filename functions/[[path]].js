@@ -4251,11 +4251,11 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
           const date = formatShowDateServer(best.datetimeISO, best.timezone);
           if (!amount || !date) return "";
-          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td></tr>`;
+          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td><td data-label="Compare">${best.showId ? anchor("Compare all sellers for this show", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link") : ""}</td></tr>`;
         })
         .join("");
       if (!rows) return "";
-      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th><th scope="col">Compare</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     })
     .filter(Boolean)
     .join("");

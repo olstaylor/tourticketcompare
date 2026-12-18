@@ -121,7 +121,7 @@ export const GUIDE_ROUTES = {
     description: "Why the checkout total is higher than the listed price, which charges to compare and how to read an order summary before you pay.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-29"
+    lastmod: "2026-12-18"
   },
   "/guides/ticket-delivery-and-transfer-timing": {
     title: "Ticket Delivery & Transfer Timing | TourTicketCompare",

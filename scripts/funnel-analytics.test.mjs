@@ -228,7 +228,17 @@ await test("acquisition source is a fixed low-cardinality vocabulary", () => {
     [{ utmMedium: "cpc" }, "paid"],
     [{ utmMedium: "newsletter" }, "email"],
     [{}, "direct"],
-    [{ utmSource: "partner-newsletter" }, "referral"]
+    [{ utmSource: "partner-newsletter" }, "referral"],
+    // AI assistants tag the links they cite; an explicit tag beats a missing or generic referrer.
+    [{ utmSource: "perplexity" }, "ai_assistant"],
+    [{ utmSource: "chatgpt.com" }, "ai_assistant"],
+    [{ utmSource: "copilot", referrer: "https://www.bing.com" }, "ai_assistant"],
+    [{ referrer: "https://copilot.com" }, "ai_assistant"],
+    [{ referrer: "https://l.meta.ai" }, "ai_assistant"],
+    // Search engines stay search, including DuckDuckGo, which sends an origin referrer.
+    [{ referrer: "https://duckduckgo.com" }, "organic_search"],
+    [{ referrer: "https://www.bing.com" }, "organic_search"],
+    [{ referrer: "https://www.msn.com" }, "referral"]
   ];
   for (const [input, expected] of cases) {
     const actual = classifyAcquisitionSource(input);

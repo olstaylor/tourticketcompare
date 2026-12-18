@@ -4,6 +4,7 @@
 // the click id. It never touches /api/out, tracking or Impact.
 //
 //   node scripts/report-revenue-by-page.mjs [--since YYYY-MM-DD] [--markdown <file>] [--local]
+//       [--click-from YYYY-MM-DD --click-to YYYY-MM-DD [--campaign <utm_campaign>] [--review-date YYYY-MM-DD]]
 //   node scripts/report-revenue-by-page.mjs --self-test
 //
 // Status columns: PENDING = tracked, not locked; APPROVED = locked by Impact;
@@ -60,11 +61,11 @@ export function renderPageTypes(clickRows, orders, since) {
   const by = new Map();
   const row = (t) => { if (!by.has(t)) by.set(t, { clicks: 0, clickers: 0, orders: 0, gbp: 0 }); return by.get(t); };
   for (const r of clickRows) { const x = row(r.page_type); x.clicks += Number(r.clicks || 0); x.clickers += Number(r.clickers || 0); }
-  for (const o of orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED")) {
+  for (const o of orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED" && (!r.currency || r.currency === "GBP"))) {
     const x = row(o.source_path ? classifyPageType(o.source_path) : "unknown"); x.orders += 1; x.gbp += Number(o.payout || 0);
   }
   const lines = ["", `### Human seller clicks and commission by page type (from ${since}, observed only)`, "",
-    "| Page type | Human seller clicks | Visitor-days that clicked | Matched orders | Commission (pending + approved) | Commission per click |", "|---|---|---|---|---|---|"];
+    "| Page type | Human seller clicks | Visitor-days that clicked | Matched orders | Commission (pending + approved) | Commission ÷ clicks (mixed dates, not a rate) |", "|---|---|---|---|---|---|"];
   for (const [t, x] of [...by.entries()].sort((a, b) => b[1].gbp - a[1].gbp || b[1].clicks - a[1].clicks))
     lines.push(`| ${t} | ${x.clicks} | ${x.clickers} | ${x.orders} | ${money(x.gbp)} | ${x.clicks ? money(x.gbp / x.clicks) : "n/a"} |`);
   lines.push("", "Clicks are page-backed redirects with suspected-bot home-page redirects removed (not proof of a person). Orders are Impact orders matched to a TTC click, reversed ones excluded. Samples are small: compare page types as observed, not as rates or forecasts.", "");
@@ -97,6 +98,97 @@ export function renderAi(row, since) {
     "| AI visitors | Visitors who clicked a seller | Attributed orders | Pending | Locked (approved) | Commission per visitor |", "|---|---|---|---|---|---|",
     `| ${v} | ${row.clickers || 0} | ${row.orders || 0} | ${money(row.pending_gbp)} | ${money(row.locked_gbp)} | ${v ? money(total / v) : "n/a"} |`, "",
     `Sample sizes are small (${v} visitors, ${row.orders || 0} orders): treat as observed, not a rate or forecast. A visitor is one request key, not a person. Source capture began 14 Dec, so earlier AI visits may be undercounted.`, ""].join("\n");
+}
+
+// ---- Fixed click-date cohort (--click-from / --click-to) -------------------
+// Membership is decided by the CLICK time only: human seller redirects (the same
+// page-backed filter as the funnel report) inside [from, to] UTC days. Orders are
+// the ledger rows whose click_id belongs to one of those clicks, read as they stand
+// today. Order date never selects anything, so no per-click figure here divides
+// orders chosen by one date by clicks chosen by another. Currencies stay apart,
+// unmatched orders are a separate line, and PENDING is provisional (not zero, not
+// approved). Paid is not reported (no payment status in the Actions API).
+const CAMPAIGN = /^[a-z0-9][a-z0-9_-]{0,59}$/;
+
+function windowSql(from, to, alias = "c") {
+  assert.match(from, ISO_DAY); assert.match(to, ISO_DAY);
+  assert.ok(from <= to, "click-from must not be after click-to");
+  return `${alias}.created_at >= '${from}' AND ${alias}.created_at < date('${to}', '+1 day')`;
+}
+const dayKey = (a) => `(${a}.request_key || '|' || substr(${a}.created_at, 1, 10))`;
+
+function campaignClause(from, to, campaign) {
+  if (!campaign) return "";
+  assert.match(campaign, CAMPAIGN);
+  return ` AND ${dayKey("c")} IN (SELECT ${dayKey("t")} FROM analytics_events t WHERE t.event_name = 'page_view' AND t.utm_campaign = '${campaign}' AND t.request_key IS NOT NULL AND ${windowSql(from, to, "t")})`;
+}
+
+export function buildCohortTotalsQuery(from, to, campaign = null) {
+  const w = windowSql(from, to);
+  const visits = campaign
+    ? `(SELECT COUNT(*) FROM (SELECT 1 FROM analytics_events c WHERE c.event_name = 'page_view' AND c.utm_campaign = '${(assert.match(campaign, CAMPAIGN), campaign)}' AND c.request_key IS NOT NULL AND ${w} GROUP BY c.request_key, substr(c.created_at, 1, 10)))`
+    : `(SELECT COUNT(*) FROM (SELECT 1 FROM analytics_events c WHERE c.event_name = 'page_view' AND c.request_key IS NOT NULL AND ${w} GROUP BY c.request_key, substr(c.created_at, 1, 10)))`;
+  const cc = campaignClause(from, to, campaign);
+  return `SELECT ${visits} visitor_days,
+  (SELECT COUNT(*) FROM analytics_events c WHERE ${humanRedirectSql("c")} AND ${w}${cc}) redirects,
+  (SELECT COUNT(DISTINCT ${dayKey("c")}) FROM analytics_events c WHERE ${humanRedirectSql("c")} AND ${w}${cc}) clicker_days,
+  (SELECT COUNT(DISTINCT c.click_id) FROM analytics_events c WHERE ${humanRedirectSql("c")} AND ${w}${cc} AND c.click_id IN (SELECT click_id FROM impact_action_ledger WHERE click_id IS NOT NULL)) clicks_with_order`;
+}
+
+export function buildCohortOrdersQuery(from, to, campaign = null) {
+  const w = windowSql(from, to);
+  return `SELECT l.state, COALESCE(l.currency, 'unknown') currency, l.payout, l.lock_date
+FROM impact_action_ledger l
+WHERE l.attribution = 'matched' AND l.click_id IN (SELECT c.click_id FROM analytics_events c WHERE ${humanRedirectSql("c")} AND c.click_id IS NOT NULL AND ${w}${campaignClause(from, to, campaign)})`;
+}
+
+// Orders that cannot be tied to a TTC click, by ORDER date in the same window.
+// Reported apart; never added to the cohort.
+export function buildCohortUnmatchedQuery(from, to) {
+  assert.match(from, ISO_DAY); assert.match(to, ISO_DAY);
+  return `SELECT attribution, state, COALESCE(currency, 'unknown') currency, COUNT(*) n, ROUND(COALESCE(SUM(payout), 0), 2) payout
+FROM impact_action_ledger WHERE attribution != 'matched' AND event_date >= '${from}' AND event_date <= '${to}' GROUP BY 1, 2, 3 ORDER BY 1, 2, 3`;
+}
+
+// Pure aggregation: per currency, orders and commission by state, plus the pending
+// amount that locks after the review date (lock_date strictly later, or unknown).
+export function summariseCohort(orders, reviewDate) {
+  const by = new Map();
+  for (const o of orders) {
+    const cur = o.currency || "unknown";
+    const x = by.get(cur) || { orders: 0, PENDING: 0, APPROVED: 0, REVERSED: 0, locksAfter: 0, other: 0 };
+    x.orders += 1;
+    const amount = Number(o.payout || 0);
+    if (o.state === "PENDING" || o.state === "APPROVED" || o.state === "REVERSED") x[o.state] += amount; else x.other += amount;
+    if (o.state === "PENDING" && (!o.lock_date || String(o.lock_date).slice(0, 10) > reviewDate)) x.locksAfter += amount;
+    by.set(cur, x);
+  }
+  return by;
+}
+
+const sym = (cur) => (cur === "GBP" ? "£" : `${cur} `);
+const amt = (cur, n) => `${sym(cur)}${Number(n || 0).toFixed(2)}`;
+
+export function renderCohort({ totals, orders, unmatched = [], from, to, review, campaign = null }) {
+  const t = totals || {};
+  const by = summariseCohort(orders, review);
+  const label = campaign ? `campaign ${campaign}` : "all human seller clicks";
+  const lines = ["", `### Click-date cohort: ${label}, clicks ${from} to ${to} UTC (read ${review})`, "",
+    "| Cohort | Count |", "|---|---|",
+    `| Visitor-days with a page view${campaign ? " tagged with the campaign" : ""} | ${t.visitor_days ?? 0} |`,
+    `| Human seller redirects | ${t.redirects ?? 0} |`,
+    `| Visitor-days that clicked a seller | ${t.clicker_days ?? 0} |`,
+    `| Clicks that carry at least one matched order | ${t.clicks_with_order ?? 0} |`, "",
+    "| Currency | Matched orders | Pending (provisional) | Approved | Reversed | Of pending: locks after " + review + " |", "|---|---|---|---|---|---|"];
+  if (!by.size) lines.push("| none | 0 | 0 | 0 | 0 | 0 |");
+  for (const [cur, x] of [...by.entries()].sort()) lines.push(`| ${cur} | ${x.orders} | ${amt(cur, x.PENDING)} | ${amt(cur, x.APPROVED)} | ${amt(cur, x.REVERSED)} | ${amt(cur, x.locksAfter)} |`);
+  lines.push("", "Paid: not verified (the Impact Actions API gives no payment status). Pending is provisional: not approved, not zero, not a forecast. One click can carry more than one order. A visitor-day is one visitor key on one UTC day, not a person; page-backed is not proof of a person.");
+  if (campaign) lines.push("Campaign comes from the tagged page view on the same visitor-day as the click (no id is shared with the click), so it is an observed association, not a measured effect.");
+  if (unmatched.length) {
+    lines.push("", `Orders not tied to a TTC click, by order date ${from} to ${to} (separate; not in the cohort):`, "", "| Reason | State | Currency | Orders | Commission |", "|---|---|---|---|---|");
+    for (const u of unmatched) lines.push(`| ${u.attribution} | ${u.state} | ${u.currency} | ${u.n} | ${amt(u.currency, u.payout)} |`);
+  }
+  return lines.join("\n") + "\n";
 }
 
 const HOSTS = [
@@ -170,6 +262,25 @@ function selfTest() {
     [{ attribution: "matched", state: "PENDING", payout: 5, source_path: "/artists/x" }, { attribution: "matched", state: "REVERSED", payout: 9, source_path: "/artists/x" }], "2026-12-01");
   assert.match(pt, /\| artist \| 10 \| 6 \| 1 \| £5\.00 \| £0\.50 \|/);
   assert.match(pt, /\| guide \| 4 \| 3 \| 0 \| £0\.00 \| £0\.00 \|/);
+  assert.throws(() => buildCohortTotalsQuery("2026-12-18", "2026-12-01"));
+  assert.throws(() => buildCohortOrdersQuery("2026-12-01", "2026-12-17", "x'; DROP"));
+  assert.match(buildCohortOrdersQuery("2026-12-01", "2026-12-17"), /created_at < date\('2026-12-17', '\+1 day'\)/);
+  assert.match(buildCohortTotalsQuery("2026-12-01", "2026-12-17", "eagles-sphere-jan"), /utm_campaign = 'eagles-sphere-jan'/);
+  const co = summariseCohort([
+    { state: "PENDING", currency: "GBP", payout: 5.78, lock_date: "2027-01-05" },
+    { state: "PENDING", currency: "GBP", payout: 75.53, lock_date: "2027-01-16" },
+    { state: "PENDING", currency: "GBP", payout: 10, lock_date: null },
+    { state: "APPROVED", currency: "GBP", payout: 4 },
+    { state: "PENDING", currency: "EUR", payout: 3, lock_date: "2027-01-15" }
+  ], "2027-01-15");
+  assert.equal(co.get("GBP").orders, 4);
+  assert.equal(Number(co.get("GBP").PENDING.toFixed(2)), 91.31);
+  assert.equal(Number(co.get("GBP").locksAfter.toFixed(2)), 85.53);
+  assert.equal(co.get("EUR").locksAfter, 0);
+  const md = renderCohort({ totals: { visitor_days: 10, redirects: 4, clicker_days: 3, clicks_with_order: 2 }, orders: [{ state: "PENDING", currency: "GBP", payout: 5, lock_date: "2027-02-01" }, { state: "PENDING", currency: "EUR", payout: 2, lock_date: "2027-01-01" }], unmatched: [{ attribution: "no_sub_id", state: "APPROVED", currency: "GBP", n: 1, payout: 4 }], from: "2026-12-01", to: "2026-12-17", review: "2027-01-15" });
+  assert.match(md, /\| GBP \| 1 \| £5\.00 \| £0\.00 \| £0\.00 \| £5\.00 \|/);
+  assert.match(md, /\| EUR \| 1 \| EUR 2\.00 \|/);
+  assert.match(md, /not in the cohort/);
   console.log("revenue-by-page self-test ok");
 }
 
@@ -178,13 +289,24 @@ async function main() {
   if (argv.includes("--self-test")) return selfTest();
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
+  const cFrom = arg("--click-from"), cTo = arg("--click-to"), campaign = arg("--campaign");
+  const review = arg("--review-date") || new Date().toISOString().slice(0, 10);
+  assert.match(review, ISO_DAY);
+  if ((cFrom || cTo) && !(cFrom && cTo)) throw new Error("--click-from and --click-to go together");
+  if (campaign && !cFrom) throw new Error("--campaign needs --click-from and --click-to");
   const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }] });
   const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
   const parsed = JSON.parse(stdout);
   if (!parsed[0] || parsed[0].success !== true) throw new Error("revenue query failed");
   if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
   if (!parsed[2] || parsed[2].success !== true) throw new Error("human clicks query failed");
-  const md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since);
+  let md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since);
+  if (cFrom) {
+    const cArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildCohortTotalsQuery(cFrom, cTo, campaign) }, { sql: buildCohortOrdersQuery(cFrom, cTo, campaign) }, { sql: buildCohortUnmatchedQuery(cFrom, cTo) }] });
+    const cOut = JSON.parse((await execFileAsync("npx", cArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);
+    if (![0, 1, 2].every((i) => cOut[i] && cOut[i].success === true)) throw new Error("cohort query failed");
+    md += renderCohort({ totals: cOut[0].results[0], orders: cOut[1].results, unmatched: campaign ? [] : cOut[2].results, from: cFrom, to: cTo, review, campaign });
+  }
   const out = arg("--markdown");
   if (out) writeFileSync(out, md);
   console.log(md);

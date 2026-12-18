@@ -1185,6 +1185,11 @@
       },
       {
         "type": "section",
+        "title": "What each site says about its own fees",
+        "content": "This table repeats what the sites publish about their own checkout pages, with the date TourTicketCompare last read each source. It is not a comparison of which site is cheaper, and it does not describe the prices TourTicketCompare records.\n\n| Site | What it says about fees on its own site | Source | Last read |\n|---|---|---|---|\n| Ticketmaster | The upfront price covers the face value and required fees but generally not taxes; a facility charge is set by the venue; a delivery fee applies only if you choose a method such as mail or courier | Ticketmaster Help | 21 Sep 2026 |\n| SeatGeek | The displayed price includes all mandatory fees; taxes, shipping and optional services can be added at checkout | SeatGeek Help Center | 21 Sep 2026 |\n| Vivid Seats | A service charge and a delivery charge are included in every ticket price shown once you start shopping; check the order summary for taxes | Vivid Seats Customer Support | 2 Oct 2026 |\n| StubHub | Covered by the same US rule as every other seller: mandatory fees must be in the upfront total, which may still exclude taxes and shipping | FTC fees rule FAQ | 21 Sep 2026 |\n| TicketNetwork, Ticket Liquidator | Not stated in the sources checked, so no claim is made here; read the order summary | n/a | n/a |\n\nThe prices TourTicketCompare lists are starting prices supplied by approved partner sources. Whether a listed price includes fees is not confirmed for these sites, so a listed price on this site is never a checkout total. Open the matched event and compare the final total for the tickets you choose."
+      },
+      {
+        "type": "section",
         "title": "How to compare the total fairly",
         "content": "Compare the final checkout total for genuinely equivalent tickets, not the first displayed price.\n\n- Confirm the artist, local date, venue, section, ticket type and quantity match.\n- Bring each option to the order summary so required charges are visible before you compare.\n- Check delivery timing alongside the total: the lowest total may rely on a method that does not suit your plans.\n- Treat optional extras separately so you know whether they changed the result.\n\nIf you are still only looking at a generic provider page, return to the [artist index](/artists) and choose the event first. TourTicketCompare never says one ticket site is always cheaper. The listed price on a date's button helps you pick which pages to open; the comparison itself happens at checkout."
       },
@@ -1230,6 +1235,12 @@
         "url": "https://support.seatgeek.com/hc/en-us/articles/360036685293-Does-SeatGeek-charge-a-fee-to-buy-tickets",
         "lastChecked": "2026-09-21",
         "linkCheckedAt": "2026-08-03"
+      },
+      {
+        "name": "Are there additional fees? How are fees determined?",
+        "publisher": "Vivid Seats Customer Support",
+        "url": "https://support.vividseats.com/support/solutions/articles/1000210524-are-there-additional-fees-how-are-fees-determined-",
+        "lastChecked": "2026-10-02"
       }
     ]
   },

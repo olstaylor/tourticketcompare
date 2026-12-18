@@ -1,6 +1,6 @@
 ---
 title: "Do resale concert ticket prices drop in the last week?"
-seo_title: "Do ticket prices drop in the last week?"
+seo_title: "Are concert tickets cheaper last minute?"
 description: "At 57% of 1,177 US concerts, the lowest resale listing fell in the final week. On show day itself, prices fell at 49% and rose at 36%."
 summary: "Across 1,177 US concerts between late July and mid-December 2026, the lowest listed resale price was lower the day before the show than a week earlier at 57% of them. Waiting until show day itself was closer to a coin flip."
 date: 2026-10-30

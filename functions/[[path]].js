@@ -7036,7 +7036,7 @@ export function renderMyShowsBody(route) {
     route
   )}<h1 id="myShowsTitle">My shows</h1><p class="lead">${escapeHtml(
     "Dates you saved on this device, with today's lowest listed price next to the one recorded when you saved them."
-  )}</p><div data-my-shows><p data-my-shows-status role="status">Loading your saved shows\u2026</p><div class="card-grid" data-my-shows-list></div><noscript><p>My shows needs JavaScript, because your saved dates are stored in this browser.</p></noscript></div>${renderMyShowsEmailBox()}<section class="nested-panel"><h2>How this works</h2><ul class="check-list"><li><strong>Saved on this device only, unless you choose email alerts.</strong> There is no account. Clearing your browser data, or using another device, starts a new list. If you use the email box above, the shows you saved are also kept with your email address so alerts can be sent.</li><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing, and the ticket site confirms the final price.</li><li><strong>Sites are compared with themselves.</strong> A change is only shown when the same ticket site listed the lowest price both times.</li></ul></section><div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}</div></section></main>`;
+  )}</p><div data-my-shows><p data-my-shows-status role="status">Loading your saved shows\u2026</p><div class="card-grid" data-my-shows-list></div><noscript><p>My shows needs JavaScript, because your saved dates are stored in this browser.</p></noscript></div><div class="action-row">${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}</div>${renderMyShowsEmailBox()}<section class="nested-panel"><h2>How this works</h2><ul class="check-list"><li><strong>Saved on this device only, unless you choose email alerts.</strong> There is no account. Clearing your browser data, or using another device, starts a new list. If you choose email alerts, the shows you saved are also kept with your email address so alerts can be sent.</li><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing, and the ticket site confirms the final price.</li><li><strong>Sites are compared with themselves.</strong> A change is only shown when the same ticket site listed the lowest price both times.</li></ul></section></section></main>`;
 }
 
 export function renderPriceMoversBody(route) {
@@ -10178,8 +10178,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261216a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261216a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261216b" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261216b" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

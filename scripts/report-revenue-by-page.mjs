@@ -156,8 +156,10 @@ export function summariseCohort(orders, reviewDate) {
   const by = new Map();
   for (const o of orders) {
     const cur = o.currency || "unknown";
-    const x = by.get(cur) || { orders: 0, PENDING: 0, APPROVED: 0, REVERSED: 0, locksAfter: 0, other: 0 };
+    const x = by.get(cur) || { orders: 0, PENDING: 0, APPROVED: 0, REVERSED: 0, locksAfter: 0, other: 0, unknownPayout: 0 };
     x.orders += 1;
+    // A NULL payout is "not known", never a sourced zero: count it so totals can say they are incomplete.
+    if (o.payout === null || o.payout === undefined) x.unknownPayout += 1;
     const amount = Number(o.payout || 0);
     if (o.state === "PENDING" || o.state === "APPROVED" || o.state === "REVERSED") x[o.state] += amount; else x.other += amount;
     if (o.state === "PENDING" && (!o.lock_date || String(o.lock_date).slice(0, 10) > reviewDate)) x.locksAfter += amount;
@@ -182,6 +184,7 @@ export function renderCohort({ totals, orders, unmatched = [], from, to, review,
     "| Currency | Matched orders | Pending (provisional) | Approved | Reversed | Of pending: locks after " + review + " |", "|---|---|---|---|---|---|"];
   if (!by.size) lines.push("| none | 0 | 0 | 0 | 0 | 0 |");
   for (const [cur, x] of [...by.entries()].sort()) lines.push(`| ${cur} | ${x.orders} | ${amt(cur, x.PENDING)} | ${amt(cur, x.APPROVED)} | ${amt(cur, x.REVERSED)} | ${amt(cur, x.locksAfter)} |`);
+  for (const [cur, x] of [...by.entries()].sort()) if (x.unknownPayout) lines.push("", `Incomplete: ${x.unknownPayout} ${cur} order(s) have an unknown payout, so the ${cur} totals above are a lower bound, not complete.`);
   lines.push("", "Paid: not verified (the Impact Actions API gives no payment status). Pending is provisional: not approved, not zero, not a forecast. One click can carry more than one order. A visitor-day is one visitor key on one UTC day, not a person; page-backed is not proof of a person.");
   if (campaign) lines.push("Campaign comes from the tagged page view on the same visitor-day as the click (no id is shared with the click), so it is an observed association, not a measured effect.");
   if (unmatched.length) {
@@ -277,6 +280,10 @@ function selfTest() {
   assert.equal(Number(co.get("GBP").PENDING.toFixed(2)), 91.31);
   assert.equal(Number(co.get("GBP").locksAfter.toFixed(2)), 85.53);
   assert.equal(co.get("EUR").locksAfter, 0);
+  assert.equal(co.get("GBP").unknownPayout, 0);
+  const unk = summariseCohort([{ state: "PENDING", currency: "GBP", payout: null, lock_date: "2027-02-01" }, { state: "PENDING", currency: "GBP", payout: 3, lock_date: "2027-02-01" }], "2027-01-15");
+  assert.equal(unk.get("GBP").unknownPayout, 1);
+  assert.match(renderCohort({ totals: {}, orders: [{ state: "PENDING", currency: "GBP", payout: null }], from: "2026-12-01", to: "2026-12-17", review: "2027-01-15" }), /Incomplete: 1 GBP order\(s\) have an unknown payout/);
   const md = renderCohort({ totals: { visitor_days: 10, redirects: 4, clicker_days: 3, clicks_with_order: 2 }, orders: [{ state: "PENDING", currency: "GBP", payout: 5, lock_date: "2027-02-01" }, { state: "PENDING", currency: "EUR", payout: 2, lock_date: "2027-01-01" }], unmatched: [{ attribution: "no_sub_id", state: "APPROVED", currency: "GBP", n: 1, payout: 4 }], from: "2026-12-01", to: "2026-12-17", review: "2027-01-15" });
   assert.match(md, /\| GBP \| 1 \| £5\.00 \| £0\.00 \| £0\.00 \| £5\.00 \|/);
   assert.match(md, /\| EUR \| 1 \| EUR 2\.00 \|/);

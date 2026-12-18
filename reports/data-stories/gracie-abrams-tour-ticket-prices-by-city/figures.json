@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "artistSlug": "gracie-abrams",
   "artist": "Gracie Abrams",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "Vivid Seats",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2026-12-17T16:58:08.599Z",
-  "capturedTo": "2026-12-17T16:58:08.600Z",
+  "capturedFrom": "2026-12-18T16:26:35.784Z",
+  "capturedTo": "2026-12-18T16:26:35.785Z",
   "tourDates": 50,
   "coverage": {
     "marketCities": 11,
@@ -63,9 +63,9 @@
     "venue": "Kia Forum",
     "eventId": "tm-gracie-abrams-2026-inglewood-vvg10z_5r0-czu",
     "localDate": "2026-12-18",
-    "price": 30,
+    "price": 26,
     "currency": "USD",
-    "capturedAt": "2026-12-17T16:58:08.599Z"
+    "capturedAt": "2026-12-18T16:26:35.784Z"
   },
   "high": {
     "city": "Boston",
@@ -75,10 +75,10 @@
     "localDate": "2027-03-01",
     "price": 148,
     "currency": "USD",
-    "capturedAt": "2026-12-17T16:58:08.600Z"
+    "capturedAt": "2026-12-18T16:26:35.785Z"
   },
   "median": 66,
-  "ratio": 4.9,
+  "ratio": 5.6,
   "cities": [
     {
       "city": "Inglewood",
@@ -86,9 +86,9 @@
       "venue": "Kia Forum",
       "eventId": "tm-gracie-abrams-2026-inglewood-vvg10z_5r0-czu",
       "localDate": "2026-12-18",
-      "price": 30,
+      "price": 26,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.599Z",
+      "capturedAt": "2026-12-18T16:26:35.784Z",
       "path": "/artists/gracie-abrams/tickets/inglewood-united-states"
     },
     {
@@ -99,7 +99,7 @@
       "localDate": "2027-01-26",
       "price": 36,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.599Z",
+      "capturedAt": "2026-12-18T16:26:35.784Z",
       "path": "/artists/gracie-abrams/tickets/seattle-united-states"
     },
     {
@@ -110,7 +110,7 @@
       "localDate": "2027-02-23",
       "price": 38,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/atlanta-united-states"
     },
     {
@@ -121,7 +121,7 @@
       "localDate": "2027-02-26",
       "price": 52,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/charlotte-united-states"
     },
     {
@@ -132,7 +132,7 @@
       "localDate": "2027-01-31",
       "price": 65,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.599Z",
+      "capturedAt": "2026-12-18T16:26:35.784Z",
       "path": "/artists/gracie-abrams/tickets/portland-united-states"
     },
     {
@@ -143,7 +143,7 @@
       "localDate": "2027-02-14",
       "price": 66,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.784Z",
       "path": "/artists/gracie-abrams/tickets/nashville-united-states"
     },
     {
@@ -154,7 +154,7 @@
       "localDate": "2027-03-16",
       "price": 67,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/brooklyn-united-states"
     },
     {
@@ -163,9 +163,9 @@
       "venue": "Capital One Arena",
       "eventId": "tm-gracie-abrams-2027-washington-1avfz_agksfejeq",
       "localDate": "2027-03-04",
-      "price": 69,
+      "price": 68,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/washington-united-states"
     },
     {
@@ -174,9 +174,9 @@
       "venue": "Xfinity Mobile Arena",
       "eventId": "tm-gracie-abrams-2027-philadelphia-17gzv0g65pru4zd",
       "localDate": "2027-03-12",
-      "price": 99,
+      "price": 94,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/philadelphia-united-states"
     },
     {
@@ -187,7 +187,7 @@
       "localDate": "2027-02-11",
       "price": 105,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.599Z",
+      "capturedAt": "2026-12-18T16:26:35.784Z",
       "path": "/artists/gracie-abrams/tickets/chicago-united-states"
     },
     {
@@ -198,7 +198,7 @@
       "localDate": "2027-03-01",
       "price": 148,
       "currency": "USD",
-      "capturedAt": "2026-12-17T16:58:08.600Z",
+      "capturedAt": "2026-12-18T16:26:35.785Z",
       "path": "/artists/gracie-abrams/tickets/boston-united-states"
     }
   ],
@@ -212,9 +212,9 @@
         "venue": "Kia Forum",
         "eventId": "tm-gracie-abrams-2026-inglewood-vvg10z_5r0-czu",
         "localDate": "2026-12-18",
-        "price": 33.35,
+        "price": 24.15,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:37:04.064Z",
+        "capturedAt": "2026-12-18T14:27:15.368Z",
         "path": "/artists/gracie-abrams/tickets/inglewood-united-states"
       },
       {
@@ -225,7 +225,7 @@
         "localDate": "2027-01-26",
         "price": 44.85,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:20.504Z",
+        "capturedAt": "2026-12-18T11:26:16.240Z",
         "path": "/artists/gracie-abrams/tickets/seattle-united-states"
       },
       {
@@ -236,7 +236,7 @@
         "localDate": "2027-01-31",
         "price": 67.85,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:20.883Z",
+        "capturedAt": "2026-12-18T11:26:16.567Z",
         "path": "/artists/gracie-abrams/tickets/portland-united-states"
       },
       {
@@ -247,7 +247,7 @@
         "localDate": "2027-02-11",
         "price": 129.95,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:20.883Z",
+        "capturedAt": "2026-12-18T11:26:16.567Z",
         "path": "/artists/gracie-abrams/tickets/chicago-united-states"
       },
       {
@@ -258,7 +258,7 @@
         "localDate": "2027-02-14",
         "price": 55.2,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:21.170Z",
+        "capturedAt": "2026-12-18T11:26:16.920Z",
         "path": "/artists/gracie-abrams/tickets/nashville-united-states"
       },
       {
@@ -269,7 +269,7 @@
         "localDate": "2027-02-23",
         "price": 43.7,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:21.170Z",
+        "capturedAt": "2026-12-18T11:26:16.920Z",
         "path": "/artists/gracie-abrams/tickets/atlanta-united-states"
       },
       {
@@ -278,9 +278,9 @@
         "venue": "Spectrum Center",
         "eventId": "tm-gracie-abrams-2027-charlotte-g5evz_am0wlwu",
         "localDate": "2027-02-26",
-        "price": 60.95,
+        "price": 58.65,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:21.170Z",
+        "capturedAt": "2026-12-18T11:26:16.920Z",
         "path": "/artists/gracie-abrams/tickets/charlotte-united-states"
       },
       {
@@ -291,7 +291,7 @@
         "localDate": "2027-03-01",
         "price": 186.3,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:21.678Z",
+        "capturedAt": "2026-12-18T11:26:17.173Z",
         "path": "/artists/gracie-abrams/tickets/boston-united-states"
       },
       {
@@ -300,9 +300,9 @@
         "venue": "Capital One Arena",
         "eventId": "tm-gracie-abrams-2027-washington-1avfz_agksfejeq",
         "localDate": "2027-03-04",
-        "price": 58.65,
+        "price": 56.35,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:21.678Z",
+        "capturedAt": "2026-12-18T11:26:17.173Z",
         "path": "/artists/gracie-abrams/tickets/washington-united-states"
       },
       {
@@ -313,7 +313,7 @@
         "localDate": "2027-03-12",
         "price": 121.9,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:22.054Z",
+        "capturedAt": "2026-12-18T11:26:17.407Z",
         "path": "/artists/gracie-abrams/tickets/philadelphia-united-states"
       },
       {
@@ -324,7 +324,7 @@
         "localDate": "2027-03-16",
         "price": 70.15,
         "currency": "USD",
-        "capturedAt": "2026-12-17T16:26:22.054Z",
+        "capturedAt": "2026-12-18T11:26:17.407Z",
         "path": "/artists/gracie-abrams/tickets/brooklyn-united-states"
       }
     ]

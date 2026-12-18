@@ -245,13 +245,13 @@ const ASSET_JSON_CACHE_BY_BINDING = new WeakMap();
 // _headers applies to static-asset responses only, not to function-generated responses.
 // These headers must be set explicitly on every HTML Response returned by this function.
 const SECURITY_HEADERS = {
-  // The sha256 hash authorizes the one inline script in public/index.html, the Google tag
-  // bootstrap; recompute it if the snippet changes (see scripts/smoke-prelaunch.mjs
+  // The sha256 hashes authorize the Google tag and Travelpayouts Drive inline
+  // bootstraps in public/index.html; recompute if either changes (see scripts/smoke-prelaunch.mjs
   // EXPECTED_CSP). Google Tag Manager itself is loaded by /consent.js only after the
   // visitor accepts cookies, and there is no no-JavaScript GTM frame, so nothing may be
   // framed (frame-src falls back to default-src 'self').
   "Content-Security-Policy":
-    "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' https://*.googletagmanager.com https://utt.impactcdn.com https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'",
+    "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' 'sha256-hiafP48B+IbaRS4eV8ZCLKMYQrIQfcpz4poJ/k9QCwk=' https://*.googletagmanager.com https://utt.impactcdn.com https://emrldtp.cc https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://emrldtp.cc https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'",
   // same-origin, not no-referrer: cross-origin requests still send nothing, so
   // no provider, analytics vendor or affiliate network ever learns which page a
   // visitor came from. What changes is that our own /api/out redirect finally
@@ -1597,9 +1597,13 @@ function foldName(value) {
 // ("SOLD OUT! ...", "Rescheduled - ..."). The stored name is left as the source
 // has it; only the display strips a leading status label, which goes stale.
 const TRANSIENT_NAME_PREFIX_RE = /^\s*(?:sold[\s-]*out|rescheduled)\s*[!:|\u2013\u2014-]+\s*/i;
+// Venue-change notes ("(MOVED TO X)", "- Moved to X", "Déplacé au / Moved to X")
+// are listing status text, not part of the show name. Display only; the data is untouched.
+const TRANSIENT_NAME_MOVED_RE = /\s*(?:\(\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b[^)]*\)|[-\u2013\u2014:|]\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b.*)\s*$/i;
+
 function displayEventName(value) {
   const raw = String(value || "").trim();
-  const stripped = raw.replace(TRANSIENT_NAME_PREFIX_RE, "").trim();
+  const stripped = raw.replace(TRANSIENT_NAME_PREFIX_RE, "").replace(TRANSIENT_NAME_MOVED_RE, "").trim();
   return stripped || raw;
 }
 
@@ -4251,11 +4255,11 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
           const date = formatShowDateServer(best.datetimeISO, best.timezone);
           if (!amount || !date) return "";
-          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td></tr>`;
+          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td><td data-label="Compare">${best.showId ? anchor("Compare all sellers for this show", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link") : ""}</td></tr>`;
         })
         .join("");
       if (!rows) return "";
-      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th><th scope="col">Compare</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     })
     .filter(Boolean)
     .join("");
@@ -6367,13 +6371,15 @@ function presalePlural(count, one, many) {
   return `${count} ${count === 1 ? one : many}`;
 }
 
-function presalePageYear(presales) {
-  const first = presales.windows[0];
+function presalePageYear(presales, nowMs = Date.now()) {
+  // Use the next window that has not ended; an open window counts as "now".
+  const first = presales.windows.find((window) => !(window.endMs < nowMs)) || presales.windows[0];
   if (!first) return "";
+  const ms = Math.max(first.startMs, nowMs);
   try {
-    return new Intl.DateTimeFormat("en-US", { year: "numeric", timeZone: presaleWindowZone(first) }).format(new Date(first.startMs));
+    return new Intl.DateTimeFormat("en-US", { year: "numeric", timeZone: presaleWindowZone(first) }).format(new Date(ms));
   } catch (error) {
-    return new Date(first.startMs).toISOString().slice(0, 4);
+    return new Date(ms).toISOString().slice(0, 4);
   }
 }
 

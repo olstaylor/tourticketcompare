@@ -2886,64 +2886,6 @@ function renderHomepagePriceAnswers(route, catalog, events, env) {
   return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}</section>`;
 }
 
-// What the site does, right under the search: each card links to a page where
-// the feature already works. No claims about prices, only where to find things.
-function renderHomepageFeaturesHtml() {
-  const cards = [
-    ["Compare sellers side by side", "Each date lines up the ticket sites, with listed prices and the time they were checked where available.", "/compare-concert-ticket-prices", "See how it compares"],
-    ["Price history and drop alerts", "Open any artist or show to see how listed prices have moved, and ask for an email if one drops.", "/artists", "Pick an artist"],
-    ["On sale this week", "Presales and general sales opening soon, in each venue's local time.", "/on-sale", "See what is on sale"],
-    ["Save the shows you want", "Keep a short list of dates in this browser and come back to check them.", "/my-shows", "Open My shows"]
-  ];
-  return `<section class="home-features" aria-labelledby="homeFeaturesTitle"><h2 id="homeFeaturesTitle" class="sr-only">What you can do here</h2><ul class="home-features__list">${cards
-    .map(([title, body, href, label]) => `<li><h3>${escapeHtml(title)}</h3><p>${escapeHtml(body)}</p><a class="text-link" href="${href}">${escapeHtml(label)}</a></li>`)
-    .join("")}</ul></section>`;
-}
-
-// Trust strip under the feature cards (redesign step: mockup trust strip). Only
-// statements the site already makes elsewhere; nothing about order or rank.
-function renderHomepageTrustStripHtml() {
-  const items = [
-    ["Prices show when they were checked", "Every listed price carries the date and time it was checked."],
-    ["No checkout totals", "Ticket sites set fees and the final total, so check it there before you pay."],
-    ["Independent and unofficial", "TourTicketCompare doesn't sell tickets, and some links earn it a commission."]
-  ];
-  return `<section class="home-trust" aria-label="How prices are shown"><ul class="home-trust__list">${items
-    .map(([title, body]) => `<li><h3>${escapeHtml(title)}</h3><p>${escapeHtml(body)}</p></li>`)
-    .join("")}</ul></section>`;
-}
-
-// Home "Top artists of 2026" (redesign step 2): ranked ONLY by how many 2026
-// dates we track (past and upcoming), and the page says so. Not sales, streams
-// or charts. No prices here: each artist page owns its own dated prices.
-const HOMEPAGE_TOP_ARTISTS = 6;
-function renderHomepageTopArtists(catalog, events = []) {
-  const counts = new Map();
-  for (const event of events || []) {
-    if (!String(event?.datetime_iso || "").startsWith("2026")) continue;
-    counts.set(event.artist_slug, (counts.get(event.artist_slug) || 0) + 1);
-  }
-  const names = new Map((catalog?.artists || []).map((artist) => [artist.slug, artist.name]));
-  const ranked = [...counts.entries()]
-    .filter(([slug]) => names.has(slug))
-    .sort((a, b) => b[1] - a[1] || String(names.get(a[0])).localeCompare(String(names.get(b[0]))))
-    .slice(0, HOMEPAGE_TOP_ARTISTS);
-  if (ranked.length < HOMEPAGE_TOP_ARTISTS) return "";
-  const items = ranked
-    .map(
-      ([slug, count], index) =>
-        `<li><a href="/artists/${escapeAttr(slug)}"><span class="top-rank__n">${index + 1}</span><span class="top-rank__name"><b>${escapeHtml(
-          names.get(slug)
-        )}</b><span class="top-rank__meta">${count} dates tracked in 2026</span></span></a></li>`
-    )
-    .join("");
-  return `<section class="section-grid home-section" aria-labelledby="homeTopArtistsTitle"><div class="home-section__head"><h2 id="homeTopArtistsTitle">Top artists of 2026</h2>${anchor(
-    "All artists",
-    "/artists",
-    "text-link"
-  )}</div><p class="muted"><b>How this is ranked:</b> by the number of 2026 dates tracked for each artist, past and upcoming. It is not a sales, streaming or chart ranking.</p><ol class="top-rank">${items}</ol></section>`;
-}
-
 function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {
   const { primary, secondary } = splitArtistsByUpcoming(catalog.artists, events, now);
   const tiles = (artists) => artists.map((artist) => homepageArtistTile(catalog, artist, events, now)).join("");
@@ -9996,25 +9938,17 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   // second. Search and its results sit in the hero; the artist list is compact;
   // the explainer copy is kept, word for word, in one closed <details> at the
   // foot so it stays in the HTML without pushing the lists down the page.
-  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" aria-label="Search by artist, city, country, venue, or tour" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form></div><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section></section>${renderHomepageFeaturesHtml()}${renderHomepageTrustStripHtml()}${renderHomepagePriceAnswers(route, catalog, events, env)}${renderHomepageTopArtists(catalog, events)}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
+  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" aria-label="Search by artist, city, country, venue, or tour" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form></div><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section></section>${renderHomepagePriceAnswers(route, catalog, events, env)}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
     "All artists",
     HOME_PRIMARY_CTA_HREF,
     "text-link"
-  )}</div>${renderHomepageArtistLinks(catalog, events)}${renderHomepageCityRuns(route.homeCityRuns, catalog)}${route.thisWeekHtml || ""}<p class="home-browse">Planning around a place? ${anchor(
-    "Browse cities",
-    "/cities",
-    "text-link"
-  )} or ${anchor("venues", "/venues", "text-link")}. Waiting for a sale? ${anchor("See what goes on sale next", ONSALE_CALENDAR_PATH, "text-link")}. Planning ahead? ${anchor(`See ${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "text-link")}.</p></section>${renderHomepagePriceGuideLinks(route.priceGuideDirectory)}<section class="section-grid home-section" aria-labelledby="homeBuyingGuidesTitle"><div class="home-section__head"><h2 id="homeBuyingGuidesTitle">Buying guides</h2>${anchor(
+  )}</div>${renderHomepageArtistLinks(catalog, events)}${renderHomepageCityRuns(route.homeCityRuns, catalog)}${route.thisWeekHtml || ""}<p class="home-browse">${anchor("Cities", "/cities", "text-link")} · ${anchor("Venues", "/venues", "text-link")} · ${anchor("On sale next", ONSALE_CALENDAR_PATH, "text-link")} · ${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "text-link")}</p></section>${renderHomepagePriceGuideLinks(route.priceGuideDirectory)}<section class="section-grid home-section" aria-labelledby="homeBuyingGuidesTitle"><div class="home-section__head"><h2 id="homeBuyingGuidesTitle">Buying guides</h2>${anchor(
     "All guides",
     "/guides",
     "text-link"
   )}</div>${renderHomepageGuideLinks()}${
     route.blogPromotable ? `<p class="home-browse">${anchor("Read the blog", BLOG_INDEX_PATH, "text-link")}</p>` : ""
-  }</section><p class="home-trust-line">Independent and unofficial. TourTicketCompare doesn't sell tickets, and some links earn it a commission. ${anchor(
-    "Affiliate disclosure",
-    "/affiliate-disclosure",
-    "text-link"
-  )}</p><details class="home-more home-about" id="how-it-works"><summary>How it works and how the site stays honest</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
+  }</section><details class="home-more home-about" id="how-it-works"><summary>How it works and how the site stays honest</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
     (step) =>
       `<article class="info-card"><h3>${escapeHtml(step.title)}</h3><p>${escapeHtml(step.body)}</p>${anchor(step.ctaLabel, step.href, "text-link")}</article>`
   ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>TourTicketCompare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
@@ -10135,7 +10069,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
     '<script src="/app.js?v=20261219b" defer></script>',
-    '<script src="/shell.js?v=20261218a" defer></script>'
+    '<script src="/shell.js?v=20261219a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.

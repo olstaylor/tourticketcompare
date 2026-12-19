@@ -382,7 +382,7 @@
             note.style.display = "block";
             note.textContent = "Lowest listed: " + amount + " on " + low.provider +
               (low.sites_priced > 1 ? " (of " + low.sites_priced + " sites priced)" : "") +
-              " · checked " + age + " · not the final total";
+              " · checked " + age + (sellingSoonPath === "/" ? "" : " · not the final total");
             item.appendChild(note);
           }
           list.appendChild(item);

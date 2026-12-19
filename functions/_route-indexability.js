@@ -205,6 +205,20 @@ export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "yaamava-theater-highland",
 ]));
 
+// Owner-approved price-guide search holdout (owner decision 2026-12-19, Google
+// quality checklist item 4: thin guides stay out of search until two or more
+// sellers price them). These guides had 0 or 1 Search Console impressions in the
+// 3 months to 12 Dec, no seller clicks from 1 Sep to 19 Dec, and two-seller prices
+// on fewer than 3 dates. They stay `noindex,follow` and out of the sitemap whatever
+// their data gates say, and stay reachable for visitors. Frozen: changes need the
+// owner's OK in a reviewed PR. Evidence: project files seo/quality-check-2026-12-19/.
+export const PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "10cc",
+  "black-stone-cherry",
+  "bryan-adams",
+  "jesse-joy",
+]));
+
 // Owner-approved artist-city search holdout (owner decision 2026-12-19, after his
 // Google quality checklist). Keys are "<artist-slug>/<city-slug>". These pages had
 // 0 or 1 Search Console impressions in the 3 months to 12 Dec, and no seller clicks
@@ -730,6 +744,7 @@ export function presalePageGate(view) {
  */
 export function priceGuideGate(guide) {
   const reasons = [];
+  if (PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS.has(String(guide?.artistSlug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   if (!guide?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   else if (guide.showCount < PRICE_GUIDE_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   const residency = guide?.cityCount === 1 && (guide?.showCount || 0) >= PRICE_GUIDE_RESIDENCY_MIN_SHOWS;

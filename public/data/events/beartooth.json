@@ -1713,11 +1713,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "7980240",
-        "url": "https://www.ticketnetwork.com/en/p/7980240",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "7980240",
@@ -1737,7 +1737,7 @@
     "ticketmaster_discovery_event_id": "vvG10Z_1iKGDyB",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7980240",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7980240/Beartooth-tickets-Fri-Dec-18-2026-Hollywood-Palladium",
     "stubhub_international_url": "https://www.stubhub.ie/beartooth-hollywood-tickets-12-18-2026/event/107417486",
     "organizer_names": [
@@ -1798,7 +1798,7 @@
         "event_id": "7980241",
         "url": "https://www.ticketnetwork.com/en/p/7980241",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

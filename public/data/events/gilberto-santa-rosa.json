@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420031",
+        "url": "https://www.ticketnetwork.com/en/p/8420031",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420031"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424330",
+        "url": "https://www.ticketnetwork.com/en/p/8424330",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -152,11 +168,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424331",
+        "url": "https://www.ticketnetwork.com/en/p/8424331",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424331"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
@@ -205,11 +229,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420032",
+        "url": "https://www.ticketnetwork.com/en/p/8420032",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
@@ -258,11 +290,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420033",
+        "url": "https://www.ticketnetwork.com/en/p/8420033",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_bGknwX6Z8",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420033"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-las-vegas-z7r9jz1aakag7",
@@ -311,11 +351,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423853",
+        "url": "https://www.ticketnetwork.com/en/p/8423853",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAG7",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423853"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-san-jose-g5vyz_bcn7szi",
@@ -364,11 +412,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424332",
+        "url": "https://www.ticketnetwork.com/en/p/8424332",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424332"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
@@ -417,11 +473,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8422776",
+        "url": "https://www.ticketnetwork.com/en/p/8422776",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAGA",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8422776"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-sugar-land-z7r9jz1aak7_-",
@@ -470,11 +534,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8426491",
+        "url": "https://www.ticketnetwork.com/en/p/8426491",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7_-",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426491"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-salt-lake-city-z7r9jz1aak7fb",
@@ -523,11 +595,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423503",
+        "url": "https://www.ticketnetwork.com/en/p/8423503",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",
@@ -576,11 +656,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420034",
+        "url": "https://www.ticketnetwork.com/en/p/8420034",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420034"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
@@ -629,11 +717,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420035",
+        "url": "https://www.ticketnetwork.com/en/p/8420035",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420035"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -682,11 +778,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420037",
+        "url": "https://www.ticketnetwork.com/en/p/8420037",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420037"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
@@ -735,11 +839,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420038",
+        "url": "https://www.ticketnetwork.com/en/p/8420038",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420038"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -788,11 +900,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420039",
+        "url": "https://www.ticketnetwork.com/en/p/8420039",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420039"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
@@ -841,10 +961,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420040",
+        "url": "https://www.ticketnetwork.com/en/p/8420040",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420040"
   }
 ]

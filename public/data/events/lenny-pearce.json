@@ -1204,11 +1204,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404939",
+        "url": "https://www.ticketnetwork.com/en/p/8404939",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgQ6",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Dance/Electronic"
+    "genre": "Dance/Electronic",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404939"
   }
 ]

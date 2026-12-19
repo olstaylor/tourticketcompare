@@ -653,11 +653,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8090643",
-        "url": "https://www.ticketnetwork.com/en/p/8090643",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8090643",
@@ -670,7 +670,7 @@
     "ticketmaster_discovery_event_id": "17FYv0G659y9xLw",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8090643",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8090643/Boy-George-tickets-Fri-Dec-18-2026-Utilita-Arena-Birmingham",
     "organizer_names": [
       "SJM LIMITED (NEW)"
@@ -730,7 +730,7 @@
         "event_id": "8008391",
         "url": "https://www.ticketnetwork.com/en/p/8008391",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

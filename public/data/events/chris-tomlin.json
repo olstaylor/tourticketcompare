@@ -1211,5 +1211,58 @@
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410729",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410729/Chris-Tomlin-tickets-Fri-Dec-3-2027-Tennessee-Theatre"
+  },
+  {
+    "id": "tm-chris-tomlin-2027-cincinnati-1avbz_bgkyxyohk",
+    "artist_slug": "chris-tomlin",
+    "artist_name": "Chris Tomlin",
+    "event_name": "Christmas with Chris Tomlin",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "Taft Theatre",
+    "datetime_iso": "2027-12-12T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1600658E7EC11F06",
+    "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600658E7EC11F06",
+        "discovery_event_id": "1AvbZ_bGkyXYoHk",
+        "url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_bGkyXYoHk",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

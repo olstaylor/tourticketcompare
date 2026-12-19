@@ -1371,5 +1371,217 @@
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398007",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398007/Josiah-Queen-tickets-Mon-Aug-2-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair"
+  },
+  {
+    "id": "tm-josiah-queen-2027-plant-city-z7r9jz1aakzv6",
+    "artist_slug": "josiah-queen",
+    "artist_name": "Josiah Queen",
+    "event_name": "Josiah Queen",
+    "city": "Plant City",
+    "country": "United States Of America",
+    "venue": "Florida Strawberry Festival",
+    "datetime_iso": "2027-03-06T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZv6",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZv6",
+        "discovery_event_id": "Z7r9jZ1AAkZv6",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZv6",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-josiah-queen-2027-minneapolis-z7r9jz1aavse7",
+    "artist_slug": "josiah-queen",
+    "artist_name": "Josiah Queen",
+    "event_name": "Josiah Queen",
+    "city": "Minneapolis",
+    "country": "United States Of America",
+    "venue": "Target Center",
+    "datetime_iso": "2027-04-25T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAvse7",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAvse7",
+        "discovery_event_id": "Z7r9jZ1AAvse7",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAvse7",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-josiah-queen-2027-kansas-city-z7r9jz1aavpe4",
+    "artist_slug": "josiah-queen",
+    "artist_name": "Josiah Queen",
+    "event_name": "Damascus Road Tour with Josiah Queen",
+    "city": "Kansas City",
+    "country": "United States Of America",
+    "venue": "T-Mobile Center",
+    "datetime_iso": "2027-04-26T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAvPe4",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAvPe4",
+        "discovery_event_id": "Z7r9jZ1AAvPe4",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAvPe4",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-josiah-queen-2027-morrison-z7r9jz1aae3vz",
+    "artist_slug": "josiah-queen",
+    "artist_name": "Josiah Queen",
+    "event_name": "Josiah Queen",
+    "city": "Morrison",
+    "country": "United States Of America",
+    "venue": "Red Rocks Amphitheatre",
+    "datetime_iso": "2027-05-11T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAe3vZ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAe3vZ",
+        "discovery_event_id": "Z7r9jZ1AAe3vZ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAe3vZ",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

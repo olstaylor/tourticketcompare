@@ -52,7 +52,15 @@ export const LAST_MINUTE_RULES = Object.freeze({
   minDaysToShow: 0,
   maxDaysToShow: 2,
   maxRows: 30,
-  perArtist: 3
+  perArtist: 3,
+  // Near the show date feeds carry placeholder prices (StubHub International on
+  // North American dates, very high TicketNetwork lows), and about 45% of
+  // daily rows are carry-forwards of an earlier reading, not a fresh check.
+  // So: Vivid Seats and TicketNetwork only, readings of 1,000 or more are not
+  // trusted, and the held readings must be fresh (observations > 0).
+  sites: ["vivid-seats", "ticketnetwork"],
+  maxPrice: 1000,
+  freshHeld: true
 });
 
 const DAY_MS = 86400000;
@@ -68,7 +76,7 @@ export async function fetchPriceMoverRows(db, now = Date.now()) {
   const marks = sites.map((_, i) => `?${i + 2}`).join(",");
   const result = await db
     .prepare(
-      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.last_observed_at, sp.rank priority_rank FROM provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE d.observed_date >= date(?1,'-45 day') AND d.provider IN (${marks}) ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
+      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.observations, d.last_observed_at, sp.rank priority_rank FROM provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE d.observed_date >= date(?1,'-45 day') AND d.provider IN (${marks}) ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
     )
     .bind(asOf, ...sites)
     .all();
@@ -89,7 +97,7 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
 
   const groups = new Map();
   for (const row of Array.isArray(rows) ? rows : []) {
-    if (!PRICE_MOVERS_SITES.has(trimmed(row?.provider))) continue;
+    if (!PRICE_MOVERS_SITES.has(trimmed(row?.provider)) || (r.sites && !r.sites.includes(trimmed(row?.provider)))) continue;
     const key = [row.event_id, row.provider, row.source, row.currency].map(trimmed).join("|");
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(row);
@@ -98,7 +106,7 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
   const found = [];
   for (const series of groups.values()) {
     series.sort((a, b) => trimmed(a.observed_date).localeCompare(trimmed(b.observed_date)));
-    const clean = series.filter((row) => Number(row.low_price_last) >= r.minPrice);
+    const clean = series.filter((row) => Number(row.low_price_last) >= r.minPrice && !(r.maxPrice && (Number(row.low_price_last) >= r.maxPrice || Number(row.low_price_min) >= r.maxPrice)));
     const latest = clean[clean.length - 1];
     if (!latest) continue;
     const event = byId.get(trimmed(latest.event_id));
@@ -124,6 +132,7 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
     const to = Number(latest.low_price_last);
     const threshold = from * (1 - r.minDropShare);
     const tail = between.slice(-r.heldReadings);
+    if (r.freshHeld && !tail.every((row) => Number(row.observations) > 0)) continue;
     if (tail.length < r.heldReadings || !tail.every((row) => Number(row.low_price_last) <= threshold)) continue;
     if (!(to <= threshold && from - to >= r.minDropAmount)) continue;
     const localDate = eventLocalDateIso(event);

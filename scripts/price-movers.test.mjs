@@ -16,7 +16,7 @@ assert(PRICE_MOVERS_INDEXABLE === false, "launches noindex");
 
 const mk = (id, readings, extra = {}) => readings.map(([d, last]) => ({
   event_id: id, artist_slug: "amy", provider: extra.provider || "vivid-seats", source: "s", currency: extra.currency || "USD",
-  observed_date: d, low_price_min: last, low_price_last: last, last_observed_at: `${d}T09:00:00Z`, priority_rank: extra.rank ?? 1
+  observed_date: d, low_price_min: last, low_price_last: last, observations: extra.observations ?? 2, last_observed_at: `${d}T09:00:00Z`, priority_rank: extra.rank ?? 1
 }));
 const days = ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24"];
 const fall = (hi, lo) => days.map((d, i) => [d, i < 5 ? hi : lo]);
@@ -55,11 +55,12 @@ assert(renderPriceMoversBody({ path: "/price-movers", movers: { movers: [], tota
 const lmNow = Date.parse("2026-11-24T12:00:00Z");
 const lmDays = ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24"];
 const lm = (id, prices, extra = {}) => mk(id, lmDays.map((d, i) => [d, prices[i]]), extra);
-const lmEvents = [ev("lm", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsmall", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmfar", { datetime_iso: "2026-12-05T20:00:00Z" }), ev("lmpast", { datetime_iso: "2026-11-23T20:00:00Z" }), ev("lmdip", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcxl", { datetime_iso: "2026-11-26T10:00:00Z", ticketmaster_status_code: "cancelled" })];
-const lmRows = [...lm("lm", [100, 100, 80, 80]), ...lm("lmsmall", [100, 100, 95, 95]), ...lm("lmfar", [100, 100, 80, 80]), ...lm("lmpast", [100, 100, 80, 80]), ...lm("lmdip", [100, 100, 100, 80]), ...lm("lmcxl", [100, 100, 80, 80])];
+const lmEvents = [ev("lm", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsh", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmhi", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcarry", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsmall", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmfar", { datetime_iso: "2026-12-05T20:00:00Z" }), ev("lmpast", { datetime_iso: "2026-11-23T20:00:00Z" }), ev("lmdip", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcxl", { datetime_iso: "2026-11-26T10:00:00Z", ticketmaster_status_code: "cancelled" })];
+const lmRows = [...lm("lmsh", [100, 100, 80, 80], { provider: "stubhub-international" }), ...lm("lmhi", [1500, 1500, 1000, 1000]), ...lm("lmcarry", [100, 100, 80, 80], { observations: 0 }),...lm("lm", [100, 100, 80, 80]), ...lm("lmsmall", [100, 100, 95, 95]), ...lm("lmfar", [100, 100, 80, 80]), ...lm("lmpast", [100, 100, 80, 80]), ...lm("lmdip", [100, 100, 100, 80]), ...lm("lmcxl", [100, 100, 80, 80])];
 const lmOut = deriveLastMinuteDrops(lmRows, lmEvents, catalog, ["amy"], lmNow);
 assert(lmOut.movers.map((m) => m.eventId).join() === "lm", `last-minute lists only held 15%+ falls on shows 0-2 days out, got ${lmOut.movers.map((m) => m.eventId)}`);
 assert(lmOut.movers[0].from === 100 && lmOut.movers[0].to === 80 && lmOut.movers[0].fromDate === "2026-11-21", "last-minute keeps both dated prices");
+assert(deriveLastMinuteDrops(lmRows, lmEvents, catalog, ["amy"], lmNow).movers.length === 1, "last-minute skips StubHub International, 1,000+ placeholder prices and carried-forward readings");
 assert(derivePriceMovers(lmRows, lmEvents, catalog, ["amy"], lmNow).movers.length === 0, "weekly view does not list shows under 3 days away");
 const lmHtml = renderPriceMoversBody({ path: "/price-movers", breadcrumb: [], movers: { movers: [], total: 0 }, lastMinute: lmOut });
 assert(lmHtml.includes("Last-minute price drops") && lmHtml.includes("$80") && lmHtml.includes("$100") && lmHtml.includes("/feeds/last-minute-drops.xml"), "page shows last-minute section with both prices and feed link");
@@ -67,9 +68,9 @@ assert(!/crash|cheapest|save |guarantee/i.test(lmHtml), "no crash, cheapest, sav
 
 // The production SQL runs against SQLite with bound parameters.
 const sqlite = new DatabaseSync(":memory:");
-sqlite.exec("CREATE TABLE provider_pricing_daily (event_id, artist_slug, provider, source, currency, observed_date, low_price_min, low_price_last, last_observed_at); CREATE TABLE show_priority (event_id, rank);");
-const ins = sqlite.prepare("INSERT INTO provider_pricing_daily VALUES (?,?,?,?,?,?,?,?,?)");
-for (const r of rows) ins.run(r.event_id, r.artist_slug, r.provider, r.source, r.currency, r.observed_date, r.low_price_min, r.low_price_last, r.last_observed_at);
+sqlite.exec("CREATE TABLE provider_pricing_daily (event_id, artist_slug, provider, source, currency, observed_date, low_price_min, low_price_last, observations, last_observed_at); CREATE TABLE show_priority (event_id, rank);");
+const ins = sqlite.prepare("INSERT INTO provider_pricing_daily VALUES (?,?,?,?,?,?,?,?,?,?)");
+for (const r of rows) ins.run(r.event_id, r.artist_slug, r.provider, r.source, r.currency, r.observed_date, r.low_price_min, r.low_price_last, r.observations, r.last_observed_at);
 sqlite.prepare("INSERT INTO show_priority VALUES ('drop', 1)").run();
 const db = { prepare: (sql) => ({ bind: (...v) => ({ all: async () => ({ results: sqlite.prepare(sql).all(Object.fromEntries(v.map((x, i) => [`?${i + 1}`, x]))) }) }) }) };
 const fetched = await fetchPriceMoverRows(db, now);

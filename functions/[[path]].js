@@ -5310,7 +5310,7 @@ export function renderComparisonHubEventCards(events = [], env = {}, now = null)
   const asOf = formatVerificationDate(new Date(Number.isFinite(now) ? now : Date.now()).toISOString().slice(0, 10));
   return `<section id="current-events" class="nested-panel" data-nosnippet><h2>Prices on upcoming shows${
     asOf ? `, as of ${escapeHtml(asOf)}` : ""
-  }</h2><p>The next shows with checked ticket links.</p>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
+  }</h2>${renderMoneyDisclosureHtml()}<div class="card-grid show-card-grid">${shows
     .map((show) =>
       renderShowCardServerHtml(
         show,
@@ -9106,10 +9106,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "See upcoming shows",
       "#current-events",
       "button button-primary"
-    )}${anchor("Browse artists", "#compare-by-artist", "button button-secondary")}</div></section><section id="compare-by-artist" class="nested-panel"><h2>Start with an artist</h2><p>Open an artist, then pick your date.</p>${renderComparisonHubArtistCards(
+    )}${anchor("Browse artists", "#compare-by-artist", "button button-secondary")}</div></section><section id="compare-by-artist" class="nested-panel"><h2>Start with an artist</h2>${renderComparisonHubArtistCards(
       catalog,
       events
-    )}</section><section id="compare-by-city" class="nested-panel"><h2>Find a concert by city or venue</h2><p>Pick a city below or ${anchor("browse venues", "/venues", "text-link")} to find your date.</p>${renderComparisonHubCityLinks(
+    )}</section><section id="compare-by-city" class="nested-panel"><h2>Find a concert by city or venue</h2><p>${anchor("Browse venues", "/venues", "text-link")}</p>${renderComparisonHubCityLinks(
       events
     )}</section>${renderPriceGuideLinksHtml(
       [...(route.priceGuideDirectory || [])].sort((a, b) => b.showCount - a.showCount || a.name.localeCompare(b.name)).slice(0, 12),

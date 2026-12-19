@@ -143,6 +143,9 @@ const EVENTS = [
   const none = deriveArtistPresales([EVENTS[3]], ARTIST.slug, NOW_MS);
   assert(!none.indexable && none.windowCount === 0, "no presale, no index");
   assert(policy.presalePageGate({ showCount: 0, indexWindowCount: 0 }).reasons.join() === "no_upcoming_shows,no_presale_window", "the gate reports its reasons");
+  assert(policy.PRESALE_SEARCH_HOLDOUT_SLUGS.size === 18, "the owner-approved presale holdout is the 18 pages approved on 2026-12-19");
+  assert(policy.presalePageGate({ artistSlug: "rush", showCount: 3, indexWindowCount: 2 }).reasons.includes("owner_search_holdout"), "a holdout presale page stays noindex even with an open window");
+  assert(policy.presalePageGate({ artistSlug: "morgan-wallen", showCount: 3, indexWindowCount: 2 }).indexable, "a presale page outside the holdout keeps the window gate only");
 
   const calendar = deriveUpcomingPresales(EVENTS, NOW_MS);
   assert(calendar.artistCount === 2 && calendar.windowCount === 4, "/on-sale lists every artist's live windows within the lookahead");

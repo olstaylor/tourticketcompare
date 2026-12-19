@@ -73,9 +73,13 @@ const longDate = (iso) => {
  * @param {any[]} rows TOUR_LEAGUE_SQL rows.
  * @param {any[]} events events.json records.
  * @param {any[]} artists artists.json records.
- * @param {{ now: number }} options
+ * @param {{ now: number, maxObservationAgeDays?: number | null }} options
+ *   maxObservationAgeDays: when set, a reading must carry `last_observed_at` no
+ *   more than this many days before its rollup day (the rollup carries an
+ *   unchanged price forward, so an old capture is not evidence of a standing
+ *   price). The league leaves it unset.
  */
-export function tourLeagueDateFigures(rows, events, artists, { now }) {
+export function tourLeagueDateFigures(rows, events, artists, { now, maxObservationAgeDays = null }) {
   const asOf = isoDay(now);
   const eventList = Array.isArray(events) ? events : [];
   const byId = new Map(eventList.map((event) => [trimmed(event?.id), event]));
@@ -104,14 +108,20 @@ export function tourLeagueDateFigures(rows, events, artists, { now }) {
     const observed = trimmed(row.observed_date);
     const age = dayDiff(asOf, observed);
     if (age > TOUR_LEAGUE_GATE.maxReadingAgeDays || age < 0) continue;
-    if (!readings.has(event.id)) readings.set(event.id, { event, prices: new Map() });
+    if (maxObservationAgeDays !== null) {
+      const capturedMs = Date.parse(`${trimmed(row.last_observed_at).replace(/Z$/, "")}Z`);
+      if (!Number.isFinite(capturedMs) || Date.parse(`${observed}T23:59:59Z`) - capturedMs > maxObservationAgeDays * 86400000) continue;
+    }
+    if (!readings.has(event.id)) readings.set(event.id, { event, prices: new Map(), carried: new Map() });
     readings.get(event.id).prices.set(site, price);
+    // observations = 0 marks a day carried from an earlier one: nothing changed, nothing recorded.
+    readings.get(event.id).carried.set(site, row.observations !== undefined && Number(row.observations) === 0);
     if (!newest || observed > newest) newest = observed;
   }
 
   const dates = new Map();
   let droppedLow = 0;
-  for (const { event, prices } of readings.values()) {
+  for (const { event, prices, carried } of readings.values()) {
     const entries = [...prices.entries()].map(([site, price]) => ({ site, price, currency: "USD" }));
     const hide = implausiblyLowAmongSites(entries);
     const kept = entries.filter((_, index) => !hide[index]);
@@ -122,7 +132,8 @@ export function tourLeagueDateFigures(rows, events, artists, { now }) {
       slug: trimmed(event.artist_slug),
       tourName: trimmed(event.tour_name),
       figure: Math.min(...kept.map((entry) => entry.price)),
-      sites: Object.fromEntries(kept.map((entry) => [entry.site, entry.price]))
+      sites: Object.fromEntries(kept.map((entry) => [entry.site, entry.price])),
+      carried: kept.every((entry) => carried.get(entry.site) === true)
     });
   }
   return { asOf, newest, droppedLow, names, dates };

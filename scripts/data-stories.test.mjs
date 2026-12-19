@@ -297,7 +297,8 @@ for (let a = 0; a < 13; a += 1) {
 const piNew = event("idx-1", "2027-05-05T22:00:00Z", { artist_name: "Idx 1", tour_name: "Idx 1 Tour" });
 piEvents.push(piNew);
 piNow.push({ artist_slug: "idx-1", event_id: piNew.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-11-15", price: 999 });
-const px = buildPriceIndexFigures(piNow, piBase, piEvents, piArtists, { now: PI_NOW });
+const stamp = (rows) => rows.map((r) => ({ last_observed_at: `${r.observed_date}T08:00:00`, ...r }));
+const px = buildPriceIndexFigures(stamp(piNow), stamp(piBase), piEvents, piArtists, { now: PI_NOW });
 assert(px.tourCount === 13 && px.matchedDates === 91, "only dates priced at both readings are compared");
 assert(px.lower === 48 && px.higher === 42 && px.same === 1, "lower, higher and about-the-same are counted per date");
 assert(px.tours.find((t) => t.slug === "idx-2").typicalDateChangePct === -10 && px.tours.find((t) => t.slug === "idx-1").typicalDateChangePct === 10, "typical change per date is the median of each date's own change");
@@ -326,17 +327,17 @@ for (let d = 0; d < 6; d += 1) {
   edgeBase.push({ artist_slug: "edge", event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-10-17", price: 100 });
   edgeNow.push({ artist_slug: "edge", event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-11-15", price: d % 2 ? 102 : 98 });
 }
-const edge = buildPriceIndexFigures(edgeNow, edgeBase, edgeEvents, edgeArtists, { now: PI_NOW });
+const edge = buildPriceIndexFigures(stamp(edgeNow), stamp(edgeBase), edgeEvents, edgeArtists, { now: PI_NOW });
 assert(edge.same === 6 && edge.lower === 0 && edge.higher === 0 && edge.tours[0].lower === 0 && edge.tours[0].higher === 0, "exactly +/-2% counts as about the same, pooled and per tour");
 
 // The earlier reading must come from on or before its own date, tested against one history with both endpoints.
 const { DatabaseSync } = await import("node:sqlite");
 const db = new DatabaseSync(":memory:");
-db.exec("CREATE TABLE provider_pricing_daily (artist_slug TEXT, event_id TEXT, provider TEXT, currency TEXT, observed_date TEXT, low_price_last REAL)");
-const insert = db.prepare("INSERT INTO provider_pricing_daily VALUES (?, ?, ?, ?, ?, ?)");
+db.exec("CREATE TABLE provider_pricing_daily (artist_slug TEXT, event_id TEXT, provider TEXT, currency TEXT, observed_date TEXT, low_price_last REAL, observations INTEGER, last_observed_at TEXT)");
+const insert = db.prepare("INSERT INTO provider_pricing_daily VALUES (?, ?, ?, ?, ?, ?, ?, ?)");
 for (const ev of edgeEvents) {
-  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-10-17", 100);
-  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-11-15", 150);
+  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-10-17", 100, 3, "2026-10-17T08:00:00");
+  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-11-15", 150, 2, "2026-11-15T08:00:00");
 }
 const histNow = db.prepare(priceIndexSql("2026-11-16")).all().map((r) => ({ ...r, price: r.price }));
 const histBase = db.prepare(priceIndexSql(priceIndexBaseDate("2026-11-16"))).all();
@@ -358,10 +359,27 @@ for (let d = 0; d < 6; d += 1) {
   sBase.push(row("vivid-seats", "2026-10-17", 100), row("ticketnetwork", "2026-10-17", 90));
   sNow.push(row("vivid-seats", "2026-11-15", 120));
 }
-const sens = buildPriceIndexFigures(sNow, sBase, sEvents, sArtists, { now: PI_NOW });
+const sens = buildPriceIndexFigures(stamp(sNow), stamp(sBase), sEvents, sArtists, { now: PI_NOW });
 assert(sens.typicalDateChangePct === 33.3 && sens.sensitivity.typicalDateChangePct === 20 && sens.sensitivity.dates === 6 && sens.sensitivity.datesWithChangedSellers === 6, "a vanished seller moves the headline but not the same-sites check");
 const sPost = renderPriceIndexPost({ ...px, matchedDates: 900 }, null, [{ slug: "tour-price-index-november-2026", issue: "November 2026" }]);
 assert(sPost.includes("## Same sites at both readings") && sPost.includes("[November 2026](/blog/tour-price-index-november-2026)"), "the post carries the same-sites check and the archive list");
 assert(priceIndexSlug("2026-12-18") === "tour-price-index-december-2026" && sPost.includes(`/blog/${priceIndexSlug(px.asOf)}`), "each edition has its own dated URL");
+
+// Carried prices: the rollup repeats an unchanged price on later days.
+const cEvents = [];
+const cArtists = [{ slug: "carry", name: "Carry", indexing_status: "indexable_with_substantial_content" }];
+const cNow = [];
+const cBase = [];
+for (let d = 0; d < 8; d += 1) {
+  const ev = event("carry", `2027-${String(d + 2).padStart(2, "0")}-14T22:00:00Z`, { artist_name: "Carry", tour_name: "Carry Tour" });
+  cEvents.push(ev);
+  const row = (observed, price, observations, seen) => ({ artist_slug: "carry", event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: observed, price, observations, last_observed_at: seen });
+  // Dates 0-5 are carried but were last captured recently; dates 6-7 were last captured months ago.
+  cBase.push(row("2026-10-17", 100, 0, d < 6 ? "2026-10-10T08:00:00" : "2026-06-01T08:00:00"));
+  cNow.push(row("2026-11-15", 100, 0, d < 6 ? "2026-10-10T08:00:00" : "2026-06-01T08:00:00"));
+}
+const carried = buildPriceIndexFigures(cNow, cBase, cEvents, cArtists, { now: PI_NOW });
+assert(carried.matchedDates === 6 && carried.carried.earlier === 6 && carried.carried.latest === 6, "a recently captured carried price counts and is disclosed; one captured months ago is left out");
+assert(renderPriceIndexPost({ ...px, matchedDates: 900 }).includes("were carried that way"), "the post discloses carried standing prices");
 
 console.log(`data-stories: ${passed} assertions passed`);

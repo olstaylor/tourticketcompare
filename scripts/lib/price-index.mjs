@@ -32,6 +32,9 @@ export const PRICE_INDEX_GATE = {
   minMatchedDates: 500,
   // No tour may be more than this share of the matched dates.
   maxTourShare: 0.1,
+  // A reading's last capture may be at most this old; an unchanged price is
+  // carried forward by the rollup, so older than this is not evidence it still stands.
+  maxObservationAgeDays: 45,
   tableSize: 15,
   moverSize: 5
 };
@@ -42,7 +45,11 @@ export const PRICE_INDEX_BAND = 0.02;
 // The league query with an upper bound: the earlier reading must be the newest
 // one on or before its own date, never a later one.
 export function priceIndexSql(asOf) {
-  const sql = tourLeagueSql(asOf);
+  const sql = tourLeagueSql(asOf).replace(
+    "MIN(p.low_price_last) price",
+    "MIN(p.low_price_last) price, MAX(p.observations) observations, MAX(p.last_observed_at) last_observed_at"
+  );
+  if (!sql.includes("MAX(p.last_observed_at)")) throw new Error("priceIndexSql: the league query changed; add the observation columns again");
   const lower = `observed_date >= date('${asOf}','-2 day')`;
   if (!sql.includes(lower)) throw new Error("priceIndexSql: the league query changed; add the as-of upper bound again");
   return sql.replace(lower, `${lower} AND observed_date <= date('${asOf}')`);
@@ -69,9 +76,9 @@ const isHigher = (change) => settled(change) > PRICE_INDEX_BAND;
  * @param {{ now: number }} options
  */
 export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now }) {
-  const current = tourLeagueDateFigures(nowRows, events, artists, { now });
+  const current = tourLeagueDateFigures(nowRows, events, artists, { now, maxObservationAgeDays: PRICE_INDEX_GATE.maxObservationAgeDays });
   const baseNow = now - PRICE_INDEX_GATE.baseOffsetDays * 86400000;
-  const earlier = tourLeagueDateFigures(baseRows, events, artists, { now: baseNow });
+  const earlier = tourLeagueDateFigures(baseRows, events, artists, { now: baseNow, maxObservationAgeDays: PRICE_INDEX_GATE.maxObservationAgeDays });
 
   const matched = [];
   for (const [id, date] of current.dates) {
@@ -83,7 +90,7 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
       ? Math.min(...common.map((site) => date.sites[site])) / Math.min(...common.map((site) => before.sites[site])) - 1
       : null;
     const sameSellers = common.length === Object.keys(date.sites).length && common.length === Object.keys(before.sites).length;
-    matched.push({ ...date, then: before.figure, now: date.figure, change: date.figure / before.figure - 1, constant, sameSellers });
+    matched.push({ ...date, then: before.figure, now: date.figure, change: date.figure / before.figure - 1, constant, sameSellers, carriedThen: before.carried, carriedNow: date.carried });
   }
 
   const tours = new Map();
@@ -149,6 +156,7 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
     higher,
     same: pool.length - lower - higher,
     sensitivity,
+    carried: { earlier: pool.filter((d) => d.carriedThen).length, latest: pool.filter((d) => d.carriedNow).length },
     tours: listed
   };
 }
@@ -253,6 +261,7 @@ ${rises.length ? moverTable(rises) : "No tour in the sample had a typical rise t
 - **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs ${PRICE_INDEX_GATE.minDatesPerTour} or more such dates, and the Index needs ${PRICE_INDEX_GATE.minTours} or more tours.
 - **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within ${band}% either way counts as about the same.
 - **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
+- **Standing prices.** The daily record only writes a price when it changes, so an unchanged price is carried forward. ${figures.carried.earlier} of the ${total} dates at the earlier reading and ${figures.carried.latest} at the latest were carried that way. A carried price is used only if it was last captured within ${PRICE_INDEX_GATE.maxObservationAgeDays} days of the reading.
 - **Sample.** ${total} dates on ${figures.tourCount} tours, from the daily price record. Readings are the newest daily figure in the three days to ${longDate(figures.newestReading)}, against the three days to ${longDate(figures.baseNewestReading)}.
 - **Limits.** The Index says what listings cost when they were checked. It does not compare ticket sites with each other, and it is not a forecast. A bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 

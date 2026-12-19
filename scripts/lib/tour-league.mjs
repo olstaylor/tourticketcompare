@@ -102,7 +102,8 @@ export function tourLeagueDateFigures(rows, events, artists, { now }) {
     const price = Number(row.price);
     if (!(price >= TOUR_LEAGUE_GATE.minPrice)) continue;
     const observed = trimmed(row.observed_date);
-    if (dayDiff(asOf, observed) > TOUR_LEAGUE_GATE.maxReadingAgeDays) continue;
+    const age = dayDiff(asOf, observed);
+    if (age > TOUR_LEAGUE_GATE.maxReadingAgeDays || age < 0) continue;
     if (!readings.has(event.id)) readings.set(event.id, { event, prices: new Map() });
     readings.get(event.id).prices.set(site, price);
     if (!newest || observed > newest) newest = observed;

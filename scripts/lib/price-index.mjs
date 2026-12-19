@@ -31,8 +31,13 @@ export const PRICE_INDEX_GATE = {
 // A change inside this band reads as "about the same".
 export const PRICE_INDEX_BAND = 0.02;
 
+// The league query with an upper bound: the earlier reading must be the newest
+// one on or before its own date, never a later one.
 export function priceIndexSql(asOf) {
-  return tourLeagueSql(asOf);
+  const sql = tourLeagueSql(asOf);
+  const lower = `observed_date >= date('${asOf}','-2 day')`;
+  if (!sql.includes(lower)) throw new Error("priceIndexSql: the league query changed; add the as-of upper bound again");
+  return sql.replace(lower, `${lower} AND observed_date <= date('${asOf}')`);
 }
 
 export function priceIndexBaseDate(asOf) {
@@ -43,6 +48,10 @@ export function priceIndexBaseDate(asOf) {
 const sortedNums = (values) => [...values].sort((a, b) => a - b);
 const median = (values) => percentile(sortedNums(values), 0.5);
 const round1 = (value) => Math.round(value * 10) / 10;
+// Round away float noise so an exact +/-2% move (100 -> 102) reads as about the same.
+const settled = (change) => Math.round(change * 1e6) / 1e6;
+const isLower = (change) => settled(change) < -PRICE_INDEX_BAND;
+const isHigher = (change) => settled(change) > PRICE_INDEX_BAND;
 
 /**
  * @param {any[]} nowRows TOUR_LEAGUE_SQL rows at the as-of date.
@@ -87,8 +96,8 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
         medianNowUsd: Math.round(medianNow),
         medianOfMediansChangePct: round1((medianNow / medianThen - 1) * 100),
         typicalDateChangePct: round1(median(tour.dates.map((d) => d.change)) * 100),
-        lower: tour.dates.filter((d) => d.change < -PRICE_INDEX_BAND).length,
-        higher: tour.dates.filter((d) => d.change > PRICE_INDEX_BAND).length
+        lower: tour.dates.filter((d) => isLower(d.change)).length,
+        higher: tour.dates.filter((d) => isHigher(d.change)).length
       };
     })
     .sort((a, b) => b.dates - a.dates || a.label.localeCompare(b.label));
@@ -96,8 +105,8 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
   const listedDates = listed.reduce((sum, tour) => sum + tour.dates, 0);
   const inListed = new Set(listed.map((tour) => tour.slug));
   const pool = matched.filter((date) => inListed.has(date.slug));
-  const lower = pool.filter((d) => d.change < -PRICE_INDEX_BAND).length;
-  const higher = pool.filter((d) => d.change > PRICE_INDEX_BAND).length;
+  const lower = pool.filter((d) => isLower(d.change)).length;
+  const higher = pool.filter((d) => isHigher(d.change)).length;
 
   return {
     storyType: "tour-price-index",

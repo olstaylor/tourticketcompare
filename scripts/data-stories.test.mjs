@@ -315,4 +315,35 @@ assert(!/StubHub International (?:is|was) (?:cheaper|lower)|than Vivid/i.test(px
 assert(findFirstPersonPlural(pxPost).length === 0, "the Index does not speak as \"we\"");
 assert(renderPriceIndexPost(px, { date: "2026-11-01", status: "published" }).includes("status: published"), "a published Index stays published");
 
+// Exact +/-2% moves are "about the same", not float-noise lower/higher.
+const edgeEvents = [];
+const edgeArtists = [{ slug: "edge", name: "Edge", indexing_status: "indexable_with_substantial_content" }];
+const edgeNow = [];
+const edgeBase = [];
+for (let d = 0; d < 6; d += 1) {
+  const ev = event("edge", `2027-0${d + 2}-10T22:00:00Z`, { artist_name: "Edge", tour_name: "Edge Tour" });
+  edgeEvents.push(ev);
+  edgeBase.push({ artist_slug: "edge", event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-10-17", price: 100 });
+  edgeNow.push({ artist_slug: "edge", event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-11-15", price: d % 2 ? 102 : 98 });
+}
+const edge = buildPriceIndexFigures(edgeNow, edgeBase, edgeEvents, edgeArtists, { now: PI_NOW });
+assert(edge.same === 6 && edge.lower === 0 && edge.higher === 0 && edge.tours[0].lower === 0 && edge.tours[0].higher === 0, "exactly +/-2% counts as about the same, pooled and per tour");
+
+// The earlier reading must come from on or before its own date, tested against one history with both endpoints.
+const { DatabaseSync } = await import("node:sqlite");
+const db = new DatabaseSync(":memory:");
+db.exec("CREATE TABLE provider_pricing_daily (artist_slug TEXT, event_id TEXT, provider TEXT, currency TEXT, observed_date TEXT, low_price_last REAL)");
+const insert = db.prepare("INSERT INTO provider_pricing_daily VALUES (?, ?, ?, ?, ?, ?)");
+for (const ev of edgeEvents) {
+  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-10-17", 100);
+  insert.run("edge", ev.id, "vivid-seats", "USD", "2026-11-15", 150);
+}
+const histNow = db.prepare(priceIndexSql("2026-11-16")).all().map((r) => ({ ...r, price: r.price }));
+const histBase = db.prepare(priceIndexSql(priceIndexBaseDate("2026-11-16"))).all();
+assert(histNow.length === 6 && histNow.every((r) => r.observed_date === "2026-11-15" && r.price === 150), "the latest query reads the latest rows");
+assert(histBase.length === 6 && histBase.every((r) => r.observed_date === "2026-10-17" && r.price === 100), "the earlier query never reads a later row");
+const hist = buildPriceIndexFigures(histNow, histBase, edgeEvents, edgeArtists, { now: PI_NOW });
+assert(hist.tours[0].typicalDateChangePct === 50, "one history with both endpoints gives the real change, not zero");
+assert(buildPriceIndexFigures(histNow, histNow.map((r) => ({ ...r })), edgeEvents, edgeArtists, { now: PI_NOW }).baseNewestReading === "", "a reading dated after its own as-of date is ignored");
+
 console.log(`data-stories: ${passed} assertions passed`);

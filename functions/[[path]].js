@@ -10155,7 +10155,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261219a" defer></script>',
+    '<script src="/app.js?v=20261219b" defer></script>',
     '<script src="/shell.js?v=20261218a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

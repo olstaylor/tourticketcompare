@@ -494,7 +494,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   );
   assert(/href="\/api\/out\?[^"]*showId=pg-man-1[^"]*"/.test(cheapest.replace(/&amp;/g, "&")) && !/GBP\s?395/.test(cheapest), "the cheapest is that date's own tracked button, not a range");
   assert(/not every site/.test(cheapest) && !UNSUPPORTED_CHEAPEST_CLAIM.test(text(page.main)), "the panel says which sites it covers and makes no blanket promise");
-  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('id="priceGuideGlanceTitle"'), "the cheapest panel sits straight after the lead");
+  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('id="priceGuideDatesTitle"'), "the cheapest panel sits straight after the lead");
   // 2026-11-06: the artist page opens with the same cheapest pick (owner request
   // to make the cheapest ticket findable on the first phone screen).
   const artistPage = await render("/artists/oasis");
@@ -522,8 +522,8 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(/<div class="action-row"><a[^>]+href="\/artists\/oasis"[^>]*class="button button-primary"|<div class="action-row"><a[^>]+class="button button-primary"[^>]*href="\/artists\/oasis"/.test(page.main), "the lead's one primary action is comparing tickets on the artist page");
   // Owner review 2026-10-06: the summary comes straight after the lead, then
   // the per-date tables, then the supporting explanation.
-  assert(page.main.indexOf('id="priceGuideGlanceTitle"') < page.main.indexOf('id="priceGuideDatesTitle"') && page.main.indexOf('id="priceGuideDatesTitle"') < page.main.indexOf('id="priceGuideFaceTitle"'), "the summary precedes the date tables, which precede supporting explanation");
-  assert(/Where to buy/.test(page.main) && /Recent price changes/.test(page.main), "the summary covers sites and recent movement");
+  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('id="priceGuideDatesTitle"') && page.main.indexOf('id="priceGuideDatesTitle"') < page.main.indexOf('id="priceGuideFaceTitle"'), "the summary precedes the date tables, which precede supporting explanation");
+  assert(/Where Oasis tickets are listed/.test(page.main) && /priceGuideMovesTitle/.test(page.main), "sites and recent movement keep their own sections (no duplicate at-a-glance cards)");
   assert((page.main.match(/>Compare this show<\/a>/g) || []).length === 6, "every date, including a priced date, links to all its exact-show ticket options");
   assert(page.main.includes('href="/artists/oasis#show-pg-man-1"'), "exact-show comparison goes to the artist card anchor");
 
@@ -531,7 +531,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   const cityJumps = [...page.main.matchAll(/href="#(priceGuideCity-[^"]+)"/g)].map(match => match[1]);
   assert(cityJumps.length === 3 && new Set(cityJumps).size === cityJumps.length, "the city picker lists each current city once");
   for (const id of cityJumps) assert(page.main.includes(`<h3 id="${id}">`), "each city shortcut reaches its own displayed date table");
-  assert(page.main.indexOf('id="priceGuideGlanceTitle"') < page.main.indexOf('<summary>Choose a city</summary>'), "the existing price summary remains before city navigation");
+  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('<summary>Choose a city</summary>'), "the price summary remains before city navigation");
   const body = text(page.main);
   assert(body.includes("Face value: the official ticket price"), "the page answers the face-value question");
   assert(body.includes("This page doesn't show face value."), "and says plainly that it prints no face value");
@@ -555,8 +555,8 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   const outHrefs = [...page.main.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
   assert(outHrefs.length >= 2, "priced dates link out through /api/out");
   assert(outHrefs.every((href) => href.includes("ctaLocation=price_guide")), "the guide's CTAs carry the price_guide location");
-  // The next dates and their buttons open the guide, before the summary cards.
-  assert(page.main.indexOf('id="artistNextDatesTitle"') > page.main.indexOf('id="priceGuideTitle"') && page.main.indexOf('id="artistNextDatesTitle"') < page.main.indexOf('id="priceGuideGlanceTitle"'), "the guide opens with its next dates");
+  // The next dates and their buttons open the guide, before the date tables.
+  assert(page.main.indexOf('id="artistNextDatesTitle"') > page.main.indexOf('id="priceGuideTitle"') && page.main.indexOf('id="artistNextDatesTitle"') < page.main.indexOf('id="priceGuideDatesTitle"'), "the guide opens with its next dates");
   assert(!/href="#show-/.test(page.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || ""), "the guide's next dates link to the artist page's cards, not this page");
   assert(CTA_LOCATIONS.includes("price_guide"), "price_guide is in the allowlist, or /api/out discards it");
   assert(!/href="https:\/\/www\.(vividseats|ticketnetwork)/.test(page.main), "no raw affiliate URL on the page");
@@ -616,7 +616,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   for (let n = 0; n < 12; n += 1) tourRows.push({ provider: "vivid-seats", currency: "GBP", observed_date: recent(n), low: 200 - n * 2, shows: 2 });
   const page = await render(GUIDE_PATH, { withDb: true, dbOptions: { tourRows } });
   const section = page.main.match(/<section[^>]*priceGuideHistoryTitle[^]*?<\/section>/)?.[0] || "";
-  assert(/Vivid Seats: lowest listed price GBP 178 on [^,]+, \d{4}, down 7% from GBP 192 on /.test(text(section)), "the history section states the week change from two recorded days");
+  assert(/Vivid Seats[\s\S]*A week ago GBP 192 [^·]+ · now down 7%/.test(text(section)), "the history section states the week change from two recorded days");
   assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "the trend line adds no cheapest/save wording");
 }
 

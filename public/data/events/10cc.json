@@ -479,7 +479,7 @@
     "city": "Basingstoke",
     "country": "Great Britain",
     "venue": "The Anvil",
-    "datetime_iso": "2027-03-09T19:00:00Z",
+    "datetime_iso": "2027-03-09T19:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1F0064EFF392901E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-basingstoke-09-03-2027/event/1F0064EFF392901E",
@@ -487,7 +487,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-basingstoke-09-03-2027/event/1F0064EFF392901E",
-    "last_verified_at": "2026-11-27",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1906,7 +1906,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-cork-08-06-2027/event/1800658AC066C332",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1941,26 +1941,13 @@
     },
     "ticketmaster_discovery_event_id": "1AvOZ_bGklZ_iGw",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "DME PROMOTIONS LTD",
       "SINGULAR ARTISTS",
       "DEAG"
     ],
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-10cc-2027-co-mayo-1fkzvpoyafz7u7u1",
@@ -1978,7 +1965,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-co-mayo-10-06-2027/event/180065839154C3C9",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2013,29 +2000,11 @@
     },
     "ticketmaster_discovery_event_id": "1FkZvPOyAfZ7u7u1",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "NIBIRU LEISURE LTD"
     ],
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      },
-      {
-        "name": "Venue Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-17T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-10cc-2027-dublin-1kkzvp-fgagqlid",
@@ -2053,7 +2022,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-and-another-bloody-greatest-hits-dublin-11-06-2027/event/180065848C6ABB3B",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2088,31 +2057,13 @@
     },
     "ticketmaster_discovery_event_id": "1kkZvP-FGAGQliD",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "BORD GAIS ENERGY LTD",
       "SINGULAR ARTISTS"
     ],
     "ticket_limit": 9,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      },
-      {
-        "name": "BGE Rewards",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      },
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-17T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-10cc-2027-derry-1adoz_bgkrpwkgd",
@@ -2130,7 +2081,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-derry-12-06-2027/event/3800658BE5C9333B",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2165,21 +2116,13 @@
     },
     "ticketmaster_discovery_event_id": "1AdOZ_bGkRPwKGD",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SINGULAR ARTISTS",
       "KILIMANJARO LIVE",
       "DEAG"
     ],
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Promoter Presale",
-        "start": "2026-12-16T10:00:00Z",
-        "end": "2026-12-18T09:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-10cc-2027-belfast-1adoz_bgkr3fxmy",
@@ -2197,7 +2140,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-belfast-13-06-2027/event/3800658BD2222DF0",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2232,8 +2175,7 @@
     },
     "ticketmaster_discovery_event_id": "1AdOZ_bGkR3FxMY",
     "timezone": "Europe/London",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T10:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "SINGULAR ARTISTS",
       "KILIMANJARO LIVE",

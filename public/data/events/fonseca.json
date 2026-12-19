@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-duluth-georgia-03-19-2027/event/0E00654D0569D38E",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70,7 +70,14 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Offer - 25% OFF",
+        "start": "2026-12-18T19:00:00Z",
+        "end": "2027-01-06T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-durham-g5evz_fum0kyp",
@@ -786,7 +793,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-orlando-florida-04-11-2027/event/2200654DB3F24502",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -850,7 +857,14 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-18T16:30:00Z",
+        "end": "2027-01-06T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-inglewood-vvg1iz_fdn7_n7",
@@ -1155,7 +1169,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-san-jose-california-04-21-2027/event/1C00654D211C34E8",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1218,7 +1232,14 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Offer - 25% OFF",
+        "start": "2026-12-18T22:00:00Z",
+        "end": "2027-01-06T07:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-austin-z7r9jz1aaka38",

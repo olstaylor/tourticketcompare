@@ -2115,7 +2115,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-hershey-hershey-theatre-5-4-2027--concerts-rock/production/8044302",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-hershey-pennsylvania-05-04-2027/event/0200658EAF0966BC",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2157,8 +2157,7 @@
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkBRepQH",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2188,7 +2187,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-spartanburg-spartanburg-memorial-auditorium-5-9-2027--concerts-rock/production/8041576",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-50-years-spartanburg-south-carolina-05-09-2027/event/2D00658BDD1CD3E7",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2230,8 +2229,7 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bRq6u2E",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
     "presales": [
       {
@@ -2258,7 +2256,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-north-charleston-north-charleston-performing-arts-center-5-11-2027/production/8041453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-north-charleston-south-carolina-05-11-2027/event/2D0065883D1AC557",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2300,8 +2298,7 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bOWki49",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
@@ -2329,7 +2326,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-columbia-township-auditorium-5-12-2027/production/8041456",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-columbia-south-carolina-05-12-2027/event/2D00658A8EEF732F",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2371,8 +2368,7 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bnCDMGR",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "genre": "Rock",
     "presales": [
       {
@@ -2399,7 +2395,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-8-2027/production/8041466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-08-2027/event/0200658B9CF1CD95",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2441,8 +2437,7 @@
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkmjHjU4",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2472,7 +2467,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-9-2027/production/8041462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-09-2027/event/0200658BA25BDCC5",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2514,8 +2509,7 @@
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkmxpWSA",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2545,7 +2539,7 @@
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-7-11-2027/production/8041480",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-atlantic-city-new-jersey-07-11-2027/event/0200658B07D2667E",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2587,8 +2581,7 @@
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGki6VJ_X",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2681,7 +2674,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2716,6 +2709,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7AJ",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Rock"
   }
 ]

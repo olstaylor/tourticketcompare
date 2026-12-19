@@ -1192,7 +1192,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-8-2027/production/8054386",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-08-2027/event/0F00658A32367A08",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1234,8 +1234,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwuEIF",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876"
@@ -1256,7 +1255,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-vancouver-orpheum-theatre---vancouver-5-10-2027/production/8055892",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/interpol-north-america-tour-2027-vancouver-british-columbia-05-10-2027/event/11006589882545BA",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1298,8 +1297,7 @@
     },
     "ticketmaster_discovery_event_id": "1aoZkpaxe4AZeG5",
     "timezone": "America/Vancouver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION CANADA (LN)",
       "LIVE NATION MUSIC",
@@ -1326,7 +1324,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-reno-grand-theatre-at-grand-sierra-resort-5-12-2027/production/8056306",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-reno-nevada-05-12-2027/event/170065899458B20D",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1368,8 +1366,7 @@
     },
     "ticketmaster_discovery_event_id": "1FAYvPx_obZ7GdvC",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -1393,7 +1390,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1428,6 +1425,8 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwG9Iv",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 6,
+    "genre": "Rock"
   }
 ]

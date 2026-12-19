@@ -3016,7 +3016,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-prior-lake-mystic-lake-casino-hotel-4-2-2027/production/8042250",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-prior-lake-minnesota-04-02-2027/event/06006584ABA8A6F7",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3058,8 +3058,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AkZkp7Gkeln1hM",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [

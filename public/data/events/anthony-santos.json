@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/anthony-santos-tickets-newark-prudential-center-5-29-2027/production/7912589",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/anthony-santos-newark-new-jersey-05-29-2027/event/02006573DAA86CA6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -66,6 +66,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383230",
-    "stubhub_international_url": "https://www.stubhub.ie/anthony-santos-newark-tickets-5-29-2027/event/107685781"
+    "stubhub_international_url": "https://www.stubhub.ie/anthony-santos-newark-tickets-5-29-2027/event/107685781",
+    "ticket_limit": 8,
+    "genre": "Latin"
   }
 ]

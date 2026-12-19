@@ -1228,7 +1228,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1263,6 +1263,8 @@
     },
     "ticketmaster_discovery_event_id": "1AvbZ_bGkyXYoHk",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Religious"
   }
 ]

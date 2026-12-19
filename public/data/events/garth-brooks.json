@@ -2339,7 +2339,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-19-2027/event/2D006587E0281D7B",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2388,8 +2388,7 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO1vgD",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2414,7 +2413,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-20-2027/production/7998437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-20-2027/event/2D006587E02F1DA5",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2463,8 +2462,7 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLO5sUP",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2489,7 +2487,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-16-2027--concerts-country-and-folk/production/8006887",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-16-2027/event/06006588CAF2AE32",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2538,8 +2536,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkd1Hnzw",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2564,7 +2561,7 @@
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-17-2027--concerts-country-and-folk/production/8006885",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-17-2027/event/06006588CAF6AE34",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2613,8 +2610,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkd1WnzV",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2704,7 +2700,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2739,7 +2735,12 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bLOG-UY",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 8,
+    "genre": "Country"
   },
   {
     "id": "tm-garth-brooks-2027-sioux-falls-vv17bz_bgkwubpke",
@@ -2757,7 +2758,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2792,7 +2793,12 @@
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGkWubpkE",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 8,
+    "genre": "Country"
   },
   {
     "id": "tm-garth-brooks-2027-sioux-falls-vv17bz_bgkwuqkks",
@@ -2810,7 +2816,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2845,6 +2851,11 @@
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGkWuQkks",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AEG LIVE"
+    ],
+    "ticket_limit": 8,
+    "genre": "Country"
   }
 ]

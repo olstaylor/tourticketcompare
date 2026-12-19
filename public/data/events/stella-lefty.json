@@ -1970,7 +1970,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stella-lefty-long-way-home-tour-san-francisco-california-02-09-2027/event/1C006514CBF1F8F2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2027,6 +2027,11 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-28T17:00:00Z",
         "end": "2027-02-05T20:00:00Z"
+      },
+      {
+        "name": "Global Citizen Offer",
+        "start": "2026-12-18T22:00:00Z",
+        "end": "2027-02-09T06:00:00Z"
       }
     ],
     "organizer_names": [

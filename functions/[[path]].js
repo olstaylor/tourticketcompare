@@ -9024,7 +9024,9 @@ function renderEventPageBody(route, events, env) {
     disclosureLink: anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")
   });
   if (planHtml) route.planYourConcert = true;
-  const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount) }) : "";
+  // The lead's dated sentence already says seats and fees vary and the total is
+  // confirmed at checkout, so the "Starting prices only" line is not repeated.
+  const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
   )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerSentenceHtml}${verdictHtml}${answerHtml}${renderEventAlertHtml(artist, show, row, held)}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(

@@ -2257,9 +2257,9 @@ function relativeCheckAge(fetchedAt, now = Date.now()) {
 // functions/[[path]].js.
 const MONEY_DISCLOSURE_TEXT =
   "Some links earn TTC a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.";
-function renderMoneyDisclosure({ prices = true } = {}) {
+function renderMoneyDisclosure({ prices = true, summary = true } = {}) {
   const wrap = document.createElement("div");
-  if (prices) text(wrap, "p", PRICE_SUMMARY, "disclosure-note price-disclosure");
+  if (prices && summary) text(wrap, "p", PRICE_SUMMARY, "disclosure-note price-disclosure");
   const details = document.createElement("details");
   details.className = "money-disclosure";
   text(details, "summary", "About prices, seller order & affiliate links");
@@ -3587,7 +3587,11 @@ function renderArtist(artist) {
       : main.querySelector(".show-board .section-intro > p:not(.disclosure-note)")
         ? "Dates appear here once the source confirms them."
         : "",
-    serverShows.length ? renderMoneyDisclosure({ prices: serverShows.some(hasApprovedMarketplacePrice) }) : null
+    serverShows.length ? renderMoneyDisclosure({
+      prices: serverShows.some(hasApprovedMarketplacePrice),
+      // Keep in sync with the server: when the opening dates table already says fees are not confirmed, the board does not repeat "Starting prices only".
+      summary: !(serverLead && serverLead.textContent.includes("Fees not confirmed; the final total is set at checkout."))
+    }) : null
   );
   // Shared price/link help and the provenance block are both server-rendered
   // once from the shared content model; transplant, never rebuild.

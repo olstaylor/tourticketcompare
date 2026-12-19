@@ -382,4 +382,20 @@ const carried = buildPriceIndexFigures(cNow, cBase, cEvents, cArtists, { now: PI
 assert(carried.matchedDates === 6 && carried.carried.earlier === 6 && carried.carried.latest === 6, "a recently captured carried price counts and is disclosed; one captured months ago is left out");
 assert(renderPriceIndexPost({ ...px, matchedDates: 900 }).includes("were carried that way"), "the post discloses carried standing prices");
 
+// Carried status follows the reading that supplies the lowest figure.
+const mEvents = [];
+const mArtists = [{ slug: "mixed", name: "Mixed", indexing_status: "indexable_with_substantial_content" }];
+const mNow = [];
+const mBase = [];
+for (let d = 0; d < 6; d += 1) {
+  const ev = event("mixed", `2027-0${d + 2}-16T22:00:00Z`, { artist_name: "Mixed", tour_name: "Mixed Tour" });
+  mEvents.push(ev);
+  const row = (provider, observed, price, observations) => ({ artist_slug: "mixed", event_id: ev.id, provider, currency: "USD", observed_date: observed, price, observations, last_observed_at: `${observed}T08:00:00` });
+  for (const [list, day] of [[mBase, "2026-10-17"], [mNow, "2026-11-15"]]) {
+    list.push(row("vivid-seats", day, 100, 0), row("ticketnetwork", day, 150, 4));
+  }
+}
+const mixed = buildPriceIndexFigures(mNow, mBase, mEvents, mArtists, { now: PI_NOW });
+assert(mixed.medianNowUsd === 100 && mixed.carried.earlier === 6 && mixed.carried.latest === 6, "a date whose lowest price is carried counts as carried even if a dearer site was freshly observed");
+
 console.log(`data-stories: ${passed} assertions passed`);

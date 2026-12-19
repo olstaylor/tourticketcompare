@@ -133,7 +133,8 @@ export function tourLeagueDateFigures(rows, events, artists, { now, maxObservati
       tourName: trimmed(event.tour_name),
       figure: Math.min(...kept.map((entry) => entry.price)),
       sites: Object.fromEntries(kept.map((entry) => [entry.site, entry.price])),
-      carried: kept.every((entry) => carried.get(entry.site) === true)
+      // Carried only if every reading supplying the lowest figure was carried.
+      carried: kept.filter((entry) => entry.price === Math.min(...kept.map((e) => e.price))).every((entry) => carried.get(entry.site) === true)
     });
   }
   return { asOf, newest, droppedLow, names, dates };

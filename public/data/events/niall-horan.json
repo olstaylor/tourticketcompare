@@ -2634,7 +2634,7 @@
     "tour_name": "Dinner Party Live On Tour",
     "ticketmaster_event_id": "1E0064A7F3960B36",
     "ticketmaster_url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-denver-colorado-05-16-2027/event/1E0064A7F3960B36",
-    "seatgeek_url": "https://seatgeek.com/niall-horan-tickets/denver-colorado-ball-arena-2027-05-16-7-30-pm/concert/18235553",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/niall-horan-tickets-denver-ball-arena-5-16-2027/production/7017223",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-denver-colorado-05-16-2027/event/1E0064A7F3960B36",
@@ -2650,11 +2650,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18235553,
-        "url": "https://seatgeek.com/niall-horan-tickets/denver-colorado-ball-arena-2027-05-16-7-30-pm/concert/18235553",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7017223,
@@ -2748,7 +2748,7 @@
         "event_id": 18235554,
         "url": "https://seatgeek.com/niall-horan-tickets/west-valley-city-utah-maverik-center-2027-05-18-7-30-pm/concert/18235554",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2814,7 +2814,7 @@
     "tour_name": "Dinner Party Live On Tour",
     "ticketmaster_event_id": "190064A78D814E6F",
     "ticketmaster_url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-phoenix-arizona-05-20-2027/event/190064A78D814E6F",
-    "seatgeek_url": "https://seatgeek.com/niall-horan-tickets/phoenix-arizona-mortgage-matchup-center-2027-05-20-7-30-pm/concert/18235556",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/niall-horan-tickets-phoenix-mortgage-matchup-center-5-20-2027/production/7017195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-phoenix-arizona-05-20-2027/event/190064A78D814E6F",
@@ -2830,11 +2830,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18235556,
-        "url": "https://seatgeek.com/niall-horan-tickets/phoenix-arizona-mortgage-matchup-center-2027-05-20-7-30-pm/concert/18235556",
-        "verified": true,
-        "last_verified_at": "2026-12-14",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7017195,
@@ -2927,7 +2927,7 @@
         "event_id": 18235557,
         "url": "https://seatgeek.com/niall-horan-tickets/inglewood-california-kia-forum-2027-05-22-7-30-pm/concert/18235557",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3021,7 +3021,7 @@
         "event_id": 18235559,
         "url": "https://seatgeek.com/niall-horan-tickets/san-francisco-california-chase-center-2027-05-25-7-30-pm/concert/18235559",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3114,7 +3114,7 @@
         "event_id": 18235558,
         "url": "https://seatgeek.com/niall-horan-tickets/seattle-washington-climate-pledge-arena-2027-05-27-7-30-pm/concert/18235558",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3208,7 +3208,7 @@
         "event_id": 18235566,
         "url": "https://seatgeek.com/niall-horan-tickets/vancouver-canada-rogers-arena-2027-05-29-7-30-pm/concert/18235566",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {

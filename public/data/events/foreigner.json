@@ -222,7 +222,7 @@
         "event_id": 18570609,
         "url": "https://seatgeek.com/foreigner-tickets/pompano-beach-florida-pompano-beach-amphitheater-2027-02-19-8-pm/concert/18570609",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1995,7 +1995,7 @@
         "event_id": 18629078,
         "url": "https://seatgeek.com/foreigner-tickets/clearwater-florida-ruth-eckerd-hall-2027-02-16-8-pm/concert/18629078",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2391,7 +2391,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200658B9CF1CD95",
     "ticketmaster_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-08-2027/event/0200658B9CF1CD95",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foreigner-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-07-08-8-pm/concert/19081393",
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-8-2027/production/8041466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-08-2027/event/0200658B9CF1CD95",
@@ -2407,11 +2407,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081393,
+        "url": "https://seatgeek.com/foreigner-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-07-08-8-pm/concert/19081393",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8041466,
@@ -2463,7 +2463,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200658BA25BDCC5",
     "ticketmaster_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-09-2027/event/0200658BA25BDCC5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foreigner-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-07-09-8-pm/concert/19081392",
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-9-2027/production/8041462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-bethlehem-pennsylvania-07-09-2027/event/0200658BA25BDCC5",
@@ -2479,11 +2479,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081392,
+        "url": "https://seatgeek.com/foreigner-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-07-09-8-pm/concert/19081392",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8041462,
@@ -2535,7 +2535,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200658B07D2667E",
     "ticketmaster_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-atlantic-city-new-jersey-07-11-2027/event/0200658B07D2667E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foreigner-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-07-11-7-pm/concert/19080684",
     "vividseats_url": "https://www.vividseats.com/foreigner-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-7-11-2027/production/8041480",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-atlantic-city-new-jersey-07-11-2027/event/0200658B07D2667E",
@@ -2551,11 +2551,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080684,
+        "url": "https://seatgeek.com/foreigner-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-07-11-7-pm/concert/19080684",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8041480,
@@ -2670,7 +2670,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAk7AJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/foreigner-tickets/hyannis-massachusetts-cape-cod-melody-tent-2027-07-13-7-30-pm/concert/19099549",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
@@ -2686,11 +2686,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19099549,
+        "url": "https://seatgeek.com/foreigner-tickets/hyannis-massachusetts-cape-cod-melody-tent-2027-07-13-7-30-pm/concert/19099549",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

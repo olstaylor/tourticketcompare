@@ -998,28 +998,7 @@ assert(!/<script[^>]*type="text\/javascript"/.test(indexHtml), "index.html must 
     EXPECTED_CSP.includes(`'sha256-${inlineHash}'`),
     `CSP sha256 hash must match the inline bootstrap in index.html — expected 'sha256-${inlineHash}' in EXPECTED_CSP (update functions/[[path]].js, public/_headers, and EXPECTED_CSP together)`
   );
-  const drive = indexHtml.match(/<script nowprocket([^>]*)>([\s\S]*?)<\/script>/);
-  assert(drive, "the shared head must include the Travelpayouts Drive bootstrap");
-  for (const attribute of ['data-noptimize="1"', 'data-cfasync="false"', 'data-wpfc-render="false"', 'seraph-accel-crit="1"', 'data-no-defer="1"', 'data-cmp-ab="2"']) {
-    assert(drive[1].includes(attribute), `Drive must preserve the supplied ${attribute} attribute`);
-  }
-  const driveHash = createHash("sha256").update(drive[2], "utf8").digest("base64");
-  assert(EXPECTED_CSP.includes(`'sha256-${driveHash}'`), "CSP must authorize the exact inline Drive bootstrap");
-  const { runInNewContext } = await import("node:vm");
-  const scripts = [];
-  runInNewContext(drive[2], { document: {
-    createElement(tag) {
-      assert(tag === "script", "Drive must create a script element");
-      return { setAttribute(name, value) { this[name] = value; } };
-    },
-    head: { appendChild(script) { scripts.push(script); } }
-  } });
-  assert(scripts.length === 1 && scripts[0].src === "https://emrldtp.cc/NjE5MTU4.js?t=619158", "Drive must load the supplied account script exactly once");
-  assert(scripts[0].async === 1 && scripts[0]["data-cmp-ab"] === "2", "Drive must load asynchronously with the supplied CMP attribute");
-  for (const directive of ["script-src", "connect-src"]) {
-    const sources = EXPECTED_CSP.split(";").find((part) => part.trim().startsWith(`${directive} `));
-    assert(sources.includes("https://emrldtp.cc"), `CSP ${directive} must allow Drive's script and configuration requests`);
-  }
+  assert(!indexHtml.includes("emrldtp.cc"), "Travelpayouts Drive must not load from the shared head before consent");
   const staticHeaders = await read("public/_headers");
   assert(staticHeaders.includes(`Content-Security-Policy: ${EXPECTED_CSP}\n`), "static assets must use the same CSP as rendered routes");
 }
@@ -1087,7 +1066,7 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   assert(csp === EXPECTED_CSP, `${pathname} CSP should match expected value, got: ${csp}`);
   assert(!csp.includes("'unsafe-inline'"), `${pathname} CSP must not contain 'unsafe-inline'`);
   assert(csp.includes("https://utt.impactcdn.com"), `${pathname} CSP must allow the account Publisher Tag loader`);
-  assert(text.includes("https://emrldtp.cc/NjE5MTU4.js?t=619158"), `${pathname} must preserve the Drive installation from the shared head`);
+  assert(!text.includes("emrldtp.cc"), `${pathname} must not load Travelpayouts Drive before consent`);
   assert(text.includes('<script src="/consent.js?v=20261216a" defer></script>'), `${pathname} must load the consent manager`);
   assert(!text.includes("/impact-publisher-tag.js"), `${pathname} must not load the Impact publisher tag before consent`);
   assert(!text.includes("googletagmanager.com/gtm.js"), `${pathname} must not load Google Tag Manager before consent`);

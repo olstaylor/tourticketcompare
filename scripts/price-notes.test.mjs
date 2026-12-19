@@ -392,11 +392,11 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const low = (id) => /<p class="provider-cta-lowest">([\s\S]*?)<\/p>/.exec(card(html, id))?.[1] || "";
   const priced = text(low(PRICED.id));
   assert(/Lowest listed: USD\s+182 on Vivid Seats/.test(priced), "two fresh same-currency prices name the lower one");
-  assert(priced.includes("Checked 3 hours ago · fees not confirmed"), "the line carries its own check age and says fees are unconfirmed");
+  assert(priced.includes("Checked 3 hours ago") && !priced.includes("fees not confirmed"), "the line carries its own check age; the fee caveat is stated once on the page");
   assert(!priced.includes("StubHub"), "a card whose lowest seller is not StubHub International keeps the plain fee note");
   const shLow = text(low(SH_LOW.id));
   assert(/Lowest listed: USD\s+200 on StubHub International/.test(shLow), "StubHub International can be the named lowest seller");
-  assert(shLow.includes("fees not confirmed; StubHub's own page may show a higher price"), "when StubHub International is the lowest listed seller the note says its page may show a higher price");
+  assert(shLow.includes("Checked") && shLow.includes("StubHub's own page may show a higher price"), "when StubHub International is the lowest listed seller the note says its page may show a higher price");
   assert(!/\d+%|\$\s?\d|USD\s+2[1-9]\d/.test(shLow.replace(/Lowest listed: USD\s+200/, "")), "the note states no fee amount or estimate");
   const dec = text(low(DECIMALS.id));
   assert(/Lowest listed: USD\s+99\.50 on TicketNetwork/.test(dec), "decimals keep two places and pick the numerically lower price");

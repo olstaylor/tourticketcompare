@@ -2125,8 +2125,8 @@ function displayCountry(value) {
 const PRICE_DISCLOSURE =
   "Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.";
 const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and your final total is set at checkout on the ticket site.";
-const LOWEST_FEE_NOTE = "fees not confirmed";
-const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+const LOWEST_FEE_NOTE = "";
+const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "StubHub's own page may show a higher price";
 const VIVID_NON_US_NOTE =
   "Vivid Seats prices for this event are in USD. Fees, ticket quantity and the checkout currency are not confirmed, so do not compare them with other sellers' prices.";
 const VIVID_US_BASIS_COUNTRIES = new Set(["us", "usa", "united states", "united states of america", "ca", "canada"]);
@@ -2604,7 +2604,7 @@ function renderShowCard(show, options = {}) {
         lowLine.append(lowStrong, ` on ${lowest.name}`);
         const lowNote = document.createElement("span");
         lowNote.className = "provider-cta-lowest-note";
-        lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)} · ${lowestFeeNote(lowest.provider)}`;
+        lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)}${lowestFeeNote(lowest.provider) ? ` · ${lowestFeeNote(lowest.provider)}` : ""}`;
         lowLine.append(lowNote);
         body.append(lowLine);
       }

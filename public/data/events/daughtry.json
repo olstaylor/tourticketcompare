@@ -1704,7 +1704,7 @@
     "vividseats_url": "https://www.vividseats.com/daughtry-tickets-biloxi-hard-rock-live---biloxi-1-30-2027/production/7625172",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-biloxi-mississippi-01-30-2027/event/1B00653CFAAA9847",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1763,7 +1763,8 @@
     ],
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295477",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295477/Daughtry-tickets-Sat-Jan-30-2027-Hard-Rock-Live-Mississippi"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295477/Daughtry-tickets-Sat-Jan-30-2027-Hard-Rock-Live-Mississippi",
+    "legal_age_enforced": true
   },
   {
     "id": "tm-daughtry-2027-houston-g5diz_kxwqqcm",

@@ -313,15 +313,15 @@
     "city": "Denver",
     "country": "United States Of America",
     "venue": "Bellco Theatre",
-    "datetime_iso": "2027-01-30T03:00:00Z",
+    "datetime_iso": "2027-04-18T02:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A7-boZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-boZ",
-    "seatgeek_url": "https://seatgeek.com/cristian-castro-tickets/denver-colorado-bellco-theatre-2027-01-29-8-pm/concert/18103535",
-    "vividseats_url": "https://www.vividseats.com/cristian-castro-tickets-denver-bellco-theatre-at-colorado-convention-center-1-29-2027--concerts-latin-music/production/6707169",
+    "seatgeek_url": "",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-boZ",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -333,18 +333,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18103535,
-        "url": "https://seatgeek.com/cristian-castro-tickets/denver-colorado-bellco-theatre-2027-01-29-8-pm/concert/18103535",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 6707169,
-        "url": "https://www.vividseats.com/cristian-castro-tickets-denver-bellco-theatre-at-colorado-convention-center-1-29-2027--concerts-latin-music/production/6707169",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "stubhub": {
         "event_id": null,
@@ -361,19 +361,20 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "7757487",
-        "url": "https://www.ticketliquidator.com/tickets/7757487/Cristian-Castro-tickets-Fri-Jan-29-2027-Bellco-Theatre",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7-boZ",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7757487",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7757487/Cristian-Castro-tickets-Fri-Jan-29-2027-Bellco-Theatre",
-    "genre": "World"
+    "ticketliquidator_url": "",
+    "genre": "World",
+    "ticketmaster_status_code": "rescheduled"
   },
   {
     "id": "tm-cristian-castro-2027-west-valley-city-g5vzz_aklolqq",
@@ -383,15 +384,15 @@
     "city": "West Valley City",
     "country": "United States Of America",
     "venue": "Canyon View Credit Union Stage at Maverik Center",
-    "datetime_iso": "2027-01-31T03:00:00Z",
+    "datetime_iso": "2027-04-17T02:00:00Z",
     "tour_name": "Nada Solo Exitos Tour 2027",
     "ticketmaster_event_id": "1E006454DF81F75D",
     "ticketmaster_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-west-valley-city-utah-01-30-2027/event/1E006454DF81F75D",
-    "seatgeek_url": "https://seatgeek.com/cristian-castro-tickets/west-valley-city-utah-maverik-center-2027-01-30-8-pm/concert/18091097",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-west-valley-city-utah-01-30-2027/event/1E006454DF81F75D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -403,11 +404,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18091097,
-        "url": "https://seatgeek.com/cristian-castro-tickets/west-valley-city-utah-maverik-center-2027-01-30-8-pm/concert/18091097",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "vivid-seats": {
         "event_id": null,
@@ -424,11 +425,11 @@
         "availability_status": "not_checked"
       },
       "ticket-liquidator": {
-        "event_id": "7757476",
-        "url": "https://www.ticketliquidator.com/tickets/7757476/Cristian-Castro-tickets-Sat-Jan-30-2027-Maverik-Center",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
       },
       "ticketnetwork": {
         "event_id": "7757476",
@@ -446,8 +447,11 @@
     ],
     "ticket_limit": 10,
     "genre": "Latin",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7757476/Cristian-Castro-tickets-Sat-Jan-30-2027-Maverik-Center",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7757476"
+    "ticketliquidator_url": "",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7757476",
+    "ticketmaster_status_code": "rescheduled",
+    "previous_start_date": "2027-01-31T03:00:00Z",
+    "previous_start_timezone": "America/Denver"
   },
   {
     "id": "tm-cristian-castro-2027-anaheim-vv1aazkofgkeidrym",

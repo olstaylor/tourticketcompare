@@ -2469,7 +2469,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/tame-impala-deadbeat-tour-ciudad-de-mexico-27-02-2027/event/1400656AC19917B0",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2504,8 +2504,7 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_pGklvJorY",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "OCESA"
     ],

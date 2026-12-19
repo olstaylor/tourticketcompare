@@ -76,7 +76,7 @@
     "vividseats_url": "https://www.vividseats.com/meshuggah-tickets-laval-place-bell-2-13-2027--concerts-hard-rock/production/7761485",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/meshuggah-the-fortyyear-anomaly-w-testament-laval-quebec-02-13-2027/event/31006554FFA9E421",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -143,7 +143,14 @@
       "LIVE NATION CANADA-ROGERS"
     ],
     "ticket_limit": 8,
-    "genre": "Metal"
+    "genre": "Metal",
+    "presales": [
+      {
+        "name": "Offre 2 billets pour 99$",
+        "start": "2026-12-19T19:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-meshuggah-2027-detroit-z7r9jz1aa7t8-",

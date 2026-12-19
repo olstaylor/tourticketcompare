@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/celine-dion-tickets-london-hyde-park-7-4-2027--concerts-adult-contemporary/production/7990262",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-04-07-2027/event/37006587C97F406B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -66,7 +66,12 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8427253",
-    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-4-7-2027/event/107691305"
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-4-7-2027/event/107691305",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "THE ROYAL PARKS"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
@@ -84,7 +89,7 @@
     "vividseats_url": "https://www.vividseats.com/celine-dion-tickets-london-hyde-park-7-8-2027/production/7979121",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-08-07-2027/event/37006582B7BB82F4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -135,7 +140,12 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403836",
-    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-8-7-2027/event/107691215"
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-8-7-2027/event/107691215",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "THE ROYAL PARKS"
+    ],
+    "ticket_limit": 6
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
@@ -153,7 +163,7 @@
     "vividseats_url": "https://www.vividseats.com/celine-dion-tickets-london-hyde-park-7-9-2027/production/7979119",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-09-07-2027/event/37006582C34591E8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -204,6 +214,11 @@
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403837",
-    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-9-7-2027/event/107691222"
+    "stubhub_international_url": "https://www.stubhub.ie/celine-dion-tickets-london-hyde-park-9-7-2027/event/107691222",
+    "organizer_names": [
+      "AEG PRESENTS",
+      "THE ROYAL PARKS"
+    ],
+    "ticket_limit": 6
   }
 ]

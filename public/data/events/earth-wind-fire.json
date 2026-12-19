@@ -1886,7 +1886,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-maryland-heights-missouri-06-09-2027/event/06006588A25A65B6",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1935,8 +1935,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkexpJpU",
     "timezone": "America/Chicago",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1968,7 +1967,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-indianapolis-indiana-06-11-2027/event/05006587BAC955F7",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2010,8 +2009,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AAZkp6GkeBw49M",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2047,7 +2045,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cincinnati-ohio-06-12-2027/event/16006584BD10CD74",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2096,8 +2094,7 @@
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkeW7GgV",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2122,7 +2119,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-huber-heights-ohio-06-15-2027/event/16006584CCF0E5F3",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2164,8 +2161,7 @@
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdGHC9S",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "R&B",
     "presales": [
@@ -2193,7 +2189,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cuyahoga-falls-ohio-06-16-2027/event/0500658B6ABA2523",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2242,8 +2238,7 @@
     },
     "ticketmaster_discovery_event_id": "vv17fZ_bGkcnmxfN",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2275,7 +2270,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2324,8 +2319,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpaGkds55bb",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2357,7 +2351,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2406,8 +2400,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b3xUNQP",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2439,7 +2432,7 @@
     "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-25-2027/production/8041673",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2488,8 +2481,7 @@
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRSWMw1",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2530,7 +2522,7 @@
     "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-26-2027/production/8041675",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2579,8 +2571,7 @@
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRST9w8",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2621,7 +2612,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-uncasville-connecticut-06-30-2027/event/1D006588D94E62EB",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2670,8 +2661,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bN_KJ5l",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T15:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 6,
     "genre": "R&B",
     "presales": [
@@ -2700,7 +2690,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2749,8 +2739,7 @@
     },
     "ticketmaster_discovery_event_id": "1A_ZkpFGkdvE4-h",
     "timezone": "America/Phoenix",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -2787,7 +2776,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-west-valley-city-utah-08-25-2027/event/1E006587C1A45659",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2829,8 +2818,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bLvtA__",
     "timezone": "America/Denver",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T17:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "AEG LIVE"
     ],
@@ -2860,7 +2848,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-ridgefield-washington-08-27-2027/event/0F006584EAFBB46D",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2902,26 +2890,10 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bKnXDoc",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "R&B",
     "presales": [
-      {
-        "name": "Artist Presale",
-        "start": "2026-12-15T18:00:00Z",
-        "end": "2026-12-18T17:59:00Z"
-      },
-      {
-        "name": "Tribal Presale",
-        "start": "2026-12-15T18:00:00Z",
-        "end": "2026-12-18T17:59:00Z"
-      },
-      {
-        "name": "Forever Rewards Presale",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-18T17:59:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-12-18T18:00:00Z",
@@ -2946,7 +2918,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-bend-oregon-09-01-2027/event/0F006582973F586A",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2988,8 +2960,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b192g-n",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -3020,7 +2991,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-lincoln-california-09-04-2027/event/1C0065849905A929",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3069,8 +3040,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3_vQ0t",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 8,
     "genre": "R&B",
     "presales": [
@@ -3099,7 +3069,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3148,8 +3118,7 @@
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b76xf8E",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -3186,7 +3155,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-paso-robles-california-09-08-2027/event/09006588E6E8CB30",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3228,8 +3197,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkdJBGiY",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "NEDERLANDER CONCERTS"
     ],
@@ -3260,7 +3228,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-14-2027/event/0A0065818E0D3A02",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3309,8 +3277,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkCdKIe",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "GOLDENVOICE (AEG)"
     ],
@@ -3342,7 +3309,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-15-2027/event/0A0065818E123A0E",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3391,8 +3358,7 @@
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bkC7NIC",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "GOLDENVOICE (AEG)"
     ],
@@ -3424,7 +3390,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-19",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3466,8 +3432,7 @@
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkeMOFDo",
     "timezone": "America/Los_Angeles",
-    "status": "announced",
-    "public_onsale_at": "2026-12-18T18:00:00Z",
+    "status": "on-sale",
     "ticket_limit": 4,
     "genre": "R&B",
     "presales": [
@@ -3495,7 +3460,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3530,7 +3495,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzr6",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   },
   {
     "id": "tm-earth-wind-fire-2027-lenox-z7r9jz1aak7ed",
@@ -3548,7 +3514,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ed",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3583,7 +3549,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7ed",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   },
   {
     "id": "tm-earth-wind-fire-2027-albuquerque-z7r9jz1aak7e7",
@@ -3601,7 +3568,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3636,7 +3603,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7e7",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   },
   {
     "id": "tm-earth-wind-fire-2027-colorado-springs-z7r9jz1aak7ek",
@@ -3654,7 +3622,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ek",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3689,7 +3657,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7ek",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   },
   {
     "id": "tm-earth-wind-fire-2027-morrison-z7r9jz1aak7e6",
@@ -3707,7 +3676,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3742,6 +3711,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7e6",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "R&B"
   }
 ]

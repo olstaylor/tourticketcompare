@@ -83832,7 +83832,7 @@
     "ticketmaster_event_id": "0500650AC74ADF45",
     "ticketmaster_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
     "seatgeek_url": "https://seatgeek.com/missio-tickets/cleveland-ohio-cambridge-room-at-house-of-blues-cleveland-1-2027-01-17-7-pm/concert/18492738",
-    "vividseats_url": "https://www.vividseats.com/missio-tickets-cleveland-cambridge-room-at-house-of-blues-cleveland-1-17-2027/production/7424860",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
     "last_verified_at": "2026-11-07",
@@ -83854,11 +83854,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7424860,
-        "url": "https://www.vividseats.com/missio-tickets-cleveland-cambridge-room-at-house-of-blues-cleveland-1-17-2027/production/7424860",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -91771,7 +91771,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZP-S",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "seatgeek_url": "https://seatgeek.com/pink-martini-tickets/bellingham-washington-mount-baker-theatre-2027-01-24-7-pm/concert/18668823",
-    "vividseats_url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "last_verified_at": "2026-11-07",
@@ -91793,11 +91793,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7412091,
-        "url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -105914,7 +105914,7 @@
     "ticketmaster_event_id": "2200650DC5CE36DD",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-orlando-florida-12-19-2026/event/2200650DC5CE36DD",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/orlando-florida-kia-center-2026-12-19-2-30-pm/concert/18573474",
-    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536589",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536577",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-orlando-florida-12-19-2026/event/2200650DC5CE36DD",
     "last_verified_at": "2026-11-22",
@@ -105936,10 +105936,10 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7536589,
-        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536589",
+        "event_id": 7536577,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-orlando-kia-center-12-19-2026/production/7536577",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -105987,7 +105987,7 @@
     "ticketmaster_event_id": "16006503A6666A07",
     "ticketmaster_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-pittsburgh-pennsylvania-12-19-2026/event/16006503A6666A07",
     "seatgeek_url": "https://seatgeek.com/trans-siberian-orchestra-tickets/pittsburgh-pennsylvania-ppg-paints-arena-2026-12-19-2-30-pm/concert/18573477",
-    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536581",
+    "vividseats_url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536587",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-pittsburgh-pennsylvania-12-19-2026/event/16006503A6666A07",
     "last_verified_at": "2026-11-22",
@@ -106009,10 +106009,10 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7536581,
-        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536581",
+        "event_id": 7536587,
+        "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-pittsburgh-ppg-paints-arena-12-19-2026/production/7536587",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106086,7 +106086,7 @@
         "event_id": 7536557,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-philadelphia-xfinity-mobile-arena-12-20-2026/production/7536557",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106159,7 +106159,7 @@
         "event_id": 7536539,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-tampa-benchmark-international-arena-12-20-2026/production/7536539",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106232,7 +106232,7 @@
         "event_id": 7536515,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-cleveland-rocket-arena-12-22-2026/production/7536515",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106305,7 +106305,7 @@
         "event_id": 7536509,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-indianapolis-gainbridge-fieldhouse-12-22-2026/production/7536509",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106379,7 +106379,7 @@
         "event_id": 7536458,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-detroit-little-caesars-arena-12-23-2026/production/7536458",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106452,7 +106452,7 @@
         "event_id": 7536573,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-rosemont-allstate-arena-12-23-2026--concerts-world-music/production/7536573",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106533,7 +106533,7 @@
         "event_id": 7536431,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-newark-prudential-center-12-26-2026/production/7536431",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106603,7 +106603,7 @@
         "event_id": 7536381,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-milwaukee-fiserv-forum-12-26-2026/production/7536381",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106678,7 +106678,7 @@
         "event_id": 7536405,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-washington-capital-one-arena-12-27-2026/production/7536405",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106759,7 +106759,7 @@
         "event_id": 7536395,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-minneapolis-target-center-12-27-2026/production/7536395",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -133108,7 +133108,7 @@
     "ticketmaster_event_id": "3600652AA8E1605E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/malcolm-todd-do-that-again-tour-glasgow-25-02-2027/event/3600652AA8E1605E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/malcolm-todd-tickets-glasgow-barrowland-ballroom-2-25-2027/production/7558498",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/malcolm-todd-do-that-again-tour-glasgow-25-02-2027/event/3600652AA8E1605E",
     "last_verified_at": "2026-11-07",
@@ -133130,11 +133130,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7558498,
+        "url": "https://www.vividseats.com/malcolm-todd-tickets-glasgow-barrowland-ballroom-2-25-2027/production/7558498",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -138771,7 +138771,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvK1a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "seatgeek_url": "https://seatgeek.com/dinosaur-jr-tickets/brooklyn-new-york-brooklyn-steel-2027-02-11-8-pm/concert/18540431",
-    "vividseats_url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "last_verified_at": "2026-11-07",
@@ -138793,11 +138793,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7492601,
-        "url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -139419,7 +139419,7 @@
         "event_id": 7492671,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-toronto-the-danforth-music-hall-3-7-2027--concerts-rock/production/7492671",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -214393,7 +214393,7 @@
         "event_id": 7536551,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-toronto-scotiabank-arena-12-29-2026--concerts-world-music/production/7536551",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -214454,7 +214454,7 @@
         "event_id": 7536271,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-kansas-city-t-mobile-center-12-29-2026/production/7536271",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -214534,7 +214534,7 @@
         "event_id": 7536245,
         "url": "https://www.vividseats.com/trans-siberian-orchestra-tickets-buffalo-keybank-center-12-30-2026/production/7536245",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -231495,7 +231495,7 @@
         "event_id": 6683044,
         "url": "https://www.vividseats.com/foy-vance-tickets-nashville-the-basement-east-4-9-2027/production/6683044",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -252199,7 +252199,7 @@
         "event_id": 7692644,
         "url": "https://www.vividseats.com/hazlett-tickets-london-o2-shepherds-bush-empire-3-20-2027/production/7692644",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -271623,7 +271623,7 @@
         "event_id": 7580487,
         "url": "https://www.vividseats.com/the-lemonheads-tickets-roseville-goldfield-trading-post---roseville-3-5-2027/production/7580487",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -280873,7 +280873,7 @@
     "ticketmaster_event_id": "3600654E99D23B5D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/saint-levant-afandi-world-tour-glasgow-18-01-2027/event/3600654E99D23B5D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/saint-levant-tickets-glasgow-swg3-galvanizers-yard-1-18-2027/production/7744441",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/saint-levant-afandi-world-tour-glasgow-18-01-2027/event/3600654E99D23B5D",
     "last_verified_at": "2026-11-07",
@@ -280895,11 +280895,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7744441,
+        "url": "https://www.vividseats.com/saint-levant-tickets-glasgow-swg3-galvanizers-yard-1-18-2027/production/7744441",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -324173,7 +324173,7 @@
     "ticketmaster_event_id": "1610784975",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bryan-adams-roll-with-the-punches-tickets/1610784975?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/bryan-adams-tickets-magdeburg-domplatz-magdeburg-8-13-2027/production/7661286",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bryan-adams-roll-with-the-punches-tickets/1610784975?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -324195,11 +324195,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7661286,
-        "url": "https://www.vividseats.com/bryan-adams-tickets-magdeburg-domplatz-magdeburg-8-13-2027/production/7661286",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -343553,7 +343553,7 @@
     "ticketmaster_event_id": "3700651D06D6B739",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/jake-bugg-bristol-21-02-2027/event/3700651D06D6B739",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/jake-bugg-tickets-bristol-bristol-beacon-2-21-2027/production/8021273",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/jake-bugg-bristol-21-02-2027/event/3700651D06D6B739",
     "last_verified_at": "2026-11-07",
@@ -343575,11 +343575,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 8021273,
-        "url": "https://www.vividseats.com/jake-bugg-tickets-bristol-bristol-beacon-2-21-2027/production/8021273",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -352730,7 +352730,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA70_y",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70_y",
     "seatgeek_url": "https://seatgeek.com/interpol-tickets/sayreville-new-jersey-starland-ballroom-2027-03-27-8-pm/concert/18710358",
-    "vividseats_url": "https://www.vividseats.com/interpol-tickets-sayreville-starland-ballroom-3-27-2027--concerts-rock/production/7745559",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70_y",
     "last_verified_at": "2026-11-07",
@@ -352752,11 +352752,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7745559,
-        "url": "https://www.vividseats.com/interpol-tickets-sayreville-starland-ballroom-3-27-2027--concerts-rock/production/7745559",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -354146,7 +354146,7 @@
     "ticketmaster_event_id": "1F006537FBED7DA7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-leeds-08-05-2027/event/1F006537FBED7DA7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/erasure-tickets-leeds-first-direct-arena---leeds-5-8-2027/production/7632443",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-leeds-08-05-2027/event/1F006537FBED7DA7",
     "last_verified_at": "2026-11-07",
@@ -354168,11 +354168,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7632443,
+        "url": "https://www.vividseats.com/erasure-tickets-leeds-first-direct-arena---leeds-5-8-2027/production/7632443",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -358226,7 +358226,7 @@
         "event_id": 7136374,
         "url": "https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -375675,7 +375675,7 @@
     "ticketmaster_event_id": "1776378129",
     "ticketmaster_url": "https://www.ticketmaster.es/event/mon-laferte-tickets/1776378129?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/mon-laferte-tickets/1776378129?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -375697,11 +375697,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7250274,
+        "url": "https://www.vividseats.com/mon-laferte-tickets-madrid-movistar-arena---madrid-1-13-2027/production/7250274",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -407222,7 +407222,7 @@
         "event_id": 7870477,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-baltimore-cfg-bank-arena-6-5-2027--theater-family/production/7870477",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -407503,7 +407503,7 @@
         "event_id": 7870475,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-19-2027/production/7870475",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -407966,7 +407966,7 @@
         "event_id": 7870490,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-pittsburgh-ppg-paints-arena-7-3-2027--theater-family/production/7870490",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -408154,7 +408154,7 @@
         "event_id": 7870491,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-atlanta-state-farm-arena-7-10-2027--theater-family/production/7870491",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -408245,7 +408245,7 @@
         "event_id": 7870495,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-orlando-kia-center-7-17-2027--theater-family/production/7870495",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -408534,7 +408534,7 @@
         "event_id": 7870497,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-phoenix-mortgage-matchup-center-7-24-2027--theater-family/production/7870497",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -408625,7 +408625,7 @@
         "event_id": 7870453,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-tacoma-tacoma-dome-8-14-2027/production/7870453",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -409182,7 +409182,7 @@
         "event_id": 7870502,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-birmingham-utilita-arena-birmingham-10-16-2027--theater-family/production/7870502",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -409322,7 +409322,7 @@
         "event_id": 7870505,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-london-the-o2---london-10-23-2027--theater-family/production/7870505",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -425744,7 +425744,7 @@
     "ticketmaster_event_id": "1F006566B7485A9D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/on-the-waterfront-presents-tom-jones-liverpool-20-06-2027/event/1F006566B7485A9D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tom-jones-tickets-liverpool-liverpool-pier-head-6-20-2027/production/7883828",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/on-the-waterfront-presents-tom-jones-liverpool-20-06-2027/event/1F006566B7485A9D",
     "last_verified_at": "2026-11-20",
@@ -425766,11 +425766,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7883828,
+        "url": "https://www.vividseats.com/tom-jones-tickets-liverpool-liverpool-pier-head-6-20-2027/production/7883828",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -437947,7 +437947,7 @@
         "event_id": 7978497,
         "url": "https://www.vividseats.com/two-door-cinema-club-tickets-halifax-piece-hall-8-7-2027/production/7978497",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -440383,7 +440383,7 @@
         "event_id": 7870543,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-las-vegas-t-mobile-arena-8-7-2027--theater-family/production/7870543",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -456500,7 +456500,7 @@
         "event_id": 7936703,
         "url": "https://www.vividseats.com/chris-stassy-tickets-manchester-platt-fields-park-8-7-2027/production/7936703",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -474912,7 +474912,7 @@
         "event_id": 7973592,
         "url": "https://www.vividseats.com/ella-langley-tickets-vancouver-rogers-arena-3-18-2027--concerts-country-and-folk/production/7973592",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -481810,7 +481810,7 @@
         "event_id": 7979139,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-25-2027/production/7979139",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -481891,7 +481891,7 @@
         "event_id": 7979401,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-4-2027--concerts-pop/production/7979401",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -481953,7 +481953,7 @@
         "event_id": 7979405,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-6-2027--concerts-pop/production/7979405",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -482007,7 +482007,7 @@
         "event_id": 7979407,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-7-2027--concerts-pop/production/7979407",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -482069,7 +482069,7 @@
         "event_id": 7979395,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-8-2027--concerts-pop/production/7979395",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -482147,7 +482147,7 @@
         "event_id": 7980670,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -482271,7 +482271,7 @@
         "event_id": 7983867,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -483234,7 +483234,7 @@
     "ticketmaster_event_id": "3E006581EA148A29",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-glasgow-o2-academy-glasgow-11-9-2027--concerts-country-and-folk/production/7964584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/treaty-oak-revival-glasgow-09-11-2027/event/3E006581EA148A29",
     "last_verified_at": "2026-12-16",
@@ -483256,11 +483256,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964584,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-glasgow-o2-academy-glasgow-11-9-2027--concerts-country-and-folk/production/7964584",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -484152,7 +484152,7 @@
         "event_id": 8000968,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-alpharetta-ameris-bank-amphitheatre-5-8-2027--concerts-rock/production/8000968",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484233,7 +484233,7 @@
         "event_id": 8000974,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-antonio-aztec-theatre---san-antonio-5-14-2027--concerts-rock/production/8000974",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484315,7 +484315,7 @@
         "event_id": 8000976,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-houston-house-of-blues-houston-5-16-2027--concerts-rock/production/8000976",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484616,7 +484616,7 @@
         "event_id": 8001003,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-23-2027--concerts-rock/production/8001003",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484705,7 +484705,7 @@
         "event_id": 8000999,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-24-2027--concerts-rock/production/8000999",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484794,7 +484794,7 @@
         "event_id": 8001011,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484855,7 +484855,7 @@
         "event_id": 8001025,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-asbury-park-summer-stage-at-stone-pony-7-31-2027--concerts-rock/production/8001025",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484929,7 +484929,7 @@
         "event_id": 8001031,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-asbury-park-summer-stage-at-stone-pony-8-1-2027--concerts-rock/production/8001031",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485003,7 +485003,7 @@
         "event_id": 8001034,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-3-2027--concerts-rock/production/8001034",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485081,7 +485081,7 @@
         "event_id": 8001037,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-4-2027--concerts-rock/production/8001037",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485159,7 +485159,7 @@
         "event_id": 8001039,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-wantagh-northwell-health-at-jones-beach-theater-8-7-2027--concerts-rock/production/8001039",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485241,7 +485241,7 @@
         "event_id": 8001045,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-louisville-iroquois-amphitheater-8-13-2027--concerts-rock/production/8001045",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485314,7 +485314,7 @@
         "event_id": 8001051,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-chesterfield-chesterfield-amphitheater-8-14-2027--concerts-rock/production/8001051",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485388,7 +485388,7 @@
         "event_id": 8001061,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-san-diego-humphreys-concerts-by-the-bay-8-19-2027--concerts-rock/production/8001061",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485787,7 +485787,7 @@
         "event_id": 8006201,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-17-2027/production/8006201",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485849,7 +485849,7 @@
         "event_id": 8006887,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-16-2027--concerts-country-and-folk/production/8006887",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485923,7 +485923,7 @@
         "event_id": 8006885,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-17-2027--concerts-country-and-folk/production/8006885",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -485997,7 +485997,7 @@
         "event_id": 7998553,
         "url": "https://www.vividseats.com/u2-tickets-miami-gardens-hard-rock-stadium-8-14-2027--concerts-rock/production/7998553",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486086,7 +486086,7 @@
         "event_id": 7998545,
         "url": "https://www.vividseats.com/u2-tickets-east-rutherford-metlife-stadium-8-30-2027--concerts-rock/production/7998545",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486174,7 +486174,7 @@
         "event_id": 7998557,
         "url": "https://www.vividseats.com/u2-tickets-toronto-rogers-stadium---toronto-9-11-2027--concerts-rock/production/7998557",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486240,7 +486240,7 @@
         "event_id": 7998563,
         "url": "https://www.vividseats.com/u2-tickets-foxborough-gillette-stadium-9-17-2027--concerts-rock/production/7998563",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486329,7 +486329,7 @@
         "event_id": 7998567,
         "url": "https://www.vividseats.com/u2-tickets-inglewood-sofi-stadium-10-5-2027--concerts-rock/production/7998567",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486418,7 +486418,7 @@
         "event_id": 7999142,
         "url": "https://www.vividseats.com/beck-tickets-albany-palace-theatre-albany-4-15-2027/production/7999142",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486498,7 +486498,7 @@
         "event_id": 7999326,
         "url": "https://www.vividseats.com/beck-tickets-wallingford-toyota-oakdale-theatre-4-18-2027--concerts-alternative/production/7999326",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486579,7 +486579,7 @@
         "event_id": 7999196,
         "url": "https://www.vividseats.com/beck-tickets-columbus-wexner-center-for-the-arts---mershon-auditorium-4-21-2027--concerts-alternative/production/7999196",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486725,7 +486725,7 @@
         "event_id": 7999208,
         "url": "https://www.vividseats.com/beck-tickets-indianapolis-murat-theatre-at-old-national-centre-4-24-2027--concerts-alternative/production/7999208",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486805,7 +486805,7 @@
         "event_id": 7999158,
         "url": "https://www.vividseats.com/beck-tickets-cincinnati-andrew-j-brady-music-center-4-25-2027/production/7999158",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486960,7 +486960,7 @@
         "event_id": 7999260,
         "url": "https://www.vividseats.com/beck-tickets-dallas-music-hall-at-fair-park-5-2-2027--concerts-alternative/production/7999260",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487041,7 +487041,7 @@
         "event_id": 7999272,
         "url": "https://www.vividseats.com/beck-tickets-phoenix-arizona-financial-theatre-5-6-2027--concerts-alternative/production/7999272",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487122,7 +487122,7 @@
         "event_id": 7999276,
         "url": "https://www.vividseats.com/beck-tickets-las-vegas-fontainebleau-las-vegas-5-7-2027--concerts-alternative/production/7999276",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487203,7 +487203,7 @@
         "event_id": 7999310,
         "url": "https://www.vividseats.com/beck-tickets-hollywood-dolby-theatre-5-8-2027--concerts-alternative/production/7999310",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487542,7 +487542,7 @@
         "event_id": 7990878,
         "url": "https://www.vividseats.com/jon-pardi-tickets-wilkes-barre-mohegan-arena-at-casey-plaza-4-30-2027/production/7990878",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487962,7 +487962,7 @@
         "event_id": 8005579,
         "url": "https://www.vividseats.com/gary-allan-tickets-reading-santander-performing-arts-center-3-6-2027/production/8005579",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -488025,7 +488025,7 @@
         "event_id": 8005757,
         "url": "https://www.vividseats.com/gary-allan-tickets-dubuque-five-flags-center-3-11-2027/production/8005757",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -488087,7 +488087,7 @@
         "event_id": 8004948,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-tennessee-theatre-12-3-2027/production/8004948",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -490171,7 +490171,7 @@
         "event_id": 8034903,
         "url": "https://www.vividseats.com/bruno-mars-tickets-manchester-etihad-stadium-7-8-2027/production/8034903",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -492557,7 +492557,7 @@
         "event_id": 8026525,
         "url": "https://www.vividseats.com/yg---keenon-jackson-tickets-phoenix-9th-and-jackson-2-19-2027/production/8026525",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -492959,7 +492959,7 @@
         "event_id": 8046075,
         "url": "https://www.vividseats.com/rod-stewart-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-3-13-2027/production/8046075",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -493576,7 +493576,7 @@
         "event_id": 8041673,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-25-2027/production/8041673",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -493666,7 +493666,7 @@
         "event_id": 8041675,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-26-2027/production/8041675",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -494604,7 +494604,7 @@
         "event_id": 7999314,
         "url": "https://www.vividseats.com/beck-tickets-montreal-place-des-arts---salle-wilfrid-pelletier-4-19-2027--concerts-alternative/production/7999314",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -494666,7 +494666,7 @@
         "event_id": 8042174,
         "url": "https://www.vividseats.com/turnpike-troubadours-tickets-oklahoma-city-paycom-center-4-2-2027--concerts-country-and-folk/production/8042174",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -494856,7 +494856,7 @@
         "event_id": 8042250,
         "url": "https://www.vividseats.com/air-supply-tickets-prior-lake-mystic-lake-casino-hotel-4-2-2027/production/8042250",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -494926,7 +494926,7 @@
         "event_id": 8044302,
         "url": "https://www.vividseats.com/foreigner-tickets-hershey-hershey-theatre-5-4-2027--concerts-rock/production/8044302",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -494998,7 +494998,7 @@
         "event_id": 8041576,
         "url": "https://www.vividseats.com/foreigner-tickets-spartanburg-spartanburg-memorial-auditorium-5-9-2027--concerts-rock/production/8041576",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495067,7 +495067,7 @@
         "event_id": 8041453,
         "url": "https://www.vividseats.com/foreigner-tickets-north-charleston-north-charleston-performing-arts-center-5-11-2027/production/8041453",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495137,7 +495137,7 @@
         "event_id": 8041456,
         "url": "https://www.vividseats.com/foreigner-tickets-columbia-township-auditorium-5-12-2027/production/8041456",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495206,7 +495206,7 @@
         "event_id": 8041466,
         "url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-8-2027/production/8041466",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495278,7 +495278,7 @@
         "event_id": 8041462,
         "url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-9-2027/production/8041462",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495350,7 +495350,7 @@
         "event_id": 8041480,
         "url": "https://www.vividseats.com/foreigner-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-7-11-2027/production/8041480",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495423,7 +495423,7 @@
         "event_id": 7552865,
         "url": "https://www.vividseats.com/charli-xcx-tickets-glasgow-ovo-hydro-2-15-2027--concerts-pop/production/7552865",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495848,7 +495848,7 @@
         "event_id": 8051363,
         "url": "https://www.vividseats.com/treaty-oak-revival-tickets-savannah-enmarket-arena-2-25-2027--concerts-country-and-folk/production/8051363",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -495920,7 +495920,7 @@
         "event_id": 7795117,
         "url": "https://www.vividseats.com/nebraskaland-days-festival-tickets-north-platte-nebraskaland-grounds---wild-west-arena-6-25-2027--concerts-music-festivals/production/7795117",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -496299,7 +496299,7 @@
         "event_id": 7620105,
         "url": "https://www.vividseats.com/alex-warren-tickets-exeter-powderham-castle-6-26-2027/production/7620105",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -496473,7 +496473,7 @@
         "event_id": 7835392,
         "url": "https://www.vividseats.com/mariah-carey-tickets-exeter-powderham-castle-6-27-2027/production/7835392",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -496539,7 +496539,7 @@
         "event_id": 7835308,
         "url": "https://www.vividseats.com/fall-out-boy-tickets-boston-fenway-park-7-30-2027--concerts-rock/production/7835308",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -496821,7 +496821,7 @@
     "ticketmaster_event_id": "3800658BD2222DF0",
     "ticketmaster_url": "https://www.ticketmaster.ie/10cc-belfast-13-06-2027/event/3800658BD2222DF0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-belfast-belfast-waterfront-auditorium-6-13-2027/production/8047838",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-belfast-13-06-2027/event/3800658BD2222DF0",
     "last_verified_at": "2026-12-19",
@@ -496843,11 +496843,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8047838,
+        "url": "https://www.vividseats.com/10cc-tickets-belfast-belfast-waterfront-auditorium-6-13-2027/production/8047838",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497846,7 +497846,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkZv6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-05-7-30-pm/concert/18796256",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-plant-city-florida-strawberry-festival-grounds-3-5-2027--concerts-world-music/production/7870296",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
     "last_verified_at": "2026-12-19",
@@ -497868,11 +497868,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870296,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-plant-city-florida-strawberry-festival-grounds-3-5-2027--concerts-world-music/production/7870296",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497908,7 +497908,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvse7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/minneapolis-minnesota-target-center-2027-04-24-7-pm/concert/18574516",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-minneapolis-target-center-4-24-2027--concerts-world-music/production/7537186",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
     "last_verified_at": "2026-12-19",
@@ -497930,11 +497930,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7537186,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-minneapolis-target-center-4-24-2027--concerts-world-music/production/7537186",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497970,7 +497970,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvPe4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/kansas-city-missouri-t-mobile-center-2027-04-25-7-pm/concert/18574519",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-kansas-city-t-mobile-center-4-25-2027/production/7537482",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
     "last_verified_at": "2026-12-19",
@@ -497992,11 +497992,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7537482,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-kansas-city-t-mobile-center-4-25-2027/production/7537482",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498032,7 +498032,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAe3vZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-10-7-30-pm/concert/18639219",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-morrison-red-rocks-amphitheatre-5-10-2027--concerts-world-music/production/7621194",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
     "last_verified_at": "2026-12-19",
@@ -498054,11 +498054,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7621194,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-morrison-red-rocks-amphitheatre-5-10-2027--concerts-world-music/production/7621194",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498454,7 +498454,7 @@
     "ticketmaster_event_id": "2D006587E0321DB0",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-21-2027--concerts-country-and-folk/production/8067699",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
     "last_verified_at": "2026-12-19",
@@ -498476,11 +498476,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8067699,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-21-2027--concerts-country-and-folk/production/8067699",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498520,7 +498520,7 @@
     "ticketmaster_event_id": "0600658F4D6161A7",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-15-2027/production/8069341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
     "last_verified_at": "2026-12-19",
@@ -498542,11 +498542,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8069341,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-15-2027/production/8069341",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498586,7 +498586,7 @@
     "ticketmaster_event_id": "0600658F4D6861B1",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-18-2027/production/8068825",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
     "last_verified_at": "2026-12-19",
@@ -498608,11 +498608,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8068825,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-18-2027/production/8068825",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498652,7 +498652,7 @@
     "ticketmaster_event_id": "0F00658A32317A01",
     "ticketmaster_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-7-2027/production/8070493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
     "last_verified_at": "2026-12-19",
@@ -498674,11 +498674,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8070493,
+        "url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-7-2027/production/8070493",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498707,7 +498707,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAyFS",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyFS",
     "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-17-7-pm/concert/19031084",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/remi-wolf-tickets-morrison-red-rocks-amphitheatre-5-17-2027--concerts-pop/production/7992011",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyFS",
     "last_verified_at": null,
@@ -498729,11 +498729,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7992011,
+        "url": "https://www.vividseats.com/remi-wolf-tickets-morrison-red-rocks-amphitheatre-5-17-2027--concerts-pop/production/7992011",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498768,7 +498768,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7AJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
     "seatgeek_url": "https://seatgeek.com/foreigner-tickets/hyannis-massachusetts-cape-cod-melody-tent-2027-07-13-7-30-pm/concert/19099549",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foreigner-tickets-hyannis-cape-cod-melody-tent-7-13-2027/production/8062419",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
     "last_verified_at": "2026-12-19",
@@ -498790,11 +498790,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8062419,
+        "url": "https://www.vividseats.com/foreigner-tickets-hyannis-cape-cod-melody-tent-7-13-2027/production/8062419",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498830,7 +498830,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAI0a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
     "seatgeek_url": "https://seatgeek.com/hardy-tickets/laughlin-nevada-laughlin-event-center-2027-05-08-7-pm/concert/19004446",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-laughlin-laughlin-event-center-at-edgewater-hotel-casino-5-8-2027/production/7956552",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
     "last_verified_at": null,
@@ -498852,11 +498852,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956552,
+        "url": "https://www.vividseats.com/hardy-tickets-laughlin-laughlin-event-center-at-edgewater-hotel-casino-5-8-2027/production/7956552",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -498953,7 +498953,7 @@
     "ticketmaster_event_id": "1600658E7EC11F06",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-11-2027/production/8068143",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
     "last_verified_at": "2026-12-19",
@@ -498975,11 +498975,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8068143,
+        "url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-11-2027/production/8068143",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499008,7 +499008,7 @@
     "ticketmaster_event_id": "0E00658AD602E03E",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/atlanta-georgia-cobb-energy-performing-arts-centre-2027-10-28-8-pm/concert/19080666",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-atlanta-cobb-energy-performing-arts-centre-10-28-2027--concerts-latin-music/production/8042704",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
     "last_verified_at": null,
@@ -499030,11 +499030,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042704,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-atlanta-cobb-energy-performing-arts-centre-10-28-2027--concerts-latin-music/production/8042704",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499069,7 +499069,7 @@
     "ticketmaster_event_id": "040065898AD72BA9",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/rosemont-illinois-rosemont-theatre-2027-10-29-8-pm/concert/19081009",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-rosemont-rosemont-theatre-10-29-2027/production/8044392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
     "last_verified_at": null,
@@ -499091,11 +499091,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8044392,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-rosemont-rosemont-theatre-10-29-2027/production/8044392",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499130,7 +499130,7 @@
     "ticketmaster_event_id": "2D0065899B8BA244",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/charlotte-north-carolina-ovens-auditorium-2027-10-31-7-pm/concert/19081075",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-charlotte-ovens-auditorium-10-31-2027/production/8045290",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
     "last_verified_at": null,
@@ -499152,11 +499152,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045290,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-charlotte-ovens-auditorium-10-31-2027/production/8045290",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499191,7 +499191,7 @@
     "ticketmaster_event_id": "09006589D9541248",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/hollywood-california-dolby-theatre-2027-11-04-8-pm/concert/19080811",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-hollywood-dolby-theatre-11-4-2027--concerts-latin-music/production/8042708",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
     "last_verified_at": null,
@@ -499213,11 +499213,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042708,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-hollywood-dolby-theatre-11-4-2027--concerts-latin-music/production/8042708",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499252,7 +499252,7 @@
     "ticketmaster_event_id": "1900658AB2F87010",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/tucson-arizona-centennial-hall-az-2027-11-05-8-pm/concert/19081157",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-tucson-centennial-hall---az-11-5-2027/production/8042838",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
     "last_verified_at": null,
@@ -499274,11 +499274,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042838,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-tucson-centennial-hall---az-11-5-2027/production/8042838",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499313,7 +499313,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkAG7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-11-06-8-pm/concert/19084378",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-11-6-2027/production/8046181",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
     "last_verified_at": null,
@@ -499335,11 +499335,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8046181,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-11-6-2027/production/8046181",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499374,7 +499374,7 @@
     "ticketmaster_event_id": "1C00658B63133E28",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/san-jose-california-san-jose-center-for-the-performing-arts-2027-11-07-7-pm/concert/19080929",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-san-jose-san-jose-center-for-performing-arts-11-7-2027/production/8045251",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
     "last_verified_at": null,
@@ -499396,11 +499396,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045251,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-san-jose-san-jose-center-for-performing-arts-11-7-2027/production/8045251",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499435,7 +499435,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkAGA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-11-18-8-pm/concert/19084333",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-11-18-2027/production/8046139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
     "last_verified_at": null,
@@ -499457,11 +499457,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8046139,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-11-18-2027/production/8046139",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499496,7 +499496,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7_-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/sugar-land-texas-smart-financial-centre-2027-11-19-8-pm/concert/19081986",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-sugar-land-smart-financial-centre-11-19-2027/production/8042844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
     "last_verified_at": null,
@@ -499518,11 +499518,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042844,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-sugar-land-smart-financial-centre-11-19-2027/production/8042844",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499557,7 +499557,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Fb",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/salt-lake-city-utah-eccles-theater-2027-11-21-7-pm/concert/19081965",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-salt-lake-city-eccles-theater---salt-lake-city-11-21-2027/production/8041532",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
     "last_verified_at": null,
@@ -499579,11 +499579,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041532,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-salt-lake-city-eccles-theater---salt-lake-city-11-21-2027/production/8041532",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499679,7 +499679,7 @@
     "ticketmaster_event_id": "1500658BCBE1AC36",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
     "last_verified_at": null,
@@ -499701,11 +499701,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042710,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499740,7 +499740,7 @@
     "ticketmaster_event_id": "0200658AD9F63CB3",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
     "last_verified_at": null,
@@ -499762,11 +499762,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042696,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499801,7 +499801,7 @@
     "ticketmaster_event_id": "2200658ADD2C59DC",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
     "last_verified_at": null,
@@ -499823,11 +499823,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042694,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499862,7 +499862,7 @@
     "ticketmaster_event_id": "0D00658BDC4E8E82",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
     "last_verified_at": null,
@@ -499884,11 +499884,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042714,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -499923,7 +499923,7 @@
     "ticketmaster_event_id": "0D006588E4F0BD47",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
     "last_verified_at": null,
@@ -499945,11 +499945,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042712,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

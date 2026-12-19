@@ -1179,7 +1179,7 @@
         "event_id": 8004948,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-knoxville-tennessee-theatre-12-3-2027/production/8004948",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1225,7 +1225,7 @@
     "ticketmaster_event_id": "1600658E7EC11F06",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-11-2027/production/8068143",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
     "last_verified_at": "2026-12-19",
@@ -1247,11 +1247,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8068143,
+        "url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-11-2027/production/8068143",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

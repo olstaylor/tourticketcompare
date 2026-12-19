@@ -366,7 +366,7 @@
     "ticketmaster_event_id": "3700651D06D6B739",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/jake-bugg-bristol-21-02-2027/event/3700651D06D6B739",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/jake-bugg-tickets-bristol-bristol-beacon-2-21-2027/production/8021273",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/jake-bugg-bristol-21-02-2027/event/3700651D06D6B739",
     "last_verified_at": "2026-11-07",
@@ -388,11 +388,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 8021273,
-        "url": "https://www.vividseats.com/jake-bugg-tickets-bristol-bristol-beacon-2-21-2027/production/8021273",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,

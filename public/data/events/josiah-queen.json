@@ -1385,7 +1385,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkZv6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/plant-city-florida-florida-strawberry-festival-1-2027-03-05-7-30-pm/concert/18796256",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-plant-city-florida-strawberry-festival-grounds-3-5-2027--concerts-world-music/production/7870296",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
     "last_verified_at": "2026-12-19",
@@ -1407,11 +1407,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870296,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-plant-city-florida-strawberry-festival-grounds-3-5-2027--concerts-world-music/production/7870296",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1447,7 +1447,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvse7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/minneapolis-minnesota-target-center-2027-04-24-7-pm/concert/18574516",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-minneapolis-target-center-4-24-2027--concerts-world-music/production/7537186",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
     "last_verified_at": "2026-12-19",
@@ -1469,11 +1469,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7537186,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-minneapolis-target-center-4-24-2027--concerts-world-music/production/7537186",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1509,7 +1509,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvPe4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/kansas-city-missouri-t-mobile-center-2027-04-25-7-pm/concert/18574519",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-kansas-city-t-mobile-center-4-25-2027/production/7537482",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
     "last_verified_at": "2026-12-19",
@@ -1531,11 +1531,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7537482,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-kansas-city-t-mobile-center-4-25-2027/production/7537482",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1571,7 +1571,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAe3vZ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
     "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-10-7-30-pm/concert/18639219",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/josiah-queen-tickets-morrison-red-rocks-amphitheatre-5-10-2027--concerts-world-music/production/7621194",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
     "last_verified_at": "2026-12-19",
@@ -1593,11 +1593,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7621194,
+        "url": "https://www.vividseats.com/josiah-queen-tickets-morrison-red-rocks-amphitheatre-5-10-2027--concerts-world-music/production/7621194",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

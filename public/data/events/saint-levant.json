@@ -2949,7 +2949,7 @@
     "ticketmaster_event_id": "3600654E99D23B5D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/saint-levant-afandi-world-tour-glasgow-18-01-2027/event/3600654E99D23B5D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/saint-levant-tickets-glasgow-swg3-galvanizers-yard-1-18-2027/production/7744441",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/saint-levant-afandi-world-tour-glasgow-18-01-2027/event/3600654E99D23B5D",
     "last_verified_at": "2026-11-07",
@@ -2971,11 +2971,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7744441,
+        "url": "https://www.vividseats.com/saint-levant-tickets-glasgow-swg3-galvanizers-yard-1-18-2027/production/7744441",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

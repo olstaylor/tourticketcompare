@@ -6563,6 +6563,14 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
 // Shows are only the first EMBED_PRICE_LOOKUP_SHOWS dates, bounding D1 reads.
 const EMBED_PRICE_LOOKUP_SHOWS = 40;
 
+export async function loadEmbedArtistChoices(env) {
+  const meta = await loadArtistsMeta(env);
+  return meta
+    .filter((m) => m && m.slug && m.name && !m.demoted && m.indexing_status === "indexable_with_substantial_content")
+    .map((m) => ({ slug: String(m.slug), name: String(m.name) }))
+    .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
 export async function loadEmbedPrices(env, artistSlug) {
   const slug = slugify(artistSlug);
   if (!slug) return null;
@@ -9875,7 +9883,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "Which US tours have the highest ticket prices?",
       "/blog/which-us-tours-have-the-highest-ticket-prices",
       "text-link"
-    )} 124 US tours ranked by their typical lowest listed resale price.</li><li>${anchor("Free embeddable price widget", "/api/embed?artist=u2&view=builder", "text-link")} Copy-paste code showing each ticket site's lowest listed price with its capture time. Change <code>artist=</code> to any artist slug.</li></ul><p>All figures are listed resale prices, not checkout totals or face value. For numbers on a specific tour, city or date, email the address below.</p></section><section class="nested-panel"><h2>What makes it different</h2><ul class="check-list"><li>Every price names its ticket site and the time it was captured.</li><li>Links are checked against the exact show, so a fan does not land on the wrong night or a lookalike listing.</li><li>One page per tour, with every date and the ticket sites that list it, instead of five open tabs.</li><li>It says what it does not know: a listed price is not the checkout total, and fees and availability change.</li></ul></section><section class="nested-panel"><h2>Logos and images</h2><ul class="check-list"><li>${anchor(
+    )} 124 US tours ranked by their typical lowest listed resale price.</li><li>${anchor("Free embeddable price widget", "/api/embed?view=builder", "text-link")} Pick an artist and copy the code. It shows each ticket site's lowest listed price with its capture time.</li></ul><p>All figures are listed resale prices, not checkout totals or face value. For numbers on a specific tour, city or date, email the address below.</p></section><section class="nested-panel"><h2>What makes it different</h2><ul class="check-list"><li>Every price names its ticket site and the time it was captured.</li><li>Links are checked against the exact show, so a fan does not land on the wrong night or a lookalike listing.</li><li>One page per tour, with every date and the ticket sites that list it, instead of five open tabs.</li><li>It says what it does not know: a listed price is not the checkout total, and fees and availability change.</li></ul></section><section class="nested-panel"><h2>Logos and images</h2><ul class="check-list"><li>${anchor(
       "Square logo (PNG, 512 × 512)",
       "/logo.png",
       "text-link"

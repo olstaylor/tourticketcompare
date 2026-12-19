@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3285,6 +3285,28 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-12-18 (sanctioned path D): SeatGeek performer 419 and Ticketmaster attraction K8vZ9171KH0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "gilberto-santa-rosa",
+      "ticketmaster_attraction_id": "K8vZ9171UL7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/gilberto-santa-rosa-tickets/artist/755189",
+      "seatgeek_performer_id": 787,
+      "seatgeek_artist_url": "https://seatgeek.com/gilberto-santa-rosa-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-19 (sanctioned path D): SeatGeek performer 787 and Ticketmaster attraction K8vZ9171UL7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "luis-miguel",
+      "ticketmaster_attraction_id": "K8vZ9171ajV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/luis-miguel-tickets/artist/762874",
+      "seatgeek_performer_id": 1162,
+      "seatgeek_artist_url": "https://seatgeek.com/luis-miguel-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-19 (sanctioned path D): SeatGeek performer 1162 and Ticketmaster attraction K8vZ9171ajV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

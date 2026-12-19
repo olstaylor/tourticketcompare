@@ -1,0 +1,374 @@
+[
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkehpykn",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-04T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BC5B91AA",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BC5B91AA",
+        "discovery_event_id": "1AfZk4EGkeHpykn",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeHpykn",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexlape",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEAC95A7",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEAC95A7",
+        "discovery_event_id": "1AfZk4EGkeXlapE",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXlapE",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexl_pr",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEAD95AF",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEAD95AF",
+        "discovery_event_id": "1AfZk4EGkeXl_pR",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXl_pR",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexra9u",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-10T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEBC95CD",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEBC95CD",
+        "discovery_event_id": "1AfZk4EGkeXRa9u",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXRa9u",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexrt94",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-12T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEBE95D5",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEBE95D5",
+        "discovery_event_id": "1AfZk4EGkeXRt94",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXRt94",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexya9q",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "LUIS MIGUEL",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-13T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEC095DA",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEC095DA",
+        "discovery_event_id": "1AfZk4EGkeXYa9Q",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXYa9Q",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1av8z_bgkxk23xr",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-15T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400658F863D2FAF",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400658F863D2FAF",
+        "discovery_event_id": "1Av8Z_bGkXk23XR",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_bGkXk23XR",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-19T17:00:00Z"
+  }
+]

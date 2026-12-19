@@ -39,6 +39,22 @@ export const PRICE_MOVERS_RULES = Object.freeze({
   minPrice: 10
 });
 
+// Last-minute view (same derivation, tighter window): shows 0-2 days away whose
+// lowest listed price fell at least 15% and 10 in that currency below the
+// reading 2-3 days earlier, held on the last two daily readings. Owner asked
+// for this view 2026-12-19; measured on visits to /price-movers and clicks on
+// the linked artist pages, review 2027-01-15.
+export const LAST_MINUTE_RULES = Object.freeze({
+  ...PRICE_MOVERS_RULES,
+  minDropShare: 0.15,
+  minDropAmount: 10,
+  baseGapDays: [2, 3],
+  minDaysToShow: 0,
+  maxDaysToShow: 2,
+  maxRows: 30,
+  perArtist: 3
+});
+
 const DAY_MS = 86400000;
 const trimmed = (v) => String(v ?? "").trim();
 const dayMs = (d) => Date.parse(`${d}T00:00:00Z`);
@@ -66,8 +82,7 @@ export async function fetchPriceMoverRows(db, now = Date.now()) {
  * @param {Iterable<string>|null} indexableSlugs only these artists are listed.
  * @param {number} [now]
  */
-export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, now = Date.now()) {
-  const r = PRICE_MOVERS_RULES;
+export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, now = Date.now(), r = PRICE_MOVERS_RULES) {
   const linkable = indexableSlugs ? new Set([...indexableSlugs].map(String)) : null;
   const names = new Map((catalog?.artists || []).map((a) => [trimmed(a.slug), trimmed(a.name)]));
   const byId = new Map((Array.isArray(events) ? events : []).filter((e) => e?.id).map((e) => [trimmed(e.id), e]));
@@ -91,7 +106,7 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
     const slug = trimmed(event.artist_slug);
     if (!slug || !names.has(slug) || (linkable && !linkable.has(slug))) continue;
     const daysToShow = (Date.parse(trimmed(event.datetime_iso)) - now) / DAY_MS;
-    if (!(daysToShow >= r.minDaysToShow)) continue;
+    if (!(daysToShow >= r.minDaysToShow) || daysToShow > (r.maxDaysToShow ?? Infinity)) continue;
     const latestAt = Date.parse(trimmed(latest.last_observed_at));
     if (!Number.isFinite(latestAt) || now - latestAt > r.maxLatestAgeHours * 3600000 || latestAt > now + 3600000) continue;
 
@@ -146,4 +161,9 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
     if (movers.length >= r.maxRows) break;
   }
   return { movers, total: found.length, indexable: PRICE_MOVERS_INDEXABLE };
+}
+
+/** Shows 0-2 days away with a real, held fall in one site's lowest listed price. */
+export function deriveLastMinuteDrops(rows, events, catalog, indexableSlugs = null, now = Date.now()) {
+  return derivePriceMovers(rows, events, catalog, indexableSlugs, now, LAST_MINUTE_RULES);
 }

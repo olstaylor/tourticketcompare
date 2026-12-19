@@ -11,13 +11,14 @@
 // calendar), never to a seller. Seller buttons keep going through /api/out on
 // those pages, so the feed adds no outbound links and touches no affiliate logic.
 
-import { derivePriceMovers } from "./_price-movers.js";
+import { derivePriceMovers, deriveLastMinuteDrops } from "./_price-movers.js";
 import { deriveOnsaleCalendar } from "./_onsale-calendar.js";
 import { slugify } from "./_cities.js";
 
 export const FEED_PATHS = Object.freeze({
   priceDrops: "/feeds/price-drops.xml",
-  onSale: "/feeds/on-sale.xml"
+  onSale: "/feeds/on-sale.xml",
+  lastMinute: "/feeds/last-minute-drops.xml"
 });
 
 export function artistFeedPath(kind, slug) {
@@ -61,10 +62,10 @@ function onsaleWhen(entry) {
 }
 
 /** @returns {{ id: string, title: string, path: string, updated: string, summary: string }[]} */
-export function priceDropEntries(rows, events, catalog, indexableSlugs, now = Date.now()) {
-  const { movers } = derivePriceMovers(rows, events, catalog, indexableSlugs, now);
+export function priceDropEntries(rows, events, catalog, indexableSlugs, now = Date.now(), lastMinute = false) {
+  const { movers } = (lastMinute ? deriveLastMinuteDrops : derivePriceMovers)(rows, events, catalog, indexableSlugs, now);
   return movers.map((m) => ({
-    id: `price-drop:${m.eventId}:${m.site}:${m.currency}:${m.toDate}`,
+    id: `${lastMinute ? "last-minute" : "price-drop"}:${m.eventId}:${m.site}:${m.currency}:${m.toDate}`,
     title: `${m.artist}, ${m.city}: ${m.site} lowest listed price down ${Math.round(m.dropShare * 100)}%`,
     path: m.path,
     updated: m.capturedAt,

@@ -45,7 +45,7 @@
 
 import { showStartMs } from "./_upcoming.js";
 import { slugify, normalizeCountry, citySlug, metroCity } from "./_cities.js";
-import { PRICE_SNAPSHOT_PROVIDERS, eventLifecycleHeld, eventPriceComparable, eventPublishable, publicOnsalePending, priceGuideGate } from "./_route-indexability.js";
+import { PRICE_SNAPSHOT_PROVIDERS, eventLifecycleHeld, eventPriceComparable, eventPublishable, publicOnsalePending, priceGuideGate, EXCLUSION_REASONS } from "./_route-indexability.js";
 
 // ---------------------------------------------------------------------------
 // Registry
@@ -370,7 +370,12 @@ export function derivePriceGuide(events, artistSlug, options = {}) {
 export function priceGuideRouteDecision(guide, { registered, artistEditoriallyIndexable }) {
   if (!registered && !artistEditoriallyIndexable) return "not_found";
   if (!artistEditoriallyIndexable) return "redirect";
-  if (!registered) return guide.indexable ? "render" : "redirect";
+  // An unregistered guide renders only while it passes the gate. The owner
+  // search holdout (PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS) changes search, not
+  // reachability: a guide held back for that reason alone still renders,
+  // noindex,follow.
+  const heldOnly = Array.isArray(guide.reasons) && guide.reasons.length === 1 && guide.reasons[0] === EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT;
+  if (!registered) return guide.indexable || heldOnly ? "render" : "redirect";
   return guide.publishableCount > 0 ? "render" : "redirect";
 }
 

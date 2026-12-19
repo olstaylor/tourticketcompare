@@ -34,10 +34,13 @@ import {
   VENUE_SEARCH_HOLDOUT_SLUGS,
   venueGate,
   artistCityGate,
-  ARTIST_CITY_SEARCH_HOLDOUT_KEYS
+  ARTIST_CITY_SEARCH_HOLDOUT_KEYS,
+  PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS,
+  priceGuideGate
 } from "../functions/_route-indexability.js";
 import { citySlug, deriveCities, metroCity, metroSlugRedirect, rawCitySlug } from "../functions/_cities.js";
 import { deriveArtistCities } from "../functions/_artist-cities.js";
+import { priceGuideRouteDecision } from "../functions/_price-guides.js";
 import { canonicalLocationPath, deriveVenues } from "../functions/_venues.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -205,6 +208,15 @@ const priced = {
     "a holdout city stays noindex and out of the sitemap even when it clears every data gate"
   );
   assert(cityGate({ ...city, slug: "london-united-kingdom" }).indexable, "a city outside the holdout keeps the data gates only");
+  assert(PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS.size === 4, "the owner-approved price-guide search holdout is the 4 guides approved on 2026-12-19");
+  {
+    const strong = { showCount: 20, cityCount: 5, publishableCount: 20, snapshotReadyCount: 20, comparableCount: 20 };
+    assert(priceGuideGate({ ...strong, artistSlug: "olivia-rodrigo" }).indexable, "a guide outside the holdout still follows its data gate");
+    const held = priceGuideGate({ ...strong, artistSlug: "bryan-adams" });
+    assert(!held.indexable && held.reasons.includes("owner_search_holdout"), "a held guide is noindex with owner_search_holdout whatever its data");
+    assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: held.reasons }, { registered: false, artistEditoriallyIndexable: true }) === "render", "a guide held only by the owner holdout still renders for visitors (noindex,follow)");
+    assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: ["owner_search_holdout", "below_show_threshold"] }, { registered: false, artistEditoriallyIndexable: true }) === "redirect", "a held guide that also fails a data gate still redirects");
+  }
   assert(ARTIST_CITY_SEARCH_HOLDOUT_KEYS.size === 155, "the owner-approved artist-city search holdout is the 155 pages approved on 2026-12-19");
   const [heldArtist, heldCity] = [...ARTIST_CITY_SEARCH_HOLDOUT_KEYS][0].split("/");
   const acOk = { showCount: 4, publishableCount: 4, comparableCount: 4, pricedCount: 4, artistCityCount: 4 };

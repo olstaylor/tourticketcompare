@@ -2007,7 +2007,7 @@
         "event_id": 7453484,
         "url": "https://www.vividseats.com/belsonic-tickets-belfast-ormeau-park-6-23-2027/production/7453484",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2104,7 +2104,7 @@
     "ticketmaster_event_id": "360064FE9EBD41FA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-glasgow-29-06-2027/event/360064FE9EBD41FA",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/amble-tickets-glasgow-swg3-galvanizers-yard-6-29-2027/production/7453488",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/amble-love-and-all-its-wares-glasgow-29-06-2027/event/360064FE9EBD41FA",
     "last_verified_at": "2026-11-07",
@@ -2126,11 +2126,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7453488,
+        "url": "https://www.vividseats.com/amble-tickets-glasgow-swg3-galvanizers-yard-6-29-2027/production/7453488",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2312,7 +2312,7 @@
         "event_id": 7453490,
         "url": "https://www.vividseats.com/amble-tickets-london-alexandra-park-7-9-2027/production/7453490",
         "verified": true,
-        "last_verified_at": "2026-12-15",
+        "last_verified_at": "2026-12-18",
         "availability_status": "listed"
       },
       "stubhub": {

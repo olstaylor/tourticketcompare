@@ -1559,7 +1559,7 @@
     "ticketmaster_event_id": "36006535B06E511F",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/hazlett-glasgow-16-03-2027/event/36006535B06E511F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hazlett-tickets-glasgow-qmu---queen-margaret-union-3-16-2027/production/7692640",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/hazlett-glasgow-16-03-2027/event/36006535B06E511F",
     "last_verified_at": "2026-11-07",
@@ -1581,11 +1581,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7692640,
+        "url": "https://www.vividseats.com/hazlett-tickets-glasgow-qmu---queen-margaret-union-3-16-2027/production/7692640",
+        "verified": true,
+        "last_verified_at": "2026-12-18",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

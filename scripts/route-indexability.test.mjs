@@ -33,7 +33,8 @@ import {
   CITY_SEARCH_HOLDOUT_SLUGS,
   VENUE_SEARCH_HOLDOUT_SLUGS,
   venueGate,
-  artistCityGate
+  artistCityGate,
+  ARTIST_CITY_SEARCH_HOLDOUT_KEYS
 } from "../functions/_route-indexability.js";
 import { citySlug, deriveCities, metroCity, metroSlugRedirect, rawCitySlug } from "../functions/_cities.js";
 import { deriveArtistCities } from "../functions/_artist-cities.js";
@@ -204,6 +205,11 @@ const priced = {
     "a holdout city stays noindex and out of the sitemap even when it clears every data gate"
   );
   assert(cityGate({ ...city, slug: "london-united-kingdom" }).indexable, "a city outside the holdout keeps the data gates only");
+  assert(ARTIST_CITY_SEARCH_HOLDOUT_KEYS.size === 155, "the owner-approved artist-city search holdout is the 155 pages approved on 2026-12-19");
+  const [heldArtist, heldCity] = [...ARTIST_CITY_SEARCH_HOLDOUT_KEYS][0].split("/");
+  const acOk = { showCount: 4, publishableCount: 4, comparableCount: 4, pricedCount: 4, artistCityCount: 4 };
+  assert(artistCityGate({ ...acOk, artistSlug: heldArtist, slug: heldCity }).reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT), "a holdout artist-city page stays noindex even when it clears every data gate");
+  assert(artistCityGate({ ...acOk, artistSlug: "olivia-rodrigo", slug: "boston-united-states" }).indexable, "an artist-city page outside the holdout keeps the data gates only");
   assert(VENUE_SEARCH_HOLDOUT_SLUGS.size === 98, "the owner-reviewed venue search holdout is the 98 venues approved on 2026-12-09");
   const heldVenue = [...VENUE_SEARCH_HOLDOUT_SLUGS][0];
   const venueOk = { showCount: 40, artistCount: 10, publishableCount: 40, comparableCount: 40 };

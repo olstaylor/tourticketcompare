@@ -822,11 +822,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8124362",
-        "url": "https://www.ticketnetwork.com/en/p/8124362",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_Cr1cMNb",
@@ -836,7 +836,7 @@
     "organizer_names": [
       "TRANSPARENT PRODUCTIONS"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8124362",
+    "ticketnetwork_url": "",
     "ticket_limit": 8,
     "genre": "Religious"
   },
@@ -899,7 +899,7 @@
         "event_id": "7854204",
         "url": "https://www.ticketnetwork.com/en/p/7854204",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       }
     },

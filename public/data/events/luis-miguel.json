@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415075",
+        "url": "https://www.ticketnetwork.com/en/p/8415075",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeHpykn",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415075"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexlape",

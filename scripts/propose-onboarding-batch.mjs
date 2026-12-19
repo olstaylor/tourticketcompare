@@ -45,7 +45,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify } from './lib/slugify.mjs';
 import { COLLISION_PATTERN, parseDenylist, screenCandidate } from './lib/artist-screen.mjs';
-import { checkArtistPrices } from './lib/artist-price-check.mjs';
+import { checkArtistPrices, upcomingEventsFromTicketmaster } from './lib/artist-price-check.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARTISTS_PATH = path.join(root, 'public/data/artists.json');
@@ -286,7 +286,8 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
   // account). A failed lookup stays null, which the screen holds.
   let pricedListings = null;
   let medianPrice = null;
-  const priced = await checkArtistPrices(row.name).catch(() => null);
+  // Only a price on one of the artist's own upcoming Ticketmaster events counts (exact date, city, venue).
+  const priced = await checkArtistPrices(row.name, { events: upcomingEventsFromTicketmaster(tmEvents) }).catch(() => null);
   if (priced) ({ count: pricedListings, median: medianPrice } = priced);
   return screenCandidate({
     name: row.name,

@@ -4,7 +4,7 @@ seo_title: "Role Model tickets: dates and cities"
 description: "Role Model dates in Dublin, London and Manchester, with each site's listed-price snapshot, capture time and checks before choosing a show."
 summary: "Three checked Role Model dates and the separate ticket-site price snapshots to inspect before choosing London, Manchester or Dublin."
 date: 2026-11-10
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [role-model]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

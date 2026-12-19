@@ -4,7 +4,7 @@ seo_title: "U2 tour dates and listed prices"
 description: "Lowest listed U2 prices by city for 2027 dates, attributed to each ticket site, and how to compare your exact date before paying."
 summary: "Where each ticket site lists its lowest U2 prices, city by city, with a reminder to compare listings for your exact date before paying."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [u2]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

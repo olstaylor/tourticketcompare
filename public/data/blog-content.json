@@ -437,7 +437,7 @@
       "summary": "Lowest listed Sting prices by city and site, with one unusually low Las Vegas listing to check before relying on it.",
       "datePublished": "2026-11-16",
       "dateModified": "2026-11-16",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -533,7 +533,7 @@
       "summary": "A city-by-city selection of Air Supply dates, checked listed-price snapshots and the details to compare before choosing a show.",
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -633,7 +633,7 @@
       "summary": "Three checked Role Model dates and the separate ticket-site price snapshots to inspect before choosing London, Manchester or Dublin.",
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -892,7 +892,7 @@
       "summary": "Ticketmaster lists the public on-sale for its 29 US and Canada dates as 13 Nov 2026 at 9:00 local venue time. Lowest listed prices captured on 2026-11-07 for each city, plus the UK, Ireland, Australia and New Zealand dates. Compare your exact date before paying.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1174,7 +1174,7 @@
       "summary": "Among the dates in this guide, Tampa holds the lowest listed price on two of the three ticket sites, and Birmingham on the third. A city-by-city table of each site's lowest listed price, captured 2026-11-07.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1453,7 +1453,7 @@
       "summary": "Where each ticket site lists its lowest U2 prices, city by city, with a reminder to compare listings for your exact date before paying.",
       "datePublished": "2026-11-07",
       "dateModified": "2026-11-07",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1524,7 +1524,7 @@
       "summary": "Listed prices captured on 2026-11-06 for Bon Jovi in East Rutherford, Chicago, Foxborough and Toronto, set out by city and site so you can choose a show and compare the exact date before paying.",
       "datePublished": "2026-11-06",
       "dateModified": "2026-11-06",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1632,7 +1632,7 @@
       "summary": "Each ticket site's lowest listed price for one Def Leppard date per city, captured on 2026-11-06, with links to compare listed prices for your own date.",
       "datePublished": "2026-11-06",
       "dateModified": "2026-11-06",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1774,7 +1774,7 @@
       "summary": "Captured listings for Scarborough, Glasgow, Cardiff, Exeter, Dublin, Belfast and Woodstock. Six of the seven dates had a captured price on at least one of the two sites.",
       "datePublished": "2026-11-06",
       "dateModified": "2026-11-06",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -1953,7 +1953,7 @@
       "summary": "A city-by-city table of the lowest listed Nickelback prices on Vivid Seats, TicketNetwork and StubHub International, captured 2026-11-03, with each date linked to its Ticketmaster event page.",
       "datePublished": "2026-11-03",
       "dateModified": "2026-11-03",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2220,7 +2220,7 @@
       "summary": "Listed prices captured on 2026-11-02 for one Oasis date per city, attributed to each ticket site, with the 30-day history and how to check your own date before paying.",
       "datePublished": "2026-11-02",
       "dateModified": "2026-11-02",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2376,7 +2376,7 @@
       "summary": "Each ticket site's lowest listed price by city for the Queens Of The Stone Age dates the site tracks, captured on 2026-11-02, with no 30-day history yet and no flagged unusually low listings.",
       "datePublished": "2026-11-02",
       "dateModified": "2026-11-02",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2632,7 +2632,7 @@
       "summary": "Choose a Harry Styles city by region and weekday, then compare listings for that exact date on the artist board and price guide before paying.",
       "datePublished": "2026-10-30",
       "dateModified": "2026-10-30",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -2956,7 +2956,7 @@
       "summary": "Pick the Metallica city and date that fits your week and travel, then compare listings for that exact date. Saturday dates suit weekend trips. Tuesday, Wednesday and Thursday dates mean planning around work.",
       "datePublished": "2026-10-26",
       "dateModified": "2026-10-26",
-      "status": "published",
+      "status": "draft",
       "author": "TourTicketCompare",
       "tags": [
         "tour-buying"
@@ -4812,14 +4812,14 @@
       "postCount": 31
     },
     {
-      "slug": "tour-buying",
-      "label": "Tour Buying",
-      "postCount": 29
-    },
-    {
       "slug": "ticket-prices",
       "label": "Ticket Prices",
       "postCount": 16
+    },
+    {
+      "slug": "tour-buying",
+      "label": "Tour Buying",
+      "postCount": 15
     },
     {
       "slug": "how-we-work",

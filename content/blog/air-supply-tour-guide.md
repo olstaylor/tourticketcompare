@@ -4,7 +4,7 @@ seo_title: "Air Supply tour dates and prices"
 description: "Air Supply dates and venues, with each ticket site's listed-price snapshot and capture time, checked for this guide on 10 November 2026."
 summary: "A city-by-city selection of Air Supply dates, checked listed-price snapshots and the details to compare before choosing a show."
 date: 2026-11-10
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [air-supply]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

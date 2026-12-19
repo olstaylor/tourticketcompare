@@ -86,6 +86,14 @@ test('click receipts record the visit source only with a valid intent token and 
     assert.equal(rows[3].acquisition_source, 'direct');
     assert.equal(rows[4].acquisition_source, 'direct');
     assert.equal(rows[4].utm_medium, null);
+    // Campaign is recorded only with a valid token, validated like source/medium, and never reaches the destination.
+    const camp = await onRequestGet({ request: request(`${base}&browserIntentId=${id}&visitUtmCampaign=eagles-sphere-jan`), env });
+    const noTok = await onRequestGet({ request: request(`${base}&visitUtmCampaign=eagles-sphere-jan`), env });
+    const bad = await onRequestGet({ request: request(`${base}&browserIntentId=${id}&visitUtmCampaign=%3Cscript%3E`), env });
+    for (const r of [camp, noTok, bad]) assert.equal(new URL(r.headers.get('Location')).searchParams.toString().includes('eagles'), false);
+    const c = db.prepare("SELECT utm_campaign FROM analytics_events WHERE event_name='outbound_click' ORDER BY id").all().map(r => r.utm_campaign);
+    assert.deepEqual(c.slice(5), ['eagles-sphere-jan', null, null]);
+    assert.deepEqual(c.slice(0, 5), [null, null, null, null, null]);
   } finally { db.close(); }
 });
 

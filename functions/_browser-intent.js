@@ -22,6 +22,7 @@ export function visitSourceParamsFromRequest(request) {
   return {
     referrer: String(params.get("visitRef") || "").trim().slice(0, 200) || null,
     utmSource: utm("visitUtmSource"),
-    utmMedium: utm("visitUtmMedium")
+    utmMedium: utm("visitUtmMedium"),
+    utmCampaign: utm("visitUtmCampaign")
   };
 }

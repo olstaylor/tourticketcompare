@@ -189,6 +189,7 @@
         if (funnelSession.referrer) url.searchParams.set("visitRef", String(funnelSession.referrer).slice(0, 200));
         if (funnelSession.utmSource) url.searchParams.set("visitUtmSource", funnelSession.utmSource);
         if (funnelSession.utmMedium) url.searchParams.set("visitUtmMedium", funnelSession.utmMedium);
+        if (funnelSession.utmCampaign) url.searchParams.set("visitUtmCampaign", funnelSession.utmCampaign);
       }
       const activationHref = `${url.pathname}${url.search}${url.hash}`;
       cta.setAttribute("href", activationHref);

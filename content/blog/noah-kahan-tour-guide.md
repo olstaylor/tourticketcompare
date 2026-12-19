@@ -4,7 +4,7 @@ seo_title: "Noah Kahan tour dates and prices"
 description: "Noah Kahan tour cities with each ticket site's lowest listed price per date, captured 2026-11-07, and where to compare listings for your date."
 summary: "Among the dates in this guide, Tampa holds the lowest listed price on two of the three ticket sites, and Birmingham on the third. A city-by-city table of each site's lowest listed price, captured 2026-11-07."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [noah-kahan]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

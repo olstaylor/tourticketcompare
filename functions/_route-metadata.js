@@ -447,5 +447,15 @@ export const OLD_BLOG_REDIRECTS = Object.fromEntries(
   ["gracie-abrams", "hans-zimmer", "niall-horan", "riley-green", "lizzy-mcalpine", "olivia-rodrigo"].map((artist) => [
     `/blog/${artist}-tour-guide`,
     `/blog/${artist}-tour-ticket-prices-by-city`
-  ])
+  ]).concat(
+    // Owner decision 2026-12-19 (Google quality checklist clean-up): these "tour guide"
+    // posts had 0 or 1 Search Console impressions in the 3 months to 12 Dec and no
+    // seller click since 1 Sep. They are drafts now and redirect to the artist's price
+    // guide, which carries the same city-by-city listed prices, kept current.
+    ["sting", "air-supply", "role-model", "kings-of-leon", "noah-kahan", "u2", "bon-jovi", "def-leppard",
+      "shania-twain", "nickelback", "oasis", "queens-of-the-stone-age", "harry-styles", "metallica"].map((artist) => [
+      `/blog/${artist}-tour-guide`,
+      `/artists/${artist}/ticket-prices`
+    ])
+  )
 );

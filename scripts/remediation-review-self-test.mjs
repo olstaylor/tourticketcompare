@@ -53,7 +53,7 @@ assert.doesNotMatch(client, /More providers — no current price snapshot/);
 // The hub's price section must keep snapshot framing (a captured listed price),
 // never a live-comparison claim.
 assert.match(server, /<section id="current-events" class="nested-panel" data-nosnippet><h2>Prices on upcoming shows/);
-assert.match(server, /<p>The next shows with checked ticket links\.<\/p>\$\{renderMoneyDisclosureHtml\(\)\}/);
+assert.match(server, /<\/h2>\$\{renderMoneyDisclosureHtml\(\)\}<div class="card-grid show-card-grid">/);
 const priceWording = await readFile(new URL("../functions/_price-wording.js", import.meta.url), "utf8");
 assert.match(priceWording, /Starting prices are recorded separately from each ticket site, in its source currency/);
 assert.match(priceWording, /included fees may differ/);

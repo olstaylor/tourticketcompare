@@ -393,6 +393,7 @@ for (const entry of artistCityEntries) {
   // The gate is re-derived here from the published constant so a change to
   // deriveArtistCities() cannot silently move the indexable set on its own.
   const expectedIndexable =
+    !policyModule.ARTIST_CITY_SEARCH_HOLDOUT_KEYS.has(entry.path.replace(/^\/artists\//, "").replace("/tickets/", "/")) &&
     entry.artistIndexable &&
     entry.publishableCount >= policyModule.ARTIST_CITY_MIN_SHOWS &&
     entry.pricedCount >= 1 &&

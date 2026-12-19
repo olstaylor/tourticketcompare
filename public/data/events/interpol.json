@@ -1376,5 +1376,58 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810"
+  },
+  {
+    "id": "tm-interpol-2027-seattle-vvg1hz_biwg9iv",
+    "artist_slug": "interpol",
+    "artist_name": "Interpol",
+    "event_name": "Interpol",
+    "city": "Seattle",
+    "country": "United States Of America",
+    "venue": "The 5th Avenue Theatre",
+    "datetime_iso": "2027-05-08T02:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0F00658A32317A01",
+    "ticketmaster_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00658A32317A01",
+        "discovery_event_id": "vvG1HZ_bIwG9Iv",
+        "url": "https://www.ticketmaster.com/interpol-seattle-washington-05-07-2027/event/0F00658A32317A01",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_bIwG9Iv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

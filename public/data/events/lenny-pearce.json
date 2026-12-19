@@ -1156,5 +1156,58 @@
     "status": "on-sale",
     "ticket_limit": 10,
     "genre": "Dance/Electronic"
+  },
+  {
+    "id": "tm-lenny-pearce-2027-morrison-z7r9jz1aaagq6",
+    "artist_slug": "lenny-pearce",
+    "artist_name": "Lenny Pearce",
+    "event_name": "Lenny Pearce",
+    "city": "Morrison",
+    "country": "United States Of America",
+    "venue": "Red Rocks Amphitheatre",
+    "datetime_iso": "2027-08-15T16:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAgQ6",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgQ6",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgQ6",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAgQ6",
+        "discovery_event_id": "Z7r9jZ1AAAgQ6",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgQ6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgQ6",
+    "timezone": "America/Denver",
+    "status": "on-sale"
   }
 ]

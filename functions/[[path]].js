@@ -7013,7 +7013,7 @@ export function renderPriceMoversBody(route) {
   const last = route.lastMinute?.movers || [];
   const lastMinuteHtml = `<section class="section-grid" id="last-minute"><div class="section-intro"><h2>Last-minute price drops</h2><p>${escapeHtml(
     last.length
-      ? "Shows in the next two days where one ticket site's lowest listed price is at least 15% (and 10 in that currency) below its reading two to three days earlier, on two readings in a row. Each show is compared only with itself."
+      ? "Shows in the next two days where one ticket site's lowest listed price is at least 15% (and 15 in that currency) below its reading two to three days earlier, on two readings in a row. Each show is compared only with itself."
       : "No show in the next two days has a held fall of 15% or more in its lowest listed price over the last few days. This list is rebuilt each day from the latest checks."
   )}</p></div>${last.length ? `<div class="card-grid">${last.map(card).join("")}</div>` : ""}</section>`;
   const body = movers.movers.length

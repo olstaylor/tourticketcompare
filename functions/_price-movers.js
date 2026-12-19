@@ -47,7 +47,7 @@ export const PRICE_MOVERS_RULES = Object.freeze({
 export const LAST_MINUTE_RULES = Object.freeze({
   ...PRICE_MOVERS_RULES,
   minDropShare: 0.15,
-  minDropAmount: 10,
+  minDropAmount: 15,
   baseGapDays: [2, 3],
   minDaysToShow: 0,
   maxDaysToShow: 2,
@@ -60,7 +60,9 @@ export const LAST_MINUTE_RULES = Object.freeze({
   // trusted, and the held readings must be fresh (observations > 0).
   sites: ["vivid-seats", "ticketnetwork"],
   maxPrice: 1000,
-  freshHeld: true
+  freshHeld: true,
+  // Calmer series only: no reading after the base may bounce back above it.
+  noRebound: true
 });
 
 const DAY_MS = 86400000;
@@ -132,6 +134,7 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
     const to = Number(latest.low_price_last);
     const threshold = from * (1 - r.minDropShare);
     const tail = between.slice(-r.heldReadings);
+    if (r.noRebound && between.some((row) => Number(row.low_price_last) > from)) continue;
     if (r.freshHeld && !tail.every((row) => Number(row.observations) > 0)) continue;
     if (tail.length < r.heldReadings || !tail.every((row) => Number(row.low_price_last) <= threshold)) continue;
     if (!(to <= threshold && from - to >= r.minDropAmount)) continue;

@@ -2137,7 +2137,7 @@
     "ticketmaster_event_id": "3800658BD2222DF0",
     "ticketmaster_url": "https://www.ticketmaster.ie/10cc-belfast-13-06-2027/event/3800658BD2222DF0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-belfast-belfast-waterfront-auditorium-6-13-2027/production/8047838",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/10cc-belfast-13-06-2027/event/3800658BD2222DF0",
     "last_verified_at": "2026-12-19",
@@ -2159,11 +2159,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8047838,
+        "url": "https://www.vividseats.com/10cc-tickets-belfast-belfast-waterfront-auditorium-6-13-2027/production/8047838",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

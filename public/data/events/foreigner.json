@@ -2137,7 +2137,7 @@
         "event_id": 8044302,
         "url": "https://www.vividseats.com/foreigner-tickets-hershey-hershey-theatre-5-4-2027--concerts-rock/production/8044302",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2209,7 +2209,7 @@
         "event_id": 8041576,
         "url": "https://www.vividseats.com/foreigner-tickets-spartanburg-spartanburg-memorial-auditorium-5-9-2027--concerts-rock/production/8041576",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2278,7 +2278,7 @@
         "event_id": 8041453,
         "url": "https://www.vividseats.com/foreigner-tickets-north-charleston-north-charleston-performing-arts-center-5-11-2027/production/8041453",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2348,7 +2348,7 @@
         "event_id": 8041456,
         "url": "https://www.vividseats.com/foreigner-tickets-columbia-township-auditorium-5-12-2027/production/8041456",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2417,7 +2417,7 @@
         "event_id": 8041466,
         "url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-8-2027/production/8041466",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2489,7 +2489,7 @@
         "event_id": 8041462,
         "url": "https://www.vividseats.com/foreigner-tickets-bethlehem-wind-creek-event-center-7-9-2027/production/8041462",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2561,7 +2561,7 @@
         "event_id": 8041480,
         "url": "https://www.vividseats.com/foreigner-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-7-11-2027/production/8041480",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2671,7 +2671,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7AJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
     "seatgeek_url": "https://seatgeek.com/foreigner-tickets/hyannis-massachusetts-cape-cod-melody-tent-2027-07-13-7-30-pm/concert/19099549",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foreigner-tickets-hyannis-cape-cod-melody-tent-7-13-2027/production/8062419",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
     "last_verified_at": "2026-12-19",
@@ -2693,11 +2693,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8062419,
+        "url": "https://www.vividseats.com/foreigner-tickets-hyannis-cape-cod-melody-tent-7-13-2027/production/8062419",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

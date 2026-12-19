@@ -8820,6 +8820,58 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "gilberto-santa-rosa",
+      "name": "Gilberto Santa Rosa",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Gilberto Santa Rosa artist ticket information",
+      "factual_summary": "Gilberto Santa Rosa is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Gilberto Santa Rosa page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Gilberto Santa Rosa Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Gilberto Santa Rosa tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Gilberto Santa Rosa tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "luis-miguel",
+      "name": "Luis Miguel",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Luis Miguel artist ticket information",
+      "factual_summary": "Luis Miguel is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Luis Miguel page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Luis Miguel Tickets & Tour Dates | TourTicketCompare",
+      "meta_description": "Luis Miguel tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Luis Miguel tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is TourTicketCompare official?",
+          "answer": "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -17546,6 +17598,62 @@
       "last_checked_at": "2026-12-18",
       "disclosure_required": true,
       "url": "https://seatgeek.com/celine-dion-tickets"
+    },
+    {
+      "link_id": "tm-artist-gilberto-santa-rosa",
+      "artist_slug": "gilberto-santa-rosa",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-19",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/gilberto-santa-rosa-tickets/artist/755189"
+    },
+    {
+      "link_id": "sg-artist-gilberto-santa-rosa",
+      "artist_slug": "gilberto-santa-rosa",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-19",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/gilberto-santa-rosa-tickets"
+    },
+    {
+      "link_id": "tm-artist-luis-miguel",
+      "artist_slug": "luis-miguel",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-19",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/luis-miguel-tickets/artist/762874"
+    },
+    {
+      "link_id": "sg-artist-luis-miguel",
+      "artist_slug": "luis-miguel",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-19",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/luis-miguel-tickets"
     }
   ],
   "safety_rules": [

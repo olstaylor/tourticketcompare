@@ -498850,5 +498850,1225 @@
     "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Religious"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-atlanta-vvg1zz_blpzmzx",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Atlanta",
+    "country": "United States Of America",
+    "venue": "Cobb Energy Performing Arts Centre",
+    "datetime_iso": "2027-10-29T00:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "0E00658AD602E03E",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/atlanta-georgia-cobb-energy-performing-arts-centre-2027-10-28-8-pm/concert/19080666",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00658AD602E03E",
+        "discovery_event_id": "vvG1zZ_blpZmZX",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-10-30T01:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "040065898AD72BA9",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/rosemont-illinois-rosemont-theatre-2027-10-29-8-pm/concert/19081009",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "040065898AD72BA9",
+        "discovery_event_id": "vv1kvZvPxbGA1gwmt",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Ovens Auditorium",
+    "datetime_iso": "2027-10-31T23:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "2D0065899B8BA244",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/charlotte-north-carolina-ovens-auditorium-2027-10-31-7-pm/concert/19081075",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0065899B8BA244",
+        "discovery_event_id": "G5eVZ_bJhxBa7",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Hollywood",
+    "country": "United States Of America",
+    "venue": "Dolby Theatre",
+    "datetime_iso": "2027-11-05T03:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "09006589D9541248",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/hollywood-california-dolby-theatre-2027-11-04-8-pm/concert/19080811",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006589D9541248",
+        "discovery_event_id": "vv1AaZkpaGkd_4vaF",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Tucson",
+    "country": "United States Of America",
+    "venue": "Centennial Hall",
+    "datetime_iso": "2027-11-06T03:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "1900658AB2F87010",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/tucson-arizona-centennial-hall-az-2027-11-05-8-pm/concert/19081157",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900658AB2F87010",
+        "discovery_event_id": "1Av0Z_bGknwX6Z8",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_bGknwX6Z8",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-las-vegas-z7r9jz1aakag7",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour (Under 18 with adult)",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "The Theater at Virgin Hotels Las Vegas",
+    "datetime_iso": "2027-11-07T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkAG7",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-11-06-8-pm/concert/19084378",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkAG7",
+        "discovery_event_id": "Z7r9jZ1AAkAG7",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAG7",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-san-jose-g5vyz_bcn7szi",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "San Jose Center for the Performing Arts",
+    "datetime_iso": "2027-11-08T03:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "1C00658B63133E28",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/san-jose-california-san-jose-center-for-the-performing-arts-2027-11-07-7-pm/concert/19080929",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00658B63133E28",
+        "discovery_event_id": "G5vYZ_bcN7SzI",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa",
+    "city": "Grand Prairie",
+    "country": "United States Of America",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-11-19T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkAGA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-11-18-8-pm/concert/19084333",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkAGA",
+        "discovery_event_id": "Z7r9jZ1AAkAGA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAGA",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-sugar-land-z7r9jz1aak7_-",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa",
+    "city": "Sugar Land",
+    "country": "United States Of America",
+    "venue": "Smart Financial Centre at Sugar Land",
+    "datetime_iso": "2027-11-20T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk7_-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/sugar-land-texas-smart-financial-centre-2027-11-19-8-pm/concert/19081986",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk7_-",
+        "discovery_event_id": "Z7r9jZ1AAk7_-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7_-",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-salt-lake-city-z7r9jz1aak7fb",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa",
+    "city": "Salt Lake City",
+    "country": "United States Of America",
+    "venue": "Eccles Theater - Salt Lake City",
+    "datetime_iso": "2027-11-22T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk7Fb",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/salt-lake-city-utah-eccles-theater-2027-11-21-7-pm/concert/19081965",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk7Fb",
+        "discovery_event_id": "Z7r9jZ1AAk7Fb",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Boch Center Wang Theatre",
+    "datetime_iso": "2027-12-11T01:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "0100658BDFA8B566",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100658BDFA8B566",
+        "discovery_event_id": "vv177Z_bGkRLn54J",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Fairfax",
+    "country": "United States Of America",
+    "venue": "EagleBank Arena",
+    "datetime_iso": "2027-12-12T01:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "1500658BCBE1AC36",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500658BCBE1AC36",
+        "discovery_event_id": "1AvfZ_bGkR5zQYU",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-12-13T00:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "0200658AD9F63CB3",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200658AD9F63CB3",
+        "discovery_event_id": "vv17FZ_bGkl_WNwS",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Orlando",
+    "country": "United States Of America",
+    "venue": "Kia Center",
+    "datetime_iso": "2027-12-17T01:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "2200658ADD2C59DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2200658ADD2C59DC",
+        "discovery_event_id": "1AeFZ_bGklq5AEj",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa - La Media Vuelta Tour",
+    "city": "Miami",
+    "country": "United States Of America",
+    "venue": "Kaseya Center",
+    "datetime_iso": "2027-12-18T01:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "0D00658BDC4E8E82",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00658BDC4E8E82",
+        "discovery_event_id": "vvG1VZ_bRjKIBe",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
+    "artist_slug": "gilberto-santa-rosa",
+    "artist_name": "Gilberto Santa Rosa",
+    "event_name": "Gilberto Santa Rosa: La Media Vuelta Tour",
+    "city": "Estero",
+    "country": "United States Of America",
+    "venue": "Hertz Arena",
+    "datetime_iso": "2027-12-20T00:00:00Z",
+    "tour_name": "La Media Vuelta Tour",
+    "ticketmaster_event_id": "0D006588E4F0BD47",
+    "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006588E4F0BD47",
+        "discovery_event_id": "vvG1VZ_bN0H5g6",
+        "url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkehpykn",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-04T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BC5B91AA",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BC5B91AA",
+        "discovery_event_id": "1AfZk4EGkeHpykn",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeHpykn",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexlape",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEAC95A7",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEAC95A7",
+        "discovery_event_id": "1AfZk4EGkeXlapE",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXlapE",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexl_pr",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEAD95AF",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEAD95AF",
+        "discovery_event_id": "1AfZk4EGkeXl_pR",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXl_pR",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexra9u",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-10T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEBC95CD",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEBC95CD",
+        "discovery_event_id": "1AfZk4EGkeXRa9u",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXRa9u",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexrt94",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-12T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEBE95D5",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEBE95D5",
+        "discovery_event_id": "1AfZk4EGkeXRt94",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXRt94",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexya9q",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "LUIS MIGUEL",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-13T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "14006567BEC095DA",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "14006567BEC095DA",
+        "discovery_event_id": "1AfZk4EGkeXYa9Q",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AfZk4EGkeXYa9Q",
+    "timezone": "America/Mexico_City",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-luis-miguel-2027-ciudad-de-mexico-1av8z_bgkxk23xr",
+    "artist_slug": "luis-miguel",
+    "artist_name": "Luis Miguel",
+    "event_name": "Luis Miguel",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "venue": "Estadio GNP Seguros",
+    "datetime_iso": "2027-06-15T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1400658F863D2FAF",
+    "ticketmaster_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1400658F863D2FAF",
+        "discovery_event_id": "1Av8Z_bGkXk23XR",
+        "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av8Z_bGkXk23XR",
+    "timezone": "America/Mexico_City",
+    "status": "announced",
+    "public_onsale_at": "2026-12-19T17:00:00Z"
   }
 ]

@@ -714,10 +714,37 @@ export function onsaleCalendarGate(calendar) {
  * @param {{ showCount: number, indexWindowCount: number }} view
  * @returns {GateDecision}
  */
+// Owner-approved presale search holdout (owner decision 2026-12-19, after his Google
+// quality checklist). These artists' presale pages had 0 or 1 Search Console impressions
+// in the 3 months to 12 Dec and no seller clicks from 1 Sep to 19 Dec. They stay
+// `noindex,follow` and out of the sitemap whatever their windows say, and stay reachable.
+// Frozen: releasing one (say, for a big new tour) needs the owner's OK in a reviewed PR.
+export const PRESALE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "beck",
+  "breaking-benjamin",
+  "chelsea-cutler",
+  "ella-langley",
+  "flans",
+  "fonseca",
+  "hans-zimmer",
+  "jesse-joy",
+  "lukas-graham",
+  "pink-martini",
+  "rush",
+  "simple-plan",
+  "stella-lefty",
+  "the-lemonheads",
+  "tori-kelly",
+  "vnv-nation",
+  "yacht-rock-revue",
+  "yuri"
+]));
+
 export function presalePageGate(view) {
   const reasons = [];
   if (!view?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   if ((view?.indexWindowCount || 0) < PRESALE_PAGE_MIN_WINDOWS) reasons.push(EXCLUSION_REASONS.NO_PRESALE_WINDOW);
+  if (PRESALE_SEARCH_HOLDOUT_SLUGS.has(String(view?.artistSlug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   return { indexable: reasons.length === 0, reasons };
 }
 

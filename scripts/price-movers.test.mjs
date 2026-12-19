@@ -8,7 +8,7 @@ function assert(condition, message) {
   if (!condition) throw new Error(`price-movers: ${message}`);
 }
 const load = (p) => import(pathToFileURL(path.join(root, p)));
-const { derivePriceMovers, fetchPriceMoverRows, PRICE_MOVERS_INDEXABLE } = await load("functions/_price-movers.js");
+const { derivePriceMovers, deriveLastMinuteDrops, fetchPriceMoverRows, PRICE_MOVERS_INDEXABLE } = await load("functions/_price-movers.js");
 const { renderPriceMoversBody } = await load("functions/[[path]].js");
 
 const now = Date.parse("2026-11-24T12:00:00Z");
@@ -50,6 +50,20 @@ const html = renderPriceMoversBody({ path: "/price-movers", breadcrumb: [{ name:
 assert(html.includes("Vivid Seats") && html.includes("$200") && html.includes("$120") && html.includes("Fees not confirmed"), "row shows site, both prices, caveat");
 assert(!/cheapest|save |guarantee/i.test(html), "no cheapest, savings or guarantee wording");
 assert(renderPriceMoversBody({ path: "/price-movers", movers: { movers: [], total: 0 } }).includes("No qualifying drops"), "empty state");
+
+// Last-minute view: shows 0-2 days away, 15%+ and 10+ below the reading 2-3 days earlier, held.
+const lmNow = Date.parse("2026-11-24T12:00:00Z");
+const lmDays = ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24"];
+const lm = (id, prices, extra = {}) => mk(id, lmDays.map((d, i) => [d, prices[i]]), extra);
+const lmEvents = [ev("lm", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsmall", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmfar", { datetime_iso: "2026-12-05T20:00:00Z" }), ev("lmpast", { datetime_iso: "2026-11-23T20:00:00Z" }), ev("lmdip", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcxl", { datetime_iso: "2026-11-26T10:00:00Z", ticketmaster_status_code: "cancelled" })];
+const lmRows = [...lm("lm", [100, 100, 80, 80]), ...lm("lmsmall", [100, 100, 95, 95]), ...lm("lmfar", [100, 100, 80, 80]), ...lm("lmpast", [100, 100, 80, 80]), ...lm("lmdip", [100, 100, 100, 80]), ...lm("lmcxl", [100, 100, 80, 80])];
+const lmOut = deriveLastMinuteDrops(lmRows, lmEvents, catalog, ["amy"], lmNow);
+assert(lmOut.movers.map((m) => m.eventId).join() === "lm", `last-minute lists only held 15%+ falls on shows 0-2 days out, got ${lmOut.movers.map((m) => m.eventId)}`);
+assert(lmOut.movers[0].from === 100 && lmOut.movers[0].to === 80 && lmOut.movers[0].fromDate === "2026-11-21", "last-minute keeps both dated prices");
+assert(derivePriceMovers(lmRows, lmEvents, catalog, ["amy"], lmNow).movers.length === 0, "weekly view does not list shows under 3 days away");
+const lmHtml = renderPriceMoversBody({ path: "/price-movers", breadcrumb: [], movers: { movers: [], total: 0 }, lastMinute: lmOut });
+assert(lmHtml.includes("Last-minute price drops") && lmHtml.includes("$80") && lmHtml.includes("$100") && lmHtml.includes("/feeds/last-minute-drops.xml"), "page shows last-minute section with both prices and feed link");
+assert(!/crash|cheapest|save |guarantee/i.test(lmHtml), "no crash, cheapest, savings or guarantee wording");
 
 // The production SQL runs against SQLite with bound parameters.
 const sqlite = new DatabaseSync(":memory:");

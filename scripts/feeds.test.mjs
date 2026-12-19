@@ -66,5 +66,7 @@ assert((await (await get("/feeds/artists/amy/on-sale.xml")).text()).includes("<e
 assert((await get("/feeds/artists/nobody/on-sale.xml")).status === 404, "unknown artist is 404");
 assert((await get("/feeds/other.xml")).status === 404, "unknown feed is 404");
 assert((await get("/feeds/price-drops.xml")).status === 200, "price-drops feed is valid with no D1 (empty)");
+assert((await get("/feeds/last-minute-drops.xml")).status === 200, "last-minute feed is valid with no D1 (empty)");
+assert((await get("/feeds/artists/amy/last-minute-drops.xml")).status === 404, "no per-artist last-minute feed");
 
 console.log("feeds tests passed");

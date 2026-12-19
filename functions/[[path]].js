@@ -4481,7 +4481,7 @@ function renderPriceGuideBody(route, events, env) {
     "See prices by date",
     "#priceGuideDatesTitle",
     "button button-secondary"
-  )}</div>${renderMoneyDisclosureHtml()}`;
+  )}</div>${renderMoneyDisclosureHtml({ summary: !nextDatesHtml.includes(PRICE_BOARD_FEE_SENTENCE) })}`;
 
   // The summary sits straight after the lead (owner review, 2026-10-06): a
   // guide with dozens of dates used to make readers scroll every city table
@@ -7914,8 +7914,8 @@ const MONEY_DISCLOSURE_TEXT = MONEY_DISCLOSURE;
 // The page's one price caveat (PRICE_DISCLOSURE, 2026-10-06) leads the same
 // line, so a board says "listed price, not your final total" once rather than
 // under every card. `prices` false drops it where the page shows no prices.
-function renderMoneyDisclosureHtml({ prices = true } = {}) {
-  return `${prices ? `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>` : ""}<details class="money-disclosure"><summary>About prices, seller order &amp; affiliate links</summary>${prices ? `<p class="disclosure-note">${escapeHtml(PRICE_DISCLOSURE)}</p>` : ""}<p class="disclosure-note">${escapeHtml(MONEY_DISCLOSURE_TEXT)} ${anchor(
+function renderMoneyDisclosureHtml({ prices = true, summary = true } = {}) {
+  return `${prices && summary ? `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>` : ""}<details class="money-disclosure"><summary>About prices, seller order &amp; affiliate links</summary>${prices ? `<p class="disclosure-note">${escapeHtml(PRICE_DISCLOSURE)}</p>` : ""}<p class="disclosure-note">${escapeHtml(MONEY_DISCLOSURE_TEXT)} ${anchor(
     "Affiliate disclosure",
     "/affiliate-disclosure",
     "text-link"
@@ -7954,30 +7954,16 @@ function shortBoardLimitAttr(shows, artistSlug) {
 // Kept apart from SHORT_BOARD_TRIAL_ARTISTS so the two trials never mix.
 const SELLER_PROMINENCE_TRIAL_ARTISTS = new Set(["phil-wickham", "jhene-aiko", "the-neighbourhood", "john-summit"]);
 // Artist page at-a-glance row and jump links (redesign step 3). Facts already
-// on the page: counts from the date list, and the one cheapest listed price
-// the "Cheapest <artist> tickets" panel shows (same helper, same gate: two or
-// more priced dates), with its seller and check time. Not rendered on the two
-// trial groups, whose layout stays as-is until their reviews.
+// on the page: counts from the date list. The cheapest price and its check time
+// are in the "Cheapest <artist> tickets" panel straight below, so not repeated.
+// Not rendered on the two trial groups, whose layout stays as-is until their reviews.
 function renderArtistGlanceHtml(shows, cheapestRows) {
   if (!Array.isArray(shows) || !shows.length) return "";
   const cities = new Set(shows.map((show) => String(show.city || "").trim()).filter(Boolean));
-  const pick = (cheapestRows || []).length ? cheapestAcrossDates(cheapestRows)[0] : null;
-  const amount = pick ? formatServerPrice(pick.lane.price, pick.lane.currency) : "";
   const cells = [
     ["Upcoming dates", String(shows.length)],
     ["Cities", String(cities.size)]
   ];
-  if (pick && amount) {
-    const showForPick = shows.find((show) => String(show.id || "") === String(pick.row.showId));
-    const when = formatShowDateServer(pick.row.datetimeISO, pick.row.timezone);
-    const where = showForPick?.city ? `, ${showForPick.city}` : "";
-    cells.push([
-      "Lowest listed on any date",
-      `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(`${pick.lane.name}, ${when}${where}`)}</span>`,
-      true
-    ]);
-    cells.push(["Last checked", checkedTimeHtml(pick.lane.fetchedAt, formatServerSnapshotTime(pick.lane.fetchedAt), true), true]);
-  }
   return `<dl class="glance">${cells
     .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
     .join("")}</dl>`;
@@ -8000,7 +7986,7 @@ function renderArtistPriceAlertInterestHtml(artist) {
   const name = escapeHtml(artist.name);
   return `<section class="nested-panel artist-price-alert-interest" aria-labelledby="artistAlertTitle-${slug}"><h2 id="artistAlertTitle-${slug}">Price-drop emails for ${name}</h2><form class="watchlist-signup" method="post" action="/api/signup"><p class="muted">Interested in ${name} price-drop emails? Leave your email to register interest. It is only used for price alerts, once they launch.</p><input type="hidden" name="intent" value="price_alert" /><input type="hidden" name="artistSlug" value="${slug}" /><input type="hidden" name="sourcePath" value="/artists/${slug}" /><div class="watchlist-signup-row"><label class="sr-only" for="artist-alert-email-${slug}">Email address</label><input type="email" id="artist-alert-email-${slug}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Register interest</button></div></form></section>`;
 }
-function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = []) {
+function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = [], priceSummaryCovered = false) {
   const venueRuns = venueRunIndex(shows);
   const gridContent = shows.length
     ? shows
@@ -8025,7 +8011,7 @@ function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexable
   // Empty boards (2026-10-06): no intro either. The empty box directly under
   // it already says there are no dates, and the line repeated the page lead.
   const boardIntro = "";
-  return `<section class="section-grid show-board" aria-labelledby="artistShowBoard"${shortBoardLimitAttr(shows, artistSlug)}${artistChecks.length ? ` data-artist-checks="${escapeAttr(JSON.stringify(artistChecks))}"` : ""}><div class="section-intro"><h2 id="artistShowBoard">Upcoming dates</h2>${boardIntro}${shows.length ? renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot) }) : ""}</div>${filterIntro}<div class="card-grid show-card-grid" data-show-grid="true">${gridContent}</div></section>`;
+  return `<section class="section-grid show-board" aria-labelledby="artistShowBoard"${shortBoardLimitAttr(shows, artistSlug)}${artistChecks.length ? ` data-artist-checks="${escapeAttr(JSON.stringify(artistChecks))}"` : ""}><div class="section-intro"><h2 id="artistShowBoard">Upcoming dates</h2>${boardIntro}${shows.length ? renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot), summary: !priceSummaryCovered }) : ""}</div>${filterIntro}<div class="card-grid show-card-grid" data-show-grid="true">${gridContent}</div></section>`;
 }
 
 function safeTicketmasterGuideEventUrl(event) {
@@ -9339,7 +9325,11 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       // route.events is the isolate's cached partition, so the key index the
       // router's decision builds is reused across requests.
       eventPageLinker(route.events || events, [artist]),
-      isIndexableArtist ? artistCheckLinks(catalog, artist, providerAvailability) : []
+      isIndexableArtist ? artistCheckLinks(catalog, artist, providerAvailability) : [],
+      // The opening dates table already says fees are not confirmed and the
+      // total is set at checkout, beside its first price; the board's
+      // "Starting prices only" line would repeat it.
+      Boolean(nextDatesTableHtml && nextDatesTableHtml.includes(PRICE_BOARD_FEE_SENTENCE))
     );
     const providerPanelHtml = shows.length
       ? renderProviderFallback(catalog, artist, "artist_page", providerAvailability)

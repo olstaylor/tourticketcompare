@@ -4,7 +4,7 @@ seo_title: "Bon Jovi tour dates and prices"
 description: "Where each ticket site listed its lowest Bon Jovi prices by city on 2026-11-06, with dates, venues and how to compare your own date."
 summary: "Listed prices captured on 2026-11-06 for Bon Jovi in East Rutherford, Chicago, Foxborough and Toronto, set out by city and site so you can choose a show and compare the exact date before paying."
 date: 2026-11-06
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [bon-jovi]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

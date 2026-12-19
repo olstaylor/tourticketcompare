@@ -25,6 +25,7 @@ import {
   CITY_PRICE_GATE
 } from "./lib/data-stories.mjs";
 import { buildTourLeagueFigures, tourLeagueGate, renderTourLeaguePost, tourLeagueSql, percentile, TOUR_LEAGUE_GATE } from "./lib/tour-league.mjs";
+import { buildPriceIndexFigures, priceIndexGate, priceIndexSql, priceIndexBaseDate, renderPriceIndexPost, PRICE_INDEX_GATE } from "./lib/price-index.mjs";
 import { findFirstPersonPlural } from "./check-site-voice.mjs";
 
 let passed = 0;
@@ -272,5 +273,46 @@ const leaguePost = renderTourLeaguePost(lg);
 assert(/^status: draft$/m.test(leaguePost), "a new league post is a draft");
 assert(leaguePost.includes("[League 12](/artists/league-12)") && leaguePost.includes("not a checkout total") && leaguePost.includes("not a forecast"), "the post links tours and carries the caveats");
 assert(findFirstPersonPlural(leaguePost).length === 0, "the league post does not speak as \"we\"");
+
+// Price Index: same dates at two readings 30 days apart.
+const PI_NOW = Date.parse("2026-11-16T12:00:00Z");
+const piEvents = [];
+const piArtists = [];
+const piNow = [];
+const piBase = [];
+for (let a = 0; a < 13; a += 1) {
+  const slug = `idx-${a}`;
+  piArtists.push({ slug, name: `Idx ${a}`, indexing_status: "indexable_with_substantial_content" });
+  for (let d = 0; d < 7; d += 1) {
+    const ev = event(slug, `2027-0${(d % 6) + 2}-1${d}T22:00:00Z`, { artist_name: `Idx ${a}`, city: `City ${d}`, venue: `Hall ${d}`, tour_name: `Idx ${a} Tour` });
+    piEvents.push(ev);
+    const base = 100 + a * 10 + d;
+    // even tours fall 10%, odd tours rise 10%, tour 0 date 0 is flat
+    const next = a === 0 && d === 0 ? base : a % 2 === 0 ? base * 0.9 : base * 1.1;
+    piBase.push({ artist_slug: slug, event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-10-16", price: base });
+    piNow.push({ artist_slug: slug, event_id: ev.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-11-15", price: next });
+  }
+}
+// A date priced only now (new listing) must not be compared with anything.
+const piNew = event("idx-1", "2027-05-05T22:00:00Z", { artist_name: "Idx 1", tour_name: "Idx 1 Tour" });
+piEvents.push(piNew);
+piNow.push({ artist_slug: "idx-1", event_id: piNew.id, provider: "vivid-seats", currency: "USD", observed_date: "2026-11-15", price: 999 });
+const px = buildPriceIndexFigures(piNow, piBase, piEvents, piArtists, { now: PI_NOW });
+assert(px.tourCount === 13 && px.matchedDates === 91, "only dates priced at both readings are compared");
+assert(px.lower === 48 && px.higher === 42 && px.same === 1, "lower, higher and about-the-same are counted per date");
+assert(px.tours.find((t) => t.slug === "idx-2").typicalDateChangePct === -10 && px.tours.find((t) => t.slug === "idx-1").typicalDateChangePct === 10, "typical change per date is the median of each date's own change");
+assert(px.baseAsOf === priceIndexBaseDate(px.asOf) && px.baseAsOf === "2026-10-17", "the earlier reading is 30 days before");
+assert(/where observed_date >= date\('2026-11-16'/i.test(priceIndexSql("2026-11-16")), "the query is dated");
+assert(priceIndexGate(px).includes(`only ${px.matchedDates} dates are priced at both readings; the Index needs ${PRICE_INDEX_GATE.minMatchedDates}`), "too few matched dates is refused");
+const pxBig = { ...px, matchedDates: 900, largestTourShare: 0.2 };
+assert(priceIndexGate(pxBig).some((r) => r.includes("one tour is 20%")), "a dominant tour is refused");
+assert(priceIndexGate({ ...pxBig, largestTourShare: 0.05 }).length === 0, "a broad sample clears the gate");
+assert(buildPriceIndexFigures(piNow, [], piEvents, piArtists, { now: PI_NOW }).matchedDates === 0, "no earlier reading means nothing is compared");
+const pxPost = renderPriceIndexPost({ ...px, matchedDates: 900 });
+assert(/^status: draft$/m.test(pxPost) && pxPost.includes("not a checkout total") && pxPost.includes("not a forecast") && pxPost.includes("Cite this"), "the Index is a draft with caveats and a citation line");
+assert(pxPost.includes("US dollars as listed, not converted") && !/\b(cheapest|fee-inclusive|all-in|save|will (?:fall|drop|rise))\b/i.test(pxPost), "no fee-inclusive, savings or forecast claim");
+assert(!/StubHub International (?:is|was) (?:cheaper|lower)|than Vivid/i.test(pxPost), "sites are never set against each other");
+assert(findFirstPersonPlural(pxPost).length === 0, "the Index does not speak as \"we\"");
+assert(renderPriceIndexPost(px, { date: "2026-11-01", status: "published" }).includes("status: published"), "a published Index stays published");
 
 console.log(`data-stories: ${passed} assertions passed`);

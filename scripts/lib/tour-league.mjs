@@ -67,12 +67,15 @@ const longDate = (iso) => {
 };
 
 /**
+ * One figure per upcoming US date: the lowest of its plausible site readings.
+ * Shared by the league table and the monthly Price Index so both use one rule.
+ *
  * @param {any[]} rows TOUR_LEAGUE_SQL rows.
  * @param {any[]} events events.json records.
  * @param {any[]} artists artists.json records.
  * @param {{ now: number }} options
  */
-export function buildTourLeagueFigures(rows, events, artists, { now }) {
+export function tourLeagueDateFigures(rows, events, artists, { now }) {
   const asOf = isoDay(now);
   const eventList = Array.isArray(events) ? events : [];
   const byId = new Map(eventList.map((event) => [trimmed(event?.id), event]));
@@ -105,7 +108,7 @@ export function buildTourLeagueFigures(rows, events, artists, { now }) {
     if (!newest || observed > newest) newest = observed;
   }
 
-  const tours = new Map();
+  const dates = new Map();
   let droppedLow = 0;
   for (const { event, prices } of readings.values()) {
     const entries = [...prices.entries()].map(([site, price]) => ({ site, price, currency: "USD" }));
@@ -113,12 +116,31 @@ export function buildTourLeagueFigures(rows, events, artists, { now }) {
     const kept = entries.filter((_, index) => !hide[index]);
     droppedLow += entries.length - kept.length;
     if (!kept.length) continue;
-    const artistSlug = trimmed(event.artist_slug);
-    if (!tours.has(artistSlug)) tours.set(artistSlug, { slug: artistSlug, tourNames: new Map(), figures: [] });
-    const tour = tours.get(artistSlug);
-    tour.figures.push(Math.min(...kept.map((entry) => entry.price)));
-    const tourName = trimmed(event.tour_name);
-    if (tourName) tour.tourNames.set(tourName, (tour.tourNames.get(tourName) || 0) + 1);
+    dates.set(event.id, {
+      eventId: event.id,
+      slug: trimmed(event.artist_slug),
+      tourName: trimmed(event.tour_name),
+      figure: Math.min(...kept.map((entry) => entry.price))
+    });
+  }
+  return { asOf, newest, droppedLow, names, dates };
+}
+
+/**
+ * @param {any[]} rows TOUR_LEAGUE_SQL rows.
+ * @param {any[]} events events.json records.
+ * @param {any[]} artists artists.json records.
+ * @param {{ now: number }} options
+ */
+export function buildTourLeagueFigures(rows, events, artists, { now }) {
+  const { asOf, newest, droppedLow, names, dates } = tourLeagueDateFigures(rows, events, artists, { now });
+
+  const tours = new Map();
+  for (const date of dates.values()) {
+    if (!tours.has(date.slug)) tours.set(date.slug, { slug: date.slug, tourNames: new Map(), figures: [] });
+    const tour = tours.get(date.slug);
+    tour.figures.push(date.figure);
+    if (date.tourName) tour.tourNames.set(date.tourName, (tour.tourNames.get(date.tourName) || 0) + 1);
   }
 
   const ranked = [...tours.values()]

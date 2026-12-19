@@ -1388,7 +1388,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZv6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1423,7 +1423,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZv6",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   },
   {
     "id": "tm-josiah-queen-2027-minneapolis-z7r9jz1aavse7",
@@ -1441,7 +1442,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvse7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1476,7 +1477,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvse7",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   },
   {
     "id": "tm-josiah-queen-2027-kansas-city-z7r9jz1aavpe4",
@@ -1494,7 +1496,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPe4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1529,7 +1531,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvPe4",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   },
   {
     "id": "tm-josiah-queen-2027-morrison-z7r9jz1aae3vz",
@@ -1547,7 +1550,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3vZ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-19",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1582,6 +1585,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe3vZ",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Religious"
   }
 ]

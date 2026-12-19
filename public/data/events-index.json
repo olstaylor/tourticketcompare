@@ -49106,7 +49106,7 @@
     "country": "United States Of America",
     "city": "Denver",
     "venue": "Bellco Theatre",
-    "datetime_iso": "2027-01-30T03:00:00Z",
+    "datetime_iso": "2027-04-18T02:00:00Z",
     "timezone": "America/Denver",
     "tour_name": "",
     "status": "on-sale"
@@ -49118,7 +49118,7 @@
     "country": "United States Of America",
     "city": "West Valley City",
     "venue": "Canyon View Credit Union Stage at Maverik Center",
-    "datetime_iso": "2027-01-31T03:00:00Z",
+    "datetime_iso": "2027-04-17T02:00:00Z",
     "timezone": "America/Denver",
     "tour_name": "Nada Solo Exitos Tour 2027",
     "status": "on-sale"
@@ -73202,7 +73202,7 @@
     "country": "Great Britain",
     "city": "Basingstoke",
     "venue": "The Anvil",
-    "datetime_iso": "2027-03-09T19:00:00Z",
+    "datetime_iso": "2027-03-09T19:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -77333,7 +77333,7 @@
     "datetime_iso": "2027-03-20T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-raleigh-g5evz_blo5sup",
@@ -77345,7 +77345,7 @@
     "datetime_iso": "2027-03-21T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-katseye-2027-hamburg-z698xzc2z16vpjf-pf",
@@ -77813,7 +77813,7 @@
     "datetime_iso": "2027-04-17T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-garth-brooks-2027-sioux-falls-vv1akzkpfgkd1wnzv",
@@ -77825,7 +77825,7 @@
     "datetime_iso": "2027-04-18T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "Blame It All On My Roots Arena Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-u2-2027-miami-vvg1vz_9aldoid",
@@ -79061,7 +79061,7 @@
     "datetime_iso": "2027-03-14T01:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-maryland-heights-vv1akzkpfgkexpjpu",
@@ -79073,7 +79073,7 @@
     "datetime_iso": "2027-06-10T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-indianapolis-vv1aazkp6gkebw49m",
@@ -79085,7 +79085,7 @@
     "datetime_iso": "2027-06-11T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-cincinnati-1apzkp7gkew7ggv",
@@ -79097,7 +79097,7 @@
     "datetime_iso": "2027-06-13T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-huber-heights-1apzkp7gkdghc9s",
@@ -79109,7 +79109,7 @@
     "datetime_iso": "2027-06-16T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-cuyahoga-falls-vv17fz_bgkcnmxfn",
@@ -79121,7 +79121,7 @@
     "datetime_iso": "2027-06-17T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-detroit-vv1afzkpagkds55bb",
@@ -79133,7 +79133,7 @@
     "datetime_iso": "2027-06-20T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-wantagh-g5vvz_b3xunqp",
@@ -79145,7 +79145,7 @@
     "datetime_iso": "2027-06-25T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brswmw1",
@@ -79157,7 +79157,7 @@
     "datetime_iso": "2027-06-26T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brst9w8",
@@ -79169,7 +79169,7 @@
     "datetime_iso": "2027-06-27T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-uncasville-g5vvz_bn_kj5l",
@@ -79181,7 +79181,7 @@
     "datetime_iso": "2027-06-30T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-phoenix-1a_zkpfgkdve4-h",
@@ -79193,7 +79193,7 @@
     "datetime_iso": "2027-08-18T02:30:00Z",
     "timezone": "America/Phoenix",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-west-valley-city-g5vzz_blvta__",
@@ -79205,7 +79205,7 @@
     "datetime_iso": "2027-08-26T01:30:00Z",
     "timezone": "America/Denver",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-ridgefield-vvg1hz_bknxdoc",
@@ -79217,7 +79217,7 @@
     "datetime_iso": "2027-08-28T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-bend-vvg1hz_b192g-n",
@@ -79229,7 +79229,7 @@
     "datetime_iso": "2027-09-02T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-lincoln-g5vyz_b3_vq0t",
@@ -79241,7 +79241,7 @@
     "datetime_iso": "2027-09-05T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-berkeley-g5vyz_b76xf8e",
@@ -79253,7 +79253,7 @@
     "datetime_iso": "2027-09-06T02:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-paso-robles-vv1aazkpfgkdjbgiy",
@@ -79265,7 +79265,7 @@
     "datetime_iso": "2027-09-09T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkcdkie",
@@ -79277,7 +79277,7 @@
     "datetime_iso": "2027-09-15T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-temecula-vvg1iz_bkc7nic",
@@ -79289,7 +79289,7 @@
     "datetime_iso": "2027-09-16T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-rancho-mirage-vv1aazkpfgkemofdo",
@@ -79301,7 +79301,7 @@
     "datetime_iso": "2027-09-18T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-beck-2027-montreal-z7r9jz1aaasqa",
@@ -79325,7 +79325,7 @@
     "datetime_iso": "2027-04-03T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-turnpike-troubadours-2027-the-woodlands-g5diz_bkiwj4x",
@@ -79337,7 +79337,7 @@
     "datetime_iso": "2027-04-04T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",
@@ -79349,7 +79349,7 @@
     "datetime_iso": "2027-04-24T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-air-supply-2027-prior-lake-vv1akzkp7gkeln1hm",
@@ -79361,7 +79361,7 @@
     "datetime_iso": "2027-04-03T01:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "A Matter of Time Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-hershey-vv17fz_bgkbrepqh",
@@ -79373,7 +79373,7 @@
     "datetime_iso": "2027-05-04T23:30:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-spartanburg-g5evz_brq6u2e",
@@ -79385,7 +79385,7 @@
     "datetime_iso": "2027-05-09T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-north-charleston-g5evz_bowki49",
@@ -79397,7 +79397,7 @@
     "datetime_iso": "2027-05-11T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-columbia-g5evz_bncdmgr",
@@ -79409,7 +79409,7 @@
     "datetime_iso": "2027-05-12T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-bethlehem-vv17fz_bgkmjhju4",
@@ -79421,7 +79421,7 @@
     "datetime_iso": "2027-07-09T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-bethlehem-vv17fz_bgkmxpwsa",
@@ -79433,7 +79433,7 @@
     "datetime_iso": "2027-07-10T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-atlantic-city-vv17fz_bgki6vj_x",
@@ -79445,7 +79445,7 @@
     "datetime_iso": "2027-07-11T23:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-charli-xcx-2027-glasgow-1kuovp1bgacpxio",
@@ -79469,7 +79469,7 @@
     "datetime_iso": "2027-02-28T02:00:00Z",
     "timezone": "America/Mexico_City",
     "tour_name": "Deadbeat Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dan-shay-2027-bristol-g5dzz_blh_pwm",
@@ -79481,7 +79481,7 @@
     "datetime_iso": "2027-05-03T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dan-shay-2027-birmingham-g5dzz_blriu6o",
@@ -79493,7 +79493,7 @@
     "datetime_iso": "2027-05-04T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dan-shay-2027-glasgow-g5dzz_bmalsdo",
@@ -79505,7 +79505,7 @@
     "datetime_iso": "2027-05-05T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dan-shay-2027-manchester-g5vhz_blmx9lf",
@@ -79517,7 +79517,7 @@
     "datetime_iso": "2027-05-07T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dan-shay-2027-london-g5vhz_blbs6u9",
@@ -79529,7 +79529,7 @@
     "datetime_iso": "2027-05-09T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-treaty-oak-revival-2027-savannah-vvg1zz_brlxt5d",
@@ -79577,7 +79577,7 @@
     "datetime_iso": "2027-05-09T02:30:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-interpol-2027-vancouver-1aozkpaxe4azeg5",
@@ -79589,7 +79589,7 @@
     "datetime_iso": "2027-05-11T03:00:00Z",
     "timezone": "America/Vancouver",
     "tour_name": "North America Tour 2027",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-interpol-2027-reno-1fayvpx_obz7gdvc",
@@ -79601,7 +79601,7 @@
     "datetime_iso": "2027-05-13T03:00:00Z",
     "timezone": "America/Los_Angeles",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-james-blunt-2027-gloucestershire-1adjz_pgkt8teb0",
@@ -79685,7 +79685,7 @@
     "datetime_iso": "2027-06-08T18:30:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-10cc-2027-co-mayo-1fkzvpoyafz7u7u1",
@@ -79697,7 +79697,7 @@
     "datetime_iso": "2027-06-10T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-10cc-2027-dublin-1kkzvp-fgagqlid",
@@ -79709,7 +79709,7 @@
     "datetime_iso": "2027-06-11T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "and Another Bloody Greatest Hits Tour",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-10cc-2027-derry-1adoz_bgkrpwkgd",
@@ -79721,7 +79721,7 @@
     "datetime_iso": "2027-06-12T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-10cc-2027-belfast-1adoz_bgkr3fxmy",
@@ -79733,7 +79733,7 @@
     "datetime_iso": "2027-06-13T19:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-dropkick-murphys-2027-sesto-san-giovanni-zg9rmiynyz1761",
@@ -79829,7 +79829,7 @@
     "datetime_iso": "2027-09-26T00:00:00Z",
     "timezone": "America/Chicago",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",

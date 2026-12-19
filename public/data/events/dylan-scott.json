@@ -1612,5 +1612,59 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417402"
+  },
+  {
+    "id": "tm-dylan-scott-2027-orlando-16efz__zvg7stfi",
+    "artist_slug": "dylan-scott",
+    "artist_name": "Dylan Scott",
+    "event_name": "Dylan Scott",
+    "city": "Orlando",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live Orlando",
+    "datetime_iso": "2027-04-03T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2200659001C6952C",
+    "ticketmaster_url": "https://www.ticketmaster.com/dylan-scott-orlando-florida-04-02-2027/event/2200659001C6952C",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/dylan-scott-orlando-florida-04-02-2027/event/2200659001C6952C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2200659001C6952C",
+        "discovery_event_id": "16eFZ__ZvG7stfi",
+        "url": "https://www.ticketmaster.com/dylan-scott-orlando-florida-04-02-2027/event/2200659001C6952C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16eFZ__ZvG7stfi",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "2026-12-21T16:00:00Z"
   }
 ]

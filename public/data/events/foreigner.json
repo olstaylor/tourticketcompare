@@ -2664,5 +2664,58 @@
     "status": "on-sale",
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8374476"
+  },
+  {
+    "id": "tm-foreigner-2027-hyannis-z7r9jz1aak7aj",
+    "artist_slug": "foreigner",
+    "artist_name": "Foreigner",
+    "event_name": "Foreigner: Celebrating Fifty Years",
+    "city": "Hyannis",
+    "country": "United States Of America",
+    "venue": "Cape Cod Melody Tent",
+    "datetime_iso": "2027-07-13T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk7AJ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk7AJ",
+        "discovery_event_id": "Z7r9jZ1AAk7AJ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7AJ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7AJ",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

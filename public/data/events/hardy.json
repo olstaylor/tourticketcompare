@@ -256,5 +256,58 @@
     ],
     "genre": "Country",
     "stubhub_international_url": "https://www.stubhub.ie/hardy-tickets-belfast-limelight-belfast-13-4-2027/event/107685969"
+  },
+  {
+    "id": "tm-hardy-2027-laughlin-z7r9jz1aaai0a",
+    "artist_slug": "hardy",
+    "artist_name": "Hardy",
+    "event_name": "Hardy",
+    "city": "Laughlin",
+    "country": "United States Of America",
+    "venue": "Laughlin Event Center",
+    "datetime_iso": "2027-05-09T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAI0a",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAI0a",
+        "discovery_event_id": "Z7r9jZ1AAAI0a",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI0a",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

@@ -4301,6 +4301,34 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-celine-dion",
     redirectUrl: "https://seatgeek.com/celine-dion-tickets",
     verified: true
+  },
+  "gilberto-santa-rosa:ticketmaster": {
+    artistSlug: "gilberto-santa-rosa",
+    provider: "ticketmaster",
+    linkId: "tm-artist-gilberto-santa-rosa",
+    redirectUrl: "https://www.ticketmaster.com/gilberto-santa-rosa-tickets/artist/755189",
+    verified: true
+  },
+  "gilberto-santa-rosa:seatgeek": {
+    artistSlug: "gilberto-santa-rosa",
+    provider: "seatgeek",
+    linkId: "sg-artist-gilberto-santa-rosa",
+    redirectUrl: "https://seatgeek.com/gilberto-santa-rosa-tickets",
+    verified: true
+  },
+  "luis-miguel:ticketmaster": {
+    artistSlug: "luis-miguel",
+    provider: "ticketmaster",
+    linkId: "tm-artist-luis-miguel",
+    redirectUrl: "https://www.ticketmaster.com/luis-miguel-tickets/artist/762874",
+    verified: true
+  },
+  "luis-miguel:seatgeek": {
+    artistSlug: "luis-miguel",
+    provider: "seatgeek",
+    linkId: "sg-artist-luis-miguel",
+    redirectUrl: "https://seatgeek.com/luis-miguel-tickets",
+    verified: true
   }
 };
 

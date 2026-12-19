@@ -60,7 +60,7 @@ import {
   CITY_PRICE_SLUG,
   CITY_PRICE_SQL
 } from "./lib/data-stories.mjs";
-import { PRICE_INDEX_SLUG, priceIndexSql, priceIndexBaseDate, buildPriceIndexFigures, priceIndexGate, renderPriceIndexPost } from "./lib/price-index.mjs";
+import { priceIndexSlug, PRICE_INDEX_SLUG_PREFIX, priceIndexSql, priceIndexBaseDate, buildPriceIndexFigures, priceIndexGate, renderPriceIndexPost } from "./lib/price-index.mjs";
 import { TOUR_LEAGUE_SLUG, tourLeagueSql, buildTourLeagueFigures, tourLeagueGate, renderTourLeaguePost } from "./lib/tour-league.mjs";
 import { buildArtistCityFigures, artistCityGate, artistCitySlug, renderArtistCityPost, renderArtistCityPrPackage, renderArtistCityChart } from "./lib/artist-city-research.mjs";
 import { TOURS_HUB_YEAR } from "../functions/_tours-hub.js";
@@ -206,10 +206,23 @@ if (story === "tour-map") {
   );
   console.log(`data-story: price index ${figures.baseNewestReading}..${figures.newestReading}, ${figures.tourCount} tours, ${figures.matchedDates} matched dates`);
   stopIfGateFails(priceIndexGate(figures));
-  const existing = await existingPost(PRICE_INDEX_SLUG);
+  const slug = priceIndexSlug(figures.asOf);
+  const existing = await existingPost(slug);
+  if (existing?.status === "published") {
+    console.error(`data-story: ${slug} is published and is never rewritten; the next edition has its own page`);
+    process.exit(1);
+  }
+  // Earlier published editions, newest first, for the archive list.
+  const earlier = [];
+  for (const name of await fs.readdir(path.join(root, "content/blog"))) {
+    if (!name.startsWith(`${PRICE_INDEX_SLUG_PREFIX}-`) || !name.endsWith(".md") || name === `${slug}.md`) continue;
+    const { frontMatter } = splitDocument(await fs.readFile(path.join(root, "content/blog", name), "utf8"));
+    if (String(frontMatter.status) === "published") earlier.push({ slug: name.slice(0, -3), issue: String(frontMatter.title || "").replace(/^US Tour Price Index, /, ""), date: String(frontMatter.date) });
+  }
+  earlier.sort((a, b) => b.date.localeCompare(a.date));
   await writeStory(
-    PRICE_INDEX_SLUG,
-    { text: renderPriceIndexPost(figures, existing), status: existing?.status === "published" ? "published" : "draft" },
+    slug,
+    { text: renderPriceIndexPost(figures, existing, earlier), status: "draft" },
     { "figures.json": `${JSON.stringify(figures, null, 2)}\n` }
   );
 } else if (story === "tour-league") {

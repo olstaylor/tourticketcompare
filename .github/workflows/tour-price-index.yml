@@ -78,7 +78,7 @@ jobs:
         run: |
           set -euo pipefail
           bad=$(git status --porcelain=v1 --untracked-files=all | cut -c4- | grep -Ev \
-            '^(content/blog/tour-price-index\.md|reports/data-stories/tour-price-index/figures\.json|public/data/blog-content\.json|data/content-provenance\.json|functions/_og-cards\.generated\.js|public/og/[a-z0-9-]+\.png)$' || true)
+            '^(content/blog/tour-price-index-[a-z]+-[0-9]{4}\.md|reports/data-stories/tour-price-index-[a-z]+-[0-9]{4}/figures\.json|public/data/blog-content\.json|data/content-provenance\.json|functions/_og-cards\.generated\.js|public/og/[a-z0-9-]+\.png)$' || true)
           if [ -n "$bad" ]; then
             echo "::error::unexpected changes, nothing committed:"
             printf '%s\n' "$bad"
@@ -129,7 +129,7 @@ jobs:
         with:
           name: tour-price-index
           path: |
-            content/blog/tour-price-index.md
-            reports/data-stories/tour-price-index/
+            content/blog/tour-price-index-*.md
+            reports/data-stories/tour-price-index-*/
           retention-days: 14
           if-no-files-found: ignore

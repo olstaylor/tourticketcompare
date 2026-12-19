@@ -25,7 +25,7 @@ import {
   CITY_PRICE_GATE
 } from "./lib/data-stories.mjs";
 import { buildTourLeagueFigures, tourLeagueGate, renderTourLeaguePost, tourLeagueSql, percentile, TOUR_LEAGUE_GATE } from "./lib/tour-league.mjs";
-import { buildPriceIndexFigures, priceIndexGate, priceIndexSql, priceIndexBaseDate, renderPriceIndexPost, PRICE_INDEX_GATE } from "./lib/price-index.mjs";
+import { buildPriceIndexFigures, priceIndexGate, priceIndexSql, priceIndexBaseDate, renderPriceIndexPost, priceIndexSlug, PRICE_INDEX_GATE } from "./lib/price-index.mjs";
 import { findFirstPersonPlural } from "./check-site-voice.mjs";
 
 let passed = 0;
@@ -345,5 +345,23 @@ assert(histBase.length === 6 && histBase.every((r) => r.observed_date === "2026-
 const hist = buildPriceIndexFigures(histNow, histBase, edgeEvents, edgeArtists, { now: PI_NOW });
 assert(hist.tours[0].typicalDateChangePct === 50, "one history with both endpoints gives the real change, not zero");
 assert(buildPriceIndexFigures(histNow, histNow.map((r) => ({ ...r })), edgeEvents, edgeArtists, { now: PI_NOW }).baseNewestReading === "", "a reading dated after its own as-of date is ignored");
+
+// Same-sites sensitivity: a seller that appears or vanishes must not read as a price move.
+const sEvents = [];
+const sArtists = [{ slug: "sens", name: "Sens", indexing_status: "indexable_with_substantial_content" }];
+const sNow = [];
+const sBase = [];
+for (let d = 0; d < 6; d += 1) {
+  const ev = event("sens", `2027-0${d + 2}-12T22:00:00Z`, { artist_name: "Sens", tour_name: "Sens Tour" });
+  sEvents.push(ev);
+  const row = (provider, observed, price) => ({ artist_slug: "sens", event_id: ev.id, provider, currency: "USD", observed_date: observed, price });
+  sBase.push(row("vivid-seats", "2026-10-17", 100), row("ticketnetwork", "2026-10-17", 90));
+  sNow.push(row("vivid-seats", "2026-11-15", 120));
+}
+const sens = buildPriceIndexFigures(sNow, sBase, sEvents, sArtists, { now: PI_NOW });
+assert(sens.typicalDateChangePct === 33.3 && sens.sensitivity.typicalDateChangePct === 20 && sens.sensitivity.dates === 6 && sens.sensitivity.datesWithChangedSellers === 6, "a vanished seller moves the headline but not the same-sites check");
+const sPost = renderPriceIndexPost({ ...px, matchedDates: 900 }, null, [{ slug: "tour-price-index-november-2026", issue: "November 2026" }]);
+assert(sPost.includes("## Same sites at both readings") && sPost.includes("[November 2026](/blog/tour-price-index-november-2026)"), "the post carries the same-sites check and the archive list");
+assert(priceIndexSlug("2026-12-18") === "tour-price-index-december-2026" && sPost.includes(`/blog/${priceIndexSlug(px.asOf)}`), "each edition has its own dated URL");
 
 console.log(`data-stories: ${passed} assertions passed`);

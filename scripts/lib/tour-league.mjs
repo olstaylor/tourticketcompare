@@ -121,7 +121,8 @@ export function tourLeagueDateFigures(rows, events, artists, { now }) {
       eventId: event.id,
       slug: trimmed(event.artist_slug),
       tourName: trimmed(event.tour_name),
-      figure: Math.min(...kept.map((entry) => entry.price))
+      figure: Math.min(...kept.map((entry) => entry.price)),
+      sites: Object.fromEntries(kept.map((entry) => [entry.site, entry.price]))
     });
   }
   return { asOf, newest, droppedLow, names, dates };

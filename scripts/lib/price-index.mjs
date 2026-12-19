@@ -14,7 +14,15 @@
 
 import { percentile, tourLeagueDateFigures, tourLeagueSql } from "./tour-league.mjs";
 
-export const PRICE_INDEX_SLUG = "tour-price-index";
+// Each monthly edition has its own permanent URL, /blog/tour-price-index-<month>-<year>.
+// A published edition is never rewritten, so a citation always points at the
+// figures that were published.
+export const PRICE_INDEX_SLUG_PREFIX = "tour-price-index";
+const SLUG_MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+export function priceIndexSlug(asOf) {
+  const [y, m] = String(asOf).split("-").map(Number);
+  return `${PRICE_INDEX_SLUG_PREFIX}-${SLUG_MONTHS[m - 1]}-${y}`;
+}
 
 export const PRICE_INDEX_GATE = {
   // The earlier reading is this many days before the newer one.
@@ -69,7 +77,13 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
   for (const [id, date] of current.dates) {
     const before = earlier.dates.get(id);
     if (!before || before.slug !== date.slug) continue;
-    matched.push({ ...date, then: before.figure, now: date.figure, change: date.figure / before.figure - 1 });
+    // Same sellers at both readings: only sites with a plausible price at both ends.
+    const common = Object.keys(date.sites).filter((site) => site in before.sites);
+    const constant = common.length
+      ? Math.min(...common.map((site) => date.sites[site])) / Math.min(...common.map((site) => before.sites[site])) - 1
+      : null;
+    const sameSellers = common.length === Object.keys(date.sites).length && common.length === Object.keys(before.sites).length;
+    matched.push({ ...date, then: before.figure, now: date.figure, change: date.figure / before.figure - 1, constant, sameSellers });
   }
 
   const tours = new Map();
@@ -107,6 +121,15 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
   const pool = matched.filter((date) => inListed.has(date.slug));
   const lower = pool.filter((d) => isLower(d.change)).length;
   const higher = pool.filter((d) => isHigher(d.change)).length;
+  const fixed = pool.filter((d) => d.constant !== null);
+  const sensitivity = {
+    dates: fixed.length,
+    datesWithChangedSellers: pool.filter((d) => !d.sameSellers).length,
+    typicalDateChangePct: fixed.length ? round1(median(fixed.map((d) => d.constant)) * 100) : 0,
+    lower: fixed.filter((d) => isLower(d.constant)).length,
+    higher: fixed.filter((d) => isHigher(d.constant)).length,
+    same: fixed.filter((d) => !isLower(d.constant) && !isHigher(d.constant)).length
+  };
 
   return {
     storyType: "tour-price-index",
@@ -125,6 +148,7 @@ export function buildPriceIndexFigures(nowRows, baseRows, events, artists, { now
     lower,
     higher,
     same: pool.length - lower - higher,
+    sensitivity,
     tours: listed
   };
 }
@@ -157,7 +181,12 @@ const money = (value) => `$${Math.round(value).toLocaleString("en-US")}`;
 const signed = (pct) => (pct > 0 ? `+${pct.toFixed(1)}%` : pct < 0 ? `-${Math.abs(pct).toFixed(1)}%` : "0.0%");
 const share = (n, total) => `${Math.round((n / total) * 100)}%`;
 
-export function renderPriceIndexPost(figures, existing = null) {
+/**
+ * @param {any} figures
+ * @param {{date?: string, status?: string} | null} existing
+ * @param {{slug: string, issue: string}[]} earlier published earlier editions, newest first
+ */
+export function renderPriceIndexPost(figures, existing = null, earlier = []) {
   const date = existing?.date || figures.asOf;
   const status = existing?.status === "published" ? "published" : "draft";
   const updated = date !== figures.asOf ? figures.asOf : "";
@@ -190,6 +219,14 @@ export function renderPriceIndexPost(figures, existing = null) {
     "---"
   ].join("\n");
 
+  const slug = priceIndexSlug(figures.asOf);
+  const sens = figures.sensitivity;
+  const sensText = sens.dates
+    ? `Prices can move because a site's listings come and go, not only because prices change. As a check, the same comparison was repeated using only the sites that had a plausible price for a date at both readings: ${sens.dates} dates. Their typical change was ${signed(sens.typicalDateChangePct)}, with ${sens.lower} lower, ${sens.higher} higher and ${sens.same} about the same, against ${signed(figures.typicalDateChangePct)} in the headline. ${sens.datesWithChangedSellers} of the ${total} dates had a different set of sites at the two readings.`
+    : "There were no dates with a plausible price from the same site at both readings, so the same-sites check could not be run this month.";
+  const archive = earlier.length
+    ? `\n## Earlier editions\n\nEach edition keeps its own page and is not rewritten after publication.\n\n${earlier.map((e) => `- [${e.issue}](/blog/${e.slug})`).join("\n")}\n`
+    : "";
   const body = `The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours TourTicketCompare follows, and how it moved over the last month. This is the ${issue} issue, with readings from ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}.
 
 ## Key figures, ${issue}
@@ -219,9 +256,13 @@ ${rises.length ? moverTable(rises) : "No tour in the sample had a typical rise t
 - **Sample.** ${total} dates on ${figures.tourCount} tours, from the daily price record. Readings are the newest daily figure in the three days to ${longDate(figures.newestReading)}, against the three days to ${longDate(figures.baseNewestReading)}.
 - **Limits.** The Index says what listings cost when they were checked. It does not compare ticket sites with each other, and it is not a forecast. A bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 
+## Same sites at both readings
+
+${sensText}
+${archive}
 ## Cite this
 
-TourTicketCompare, "US Tour Price Index, ${issue}", readings ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}, https://tourticketcompare.com/blog/${PRICE_INDEX_SLUG}. Quote the sample size and the dates with any figure. The Index is updated monthly on this page.
+TourTicketCompare, "US Tour Price Index, ${issue}", readings ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}, https://tourticketcompare.com/blog/${slug}. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
 
 For the current price of one date, with the ticket site and the time it was captured, open the artist's page from the tables above.
 `;

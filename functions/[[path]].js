@@ -4064,7 +4064,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions && rows.length === 1
     ? ""
     : ticketOptions
-    ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` "Sites priced" counts the sites with a price for that date. ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
+    ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${rows.length > 1 && [...(surface?.primaryByShowId?.values() || [])].some(Boolean) ? " Ticketmaster is the primary seller; the other links are resale." : ""}${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
   // A panel nested under another section's heading (the guide buy path) uses h3.
   const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
@@ -4086,8 +4086,7 @@ function primaryLineHtml(primary, artist, showId, ctaLocation) {
   if (!primary?.href) return "";
   const trackedHref = withCtaLocation(primary.href, ctaLocation);
   const link = `<a class="text-link" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}" data-cta-provider="ticketmaster" data-cta-artist="${escapeAttr(artist.slug || "")}" data-cta-show-id="${escapeAttr(showId || "")}" data-cta-price-snapshot="absent" data-cta-location="${escapeAttr(ctaLocation)}">Ticketmaster</a>`;
-  const record = primary.recordDate ? ` · event record dated ${escapeHtml(primary.recordDate)}` : "";
-  return `<span class="price-answer-asof muted">Primary seller: ${link}${record}. Other links here are resale.</span>`;
+  return `<span class="price-answer-asof muted">${link} (primary seller)</span>`;
 }
 
 // In-page link from the other sites' text prices to the date's card, where every
@@ -4251,21 +4250,21 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
     .map(([currency, entries]) => {
       const sorted = entries.slice().sort((a, b) => a.best.lowest.price - b.best.lowest.price).slice(0, 15);
       const rows = sorted
-        .map(({ city, best, pricedDates }) => {
+        .map(({ city, best }) => {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
           const date = formatShowDateServer(best.datetimeISO, best.timezone);
           if (!amount || !date) return "";
-          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}</td><td data-label="Date">${escapeHtml(date)}</td><td data-label="Seller">${escapeHtml(best.lowest.name)}</td><td data-label="Priced dates">${pricedDates} of ${city.shows.length}</td><td data-label="Checked">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</td><td data-label="Compare">${best.showId ? anchor("Compare all sellers for this show", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link") : ""}</td></tr>`;
+          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}<span class="price-answer-asof muted">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</span></td><td data-label="Date">${escapeHtml(date)} · ${escapeHtml(best.lowest.name)}</td><td>${best.showId ? anchor("Compare sellers", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link", `aria-label="${escapeAttr(`Compare sellers for ${artist.name} in ${city.label}, ${date}`)}"`) : ""}</td></tr>`;
         })
         .join("");
       if (!rows) return "";
-      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption>${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date</th><th scope="col">Seller</th><th scope="col">Priced dates</th><th scope="col">Checked</th><th scope="col">Compare</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      return `<div class="price-answer-table-wrap"><table class="price-answer-table"><caption class="sr-only">${escapeHtml(`Lowest listed ${artist.name} ticket we checked in each city, prices in ${currency}`)}</caption><thead><tr><th scope="col">City</th><th scope="col">Lowest listed ticket</th><th scope="col">Date · seller</th><th scope="col">Compare</th></tr></thead><tbody>${rows}</tbody></table></div>`;
     })
     .filter(Boolean)
     .join("");
   if (!tables) return "";
   return `<section class="nested-panel" aria-labelledby="priceGuideCityRankTitle"><h2 id="priceGuideCityRankTitle">${escapeHtml(`${artist.name} lowest listed ticket by city`)}</h2><p>${escapeHtml(
-    "One row per city: the lowest listed resale ticket we checked on any of its dates, lowest first, compared only with cities priced in the same currency. It is a listing, not an average price paid, and fees are not confirmed. Seats differ by date, so check the date and your own total before choosing where to go."
+    "One row per city: the lowest listed resale ticket on any of its dates, lowest first, compared only within one currency. A listing, not an average price paid; seats differ by date."
   )}</p>${tables}</section>`;
 }
 
@@ -4542,26 +4541,6 @@ function renderPriceGuideBody(route, events, env) {
     "button button-secondary"
   )}</div>${renderMoneyDisclosureHtml()}`;
 
-  // Date and priced-date counts are not repeated here: the lead and the line
-  // under the next dates already state both, and on a phone each card is a
-  // full screen-width block (site structure review, 2026-10-30).
-  const cards = [
-    [
-      "Where to buy",
-      linkCounts.size
-        ? `${linkCounts.size} ${linkCounts.size === 1 ? "site" : "sites"}: ${[...linkCounts.keys()].join(", ")}.`
-        : "Each date's ticket links are on the artist page."
-    ],
-    [
-      "Recent price changes",
-      moves.length
-        ? (() => {
-            const down = moves.filter((move) => move.direction === "down").length;
-            return `${moves.length} ${moves.length === 1 ? "date has" : "dates have"} a price change in the last ${PRICE_MOVE_WINDOW_DAYS} days: ${down} down, ${moves.length - down} up.`;
-          })()
-        : "No price changes to show yet."
-    ]
-  ];
   // The summary sits straight after the lead (owner review, 2026-10-06): a
   // guide with dozens of dates used to make readers scroll every city table
   // before reaching it. No-price dates stay in the tables below.
@@ -4574,9 +4553,6 @@ function renderPriceGuideBody(route, events, env) {
     },
     ctaLocation: "price_guide"
   });
-  const glanceHtml = `<section class="nested-panel" aria-labelledby="priceGuideGlanceTitle"><h2 id="priceGuideGlanceTitle">At a glance</h2><div class="card-grid">${cards
-    .map(([title, body]) => `<article class="info-card"><h3>${escapeHtml(title)}</h3><p>${escapeHtml(body)}</p></article>`)
-    .join("")}</div></section>`;
 
   const primaryGuide = GUIDE_ROUTES["/guides/primary-vs-resale-concert-tickets"] ? "/guides/primary-vs-resale-concert-tickets" : "";
   const faceValueHtml = `<section class="nested-panel" aria-labelledby="priceGuideFaceTitle"><h2 id="priceGuideFaceTitle">Face value: the official ticket price</h2><p>${escapeHtml(
@@ -4596,7 +4572,7 @@ function renderPriceGuideBody(route, events, env) {
   const tablesHtml = `<section class="nested-panel artist-city-price-answer" aria-labelledby="priceGuideDatesTitle"><h2 id="priceGuideDatesTitle">${escapeHtml(
     artist.name
   )} resale prices by date</h2><p>${escapeHtml(
-    `Find your city and date. Each row shows the lowest listed price and the site listing it. "Sites priced" is how many ticket sites had a price for that date.`
+    `Find your city and date. Each row shows the lowest listed price and the site listing it.`
   )}</p>${renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, route.indexableCitySlugs || new Set())}</section>`;
 
   const movesHtml = renderPriceGuideMoves(artist, moves, priceAnswer.pricedRowCount, guideShowsById);
@@ -4642,7 +4618,7 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${glanceHtml}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
@@ -8692,7 +8668,7 @@ function renderEventContextHtml(route, artist, show, held, now = Date.now()) {
 // its latest recorded figure on top, the highest and lowest recorded price down
 // the side, and the first and last recorded day underneath. Labels state only
 // recorded figures; gaps in the line are days without a check.
-function priceChartFigureHtml(chart, site, pts, caption) {
+function priceChartFigureHtml(chart, site, pts, caption, { compact = false } = {}) {
   const first = pts[0];
   const last = pts[pts.length - 1];
   const currency = site.currency;
@@ -8742,6 +8718,10 @@ function priceChartFigureHtml(chart, site, pts, caption) {
     ? `<div class="price-chart-range" hidden>${windows.map((w) => `<button type="button" data-range="${w.key}" aria-pressed="false">${w.text}</button>`).join("")}<button type="button" data-range="all" aria-pressed="false">All</button></div>${windows.map((w) => plot(w.svg, w.list, w.key)).join("")}${plot(chart, pts, "all")}`
     : plot(chart, pts, "all");
   const note = `${pts.length} recorded ${pts.length === 1 ? "day" : "days"}, ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)}. ${gaps ? "Gaps are days with no check, left blank. " : "Days with no check are left blank. "}Tap or hover the chart for a day's price.`;
+  if (compact) {
+    const short = `${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)}. Tap or hover the chart for a day's price.`;
+    return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<p class="price-chart-note muted">${escapeHtml(short)}</p></figure>`;
+  }
   return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption><p class="price-chart-note muted">${escapeHtml(note)}</p></figure>`;
 }
 
@@ -8805,7 +8785,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
       const last = pts[pts.length - 1];
       const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
       const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
-      return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption)}</li>`;
+      return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption, { compact: true })}</li>`;
     })
     .filter(Boolean)
     .join("");
@@ -8823,12 +8803,11 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
     })
     .filter(Boolean)
     .join("");
-  const trendHtml = trendItems ? `<ul class="price-trend-list">${trendItems}</ul>` : "";
   const scope = upcomingCount > 0 ? `${artist.name}'s ${upcomingCount} upcoming ${upcomingCount === 1 ? "date" : "dates"}` : `${artist.name}'s upcoming dates`;
   return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
     `${artist.name} ticket prices over time`
-  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p>${trendHtml}<ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
-    "Each site's lowest listed price at its last check of the day. Listed prices may not include all fees, so check the seller's final total before you pay. Only dates still upcoming are included. A price far below another site's price for the same date that day is left out as a likely feed error. Gaps are days without a check, not price changes. Each site is charted in its own currency and sites are not compared here."
+  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+    "Each site's lowest listed price at its last check of the day, in its own currency; sites are not compared here. Listed prices may not include all fees, so check the final total before you pay. Gaps are days without a check, not price changes, and a price far below another site's for the same date is left out as a likely feed error."
   )}</p></section>`;
 }
 

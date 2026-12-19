@@ -216,13 +216,17 @@ test('browser activation is consented, native, TTC-only and restores the link', 
   let accepted = true;
   const timers = [];
   const window = { location: { origin: 'https://tourticketcompare.com', href: 'https://tourticketcompare.com/artists/test-artist' }, crypto: webcrypto, ttcConsent: { accepted: () => accepted }, setTimeout: callback => timers.push(callback) };
-  const attach = runInNewContext(`${body}; attachBrowserIntent`, { window, URL, Uint8Array });
+  const FUNNEL_SESSION = { referrer: 'https://chatgpt.com', utmSource: 'x', utmMedium: 'social', utmCampaign: 'eagles-sphere-jan' };
+  const attach = runInNewContext(`${body}; attachBrowserIntent`, { window, URL, Uint8Array, FUNNEL_SESSION });
   let href = '/api/out?showId=event1&provider=seatgeek';
   const cta = { getAttribute: () => href, setAttribute: (key, value) => { href = value; } };
   const original = href;
   const id = attach(cta, { isTrusted: true, button: 0 });
   assert.equal(normalizeBrowserIntentId(id), id);
   assert.equal(new URL(href, window.location.origin).searchParams.get('browserIntentId'), id);
+  const sent = new URL(href, window.location.origin).searchParams;
+  assert.deepEqual([sent.get('visitRef'), sent.get('visitUtmSource'), sent.get('visitUtmMedium'), sent.get('visitUtmCampaign')], ['https://chatgpt.com', 'x', 'social', 'eagles-sphere-jan']);
+  assert.equal(sent.get('showId'), 'event1');
   timers.shift()();
   assert.equal(href, original);
   accepted = false;

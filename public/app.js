@@ -4716,6 +4716,11 @@ function attachBrowserIntent(cta, event) {
     const bytes = window.crypto.getRandomValues(new Uint8Array(16));
     const intentId = Array.from(bytes, value => value.toString(16).padStart(2, "0")).join("");
     url.searchParams.set("browserIntentId", intentId);
+    // Visit source for sale reconciliation (same fields as shell.js): consented activations only.
+    if (FUNNEL_SESSION.referrer) url.searchParams.set("visitRef", String(FUNNEL_SESSION.referrer).slice(0, 200));
+    if (FUNNEL_SESSION.utmSource) url.searchParams.set("visitUtmSource", FUNNEL_SESSION.utmSource);
+    if (FUNNEL_SESSION.utmMedium) url.searchParams.set("visitUtmMedium", FUNNEL_SESSION.utmMedium);
+    if (FUNNEL_SESSION.utmCampaign) url.searchParams.set("visitUtmCampaign", FUNNEL_SESSION.utmCampaign);
     const activationHref = `${url.pathname}${url.search}${url.hash}`;
     cta.setAttribute("href", activationHref);
     // The browser's default click action consumes this URL before the timer.

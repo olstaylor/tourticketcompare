@@ -40,6 +40,7 @@ import {
 } from "../functions/_route-indexability.js";
 import { citySlug, deriveCities, metroCity, metroSlugRedirect, rawCitySlug } from "../functions/_cities.js";
 import { deriveArtistCities } from "../functions/_artist-cities.js";
+import { priceGuideRouteDecision } from "../functions/_price-guides.js";
 import { canonicalLocationPath, deriveVenues } from "../functions/_venues.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -213,6 +214,8 @@ const priced = {
     assert(priceGuideGate({ ...strong, artistSlug: "olivia-rodrigo" }).indexable, "a guide outside the holdout still follows its data gate");
     const held = priceGuideGate({ ...strong, artistSlug: "bryan-adams" });
     assert(!held.indexable && held.reasons.includes("owner_search_holdout"), "a held guide is noindex with owner_search_holdout whatever its data");
+    assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: held.reasons }, { registered: false, artistEditoriallyIndexable: true }) === "render", "a guide held only by the owner holdout still renders for visitors (noindex,follow)");
+    assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: ["owner_search_holdout", "below_show_threshold"] }, { registered: false, artistEditoriallyIndexable: true }) === "redirect", "a held guide that also fails a data gate still redirects");
   }
   assert(ARTIST_CITY_SEARCH_HOLDOUT_KEYS.size === 155, "the owner-approved artist-city search holdout is the 155 pages approved on 2026-12-19");
   const [heldArtist, heldCity] = [...ARTIST_CITY_SEARCH_HOLDOUT_KEYS][0].split("/");

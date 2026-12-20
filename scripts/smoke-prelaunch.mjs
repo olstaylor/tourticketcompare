@@ -1966,8 +1966,8 @@ assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
 assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
-// Shorter-board trial (2026-12-06): trial artists with 20+ dates open at 10
-// dates; every other artist keeps the default board. Every card stays in the HTML.
+// Shorter board (trial 2026-12-06, rolled out 2026-12-20): artists with 20+ dates
+// open at 10 dates. Every card stays in the HTML.
 {
   const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
   const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
@@ -1975,7 +1975,11 @@ assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "
     olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
     "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
   );
-  assert(!serverMorganWithSeatGeek.text.includes("data-board-limit="), "artists outside the shorter-board trial keep the default board");
+  const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
+  assert(
+    serverMorganWithSeatGeek.text.includes('data-board-limit="10"') === (morganCards >= 20),
+    "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
+  );
 }
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
 // Seller-prominence trial (2026-12-07): on trial artists with dates, the price-alert

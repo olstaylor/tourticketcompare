@@ -1123,11 +1123,11 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8252660",
-        "url": "https://www.ticketnetwork.com/en/p/8252660",
-        "verified": true,
-        "last_verified_at": "2026-12-19",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1aaZkf0ONvvZeuG",
@@ -1138,7 +1138,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8252660",
+    "ticketnetwork_url": "",
     "ticket_limit": 6,
     "genre": "R&B"
   }

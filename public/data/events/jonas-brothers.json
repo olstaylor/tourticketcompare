@@ -2545,11 +2545,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214384",
-        "url": "https://www.ticketnetwork.com/en/p/8214384",
-        "verified": true,
-        "last_verified_at": "2026-12-19",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214384",
@@ -2574,7 +2574,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214384",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214384/Jonas-Brothers-tickets-Sat-Dec-19-2026-UBS-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-elmont-tickets-12-19-2026/event/107482396"
   },
@@ -2630,7 +2630,7 @@
         "event_id": "8214386",
         "url": "https://www.ticketnetwork.com/en/p/8214386",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2712,7 +2712,7 @@
         "event_id": "8235385",
         "url": "https://www.ticketnetwork.com/en/p/8235385",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

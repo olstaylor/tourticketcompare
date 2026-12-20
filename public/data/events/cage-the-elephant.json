@@ -103,12 +103,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8315078",
+        "url": "https://www.ticketnetwork.com/en/p/8315078",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "ZG9rmIYnyZdFvd",
     "timezone": "Europe/Rome",
     "status": "on-sale",
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8315078"
   },
   {
     "id": "tm-cage-the-elephant-2027-cardiff-16dbz_3rfg7rxe8",
@@ -362,7 +370,7 @@
         "event_id": "8265885",
         "url": "https://www.ticketnetwork.com/en/p/8265885",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -444,7 +452,7 @@
         "event_id": "8254819",
         "url": "https://www.ticketnetwork.com/en/p/8254819",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -696,18 +696,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8293968",
-        "url": "https://www.ticketnetwork.com/en/p/8293968",
-        "verified": true,
-        "last_verified_at": "2026-12-19",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAea_K",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8293968/A-Boogie-Wit-Da-Hoodie-tickets-Sat-Dec-19-2026-PeoplesBank-Arena",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8293968"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-a-boogie-wit-da-hoodie-2026-new-york-k7vgf_p5e9_go",
@@ -823,7 +823,7 @@
         "event_id": "8367044",
         "url": "https://www.ticketnetwork.com/en/p/8367044",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -895,7 +895,7 @@
         "event_id": "8361500",
         "url": "https://www.ticketnetwork.com/en/p/8361500",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

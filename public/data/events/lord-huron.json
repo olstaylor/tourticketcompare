@@ -937,7 +937,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAZbbI",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbbI",
-    "seatgeek_url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-19-8-pm/concert/18421980",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-brooklyn-kings-theatre-brooklyn-12-19-2026--concerts-country-and-folk/production/7382426",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbbI",
@@ -953,11 +953,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18421980,
-        "url": "https://seatgeek.com/lord-huron-tickets/brooklyn-new-york-kings-theatre-brooklyn-2026-12-19-8-pm/concert/18421980",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7382426,

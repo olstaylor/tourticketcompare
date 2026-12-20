@@ -1,0 +1,81 @@
+---
+title: "US Tour Price Index, December 2026"
+seo_title: "US Tour Price Index: December 2026"
+description: "Typical lowest listed resale price across 2144 US concert dates on 125 tours, and how it moved between 20 November 2026 and 20 December 2026."
+summary: "The December 2026 issue of the US Tour Price Index: typical lowest listed resale price on 125 tours (2144 dates) was $76, compared with $81 on the same dates a month earlier. Readings to 20 December 2026."
+date: 2026-12-20
+status: draft
+tags:
+  - tour-data
+  - ticket-prices
+related_guides:
+  - primary-vs-resale-concert-tickets
+---
+
+The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours TourTicketCompare follows, and how it moved over the last month. This is the December 2026 issue, with readings from 20 November 2026 and 20 December 2026.
+
+## Key figures, December 2026
+
+- **$76** was the typical lowest listed resale price across 2144 US dates on 125 tours, in US dollars as listed. The same dates stood at $81 a month earlier.
+- **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1202 dates (56%), higher at 548 (26%) and about the same at 394 (18%).
+- **2144 dates and 125 tours** are in the sample. No single tour is more than 2% of the dates.
+
+## The biggest tours
+
+| Tour | Tour name | Dates compared | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |
+|---|---|---|---|---|---|
+| [Grace Potter](/artists/grace-potter) | - | 45 | $74 | $73 | -2.1% |
+| [Def Leppard](/artists/def-leppard) | - | 39 | $120 | $94 | -25.0% |
+| [Greta Van Fleet](/artists/greta-van-fleet) | Into The Beginning Tour | 38 | $63 | $61 | -3.1% |
+| [Megadeth](/artists/megadeth) | Vaccination Of The Nations Tour | 34 | $57 | $49 | -10.6% |
+| [Calvin Harris](/artists/calvin-harris) | North America Tour | 31 | $202 | $193 | -2.0% |
+| [Jhene Aiko](/artists/jhene-aiko) | - | 31 | $115 | $84 | -27.3% |
+| [The Red Clay Strays](/artists/the-red-clay-strays) | Grateful Tour | 31 | $82 | $77 | -3.0% |
+| [Nickelback](/artists/nickelback) | Everything Under The Sun Tour | 29 | $87 | $87 | 0.0% |
+| [TobyMac](/artists/tobymac) | Hits Deep Tour | 29 | $37 | $33 | -5.3% |
+| [Blue October](/artists/blue-october) | The Foiled 20th Anniversary World Tour | 28 | $83 | $73 | -5.2% |
+| [FEID](/artists/feid) | FERXXO - THE GREEN STAR Tour 2027 | 28 | $73 | $68 | -9.1% |
+| [MercyMe](/artists/mercyme) | - | 28 | $37 | $35 | -3.9% |
+| [Kings Of Leon](/artists/kings-of-leon) | - | 27 | $40 | $50 | +32.6% |
+| [Riley Green](/artists/riley-green) | That's Just Me Tour | 27 | $81 | $79 | 0.0% |
+| [Hans Zimmer](/artists/hans-zimmer) | Hans Zimmer Live – The Next Level | 26 | $120 | $106 | -6.3% |
+
+## Largest typical falls
+
+| Tour | Tour name | Dates compared | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |
+|---|---|---|---|---|---|
+| [Intocable](/artists/intocable) | Texicano Tour 2027 | 7 | $109 | $78 | -36.2% |
+| [Jhene Aiko](/artists/jhene-aiko) | - | 31 | $115 | $84 | -27.3% |
+| [Warren Zeiders](/artists/warren-zeiders) | No Brakes Tour | 12 | $67 | $54 | -26.8% |
+| [Def Leppard](/artists/def-leppard) | - | 39 | $120 | $94 | -25.0% |
+| [KPop Demon Hunters](/artists/kpop-demon-hunters) | - | 18 | $147 | $105 | -23.8% |
+
+## Largest typical rises
+
+| Tour | Tour name | Dates compared | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |
+|---|---|---|---|---|---|
+| [Kings Of Leon](/artists/kings-of-leon) | - | 27 | $40 | $50 | +32.6% |
+| [Olivia Rodrigo](/artists/olivia-rodrigo) | The Unraveled Tour | 20 | $392 | $452 | +16.5% |
+| [Oasis](/artists/oasis) | Oasis Live '27 | 6 | $199 | $231 | +10.7% |
+| [Andrea Bocelli](/artists/andrea-bocelli) | Romanza - 30th Anniversary World Tour | 9 | $123 | $132 | +10.1% |
+| [Remi Wolf](/artists/remi-wolf) | The Mud Tour | 22 | $142 | $138 | +7.8% |
+
+## How the Index is built
+
+- **Basis.** For each upcoming US date, the lowest listed resale price among the sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total: fees and delivery are added at the ticket site.
+- **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs 6 or more such dates, and the Index needs 12 or more tours.
+- **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within 2% either way counts as about the same.
+- **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
+- **Standing prices.** The daily record only writes a price when it changes, so an unchanged price is carried forward. 1447 of the 2144 dates at the earlier reading and 1997 at the latest were carried that way. A carried price is used only if it was last captured within 45 days of the reading.
+- **Sample.** 2144 dates on 125 tours, from the daily price record. Readings are the newest daily figure in the three days to 20 December 2026, against the three days to 20 November 2026.
+- **Limits.** The Index says what listings cost when they were checked. It does not compare ticket sites with each other, and it is not a forecast. A bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
+
+## Same sites at both readings
+
+Prices can move because a site's listings come and go, not only because prices change. As a check, the same comparison was repeated using only the sites that had a plausible price for a date at both readings: 2143 dates. Their typical change was -2.7%, with 1138 lower, 558 higher and 447 about the same, against -3.3% in the headline. 352 of the 2144 dates had a different set of sites at the two readings.
+
+## Cite this
+
+TourTicketCompare, "US Tour Price Index, December 2026", readings 20 November 2026 and 20 December 2026, https://tourticketcompare.com/blog/tour-price-index-december-2026. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
+
+For the current price of one date, with the ticket site and the time it was captured, open the artist's page from the tables above.

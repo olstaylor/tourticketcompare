@@ -50204,7 +50204,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-16T17:30:00Z",
+    "datetime_iso": "2027-04-16T17:00:00Z",
     "tour_name": "The Ugly Tour",
     "ticketmaster_event_id": "370064F5AD451CF8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-16-04-2027/event/370064F5AD451CF8",
@@ -50212,7 +50212,7 @@
     "vividseats_url": "https://www.vividseats.com/teddy-swims-tickets-manchester-co-op-live-4-16-2027/production/7346474",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-16-04-2027/event/370064F5AD451CF8",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -50286,7 +50286,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-17T17:30:00Z",
+    "datetime_iso": "2027-04-17T17:00:00Z",
     "tour_name": "The Ugly Tour",
     "ticketmaster_event_id": "370064FB8FE10D2D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-17-04-2027/event/370064FB8FE10D2D",
@@ -50294,7 +50294,7 @@
     "vividseats_url": "https://www.vividseats.com/teddy-swims-tickets-manchester-co-op-live-4-17-2027/production/7367121",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-17-04-2027/event/370064FB8FE10D2D",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -52548,7 +52548,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-18T17:30:00Z",
+    "datetime_iso": "2027-04-18T17:00:00Z",
     "tour_name": "The Ugly Tour",
     "ticketmaster_event_id": "370064FB915D0D56",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-18-04-2027/event/370064FB915D0D56",
@@ -52556,7 +52556,7 @@
     "vividseats_url": "https://www.vividseats.com/teddy-swims-tickets-manchester-co-op-live-4-18-2027--concerts-rb/production/7473826",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/teddy-swims-the-ugly-tour-manchester-18-04-2027/event/370064FB915D0D56",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -101354,7 +101354,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-02-17T19:30:00Z",
+    "datetime_iso": "2027-02-17T18:00:00Z",
     "tour_name": "Music, Fashion, Film Tour",
     "ticketmaster_event_id": "37006527D42C5C65",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-manchester-17-02-2027/event/37006527D42C5C65",
@@ -101362,7 +101362,7 @@
     "vividseats_url": "https://www.vividseats.com/charli-xcx-tickets-manchester-co-op-live-2-17-2027--concerts-pop/production/7546088",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-manchester-17-02-2027/event/37006527D42C5C65",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -172450,7 +172450,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-10-05T17:30:00Z",
+    "datetime_iso": "2027-10-05T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006538C4746C13",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/andrea-bocelli-romanza-30th-anniversary-manchester-05-10-2027/event/37006538C4746C13",
@@ -172458,7 +172458,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-manchester-co-op-live-10-5-2027--theater-opera/production/7620595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/andrea-bocelli-romanza-30th-anniversary-manchester-05-10-2027/event/37006538C4746C13",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -178993,7 +178993,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-01T18:30:00Z",
+    "datetime_iso": "2027-06-01T17:00:00Z",
     "tour_name": "Into The Beginning Tour",
     "ticketmaster_event_id": "3700653EB0D83124",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/greta-van-fleet-into-the-beginning-manchester-01-06-2027/event/3700653EB0D83124",
@@ -179001,7 +179001,7 @@
     "vividseats_url": "https://www.vividseats.com/greta-van-fleet-tickets-manchester-co-op-live-6-1-2027--concerts-rock/production/7643065",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/greta-van-fleet-into-the-beginning-manchester-01-06-2027/event/3700653EB0D83124",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -209858,7 +209858,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-02T18:30:00Z",
+    "datetime_iso": "2027-06-02T17:00:00Z",
     "tour_name": "Everything Under The Sun Tour",
     "ticketmaster_event_id": "37006547CC5A8DCA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/nickelback-everything-under-the-sun-tour-manchester-02-06-2027/event/37006547CC5A8DCA",
@@ -209866,7 +209866,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-manchester-co-op-live-6-2-2027--concerts-rock/production/7678932",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/nickelback-everything-under-the-sun-tour-manchester-02-06-2027/event/37006547CC5A8DCA",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -219264,7 +219264,7 @@
     "city": "Praha 9",
     "country": "Czech Republic",
     "venue": "O2 universum",
-    "datetime_iso": "2027-01-22T19:00:00Z",
+    "datetime_iso": "2027-01-22T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1605137981",
     "ticketmaster_url": "https://www.ticketmaster.cz/event/nothing-but-thieves--the-stray-dogs-world-tour-tickets/1605137981?language=en-us",
@@ -219272,7 +219272,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.cz/event/nothing-but-thieves--the-stray-dogs-world-tour-tickets/1605137981?language=en-us",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -250652,7 +250652,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-26-2026/production/7458996",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-26-2026/event/170064FFDAF68BD2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -250709,13 +250709,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62TQWIR3",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-20T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8223803/Backstreet-Boys-tickets-Sat-Dec-26-2026-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-26-2026/event/107524102",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8223803",
@@ -261642,7 +261635,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-07T17:30:00Z",
+    "datetime_iso": "2027-05-07T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006522C0F666EE",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/simple-minds-manchester-07-05-2027/event/37006522C0F666EE",
@@ -261650,7 +261643,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-minds-tickets-manchester-co-op-live-5-7-2027--concerts-alternative/production/7514733",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/simple-minds-manchester-07-05-2027/event/37006522C0F666EE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -265176,7 +265169,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-15T17:30:00Z",
+    "datetime_iso": "2027-05-15T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006504C2791A78",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/weezer-manchester-15-05-2027/event/37006504C2791A78",
@@ -265184,7 +265177,7 @@
     "vividseats_url": "https://www.vividseats.com/weezer-tickets-manchester-co-op-live-5-15-2027--concerts-alternative/production/7387541",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/weezer-manchester-15-05-2027/event/37006504C2791A78",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -322448,7 +322441,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-03T17:30:00Z",
+    "datetime_iso": "2027-04-03T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006506C13F1BD3",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/james-blunt-manchester-03-04-2027/event/37006506C13F1BD3",
@@ -322456,7 +322449,7 @@
     "vividseats_url": "https://www.vividseats.com/james-blunt-tickets-manchester-co-op-live-4-3-2027--concerts-pop/production/7514723",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/james-blunt-manchester-03-04-2027/event/37006506C13F1BD3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -324518,7 +324511,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-13T19:30:00Z",
+    "datetime_iso": "2027-03-13T18:00:00Z",
     "tour_name": "Breakout: Hibernation Of The Nations Europe Tour 2027",
     "ticketmaster_event_id": "370064FCBE761B71",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-manchester-13-03-2027/event/370064FCBE761B71",
@@ -324526,7 +324519,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-manchester-co-op-live-3-13-2027--concerts-hard-rock/production/7375143",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-manchester-13-03-2027/event/370064FCBE761B71",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -392716,7 +392709,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-29T18:30:00Z",
+    "datetime_iso": "2027-01-29T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006564DCC367A9",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-29-01-2027/event/37006564DCC367A9",
@@ -392724,7 +392717,7 @@
     "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-1-29-2027/production/7832747",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-29-01-2027/event/37006564DCC367A9",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -393371,7 +393364,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-03T18:30:00Z",
+    "datetime_iso": "2027-06-03T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006565CD1B8CC7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-03-06-2027/event/37006565CD1B8CC7",
@@ -393379,7 +393372,7 @@
     "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-manchester-co-op-live-6-3-2027--concerts-rock/production/7835282",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-03-06-2027/event/37006565CD1B8CC7",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -405818,7 +405811,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-31T18:30:00Z",
+    "datetime_iso": "2027-01-31T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "3700656CADFB8D1C",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-31-01-2027/event/3700656CADFB8D1C",
@@ -405826,7 +405819,7 @@
     "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-1-31-2027/production/7866017",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-31-01-2027/event/3700656CADFB8D1C",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -406819,7 +406812,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-06T17:30:00Z",
+    "datetime_iso": "2027-06-06T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "3700656BD6A79CF0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-06-06-2027/event/3700656BD6A79CF0",
@@ -406827,7 +406820,7 @@
     "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-manchester-co-op-live-6-6-2027/production/7860802",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-06-06-2027/event/3700656BD6A79CF0",
-    "last_verified_at": "2026-11-15",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -430965,7 +430958,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-johnson-tickets-gilford-banknh-pavilion-5-29-2027--concerts-country-and-folk/production/7887473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-johnson-friends-gilford-new-hampshire-05-29-2027/event/0100656CE2EE305D",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -431020,13 +431013,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Eastern Propane Ticket Offer",
-        "start": "2026-11-19T15:00:00Z",
-        "end": "2026-12-20T03:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376764/Cody-Johnson-tickets-Sat-May-29-2027-Bank-of-New-Hampshire-Pavilion",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376764"
   },
@@ -453860,7 +453846,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-12T19:30:00Z",
+    "datetime_iso": "2027-03-12T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006452D9F0B088",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
@@ -453868,7 +453854,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-12-2027--concerts-rock/production/6698884",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -453942,7 +453928,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-14T19:30:00Z",
+    "datetime_iso": "2027-03-14T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006457F41E4D81",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
@@ -453950,7 +453936,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-14-2027--concerts-rock/production/6715168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499011,7 +498997,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-atlanta-cobb-energy-performing-arts-centre-10-28-2027--concerts-latin-music/production/8042704",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499054,7 +499040,15 @@
     "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420031"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420031",
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Aisle Seat Offer",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2027-10-29T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
@@ -499072,7 +499066,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-rosemont-rosemont-theatre-10-29-2027/production/8044392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499115,7 +499109,9 @@
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -499133,7 +499129,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-charlotte-ovens-auditorium-10-31-2027/production/8045290",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499176,7 +499172,12 @@
     "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424331"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424331",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
@@ -499194,7 +499195,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-hollywood-dolby-theatre-11-4-2027--concerts-latin-music/production/8042708",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499237,7 +499238,8 @@
     "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032",
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
@@ -499255,7 +499257,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-tucson-centennial-hall---az-11-5-2027/production/8042838",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499298,7 +499300,8 @@
     "ticketmaster_discovery_event_id": "1Av0Z_bGknwX6Z8",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420033"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420033",
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-las-vegas-z7r9jz1aakag7",
@@ -499316,7 +499319,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-11-6-2027/production/8046181",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -499359,7 +499362,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAG7",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423853"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423853",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-san-jose-g5vyz_bcn7szi",
@@ -499377,7 +499381,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-san-jose-san-jose-center-for-performing-arts-11-7-2027/production/8045251",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499420,7 +499424,11 @@
     "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424332"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424332",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
@@ -499438,7 +499446,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-11-18-2027/production/8046139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -499481,7 +499489,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAGA",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8422776"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8422776",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-sugar-land-z7r9jz1aak7_-",
@@ -499499,7 +499508,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-sugar-land-smart-financial-centre-11-19-2027/production/8042844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -499542,7 +499551,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7_-",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426491"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426491",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-salt-lake-city-z7r9jz1aak7fb",
@@ -499560,7 +499570,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-salt-lake-city-eccles-theater---salt-lake-city-11-21-2027/production/8041532",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -499603,7 +499613,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",
@@ -499621,7 +499632,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499664,7 +499675,12 @@
     "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420034"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420034",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
@@ -499682,7 +499698,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499725,7 +499741,12 @@
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420035"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420035",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -499743,7 +499764,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499786,7 +499807,12 @@
     "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420037"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420037",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
@@ -499804,7 +499830,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499847,7 +499873,12 @@
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420038"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420038",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -499865,7 +499896,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499908,7 +499939,11 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420039"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420039",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
@@ -499926,7 +499961,7 @@
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -499969,7 +500004,19 @@
     "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420040"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420040",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Aisle Seat Offer",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2027-12-19T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkehpykn",
@@ -499987,7 +500034,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500030,7 +500077,11 @@
     "ticketmaster_discovery_event_id": "1AfZk4EGkeHpykn",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415075"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415075",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexlape",
@@ -500048,7 +500099,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500083,7 +500134,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXlapE",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexl_pr",
@@ -500101,7 +500156,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500136,7 +500191,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXl_pR",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexra9u",
@@ -500154,7 +500213,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500189,7 +500248,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXRa9u",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexrt94",
@@ -500207,7 +500270,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500242,7 +500305,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXRt94",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexya9q",
@@ -500260,7 +500327,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500295,7 +500362,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXYa9Q",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1av8z_bgkxk23xr",
@@ -500313,7 +500384,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -500348,7 +500419,10 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_bGkXk23XR",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-19T17:00:00Z"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   }
 ]

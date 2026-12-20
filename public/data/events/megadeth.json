@@ -243,7 +243,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-13T19:30:00Z",
+    "datetime_iso": "2027-03-13T18:00:00Z",
     "tour_name": "Breakout: Hibernation Of The Nations Europe Tour 2027",
     "ticketmaster_event_id": "370064FCBE761B71",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-manchester-13-03-2027/event/370064FCBE761B71",
@@ -251,7 +251,7 @@
     "vividseats_url": "https://www.vividseats.com/megadeth-tickets-manchester-co-op-live-3-13-2027--concerts-hard-rock/production/7375143",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/megadeth-breakout-hibernation-of-the-nations-manchester-13-03-2027/event/370064FCBE761B71",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

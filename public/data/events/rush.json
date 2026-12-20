@@ -998,7 +998,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-12T19:30:00Z",
+    "datetime_iso": "2027-03-12T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006452D9F0B088",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
@@ -1006,7 +1006,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-12-2027--concerts-rock/production/6698884",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1080,7 +1080,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-14T19:30:00Z",
+    "datetime_iso": "2027-03-14T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006457F41E4D81",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
@@ -1088,7 +1088,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-14-2027--concerts-rock/production/6715168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

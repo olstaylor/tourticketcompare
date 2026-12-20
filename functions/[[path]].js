@@ -7946,12 +7946,16 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // On these artists, a board with SHORT_BOARD_MIN_DATES or more dates opens
 // with the first SHORT_BOARD_LIMIT dates and one "Show all" button, instead of
 // the usual first 15. Every card stays in the HTML. public/artist-board.js
-// reads data-board-limit. Review against seller clicks before widening.
+// reads data-board-limit.
+// Rolled out to every artist on 2026-12-20 (owner decision after the review:
+// trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
+// still keeps its own page layout (artistUsesRedesignLead). The seller-prominence
+// trial artists keep the default board until that trial's own review.
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
 const SHORT_BOARD_LIMIT = 10;
 const SHORT_BOARD_MIN_DATES = 20;
 function shortBoardLimitAttr(shows, artistSlug) {
-  return SHORT_BOARD_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
+  return !SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
     : "";
 }

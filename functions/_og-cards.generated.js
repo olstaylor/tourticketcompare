@@ -736,6 +736,7 @@ export const OG_CARDS = {
   "/blog/riley-green-tour-ticket-prices-by-city": {"url":"/og/blog-riley-green-tour-ticket-prices-by-city.png","alt":"Blog: Riley Green tour tickets: listed prices city by city"},
   "/blog/same-tour-different-city-ticket-prices": {"url":"/og/blog-same-tour-different-city-ticket-prices.png","alt":"Blog: Same tour, different city: how listed ticket prices vary"},
   "/blog/sombr-tour-ticket-prices-by-city": {"url":"/og/blog-sombr-tour-ticket-prices-by-city.png","alt":"Blog: Sombr tour tickets: listed prices city by city"},
+  "/blog/tour-price-index-december-2026": {"url":"/og/blog-tour-price-index-december-2026.png","alt":"Blog: US Tour Price Index, December 2026"},
   "/blog/trans-siberian-orchestra-2026-matinee-or-evening": {"url":"/og/blog-trans-siberian-orchestra-2026-matinee-or-evening.png","alt":"Blog: Trans-Siberian Orchestra 2026: matinee or evening tickets?"},
   "/blog/trivium-tour-ticket-prices-by-city": {"url":"/og/blog-trivium-tour-ticket-prices-by-city.png","alt":"Blog: Trivium tour tickets: listed prices city by city"},
   "/blog/weekend-or-weeknight-multi-night-concert-ticket-prices": {"url":"/og/blog-weekend-or-weeknight-multi-night-concert-ticket-prices.png","alt":"Blog: Weeknight or weekend: which night of a multi-night run lists cheaper?"},

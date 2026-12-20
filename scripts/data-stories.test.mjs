@@ -380,7 +380,8 @@ for (let d = 0; d < 8; d += 1) {
 }
 const carried = buildPriceIndexFigures(cNow, cBase, cEvents, cArtists, { now: PI_NOW });
 assert(carried.matchedDates === 6 && carried.carried.earlier === 6 && carried.carried.latest === 6, "a recently captured carried price counts and is disclosed; one captured months ago is left out");
-assert(renderPriceIndexPost({ ...px, matchedDates: 900 }).includes("were carried that way"), "the post discloses carried standing prices");
+const pxPostCheck = renderPriceIndexPost({ ...px, matchedDates: 900 });
+assert(pxPostCheck.includes("carried last-recorded prices") && pxPostCheck.includes("confirm the full total with the ticket site"), "the post discloses carried standing prices");
 
 // Carried status follows the reading that supplies the lowest figure.
 const mEvents = [];

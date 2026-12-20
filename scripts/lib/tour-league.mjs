@@ -67,12 +67,19 @@ const longDate = (iso) => {
 };
 
 /**
+ * One figure per upcoming US date: the lowest of its plausible site readings.
+ * Shared by the league table and the monthly Price Index so both use one rule.
+ *
  * @param {any[]} rows TOUR_LEAGUE_SQL rows.
  * @param {any[]} events events.json records.
  * @param {any[]} artists artists.json records.
- * @param {{ now: number }} options
+ * @param {{ now: number, maxObservationAgeDays?: number | null }} options
+ *   maxObservationAgeDays: when set, a reading must carry `last_observed_at` no
+ *   more than this many days before its rollup day (the rollup carries an
+ *   unchanged price forward, so an old capture is not evidence of a standing
+ *   price). The league leaves it unset.
  */
-export function buildTourLeagueFigures(rows, events, artists, { now }) {
+export function tourLeagueDateFigures(rows, events, artists, { now, maxObservationAgeDays = null }) {
   const asOf = isoDay(now);
   const eventList = Array.isArray(events) ? events : [];
   const byId = new Map(eventList.map((event) => [trimmed(event?.id), event]));
@@ -99,26 +106,55 @@ export function buildTourLeagueFigures(rows, events, artists, { now }) {
     const price = Number(row.price);
     if (!(price >= TOUR_LEAGUE_GATE.minPrice)) continue;
     const observed = trimmed(row.observed_date);
-    if (dayDiff(asOf, observed) > TOUR_LEAGUE_GATE.maxReadingAgeDays) continue;
-    if (!readings.has(event.id)) readings.set(event.id, { event, prices: new Map() });
+    const age = dayDiff(asOf, observed);
+    if (age > TOUR_LEAGUE_GATE.maxReadingAgeDays || age < 0) continue;
+    if (maxObservationAgeDays !== null) {
+      const capturedMs = Date.parse(`${trimmed(row.last_observed_at).replace(/Z$/, "")}Z`);
+      if (!Number.isFinite(capturedMs) || Date.parse(`${observed}T23:59:59Z`) - capturedMs > maxObservationAgeDays * 86400000) continue;
+    }
+    if (!readings.has(event.id)) readings.set(event.id, { event, prices: new Map(), carried: new Map() });
     readings.get(event.id).prices.set(site, price);
+    // observations = 0 marks a day carried from an earlier one: nothing changed, nothing recorded.
+    readings.get(event.id).carried.set(site, row.observations !== undefined && Number(row.observations) === 0);
     if (!newest || observed > newest) newest = observed;
   }
 
-  const tours = new Map();
+  const dates = new Map();
   let droppedLow = 0;
-  for (const { event, prices } of readings.values()) {
+  for (const { event, prices, carried } of readings.values()) {
     const entries = [...prices.entries()].map(([site, price]) => ({ site, price, currency: "USD" }));
     const hide = implausiblyLowAmongSites(entries);
     const kept = entries.filter((_, index) => !hide[index]);
     droppedLow += entries.length - kept.length;
     if (!kept.length) continue;
-    const artistSlug = trimmed(event.artist_slug);
-    if (!tours.has(artistSlug)) tours.set(artistSlug, { slug: artistSlug, tourNames: new Map(), figures: [] });
-    const tour = tours.get(artistSlug);
-    tour.figures.push(Math.min(...kept.map((entry) => entry.price)));
-    const tourName = trimmed(event.tour_name);
-    if (tourName) tour.tourNames.set(tourName, (tour.tourNames.get(tourName) || 0) + 1);
+    dates.set(event.id, {
+      eventId: event.id,
+      slug: trimmed(event.artist_slug),
+      tourName: trimmed(event.tour_name),
+      figure: Math.min(...kept.map((entry) => entry.price)),
+      sites: Object.fromEntries(kept.map((entry) => [entry.site, entry.price])),
+      // Carried only if every reading supplying the lowest figure was carried.
+      carried: kept.filter((entry) => entry.price === Math.min(...kept.map((e) => e.price))).every((entry) => carried.get(entry.site) === true)
+    });
+  }
+  return { asOf, newest, droppedLow, names, dates };
+}
+
+/**
+ * @param {any[]} rows TOUR_LEAGUE_SQL rows.
+ * @param {any[]} events events.json records.
+ * @param {any[]} artists artists.json records.
+ * @param {{ now: number }} options
+ */
+export function buildTourLeagueFigures(rows, events, artists, { now }) {
+  const { asOf, newest, droppedLow, names, dates } = tourLeagueDateFigures(rows, events, artists, { now });
+
+  const tours = new Map();
+  for (const date of dates.values()) {
+    if (!tours.has(date.slug)) tours.set(date.slug, { slug: date.slug, tourNames: new Map(), figures: [] });
+    const tour = tours.get(date.slug);
+    tour.figures.push(date.figure);
+    if (date.tourName) tour.tourNames.set(date.tourName, (tour.tourNames.get(date.tourName) || 0) + 1);
   }
 
   const ranked = [...tours.values()]

@@ -60,6 +60,7 @@ import {
   CITY_PRICE_SLUG,
   CITY_PRICE_SQL
 } from "./lib/data-stories.mjs";
+import { priceIndexSlug, PRICE_INDEX_SLUG_PREFIX, priceIndexSql, priceIndexBaseDate, buildPriceIndexFigures, priceIndexGate, renderPriceIndexPost } from "./lib/price-index.mjs";
 import { TOUR_LEAGUE_SLUG, tourLeagueSql, buildTourLeagueFigures, tourLeagueGate, renderTourLeaguePost } from "./lib/tour-league.mjs";
 import { buildArtistCityFigures, artistCityGate, artistCitySlug, renderArtistCityPost, renderArtistCityPrPackage, renderArtistCityChart } from "./lib/artist-city-research.mjs";
 import { TOURS_HUB_YEAR } from "../functions/_tours-hub.js";
@@ -80,8 +81,8 @@ const year = Number(argValue("--year") || TOURS_HUB_YEAR);
 const nowArg = argValue("--now");
 const now = nowArg ? Date.parse(nowArg) : Date.now();
 const checkOnly = process.argv.includes("--check");
-if (!["tour-map", "price-moves", "city-prices", "artist-cities", "tour-league"].includes(story) || !Number.isInteger(year) || !Number.isFinite(now)) {
-  console.error("data-story: --story must be tour-map, price-moves, city-prices, artist-cities or tour-league, --year a year and --now an ISO instant");
+if (!["tour-map", "price-moves", "city-prices", "artist-cities", "tour-league", "price-index"].includes(story) || !Number.isInteger(year) || !Number.isFinite(now)) {
+  console.error("data-story: --story must be tour-map, price-moves, city-prices, artist-cities, tour-league or price-index, --year a year and --now an ISO instant");
   process.exit(2);
 }
 
@@ -110,8 +111,8 @@ function stopIfGateFails(reasons) {
 }
 
 // Rows from `--rows <file>`, else from production D1 through wrangler.
-async function readD1Rows(sql) {
-  const rowsFile = argValue("--rows");
+async function readD1Rows(sql, rowsFlag = "--rows") {
+  const rowsFile = argValue(rowsFlag);
   if (rowsFile) return JSON.parse(await fs.readFile(path.resolve(rowsFile), "utf8"));
   const args = buildD1ReadArgs({ database: "tourticketcompare-demand", remote: true, statements: [{ sql }] });
   const { stdout } = await promisify(execFile)("npx", args, { cwd: root, maxBuffer: 1024 * 1024 * 50 });
@@ -192,6 +193,36 @@ if (story === "tour-map") {
   await writeStory(
     PRICE_MOVES_SLUG,
     { text: renderPriceMovesPost(figures, existing), status: existing?.status === "published" ? "published" : "draft" },
+    { "figures.json": `${JSON.stringify(figures, null, 2)}\n` }
+  );
+} else if (story === "price-index") {
+  const asOf = new Date(now).toISOString().slice(0, 10);
+  const figures = buildPriceIndexFigures(
+    await readD1Rows(priceIndexSql(asOf)),
+    await readD1Rows(priceIndexSql(priceIndexBaseDate(asOf)), "--base-rows"),
+    events,
+    artists,
+    { now }
+  );
+  console.log(`data-story: price index ${figures.baseNewestReading}..${figures.newestReading}, ${figures.tourCount} tours, ${figures.matchedDates} matched dates`);
+  stopIfGateFails(priceIndexGate(figures));
+  const slug = priceIndexSlug(figures.asOf);
+  const existing = await existingPost(slug);
+  if (existing?.status === "published") {
+    console.error(`data-story: ${slug} is published and is never rewritten; the next edition has its own page`);
+    process.exit(1);
+  }
+  // Earlier published editions, newest first, for the archive list.
+  const earlier = [];
+  for (const name of await fs.readdir(path.join(root, "content/blog"))) {
+    if (!name.startsWith(`${PRICE_INDEX_SLUG_PREFIX}-`) || !name.endsWith(".md") || name === `${slug}.md`) continue;
+    const { frontMatter } = splitDocument(await fs.readFile(path.join(root, "content/blog", name), "utf8"));
+    if (String(frontMatter.status) === "published") earlier.push({ slug: name.slice(0, -3), issue: String(frontMatter.title || "").replace(/^US Tour Price Index, /, ""), date: String(frontMatter.date) });
+  }
+  earlier.sort((a, b) => b.date.localeCompare(a.date));
+  await writeStory(
+    slug,
+    { text: renderPriceIndexPost(figures, existing, earlier), status: "draft" },
     { "figures.json": `${JSON.stringify(figures, null, 2)}\n` }
   );
 } else if (story === "tour-league") {

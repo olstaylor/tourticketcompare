@@ -62,11 +62,11 @@ The US Tour Price Index tracks the typical lowest listed resale price for the bi
 
 ## How the Index is built
 
-- **Basis.** For each upcoming US date, the lowest listed resale price among the sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total: fees and delivery are added at the ticket site.
+- **Basis.** For each upcoming US date, the lowest listed resale price among the sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total. The sources do not record whether a listed price already includes some fees, so confirm the full total with the ticket site before buying.
 - **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs 6 or more such dates, and the Index needs 12 or more tours.
 - **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within 2% either way counts as about the same.
 - **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
-- **Standing prices.** The daily record only writes a price when it changes, so an unchanged price is carried forward. 1,444 of the 2,138 dates at the earlier reading and 1,978 at the latest were carried that way. A carried price is used only if it was last captured within 45 days of the reading.
+- **Standing prices.** The daily record only writes a price when it changes, and carries the last recorded price forward on days with no new record. 1,444 of the 2,138 dates at the earlier reading and 1,978 at the latest were carried last-recorded prices. They may not have been rechecked on the day, and a listing that has since gone would not show here. A carried price is used only if it was last recorded within 45 days of the reading.
 - **Sample.** 2,138 dates on 124 tours, from the daily price record. Readings are the newest daily figure in the three days to 20 December 2026, against the three days to 20 November 2026.
 - **Limits.** The Index says what listings cost when they were checked. It does not compare ticket sites with each other, and it is not a forecast. A bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 

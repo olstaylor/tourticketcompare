@@ -741,7 +741,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-07T17:30:00Z",
+    "datetime_iso": "2027-05-07T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006522C0F666EE",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/simple-minds-manchester-07-05-2027/event/37006522C0F666EE",
@@ -749,7 +749,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-minds-tickets-manchester-co-op-live-5-7-2027--concerts-alternative/production/7514733",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/simple-minds-manchester-07-05-2027/event/37006522C0F666EE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

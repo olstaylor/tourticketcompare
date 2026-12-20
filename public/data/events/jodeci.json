@@ -1998,7 +1998,7 @@
     "ticketmaster_event_id": "2D0064F6B35BF2EE",
     "ticketmaster_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-charlotte-north-carolina-12-19-2026/event/2D0064F6B35BF2EE",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-19-2026/production/7353388",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-charlotte-north-carolina-12-19-2026/event/2D0064F6B35BF2EE",
     "last_verified_at": "2026-12-13",
@@ -2020,11 +2020,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7353388,
-        "url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-19-2026/production/7353388",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -2097,7 +2097,7 @@
         "event_id": 7465261,
         "url": "https://www.vividseats.com/jodeci-tickets-charlotte-ovens-auditorium-12-20-2026--concerts-rb/production/7465261",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2328,7 +2328,7 @@
         "event_id": 7751295,
         "url": "https://www.vividseats.com/jodeci-tickets-el-cajon-the-magnolia-1-10-2027/production/7751295",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {

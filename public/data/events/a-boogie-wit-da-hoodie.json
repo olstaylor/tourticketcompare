@@ -653,7 +653,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAea_K",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea_K",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-hartford-peoplesbank-arena-12-19-2026/production/7620829",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea_K",
     "last_verified_at": null,
@@ -675,11 +675,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7620829,
-        "url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-hartford-peoplesbank-arena-12-19-2026/production/7620829",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1029,7 +1029,7 @@
         "event_id": 7884810,
         "url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-london-ovo-arena-wembley-2-2-2027/production/7884810",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {

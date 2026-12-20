@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692636",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
@@ -66,7 +73,8 @@
         "start": "2026-12-15T15:00:00Z",
         "end": "2027-10-29T00:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
@@ -122,6 +130,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692313",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
@@ -129,7 +144,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330",
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -185,6 +201,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692648",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
@@ -195,7 +218,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
@@ -251,13 +275,21 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692466",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032",
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
@@ -437,6 +469,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692656",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
@@ -446,7 +485,8 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
@@ -688,6 +728,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692282",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
@@ -698,7 +745,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
@@ -820,6 +868,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692284",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
@@ -830,7 +885,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
@@ -886,6 +942,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692307",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
@@ -896,7 +959,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -952,6 +1016,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692654",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
@@ -961,7 +1032,8 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
@@ -1017,6 +1089,13 @@
         "verified": true,
         "last_verified_at": "2026-12-20",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692644",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
@@ -1034,6 +1113,7 @@
         "start": "2026-12-15T15:00:00Z",
         "end": "2027-12-19T22:00:00Z"
       }
-    ]
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644"
   }
 ]

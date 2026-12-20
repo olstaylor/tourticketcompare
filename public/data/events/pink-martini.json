@@ -609,7 +609,7 @@
         "event_id": 7119551,
         "url": "https://www.vividseats.com/pink-martini-tickets-fort-worth-bass-performance-hall-1-8-2027/production/7119551",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -679,7 +679,7 @@
         "event_id": 7321107,
         "url": "https://www.vividseats.com/pink-martini-tickets-jacksonville-florida-theatre-jacksonville-1-12-2027/production/7321107",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -861,7 +861,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZP-S",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "seatgeek_url": "https://seatgeek.com/pink-martini-tickets/bellingham-washington-mount-baker-theatre-2027-01-24-7-pm/concert/18668823",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZP-S",
     "last_verified_at": "2026-11-07",
@@ -883,11 +883,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7412091,
+        "url": "https://www.vividseats.com/pink-martini-tickets-bellingham-mount-baker-theatre-1-24-2027/production/7412091",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1096,7 +1096,7 @@
         "event_id": 6782207,
         "url": "https://www.vividseats.com/pink-martini-tickets-chicago-chicago-symphony-center-2-12-2027/production/6782207",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1166,7 +1166,7 @@
         "event_id": 7411457,
         "url": "https://www.vividseats.com/pink-martini-tickets-minneapolis-pantages-theatre---mn-2-13-2027/production/7411457",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1240,7 +1240,7 @@
         "event_id": 7411461,
         "url": "https://www.vividseats.com/pink-martini-tickets-minneapolis-pantages-theatre---mn-2-14-2027/production/7411461",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1389,7 +1389,7 @@
         "event_id": 7286670,
         "url": "https://www.vividseats.com/pink-martini-tickets-colorado-springs-pikes-peak-center-3-5-2027/production/7286670",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1459,7 +1459,7 @@
         "event_id": 7286665,
         "url": "https://www.vividseats.com/pink-martini-tickets-colorado-springs-pikes-peak-center-3-6-2027/production/7286665",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1529,7 +1529,7 @@
         "event_id": 7120368,
         "url": "https://www.vividseats.com/pink-martini-tickets-toronto-roy-thomson-hall-3-16-2027/production/7120368",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1583,7 +1583,7 @@
         "event_id": 7023392,
         "url": "https://www.vividseats.com/pink-martini-tickets-quebec-city-capitole-theatre-3-18-2027/production/7023392",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1654,7 +1654,7 @@
         "event_id": 7457827,
         "url": "https://www.vividseats.com/pink-martini-tickets-houston-sarofim-hall---hobby-center-3-25-2027/production/7457827",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1725,7 +1725,7 @@
         "event_id": 7440052,
         "url": "https://www.vividseats.com/pink-martini-tickets-charlottesville-paramount-theater-charlottesville-3-21-2027/production/7440052",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1985,7 +1985,7 @@
         "event_id": 8036197,
         "url": "https://www.vividseats.com/pink-martini-tickets-pittsburgh-carnegie-music-hall-3-8-2027/production/8036197",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {

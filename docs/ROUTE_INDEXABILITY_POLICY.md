@@ -379,7 +379,12 @@ it is the precise leaf while the thin city page stays out of the index.
 3. its stable key (16 hex digits, never the readable slug) is in a frozen
    cohort: the 30 `EVENT_INDEXING_PILOT_KEYS` or a staged batch in
    `EVENT_INDEXING_BATCHES` (together `EVENT_INDEXED_COHORT_KEYS`);
-4. the request is on the canonical host (`isIndexableOrigin`). Cloudflare
+4. its key is not in the owner search holdout (`EVENT_SEARCH_HOLDOUT_KEYS`,
+   `functions/_event-search-holdout.js`, owner decision 2026-12-20: 493 cohort
+   events with 0 or 1 Search Console impressions in the 3 months to 12 Dec and no
+   seller clicks 1 Sep to 19 Dec). The holdout only withholds cohort keys; it
+   never adds, swaps or regenerates one, and changes need the owner's OK;
+5. the request is on the canonical host (`isIndexableOrigin`). Cloudflare
    Pages previews receive the same `[vars]`, but a `*.pages.dev` host never
    activates the pilot: every event page there stays `noindex,follow`, the
    events sitemap is empty and parent nodes keep `#show-<id>`.

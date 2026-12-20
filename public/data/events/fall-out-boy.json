@@ -431,7 +431,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-03T18:30:00Z",
+    "datetime_iso": "2027-06-03T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006565CD1B8CC7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-03-06-2027/event/37006565CD1B8CC7",
@@ -439,7 +439,7 @@
     "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-manchester-co-op-live-6-3-2027--concerts-rock/production/7835282",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-03-06-2027/event/37006565CD1B8CC7",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2149,7 +2149,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-06T17:30:00Z",
+    "datetime_iso": "2027-06-06T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "3700656BD6A79CF0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-06-06-2027/event/3700656BD6A79CF0",
@@ -2157,7 +2157,7 @@
     "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-manchester-co-op-live-6-6-2027/production/7860802",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/fall-out-boy-twilight-of-the-manchester-06-06-2027/event/3700656BD6A79CF0",
-    "last_verified_at": "2026-11-15",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

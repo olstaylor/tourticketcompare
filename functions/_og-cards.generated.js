@@ -236,6 +236,7 @@ export const OG_CARDS = {
   "/artists/gavin-adcock": {"url":"/og/artists-gavin-adcock.png","alt":"Tickets & tour dates: Gavin Adcock"},
   "/artists/gavin-adcock/ticket-prices": {"url":"/og/artists-gavin-adcock-ticket-prices.png","alt":"Ticket prices: Gavin Adcock"},
   "/artists/gilberto-santa-rosa": {"url":"/og/artists-gilberto-santa-rosa.png","alt":"Tickets & tour dates: Gilberto Santa Rosa"},
+  "/artists/gilberto-santa-rosa/presale": {"url":"/og/artists-gilberto-santa-rosa-presale.png","alt":"Presale: Gilberto Santa Rosa"},
   "/artists/gilberto-santa-rosa/ticket-prices": {"url":"/og/artists-gilberto-santa-rosa-ticket-prices.png","alt":"Ticket prices: Gilberto Santa Rosa"},
   "/artists/goo-goo-dolls": {"url":"/og/artists-goo-goo-dolls.png","alt":"Tickets & tour dates: Goo Goo Dolls"},
   "/artists/gorillaz": {"url":"/og/artists-gorillaz.png","alt":"Tickets & tour dates: Gorillaz"},

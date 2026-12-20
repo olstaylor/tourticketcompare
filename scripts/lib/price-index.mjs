@@ -187,6 +187,7 @@ const monthYear = (iso) => {
 };
 const money = (value) => `$${Math.round(value).toLocaleString("en-US")}`;
 const signed = (pct) => (pct > 0 ? `+${pct.toFixed(1)}%` : pct < 0 ? `-${Math.abs(pct).toFixed(1)}%` : "0.0%");
+const num = (n) => Number(n).toLocaleString("en-US");
 const share = (n, total) => `${Math.round((n / total) * 100)}%`;
 
 /**
@@ -214,8 +215,8 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
     "---",
     `title: "US Tour Price Index, ${issue}"`,
     `seo_title: "US Tour Price Index: ${issue}"`,
-    `description: "Typical lowest listed resale price across ${total} US concert dates on ${figures.tourCount} tours, and how it moved between ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}."`,
-    `summary: "The ${issue} issue of the US Tour Price Index: typical lowest listed resale price on ${figures.tourCount} tours (${total} dates) was ${money(figures.medianNowUsd)}, compared with ${money(figures.medianThenUsd)} on the same dates a month earlier. Readings to ${longDate(figures.newestReading)}."`,
+    `description: "Typical lowest listed resale price across ${num(total)} US concert dates on ${figures.tourCount} tours, and how it moved between ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}."`,
+    `summary: "The ${issue} issue of the US Tour Price Index: typical lowest listed resale price on ${figures.tourCount} tours (${num(total)} dates) was ${money(figures.medianNowUsd)}, compared with ${money(figures.medianThenUsd)} on the same dates a month earlier. Readings to ${longDate(figures.newestReading)}."`,
     `date: ${date}`,
     ...(updated ? [`updated: ${updated}`] : []),
     `status: ${status}`,
@@ -230,7 +231,7 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
   const slug = priceIndexSlug(figures.asOf);
   const sens = figures.sensitivity;
   const sensText = sens.dates
-    ? `Prices can move because a site's listings come and go, not only because prices change. As a check, the same comparison was repeated using only the sites that had a plausible price for a date at both readings: ${sens.dates} dates. Their typical change was ${signed(sens.typicalDateChangePct)}, with ${sens.lower} lower, ${sens.higher} higher and ${sens.same} about the same, against ${signed(figures.typicalDateChangePct)} in the headline. ${sens.datesWithChangedSellers} of the ${total} dates had a different set of sites at the two readings.`
+    ? `Prices can move because a site's listings come and go, not only because prices change. As a check, the same comparison was repeated using only the sites that had a plausible price for a date at both readings: ${num(sens.dates)} dates. Their typical change was ${signed(sens.typicalDateChangePct)}, with ${num(sens.lower)} lower, ${num(sens.higher)} higher and ${num(sens.same)} about the same, against ${signed(figures.typicalDateChangePct)} in the headline. ${num(sens.datesWithChangedSellers)} of the ${num(total)} dates had a different set of sites at the two readings.`
     : "There were no dates with a plausible price from the same site at both readings, so the same-sites check could not be run this month.";
   const archive = earlier.length
     ? `\n## Earlier editions\n\nEach edition keeps its own page and is not rewritten after publication.\n\n${earlier.map((e) => `- [${e.issue}](/blog/${e.slug})`).join("\n")}\n`
@@ -239,9 +240,9 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
 
 ## Key figures, ${issue}
 
-- **${money(figures.medianNowUsd)}** was the typical lowest listed resale price across ${total} US dates on ${figures.tourCount} tours, in US dollars as listed. The same dates stood at ${money(figures.medianThenUsd)} a month earlier.
-- **${signed(figures.typicalDateChangePct)}** was the typical change for a single date. Its lowest listed price was lower at ${figures.lower} dates (${share(figures.lower, total)}), higher at ${figures.higher} (${share(figures.higher, total)}) and about the same at ${figures.same} (${share(figures.same, total)}).
-- **${total} dates and ${figures.tourCount} tours** are in the sample. No single tour is more than ${Math.round(figures.largestTourShare * 100)}% of the dates.
+- **${money(figures.medianNowUsd)}** was the typical lowest listed resale price across ${num(total)} US dates on ${figures.tourCount} tours, in US dollars as listed. The same dates stood at ${money(figures.medianThenUsd)} a month earlier.
+- **${signed(figures.typicalDateChangePct)}** was the typical change for a single date. Its lowest listed price was lower at ${num(figures.lower)} dates (${share(figures.lower, total)}), higher at ${num(figures.higher)} (${share(figures.higher, total)}) and about the same at ${num(figures.same)} (${share(figures.same, total)}).
+- **${num(total)} dates and ${figures.tourCount} tours** are in the sample. No single tour is more than ${Math.round(figures.largestTourShare * 100)}% of the dates.
 
 ## The biggest tours
 
@@ -261,8 +262,8 @@ ${rises.length ? moverTable(rises) : "No tour in the sample had a typical rise t
 - **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs ${PRICE_INDEX_GATE.minDatesPerTour} or more such dates, and the Index needs ${PRICE_INDEX_GATE.minTours} or more tours.
 - **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within ${band}% either way counts as about the same.
 - **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
-- **Standing prices.** The daily record only writes a price when it changes, so an unchanged price is carried forward. ${figures.carried.earlier} of the ${total} dates at the earlier reading and ${figures.carried.latest} at the latest were carried that way. A carried price is used only if it was last captured within ${PRICE_INDEX_GATE.maxObservationAgeDays} days of the reading.
-- **Sample.** ${total} dates on ${figures.tourCount} tours, from the daily price record. Readings are the newest daily figure in the three days to ${longDate(figures.newestReading)}, against the three days to ${longDate(figures.baseNewestReading)}.
+- **Standing prices.** The daily record only writes a price when it changes, so an unchanged price is carried forward. ${num(figures.carried.earlier)} of the ${num(total)} dates at the earlier reading and ${num(figures.carried.latest)} at the latest were carried that way. A carried price is used only if it was last captured within ${PRICE_INDEX_GATE.maxObservationAgeDays} days of the reading.
+- **Sample.** ${num(total)} dates on ${figures.tourCount} tours, from the daily price record. Readings are the newest daily figure in the three days to ${longDate(figures.newestReading)}, against the three days to ${longDate(figures.baseNewestReading)}.
 - **Limits.** The Index says what listings cost when they were checked. It does not compare ticket sites with each other, and it is not a forecast. A bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 
 ## Same sites at both readings

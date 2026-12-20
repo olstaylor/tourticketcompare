@@ -668,7 +668,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-15T17:30:00Z",
+    "datetime_iso": "2027-05-15T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006504C2791A78",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/weezer-manchester-15-05-2027/event/37006504C2791A78",
@@ -676,7 +676,7 @@
     "vividseats_url": "https://www.vividseats.com/weezer-tickets-manchester-co-op-live-5-15-2027--concerts-alternative/production/7387541",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/weezer-manchester-15-05-2027/event/37006504C2791A78",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

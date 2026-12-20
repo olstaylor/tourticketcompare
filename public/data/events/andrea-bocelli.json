@@ -2355,7 +2355,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-10-05T17:30:00Z",
+    "datetime_iso": "2027-10-05T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006538C4746C13",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/andrea-bocelli-romanza-30th-anniversary-manchester-05-10-2027/event/37006538C4746C13",
@@ -2363,7 +2363,7 @@
     "vividseats_url": "https://www.vividseats.com/andrea-bocelli-tickets-manchester-co-op-live-10-5-2027--theater-opera/production/7620595",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/andrea-bocelli-romanza-30th-anniversary-manchester-05-10-2027/event/37006538C4746C13",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

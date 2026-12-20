@@ -657,7 +657,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-03T17:30:00Z",
+    "datetime_iso": "2027-04-03T17:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006506C13F1BD3",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/james-blunt-manchester-03-04-2027/event/37006506C13F1BD3",
@@ -665,7 +665,7 @@
     "vividseats_url": "https://www.vividseats.com/james-blunt-tickets-manchester-co-op-live-4-3-2027--concerts-pop/production/7514723",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/james-blunt-manchester-03-04-2027/event/37006506C13F1BD3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

@@ -2167,7 +2167,7 @@
     "city": "Praha 9",
     "country": "Czech Republic",
     "venue": "O2 universum",
-    "datetime_iso": "2027-01-22T19:00:00Z",
+    "datetime_iso": "2027-01-22T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "1605137981",
     "ticketmaster_url": "https://www.ticketmaster.cz/event/nothing-but-thieves--the-stray-dogs-world-tour-tickets/1605137981?language=en-us",
@@ -2175,7 +2175,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.cz/event/nothing-but-thieves--the-stray-dogs-world-tour-tickets/1605137981?language=en-us",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

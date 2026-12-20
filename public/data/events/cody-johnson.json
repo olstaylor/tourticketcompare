@@ -786,7 +786,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-johnson-tickets-gilford-banknh-pavilion-5-29-2027--concerts-country-and-folk/production/7887473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-johnson-friends-gilford-new-hampshire-05-29-2027/event/0100656CE2EE305D",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -841,13 +841,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "Eastern Propane Ticket Offer",
-        "start": "2026-11-19T15:00:00Z",
-        "end": "2026-12-20T03:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376764/Cody-Johnson-tickets-Sat-May-29-2027-Bank-of-New-Hampshire-Pavilion",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376764"
   },

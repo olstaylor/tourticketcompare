@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-03-06-2027/event/14006567BC5B91AA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -58,7 +58,11 @@
     "ticketmaster_discovery_event_id": "1AfZk4EGkeHpykn",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415075"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415075",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexlape",
@@ -76,7 +80,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-05-06-2027/event/14006567BEAC95A7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -111,7 +115,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXlapE",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexl_pr",
@@ -129,7 +137,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-06-06-2027/event/14006567BEAD95AF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -164,7 +172,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXl_pR",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexra9u",
@@ -182,7 +194,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-09-06-2027/event/14006567BEBC95CD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -217,7 +229,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXRa9u",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexrt94",
@@ -235,7 +251,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-11-06-2027/event/14006567BEBE95D5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -270,7 +286,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXRt94",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexya9q",
@@ -288,7 +308,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -323,7 +343,11 @@
     },
     "ticketmaster_discovery_event_id": "1AfZk4EGkeXYa9Q",
     "timezone": "America/Mexico_City",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1av8z_bgkxk23xr",
@@ -341,7 +365,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -376,7 +400,10 @@
     },
     "ticketmaster_discovery_event_id": "1Av8Z_bGkXk23XR",
     "timezone": "America/Mexico_City",
-    "status": "announced",
-    "public_onsale_at": "2026-12-19T17:00:00Z"
+    "status": "on-sale",
+    "organizer_names": [
+      "OCESA"
+    ],
+    "genre": "Latin"
   }
 ]

@@ -322,7 +322,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A70-f8",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70-f8",
-    "seatgeek_url": "https://seatgeek.com/boyz-ii-men-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2026-12-19-8-pm/concert/18211756",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/boyz-ii-men-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-12-19-2026/production/7020216",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70-f8",
@@ -338,11 +338,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18211756,
-        "url": "https://seatgeek.com/boyz-ii-men-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2026-12-19-8-pm/concert/18211756",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7020216,
@@ -770,7 +770,7 @@
         "event_id": 18527873,
         "url": "https://seatgeek.com/boyz-ii-men-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2027-03-12-8-pm/concert/18527873",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -859,7 +859,7 @@
         "event_id": 18527875,
         "url": "https://seatgeek.com/boyz-ii-men-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2027-03-13-8-pm/concert/18527875",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -948,7 +948,7 @@
         "event_id": 18527876,
         "url": "https://seatgeek.com/boyz-ii-men-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2027-03-19-8-pm/concert/18527876",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1037,7 +1037,7 @@
         "event_id": 18527874,
         "url": "https://seatgeek.com/boyz-ii-men-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2027-03-20-8-pm/concert/18527874",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {

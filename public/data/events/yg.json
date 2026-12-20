@@ -150,7 +150,7 @@
     "tour_name": "THE GENTLEMEN'S CLUB TOUR",
     "ticketmaster_event_id": "1C0064D3DF3BB079",
     "ticketmaster_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakland-california-12-19-2026/event/1C0064D3DF3BB079",
-    "seatgeek_url": "https://seatgeek.com/yg-tickets/oakland-california-oakland-arena-2026-12-19-8-pm/concert/18327961",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakland-california-12-19-2026/event/1C0064D3DF3BB079",
@@ -166,11 +166,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18327961,
-        "url": "https://seatgeek.com/yg-tickets/oakland-california-oakland-arena-2026-12-19-8-pm/concert/18327961",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -252,7 +252,7 @@
         "event_id": 19011630,
         "url": "https://seatgeek.com/yg-tickets/inglewood-california-intuit-dome-2027-02-11-8-pm/concert/19011630",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {

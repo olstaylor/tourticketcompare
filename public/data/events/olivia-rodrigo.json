@@ -2909,7 +2909,7 @@
     "tour_name": "The Unraveled Tour",
     "ticketmaster_event_id": "Z7r9jZ1A706kk",
     "ticketmaster_url": "",
-    "seatgeek_url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-19-7-pm/concert/18211722",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-las-vegas-t-mobile-arena-12-19-2026--concerts-pop/production/6969306",
     "source_type": "ticketmaster",
     "source_url": "",
@@ -2924,11 +2924,11 @@
         "discovery_event_id": "Z7r9jZ1A706kk"
       },
       "seatgeek": {
-        "event_id": 18211722,
-        "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-19-7-pm/concert/18211722",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 6969306,
@@ -3004,7 +3004,7 @@
         "event_id": 18211723,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/las-vegas-nevada-t-mobile-arena-2026-12-20-7-pm/concert/18211723",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {

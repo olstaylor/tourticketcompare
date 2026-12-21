@@ -3557,3 +3557,67 @@ code {
   flex-basis: 100%;
   min-width: 0;
 }
+
+/* Date-card header and date-row links (Clarity, 21 Dec 2026: visitors tapped
+   the city, venue, date and time expecting the show page). The title link is
+   stretched over the whole card; the ticket buttons and other links sit above
+   it so they keep their own targets. */
+.show-card {
+  position: relative;
+}
+
+.show-card-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.show-card-title-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.show-card-title-link:hover,
+.show-card-title-link:focus-visible {
+  text-decoration: underline;
+}
+
+.show-card .show-card-actions {
+  position: relative;
+  z-index: 1;
+}
+
+.price-answer-date-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.price-answer-date-link:hover,
+.price-answer-date-link:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 620px) {
+  /* Date, venue and the one "See all" link stack tightly beside the price box
+     instead of floating in a tall, mostly empty column. */
+  .price-answer-table tbody tr {
+    align-items: start;
+    /* Left-hand lines pack at the top; spare height from the price box falls
+       to the last (flexible) track instead of opening a gap under the date. */
+    grid-template-rows: repeat(6, min-content) 1fr;
+  }
+
+  .price-answer-table tbody td.price-answer-price {
+    grid-row: 1 / 8;
+  }
+
+  .price-answer-table tbody td .price-answer-asof {
+    margin-top: 2px;
+  }
+
+  .price-answer-date-link {
+    display: block;
+    padding: 6px 0;
+  }
+}

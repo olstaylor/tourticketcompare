@@ -1799,7 +1799,7 @@
         "olivia-rodrigo",
         "blue-october"
       ],
-      "wordCount": 520,
+      "wordCount": 521,
       "sections": [
         {
           "type": "intro",
@@ -1813,7 +1813,7 @@
         {
           "type": "section",
           "title": "What it looks like",
-          "content": "Vivid Seats, lowest listed price at the last check of the day (days in UTC):\n\n- **Gracie Abrams, Inglewood, 19 December 2026.** About $90 on 1 September 2026, down to $32 on 23 October.\n- **Gracie Abrams, Oakland (played 6 December 2026).** About $99 on 2 September 2026, down to $33 on 31 October.\n\nThose two fell, but big moves went both ways. A price that drops overnight can come back the next day."
+          "content": "Vivid Seats, lowest listed price at the last check of the day (days in UTC):\n\n- **Gracie Abrams, Inglewood (played 19 December 2026).** About $90 on 1 September 2026, down to $32 on 23 October.\n- **Gracie Abrams, Oakland (played 6 December 2026).** About $99 on 2 September 2026, down to $33 on 31 October.\n\nThose two fell, but big moves went both ways. A price that drops overnight can come back the next day."
         },
         {
           "type": "section",

@@ -8972,6 +8972,8 @@ function renderEventPageBody(route, events, env) {
   const status = eventStatusFact(show);
   const previousDate = eventPreviousStartDate(show);
   const facts = [
+    ["Artist", anchor(artist.name, `/artists/${artist.slug}`, "text-link")],
+    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     eventName && eventName.toLowerCase() !== artist.name.toLowerCase() ? ["Billed as", escapeHtml(eventName)] : null,
     show.tour_name ? ["Tour", escapeHtml(show.tour_name)] : null,
     eventEndDate(show) ? ["Ends", escapeHtml(`${formatShowDateServer(show.end_datetime_iso, show.timezone)} ${showLocalTimeServer(show.end_datetime_iso, show.timezone, true)}`)] : null,

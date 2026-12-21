@@ -950,7 +950,8 @@ async function feedDeps(options, env = process.env) {
   }
   if (!source) return {};
   try {
-    const items = await loadFeed(source, { env: laneEnv, lane });
+    const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog" };
+    const items = await loadFeed(source, { env: laneEnv, lane, hints });
     if (items.size === 0) throw new Error("feed held no products");
     console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
     options.feedMode = true;

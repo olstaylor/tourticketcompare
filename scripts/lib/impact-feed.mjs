@@ -75,9 +75,9 @@ async function parseFeedFile(file, wanted = null) {
 
 // A local path is used as is. https:// and ftp:// are downloaded with curl
 // (credentials via -u from env, never in the URL or the logs).
-async function fetchFeedFile(source, env = process.env, lane = "") {
+async function fetchFeedFile(source, env = process.env, lane = "", hints = {}) {
   if (!/^(https?|ftp):\/\//i.test(source)) return { file: source, cleanup: async () => {} };
-  if (/^ftp:\/\/[^/]+\/?$/i.test(source) || /^ftp:\/\/.*\/$/i.test(source)) source = await pickFtpFile(source, env, lane);
+  if (/^ftp:\/\/[^/]+\/?$/i.test(source) || /^ftp:\/\/.*\/$/i.test(source)) source = await pickFtpFile(source, env, lane, hints);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "impact-feed-"));
   const file = path.join(dir, source.endsWith(".gz") ? "feed.xml.gz" : "feed.xml");
   const user = env[`IMPACT_FEED_${lane}_USER`] || "";
@@ -94,24 +94,41 @@ async function fetchFeedFile(source, env = process.env, lane = "") {
   return { file, cleanup: async () => fs.rmSync(dir, { recursive: true, force: true }) };
 }
 
-// FTP address given as a directory: take the one feed file in it. Several
-// candidates is ambiguous, so say so and let the operator set the full path.
-async function pickFtpFile(dirUrl, env, lane) {
+// FTP address given as a directory. Impact's FTP root holds one folder per brand
+// (e.g. "TicketNetwork-Affiliate-Program/"); with a brandDir hint we step into it,
+// then take the Impact Format catalog file ("*_IR.xml.gz") that matches fileHint.
+// Anything ambiguous throws with the listing so the operator can set the path.
+async function ftpList(dirUrl, env, lane) {
   const user = env[`IMPACT_FEED_${lane}_USER`] || "";
   const pass = env[`IMPACT_FEED_${lane}_PASS`] || "";
   const args = ["--silent", "--show-error", "--fail", "--list-only", "--max-time", "60"];
   if (user) args.push("--user", `${user}:${pass}`);
   args.push(dirUrl);
   const { stdout } = await execFileAsync("curl", args, { timeout: 70_000 });
-  const files = stdout.split(/\r?\n/).map((v) => v.trim()).filter((v) => /\.(xml|xml\.gz|gz)$/i.test(v));
-  if (files.length !== 1) console.error(`::notice::FTP directory listing: ${stdout.split(/\r?\n/).filter(Boolean).slice(0, 12).join(", ")}`);
-  if (files.length !== 1) throw new Error(`FTP directory holds ${files.length} feed files (${files.slice(0, 5).join(", ")}); set the full file path`);
-  console.error(`::notice::FTP directory listing: ${stdout.split(/\r?\n/).filter(Boolean).slice(0, 12).join(", ")}`);
-  return dirUrl + files[0];
+  return stdout.split(/\r?\n/).map((v) => v.trim()).filter(Boolean);
 }
 
-async function loadFeed(source, { env = process.env, lane = "", wanted = null } = {}) {
-  const { file, cleanup } = await fetchFeedFile(source, env, lane);
+async function pickFtpFile(dirUrl, env, lane, hints = {}) {
+  let url = dirUrl;
+  let names = await ftpList(url, env, lane);
+  if (hints.brandDir && names.includes(hints.brandDir)) {
+    url = `${dirUrl}${hints.brandDir}/`;
+    names = await ftpList(url, env, lane);
+  }
+  console.error(`::notice::FTP listing of ${url.replace(/^ftp:\/\/[^/]+/, "")}: ${names.slice(0, 15).join(", ")}${names.length > 15 ? ` (+${names.length - 15} more)` : ""}`);
+  let files = names.filter((v) => /\.(xml|xml\.gz|gz)$/i.test(v));
+  const ir = files.filter((v) => /_IR\./i.test(v));
+  if (ir.length) files = ir;
+  if (hints.fileHint) {
+    const hinted = files.filter((v) => v.toLowerCase().includes(hints.fileHint.toLowerCase()));
+    if (hinted.length) files = hinted;
+  }
+  if (files.length !== 1) throw new Error(`FTP directory holds ${files.length} candidate feed files; set the full file path`);
+  return url + files[0];
+}
+
+async function loadFeed(source, { env = process.env, lane = "", wanted = null, hints = {} } = {}) {
+  const { file, cleanup } = await fetchFeedFile(source, env, lane, hints);
   try {
     console.error(`::notice::feed file ${path.basename(file)}: ${fs.statSync(file).size} bytes`);
     return await parseFeedFile(file, wanted);

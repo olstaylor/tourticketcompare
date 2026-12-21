@@ -179,8 +179,9 @@ async function runD1(statements, local, write) {
 // A failed D1 call used to be swallowed, leaving only a flag in the report.
 // Print a short, redacted reason (no SQL, tokens or ids) so the cause is visible.
 function logD1Error(stage, error) {
-  const raw = String(error?.stderr || error?.message || error).split("\n").filter((l) => !/^\s*(INSERT|SELECT|UPDATE|CREATE)/i.test(l)).join(" ");
-  const safe = raw.replace(/\b[0-9a-f]{24}\b/g, "<id>").replace(/[A-Za-z0-9_-]{32,}/g, "<redacted>").slice(0, 400);
+  // wrangler reports its reason on stdout or stderr; the exec message only repeats the command.
+  const raw = [error?.stdout, error?.stderr].map((v) => String(v || "").trim()).filter(Boolean).join(" | ") || "no output from wrangler";
+  const safe = raw.replace(/\s+/g, " ").replace(/\b[0-9a-f]{24}\b/g, "<id>").replace(/[A-Za-z0-9_-]{32,}/g, "<redacted>").slice(-500);
   console.error(`D1 ${stage} failed: ${safe}`);
 }
 

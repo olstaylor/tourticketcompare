@@ -8,7 +8,7 @@ function assert(condition, message) {
   if (!condition) throw new Error(`price-movers: ${message}`);
 }
 const load = (p) => import(pathToFileURL(path.join(root, p)));
-const { derivePriceMovers, deriveLastMinuteDrops, fetchPriceMoverRows, PRICE_MOVERS_INDEXABLE } = await load("functions/_price-movers.js");
+const { withEventPageLinks, derivePriceMovers, deriveLastMinuteDrops, fetchPriceMoverRows, PRICE_MOVERS_INDEXABLE } = await load("functions/_price-movers.js");
 const { renderPriceMoversBody } = await load("functions/[[path]].js");
 
 const now = Date.parse("2026-11-24T12:00:00Z");
@@ -65,6 +65,12 @@ assert(derivePriceMovers(lmRows, lmEvents, catalog, ["amy"], lmNow).movers.lengt
 const lmHtml = renderPriceMoversBody({ path: "/price-movers", breadcrumb: [], movers: { movers: [], total: 0 }, lastMinute: lmOut });
 assert(lmHtml.includes("Last-minute price drops") && lmHtml.includes("$80") && lmHtml.includes("$100") && lmHtml.includes("/feeds/last-minute-drops.xml"), "page shows last-minute section with both prices and feed link");
 assert(!/crash|cheapest|save |guarantee/i.test(lmHtml), "no crash, cheapest, savings or guarantee wording");
+
+// Rows lead to the exact event page where one exists, else the artist page.
+const linked = withEventPageLinks(lmOut, (id) => (id === "lm" ? "/events/amy-austin-abc-0123456789abcdef" : ""));
+assert(linked.movers[0].path === "/events/amy-austin-abc-0123456789abcdef", "row links to the exact event page");
+assert(withEventPageLinks(lmOut, () => "").movers[0].path === "/artists/amy#show-lm", "no event page: keeps the artist-page link");
+assert(withEventPageLinks(lmOut, null).movers[0].path === "/artists/amy#show-lm", "no linker: unchanged");
 
 // The production SQL runs against SQLite with bound parameters.
 const sqlite = new DatabaseSync(":memory:");

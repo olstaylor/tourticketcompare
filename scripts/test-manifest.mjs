@@ -52,6 +52,7 @@ export const STEPS = [
   { id: "audit:tm-events:self-test",              lane: "units",  run: "node scripts/audit-tm-events.mjs --self-test" },
   { id: "dates:label:self-test", lane: "units", run: "node scripts/label-passed-dates.mjs --self-test" },
   { id: "gsc:export:self-test", lane: "units", run: "node scripts/export-search-console.mjs --self-test" },
+  { id: "bing:export:self-test", lane: "units", run: "node scripts/export-bing-webmaster.mjs --self-test" },
   { id: "http:retry:self-test", lane: "units", run: "node scripts/http-retry.test.mjs" },
   { id: "tm:snapshot:self-test", lane: "units", run: "node scripts/tm-event-snapshot.test.mjs" },
   { id: "tm:snapshot-artifact:self-test", lane: "units", run: "node scripts/find-tm-snapshot.mjs --self-test" },

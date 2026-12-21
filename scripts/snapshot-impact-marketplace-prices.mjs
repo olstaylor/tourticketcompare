@@ -19,6 +19,7 @@ import {
   productCandidates,
   providerConfig
 } from "./lib/impact-marketplace-providers.mjs";
+import { loadFeed } from "./lib/impact-feed.mjs";
 import { historySupportsEventDate } from "./lib/pricing-schema.mjs";
 
 import { buildPriceChecksSql } from "./lib/price-checks.mjs";
@@ -197,10 +198,11 @@ function parseArgs(argv) {
     else if (arg === "--json") options.json = true;
     else if (arg === "--priority") options.priority = true;
     else if (arg === "-h" || arg === "--help") options.help = true;
-    else if (["--provider", "--limit", "--event-id", "--freshness-hours", "--database", "--within-hours"].includes(arg)) {
+    else if (["--provider", "--feed", "--limit", "--event-id", "--freshness-hours", "--database", "--within-hours"].includes(arg)) {
       const value = argv[++i];
       if (!value || value.startsWith("--")) throw new Error(`${arg} requires a value`);
       if (arg === "--provider") options.provider = clean(value, 80).toLowerCase();
+      if (arg === "--feed") options.feed = clean(value, 500);
       if (arg === "--event-id") options.eventId = clean(value, 255);
       if (arg === "--database") options.database = clean(value, 255);
       if (arg === "--within-hours") { const n = Number(value); if (!Number.isFinite(n) || n <= 0 || n > 48) throw new Error("--within-hours must be > 0 and <= 48"); options.withinHours = n; }
@@ -486,7 +488,7 @@ async function run(options, deps = {}) {
   // running into HTTP 429. Selection order is already priority shows first,
   // then least recently checked, so the slice rotates through the roster and
   // an event not reached now goes first next time.
-  const budget = options.eventId ? Infinity : lookupBudget(options, deps.env || process.env);
+  const budget = options.eventId || options.feedMode ? Infinity : lookupBudget(options, deps.env || process.env);
   const selected = eligible.slice(0, budget);
   if (selected.length < eligible.length) console.error(`::notice::${config.slug}: lookup budget ${budget} per run; ${eligible.length - selected.length} of ${eligible.length} eligible events wait for a later run`);
   const rows = [];
@@ -699,6 +701,24 @@ async function selfTest() {
     assert.equal(readRateLimit({ headers: new Headers() }).remaining, null);
   }
 
+  // Bulk feed: Impact Format XML products map onto the API item shape, and the
+  // SKU is the stored provider event ID.
+  {
+    const xml = `<?xml version='1.0'?><Products><Product><Unique_Merchant_SKU>6956454</Unique_Merchant_SKU><Product_Name>Little Shop &amp; Co</Product_Name><Product_URL>https://goto.ticketnetwork.com/c/1/2/3?prodsku=6956454&amp;u=https%3A%2F%2Fwww.ticketnetwork.com%2Fen%2Fp%2F6956454&amp;intsrc=X</Product_URL><Current_Price>197.80</Current_Price><Stock_Availability>Y</Stock_Availability><Product_Bullet_Point_1>2026-12-27T19:30</Product_Bullet_Point_1><Currency>USD</Currency></Product><Product><Unique_Merchant_SKU>7170894</Unique_Merchant_SKU><Product_URL>https://goto.ticketnetwork.com/c/1/2/3?prodsku=7170894&amp;u=https%3A%2F%2Fwww.ticketnetwork.com%2Fen%2Fp%2F7170894</Product_URL><Stock_Availability>N</Stock_Availability><Currency>USD</Currency></Product></Products>`;
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), "ttc-feed-test-"));
+    const file = path.join(dir, "feed.xml");
+    await fs.writeFile(file, xml);
+    const items = await loadFeed(file);
+    assert.equal(items.size, 2);
+    const tn = providerConfig("ticketnetwork");
+    const good = productCandidates(tn, items.get("6956454"), "");
+    assert.equal(exactPrice(good, "6956454").price, 197.8);
+    assert.equal(exactPrice(good, "6956454").currency, "USD");
+    assert.deepEqual(good[0].localStartTimes, ["2026-12-27T19:30"]);
+    assert.equal(exactPrice(productCandidates(tn, items.get("7170894"), ""), "7170894"), null, "an unpriced feed row yields no price");
+    await fs.rm(dir, { recursive: true, force: true });
+  }
+
   const noSleep = async () => {};
   let refusals = 0;
   const cleared = await fetchWithTimeout("https://example.test", {}, async () => {
@@ -905,12 +925,41 @@ async function selfTest() {
   return 88;
 }
 
+// Bulk feed mode: with IMPACT_FEED_<LANE>_URL set (or --feed), prices come from
+// Impact's full catalog file instead of one Catalogs API call per event, so the
+// 3,600/hour API quota is not spent. If the feed cannot be fetched or parsed the
+// lane falls back to the API path rather than going stale.
+function feedLane(slug) {
+  return String(slug).toUpperCase().replace(/[^A-Z0-9]+/g, "_");
+}
+
+async function feedDeps(options, env = process.env) {
+  const config = providerConfig(options.provider);
+  const source = options.feed || env[`IMPACT_FEED_${feedLane(config.slug)}_URL`] || "";
+  if (!source) return {};
+  try {
+    const items = await loadFeed(source, { env, lane: feedLane(config.slug) });
+    if (items.size === 0) throw new Error("feed held no products");
+    console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
+    options.feedMode = true;
+    return {
+      async fetchArtistCatalog(cfg, externalId) {
+        const item = items.get(String(externalId));
+        return { ok: true, candidates: item ? productCandidates(cfg, item, "") : [] };
+      }
+    };
+  } catch (error) {
+    console.error(`::warning::${config.slug}: bulk feed unavailable (${error.message}); falling back to Catalogs API lookups`);
+    return {};
+  }
+}
+
 async function main() {
   const options = parseArgs(process.argv.slice(2));
   if (options.help) return console.log(`Usage: node scripts/snapshot-impact-marketplace-prices.mjs --provider <${Object.keys(PROVIDERS).join("|")}> [--apply] [--json] [--within-hours <n>] [--priority]`);
   if (options.selfTest) return console.log(`Impact catalog price snapshot self-test passed (${await selfTest()} checks).`);
   if (!options.provider) throw new Error("--provider is required");
-  const summary = await run(options);
+  const summary = await run(options, await feedDeps(options));
   console.log(options.json ? JSON.stringify(summary, null, 2) : `${summary.provider} ${summary.mode}: ${summary.eligible} eligible, ${summary.usable} usable, ${summary.written} written, ${summary.failed} failed.`);
   // Keep warning annotations on stderr so --json stays one JSON document.
   if (summary.checks_error) console.error(`::warning::${summary.provider} price-check record not written: ${summary.checks_error.replace(/\s+/g, " ")}`);

@@ -1,0 +1,105 @@
+// Bulk Impact catalog feed (Impact Format XML, optionally .gz) as a replacement
+// for per-event Catalogs API lookups, which are capped at 3,600 requests/hour.
+// Each <Product> is turned into the same item shape the API returns, so the
+// existing productCandidates()/exactPrice() matching is reused unchanged.
+// Matching key: Unique_Merchant_SKU === the provider event ID we already store.
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import zlib from "node:zlib";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+
+const execFileAsync = promisify(execFile);
+
+const ENTITIES = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&apos;": "'" };
+function unescapeXml(value) {
+  return value.replace(/&(?:amp|lt|gt|quot|apos);/g, (m) => ENTITIES[m]).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
+}
+
+function tag(block, name) {
+  const match = block.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`));
+  return match ? unescapeXml(match[1].trim()) : "";
+}
+
+// Impact Format product -> catalog-API item shape (only fields the matcher reads).
+function productToItem(block) {
+  const sku = tag(block, "Unique_Merchant_SKU");
+  if (!sku) return null;
+  const bullets = [];
+  for (let i = 1; i <= 5; i += 1) {
+    const value = tag(block, `Product_Bullet_Point_${i}`);
+    if (value) bullets.push(value);
+  }
+  const labels = tag(block, "Labels");
+  const price = tag(block, "Current_Price");
+  return {
+    Sku: sku,
+    Name: tag(block, "Product_Name"),
+    Url: tag(block, "Product_URL"),
+    CurrentPrice: price === "" ? null : price,
+    Currency: tag(block, "Currency"),
+    Manufacturer: tag(block, "Manufacturer"),
+    Category: tag(block, "Category"),
+    ParentName: tag(block, "Parent_Name"),
+    Text1: tag(block, "Text1").slice(0, 400),
+    Text2: tag(block, "Text2"),
+    Text3: tag(block, "Text3"),
+    Bullets: bullets,
+    Labels: labels ? labels.split(",").map((v) => v.trim()).filter(Boolean) : []
+  };
+}
+
+// Streams the file so a 160 MB feed never sits in memory as one string.
+async function parseFeedFile(file, wanted = null) {
+  let input = fs.createReadStream(file);
+  if (file.endsWith(".gz")) input = input.pipe(zlib.createGunzip());
+  const items = new Map();
+  let buffer = "";
+  input.setEncoding?.("utf8");
+  for await (const chunk of input) {
+    buffer += typeof chunk === "string" ? chunk : chunk.toString("utf8");
+    let end;
+    while ((end = buffer.indexOf("</Product>")) !== -1) {
+      const start = buffer.lastIndexOf("<Product>", end);
+      if (start !== -1) {
+        const item = productToItem(buffer.slice(start, end));
+        if (item && (!wanted || wanted.has(item.Sku))) items.set(item.Sku, item);
+      }
+      buffer = buffer.slice(end + "</Product>".length);
+    }
+    if (buffer.length > 5_000_000) buffer = buffer.slice(-100_000);
+  }
+  return items;
+}
+
+// A local path is used as is. https:// and ftp:// are downloaded with curl
+// (credentials via -u from env, never in the URL or the logs).
+async function fetchFeedFile(source, env = process.env, lane = "") {
+  if (!/^(https?|ftp):\/\//i.test(source)) return { file: source, cleanup: async () => {} };
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "impact-feed-"));
+  const file = path.join(dir, source.endsWith(".gz") ? "feed.xml.gz" : "feed.xml");
+  const user = env[`IMPACT_FEED_${lane}_USER`] || "";
+  const pass = env[`IMPACT_FEED_${lane}_PASS`] || "";
+  const args = ["--silent", "--show-error", "--fail", "--location", "--max-time", "600", "--output", file];
+  if (user) args.push("--user", `${user}:${pass}`);
+  args.push(source);
+  try {
+    await execFileAsync("curl", args, { timeout: 620_000 });
+  } catch (error) {
+    fs.rmSync(dir, { recursive: true, force: true });
+    throw new Error(`feed download failed: ${String(error.stderr || error.message).replace(/\/\/[^@\s]*@/g, "//").slice(0, 200)}`);
+  }
+  return { file, cleanup: async () => fs.rmSync(dir, { recursive: true, force: true }) };
+}
+
+async function loadFeed(source, { env = process.env, lane = "", wanted = null } = {}) {
+  const { file, cleanup } = await fetchFeedFile(source, env, lane);
+  try {
+    return await parseFeedFile(file, wanted);
+  } finally {
+    await cleanup();
+  }
+}
+
+export { loadFeed, parseFeedFile, productToItem };

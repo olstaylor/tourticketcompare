@@ -30,7 +30,6 @@ import { eventLifecycleHeld, eventPublishable } from "./_route-indexability.js";
 import { artistPageIndexable } from "./_artist-indexability.js";
 import { attachApprovedMarketplacePrices } from "./api/shows.js";
 import { relativeShowDay } from "./_relative-day.js";
-import { eventPageLinkPath } from "./_event-pages.js";
 
 const PROVIDER_NAMES = {
   "stubhub-international": "StubHub International",
@@ -122,7 +121,7 @@ export function lowestListedPrice(prices) {
 
 /** Up to `limit` links, one per artist, from candidates with a current price.
  *  `pricedIds` is a Set of ids, or a Map of id to lowest listed price. */
-export function sellingSoonLinks(candidates, pricedIds, limit = SELLING_SOON_LIMIT, now = Date.now(), eventLinkFor = null) {
+export function sellingSoonLinks(candidates, pricedIds, limit = SELLING_SOON_LIMIT, now = Date.now()) {
   const seen = new Set();
   const links = [];
   for (const { event, artist } of candidates) {
@@ -137,7 +136,7 @@ export function sellingSoonLinks(candidates, pricedIds, limit = SELLING_SOON_LIM
       ...(relativeShowDay(event.datetime_iso, event.timezone, now) ? { when: relativeShowDay(event.datetime_iso, event.timezone, now) } : {}),
       venue: String(event.venue || "").trim(),
       city: String(event.city || "").trim(),
-      href: (typeof eventLinkFor === "function" && eventLinkFor(event, artist)) || `/artists/${slug}#show-${slugify(event.id)}`,
+      href: `/artists/${slug}#show-${slugify(event.id)}`,
       ...(lowest ? { lowest } : {})
     });
     if (links.length === limit) break;
@@ -196,9 +195,7 @@ export async function loadSellingSoon(env, now = Date.now()) {
       if (!(show.prices || []).some((price) => price?.status === "ok" && Number.isFinite(price?.price))) continue;
       pricedIds.set(String(show.id), lowestListedPrice(show.prices));
     }
-    // Exact event page where the router renders one; else the artist-page card.
-    const eventLinkFor = (event) => eventPageLinkPath(eventsByArtist.get(slugify(event.artist_slug)) || [], [artistsBySlug.get(slugify(event.artist_slug))].filter(Boolean), event, { now });
-    return sellingSoonLinks(candidates, pricedIds, SELLING_SOON_LIMIT, now, eventLinkFor);
+    return sellingSoonLinks(candidates, pricedIds, SELLING_SOON_LIMIT, now);
   } catch {
     return [];
   }

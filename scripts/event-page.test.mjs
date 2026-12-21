@@ -332,6 +332,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/From USD\s+182 on Vivid Seats, checked Aug 9, 2026, 9:00 AM UTC/.test(prices), `the cheapest listed price matches the button, counts the sites and states its capture time (got ${prices.slice(0, 200)})`);
   assert(!/\bnow:/.test(prices), "a cached price is never labelled as current");
   assert(/30-day low USD\s+150 · Vivid Seats/.test(prices), "the recorded 30-day low is stated");
+  assert(/<dt>Last 30 days<\/dt><dd>30-day low USD\s+150 · Vivid Seats/.test(page.html), "the at-a-glance box carries the same dated 30-day low next to the headline price");
   assert(text(parent.html).includes("30-day low USD 150 · Vivid Seats"), "the parent price answer states the same low");
   assert(/Latest price change: Vivid Seats down USD\s+18: was USD\s+200 on/.test(prices), "the latest recorded move is stated");
 

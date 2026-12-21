@@ -8851,12 +8851,13 @@ function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), 
 // Event page at-a-glance row (redesign step 4): date, place, this date's lowest
 // listed price with its seller and check time, and days to go. Facts already on
 // the page; nothing is computed across dates or sellers.
-function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
+function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now(), dealText = "") {
   const cells = [["Date", escapeHtml(dateLabel)], ["Where", escapeHtml([show.venue, show.city].filter(Boolean).join(", "))]];
   const amount = !held && row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
   if (amount) {
     cells.push(["Lowest listed for this date", `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(row.lowest.name)}</span>`]);
     cells.push(["Last checked", checkedTimeHtml(row.lowest.fetchedAt, formatServerSnapshotTime(row.lowest.fetchedAt), true)]);
+    if (dealText) cells.push(["Last 30 days", escapeHtml(dealText)]);
   }
   const startMs = Date.parse(show.dateTimeISO || "");
   if (!held && Number.isFinite(startMs) && startMs > now) {
@@ -8884,6 +8885,7 @@ function renderEventPageBody(route, events, env) {
   // cannot disagree with the buttons. A held date has no row.
   const row = deriveCityDatePrices([show], { ctaSpecsFor: () => ctaSpecs, wasChecked: pricesWereChecked }).rows[0];
   const priceItems = [];
+  let dealText = "";
   if (row?.lowest) {
     const priceLowSeries = route.priceLowSeries instanceof Map ? route.priceLowSeries : new Map();
     const priceMoveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
@@ -8893,6 +8895,9 @@ function renderEventPageBody(route, events, env) {
         priceLowSeries.size ? deriveEventPriceLow(row.lanes, (lane) => priceLowSeries.get(`${row.showId}|${lane.provider}`) || null) : null,
         row.lowest.price
       );
+      // The same dated, history-backed line the price panel carries, repeated beside
+      // the headline price so a buyer can judge it; empty while history is thin.
+      dealText = lowText;
       // Stated with its capture time, as every other snapshot surface does: a
       // cached figure is never presented as "now".
       // Keep each provider's recorded starting price separate; seat, quantity
@@ -9069,7 +9074,7 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
   )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }

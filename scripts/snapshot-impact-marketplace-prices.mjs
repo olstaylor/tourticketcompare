@@ -19,6 +19,7 @@ import {
   productCandidates,
   providerConfig
 } from "./lib/impact-marketplace-providers.mjs";
+import { loadFeed } from "./lib/impact-feed.mjs";
 import { historySupportsEventDate } from "./lib/pricing-schema.mjs";
 
 import { buildPriceChecksSql } from "./lib/price-checks.mjs";
@@ -163,8 +164,23 @@ async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sl
 
 // Lookups per lane per run. The :47 pass over shows inside 48h is the small
 // one. Override with IMPACT_MAX_LOOKUPS_PER_RUN once Impact states its limit.
-const DEFAULT_LOOKUP_BUDGET = 900;
-const DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET = 300;
+//
+// Impact's Catalogs quota is 3,600 requests/hour shared by every catalog and
+// cannot be raised (Impact support, 2026-12-21). Per hour one lane run costs its
+// budget and the :47 pass costs its own: 2 lanes x (700 + 250) = 1,900, plus the
+// ~250 event-link sync calls, leaves ~1,400 for manual and push-triggered runs.
+// QUOTA_RESERVE is the floor a lane honours from Impact's RateLimit-Remaining
+// header: at or below it the lane stops (deferred, not failed).
+const DEFAULT_LOOKUP_BUDGET = 700;
+const DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET = 250;
+const QUOTA_RESERVE = 400;
+function readRateLimit(response) {
+  const num = (name) => {
+    const value = String(response?.headers?.get?.(name) ?? "").trim();
+    return /^\d{1,6}$/.test(value) ? Number(value) : null;
+  };
+  return { remaining: num("ratelimit-remaining"), retryAfter: num("retry-after") };
+}
 function lookupBudget(options, env = process.env) {
   if (options.maxLookups) return options.maxLookups;
   const configured = Number(env?.IMPACT_MAX_LOOKUPS_PER_RUN);
@@ -182,10 +198,11 @@ function parseArgs(argv) {
     else if (arg === "--json") options.json = true;
     else if (arg === "--priority") options.priority = true;
     else if (arg === "-h" || arg === "--help") options.help = true;
-    else if (["--provider", "--limit", "--event-id", "--freshness-hours", "--database", "--within-hours"].includes(arg)) {
+    else if (["--provider", "--feed", "--limit", "--event-id", "--freshness-hours", "--database", "--within-hours"].includes(arg)) {
       const value = argv[++i];
       if (!value || value.startsWith("--")) throw new Error(`${arg} requires a value`);
       if (arg === "--provider") options.provider = clean(value, 80).toLowerCase();
+      if (arg === "--feed") options.feed = clean(value, 500);
       if (arg === "--event-id") options.eventId = clean(value, 255);
       if (arg === "--database") options.database = clean(value, 255);
       if (arg === "--within-hours") { const n = Number(value); if (!Number.isFinite(n) || n <= 0 || n > 48) throw new Error("--within-hours must be > 0 and <= 48"); options.withinHours = n; }
@@ -219,6 +236,7 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
     ? `Basic ${Buffer.from(`${accountSid}:${authToken}`).toString("base64")}`
     : "";
   const candidates = [];
+  let rateLimit = { remaining: null, retryAfter: null };
   try {
     for (let page = 1; page <= MAX_PAGES; page += 1) {
       const response = await fetchWithTimeout(catalogItemsUrl(config, artistName, page, env, PAGE_SIZE), {
@@ -228,6 +246,7 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
           ...catalogProxyHeaders(env)
         }
       }, fetchImpl, sleep);
+      rateLimit = readRateLimit(response);
       // Every failed fetch here already sets a non-zero exit via summary.failed,
       // so this only has to name the cause rather than change the outcome.
       if (!response.ok) {
@@ -270,16 +289,16 @@ async function fetchArtistCatalog(config, artistName, env = process.env, fetchIm
             detail = ` (non-JSON gateway response${marks.length ? `: ${marks.join(", ")}` : ""})`;
           }
         }
-        return { ok: false, reason: `Impact Catalogs returned HTTP ${response.status}${detail}` };
+        return { ok: false, reason: `Impact Catalogs returned HTTP ${response.status}${detail}`, rateLimit };
       }
       const payload = await response.json();
       const items = catalogItems(payload);
       if (!items) return { ok: false, reason: "Impact response had no Items array" };
       for (const item of items) candidates.push(...productCandidates(config, item, programId));
       const total = Number(payload?.["@total"] ?? payload?.Total ?? payload?.total);
-      if (items.length < PAGE_SIZE || (Number.isFinite(total) && page * PAGE_SIZE >= total)) return { ok: true, candidates };
+      if (items.length < PAGE_SIZE || (Number.isFinite(total) && page * PAGE_SIZE >= total)) return { ok: true, candidates, rateLimit };
     }
-    return { ok: false, reason: "Impact catalog exceeded pagination cap" };
+    return { ok: false, reason: "Impact catalog exceeded pagination cap", rateLimit };
   } catch (error) {
     // Turn a network/timeout failure into a counted per-event error so the run
     // finishes fast and the health gate still fails on failed > 0.
@@ -469,7 +488,7 @@ async function run(options, deps = {}) {
   // running into HTTP 429. Selection order is already priority shows first,
   // then least recently checked, so the slice rotates through the roster and
   // an event not reached now goes first next time.
-  const budget = options.eventId ? Infinity : lookupBudget(options, deps.env || process.env);
+  const budget = options.eventId || options.feedMode ? Infinity : lookupBudget(options, deps.env || process.env);
   const selected = eligible.slice(0, budget);
   if (selected.length < eligible.length) console.error(`::notice::${config.slug}: lookup budget ${budget} per run; ${eligible.length - selected.length} of ${eligible.length} eligible events wait for a later run`);
   const rows = [];
@@ -480,6 +499,9 @@ async function run(options, deps = {}) {
   let deferred = 0;
   let consecutiveRateLimited = 0;
   let rateLimited = false;
+  let quotaRemaining = null;
+  let hardLimited = false;
+  let quotaDeferred = false;
   const clock = deps.clock || Date.now;
   const startedAt = clock();
   const deadlineMs = deps.fetchDeadlineMs ?? FETCH_DEADLINE_MS;
@@ -494,7 +516,13 @@ async function run(options, deps = {}) {
       console.error(`::warning::${config.slug}: fetch deadline of ${Math.round(deadlineMs / 1000)}s reached after ${index} of ${selected.length} events; ${deferred} deferred to the next run`);
       break;
     }
-    if (consecutiveRateLimited >= RATE_LIMIT_BREAKER) {
+    if (quotaRemaining !== null && quotaRemaining <= QUOTA_RESERVE && !hardLimited && consecutiveRateLimited < RATE_LIMIT_BREAKER) {
+      deferred = selected.length - index;
+      quotaDeferred = true;
+      console.error(`::notice::${config.slug}: Impact reports ${quotaRemaining} Catalogs requests left this hour (reserve ${QUOTA_RESERVE}); stopping after ${index} of ${selected.length} events, ${deferred} deferred to the next run`);
+      break;
+    }
+    if (consecutiveRateLimited >= RATE_LIMIT_BREAKER || hardLimited) {
       deferred = selected.length - index;
       rateLimited = true;
       console.error(`::warning::${config.slug}: Impact rate limit (HTTP 429) on ${consecutiveRateLimited} lookups in a row; stopping after ${index} of ${selected.length} events, ${deferred} deferred to the next run`);
@@ -510,6 +538,11 @@ async function run(options, deps = {}) {
     for (const [offset, item] of batch.entries()) {
       const catalog = catalogs[offset];
       const capturedAt = deps.now || new Date();
+      const limit = catalog.rateLimit;
+      if (limit?.remaining !== null && limit?.remaining !== undefined) quotaRemaining = quotaRemaining === null ? limit.remaining : Math.min(quotaRemaining, limit.remaining);
+      // A 429 that names Retry-After is Impact telling us to stop: the quota
+      // window does not clear in-run, so end the lane now rather than after 10.
+      if (!catalog.ok && /HTTP 429\b/.test(catalog.reason || "") && limit?.retryAfter) { hardLimited = true; rateLimited = true; }
       if (!catalog.ok) {
         consecutiveRateLimited = /HTTP 429\b/.test(catalog.reason || "") ? consecutiveRateLimited + 1 : 0;
         timingObservations.push(timingObservation(item.event, config.slug, item.externalId, "failed", capturedAt));
@@ -532,6 +565,7 @@ async function run(options, deps = {}) {
   return {
     provider: config.slug, mode: options.apply ? "apply" : "dry-run", eligible: selected.length,
     ...(rateLimited ? { rate_limited: true } : {}),
+    ...(quotaDeferred ? { quota_deferred: true } : {}),
     fetched, usable: rows.length, written, skipped: selected.length - rows.length - deferred, deferred, failed: errors.length,
     checks: checks.length, checks_recorded: checkResult.recorded, ...(checkResult.error ? { checks_error: checkResult.error } : {}),
     timing_attempts: timingObservations.length, timing_capture_status: options.apply ? (checkResult.error ? "failed" : "imported") : "dry-run",
@@ -620,8 +654,8 @@ async function selfTest() {
     });
     assert.equal(seen.length, 7, "the budget caps lookups per run");
     assert.equal(budgeted.eligible, 7);
-    assert.equal(lookupBudget({}, {}), 900);
-    assert.equal(lookupBudget({ withinHours: 48 }, {}), 300);
+    assert.equal(lookupBudget({}, {}), 700);
+    assert.equal(lookupBudget({ withinHours: 48 }, {}), 250);
     assert.equal(lookupBudget({}, { IMPACT_MAX_LOOKUPS_PER_RUN: "120" }), 120);
   }
 
@@ -639,6 +673,50 @@ async function selfTest() {
     assert.equal(limited.deferred, 40 - calls);
     assert.equal(limited.failed, calls);
     assert.equal(limited.rate_limited, true);
+  }
+
+  // Rate-limit headers: stop at the reserve (deferred, green); stop on the
+  // first 429 that carries Retry-After (red, but without 10 more refusals).
+  {
+    const qEvents = Array.from({ length: 40 }, (_, i) => ({ id: `q${i}`, artist_slug: "raye", artist_name: "RAYE", datetime_iso: "2027-07-09T19:00:00Z", ticketliquidator_url: `https://ticketliquidator.com/tickets/raye/q${i}`, provider_links: { "ticket-liquidator": { verified: true, event_id: `tl-q${i}` } } }));
+    const base = { provider: "ticket-liquidator", apply: false, eventId: "", limit: null, freshnessHours: 6, database: "x", remote: true };
+    let calls = 0;
+    const nearQuota = await run(base, { data: [qEvents, []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog() { calls += 1; return { ok: true, candidates: [], rateLimit: { remaining: QUOTA_RESERVE, retryAfter: null } }; } });
+    assert.equal(calls, FETCH_CONCURRENCY, "stops after the batch that reports the reserve");
+    assert.equal(nearQuota.deferred, 40 - calls);
+    assert.equal(nearQuota.failed, 0);
+    assert.ok(!nearQuota.rate_limited, "stopping at the reserve is not a failure");
+    assert.equal(nearQuota.quota_deferred, true);
+    calls = 0;
+    const hard = await run(base, { data: [qEvents, []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog() { calls += 1; return { ok: false, reason: "Impact Catalogs returned HTTP 429 (request_rejected, upstream HTTP 429)", rateLimit: { remaining: 0, retryAfter: 1200 } }; } });
+    assert.equal(calls, FETCH_CONCURRENCY, "a 429 with Retry-After ends the lane after the current batch");
+    assert.equal(hard.rate_limited, true);
+    // Retry-After 429 in the final batch must still mark the run rate-limited.
+    const lastBatch = await run(base, { data: [qEvents.slice(0, FETCH_CONCURRENCY), []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog() { return { ok: false, reason: "Impact Catalogs returned HTTP 429 (request_rejected, upstream HTTP 429)", rateLimit: { remaining: 0, retryAfter: 1200 } }; } });
+    assert.equal(lastBatch.rate_limited, true);
+    assert.equal(readRateLimit({ headers: new Headers({ "ratelimit-remaining": "812", "retry-after": "30" }) }).remaining, 812);
+    assert.equal(readRateLimit({ headers: new Headers() }).remaining, null);
+  }
+
+  // Bulk feed: Impact Format XML products map onto the API item shape, and the
+  // SKU is the stored provider event ID.
+  {
+    const xml = `<?xml version='1.0'?><Products><Product><Unique_Merchant_SKU>6956454</Unique_Merchant_SKU><Product_Name>Little Shop &amp; Co</Product_Name><Product_URL>https://goto.ticketnetwork.com/c/1/2/3?prodsku=6956454&amp;u=https%3A%2F%2Fwww.ticketnetwork.com%2Fen%2Fp%2F6956454&amp;intsrc=X</Product_URL><Current_Price>197.80</Current_Price><Stock_Availability>Y</Stock_Availability><Product_Bullet_Point_1>2026-12-27T19:30</Product_Bullet_Point_1><Currency>USD</Currency></Product><Product><Unique_Merchant_SKU>7170894</Unique_Merchant_SKU><Product_URL>https://goto.ticketnetwork.com/c/1/2/3?prodsku=7170894&amp;u=https%3A%2F%2Fwww.ticketnetwork.com%2Fen%2Fp%2F7170894</Product_URL><Stock_Availability>N</Stock_Availability><Currency>USD</Currency></Product></Products>`;
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), "ttc-feed-test-"));
+    const file = path.join(dir, "feed.xml");
+    await fs.writeFile(file, xml);
+    const items = await loadFeed(file);
+    assert.equal(items.size, 2);
+    const tn = providerConfig("ticketnetwork");
+    const good = productCandidates(tn, items.get("6956454"), "");
+    assert.equal(exactPrice(good, "6956454").price, 197.8);
+    assert.equal(exactPrice(good, "6956454").currency, "USD");
+    assert.deepEqual(good[0].localStartTimes, ["2026-12-27T19:30"]);
+    assert.equal(exactPrice(productCandidates(tn, items.get("7170894"), ""), "7170894"), null, "an unpriced feed row yields no price");
+    await fs.rm(dir, { recursive: true, force: true });
   }
 
   const noSleep = async () => {};
@@ -847,12 +925,54 @@ async function selfTest() {
   return 88;
 }
 
+// Bulk feed mode: with IMPACT_FEED_<LANE>_URL set (or --feed), prices come from
+// Impact's full catalog file instead of one Catalogs API call per event, so the
+// 3,600/hour API quota is not spent. If the feed cannot be fetched or parsed the
+// lane falls back to the API path rather than going stale.
+function feedLane(slug) {
+  return String(slug).toUpperCase().replace(/[^A-Z0-9]+/g, "_");
+}
+
+async function feedDeps(options, env = process.env) {
+  const config = providerConfig(options.provider);
+  const lane = feedLane(config.slug);
+  // Short aliases: IMPACT_FEED_TN_FTP_HOST/USER/PASS (+ optional _PATH) and the
+  // SH_ twin, for credentials saved as host, user and password separately.
+  const short = config.slug === "ticketnetwork" ? "TN" : config.slug === "stubhub-international" ? "SH" : "";
+  const laneEnv = short && env[`IMPACT_FEED_${short}_FTP_HOST`]
+    ? { ...env, [`IMPACT_FEED_${lane}_USER`]: env[`IMPACT_FEED_${short}_FTP_USER`], [`IMPACT_FEED_${lane}_PASS`]: env[`IMPACT_FEED_${short}_FTP_PASS`] }
+    : env;
+  let source = options.feed || env[`IMPACT_FEED_${lane}_URL`] || "";
+  if (!source && short && env[`IMPACT_FEED_${short}_FTP_HOST`]) {
+    const host = env[`IMPACT_FEED_${short}_FTP_HOST`].replace(/^ftp:\/\//i, "").replace(/\/+$/, "");
+    const dir = (env[`IMPACT_FEED_${short}_FTP_PATH`] || "").replace(/^\/+/, "");
+    source = `ftp://${host}/${dir}`;
+  }
+  if (!source) return {};
+  try {
+    const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog_IR" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog_IR" };
+    const items = await loadFeed(source, { env: laneEnv, lane, hints });
+    if (items.size === 0) throw new Error("feed held no products");
+    console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
+    options.feedMode = true;
+    return {
+      async fetchArtistCatalog(cfg, externalId) {
+        const item = items.get(String(externalId));
+        return { ok: true, candidates: item ? productCandidates(cfg, item, "") : [] };
+      }
+    };
+  } catch (error) {
+    console.error(`::warning::${config.slug}: bulk feed unavailable (${error.message}); falling back to Catalogs API lookups`);
+    return {};
+  }
+}
+
 async function main() {
   const options = parseArgs(process.argv.slice(2));
   if (options.help) return console.log(`Usage: node scripts/snapshot-impact-marketplace-prices.mjs --provider <${Object.keys(PROVIDERS).join("|")}> [--apply] [--json] [--within-hours <n>] [--priority]`);
   if (options.selfTest) return console.log(`Impact catalog price snapshot self-test passed (${await selfTest()} checks).`);
   if (!options.provider) throw new Error("--provider is required");
-  const summary = await run(options);
+  const summary = await run(options, await feedDeps(options));
   console.log(options.json ? JSON.stringify(summary, null, 2) : `${summary.provider} ${summary.mode}: ${summary.eligible} eligible, ${summary.usable} usable, ${summary.written} written, ${summary.failed} failed.`);
   // Keep warning annotations on stderr so --json stays one JSON document.
   if (summary.checks_error) console.error(`::warning::${summary.provider} price-check record not written: ${summary.checks_error.replace(/\s+/g, " ")}`);

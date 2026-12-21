@@ -1137,7 +1137,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvK1a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "seatgeek_url": "https://seatgeek.com/dinosaur-jr-tickets/brooklyn-new-york-brooklyn-steel-2027-02-11-8-pm/concert/18540431",
-    "vividseats_url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "last_verified_at": "2026-11-07",
@@ -1159,11 +1159,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7492601,
-        "url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
-        "verified": true,
-        "last_verified_at": "2026-12-16",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -1176,7 +1176,7 @@
         "event_id": "8354481",
         "url": "https://www.ticketnetwork.com/en/p/8354481",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1190,7 +1190,7 @@
         "event_id": "107691025",
         "url": "https://www.stubhub.ie/dinosaur-jr-brooklyn-tickets-2-11-2027/event/107691025",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1240,7 +1240,7 @@
         "event_id": 7492603,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-12-2027--concerts-rock/production/7492603",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1287,14 +1287,14 @@
         "event_id": 18540432,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/silver-spring-maryland-the-fillmore-silver-spring-2027-02-16-8-pm/concert/18540432",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7492607,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-silver-spring-the-fillmore-silver-spring-2-16-2027--concerts-rock/production/7492607",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1308,7 +1308,7 @@
         "event_id": "8244704",
         "url": "https://www.ticketnetwork.com/en/p/8244704",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1368,7 +1368,7 @@
         "event_id": 18540443,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/orlando-florida-the-plaza-live-2027-02-23-7-30-pm/concert/18540443",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1389,7 +1389,7 @@
         "event_id": "8256068",
         "url": "https://www.ticketnetwork.com/en/p/8256068",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1438,7 +1438,7 @@
         "event_id": 18540444,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/athens-georgia-georgia-theatre-2027-02-25-7-pm/concert/18540444",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1492,7 +1492,7 @@
         "event_id": 18540445,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/nashville-tennessee-brooklyn-bowl-nashville-2027-02-26-8-pm/concert/18540445",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1513,7 +1513,7 @@
         "event_id": "8239819",
         "url": "https://www.ticketnetwork.com/en/p/8239819",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1594,7 +1594,7 @@
         "event_id": "8240020",
         "url": "https://www.ticketnetwork.com/en/p/8240020",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1654,7 +1654,7 @@
         "event_id": 18540453,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/minneapolis-minnesota-first-avenue-minneapolis-2027-03-04-8-pm/concert/18540453",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1715,7 +1715,7 @@
         "event_id": 7492664,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-chicago-vic-theatre-3-5-2027--concerts-rock/production/7492664",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1729,7 +1729,7 @@
         "event_id": "8245942",
         "url": "https://www.ticketnetwork.com/en/p/8245942",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1778,14 +1778,14 @@
         "event_id": 18540457,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/toronto-canada-the-danforth-music-hall-2027-03-07-7-pm/concert/18540457",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7492671,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-toronto-the-danforth-music-hall-3-7-2027--concerts-rock/production/7492671",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1839,14 +1839,14 @@
         "event_id": 18540462,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/boston-massachusetts-citizens-house-of-blues-boston-2027-03-13-7-pm/concert/18540462",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7491258,
         "url": "https://www.vividseats.com/dinosaur-jr-tickets-boston-citizens-house-of-blues-boston-3-13-2027/production/7491258",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1860,7 +1860,7 @@
         "event_id": "8239627",
         "url": "https://www.ticketnetwork.com/en/p/8239627",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1874,7 +1874,7 @@
         "event_id": "107690148",
         "url": "https://www.stubhub.ie/dinosaur-jr-boston-tickets-3-13-2027/event/107690148",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1941,7 +1941,7 @@
         "event_id": "8326607",
         "url": "https://www.ticketnetwork.com/en/p/8326607",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2108,7 +2108,7 @@
         "event_id": 18540442,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/saint-petersburg-florida-jannus-live-2027-02-20-8-pm/concert/18540442",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2129,7 +2129,7 @@
         "event_id": "8412644",
         "url": "https://www.ticketnetwork.com/en/p/8412644",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2178,7 +2178,7 @@
         "event_id": 18540455,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/detroit-michigan-the-majestic-theatre-mi-2027-03-06-7-pm/concert/18540455",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2199,7 +2199,7 @@
         "event_id": "8428572",
         "url": "https://www.ticketnetwork.com/en/p/8428572",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2240,7 +2240,7 @@
         "event_id": 18540452,
         "url": "https://seatgeek.com/dinosaur-jr-tickets/kansas-city-missouri-the-truman-2027-03-02-8-pm/concert/18540452",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2261,7 +2261,7 @@
         "event_id": "8400722",
         "url": "https://www.ticketnetwork.com/en/p/8400722",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

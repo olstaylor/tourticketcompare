@@ -652,8 +652,8 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAea_K",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea_K",
-    "seatgeek_url": "https://seatgeek.com/a-boogie-wit-da-hoodie-tickets/hartford-connecticut-peoplesbank-arena-2026-12-19-8-pm/concert/18639406",
-    "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-hartford-peoplesbank-arena-12-19-2026/production/7620829",
+    "seatgeek_url": "",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea_K",
     "last_verified_at": null,
@@ -668,18 +668,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18639406,
-        "url": "https://seatgeek.com/a-boogie-wit-da-hoodie-tickets/hartford-connecticut-peoplesbank-arena-2026-12-19-8-pm/concert/18639406",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7620829,
-        "url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-hartford-peoplesbank-arena-12-19-2026/production/7620829",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -696,18 +696,18 @@
         "availability_status": "listed"
       },
       "ticketnetwork": {
-        "event_id": "8293968",
-        "url": "https://www.ticketnetwork.com/en/p/8293968",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAea_K",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8293968/A-Boogie-Wit-Da-Hoodie-tickets-Sat-Dec-19-2026-PeoplesBank-Arena",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8293968"
+    "ticketnetwork_url": ""
   },
   {
     "id": "tm-a-boogie-wit-da-hoodie-2026-new-york-k7vgf_p5e9_go",
@@ -816,14 +816,14 @@
         "event_id": "107680811",
         "url": "https://www.stubhub.ie/a-boogie-wit-da-hoodie-tickets-london-the-o2-arena-27-1-2027/event/107680811",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8367044",
         "url": "https://www.ticketnetwork.com/en/p/8367044",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -851,7 +851,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-29T18:30:00Z",
+    "datetime_iso": "2027-01-29T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "37006564DCC367A9",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-29-01-2027/event/37006564DCC367A9",
@@ -859,7 +859,7 @@
     "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-1-29-2027/production/7832747",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-29-01-2027/event/37006564DCC367A9",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -895,7 +895,7 @@
         "event_id": "8361500",
         "url": "https://www.ticketnetwork.com/en/p/8361500",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -909,7 +909,7 @@
         "event_id": "107680659",
         "url": "https://www.stubhub.ie/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-29-1-2027/event/107680659",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -933,7 +933,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-31T18:30:00Z",
+    "datetime_iso": "2027-01-31T18:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "3700656CADFB8D1C",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-31-01-2027/event/3700656CADFB8D1C",
@@ -941,7 +941,7 @@
     "vividseats_url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-1-31-2027/production/7866017",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-manchester-31-01-2027/event/3700656CADFB8D1C",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -977,7 +977,7 @@
         "event_id": "107683569",
         "url": "https://www.stubhub.ie/a-boogie-wit-da-hoodie-tickets-manchester-co-op-live-31-1-2027/event/107683569",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1029,7 +1029,7 @@
         "event_id": 7884810,
         "url": "https://www.vividseats.com/a-boogie-wit-da-hoodie-tickets-london-ovo-arena-wembley-2-2-2027/production/7884810",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1043,7 +1043,7 @@
         "event_id": "107682615",
         "url": "https://www.stubhub.ie/a-boogie-wit-da-hoodie-tickets-london-ovo-arena-wembley-2-2-2027/event/107682615",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },

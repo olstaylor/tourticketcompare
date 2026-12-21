@@ -4,7 +4,7 @@ seo_title: "Shania Twain tickets by city"
 description: "Lowest listed prices for six of seven Shania Twain dates, by city, as captured on two ticket sites on 2026-11-06, with links to compare your own date."
 summary: "Captured listings for Scarborough, Glasgow, Cardiff, Exeter, Dublin, Belfast and Woodstock. Six of the seven dates had a captured price on at least one of the two sites."
 date: 2026-11-06
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [shania-twain]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

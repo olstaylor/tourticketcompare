@@ -141,7 +141,9 @@ const METROS = new Map([
   ["belmont park", ["elmont"]], ["wisconsin dells", ["lake delton"]], ["west valley city", ["salt lake city"]],
   ["the woodlands", ["spring"]], ["stevenage", ["knebworth"]], ["south bend", ["notre dame"]],
   ["forest brussels", ["brussels", "bruxelles"]], ["praha 9", ["prague"]], ["praha", ["prague"]],
-  ["milton", ["brisbane"]], ["millvale", ["pittsburgh"]], ["co meath", ["meath"]]
+  ["milton", ["brisbane"]], ["millvale", ["pittsburgh"]], ["co meath", ["meath"]],
+  // Added 2026-12-19: Ticketmaster uses the Italian "Milano"; TicketNetwork prints "Milan" (aespa and Cage The Elephant, Unipol Dome / Fabrique).
+  ["milano", ["milan"]]
 ]);
 
 // "Saint Louis" and "St. Louis" are one city; sellers use either.
@@ -981,6 +983,7 @@ async function selfTest() {
     ["Harry Styles Marvel Stadium 740 Bourke Street Melbourne Victoria", "Docklands", true],
     ["Oasis Allianz Arena Werner-Heisenberg-Allee 25 München Bavaria", "Munich", true],
     ["Revolution Live 200 West Broward Blvd Fort Lauderdale Florida", "Ft Lauderdale", true],
+    ["Aespa Unipol Dome Via Romualdo Bonfadini 148 Rogoredo Milan", "Milano", true],
     ["Doja Cat Xfinity Mobile Arena Philadelphia Pennsylvania", "Boston", false],
     ["Nickelback O2 Arena Prague", "London", false]
   ];

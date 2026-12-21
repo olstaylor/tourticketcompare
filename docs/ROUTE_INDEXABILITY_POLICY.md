@@ -169,7 +169,7 @@ their data gates say (`CITY_SEARCH_HOLDOUT_SLUGS`, reason
 `owner_search_holdout`). They had no Search Console impressions from September
 to December in any held export and no seller clicks since 1 Sep. The pages stay
 reachable. The list is frozen: adding or releasing a city needs the owner's OK
-in a reviewed PR. A matching venue holdout of 98 pages (`VENUE_SEARCH_HOLDOUT_SLUGS`, owner decision 2026-12-09) follows the same rule; two venues with seller clicks after 5 Dec were left out.
+in a reviewed PR. A matching venue holdout of 98 pages (`VENUE_SEARCH_HOLDOUT_SLUGS`, owner decision 2026-12-09) follows the same rule; two venues with seller clicks after 5 Dec were left out. An artist-city holdout of 155 pages (`ARTIST_CITY_SEARCH_HOLDOUT_KEYS`, keys `<artist>/<city>`, owner decision 2026-12-19 after his Google quality checklist) follows the same rule: 0 or 1 Search Console impressions in the 3 months to 12 Dec and no seller clicks from 1 Sep to 19 Dec. A presale holdout of 18 artists (`PRESALE_SEARCH_HOLDOUT_SLUGS`, owner decision 2026-12-19) follows the same rule: 0 or 1 impressions in the 3 months to 12 Dec, no seller clicks 1 Sep to 19 Dec. A price-guide holdout of 4 guides (`PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS`, owner decision 2026-12-19) follows the same rule, limited to guides with two-seller prices on fewer than 3 dates.
 
 Which pages the requirement currently excludes moves with the calendar and is
 not recorded here — see `PROJECT_STATUS.md` for the live route surface and
@@ -379,7 +379,12 @@ it is the precise leaf while the thin city page stays out of the index.
 3. its stable key (16 hex digits, never the readable slug) is in a frozen
    cohort: the 30 `EVENT_INDEXING_PILOT_KEYS` or a staged batch in
    `EVENT_INDEXING_BATCHES` (together `EVENT_INDEXED_COHORT_KEYS`);
-4. the request is on the canonical host (`isIndexableOrigin`). Cloudflare
+4. its key is not in the owner search holdout (`EVENT_SEARCH_HOLDOUT_KEYS`,
+   `functions/_event-search-holdout.js`, owner decision 2026-12-20: 493 cohort
+   events with 0 or 1 Search Console impressions in the 3 months to 12 Dec and no
+   seller clicks 1 Sep to 19 Dec). The holdout only withholds cohort keys; it
+   never adds, swaps or regenerates one, and changes need the owner's OK;
+5. the request is on the canonical host (`isIndexableOrigin`). Cloudflare
    Pages previews receive the same `[vars]`, but a `*.pages.dev` host never
    activates the pilot: every event page there stays `noindex,follow`, the
    events sitemap is empty and parent nodes keep `#show-<id>`.

@@ -914,7 +914,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-02-17T19:30:00Z",
+    "datetime_iso": "2027-02-17T18:00:00Z",
     "tour_name": "Music, Fashion, Film Tour",
     "ticketmaster_event_id": "37006527D42C5C65",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-manchester-17-02-2027/event/37006527D42C5C65",
@@ -922,7 +922,7 @@
     "vividseats_url": "https://www.vividseats.com/charli-xcx-tickets-manchester-co-op-live-2-17-2027--concerts-pop/production/7546088",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/charli-xcx-music-fashion-film-tour-manchester-17-02-2027/event/37006527D42C5C65",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -944,7 +944,7 @@
         "event_id": 7546088,
         "url": "https://www.vividseats.com/charli-xcx-tickets-manchester-co-op-live-2-17-2027--concerts-pop/production/7546088",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -958,7 +958,7 @@
         "event_id": "8259353",
         "url": "https://www.ticketnetwork.com/en/p/8259353",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -972,7 +972,7 @@
         "event_id": "107668439",
         "url": "https://www.stubhub.ie/charli-xcx-tickets-manchester-co-op-live-17-2-2027/event/107668439",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1026,7 +1026,7 @@
         "event_id": 7552863,
         "url": "https://www.vividseats.com/charli-xcx-tickets-london-the-o2---london-2-19-2027--concerts-pop/production/7552863",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1040,14 +1040,14 @@
         "event_id": "107668441",
         "url": "https://www.stubhub.ie/charli-xcx-tickets-london-the-o2-arena-19-2-2027/event/107668441",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8267813",
         "url": "https://www.ticketnetwork.com/en/p/8267813",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1104,7 +1104,7 @@
         "event_id": 7577279,
         "url": "https://www.vividseats.com/charli-xcx-tickets-london-the-o2---london-2-20-2027/production/7577279",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1118,14 +1118,14 @@
         "event_id": "107669390",
         "url": "https://www.stubhub.ie/charli-xcx-tickets-london-the-o2-arena-20-2-2027/event/107669390",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8272391",
         "url": "https://www.ticketnetwork.com/en/p/8272391",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1196,7 +1196,7 @@
         "event_id": "8267859",
         "url": "https://www.ticketnetwork.com/en/p/8267859",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1210,7 +1210,7 @@
         "event_id": "107666206",
         "url": "https://www.stubhub.ie/charli-xcx-tickets-amsterdam-ziggo-dome-22-2-2027/event/107666206",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1343,7 +1343,7 @@
         "event_id": 7552865,
         "url": "https://www.vividseats.com/charli-xcx-tickets-glasgow-ovo-hydro-2-15-2027--concerts-pop/production/7552865",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1357,14 +1357,14 @@
         "event_id": "8267812",
         "url": "https://www.ticketnetwork.com/en/p/8267812",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107668440",
         "url": "https://www.stubhub.ie/charli-xcx-tickets-glasgow-ovo-hydro-arena-glasgow-15-2-2027/event/107668440",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },

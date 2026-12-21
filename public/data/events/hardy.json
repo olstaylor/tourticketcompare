@@ -51,7 +51,7 @@
         "event_id": "107685966",
         "url": "https://www.stubhub.ie/hardy-tickets-london-o2-shepherd-s-bush-empire-8-4-2027/event/107685966",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -118,7 +118,7 @@
         "event_id": "107685967",
         "url": "https://www.stubhub.ie/hardy-tickets-manchester-o2-ritz-manchester-9-4-2027/event/107685967",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -244,7 +244,7 @@
         "event_id": "107685969",
         "url": "https://www.stubhub.ie/hardy-tickets-belfast-limelight-belfast-13-4-2027/event/107685969",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -269,8 +269,8 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAI0a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
-    "seatgeek_url": "",
-    "vividseats_url": "",
+    "seatgeek_url": "https://seatgeek.com/hardy-tickets/laughlin-nevada-laughlin-event-center-2027-05-08-7-pm/concert/19004446",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-laughlin-laughlin-event-center-at-edgewater-hotel-casino-5-8-2027/production/7956552",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI0a",
     "last_verified_at": null,
@@ -285,18 +285,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19004446,
+        "url": "https://seatgeek.com/hardy-tickets/laughlin-nevada-laughlin-event-center-2027-05-08-7-pm/concert/19004446",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956552,
+        "url": "https://www.vividseats.com/hardy-tickets-laughlin-laughlin-event-center-at-edgewater-hotel-casino-5-8-2027/production/7956552",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -304,10 +304,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407535",
+        "url": "https://www.ticketnetwork.com/en/p/8407535",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI0a",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407535"
   }
 ]

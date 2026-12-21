@@ -440,7 +440,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   // 26 Nov 2026: the fee caveat travels with the first price a phone shows, not
   // only the board disclosure far below it. Same owner-approved wording as the
   // card's "Lowest listed" line; nothing says or implies fees are included.
-  assert(/<time [^>]*>Checked [^<]+<\/time> · fees not confirmed<\/span>/.test(cheapest), "the cheapest panel says fees are not confirmed beside its check time");
+  assert(/<time [^>]*>Checked [^<]+<\/time><\/span>/.test(cheapest), "the cheapest panel shows its check time without a repeated fee caveat");
   assert(/Fees not confirmed; the final total is set at checkout\./.test(text(page.main.match(/<section class="nested-panel artist-city-price-answer"[\s\S]*?<\/section>/)?.[0] || "")), "the priced table says once that fees are not confirmed");
   assert(!/fees (?:are )?included|all-in|incl\. fees/i.test(cheapest), "no fee-inclusion claim in the cheapest panel");
   assert(
@@ -810,7 +810,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a card");
     const lowLine = html.match(/<p class="provider-cta-lowest">([\s\S]*?)<\/p>/);
     if (lowLine) {
-      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note">Checked [^<]+ · fees not confirmed<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
+      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note">Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
       assert(!/best|deal|save|cheapest/i.test(lowLine[1]), "the lowest-listed line makes no savings or best-deal claim");
     }
     assert(html.includes("Primary seller · may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");

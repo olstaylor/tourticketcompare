@@ -38,7 +38,12 @@ export const MAX_PER_WEEK = 10;
 export const AUTO_PROMOTE_PAUSED = false;
 export const RESUME_FROM = "2026-12-17";
 export const isPaused = (today) => AUTO_PROMOTE_PAUSED || today < RESUME_FROM;
-const caps = () => [MAX_PER_DAY, MAX_PER_WEEK];
+// Owner quality checklist 2026-12-19 ("don't auto publish at scale", "brand and links first,
+// content output gradual"): from 20 Dec at most 1 a day and 3 a rolling week. Review 15 Jan.
+export const SLOW_FROM = "2026-12-20";
+export const SLOW_PER_DAY = 1;
+export const SLOW_PER_WEEK = 3;
+const caps = (today) => (today >= SLOW_FROM ? [SLOW_PER_DAY, SLOW_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
 const PLACEHOLDER = /\[OWNER COPY|placeholder|lorem|tbd|todo|example\.com/i;
@@ -93,7 +98,7 @@ export function shellProblems(record, catalog) {
   return problems;
 }
 
-/** How many more auto promotions today's run may make (2/day, 10/rolling week, owner decision 2026-12-15; was 3/21 from 2026-11-21, 12/84 from 2026-11-06). */
+/** How many more auto promotions today's run may make (1/day, 3/rolling week from 2026-12-20; 2/day, 10/rolling week, owner decision 2026-12-15; was 3/21 from 2026-11-21, 12/84 from 2026-11-06). */
 export function remainingQuota(artists, today) {
   const since = (days) => new Date(Date.parse(`${today}T00:00:00Z`) - days * 86400000).toISOString().slice(0, 10);
   const auto = artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at);
@@ -236,7 +241,9 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
   // Split cap: a pool keeps its turn until one of its candidates is promoted, then the
   // turn passes to the other pool; an empty pool hands its turn over.
   const { commercial, requests } = pools(rows);
-  let turn = 0;
+  // With one slot a day the pools alternate across runs: an even count of past auto
+  // promotions starts with the commercial pool, an odd count with the request pool.
+  let turn = data.artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at).length % 2;
   while (quota > 0 && (commercial.length || requests.length)) {
     const queue = [commercial, requests][turn].length ? [commercial, requests][turn] : [commercial, requests][1 - turn];
     if (tryPromote(queue.shift())) { quota -= 1; turn = 1 - turn; }
@@ -373,6 +380,14 @@ async function selfTest() {
   const asked3 = scored("asked-three", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 1 }, { requested: true });
   const retry = planRun({ artists: [asked, asked3, small, big] }, data(), "2026-12-17", recap(asked3, small, big));
   check(retry.promoted.map((p) => p.slug).join() === "big,asked-three" && retry.held.some((h) => h.slug === "asked" && !/cap reached/.test(h.reasons[0])) && retry.held.some((h) => h.slug === "small" && /cap reached/.test(h.reasons[0])), "a request that fails recapture passes its slot to the next request, not to a commercial candidate");
+  const slow = planRun({ artists: [asked, small, big] }, data(), "2026-12-20", recap(asked, small, big));
+  check(slow.promoted.map((p) => p.slug).join() === "big" && remainingQuota([], "2026-12-20") === 1, "from 20 Dec: 1 a day");
+  const slowWeek = [{ slug: "a", promotion_source: "auto", auto_promoted_at: "2026-12-20" }, { slug: "b", promotion_source: "auto", auto_promoted_at: "2026-12-21" }, { slug: "c", promotion_source: "auto", auto_promoted_at: "2026-12-22" }];
+  check(remainingQuota(slowWeek, "2026-12-23") === 0 && remainingQuota(slowWeek, "2026-12-27") === 1, "from 20 Dec: 3 a rolling week");
+  const oddData = data();
+  oddData.artists.push({ slug: "earlier", promotion_source: "auto", auto_promoted_at: "2026-12-20" });
+  const nextDay = planRun({ artists: [asked, small, big] }, oddData, "2026-12-21", recap(asked, small, big));
+  check(nextDay.promoted.map((p) => p.slug).join() === "asked", "after a commercial pick, the next run's slot goes to the oldest request");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");
@@ -384,7 +399,7 @@ async function selfTest() {
   check((await attachTourNews(rowsForNews, async () => { throw new Error("down"); })) === 0, "a feed outage changes nothing");
   const ranked = planRun({ artists: [small, euro, big] }, data(), "2026-12-17", recap(small, euro, big));
   check(ranked.promoted.map((p) => p.slug).join() === "big,euro" && ranked.held[0]?.slug === "small" && /cap/.test(ranked.held[0].reasons[0]), "the cap goes to the two best-scoring artists");
-  check(remainingQuota([], "2026-12-17") === 2 && remainingQuota([], "2027-03-01") === 2, "2 per day, with no scheduled raise");
+  check(remainingQuota([], "2026-12-17") === 2 && remainingQuota([], "2027-03-01") === 1, "2 per day until 20 Dec, then 1, with no scheduled raise");
   check(shellRecords(row("x", { ticketmaster: { genre: "Undefined" } }), "t").catalogArtist.factual_summary.startsWith("X is listed by Ticketmaster."), "a catch-all genre is not stated");
   for (const f of failures) console.error(`  FAIL ${f}`);
   console.log(`[auto-promote] self-test: ${failures.length ? `${failures.length} failure(s)` : "all assertions passed"}`);

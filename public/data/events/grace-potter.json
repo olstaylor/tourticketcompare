@@ -143,7 +143,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAk__",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk__",
     "seatgeek_url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/rutland-vermont-paramount-theatre-vt-2027-01-14-7-30-pm/concert/18755494",
-    "vividseats_url": "https://www.vividseats.com/grace-potter-tickets-rutland-paramount-theatre-rutland-1-14-2027/production/7849358",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk__",
     "last_verified_at": "2026-11-20",
@@ -165,11 +165,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7849358,
-        "url": "https://www.vividseats.com/grace-potter-tickets-rutland-paramount-theatre-rutland-1-14-2027/production/7849358",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -236,7 +236,7 @@
         "event_id": "8364352",
         "url": "https://www.ticketnetwork.com/en/p/8364352",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -313,7 +313,7 @@
         "event_id": "8364354",
         "url": "https://www.ticketnetwork.com/en/p/8364354",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -327,7 +327,7 @@
         "event_id": "107681669",
         "url": "https://www.stubhub.ie/grace-potter-boston-tickets-1-16-2027/event/107681669",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -402,7 +402,7 @@
         "event_id": "8362099",
         "url": "https://www.ticketnetwork.com/en/p/8362099",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -472,7 +472,7 @@
         "event_id": "8364356",
         "url": "https://www.ticketnetwork.com/en/p/8364356",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -552,7 +552,7 @@
         "event_id": "8364358",
         "url": "https://www.ticketnetwork.com/en/p/8364358",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -566,7 +566,7 @@
         "event_id": "107681686",
         "url": "https://www.stubhub.ie/grace-potter-rochester-tickets-1-21-2027/event/107681686",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -637,7 +637,7 @@
         "event_id": "8370363",
         "url": "https://www.ticketnetwork.com/en/p/8370363",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -707,7 +707,7 @@
         "event_id": "8364360",
         "url": "https://www.ticketnetwork.com/en/p/8364360",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -721,7 +721,7 @@
         "event_id": "107681729",
         "url": "https://www.stubhub.ie/grace-potter-new-york-tickets-1-23-2027/event/107681729",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -795,7 +795,7 @@
         "event_id": "8365698",
         "url": "https://www.ticketnetwork.com/en/p/8365698",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -865,7 +865,7 @@
         "event_id": "8364362",
         "url": "https://www.ticketnetwork.com/en/p/8364362",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -945,7 +945,7 @@
         "event_id": "8364363",
         "url": "https://www.ticketnetwork.com/en/p/8364363",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1025,7 +1025,7 @@
         "event_id": "8365891",
         "url": "https://www.ticketnetwork.com/en/p/8365891",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1095,7 +1095,7 @@
         "event_id": "8364364",
         "url": "https://www.ticketnetwork.com/en/p/8364364",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1109,7 +1109,7 @@
         "event_id": "107681695",
         "url": "https://www.stubhub.ie/grace-potter-washington-tickets-1-30-2027/event/107681695",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1181,7 +1181,7 @@
         "event_id": "8369702",
         "url": "https://www.ticketnetwork.com/en/p/8369702",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1251,7 +1251,7 @@
         "event_id": "8364365",
         "url": "https://www.ticketnetwork.com/en/p/8364365",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1332,14 +1332,14 @@
         "event_id": "107681673",
         "url": "https://www.stubhub.ie/grace-potter-saint-louis-tickets-2-4-2027/event/107681673",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8364367",
         "url": "https://www.ticketnetwork.com/en/p/8364367",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1421,7 +1421,7 @@
         "event_id": "8364369",
         "url": "https://www.ticketnetwork.com/en/p/8364369",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1502,7 +1502,7 @@
         "event_id": "8364371",
         "url": "https://www.ticketnetwork.com/en/p/8364371",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1516,7 +1516,7 @@
         "event_id": "107681678",
         "url": "https://www.stubhub.ie/grace-potter-cincinnati-tickets-2-6-2027/event/107681678",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1591,7 +1591,7 @@
         "event_id": "8364952",
         "url": "https://www.ticketnetwork.com/en/p/8364952",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1661,7 +1661,7 @@
         "event_id": "8368923",
         "url": "https://www.ticketnetwork.com/en/p/8368923",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1731,7 +1731,7 @@
         "event_id": "8369025",
         "url": "https://www.ticketnetwork.com/en/p/8369025",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1801,7 +1801,7 @@
         "event_id": "8366153",
         "url": "https://www.ticketnetwork.com/en/p/8366153",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1871,7 +1871,7 @@
         "event_id": "8364372",
         "url": "https://www.ticketnetwork.com/en/p/8364372",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1885,7 +1885,7 @@
         "event_id": "107681712",
         "url": "https://www.stubhub.ie/grace-potter-des-moines-tickets-2-13-2027/event/107681712",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1936,7 +1936,7 @@
         "event_id": 18755537,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/kansas-city-missouri-the-truman-2027-02-25-8-pm/concert/18755537",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1957,7 +1957,7 @@
         "event_id": "8366185",
         "url": "https://www.ticketnetwork.com/en/p/8366185",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2006,7 +2006,7 @@
         "event_id": 18755538,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/omaha-nebraska-slowdown-2027-02-26-7-30-pm/concert/18755538",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2027,7 +2027,7 @@
         "event_id": "8366368",
         "url": "https://www.ticketnetwork.com/en/p/8366368",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2076,7 +2076,7 @@
         "event_id": 18755540,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/denver-colorado-fillmore-auditorium-denver-2027-02-27-7-30-pm/concert/18755540",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2097,7 +2097,7 @@
         "event_id": "8364374",
         "url": "https://www.ticketnetwork.com/en/p/8364374",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2111,7 +2111,7 @@
         "event_id": "107681710",
         "url": "https://www.stubhub.ie/grace-potter-denver-tickets-2-27-2027/event/107681710",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2170,7 +2170,7 @@
         "event_id": 18755545,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/aspen-colorado-belly-up-aspen-2027-03-01-7-30-pm/concert/18755545",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2191,7 +2191,7 @@
         "event_id": "8370342",
         "url": "https://www.ticketnetwork.com/en/p/8370342",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2240,7 +2240,7 @@
         "event_id": 18755547,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/santa-fe-new-mexico-lensic-performing-arts-center-2027-03-02-7-30-pm/concert/18755547",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2268,7 +2268,7 @@
         "event_id": "8380607",
         "url": "https://www.ticketnetwork.com/en/p/8380607",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2310,7 +2310,7 @@
         "event_id": 18755548,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/tucson-arizona-rialto-theatre-2027-03-04-8-pm/concert/18755548",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2331,7 +2331,7 @@
         "event_id": "8364375",
         "url": "https://www.ticketnetwork.com/en/p/8364375",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2388,7 +2388,7 @@
         "event_id": 18755549,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/del-mar-california-the-sound-del-mar-2027-03-05-8-pm/concert/18755549",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2409,7 +2409,7 @@
         "event_id": "8364377",
         "url": "https://www.ticketnetwork.com/en/p/8364377",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2458,7 +2458,7 @@
         "event_id": 18755550,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/las-vegas-nevada-the-stage-at-zouk-2027-03-06-7-30-pm/concert/18755550",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2479,7 +2479,7 @@
         "event_id": "8364379",
         "url": "https://www.ticketnetwork.com/en/p/8364379",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2529,7 +2529,7 @@
         "event_id": 18755552,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/phoenix-arizona-the-van-buren-2027-03-07-7-30-pm/concert/18755552",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2550,7 +2550,7 @@
         "event_id": "8364381",
         "url": "https://www.ticketnetwork.com/en/p/8364381",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2564,7 +2564,7 @@
         "event_id": "107681702",
         "url": "https://www.stubhub.ie/grace-potter-phoenix-tickets-3-7-2027/event/107681702",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2622,7 +2622,7 @@
         "event_id": 18755558,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/claremont-california-bridges-auditorium-2027-03-09-7-pm/concert/18755558",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2676,7 +2676,7 @@
         "event_id": 18755559,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/monterey-california-golden-state-theatre-2027-03-10-7-30-pm/concert/18755559",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2697,7 +2697,7 @@
         "event_id": "8365992",
         "url": "https://www.ticketnetwork.com/en/p/8365992",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2746,7 +2746,7 @@
         "event_id": 18755560,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/san-francisco-california-the-fillmore-san-francisco-2027-03-11-8-pm/concert/18755560",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2767,7 +2767,7 @@
         "event_id": "8364383",
         "url": "https://www.ticketnetwork.com/en/p/8364383",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2781,7 +2781,7 @@
         "event_id": "107681684",
         "url": "https://www.stubhub.ie/grace-potter-san-francisco-tickets-3-11-2027/event/107681684",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2839,7 +2839,7 @@
         "event_id": 18755562,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/napa-california-uptown-theatre-napa-2027-03-13-7-pm/concert/18755562",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2860,7 +2860,7 @@
         "event_id": "8364386",
         "url": "https://www.ticketnetwork.com/en/p/8364386",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2874,7 +2874,7 @@
         "event_id": "107681687",
         "url": "https://www.stubhub.ie/grace-potter-napa-tickets-3-13-2027/event/107681687",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2946,7 +2946,7 @@
         "event_id": "8369472",
         "url": "https://www.ticketnetwork.com/en/p/8369472",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2995,7 +2995,7 @@
         "event_id": 18755570,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/boise-idaho-treefort-music-hall-2027-03-16-7-30-pm/concert/18755570",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3016,7 +3016,7 @@
         "event_id": "8382907",
         "url": "https://www.ticketnetwork.com/en/p/8382907",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3065,7 +3065,7 @@
         "event_id": 18755571,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/jackson-wyoming-jackson-hole-center-for-the-arts-2-2027-03-17-7-30-pm/concert/18755571",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3119,7 +3119,7 @@
         "event_id": 18755572,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/salt-lake-city-utah-rockwell-at-the-complex-2027-03-19-7-30-pm/concert/18755572",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3140,7 +3140,7 @@
         "event_id": "8366186",
         "url": "https://www.ticketnetwork.com/en/p/8366186",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3189,7 +3189,7 @@
         "event_id": 18755573,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/bozeman-montana-the-elm-1-2027-03-20-8-pm/concert/18755573",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3210,7 +3210,7 @@
         "event_id": "8364387",
         "url": "https://www.ticketnetwork.com/en/p/8364387",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3267,7 +3267,7 @@
         "event_id": 18755574,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/missoula-montana-the-wilma-theatre-mt-2027-03-21-7-pm/concert/18755574",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3288,7 +3288,7 @@
         "event_id": "8364388",
         "url": "https://www.ticketnetwork.com/en/p/8364388",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3348,7 +3348,7 @@
         "event_id": 18755575,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/spokane-washington-knitting-factory-spokane-2027-03-22-7-30-pm/concert/18755575",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3369,7 +3369,7 @@
         "event_id": "8364389",
         "url": "https://www.ticketnetwork.com/en/p/8364389",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3425,7 +3425,7 @@
         "event_id": 18755582,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/medford-oregon-holly-theatre-2027-03-24-7-30-pm/concert/18755582",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3446,7 +3446,7 @@
         "event_id": "8370569",
         "url": "https://www.ticketnetwork.com/en/p/8370569",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3495,7 +3495,7 @@
         "event_id": 18755583,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/eugene-oregon-mcdonald-theatre-2027-03-25-7-30-pm/concert/18755583",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3516,7 +3516,7 @@
         "event_id": "8365313",
         "url": "https://www.ticketnetwork.com/en/p/8365313",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3565,7 +3565,7 @@
         "event_id": 18755584,
         "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/portland-oregon-mcmenamins-crystal-ballroom-2027-03-26-7-30-pm/concert/18755584",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3586,7 +3586,7 @@
         "event_id": "8364773",
         "url": "https://www.ticketnetwork.com/en/p/8364773",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3656,7 +3656,7 @@
         "event_id": "8366328",
         "url": "https://www.ticketnetwork.com/en/p/8366328",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

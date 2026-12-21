@@ -795,7 +795,7 @@
         "event_id": "7756385",
         "url": "https://www.ticketnetwork.com/en/p/7756385",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -809,7 +809,7 @@
         "event_id": "107122089",
         "url": "https://www.stubhub.ie/rush-tickets-amsterdam-ziggo-dome-23-2-2027/event/107122089",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -876,7 +876,7 @@
         "event_id": "7796479",
         "url": "https://www.ticketnetwork.com/en/p/7796479",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -890,7 +890,7 @@
         "event_id": "107120105",
         "url": "https://www.stubhub.ie/rush-tickets-glasgow-ovo-hydro-arena-glasgow-8-3-2027/event/107120105",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -959,7 +959,7 @@
         "event_id": "7796480",
         "url": "https://www.ticketnetwork.com/en/p/7796480",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -998,7 +998,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-12T19:30:00Z",
+    "datetime_iso": "2027-03-12T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006452D9F0B088",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
@@ -1006,7 +1006,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-12-2027--concerts-rock/production/6698884",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-12-03-2027/event/37006452D9F0B088",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1042,7 +1042,7 @@
         "event_id": "7752300",
         "url": "https://www.ticketnetwork.com/en/p/7752300",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1056,7 +1056,7 @@
         "event_id": "107122114",
         "url": "https://www.stubhub.ie/rush-tickets-manchester-co-op-live-12-3-2027/event/107122114",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1080,7 +1080,7 @@
     "city": "Manchester",
     "country": "Great Britain",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-14T19:30:00Z",
+    "datetime_iso": "2027-03-14T18:00:00Z",
     "tour_name": "Fifty Something Tour",
     "ticketmaster_event_id": "37006457F41E4D81",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
@@ -1088,7 +1088,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-manchester-co-op-live-3-14-2027--concerts-rock/production/6715168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/rush-fifty-something-tour-manchester-14-03-2027/event/37006457F41E4D81",
-    "last_verified_at": "2026-11-25",
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1124,7 +1124,7 @@
         "event_id": "7763826",
         "url": "https://www.ticketnetwork.com/en/p/7763826",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1138,7 +1138,7 @@
         "event_id": "107121217",
         "url": "https://www.stubhub.ie/rush-tickets-manchester-co-op-live-14-3-2027/event/107121217",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1206,7 +1206,7 @@
         "event_id": "7756291",
         "url": "https://www.ticketnetwork.com/en/p/7756291",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1220,7 +1220,7 @@
         "event_id": "107122113",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-16-3-2027/event/107122113",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1288,7 +1288,7 @@
         "event_id": "7756292",
         "url": "https://www.ticketnetwork.com/en/p/7756292",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1302,7 +1302,7 @@
         "event_id": "107120103",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-18-3-2027/event/107120103",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1370,7 +1370,7 @@
         "event_id": "7785490",
         "url": "https://www.ticketnetwork.com/en/p/7785490",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1384,7 +1384,7 @@
         "event_id": "107130077",
         "url": "https://www.stubhub.ie/rush-tickets-london-the-o2-arena-21-3-2027/event/107130077",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1452,7 +1452,7 @@
         "event_id": "7756388",
         "url": "https://www.ticketnetwork.com/en/p/7756388",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1525,7 +1525,7 @@
         "event_id": "107120326",
         "url": "https://www.stubhub.ie/rush-tickets-helsinki-veikkaus-arena-10-4-2027/event/107120326",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1590,7 +1590,7 @@
         "event_id": "8357197",
         "url": "https://www.ticketnetwork.com/en/p/8357197",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1604,7 +1604,7 @@
         "event_id": "107679979",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-21-2027/event/107679979",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1684,7 +1684,7 @@
         "event_id": "8357200",
         "url": "https://www.ticketnetwork.com/en/p/8357200",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1698,7 +1698,7 @@
         "event_id": "107679986",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-23-2027/event/107679986",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1778,7 +1778,7 @@
         "event_id": "8357201",
         "url": "https://www.ticketnetwork.com/en/p/8357201",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1792,7 +1792,7 @@
         "event_id": "107679991",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-26-2027/event/107679991",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1872,7 +1872,7 @@
         "event_id": "8357202",
         "url": "https://www.ticketnetwork.com/en/p/8357202",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1886,7 +1886,7 @@
         "event_id": "107679995",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-28-2027/event/107679995",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -1966,7 +1966,7 @@
         "event_id": "8357203",
         "url": "https://www.ticketnetwork.com/en/p/8357203",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1980,7 +1980,7 @@
         "event_id": "107679998",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-30-2027/event/107679998",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2060,7 +2060,7 @@
         "event_id": "8366487",
         "url": "https://www.ticketnetwork.com/en/p/8366487",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2074,7 +2074,7 @@
         "event_id": "107681942",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-15-2027/event/107681942",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2154,7 +2154,7 @@
         "event_id": "8366489",
         "url": "https://www.ticketnetwork.com/en/p/8366489",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2168,7 +2168,7 @@
         "event_id": "107681946",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-17-2027/event/107681946",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2248,7 +2248,7 @@
         "event_id": "8366424",
         "url": "https://www.ticketnetwork.com/en/p/8366424",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2262,7 +2262,7 @@
         "event_id": "107681953",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-19-2027/event/107681953",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2342,7 +2342,7 @@
         "event_id": "8366490",
         "url": "https://www.ticketnetwork.com/en/p/8366490",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2356,7 +2356,7 @@
         "event_id": "107681963",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-24-2027/event/107681963",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2436,7 +2436,7 @@
         "event_id": "8366491",
         "url": "https://www.ticketnetwork.com/en/p/8366491",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2450,7 +2450,7 @@
         "event_id": "107681973",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-26-2027/event/107681973",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2490,7 +2490,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006562F58812DC",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-06-29-8-pm/concert/19051848",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
@@ -2506,17 +2506,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19051848,
+        "url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-06-29-8-pm/concert/19051848",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8023446,
         "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2530,14 +2530,14 @@
         "event_id": "8414524",
         "url": "https://www.ticketnetwork.com/en/p/8414524",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107690229",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-6-29-2027/event/107690229",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2581,7 +2581,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006562F58912DE",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-07-01-8-pm/concert/19051847",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
@@ -2597,17 +2597,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19051847,
+        "url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-07-01-8-pm/concert/19051847",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8023462,
         "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2621,14 +2621,14 @@
         "event_id": "8414525",
         "url": "https://www.ticketnetwork.com/en/p/8414525",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107690230",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-7-1-2027/event/107690230",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -2672,7 +2672,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006562F58912E2",
     "ticketmaster_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-07-03-8-pm/concert/19051846",
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
@@ -2688,17 +2688,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19051846,
+        "url": "https://seatgeek.com/rush-tickets/las-vegas-nevada-sphere-2027-07-03-8-pm/concert/19051846",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8023464,
         "url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2712,14 +2712,14 @@
         "event_id": "8414526",
         "url": "https://www.ticketnetwork.com/en/p/8414526",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107690231",
         "url": "https://www.stubhub.ie/rush-las-vegas-tickets-7-3-2027/event/107690231",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },

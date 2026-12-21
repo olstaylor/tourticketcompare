@@ -33,10 +33,10 @@ export const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and you
 export const MONEY_DISCLOSURE =
   "Some links earn TTC a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.";
 
-/** Under a card's "Lowest listed" line, after "Checked <age>". No seller's fee
- *  basis is verified, so the comparison says so beside the figure
- *  (owner-approved 2026-11-24). */
-export const LOWEST_FEE_NOTE = "fees not confirmed";
+/** Under a card's "Lowest listed" line, after "Checked <age>". The per-card
+ *  "fees not confirmed" was removed on 2026-12-19 (owner); the page-level
+ *  caveat (PRICE_SUMMARY or the board's fee sentence) says it once instead. */
+export const LOWEST_FEE_NOTE = "";
 
 /** StubHub International's own event pages state their price with fees
  *  included (JSON-LD priceWithFees:true) and showed 26-31% more than the
@@ -44,7 +44,7 @@ export const LOWEST_FEE_NOTE = "fees not confirmed";
  *  (analysis/click-no-sale-2026-11-27/findings.md). So when it is the lowest
  *  listed seller the note says the seller's page may show a higher price. No
  *  fee amount is stated or estimated; no ordering or link changes. */
-export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "fees not confirmed; StubHub's own page may show a higher price";
+export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "StubHub's own page may show a higher price";
 
 /** The note under a card's "Lowest listed" line for the seller named there. */
 export function lowestFeeNote(providerSlug) {

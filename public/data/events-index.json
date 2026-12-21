@@ -8354,7 +8354,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-16T17:30:00Z",
+    "datetime_iso": "2027-04-16T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Ugly Tour",
     "status": "on-sale"
@@ -8366,7 +8366,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-17T17:30:00Z",
+    "datetime_iso": "2027-04-17T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Ugly Tour",
     "status": "on-sale"
@@ -8762,7 +8762,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-18T17:30:00Z",
+    "datetime_iso": "2027-04-18T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "The Ugly Tour",
     "status": "on-sale"
@@ -16610,7 +16610,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-02-17T19:30:00Z",
+    "datetime_iso": "2027-02-17T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Music, Fashion, Film Tour",
     "status": "on-sale"
@@ -27830,7 +27830,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-10-05T17:30:00Z",
+    "datetime_iso": "2027-10-05T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -28850,7 +28850,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-01T18:30:00Z",
+    "datetime_iso": "2027-06-01T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Into The Beginning Tour",
     "status": "on-sale"
@@ -33458,7 +33458,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-02T18:30:00Z",
+    "datetime_iso": "2027-06-02T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Everything Under The Sun Tour",
     "status": "on-sale"
@@ -35006,7 +35006,7 @@
     "country": "Czech Republic",
     "city": "Praha 9",
     "venue": "O2 universum",
-    "datetime_iso": "2027-01-22T19:00:00Z",
+    "datetime_iso": "2027-01-22T18:00:00Z",
     "timezone": "Europe/Prague",
     "tour_name": "",
     "status": "on-sale"
@@ -41846,7 +41846,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-07T17:30:00Z",
+    "datetime_iso": "2027-05-07T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -42410,7 +42410,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-05-15T17:30:00Z",
+    "datetime_iso": "2027-05-15T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -51710,7 +51710,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-04-03T17:30:00Z",
+    "datetime_iso": "2027-04-03T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -52094,7 +52094,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-13T19:30:00Z",
+    "datetime_iso": "2027-03-13T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Breakout: Hibernation Of The Nations Europe Tour 2027",
     "status": "on-sale"
@@ -63110,7 +63110,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-29T18:30:00Z",
+    "datetime_iso": "2027-01-29T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -63218,7 +63218,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-03T18:30:00Z",
+    "datetime_iso": "2027-06-03T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -65150,7 +65150,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-01-31T18:30:00Z",
+    "datetime_iso": "2027-01-31T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -65306,7 +65306,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-06-06T17:30:00Z",
+    "datetime_iso": "2027-06-06T17:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "",
     "status": "on-sale"
@@ -72662,7 +72662,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-12T19:30:00Z",
+    "datetime_iso": "2027-03-12T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Fifty Something Tour",
     "status": "on-sale"
@@ -72674,7 +72674,7 @@
     "country": "Great Britain",
     "city": "Manchester",
     "venue": "Co-op Live",
-    "datetime_iso": "2027-03-14T19:30:00Z",
+    "datetime_iso": "2027-03-14T18:00:00Z",
     "timezone": "Europe/London",
     "tour_name": "Fifty Something Tour",
     "status": "on-sale"
@@ -80417,6 +80417,6 @@
     "datetime_iso": "2027-06-15T03:00:00Z",
     "timezone": "America/Mexico_City",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   }
 ]

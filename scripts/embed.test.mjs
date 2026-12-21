@@ -44,3 +44,15 @@ assert.match(builder, /<script nonce="abc">/);
 assert.match(builder, /&lt;iframe src=/, "snippet shown escaped in textarea");
 assert.equal(artistLink("a b", ""), "https://tourticketcompare.com/artists/a%20b?utm_source=embed&utm_medium=widget&utm_campaign=direct");
 console.log("embed tests passed");
+
+// Picker ("get the widget") page and builder settings form.
+import { renderPickerHtml } from "../functions/_embed.js";
+const choices = [{ slug: "u2", name: "U2" }, { slug: "x-<b>", name: "X <b>" }];
+const picker = renderPickerHtml(choices);
+assert.match(picker, /<option value="u2">U2<\/option>/);
+assert.ok(!picker.includes("X <b>") && picker.includes("X &lt;b&gt;"), "picker escapes names");
+assert.ok(!/<script/i.test(picker) && !picker.includes("/api/out"), "picker has no script or seller links");
+const built = renderBuilderHtml({ artist: { slug: "u2", name: "U2" }, limit: 3, theme: "dark", src: "mysite", nonce: "n", choices });
+assert.match(built, /<option value="u2" selected>U2<\/option>/);
+assert.match(built, /utm_campaign=chat-mysite/, "chat link carries the partner code");
+assert.ok(!built.includes("/api/out"));

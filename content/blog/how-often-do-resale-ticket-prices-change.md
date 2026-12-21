@@ -36,7 +36,7 @@ No single artist made up more than about 10% of any site's shows. Sites list dif
 
 Vivid Seats, lowest listed price at the last check of the day (days in UTC):
 
-- **Gracie Abrams, Inglewood, 19 December 2026.** About $90 on 1 September 2026, down to $32 on 23 October.
+- **Gracie Abrams, Inglewood (played 19 December 2026).** About $90 on 1 September 2026, down to $32 on 23 October.
 - **Gracie Abrams, Oakland (played 6 December 2026).** About $99 on 2 September 2026, down to $33 on 31 October.
 
 Those two fell, but big moves went both ways. A price that drops overnight can come back the next day.

@@ -4573,11 +4573,11 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
-  })}</section></main>`;
+  })}`)}</section></main>`;
 }
 
 function artistCityShowIdSet(artistCity) {

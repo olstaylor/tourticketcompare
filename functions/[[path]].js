@@ -6643,6 +6643,9 @@ function renderPresaleNextDates(route, events, env) {
 }
 
 // Source-checked UK/IE guidance, separate from ingested Ticketmaster windows.
+// The presale list runs to hundreds of artists; the first dozen stay open and the rest
+// sit in one closed group, so the on-sale lists after it are not 15,000px down a phone.
+const ONSALE_PRESALE_SHOWN = 12;
 function renderEllaLangleyRegistration(slug, now = Date.now()) {
   if (slug !== "ella-langley" || now < Date.parse("2026-12-03T15:00:00Z") || now >= Date.parse("2026-12-11T00:00:00Z")) return "";
   const signupOpen = now < Date.parse("2026-12-07T23:59:00Z");
@@ -6835,7 +6838,7 @@ export function renderOnsaleCalendarBody(route) {
   const presaleHtml = presales.artists.length
     ? `<section aria-labelledby="onsalePresaleTitle"><h2 id="onsalePresaleTitle">Presales open now or opening soon</h2><p>${escapeHtml(
         `${plural(presales.windowCount, "presale", "presales")} for ${plural(presales.artistCount, "artist", "artists")}, opened in the last ${PRESALE_PAGE_FRESH_DAYS} days or opening in the next ${PRESALE_LOOKAHEAD_DAYS} days. Longer-running VIP and card sales are on each artist's presale page. Times are in the first listed venue's local time. Codes aren't shared here.`
-      )}</p>${presales.artists.map(renderOnsalePresaleArtistHtml).join("")}</section>`
+      )}</p>${presales.artists.slice(0, ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")}${collapsedGroupHtml(`Show ${presales.artists.length - ONSALE_PRESALE_SHOWN} more artists with presales`, presales.artists.slice(ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join(""))}</section>`
     : "";
   return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route

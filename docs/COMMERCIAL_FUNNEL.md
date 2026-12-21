@@ -31,6 +31,8 @@ internal metadata (`fetch_user_v1` rows from 9 to 10 October 2026 required
 select both markers, so rolling reporting windows do not blend these rows with
 legacy unqualified receipts from before the gate.
 
+Burst guard (Ollie's OK, 21 Dec 2026): once one visitor key has `REDIRECT_BURST_MAX` (6) `outbound_click` receipts in the last 60 seconds, `/api/out` still redirects exactly as before but writes no further receipt. It fails open on any lookup error. On 20 Dec, 8 visitors clicking every seller button about 4 times each produced about 140 unbacked redirects. Check that real page-backed redirects in the nightly funnel check do not fall after this ships.
+
 Affiliate/non-affiliate status is based on the actual redirect hostname:
 reviewed Impact/tracking hosts are `affiliate_network`; reviewed provider hosts
 are `provider_direct`; unknown hosts remain `unknown` and are never silently

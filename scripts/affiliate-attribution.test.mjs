@@ -7,7 +7,7 @@ import { webcrypto } from 'node:crypto';
 import { normalizeBrowserIntentId } from '../functions/_browser-intent.js';
 import { sanitizeMetadata } from '../functions/api/analytics.js';
 import { summarizeBrowserIntentPairs, buildStatements as buildFunnelStatements } from './report-commercial-funnel.mjs';
-import { onRequestGet } from '../functions/api/out.js';
+import { onRequestGet, REDIRECT_BURST_MAX } from '../functions/api/out.js';
 import {
   buildAttributionStatements, buildD1Statements, indexClickRows,
   matchSubIdAttribution, normalizeAction, assertReadOnlySql, summarizeAttributedArtists, parseArgs
@@ -339,4 +339,27 @@ test('indexed lookup batches all IDs beyond 5,000 and ignores unsafe/non-TTC val
   assert.equal(statements.map(s => s.sql).join('').includes('LIMIT'), false);
   statements.forEach(s => assertReadOnlySql(s.sql));
   assert.deepEqual(buildAttributionStatements([]), []);
+});
+
+test('burst guard: redirects keep working but a visitor stops getting receipts after the limit; other visitors are unaffected', async () => {
+  const { db, env, request } = fixture();
+  try {
+    env.DEMAND_DB = { prepare: sql => ({ bind: (...values) => {
+      const run = async () => db.prepare(sql.replace(/\?\d+/g, '?')).run(...values);
+      const first = async () => db.prepare(sql.replace(/\?\d+/g, '?')).get(...values);
+      return { run, first };
+    } }) };
+    const fromIp = (ip) => new Request(`https://tourticketcompare.com/api/out?showId=${event.id}&provider=seatgeek&sourcePath=/cities/berlin-germany&ctaLocation=event_card`, { headers: { 'user-agent': 'Mozilla/5.0', 'cf-connecting-ip': ip, 'sec-fetch-user': '?1' } });
+    const locations = new Set();
+    for (let i = 0; i < 9; i += 1) {
+      const response = await onRequestGet({ request: fromIp('203.0.113.50'), env });
+      assert.equal(response.status, 302, 'the redirect is never withheld');
+      locations.add(new URL(response.headers.get('Location')).origin);
+    }
+    assert.equal(locations.size, 1);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM analytics_events WHERE event_name = 'outbound_click'").get().n, REDIRECT_BURST_MAX, 'only the first receipts are recorded');
+    const other = await onRequestGet({ request: fromIp('198.51.100.9'), env });
+    assert.equal(other.status, 302);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM analytics_events WHERE event_name = 'outbound_click'").get().n, REDIRECT_BURST_MAX + 1, 'a different visitor still gets a receipt');
+  } finally { db.close(); }
 });

@@ -21,6 +21,8 @@ sources:
 
 Ticketmaster and StubHub can turn up in the same ticket search, but they usually mean different buying paths. Ticketmaster handles a lot of official primary ticketing, along with some official resale. StubHub is a resale marketplace, where sellers list tickets under the marketplace's rules. Neither is cheaper or safer every time; the comparison only works for a specific event and seat.
 
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+
 ## Ticketmaster: the official seller, most of the time
 
 Ticketmaster is an official primary ticketing platform for a great many concerts, venues and festivals, and for some events it also runs an official resale flow. The key word is "official": for any given show, confirm that Ticketmaster is actually named as an authorised source by the artist, venue, or promoter, rather than assuming it because the name is familiar.

@@ -727,7 +727,7 @@ D1 (the retained click for a valid SubId1) and writes three tables
   the history is no longer wanted.
 - **Cost:** none expected. A few tiny D1 writes and about a minute of existing
   GitHub Actions time nightly, within the current plans.
-- **Backfill limits:** nightly runs read 45 days. A one-off
+- **Backfill limits:** nightly runs read the last 120 days (a pending order can wait up to ~100 days for its lock date; 45 days left October orders stuck on PENDING). A one-off
   `npm run sync:impact-ledger -- --since 2025-11-23` (Impact returns about 12
   months) loads older orders, but orders before SubId1 existed (Oct 2026) stay
   `no_sub_id`, and lock/clearing dates depend on Impact returning them in the

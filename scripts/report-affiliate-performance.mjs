@@ -393,6 +393,8 @@ GROUP BY 1`
 export function buildAttributionStatements(actions) {
   const ids = [...new Set(actions.map(action => action.subId1).filter(isValidClickId))];
   const statements = [];
+  // INDEXED BY: without it D1 plans a scan of every outbound_click row (75k+ reads
+  // per batch) and hits 'D1 DB is overloaded' (7429) on the nightly run.
   // Strict random-hex validation makes interpolation safe. Bounded batches use
   // the existing click_id index without silently truncating the result set.
   for (let offset = 0; offset < ids.length; offset += 100) {
@@ -400,7 +402,7 @@ export function buildAttributionStatements(actions) {
       key: `clickIds${offset / 100}`,
       sql: `SELECT click_id, provider, artist_slug, event_id, created_at, source_path, cta_location,
 impact_reconciliation_eligible
-FROM analytics_events
+FROM analytics_events INDEXED BY idx_analytics_events_click_id
 WHERE event_name = 'outbound_click' AND click_id IN (${ids.slice(offset, offset + 100).map(id => `'${id}'`).join(", ")})`
     });
   }

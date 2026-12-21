@@ -40,7 +40,7 @@ export const PRICE_MOVERS_RULES = Object.freeze({
 });
 
 // Last-minute view (same derivation, tighter window): shows 0-2 days away whose
-// lowest listed price fell at least 15% and 10 in that currency below the
+// lowest listed price fell at least 15% and 15 in that currency below the
 // reading 2-3 days earlier, held on the last two daily readings. Owner asked
 // for this view 2026-12-19; measured on visits to /price-movers and clicks on
 // the linked artist pages, review 2027-01-15.
@@ -134,8 +134,10 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
     const to = Number(latest.low_price_last);
     const threshold = from * (1 - r.minDropShare);
     const tail = between.slice(-r.heldReadings);
+    // Skipping an invalid price could hide a rebound or a missing held reading.
+    if (r.freshHeld && series.length - series.indexOf(base) !== between.length) continue;
     if (r.noRebound && between.some((row) => Number(row.low_price_last) > from)) continue;
-    if (r.freshHeld && !tail.every((row) => Number(row.observations) > 0)) continue;
+    if (r.freshHeld && !tail.every((row) => Number(row.observations) > 0 && from - Number(row.low_price_last) >= r.minDropAmount)) continue;
     if (tail.length < r.heldReadings || !tail.every((row) => Number(row.low_price_last) <= threshold)) continue;
     if (!(to <= threshold && from - to >= r.minDropAmount)) continue;
     const localDate = eventLocalDateIso(event);

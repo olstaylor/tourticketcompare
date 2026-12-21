@@ -1,6 +1,6 @@
 // Nightly append-only ledger of Impact orders (actions).
 //
-// The Actions API is read in 45-day windows, so an order's state (pending ->
+// The Actions API is read in short windows, so an order's state (pending ->
 // approved -> reversed) and its lock/clearing dates vanish from every report
 // once it ages out, and no report can say which commissions were ultimately
 // approved. This script keeps one durable row per Impact action id in
@@ -14,7 +14,10 @@
 //   node scripts/sync-impact-action-ledger.mjs [--since YYYY-MM-DD] [--dry-run] [--local] [--markdown <file>]
 //   node scripts/sync-impact-action-ledger.mjs --self-test
 //
-// Default window is the last 45 days, enough for a nightly refresh. Use
+// Default window is the last 120 days: an order stays PENDING until its lock date
+// (up to about 100 days after the sale), and a pending row that falls outside the
+// window never updates again (two October Vivid orders stuck on PENDING after the
+// old 45-day window). Use
 // --since once for the first backfill (Impact returns about 12 months).
 
 import assert from "node:assert/strict";
@@ -194,13 +197,15 @@ function logD1Error(stage, error) {
   console.error(`D1 ${stage} failed: ${safe}`);
 }
 
+const LEDGER_LOOKBACK_DAYS = 120;
+
 async function main(argv) {
   const arg = (name, fallback = "") => { const i = argv.indexOf(name); return i === -1 ? fallback : argv[i + 1]; };
   const local = argv.includes("--local");
   const dryRun = argv.includes("--dry-run");
   const now = new Date();
   const nowIso = now.toISOString().replace(/\.\d+Z$/, "Z");
-  const since = arg("--since") ? new Date(`${arg("--since")}T00:00:00Z`) : new Date(now.getTime() - 45 * DAY_MS);
+  const since = arg("--since") ? new Date(`${arg("--since")}T00:00:00Z`) : new Date(now.getTime() - LEDGER_LOOKBACK_DAYS * DAY_MS);
   if (Number.isNaN(since.getTime())) throw new Error("--since must be YYYY-MM-DD");
   const sinceIso = since.toISOString();
   const credentials = impactCredentials({

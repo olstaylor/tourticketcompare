@@ -23,9 +23,7 @@ The US Tour Price Index tracks the typical lowest listed resale price for the bi
 
 ## What these figures can and cannot tell you
 
-- **It cannot tell cheaper tours from nearer shows.** Each date is compared a month apart, so every show is also a month closer. The data cannot separate a tour getting cheaper from a show getting nearer.
-- **Many readings are carried prices.** 1,444 of the 2,138 earlier readings and 1,978 of the latest were last-recorded prices carried forward, not prices rechecked that day (see "How the Index is built"). That matters most for single tours with few dates, so treat the tour tables below as a guide to direction, not exact percentages.
-- **One site can drive the average.** The three sites do not all list every show, and a site whose prices moved more can pull the typical change. The Index does not yet split the change by site.
+Each date is compared a month apart, so every show is also a month closer. The data cannot separate a tour getting cheaper from a show getting nearer.
 
 ## The biggest tours
 

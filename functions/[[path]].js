@@ -9383,10 +9383,9 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       // router's decision builds is reused across requests.
       eventPageLinker(route.events || events, [artist]),
       isIndexableArtist ? artistCheckLinks(catalog, artist, providerAvailability) : [],
-      // The opening dates table already says fees are not confirmed and the
-      // total is set at checkout, beside its first price; the board's
-      // "Starting prices only" line would repeat it.
-      Boolean(nextDatesTableHtml && nextDatesTableHtml.includes(PRICE_BOARD_FEE_SENTENCE))
+      // The opening next-dates table is gone (2026-12-21), so the board's own
+      // "Starting prices only" line is the page's one fee caveat again.
+      false
     );
     const providerPanelHtml = shows.length
       ? renderProviderFallback(catalog, artist, "artist_page", providerAvailability)

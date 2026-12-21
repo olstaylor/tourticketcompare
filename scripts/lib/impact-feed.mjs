@@ -104,13 +104,16 @@ async function pickFtpFile(dirUrl, env, lane) {
   args.push(dirUrl);
   const { stdout } = await execFileAsync("curl", args, { timeout: 70_000 });
   const files = stdout.split(/\r?\n/).map((v) => v.trim()).filter((v) => /\.(xml|xml\.gz|gz)$/i.test(v));
+  if (files.length !== 1) console.error(`::notice::FTP directory listing: ${stdout.split(/\r?\n/).filter(Boolean).slice(0, 12).join(", ")}`);
   if (files.length !== 1) throw new Error(`FTP directory holds ${files.length} feed files (${files.slice(0, 5).join(", ")}); set the full file path`);
+  console.error(`::notice::FTP directory listing: ${stdout.split(/\r?\n/).filter(Boolean).slice(0, 12).join(", ")}`);
   return dirUrl + files[0];
 }
 
 async function loadFeed(source, { env = process.env, lane = "", wanted = null } = {}) {
   const { file, cleanup } = await fetchFeedFile(source, env, lane);
   try {
+    console.error(`::notice::feed file ${path.basename(file)}: ${fs.statSync(file).size} bytes`);
     return await parseFeedFile(file, wanted);
   } finally {
     await cleanup();

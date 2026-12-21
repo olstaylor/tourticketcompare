@@ -77,6 +77,7 @@ async function parseFeedFile(file, wanted = null) {
 // (credentials via -u from env, never in the URL or the logs).
 async function fetchFeedFile(source, env = process.env, lane = "") {
   if (!/^(https?|ftp):\/\//i.test(source)) return { file: source, cleanup: async () => {} };
+  if (/^ftp:\/\/[^/]+\/?$/i.test(source) || /^ftp:\/\/.*\/$/i.test(source)) source = await pickFtpFile(source, env, lane);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "impact-feed-"));
   const file = path.join(dir, source.endsWith(".gz") ? "feed.xml.gz" : "feed.xml");
   const user = env[`IMPACT_FEED_${lane}_USER`] || "";
@@ -91,6 +92,20 @@ async function fetchFeedFile(source, env = process.env, lane = "") {
     throw new Error(`feed download failed: ${String(error.stderr || error.message).replace(/\/\/[^@\s]*@/g, "//").slice(0, 200)}`);
   }
   return { file, cleanup: async () => fs.rmSync(dir, { recursive: true, force: true }) };
+}
+
+// FTP address given as a directory: take the one feed file in it. Several
+// candidates is ambiguous, so say so and let the operator set the full path.
+async function pickFtpFile(dirUrl, env, lane) {
+  const user = env[`IMPACT_FEED_${lane}_USER`] || "";
+  const pass = env[`IMPACT_FEED_${lane}_PASS`] || "";
+  const args = ["--silent", "--show-error", "--fail", "--list-only", "--max-time", "60"];
+  if (user) args.push("--user", `${user}:${pass}`);
+  args.push(dirUrl);
+  const { stdout } = await execFileAsync("curl", args, { timeout: 70_000 });
+  const files = stdout.split(/\r?\n/).map((v) => v.trim()).filter((v) => /\.(xml|xml\.gz|gz)$/i.test(v));
+  if (files.length !== 1) throw new Error(`FTP directory holds ${files.length} feed files (${files.slice(0, 5).join(", ")}); set the full file path`);
+  return dirUrl + files[0];
 }
 
 async function loadFeed(source, { env = process.env, lane = "", wanted = null } = {}) {

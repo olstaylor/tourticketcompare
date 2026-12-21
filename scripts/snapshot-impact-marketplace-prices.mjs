@@ -935,10 +935,22 @@ function feedLane(slug) {
 
 async function feedDeps(options, env = process.env) {
   const config = providerConfig(options.provider);
-  const source = options.feed || env[`IMPACT_FEED_${feedLane(config.slug)}_URL`] || "";
+  const lane = feedLane(config.slug);
+  // Short aliases: IMPACT_FEED_TN_FTP_HOST/USER/PASS (+ optional _PATH) and the
+  // SH_ twin, for credentials saved as host, user and password separately.
+  const short = config.slug === "ticketnetwork" ? "TN" : config.slug === "stubhub-international" ? "SH" : "";
+  const laneEnv = short && env[`IMPACT_FEED_${short}_FTP_HOST`]
+    ? { ...env, [`IMPACT_FEED_${lane}_USER`]: env[`IMPACT_FEED_${short}_FTP_USER`], [`IMPACT_FEED_${lane}_PASS`]: env[`IMPACT_FEED_${short}_FTP_PASS`] }
+    : env;
+  let source = options.feed || env[`IMPACT_FEED_${lane}_URL`] || "";
+  if (!source && short && env[`IMPACT_FEED_${short}_FTP_HOST`]) {
+    const host = env[`IMPACT_FEED_${short}_FTP_HOST`].replace(/^ftp:\/\//i, "").replace(/\/+$/, "");
+    const dir = (env[`IMPACT_FEED_${short}_FTP_PATH`] || "").replace(/^\/+/, "");
+    source = `ftp://${host}/${dir}`;
+  }
   if (!source) return {};
   try {
-    const items = await loadFeed(source, { env, lane: feedLane(config.slug) });
+    const items = await loadFeed(source, { env: laneEnv, lane });
     if (items.size === 0) throw new Error("feed held no products");
     console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
     options.feedMode = true;

@@ -3636,7 +3636,7 @@ code {
 .artist-page [data-artist-lead] > p.artist-embed-link,
 .artist-page [data-artist-lead] > p.presale-link,
 .artist-page [data-artist-lead] > p.artist-presale-link {
-  margin: 6px 0;
+  margin: -4px 0; /* the lead is a grid with a 14px row gap; this tightens just the link rows */
   font-size: .95rem;
   font-weight: 600;
   line-height: 1.4;

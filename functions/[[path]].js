@@ -9493,7 +9493,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         if (move) priceMoveByShowId.set(row.showId, move);
       }
     }
-    const priceAnswerHtml = renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowByShowId, weeklyChangeByShowId, null, priceMoveByShowId);
+    // The date cards below list every date; this table is the quick read, so a
+    // long run shows its first five dates here rather than repeating them all.
+    const quickAnswer = priceAnswer?.rows?.length > 6 ? { ...priceAnswer, rows: priceAnswer.rows.slice(0, 5) } : priceAnswer;
+    const priceAnswerHtml = renderArtistCityPriceAnswer(artist, artistCity, quickAnswer, priceLowByShowId, weeklyChangeByShowId, null, priceMoveByShowId);
     const venueCount = new Set(priceAnswer.rows.map((row) => row.venue).filter(Boolean)).size;
     const cheapestHtml = renderCheapestAcrossDatesHtml(artist, priceAnswer.rows, {
       heading: `Cheapest ${artist.name} tickets in ${artistCity.city}`,

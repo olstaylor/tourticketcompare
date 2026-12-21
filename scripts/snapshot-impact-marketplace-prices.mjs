@@ -174,6 +174,7 @@ async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sl
 const DEFAULT_LOOKUP_BUDGET = 700;
 const DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET = 250;
 const QUOTA_RESERVE = 400;
+const FEED_MAX_AGE_HOURS = 3;
 function readRateLimit(response) {
   const num = (name) => {
     const value = String(response?.headers?.get?.(name) ?? "").trim();
@@ -953,6 +954,14 @@ async function feedDeps(options, env = process.env) {
     const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog_IR" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog_IR" };
     const items = await loadFeed(source, { env: laneEnv, lane, hints });
     if (items.size === 0) throw new Error("feed held no products");
+    // Rows are stamped with the time we observed them, so the feed must itself
+    // be recent. An unverifiable, future-dated or older-than-cap file is not
+    // used: the API gives fresher prices (and no backdated history rows).
+    const modifiedAt = items.modifiedAt || null;
+    if (!modifiedAt) throw new Error("feed age could not be verified");
+    const ageHours = (Date.now() - modifiedAt.getTime()) / 3600000;
+    if (ageHours < -0.1) throw new Error("feed timestamp is in the future");
+    if (ageHours > FEED_MAX_AGE_HOURS) throw new Error(`feed is ${Math.round(ageHours)}h old (limit ${FEED_MAX_AGE_HOURS}h)`);
     console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
     options.feedMode = true;
     return {

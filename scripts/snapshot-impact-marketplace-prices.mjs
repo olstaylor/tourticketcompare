@@ -174,7 +174,7 @@ async function fetchWithTimeout(url, init = {}, fetchImpl = globalThis.fetch, sl
 const DEFAULT_LOOKUP_BUDGET = 700;
 const DEFAULT_WITHIN_HOURS_LOOKUP_BUDGET = 250;
 const QUOTA_RESERVE = 400;
-const FEED_MAX_AGE_HOURS = 20;
+const FEED_MAX_AGE_HOURS = 3;
 function readRateLimit(response) {
   const num = (name) => {
     const value = String(response?.headers?.get?.(name) ?? "").trim();
@@ -538,7 +538,7 @@ async function run(options, deps = {}) {
       : fetchArtistCatalog(config, item.externalId, deps.env, deps.fetchImpl, deps.sleep)));
     for (const [offset, item] of batch.entries()) {
       const catalog = catalogs[offset];
-      const capturedAt = options.feedCapturedAt || deps.now || new Date();
+      const capturedAt = deps.now || new Date();
       const limit = catalog.rateLimit;
       if (limit?.remaining !== null && limit?.remaining !== undefined) quotaRemaining = quotaRemaining === null ? limit.remaining : Math.min(quotaRemaining, limit.remaining);
       // A 429 that names Retry-After is Impact telling us to stop: the quota
@@ -954,12 +954,14 @@ async function feedDeps(options, env = process.env) {
     const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog_IR" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog_IR" };
     const items = await loadFeed(source, { env: laneEnv, lane, hints });
     if (items.size === 0) throw new Error("feed held no products");
-    // Rows must carry the feed's own age, not the time we read it. A feed older
-    // than the staleness cap is not used: the API gives fresher prices.
+    // Rows are stamped with the time we observed them, so the feed must itself
+    // be recent. An unverifiable, future-dated or older-than-cap file is not
+    // used: the API gives fresher prices (and no backdated history rows).
     const modifiedAt = items.modifiedAt || null;
-    const ageHours = modifiedAt ? (Date.now() - modifiedAt.getTime()) / 3600000 : null;
-    if (ageHours !== null && ageHours > FEED_MAX_AGE_HOURS) throw new Error(`feed is ${Math.round(ageHours)}h old (limit ${FEED_MAX_AGE_HOURS}h)`);
-    if (modifiedAt && modifiedAt.getTime() <= Date.now()) options.feedCapturedAt = modifiedAt;
+    if (!modifiedAt) throw new Error("feed age could not be verified");
+    const ageHours = (Date.now() - modifiedAt.getTime()) / 3600000;
+    if (ageHours < -0.1) throw new Error("feed timestamp is in the future");
+    if (ageHours > FEED_MAX_AGE_HOURS) throw new Error(`feed is ${Math.round(ageHours)}h old (limit ${FEED_MAX_AGE_HOURS}h)`);
     console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);
     options.feedMode = true;
     return {

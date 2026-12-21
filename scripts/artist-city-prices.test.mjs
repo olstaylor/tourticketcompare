@@ -1093,11 +1093,11 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   const { cheapestAcrossDates, deriveCityDatePrices } = await import(pathToFileURL(path.join(root, "functions/_artist-city-prices.js")).href);
   const spec = (provider, price) => ({ provider, name: provider, href: `/api/out?p=${provider}`, priceAmount: `$${price}`, priceAsOf: "x", lane: { price, currency: "USD", fetchedAt: "2026-12-21T10:00:00Z" } });
   const shows = ["a", "b", "c"].map((id, i) => ({ id, dateTimeISO: `2027-02-0${i + 1}T20:00:00Z`, venue: "V" }));
-  const lanes = { a: [spec("stubhub-international", 100), spec("vivid-seats", 120)], b: [spec("vivid-seats", 118)], c: [spec("stubhub-international", 90), spec("ticketnetwork", 100)] };
+  const lanes = { a: [spec("stubhub-international", 100), spec("vivid-seats", 120)], b: [spec("vivid-seats", 118)], c: [spec("stubhub-international", 90), spec("ticket-liquidator", 100)] };
   const { rows } = deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true });
   const byId = Object.fromEntries(rows.map((r) => [r.showId, r]));
   assert(byId.a.claim.provider === "vivid-seats" && byId.a.lowest.provider === "stubhub-international", "row a: StubHub 100 x1.27 is above Vivid 120, so Vivid is named; the button order data is unchanged");
-  assert(byId.c.claim === null, "row c: TicketNetwork fee basis unknown, nobody named");
+  assert(byId.c.claim === null, "row c: Ticket Liquidator fee basis unknown, nobody named");
   const pick = cheapestAcrossDates(rows)[0];
   assert(pick.row.showId === "b" && pick.lane.provider === "vivid-seats" && pick.pricedDates === 2, "cheapest date skips the unnameable row and compares StubHub with fees allowed for");
 }

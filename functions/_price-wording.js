@@ -65,9 +65,13 @@ export function comparablePrice(providerSlug, price) {
   return providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? price * STUBHUB_FEE_FACTOR : price;
 }
 
-/** Sellers whose displayed price is known to include fees (Vivid Seats states
- *  "All prices are in USD and include fees" on its event pages, 2026-12-21). */
-const FEES_INCLUDED_SLUGS = new Set(["vivid-seats"]);
+/** Sellers whose displayed price is treated as including fees. Vivid Seats states
+ *  "All prices are in USD and include fees" on its event pages (2026-12-21).
+ *  TicketNetwork: owner checked one page by eye on 2026-12-21 (Pentatonix Inglewood
+ *  $67.85, "includes all fees"; sample of one), plus 99% of stored prices being a
+ *  whole-dollar figure x1.15 and averaging 1.01x Vivid. Not Ticket Liquidator or
+ *  SeatGeek. No "includes fees" wording is shown for TicketNetwork. */
+const FEES_INCLUDED_SLUGS = new Set(["vivid-seats", "ticketnetwork"]);
 
 /**
  * The lane that may be called the lowest listed, or null when no seller can be

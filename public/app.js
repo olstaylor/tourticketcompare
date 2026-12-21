@@ -2134,7 +2134,7 @@ const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "price before fees";
 const STUBHUB_FEE_NOTE =
   "StubHub prices are before fees. StubHub's own page showed about 27% more in our 21 December 2026 check.";
 const comparablePrice = (providerSlug, price) => (providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? price * STUBHUB_FEE_FACTOR : price);
-const FEES_INCLUDED_SLUGS = new Set(["vivid-seats"]);
+const FEES_INCLUDED_SLUGS = new Set(["vivid-seats", "ticketnetwork"]);
 // Keep in sync with pickLowestListed in functions/_price-wording.js.
 function pickLowestListed(lanes) {
   const list = Array.isArray(lanes) ? lanes.filter((lane) => Number.isFinite(lane?.price) && lane.price > 0) : [];

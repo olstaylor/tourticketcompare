@@ -42,9 +42,10 @@ export const DAY_ONE_FINDING = Object.freeze({
 
 export const FINAL_WEEK_FINDING = Object.freeze({
   blogPath: "/blog/do-concert-ticket-prices-drop-in-the-last-week",
-  shows: 1177,
-  artists: 143,
-  asOf: "2026-12-16"
+  shows: 1043,
+  artists: 137,
+  lowerPct: 60,
+  asOf: "2026-12-21"
 });
 
 /**

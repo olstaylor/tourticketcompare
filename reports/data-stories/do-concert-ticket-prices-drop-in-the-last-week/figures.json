@@ -1,48 +1,48 @@
 {
   "storyType": "final-week-moves",
-  "asOf": "2026-12-16",
-  "source": "provider_pricing_daily (D1), low_price_last per event x provider x UTC day, read 2026-12-16",
+  "asOf": "2026-12-21",
+  "source": "provider_pricing_daily (D1), low_price_last per event x provider x UTC day, only rows with observations > 0 (days with an actual check; carried-forward rows excluded), read 2026-12-21. The 2026-12-16 version did not filter and gave 1,177 / 666 lower / 397 higher for the final week.",
   "scope": "US shows held 2026-07-23 to 2026-12-14; USD as listed, $5-$1,200; one site compared with itself for the same show; per show, the median change across its sites; show day = venue-local date (event_date hours 00-06 UTC read as the previous evening). Query: query.sql.",
   "band": 0.02,
   "finalWeek": {
     "compare": "7 days before (6 to 8 if missing) vs the day before the show",
     "showsFrom": "2026-07-28",
     "showsTo": "2026-12-13",
-    "shows": 1177,
-    "artists": 143,
-    "largestArtistShows": 33,
-    "lower": 666,
-    "higher": 397,
-    "same": 114,
+    "shows": 1043,
+    "artists": 137,
+    "largestArtistShows": 31,
+    "lower": 627,
+    "higher": 351,
+    "same": 65,
     "artistClusteredShareLower95": [
-      0.529,
-      0.604
+      0.563,
+      0.64
     ],
-    "medianChangePct": -0.059,
-    "medianChangeUsd": -4.6,
-    "fellQuarterOrMore": 0.239,
-    "roseQuarterOrMore": 0.144,
+    "medianChangePct": -0.086,
+    "medianChangeUsd": -6.9,
+    "fellQuarterOrMore": 0.262,
+    "roseQuarterOrMore": 0.155,
     "sites": [
       {
         "site": "vivid-seats",
-        "shows": 976,
-        "lower": 561,
-        "higher": 310,
-        "same": 105
+        "shows": 826,
+        "lower": 498,
+        "higher": 268,
+        "same": 60
       },
       {
         "site": "ticketnetwork",
-        "shows": 1061,
-        "lower": 583,
-        "higher": 395,
-        "same": 83
+        "shows": 819,
+        "lower": 494,
+        "higher": 290,
+        "same": 35
       },
       {
         "site": "stubhub-international",
-        "shows": 550,
-        "lower": 319,
-        "higher": 165,
-        "same": 66
+        "shows": 447,
+        "lower": 277,
+        "higher": 140,
+        "same": 30
       }
     ]
   },
@@ -50,38 +50,38 @@
     "compare": "the day before vs show day",
     "showsFrom": "2026-07-23",
     "showsTo": "2026-12-13",
-    "shows": 1324,
-    "artists": 151,
-    "lower": 643,
-    "higher": 472,
-    "same": 209,
+    "shows": 1190,
+    "artists": 143,
+    "lower": 647,
+    "higher": 455,
+    "same": 88,
     "artistClusteredShareLower95": [
-      0.453,
-      0.516
+      0.51,
+      0.579
     ],
-    "medianChangePct": -0.013,
-    "medianChangeUsd": -1.15,
+    "medianChangePct": -0.047,
+    "medianChangeUsd": -4.0,
     "sites": [
       {
         "site": "vivid-seats",
-        "shows": 1114,
-        "lower": 539,
-        "higher": 376,
-        "same": 199
+        "shows": 938,
+        "lower": 509,
+        "higher": 350,
+        "same": 79
       },
       {
         "site": "stubhub-international",
-        "shows": 611,
-        "lower": 313,
-        "higher": 187,
-        "same": 111
+        "shows": 507,
+        "lower": 296,
+        "higher": 170,
+        "same": 41
       },
       {
         "site": "ticketnetwork",
-        "shows": 1198,
-        "lower": 547,
-        "higher": 456,
-        "same": 195
+        "shows": 980,
+        "lower": 514,
+        "higher": 411,
+        "same": 55
       }
     ]
   },
@@ -135,28 +135,28 @@
     "compare": "30 days before (29 to 31 if missing) vs the day before the show",
     "showsFrom": "2026-08-21",
     "showsTo": "2026-12-13",
-    "shows": 666,
-    "artists": 88,
-    "largestArtistShows": 32,
-    "lower": 420,
-    "higher": 211,
-    "same": 35,
+    "shows": 514,
+    "artists": 77,
+    "largestArtistShows": 30,
+    "lower": 322,
+    "higher": 170,
+    "same": 22,
     "artistClusteredShareLower95": [
-      0.573,
-      0.689
+      0.552,
+      0.696
     ],
-    "medianChangePct": -0.127,
-    "medianChangeUsd": -10.18,
-    "fellQuarterOrMore": 0.311,
-    "roseQuarterOrMore": 0.159,
+    "medianChangePct": -0.143,
+    "medianChangeUsd": -11.13,
+    "fellQuarterOrMore": 0.344,
+    "roseQuarterOrMore": 0.161,
     "thirtyToSeven": {
-      "shows": 666,
-      "lower": 367,
-      "higher": 244,
-      "same": 55,
+      "shows": 531,
+      "lower": 287,
+      "higher": 211,
+      "same": 33,
       "artistClusteredShareLower95": [
-        0.495,
-        0.612
+        0.479,
+        0.603
       ]
     }
   },
@@ -164,5 +164,6 @@
     "asOf": "2026-10-30",
     "finalWeekShows": 421,
     "finalWeekLower": 250
-  }
+  },
+  "correction": "2026-12-21: the 2026-12-16 figures counted carried-forward prices as readings. Checked-day-only figures are published; sample is smaller (shows without a real check on both days are dropped)."
 }

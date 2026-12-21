@@ -25,7 +25,7 @@ Decide which of those matters most, and the timing follows. TourTicketCompare sh
 
 ## Short answer: are last-minute tickets cheaper?
 
-Often, but not reliably. Across 1,177 US concerts TourTicketCompare tracked between late July and mid-December 2026 (data to 16 December 2026), the lowest listed resale price on Vivid Seats, TicketNetwork or StubHub International was lower the day before the show than a week earlier at 57% of them, higher at 34% and about the same at 10%. At about 1 in 7 shows the price rose by a quarter or more. On show day itself it was close to a coin flip: lower than the day before at 49%.
+Often, but not reliably. Across 1,043 US concerts TourTicketCompare tracked between late July and mid-December 2026 (data to 21 December 2026, using only days when the price was actually checked), the lowest listed resale price on Vivid Seats, TicketNetwork or StubHub International was lower the day before the show than a week earlier at 60% of them, higher at 34% and about the same at 6%. At about 1 in 6 shows the price rose by a quarter or more. From the day before to show day itself it was less clear: lower at 54% and higher at 38%.
 
 These are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show. Fees and seat choice change what you pay. See the [full breakdown by site](/blog/do-concert-ticket-prices-drop-in-the-last-week), then [compare sellers for your date](/compare-concert-ticket-prices) at the same quantity before you buy.
 

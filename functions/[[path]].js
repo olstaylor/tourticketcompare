@@ -9546,7 +9546,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       route
     )}<h1 id="artistCityTitle">${escapeHtml(artist.name)} Tickets in ${escapeHtml(
       artistCity.label
-    )}</h1>${presaleLinkHtml}${cheapestHtml}${priceAnswerHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" })}${renderShowBoardServerHtml(
+    )}</h1>${presaleLinkHtml}${cheapestHtml}${priceAnswerHtml}${renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
       true,
@@ -9560,7 +9560,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       eventPageLinker(route.events || events, [artist]),
       [],
       Boolean(priceAnswerHtml && priceAnswerHtml.includes(PRICE_BOARD_FEE_SENTENCE))
-    )}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
+    )}${renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" })}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
       "How prices and links work, and useful links",
       `${renderArtistTicketHelpHtml(artistTicketHelp())}<section class="nested-panel"><h2>Useful links</h2><div class="mini-link-grid">${anchor(
       `All ${artist.name} tickets and dates`,

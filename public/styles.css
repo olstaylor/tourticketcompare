@@ -3650,3 +3650,15 @@ code {
   display: inline-block;
   padding: 6px 0;
 }
+
+/* Artist cheapest panel: one price, one button, one line of context. */
+.price-hero { display: grid; gap: 8px; }
+.price-hero__amount { margin: 0; font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1; font-weight: 800; color: var(--green); letter-spacing: -0.02em; }
+.price-hero__basis { display: block; margin-top: 6px; font-size: 0.9rem; line-height: 1.3; font-weight: 600; letter-spacing: 0; color: var(--muted); }
+.price-hero__where { margin: 0; font-size: 1rem; line-height: 1.35; }
+.price-hero__meta { margin: 0; font-size: 0.85rem; line-height: 1.4; }
+.price-hero .action-row { margin: 4px 0 0; }
+.price-hero .provider-cta-hero { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; background: var(--green); color: #fff; border-color: var(--green); font-weight: 700; font-size: 1.05rem; }
+.price-hero .provider-cta-hero .provider-cta-name { color: inherit; }
+.price-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
+.price-row > p { margin: 0; }

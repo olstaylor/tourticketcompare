@@ -3881,7 +3881,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
   }
   const items = lines
     .slice(0, 3)
-    .map(({ row, lane, prefix, suffix = "", uk = false }) => {
+    .map(({ row, lane, prefix, suffix = "", uk = false }, index) => {
       const amount = formatServerPrice(lane.price, lane.currency);
       const date = formatShowDateServer(row.datetimeISO, row.timezone);
       if (!amount || !date) return "";
@@ -3891,6 +3891,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         artistSlug: artist.slug,
         showId: row.showId,
         ctaLocation,
+        heroLabel: compact && index === 0,
         // The sentence above names the date; the button repeats it so the tap
         // target on a multi-date page says which date it opens. Where the panel
         // spans cities ("City (Venue)"), it names the city too, so the first
@@ -3898,11 +3899,19 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         dateLabel: cityOfPlace(place) ? `${date} \u00b7 ${cityOfPlace(place)}` : date
       });
       if (compact) {
-        // Artist page: the price and seller lead in bold, the date, venue and check
-        // time follow in muted text, then the button. Same facts and wording, in
-        // the order a buyer scans them.
+        // Artist page. Each fact once: the price as the largest text with its basis beside
+        // it, the date and place, one button (the same tracked seller link as before), the
+        // check time and caveat, then the compare link. Further picks (UK and Ireland, a
+        // second currency) are compact rows with their own price and link.
+        const fee = lowestFeeNote(lane.provider);
+        const checked = checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true);
         const ukNote = uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : "";
-        return `<p><strong>${escapeHtml(`${prefix}: ${amount} on ${lane.name}`)}</strong><br><span class="muted">${escapeHtml(`for ${date}${place ? ` in ${place}` : ""}.${suffix}${ukNote}`)} ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}${lowestFeeNote(lane.provider) ? ` · ${escapeHtml(lowestFeeNote(lane.provider))}` : ""}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
+        const whereLine = `<strong>${escapeHtml(date)}</strong>${place ? ` \u00b7 ${escapeHtml(place)}` : ""}`;
+        const countLine = escapeHtml(`${prefix}.`);
+        if (index === 0) {
+          return `<div class="price-hero"><p class="price-hero__amount">${escapeHtml(amount)}<span class="price-hero__basis"> listed price \u00b7 fees not confirmed</span></p><p class="price-hero__where">${whereLine}</p><div class="action-row">${button}</div><p class="price-hero__meta muted">${countLine}${escapeHtml(suffix)} ${checked}${fee ? ` \u00b7 ${escapeHtml(fee)}` : ""}${escapeHtml(ukNote)}</p>${compareLinkHtml(eventLinkFor, row, artist, place, date)}</div>`;
+        }
+        return `<div class="price-row"><p><strong>${escapeHtml(`${prefix.replace(/, \d+ priced dates?$/, "")}: ${amount}`)}</strong> <span class="muted">listed price \u00b7 fees not confirmed</span><br><span class="muted">${whereLine} ${checked}${fee ? ` \u00b7 ${escapeHtml(fee)}` : ""}${escapeHtml(ukNote)}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}</div>`;
       }
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}${uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : ""}`
@@ -7366,7 +7375,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
     : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
-  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
+  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
 
 // Copy for a card whose lanes were checked and none had an eligible snapshot.
@@ -7996,8 +8005,9 @@ function renderArtistGlanceHtml(shows, cheapestRows) {
     .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
     .join("")}</dl>`;
 }
-function renderArtistJumpHtml({ hasPriceData, hasFaq }) {
+function renderArtistJumpHtml({ hasPriceData, hasFaq, cityReportPath = "" }) {
   const links = [["#artistShowBoard", "Every date"]];
+  if (cityReportPath) links.push([cityReportPath, "Compare cities"]);
   if (hasPriceData) links.push(["#artistPriceData", "Price history"]);
   if (hasFaq) links.push(["#artistFaq", "Questions"]);
   return `<nav class="jump" aria-label="On this page">${links
@@ -9371,11 +9381,11 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const nextDatesHtml = shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : "";
     const redesignLead = shows.length > 0 && isIndexableArtist && artistUsesRedesignLead(artist.slug);
     const redesignGlanceHtml = redesignLead
-      ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true })
+      ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true, cityReportPath: route.cityReport?.path || "" })
       : "";
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${redesignGlanceHtml}${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${redesignGlanceHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${redesignLead ? "" : renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${redesignLead ? "" : nextDatesHtml}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -9412,7 +9422,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const commercialHtml = shows.length
       ? `${showBoardHtml}${providerPanelHtml}${artistPriceDataBlock}${collapsedGroupHtml(
           "How prices and checks work",
-          `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}`
+          `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}`
         )}`
       : `${showBoardHtml}${renderPastShowPricesHtml(artist, pastShows, route.finalListedPrices, displayableMarketplacePriceLanes(env))}${trustHtml}`;
     // "About these links" and generic buying support describe a populated
@@ -10185,8 +10195,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261221d" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221d" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261221e" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221e" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

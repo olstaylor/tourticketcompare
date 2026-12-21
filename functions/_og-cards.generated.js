@@ -318,7 +318,6 @@ export const OG_CARDS = {
   "/artists/jhene-aiko": {"url":"/og/artists-jhene-aiko.png","alt":"Tickets & tour dates: Jhene Aiko"},
   "/artists/jhene-aiko/ticket-prices": {"url":"/og/artists-jhene-aiko-ticket-prices.png","alt":"Ticket prices: Jhene Aiko"},
   "/artists/jodeci": {"url":"/og/artists-jodeci.png","alt":"Tickets & tour dates: Jodeci"},
-  "/artists/jodeci/ticket-prices": {"url":"/og/artists-jodeci-ticket-prices.png","alt":"Ticket prices: Jodeci"},
   "/artists/john-mayer": {"url":"/og/artists-john-mayer.png","alt":"Tickets & tour dates: John Mayer"},
   "/artists/john-mayer/ticket-prices": {"url":"/og/artists-john-mayer-ticket-prices.png","alt":"Ticket prices: John Mayer"},
   "/artists/john-summit": {"url":"/og/artists-john-summit.png","alt":"Tickets & tour dates: John Summit"},

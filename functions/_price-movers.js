@@ -179,3 +179,14 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
 export function deriveLastMinuteDrops(rows, events, catalog, indexableSlugs = null, now = Date.now()) {
   return derivePriceMovers(rows, events, catalog, indexableSlugs, now, LAST_MINUTE_RULES);
 }
+
+/**
+ * Point each row at its exact event page when the router would render one
+ * (eventPageLinker); otherwise the row keeps its artist-page link.
+ * @param {{movers: any[]}} result derivePriceMovers / deriveLastMinuteDrops output.
+ * @param {(id: unknown) => string} linker
+ */
+export function withEventPageLinks(result, linker) {
+  if (typeof linker !== "function") return result;
+  return { ...result, movers: result.movers.map((m) => ({ ...m, path: linker(m.eventId) || m.path })) };
+}

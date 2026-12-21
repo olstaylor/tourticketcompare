@@ -44,7 +44,7 @@ import { eventLocalDateParts } from "./_event-local-date.js";
 import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
-import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers, deriveLastMinuteDrops } from "./_price-movers.js";
+import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers, deriveLastMinuteDrops, withEventPageLinks } from "./_price-movers.js";
 import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import {
   WORTH_WAITING_PATH,
@@ -885,8 +885,10 @@ async function resolveRoute(pathname, env) {
       .filter((artist) => artist && artistPageIndexable(artist, moverEvents, slugify(artist.slug)))
       .map((artist) => slugify(artist.slug));
     const moverRows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB).catch(() => []);
-    const movers = derivePriceMovers(moverRows, moverEvents, catalog, indexableSlugs);
-    const lastMinute = deriveLastMinuteDrops(moverRows, moverEvents, catalog, indexableSlugs);
+    // Each row links to its exact event page where the router renders one.
+    const moverLinker = eventPageLinker(moverEvents, artistsMeta);
+    const movers = withEventPageLinks(derivePriceMovers(moverRows, moverEvents, catalog, indexableSlugs), moverLinker);
+    const lastMinute = withEventPageLinks(deriveLastMinuteDrops(moverRows, moverEvents, catalog, indexableSlugs), moverLinker);
     return {
       type: "price-movers",
       path,

@@ -38,6 +38,8 @@ assert.deepEqual(candidates.map(({ event }) => event.id), ["g1", "b-tonight", "a
 const links = sellingSoonLinks(candidates, new Set(["a2", "a1"]), undefined, now);
 assert.equal(links.length, 1, "unpriced shows are skipped; one link per artist");
 assert.deepEqual(links[0], { artist_slug: "artist-a", artist_name: "Artist A", date: "Mon, Oct 19", venue: "Hall", city: "Boston", href: "/artists/artist-a#show-a2" });
+assert.equal(sellingSoonLinks(candidates, new Set(["a2"]), 8, now, () => "/events/x-0123456789abcdef")[0].href, "/events/x-0123456789abcdef", "exact event page when one exists");
+assert.ok(sellingSoonLinks(candidates, new Set(["a2"]), 8, now, () => "")[0].href.startsWith("/artists/"), "falls back to the artist-page card");
 assert.deepEqual(sellingSoonLinks(candidates, new Set(["g1", "a1", "a2"]), 1, now).map((item) => item.artist_slug), ["artist-g"], "limit");
 
 // Tomorrow's and tonight's shows stay in until 3 hours before the start.

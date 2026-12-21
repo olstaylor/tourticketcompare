@@ -7,6 +7,7 @@ import { fetchAllEvents } from "../_events-assets.js";
 import { canonicalOrigin } from "../_route-metadata.js";
 import { artistPageIndexable } from "../_artist-indexability.js";
 import { fetchPriceMoverRows } from "../_price-movers.js";
+import { eventPageLinker } from "../_event-pages.js";
 import { withEdgeCache } from "../_edge-cache.js";
 import { FEED_PATHS, artistFeedPath, priceDropEntries, onSaleEntries, renderAtom, slugOf } from "../_feeds.js";
 
@@ -46,7 +47,7 @@ async function feedHandler({ request, env }) {
       .filter((a) => a && (!artistSlug || slugOf(a.slug) === artistSlug) && !demoted.has(slugOf(a.slug)) && artistPageIndexable(a, events, slugOf(a.slug)))
       .map((a) => slugOf(a.slug));
     const rows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB).catch(() => []);
-    entries = priceDropEntries(rows, events, catalog, indexable, Date.now(), kind === "last-minute-drops");
+    entries = priceDropEntries(rows, events, catalog, indexable, Date.now(), kind === "last-minute-drops", eventPageLinker(events, metas));
   } else {
     entries = onSaleEntries(events.filter((e) => !demoted.has(slugOf(e?.artist_slug))));
     if (artistSlug) entries = entries.filter((e) => e.slug === artistSlug);

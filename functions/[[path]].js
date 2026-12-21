@@ -8855,18 +8855,19 @@ function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), 
 // listed price with its seller and check time, and days to go. Facts already on
 // the page; nothing is computed across dates or sellers.
 function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
-  const cells = [["Date", escapeHtml(dateLabel)], ["Where", escapeHtml([show.venue, show.city].filter(Boolean).join(", "))]];
-  const amount = !held && row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
-  if (amount) {
-    cells.push(["Lowest listed for this date", `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(row.lowest.name)}</span>`]);
-    cells.push(["Last checked", checkedTimeHtml(row.lowest.fetchedAt, formatServerSnapshotTime(row.lowest.fetchedAt), true)]);
-  }
+  // One line under the title. Date, venue and city are in the title and the
+  // lowest price and its check time are in the price answer and the seller card
+  // below, so only what the title lacks is stated here: start time and days to go.
+  if (held) return "";
+  const parts = [];
+  const localTime = showLocalTimeServer(show.dateTimeISO, show.timezone);
+  if (localTime) parts.push(`Listed start time: ${localTime} local time.`);
   const startMs = Date.parse(show.dateTimeISO || "");
-  if (!held && Number.isFinite(startMs) && startMs > now) {
+  if (Number.isFinite(startMs) && startMs > now) {
     const days = Math.ceil((startMs - now) / 86400000);
-    cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
+    parts.push(days === 1 ? "1 day to go." : `${days} days to go.`);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl>`;
+  return parts.length ? `<p class="lead" data-event-meta>${escapeHtml(parts.join(" "))}</p>` : "";
 }
 
 function renderEventPageBody(route, events, env) {
@@ -8971,13 +8972,11 @@ function renderEventPageBody(route, events, env) {
   const status = eventStatusFact(show);
   const previousDate = eventPreviousStartDate(show);
   const facts = [
-    ["Artist", anchor(artist.name, `/artists/${artist.slug}`, "text-link")],
     eventName && eventName.toLowerCase() !== artist.name.toLowerCase() ? ["Billed as", escapeHtml(eventName)] : null,
     show.tour_name ? ["Tour", escapeHtml(show.tour_name)] : null,
     eventEndDate(show) ? ["Ends", escapeHtml(`${formatShowDateServer(show.end_datetime_iso, show.timezone)} ${showLocalTimeServer(show.end_datetime_iso, show.timezone, true)}`)] : null,
     ["Venue", escapeHtml(show.venue)],
     ["City", escapeHtml([show.city, show.country ? normalizeCountry(show.country) : ""].filter(Boolean).join(", "))],
-    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     localTime ? ["Start time", `${escapeHtml(localTime)} local time`] : null,
     status ? ["Status", escapeHtml(status)] : null,
     // Buying facts from this date's own Ticketmaster record (owner pick
@@ -9004,15 +9003,19 @@ function renderEventPageBody(route, events, env) {
   const eventPresaleLead = held
     ? ""
     : artistPresaleLead(artist.name, presalesForShows(deriveArtistPresales(route.events || events, artist.slug), new Set([eventId])));
+  // The way back to the other dates sits right under the seller list, not at the
+  // foot of the page.
+  const otherDatesHtml = `<p class="event-other-dates">${[
+    route.artistCityPath ? anchor(`All ${artist.name} dates in ${route.artistCityLabel}`, route.artistCityPath, "text-link") : "",
+    anchor(`All ${artist.name} tickets and dates`, `/artists/${artist.slug}`, "text-link")
+  ].filter(Boolean).join(" · ")}</p>`;
   const links = [
     eventPresaleLead ? anchor(eventPresaleLead, presalePath(artist.slug), "mini-link") : "",
     priceGuideLive ? anchor(`${artist.name} ticket prices by date`, priceGuidePath(artist.slug), "mini-link") : "",
-    route.artistCityPath ? anchor(`All ${artist.name} dates in ${route.artistCityLabel}`, route.artistCityPath, "mini-link") : "",
-    anchor(`All ${artist.name} tickets and dates`, `/artists/${artist.slug}`, "mini-link"),
     route.venuePath ? anchor(`Concerts at ${show.venue}`, route.venuePath, "mini-link") : "",
     route.cityPath ? anchor(`Concerts in ${show.city}`, route.cityPath, "mini-link") : ""
   ].filter(Boolean);
-  const linksHtml = `<section class="nested-panel"><h2>More ${escapeHtml(artist.name)} dates</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
+  const linksHtml = `<section class="nested-panel"><h2>More from ${escapeHtml(artist.name)}</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
 
   // "What to know": the page's own facts restated as a buyer's checklist, plus
   // links to the guides that cover delivery, scams and cancellations. No door
@@ -9045,14 +9048,6 @@ function renderEventPageBody(route, events, env) {
     .map((item) => `<li>${item}</li>`)
     .join("")}</ul>${knowGuides.length ? `<div class="mini-link-grid">${knowGuides.join("")}</div>` : ""}</section>`;
 
-  // The answer-first lead: who, where, when and which ticket sites, in one
-  // place under the title, so a reader or an answer engine quoting the top of
-  // the page gets the facts. Stated once: "What to know" keeps only the
-  // door-time caveat. A held date gets no lead (its status is the answer).
-  const leadText = held
-    ? ""
-    : `${localTime ? `Listed start time: ${localTime} local time. ` : ""}`.trim();
-  const leadHtml = leadText ? `<p class="lead">${escapeHtml(leadText)}</p>` : "";
   const ticketsHeading = held ? "Ticket status" : "Explore ticket options";
   // "Plan your concert" (functions/_plan-your-concert.js): hotels experiment,
   // under the ticket comparison, off unless the flag and affiliate id are set.
@@ -9072,9 +9067,9 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
+  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div>${otherDatesHtml}</section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${priceRangeHtml}${collapsedGroupHtml("Price notes, event details, nearby shows and buying notes", `${pricesHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {

@@ -291,9 +291,14 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/8:00 PM local time/.test(text(mainOf(page.html))), "the page states the local start time");
   assert(/About prices, seller order/.test(page.html), "the money disclosure sits with the buttons");
   // Answer-first lead: who, where, when and the linked sites, directly under the title, said once.
-  const lead = text(meta(page.html, /<\/h1>(<p class="lead">[\s\S]*?<\/p>)/));
+  const lead = text(meta(page.html, /<\/h1>(<p class="lead"[^>]*>[\s\S]*?<\/p>)/));
   assert(/Listed start time: 8:00 PM local time\./.test(lead), `the lead states local time (got ${lead})`);
   assert(!/plays Fixture Arena/.test(lead), "the lead does not repeat the title's venue and date");
+  // Buyer-journey trim (2026-12-21): no five-tile glance block repeating the title and price, the way back to the
+  // other dates sits under the seller list, and details/price notes are folded into the closed group.
+  assert(!/class="glance/.test(page.html), "no glance tile block repeats the title, date and price");
+  assert(mainOf(page.html).indexOf("event-other-dates") > mainOf(page.html).indexOf(`id="eventTicketsTitle"`) && mainOf(page.html).indexOf("event-other-dates") < mainOf(page.html).indexOf("event-price-sentence"), "the link to the artist's other dates sits right under the seller list");
+  assert(/<details[^>]*>[\s\S]*?<summary[^>]*>[^<]*Event details[^<]*<\/summary>[\s\S]*eventFactsTitle/.test(mainOf(page.html)) || mainOf(page.html).indexOf("eventFactsTitle") > mainOf(page.html).indexOf("Price notes, event details"), "event details sit inside the folded group");
   // Revenue-per-visitor test 1 (2026-10-23): the cheapest listed price as a
   // button right under the lead, above the card, with its own cta_location.
   const answer = meta(page.html, /(<section[^>]*aria-labelledby="eventAnswerTitle"[\s\S]*?<\/section>)/);

@@ -1,0 +1,874 @@
+{
+  "storyType": "monthly-tour-movers",
+  "asOf": "2026-12-21",
+  "source": "provider_pricing_daily (D1 tourticketcompare-demand), low_price_last per event x provider x UTC day; country from event_price_timing_events; read 2026-12-21 through the Cloudflare D1 API. Method: query.js in this folder.",
+  "scope": "US dates (event country = United States Of America), USD, event_date >= 2026-12-27; base = median of daily last low 2026-11-18..20, end = median 2026-12-18..20, each needing 2+ of 3 days; same event + same site only; comparisons with either reading >= $1,000 excluded as placeholders; within 2% = about the same. Medians of an even count are the mean of the middle two.",
+  "naming": "artist listed when 8+ dates, |median change| >= 5%, 2+ sites with 5+ dates, and every site with 5+ dates has a median change of the same sign",
+  "totals": {
+    "comparisons": 4794,
+    "dates": 2208,
+    "artists": 151,
+    "lower": 2648,
+    "higher": 1300,
+    "within2": 846,
+    "medianChangePct": -3.2,
+    "medianLowUsdStart": 90,
+    "medianLowUsdEnd": 87.4,
+    "largestArtistShare": 0.0223
+  },
+  "sites": [
+    {
+      "site": "vivid-seats",
+      "dates": 1891,
+      "lower": 784,
+      "higher": 557,
+      "within2": 550,
+      "medianChangePct": 0
+    },
+    {
+      "site": "ticketnetwork",
+      "dates": 2093,
+      "lower": 1521,
+      "higher": 416,
+      "within2": 156,
+      "medianChangePct": -4.4
+    },
+    {
+      "site": "stubhub-international",
+      "dates": 810,
+      "lower": 343,
+      "higher": 327,
+      "within2": 140,
+      "medianChangePct": 0
+    }
+  ],
+  "named": [
+    {
+      "artist": "warren-zeiders",
+      "dates": 12,
+      "comparisons": 24,
+      "lower": 19,
+      "higher": 0,
+      "medianChangePct": -30.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 10,
+          "medianChangePct": -28.1,
+          "medianLowUsdStart": 73.5,
+          "medianLowUsdEnd": 54.5
+        },
+        "ticketnetwork": {
+          "dates": 11,
+          "medianChangePct": -31.1,
+          "medianLowUsdStart": 80.5,
+          "medianLowUsdEnd": 59.8
+        },
+        "stubhub-international": {
+          "dates": 3,
+          "medianChangePct": -36.6,
+          "medianLowUsdStart": 57.59,
+          "medianLowUsdEnd": 41.28
+        }
+      }
+    },
+    {
+      "artist": "phoebe-bridgers",
+      "dates": 18,
+      "comparisons": 49,
+      "lower": 42,
+      "higher": 7,
+      "medianChangePct": -29.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 18,
+          "medianChangePct": -36.5,
+          "medianLowUsdStart": 208.0,
+          "medianLowUsdEnd": 126.5
+        },
+        "ticketnetwork": {
+          "dates": 18,
+          "medianChangePct": -37.0,
+          "medianLowUsdStart": 232.88,
+          "medianLowUsdEnd": 131.1
+        },
+        "stubhub-international": {
+          "dates": 13,
+          "medianChangePct": -13.5,
+          "medianLowUsdStart": 126.87,
+          "medianLowUsdEnd": 117.0
+        }
+      }
+    },
+    {
+      "artist": "def-leppard",
+      "dates": 39,
+      "comparisons": 92,
+      "lower": 75,
+      "higher": 9,
+      "medianChangePct": -22.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 38,
+          "medianChangePct": -22.5,
+          "medianLowUsdStart": 124.0,
+          "medianLowUsdEnd": 109.5
+        },
+        "ticketnetwork": {
+          "dates": 39,
+          "medianChangePct": -23.5,
+          "medianLowUsdStart": 136.85,
+          "medianLowUsdEnd": 116.15
+        },
+        "stubhub-international": {
+          "dates": 15,
+          "medianChangePct": -9.5,
+          "medianLowUsdStart": 102.24,
+          "medianLowUsdEnd": 94.22
+        }
+      }
+    },
+    {
+      "artist": "jhene-aiko",
+      "dates": 30,
+      "comparisons": 59,
+      "lower": 54,
+      "higher": 5,
+      "medianChangePct": -21.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 29,
+          "medianChangePct": -14.4,
+          "medianLowUsdStart": 114.0,
+          "medianLowUsdEnd": 101.0
+        },
+        "ticketnetwork": {
+          "dates": 30,
+          "medianChangePct": -27.0,
+          "medianLowUsdStart": 151.23,
+          "medianLowUsdEnd": 115.58
+        }
+      }
+    },
+    {
+      "artist": "stray-kids",
+      "dates": 10,
+      "comparisons": 29,
+      "lower": 22,
+      "higher": 5,
+      "medianChangePct": -19.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 9,
+          "medianChangePct": -18.3,
+          "medianLowUsdStart": 111.0,
+          "medianLowUsdEnd": 92.0
+        },
+        "ticketnetwork": {
+          "dates": 10,
+          "medianChangePct": -25.3,
+          "medianLowUsdStart": 115.58,
+          "medianLowUsdEnd": 93.73
+        },
+        "stubhub-international": {
+          "dates": 10,
+          "medianChangePct": -15.9,
+          "medianLowUsdStart": 85.84,
+          "medianLowUsdEnd": 78.07
+        }
+      }
+    },
+    {
+      "artist": "alex-warren",
+      "dates": 21,
+      "comparisons": 46,
+      "lower": 40,
+      "higher": 5,
+      "medianChangePct": -15.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 20,
+          "medianChangePct": -11.1,
+          "medianLowUsdStart": 76.5,
+          "medianLowUsdEnd": 70.0
+        },
+        "ticketnetwork": {
+          "dates": 20,
+          "medianChangePct": -27.6,
+          "medianLowUsdStart": 93.73,
+          "medianLowUsdEnd": 66.7
+        },
+        "stubhub-international": {
+          "dates": 6,
+          "medianChangePct": -15.6,
+          "medianLowUsdStart": 78.53,
+          "medianLowUsdEnd": 63.84
+        }
+      }
+    },
+    {
+      "artist": "billy-strings",
+      "dates": 17,
+      "comparisons": 29,
+      "lower": 22,
+      "higher": 7,
+      "medianChangePct": -14.9,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 12,
+          "medianChangePct": -12.6,
+          "medianLowUsdStart": 86.5,
+          "medianLowUsdEnd": 74.0
+        },
+        "ticketnetwork": {
+          "dates": 17,
+          "medianChangePct": -16.3,
+          "medianLowUsdStart": 105.8,
+          "medianLowUsdEnd": 86.25
+        }
+      }
+    },
+    {
+      "artist": "dylan-scott",
+      "dates": 17,
+      "comparisons": 33,
+      "lower": 27,
+      "higher": 1,
+      "medianChangePct": -13.8,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 16,
+          "medianChangePct": -11.5,
+          "medianLowUsdStart": 66.0,
+          "medianLowUsdEnd": 55.5
+        },
+        "ticketnetwork": {
+          "dates": 16,
+          "medianChangePct": -14.9,
+          "medianLowUsdStart": 79.93,
+          "medianLowUsdEnd": 58.08
+        },
+        "stubhub-international": {
+          "dates": 1,
+          "medianChangePct": -6.0,
+          "medianLowUsdStart": 48.33,
+          "medianLowUsdEnd": 45.41
+        }
+      }
+    },
+    {
+      "artist": "megadeth",
+      "dates": 34,
+      "comparisons": 64,
+      "lower": 59,
+      "higher": 2,
+      "medianChangePct": -13.8,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 33,
+          "medianChangePct": -13.7,
+          "medianLowUsdStart": 61.0,
+          "medianLowUsdEnd": 53.0
+        },
+        "ticketnetwork": {
+          "dates": 31,
+          "medianChangePct": -15.4,
+          "medianLowUsdStart": 66.7,
+          "medianLowUsdEnd": 56.35
+        }
+      }
+    },
+    {
+      "artist": "missio",
+      "dates": 13,
+      "comparisons": 24,
+      "lower": 22,
+      "higher": 0,
+      "medianChangePct": -13.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 11,
+          "medianChangePct": -13.0,
+          "medianLowUsdStart": 54.0,
+          "medianLowUsdEnd": 46.0
+        },
+        "ticketnetwork": {
+          "dates": 13,
+          "medianChangePct": -17.6,
+          "medianLowUsdStart": 55.2,
+          "medianLowUsdEnd": 46.0
+        }
+      }
+    },
+    {
+      "artist": "morgan-wallen",
+      "dates": 12,
+      "comparisons": 30,
+      "lower": 25,
+      "higher": 3,
+      "medianChangePct": -13.0,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 8,
+          "medianChangePct": -17.8,
+          "medianLowUsdStart": 185.0,
+          "medianLowUsdEnd": 132.5
+        },
+        "ticketnetwork": {
+          "dates": 12,
+          "medianChangePct": -6.5,
+          "medianLowUsdStart": 173.08,
+          "medianLowUsdEnd": 175.38
+        },
+        "stubhub-international": {
+          "dates": 10,
+          "medianChangePct": -12.2,
+          "medianLowUsdStart": 158.44,
+          "medianLowUsdEnd": 128.0
+        }
+      }
+    },
+    {
+      "artist": "feid",
+      "dates": 28,
+      "comparisons": 80,
+      "lower": 59,
+      "higher": 9,
+      "medianChangePct": -11.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 27,
+          "medianChangePct": -7.9,
+          "medianLowUsdStart": 85.0,
+          "medianLowUsdEnd": 79.0
+        },
+        "ticketnetwork": {
+          "dates": 28,
+          "medianChangePct": -13.4,
+          "medianLowUsdStart": 94.88,
+          "medianLowUsdEnd": 89.13
+        },
+        "stubhub-international": {
+          "dates": 25,
+          "medianChangePct": -10.8,
+          "medianLowUsdStart": 72.84,
+          "medianLowUsdEnd": 66.31
+        }
+      }
+    },
+    {
+      "artist": "michelle-branch",
+      "dates": 16,
+      "comparisons": 32,
+      "lower": 21,
+      "higher": 8,
+      "medianChangePct": -11.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 14,
+          "medianChangePct": -11.2,
+          "medianLowUsdStart": 76.5,
+          "medianLowUsdEnd": 54.5
+        },
+        "ticketnetwork": {
+          "dates": 16,
+          "medianChangePct": -10.4,
+          "medianLowUsdStart": 69.58,
+          "medianLowUsdEnd": 56.02
+        },
+        "stubhub-international": {
+          "dates": 2,
+          "medianChangePct": 16.5,
+          "medianLowUsdStart": 86.64,
+          "medianLowUsdEnd": 81.21
+        }
+      }
+    },
+    {
+      "artist": "hilary-duff",
+      "dates": 20,
+      "comparisons": 54,
+      "lower": 44,
+      "higher": 3,
+      "medianChangePct": -9.9,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 15,
+          "medianChangePct": -9.6,
+          "medianLowUsdStart": 87.0,
+          "medianLowUsdEnd": 79.0
+        },
+        "ticketnetwork": {
+          "dates": 20,
+          "medianChangePct": -16.7,
+          "medianLowUsdStart": 96.6,
+          "medianLowUsdEnd": 80.5
+        },
+        "stubhub-international": {
+          "dates": 19,
+          "medianChangePct": -9.2,
+          "medianLowUsdStart": 74.02,
+          "medianLowUsdEnd": 66.33
+        }
+      }
+    },
+    {
+      "artist": "kenny-chesney",
+      "dates": 19,
+      "comparisons": 46,
+      "lower": 36,
+      "higher": 1,
+      "medianChangePct": -9.8,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 18,
+          "medianChangePct": -10.1,
+          "medianLowUsdStart": 117.0,
+          "medianLowUsdEnd": 101.5
+        },
+        "ticketnetwork": {
+          "dates": 18,
+          "medianChangePct": -11.1,
+          "medianLowUsdStart": 139.73,
+          "medianLowUsdEnd": 106.95
+        },
+        "stubhub-international": {
+          "dates": 10,
+          "medianChangePct": -7.2,
+          "medianLowUsdStart": 102.0,
+          "medianLowUsdEnd": 96.52
+        }
+      }
+    },
+    {
+      "artist": "kpop-demon-hunters",
+      "dates": 15,
+      "comparisons": 25,
+      "lower": 21,
+      "higher": 3,
+      "medianChangePct": -8.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 7,
+          "medianChangePct": -3.6,
+          "medianLowUsdStart": 130.0,
+          "medianLowUsdEnd": 123.0
+        },
+        "ticketnetwork": {
+          "dates": 13,
+          "medianChangePct": -27.0,
+          "medianLowUsdStart": 159.85,
+          "medianLowUsdEnd": 128.8
+        },
+        "stubhub-international": {
+          "dates": 5,
+          "medianChangePct": -6.1,
+          "medianLowUsdStart": 108.76,
+          "medianLowUsdEnd": 99.15
+        }
+      }
+    },
+    {
+      "artist": "valley",
+      "dates": 15,
+      "comparisons": 26,
+      "lower": 17,
+      "higher": 7,
+      "medianChangePct": -8.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 12,
+          "medianChangePct": -4.0,
+          "medianLowUsdStart": 51.0,
+          "medianLowUsdEnd": 51.5
+        },
+        "ticketnetwork": {
+          "dates": 14,
+          "medianChangePct": -12.0,
+          "medianLowUsdStart": 54.05,
+          "medianLowUsdEnd": 57.5
+        }
+      }
+    },
+    {
+      "artist": "harry-styles",
+      "dates": 18,
+      "comparisons": 49,
+      "lower": 31,
+      "higher": 14,
+      "medianChangePct": -8.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 13,
+          "medianChangePct": -1.3,
+          "medianLowUsdStart": 82.0,
+          "medianLowUsdEnd": 82.0
+        },
+        "ticketnetwork": {
+          "dates": 18,
+          "medianChangePct": -13.2,
+          "medianLowUsdStart": 82.23,
+          "medianLowUsdEnd": 76.48
+        },
+        "stubhub-international": {
+          "dates": 18,
+          "medianChangePct": -6.9,
+          "medianLowUsdStart": 63.37,
+          "medianLowUsdEnd": 66.01
+        }
+      }
+    },
+    {
+      "artist": "air-supply",
+      "dates": 10,
+      "comparisons": 19,
+      "lower": 15,
+      "higher": 1,
+      "medianChangePct": -8.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 10,
+          "medianChangePct": -6.4,
+          "medianLowUsdStart": 92.5,
+          "medianLowUsdEnd": 80.5
+        },
+        "ticketnetwork": {
+          "dates": 8,
+          "medianChangePct": -6.1,
+          "medianLowUsdStart": 99.48,
+          "medianLowUsdEnd": 85.1
+        },
+        "stubhub-international": {
+          "dates": 1,
+          "medianChangePct": -24.1,
+          "medianLowUsdStart": 67.0,
+          "medianLowUsdEnd": 50.88
+        }
+      }
+    },
+    {
+      "artist": "breaking-benjamin",
+      "dates": 16,
+      "comparisons": 32,
+      "lower": 22,
+      "higher": 6,
+      "medianChangePct": -7.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 16,
+          "medianChangePct": -6.5,
+          "medianLowUsdStart": 68.5,
+          "medianLowUsdEnd": 64.5
+        },
+        "ticketnetwork": {
+          "dates": 16,
+          "medianChangePct": -11.5,
+          "medianLowUsdStart": 84.53,
+          "medianLowUsdEnd": 67.85
+        }
+      }
+    },
+    {
+      "artist": "yuridia",
+      "dates": 20,
+      "comparisons": 47,
+      "lower": 35,
+      "higher": 7,
+      "medianChangePct": -5.9,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 18,
+          "medianChangePct": -7.1,
+          "medianLowUsdStart": 78.0,
+          "medianLowUsdEnd": 76.0
+        },
+        "ticketnetwork": {
+          "dates": 19,
+          "medianChangePct": -4.3,
+          "medianLowUsdStart": 85.1,
+          "medianLowUsdEnd": 75.9
+        },
+        "stubhub-international": {
+          "dates": 10,
+          "medianChangePct": -4.9,
+          "medianLowUsdStart": 69.85,
+          "medianLowUsdEnd": 65.76
+        }
+      }
+    },
+    {
+      "artist": "mico",
+      "dates": 11,
+      "comparisons": 20,
+      "lower": 14,
+      "higher": 3,
+      "medianChangePct": -5.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 9,
+          "medianChangePct": -5.2,
+          "medianLowUsdStart": 50.0,
+          "medianLowUsdEnd": 49.0
+        },
+        "ticketnetwork": {
+          "dates": 11,
+          "medianChangePct": -6.8,
+          "medianLowUsdStart": 51.75,
+          "medianLowUsdEnd": 47.15
+        }
+      }
+    },
+    {
+      "artist": "morat",
+      "dates": 11,
+      "comparisons": 30,
+      "lower": 20,
+      "higher": 5,
+      "medianChangePct": -5.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 10,
+          "medianChangePct": -7.7,
+          "medianLowUsdStart": 71.0,
+          "medianLowUsdEnd": 66.0
+        },
+        "ticketnetwork": {
+          "dates": 11,
+          "medianChangePct": -6.4,
+          "medianLowUsdStart": 83.95,
+          "medianLowUsdEnd": 77.05
+        },
+        "stubhub-international": {
+          "dates": 9,
+          "medianChangePct": -3.3,
+          "medianLowUsdStart": 60.71,
+          "medianLowUsdEnd": 58.68
+        }
+      }
+    },
+    {
+      "artist": "lizzy-mcalpine",
+      "dates": 24,
+      "comparisons": 58,
+      "lower": 21,
+      "higher": 35,
+      "medianChangePct": 5.0,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 24,
+          "medianChangePct": 4.8,
+          "medianLowUsdStart": 138.0,
+          "medianLowUsdEnd": 136.0
+        },
+        "ticketnetwork": {
+          "dates": 24,
+          "medianChangePct": 1.3,
+          "medianLowUsdStart": 113.28,
+          "medianLowUsdEnd": 121.33
+        },
+        "stubhub-international": {
+          "dates": 10,
+          "medianChangePct": 16.7,
+          "medianLowUsdStart": 55.98,
+          "medianLowUsdEnd": 61.77
+        }
+      }
+    },
+    {
+      "artist": "zach-bryan",
+      "dates": 16,
+      "comparisons": 43,
+      "lower": 4,
+      "higher": 31,
+      "medianChangePct": 5.6,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 15,
+          "medianChangePct": 5.6,
+          "medianLowUsdStart": 93.0,
+          "medianLowUsdEnd": 112.0
+        },
+        "ticketnetwork": {
+          "dates": 16,
+          "medianChangePct": 4.0,
+          "medianLowUsdStart": 94.88,
+          "medianLowUsdEnd": 98.9
+        },
+        "stubhub-international": {
+          "dates": 12,
+          "medianChangePct": 10.7,
+          "medianLowUsdStart": 75.76,
+          "medianLowUsdEnd": 92.0
+        }
+      }
+    },
+    {
+      "artist": "gracie-abrams",
+      "dates": 24,
+      "comparisons": 72,
+      "lower": 25,
+      "higher": 43,
+      "medianChangePct": 6.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 24,
+          "medianChangePct": 7.5,
+          "medianLowUsdStart": 62.5,
+          "medianLowUsdEnd": 72.0
+        },
+        "ticketnetwork": {
+          "dates": 24,
+          "medianChangePct": 0.9,
+          "medianLowUsdStart": 75.9,
+          "medianLowUsdEnd": 80.5
+        },
+        "stubhub-international": {
+          "dates": 24,
+          "medianChangePct": 6.5,
+          "medianLowUsdStart": 54.42,
+          "medianLowUsdEnd": 60.44
+        }
+      }
+    },
+    {
+      "artist": "lord-huron",
+      "dates": 8,
+      "comparisons": 19,
+      "lower": 5,
+      "higher": 11,
+      "medianChangePct": 6.9,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 8,
+          "medianChangePct": 5.5,
+          "medianLowUsdStart": 147.5,
+          "medianLowUsdEnd": 148.5
+        },
+        "ticketnetwork": {
+          "dates": 8,
+          "medianChangePct": 10.8,
+          "medianLowUsdStart": 120.75,
+          "medianLowUsdEnd": 125.35
+        },
+        "stubhub-international": {
+          "dates": 3,
+          "medianChangePct": 3.6,
+          "medianLowUsdStart": 126.49,
+          "medianLowUsdEnd": 114.24
+        }
+      }
+    },
+    {
+      "artist": "andrea-bocelli",
+      "dates": 9,
+      "comparisons": 27,
+      "lower": 7,
+      "higher": 18,
+      "medianChangePct": 9.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 9,
+          "medianChangePct": 4.0,
+          "medianLowUsdStart": 146.0,
+          "medianLowUsdEnd": 152.0
+        },
+        "ticketnetwork": {
+          "dates": 9,
+          "medianChangePct": 6.8,
+          "medianLowUsdStart": 163.3,
+          "medianLowUsdEnd": 164.45
+        },
+        "stubhub-international": {
+          "dates": 9,
+          "medianChangePct": 11.8,
+          "medianLowUsdStart": 122.33,
+          "medianLowUsdEnd": 131.52
+        }
+      }
+    },
+    {
+      "artist": "remi-wolf",
+      "dates": 22,
+      "comparisons": 44,
+      "lower": 12,
+      "higher": 31,
+      "medianChangePct": 16.5,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 19,
+          "medianChangePct": 29.2,
+          "medianLowUsdStart": 156.0,
+          "medianLowUsdEnd": 159.0
+        },
+        "ticketnetwork": {
+          "dates": 22,
+          "medianChangePct": 14.6,
+          "medianLowUsdStart": 155.83,
+          "medianLowUsdEnd": 143.18
+        },
+        "stubhub-international": {
+          "dates": 3,
+          "medianChangePct": 9.5,
+          "medianLowUsdStart": 146.15,
+          "medianLowUsdEnd": 152.64
+        }
+      }
+    },
+    {
+      "artist": "kings-of-leon",
+      "dates": 27,
+      "comparisons": 72,
+      "lower": 9,
+      "higher": 61,
+      "medianChangePct": 26.2,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 27,
+          "medianChangePct": 20.7,
+          "medianLowUsdStart": 51.0,
+          "medianLowUsdEnd": 62.0
+        },
+        "ticketnetwork": {
+          "dates": 25,
+          "medianChangePct": 24.3,
+          "medianLowUsdStart": 43.7,
+          "medianLowUsdEnd": 60.95
+        },
+        "stubhub-international": {
+          "dates": 20,
+          "medianChangePct": 30.7,
+          "medianLowUsdStart": 34.32,
+          "medianLowUsdEnd": 51.5
+        }
+      }
+    },
+    {
+      "artist": "olivia-rodrigo",
+      "dates": 20,
+      "comparisons": 60,
+      "lower": 4,
+      "higher": 54,
+      "medianChangePct": 30.1,
+      "bySite": {
+        "vivid-seats": {
+          "dates": 20,
+          "medianChangePct": 18.1,
+          "medianLowUsdStart": 424.5,
+          "medianLowUsdEnd": 515.0
+        },
+        "ticketnetwork": {
+          "dates": 20,
+          "medianChangePct": 40.0,
+          "medianLowUsdStart": 415.73,
+          "medianLowUsdEnd": 635.95
+        },
+        "stubhub-international": {
+          "dates": 20,
+          "medianChangePct": 855.2,
+          "medianLowUsdStart": 178.55,
+          "medianLowUsdEnd": 461.28
+        }
+      }
+    }
+  ],
+  "notes": "Comparison count per artist is all sites combined. Dates for a site are distinct events with a comparison on that site. Unlike the previous edition, US dates are selected by the event's country field, not by city name, so US cities sharing a name with a non-US city are included. Exclusion counts (thin window, placeholder) were not tallied. StubHub International readings for Olivia Rodrigo rose a median 855% ($178.55 to $461.28), which looks like placeholder-style values; the post relies on Vivid Seats and TicketNetwork for her."
+}

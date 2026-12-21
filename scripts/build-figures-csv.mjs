@@ -11,10 +11,12 @@ const csv = (rows) => rows.map((r) => r.map((c) => (/[",\n]/.test(String(c)) ? `
 
 const IDX = "have-2027-concert-ticket-prices-gone-down-since-first-listed";
 const MON = "which-tours-got-cheaper-on-resale-december-2026";
+const JAN = "which-tours-got-cheaper-on-resale-january-2027";
 
 export function build() {
   const a = read(IDX);
   const b = read(MON);
+  const j = read(JAN);
   const out = {};
   out["2027-price-index-by-site.csv"] = csv([
     ["site", "comparisons", "lower", "higher", "within_2_percent", "as_of", "basis"],
@@ -31,6 +33,14 @@ export function build() {
   out["monthly-movers-by-tour.csv"] = csv([
     ["artist", "dates", "comparisons", "lower", "higher", "typical_change_percent", "as_of"],
     ...b.named.map((t) => [t.artist, t.dates, t.comparisons, t.lower, t.higher, t.medianChangePct, b.asOf]),
+  ]);
+  out["monthly-movers-jan-2027-by-site.csv"] = csv([
+    ["site", "dates", "lower", "higher", "within_2_percent", "typical_change_percent", "as_of", "basis"],
+    ...j.sites.map((s) => [s.site, s.dates, s.lower, s.higher, s.within2, s.medianChangePct, j.asOf, "US dates, lowest listed resale price, 18-20 Nov vs 18-20 Dec 2026, each site vs itself, USD"]),
+  ]);
+  out["monthly-movers-jan-2027-by-tour.csv"] = csv([
+    ["artist", "dates", "comparisons", "lower", "higher", "typical_change_percent", "as_of"],
+    ...j.named.map((t) => [t.artist, t.dates, t.comparisons, t.lower, t.higher, t.medianChangePct, j.asOf]),
   ]);
   return out;
 }

@@ -21,7 +21,7 @@ Warren Zeiders, Phoebe Bridgers and Def Leppard dates had the largest falls amon
 
 For more recent changes, use [Is it worth waiting?](/is-it-worth-waiting), which states the dates being compared. For the latest listed price of a particular show, open the relevant artist's page and read the check time beside it.
 
-TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both observation windows, and compared each one with itself a month earlier. That gave 4,794 comparisons across 2,208 dates by 151 artists. The lowest listed price was lower at 2,648 of them (55%), higher at 1,300 (27%), and within 2% at the other 846. The typical move was a fall of 3.2%, and the median lowest listed price across all comparisons went from $90 to $87.40.
+TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both observation windows, and compared each one with itself a month earlier. That gave 4,794 comparisons across 2,208 dates by 151 artists. The lowest listed price was lower at 2,648 of them (55%), higher at 1,300 (27%), and within 2% at the other 846. The typical move was a fall of 3.2%, and the median lowest listed price across all comparisons was $90 and then $87.40.
 
 That is a change from the [previous comparison](/blog/which-tours-got-cheaper-on-resale-december-2026), when falls and rises were almost level, 1,246 to 1,162. This one covers more dates and artists, and the sites differ in the size of the shift.
 
@@ -62,7 +62,7 @@ The biggest fall was Warren Zeiders, with 12 dates and 19 of 24 comparisons lowe
 
 Phoebe Bridgers had the largest tour in the top group: 18 dates, 42 of 49 comparisons lower. The median lowest listed price on TicketNetwork across 18 dates was $232.88 and then $131.10; on Vivid Seats it was $208.00 and then $126.50.
 
-Def Leppard's 39 dates give the biggest sample among the large falls: 75 of 92 comparisons were lower, with a typical move of -22.5%. On TicketNetwork the median lowest listed price went from $136.85 to $116.15, and on Vivid Seats from $124.00 to $109.50.
+Def Leppard's 39 dates give the biggest sample among the large falls: 75 of 92 comparisons were lower, with a typical move of -22.5%. On TicketNetwork the median lowest listed price was $136.85 and then $116.15, and on Vivid Seats $124.00 and then $109.50.
 
 ## The tours that got dearer
 
@@ -77,7 +77,7 @@ Def Leppard's 39 dates give the biggest sample among the large falls: 75 of 92 c
 | [Zach Bryan](/artists/zach-bryan) | 16 | 4 | 31 | +5.6% |
 | [Lizzy McAlpine](/artists/lizzy-mcalpine) | 24 | 21 | 35 | +5.0% |
 
-Olivia Rodrigo's 20 dates in this comparison, from late December 2026 to March 2027, rose on both Vivid Seats (typical +18.1%) and TicketNetwork (+40%). Across those two sites the median lowest listed price went from $424.50 to $515 on Vivid Seats and from $415.73 to $635.95 on TicketNetwork. StubHub International's readings for the same dates rose by far more (from $178.55 to $461.28), which looks like a change in what that site was showing rather than a like-for-like move, so this page does not rely on it for her.
+Olivia Rodrigo's 20 dates in this comparison, from late December 2026 to March 2027, rose on both Vivid Seats (typical +18.1%) and TicketNetwork (+40%). Across those two sites the median lowest listed price was $424.50 and then $515 on Vivid Seats and $415.73 and then $635.95 on TicketNetwork. StubHub International's readings for the same dates rose by far more ($178.55, then $461.28), which looks like a change in what that site was showing rather than a like-for-like move, so this page does not rely on it for her.
 
 Zach Bryan's 2027 dates, which had the largest fall in the [previous comparison](/blog/which-tours-got-cheaper-on-resale-december-2026), moved the other way: 31 of 43 comparisons were higher, a typical +5.6%. That is a reminder that a fall over one month does not say what the next month will do.
 

@@ -1098,7 +1098,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1151,11 +1151,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200550/Missio-tickets-Sun-Jan-17-2027-Cambridge-Room-At-The-House-Of-Blues-Cleveland",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200550",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-08-14T13:00:00Z",
-        "end": "2026-12-21T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-08-14T13:00:00Z",

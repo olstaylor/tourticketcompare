@@ -83835,7 +83835,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -83888,11 +83888,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200550/Missio-tickets-Sun-Jan-17-2027-Cambridge-Room-At-The-House-Of-Blues-Cleveland",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200550",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-08-14T13:00:00Z",
-        "end": "2026-12-21T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-08-14T13:00:00Z",
@@ -250734,7 +250729,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-27-2026/production/7458998",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-27-2026/event/170064FFDAFD8BF9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -250791,13 +250786,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62TQTbRy",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-21T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8223802/Backstreet-Boys-tickets-Sun-Dec-27-2026-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-27-2026/event/107524103",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8223802",
@@ -344211,7 +344199,7 @@
     "city": "Johanneshov",
     "country": "Sweden",
     "venue": "Fållan",
-    "datetime_iso": "2027-02-13T17:45:00Z",
+    "datetime_iso": "2027-02-13T17:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "323208899",
     "ticketmaster_url": "https://www.ticketmaster.se/event/hollywood-undead-eu-uk-2027-tickets/323208899?language=en-us",
@@ -344219,7 +344207,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.se/event/hollywood-undead-eu-uk-2027-tickets/323208899?language=en-us",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

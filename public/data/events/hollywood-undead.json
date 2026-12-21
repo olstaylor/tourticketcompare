@@ -121,7 +121,7 @@
     "city": "Johanneshov",
     "country": "Sweden",
     "venue": "Fållan",
-    "datetime_iso": "2027-02-13T17:45:00Z",
+    "datetime_iso": "2027-02-13T17:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "323208899",
     "ticketmaster_url": "https://www.ticketmaster.se/event/hollywood-undead-eu-uk-2027-tickets/323208899?language=en-us",
@@ -129,7 +129,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.se/event/hollywood-undead-eu-uk-2027-tickets/323208899?language=en-us",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {

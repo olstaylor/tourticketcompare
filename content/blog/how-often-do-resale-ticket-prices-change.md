@@ -4,7 +4,7 @@ seo_title: "How often do ticket prices change?"
 description: "For about 1,200 US shows, the lowest resale listing jumped or fell by a fifth overnight at least once at about half of them."
 summary: "Across about 1,200 US concerts tracked daily from September to early November 2026, the lowest listed resale price was unchanged on most days, but at 47% to 68% of shows (depending on the site) it moved by a fifth or more overnight at least once. At 18% to 28% of shows the highest daily low was at least double the lowest."
 date: 2026-11-06
-updated: 2026-12-08
+updated: 2026-12-21
 status: published
 tags:
   - tour-data

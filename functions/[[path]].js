@@ -4561,7 +4561,7 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
@@ -8787,14 +8787,42 @@ function renderVenueFactsHtml(show) {
 // only behind each date card's history button. It posts through the same
 // handler as the card form (public/price-history.js). The optional target is
 // offered only when every listed site prices this date in one currency.
-function renderEventAlertHtml(artist, show, row, held) {
+function renderEventAlertHtml(artist, show, row, held, opts = {}) {
   if (held) return "";
   const currencies = [...new Set((row?.lanes || []).map((lane) => String(lane?.currency || "").toUpperCase()).filter((c) => /^[A-Z]{3}$/.test(c)))];
   const currency = currencies.length === 1 ? currencies[0] : "";
+  const pfx = opts.idPrefix || "event";
   const target = currency
-    ? `<div class="price-alert-target"><label for="eventAlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="eventAlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
+    ? `<div class="price-alert-target"><label for="${pfx}AlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="${pfx}AlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
     : "";
-  return `<section class="nested-panel event-alert" id="eventAlert" aria-labelledby="eventAlertTitle"><h2 id="eventAlertTitle">Get an email if the price drops</h2><p>Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.</p><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="${escapeAttr(artist.slug)}" data-event-id="${escapeAttr(String(show.id || ""))}"${currency ? ` data-target-currency="${escapeAttr(currency)}"` : ""}><div class="price-alert-interest-row"><label class="sr-only" for="eventAlertEmail">Email address</label><input type="email" id="eventAlertEmail" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Email me price drops</button></div>${target}<p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></section>`;
+  const heading = opts.heading || "Get an email if the price drops";
+  const intro = opts.intro || "Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.";
+  return `<section class="nested-panel event-alert" id="${pfx}Alert" aria-labelledby="${pfx}AlertTitle"><h2 id="${pfx}AlertTitle">${escapeHtml(heading)}</h2><p>${escapeHtml(intro)}</p><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="${escapeAttr(artist.slug)}" data-event-id="${escapeAttr(String(show.id || ""))}"${currency ? ` data-target-currency="${escapeAttr(currency)}"` : ""}><div class="price-alert-interest-row"><label class="sr-only" for="${pfx}AlertEmail">Email address</label><input type="email" id="${pfx}AlertEmail" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Email me price drops</button></div>${target}<p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></section>`;
+}
+
+// Price-drop signup for list pages (artist-city, ticket-prices): offers the
+// soonest priced, upcoming, not-held date within `windowDays`, named with its
+// city and date so the visitor knows exactly which show is watched. Renders
+// nothing when no such date exists; makes no price claim.
+function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), windowDays = 60, idPrefix = "listing" } = {}) {
+  const limit = nowMs + windowDays * 86400000;
+  const candidates = (rows || [])
+    .filter((row) => row?.lowest && row.showId)
+    .map((row) => {
+      const show = showsById?.get?.(row.showId);
+      return { row, show, at: show ? showStartMs(show) : NaN };
+    })
+    .filter((c) => c.show && Number.isFinite(c.at) && c.at >= nowMs && c.at <= limit && isUpcomingShow(c.show, nowMs) && !eventLifecycleHeld(c.show))
+    .sort((a, b) => a.at - b.at);
+  const pick = candidates[0];
+  if (!pick) return "";
+  const dateLabel = formatShowDateServer(pick.row.datetimeISO, pick.row.timezone) || "";
+  const place = [pick.show.city, dateLabel].filter(Boolean).join(", ");
+  return renderEventAlertHtml(artist, pick.show, pick.row, false, {
+    idPrefix,
+    heading: `Email me if ${artist.name} ${place ? `(${place}) ` : ""}tickets drop`,
+    intro: "A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time."
+  });
 }
 
 // One event: the facts, the same show card every board renders (so the same
@@ -9501,7 +9529,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       route
     )}<h1 id="artistCityTitle">${escapeHtml(artist.name)} Tickets in ${escapeHtml(
       artistCity.label
-    )}</h1>${presaleLinkHtml}${cheapestHtml}${priceAnswerHtml}${renderShowBoardServerHtml(
+    )}</h1>${presaleLinkHtml}${cheapestHtml}${priceAnswerHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" })}${renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
       true,

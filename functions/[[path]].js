@@ -4012,7 +4012,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions && rows.length === 1
     ? ""
     : ticketOptions
-    ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${rows.length > 1 && [...(surface?.primaryByShowId?.values() || [])].some(Boolean) ? " Ticketmaster is the primary seller; the other links are resale." : ""}${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
+    ? `Pick a date to compare its ticket sites${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
   // A panel nested under another section's heading (the guide buy path) uses h3.
   const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";

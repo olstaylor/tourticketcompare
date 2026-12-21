@@ -950,7 +950,7 @@ async function feedDeps(options, env = process.env) {
   }
   if (!source) return {};
   try {
-    const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog" };
+    const hints = config.slug === "ticketnetwork" ? { brandDir: "TicketNetwork-Affiliate-Program", fileHint: "Product-Catalog_IR" } : { brandDir: "StubHub-International", fileHint: "Event-Catalog_IR" };
     const items = await loadFeed(source, { env: laneEnv, lane, hints });
     if (items.size === 0) throw new Error("feed held no products");
     console.error(`::notice::${config.slug}: using bulk feed (${items.size} products) instead of Catalogs API lookups`);

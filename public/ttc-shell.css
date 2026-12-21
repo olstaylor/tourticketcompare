@@ -285,3 +285,51 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-ft__legal { gap: 0 20px; }
   .guide-card-link { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Phone homepage only. Keep search stacked when the label needs more room. */
+@media (max-width: 620px) {
+  .ttc-home > .hero-panel { padding: 20px 16px; }
+  .ttc-home .hero-panel .hero-copy-block { grid-template-columns: minmax(0, 1fr); }
+  .ttc-home .hero-panel .hero-title {
+    font-size: clamp(1.875rem, 8vw, 2.375rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+  .ttc-home .hero-panel .hero-subcopy { margin-top: 10px; line-height: 1.5; }
+  .ttc-home .hero-panel .hero-search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .ttc-home .hero-panel .hero-search-input { flex: 1 1 12.5rem; padding-inline: 10px; }
+  #ttc-main.ttc-home .hero-search-submit {
+    flex: 1 0 auto;
+    width: auto;
+    padding-inline: 14px;
+  }
+
+  /* Both lists also occur on other routes. Leave their shared markup intact. */
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul {
+    display: grid;
+    gap: 0;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul > li {
+    border-top: 1px solid var(--line);
+    padding-block: 10px;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+  }
+  .ttc-home .selling-soon li > .muted,
+  .ttc-home .this-week-onsale li > a > span {
+    display: block;
+    margin-top: 4px;
+    font-size: .9375rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
+  .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+}

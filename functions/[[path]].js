@@ -8863,7 +8863,7 @@ function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
     const days = Math.ceil((startMs - now) / 86400000);
     cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl><nav class="jump" aria-label="On this page"><a href="#eventTicketsTitle">Compare ticket sites</a>${held ? "" : '<a href="#eventAlertTitle">Price alert</a>'}<a href="#eventFactsTitle">Event details</a><a href="#eventKnowTitle">Before you buy</a></nav>`;
+  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl>`;
 }
 
 function renderEventPageBody(route, events, env) {
@@ -8937,11 +8937,7 @@ function renderEventPageBody(route, events, env) {
   const verdictAmount = row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
   const verdictChecked = row?.lowest ? formatServerSnapshotTime(row.lowest.fetchedAt) : "";
   const verdictHtml = verdictAmount && verdictChecked
-    ? `<p class="lead event-verdict">${
-        normalizeCountry(show.country) === "United States"
-          ? `${escapeHtml(`On ${DAY_ONE_FINDING.shows.toLocaleString("en-US")} US shows tracked, the lowest listed price two weeks after first being recorded was lower at ${Math.round((100 * DAY_ONE_FINDING.lower) / DAY_ONE_FINDING.shows)}% and higher at ${Math.round((100 * DAY_ONE_FINDING.higher) / DAY_ONE_FINDING.shows)}%. Not a forecast.`)} ${anchor("Is it worth waiting?", WORTH_WAITING_PATH, "text-link")}`
-          : anchor("Is it worth waiting?", WORTH_WAITING_PATH, "text-link")
-      }</p>`
+    ? `<p class="lead event-verdict">${anchor("Is it worth waiting for a lower price?", WORTH_WAITING_PATH, "text-link")}</p>`
     : "";
   // Plain-sentence answer to "how much are <artist> tickets at <venue>?", so a
   // reader or an AI assistant can quote one dated, attributed figure. Same lane,
@@ -9075,7 +9071,7 @@ function renderEventPageBody(route, events, env) {
     route
   )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}${linksHtml}</section></main>`;
+  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {

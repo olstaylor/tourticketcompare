@@ -4493,7 +4493,8 @@ function renderPriceGuideBody(route, events, env) {
       const show = guideShowsById.get(row.showId);
       return show?.city ? `${show.city} (${row.venue || show.venue})` : row.venue;
     },
-    ctaLocation: "price_guide"
+    ctaLocation: "price_guide",
+    eventLinkFor: eventPageLinker(route.events || events, [artist])
   });
 
   const primaryGuide = GUIDE_ROUTES["/guides/primary-vs-resale-concert-tickets"] ? "/guides/primary-vs-resale-concert-tickets" : "";
@@ -9468,7 +9469,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       heading: `Cheapest ${artist.name} tickets in ${artistCity.city}`,
       titleId: "artistCityCheapestTitle",
       placeFor: (row) => (venueCount > 1 ? row.venue : ""),
-      ctaLocation: "artist_city_answer"
+      ctaLocation: "artist_city_answer",
+      eventLinkFor: eventPageLinker(route.events || events, [artist])
     });
     // What the table states, the lead and the at-a-glance panel stop restating.
     // Both fall back to their full form when the table renders nothing, so a

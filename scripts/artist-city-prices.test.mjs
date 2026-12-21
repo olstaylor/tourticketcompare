@@ -907,9 +907,17 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(page.main.includes("About prices, seller order"), "the priced artist page keeps the money disclosure");
   function checkOptionsTargets(page, expectedCounts) {
     const preview = page.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-    const links = [...preview.matchAll(/href="#([^"]+)"[^>]*>(See (?:all \d+ ticket sites|ticket site))<\/a>/g)];
+    // Each date's "See all" link goes to the date's own page when it has one
+    // (one tap to every seller), else to its card on this page.
+    const links = [...preview.matchAll(/href="(#[^"]+|\/[^"?]+)"[^>]*>(See (?:all \d+ ticket sites|ticket site))<\/a>/g)];
     assert(links.length === expectedCounts.length, `every eligible preview date links its full ticket options: ${links.length} links, expected ${expectedCounts.length}`);
-    links.forEach(([, target, label], index) => {
+    links.forEach(([, href, label], index) => {
+      if (!href.startsWith("#")) {
+        assert(!href.startsWith("/api/out"), "the date link opens its own page, not a seller");
+        assert(/^See (all \d+ ticket sites|ticket site)$/.test(label), "date page link keeps the ticket-site label");
+        return;
+      }
+      const target = href.slice(1);
       const card = [...page.main.matchAll(/<article\b[^>]*class="[^"]*\bshow-card\b[^>]*>[\s\S]*?<\/article>/g)]
         .map((match) => match[0]).find((html) => html.includes(`id="${target}"`));
       assert(Boolean(card), `preview link resolves to an actual date card: ${target}`);

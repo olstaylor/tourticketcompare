@@ -2479,6 +2479,34 @@ function artistCheckNote(options = {}, checks = []) {
   return note;
 }
 
+// Each server-rendered card carries a link to its date's own page. Cards are
+// replaced during board hydration, so read those links once, before the first
+// replacement, and reuse them for every client-rendered card. Keep in sync with
+// the title link in renderShowCardServerHtml (functions/[[path]].js).
+let eventPageHrefById = null;
+function eventPageHrefFor(show) {
+  if (!eventPageHrefById) {
+    eventPageHrefById = new Map();
+    document.querySelectorAll("article.show-card[data-event-id]").forEach((card) => {
+      const link = card.querySelector("a[data-event-page-link]");
+      const href = link?.getAttribute("href");
+      if (href && href.startsWith("/")) eventPageHrefById.set(card.dataset.eventId, href);
+    });
+  }
+  return eventPageHrefById.get(String(show?.id || "")) || "";
+}
+
+function linkShowCardTitle(title, show) {
+  const href = eventPageHrefFor(show);
+  if (!href) return;
+  const link = document.createElement("a");
+  link.className = "show-card-title-link";
+  link.href = href;
+  link.setAttribute("data-event-page-link", "");
+  link.textContent = title.textContent;
+  title.replaceChildren(link);
+}
+
 function renderShowCard(show, options = {}) {
   const article = document.createElement("article");
   article.className = "info-card show-card";
@@ -2502,7 +2530,7 @@ function renderShowCard(show, options = {}) {
     // Artist boards: the city and venue are what differentiates each date, so
     // they lead; the event name adds support acts / tour info when it says
     // more than the artist name alone.
-    text(body, "h3", location, "show-card-title");
+    linkShowCardTitle(text(body, "h3", location, "show-card-title"), show);
     const meta = renderShowCardMeta(show);
     if (meta) body.append(meta);
     const artistName = String(options.artistName || show.artist_name || "").trim();
@@ -2510,7 +2538,7 @@ function renderShowCard(show, options = {}) {
       text(body, "p", eventName, "show-card-sub muted");
     }
   } else {
-    text(body, "h3", eventName || show.artist_name || titleFallback, "show-card-title");
+    linkShowCardTitle(text(body, "h3", eventName || show.artist_name || titleFallback, "show-card-title"), show);
     const meta = renderShowCardMeta(show);
     if (meta) body.append(meta);
     text(body, "p", location || "City and venue details are shown only when verified by the source.", "show-card-sub muted");

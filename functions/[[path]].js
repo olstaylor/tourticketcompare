@@ -7973,8 +7973,9 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
 // still keeps its own page layout (artistUsesRedesignLead).
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
-const SHORT_BOARD_LIMIT = 10;
-const SHORT_BOARD_MIN_DATES = 20;
+// 2026-12-21: 6 of 9+ (was 10 of 20+). Pages ran 10,000-18,000px on a phone; every card stays in the HTML.
+const SHORT_BOARD_LIMIT = 6;
+const SHORT_BOARD_MIN_DATES = 9;
 function shortBoardLimitAttr(shows, artistSlug) {
   return Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
@@ -9021,6 +9022,13 @@ function renderEventPageBody(route, events, env) {
     route.venuePath ? anchor(`Concerts at ${show.venue}`, route.venuePath, "mini-link") : "",
     route.cityPath ? anchor(`Concerts in ${show.city}`, route.cityPath, "mini-link") : ""
   ].filter(Boolean);
+  // Routes out of the show page, up under the title in the same pill style as the
+  // artist page's jump links: the artist's dates, this city's dates, the price guide.
+  const routeNavHtml = `<nav class="jump" aria-label="Related pages">${[
+    [`All ${artist.name} dates`, `/artists/${artist.slug}`],
+    route.artistCityPath ? [`${show.city} dates`, route.artistCityPath] : null,
+    priceGuideLive ? ["Price guide", priceGuidePath(artist.slug)] : null
+  ].filter(Boolean).map(([label, href]) => `<a href="${escapeAttr(href)}">${escapeHtml(label)}</a>`).join("")}</nav>`;
   const linksHtml = `<section class="nested-panel"><h2>More ${escapeHtml(artist.name)} dates</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
 
   // "What to know": the page's own facts restated as a buyer's checklist, plus
@@ -9081,7 +9089,7 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${routeNavHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
   )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }

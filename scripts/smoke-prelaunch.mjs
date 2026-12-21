@@ -1972,12 +1972,12 @@ assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "
   const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
   const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
+    olivia.text.includes('data-board-limit="6"') === (oliviaCards >= 9),
     "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
   );
   const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    serverMorganWithSeatGeek.text.includes('data-board-limit="10"') === (morganCards >= 20),
+    serverMorganWithSeatGeek.text.includes('data-board-limit="6"') === (morganCards >= 9),
     "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
   );
 }

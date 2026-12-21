@@ -8734,7 +8734,7 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
 // artist's upcoming dates, one chart per site in its own currency, from recorded
 // days only (functions/_tour-price-history.js). Sites are never merged or ranked
 // against each other here; no trend call or buying advice.
-function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0 } = {}) {
+function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0, collapse = false } = {}) {
   const sites = deriveTourPriceHistory(series, APPROVED_MARKETPLACE_PRICE_LANES);
   if (!sites.length) return "";
   const fmt = (amount, currency) => formatServerPrice(amount, currency);
@@ -8768,7 +8768,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
   const scope = upcomingCount > 0 ? `${artist.name}'s ${upcomingCount} upcoming ${upcomingCount === 1 ? "date" : "dates"}` : `${artist.name}'s upcoming dates`;
   return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
     `${artist.name} ticket prices over time`
-  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p>${collapse ? `<details class="page-more"><summary>Show the price charts</summary><div class="page-more__body"><ul class="price-chart-list">${items}</ul></div></details>` : `<ul class="price-chart-list">${items}</ul>`}<p class="disclosure-note">${escapeHtml(
     "Each site's lowest listed price at its last check of the day, in its own currency; sites are not compared here. Listed prices may not include all fees, so check the final total before you pay. Gaps are days without a check, not price changes, and a price far below another site's for the same date is left out as a likely feed error."
   )}</p></section>`;
 }
@@ -9348,7 +9348,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // Just under the date board and "Where to buy", outside the closed
     // dropdown (owner request 2026-11-22). Wrapped so the client transplants it.
     const artistPriceDataHtml = renderArtistPriceMovementHtml(artist, cheapestRows, artistMoves, priceGuideLive ? priceGuidePath(artist.slug) : "");
-    const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length });
+    const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length, collapse: true });
     const artistPriceDataBlock = artistPriceDataHtml || artistTourHistoryHtml ? `<div id="artistPriceData" data-artist-price-data>${artistPriceDataHtml}${artistTourHistoryHtml}</div>` : "";
     const cheapestPanelHtml = cheapestRows.length
       ? renderCheapestAcrossDatesHtml(

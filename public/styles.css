@@ -3583,7 +3583,13 @@ code {
   text-decoration: underline;
 }
 
-.show-card .show-card-actions {
+/* Everything clickable on the card (buttons, links, history and alert
+   controls) sits above the stretched title link, on server and client cards. */
+.show-card .show-card-actions,
+.show-card a:not(.show-card-title-link),
+.show-card button,
+.show-card details,
+.show-card .provider-cta-group {
   position: relative;
   z-index: 1;
 }

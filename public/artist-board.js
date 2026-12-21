@@ -377,6 +377,7 @@
     function resetAll() {
       state = { query: "", country: "", city: "", sort: "soonest" };
       query.value = "";
+      if (shortcut) field.value = "";
       if (country) country.value = "";
       refreshCityOptions("");
       if (sort) sort.selectedIndex = 0;
@@ -420,6 +421,25 @@
     var first = grouped ? groups[0] || grid : grid;
     var last = grouped ? groups[groups.length - 1] || grid : grid;
     first.before(bar, count);
+
+    // The lead is a shortcut to the existing board, never a second filter state.
+    // Keep the full controls beside the results for refinements and deep links.
+    var shortcut = !grouped && document.querySelector("[data-artist-date-search]");
+    if (shortcut) {
+      var field = shortcut.querySelector("input");
+      field.value = query.value;
+      query.addEventListener("input", function () { field.value = query.value; });
+      shortcut.querySelector("form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        query.value = field.value;
+        state.query = query.value.trim();
+        apply();
+        count.tabIndex = -1;
+        count.focus({ preventScroll: true });
+        bar.scrollIntoView({ block: "center" });
+      });
+      shortcut.hidden = false;
+    }
     last.after(more);
     more.after(empty);
     // A deep link to a date beyond the first BOARD_LIMIT keeps the board open.

@@ -9383,9 +9383,10 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const redesignGlanceHtml = redesignLead
       ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true, cityReportPath: route.cityReport?.path || "" })
       : "";
+    const dateSearch = shows.length > 1 ? `<div data-artist-date-search hidden><form class="show-filter-bar" role="search" aria-label="Find a tour date"><input type="search" class="show-filter-input" aria-label="Search dates by city, venue or tour" placeholder="City, venue or tour" enterkeyhint="search" autocomplete="off"><button type="submit" class="show-filter-reset">Find dates</button></form></div>` : "";
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${cheapestPanelHtml}${redesignGlanceHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${redesignLead ? "" : renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${redesignLead ? "" : nextDatesHtml}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${dateSearch}${cheapestPanelHtml}${redesignGlanceHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${redesignLead ? "" : renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${redesignLead ? "" : nextDatesHtml}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -10174,7 +10175,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     route.type === "tours-hub" ||
     route.path === "/artists"
   ) {
-    next = next.replace("</body>", '<script src="/artist-board.js?v=20261206a" defer></script></body>');
+    next = next.replace("</body>", '<script src="/artist-board.js?v=20261221h" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.

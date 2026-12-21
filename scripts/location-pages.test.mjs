@@ -294,8 +294,9 @@ assert(
 // heading names the venue, so "city · venue" is not repeated on every card.
 assert(
   occurrences(cityPage.main, 'class="show-card-title"') === cityRecord.showCount &&
-    cityPage.main.includes(`<h3 class="show-card-title">${artistA.name}</h3>`) &&
-    cityPage.main.includes(`<h3 class="show-card-title">${artistB.name}</h3>`) &&
+    // The heading may be a link to the date's own page (data-event-page-link).
+    new RegExp(`<h3 class="show-card-title">(?:<a [^>]*>)?${artistA.name}(?:</a>)?</h3>`).test(cityPage.main) &&
+    new RegExp(`<h3 class="show-card-title">(?:<a [^>]*>)?${artistB.name}(?:</a>)?</h3>`).test(cityPage.main) &&
     !cityPage.main.includes('class="show-card-artist muted"'),
   "city cards identify the performer even when the event name adds nothing"
 );

@@ -2097,7 +2097,7 @@ function renderProviderCtaButton(name, href, amount, analytics = {}) {
     cta.dataset.ctaPosition = String(analytics.position);
   }
   text(cta, "span", name, "provider-cta-name");
-  text(cta, "span", general ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date` : analytics.provider === "ticketmaster" ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace", "provider-cta-role");
+  text(cta, "span", general ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date` : analytics.provider === "ticketmaster" ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace", "provider-cta-role");
   text(cta, "span", (amount ? ["From", amount].join(" ") : "") || (analytics.provider === "ticketmaster" ? "See tickets" : "Check prices"), `provider-cta-value${amount ? " provider-cta-price" : " provider-cta-check"}`);
   return cta;
 }
@@ -2126,7 +2126,28 @@ const PRICE_DISCLOSURE =
   "Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.";
 const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and your final total is set at checkout on the ticket site.";
 const LOWEST_FEE_NOTE = "";
-const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "StubHub's own page may show a higher price";
+const STUBHUB_FEE_TEST = true;
+const STUBHUB_SLUG = "stubhub-international";
+const STUBHUB_FEE_FACTOR = 1.27;
+const STUBHUB_BEFORE_FEES = "price before fees";
+const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "price before fees";
+const STUBHUB_FEE_NOTE =
+  "StubHub prices are before fees. StubHub's own page showed about 27% more in our 21 December 2026 check.";
+const comparablePrice = (providerSlug, price) => (providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? price * STUBHUB_FEE_FACTOR : price);
+const FEES_INCLUDED_SLUGS = new Set(["vivid-seats"]);
+// Keep in sync with pickLowestListed in functions/_price-wording.js.
+function pickLowestListed(lanes) {
+  const list = Array.isArray(lanes) ? lanes.filter((lane) => Number.isFinite(lane?.price) && lane.price > 0) : [];
+  if (!list.length) return null;
+  const plain = list.reduce((low, lane) => (lane.price < low.price ? lane : low));
+  if (!STUBHUB_FEE_TEST || !list.some((lane) => lane.provider === STUBHUB_SLUG) || list.length < 2) return plain;
+  const winner = list.reduce((low, lane) => {
+    const a = comparablePrice(lane.provider, lane.price);
+    const b = comparablePrice(low.provider, low.price);
+    return a < b || (a === b && low.provider === STUBHUB_SLUG) ? lane : low;
+  });
+  return winner.provider === STUBHUB_SLUG || FEES_INCLUDED_SLUGS.has(winner.provider) ? winner : null;
+}
 const VIVID_NON_US_NOTE =
   "Vivid Seats prices for this event are in USD. Fees, ticket quantity and the checkout currency are not confirmed, so do not compare them with other sellers' prices.";
 const VIVID_US_BASIS_COUNTRIES = new Set(["us", "usa", "united states", "united states of america", "ca", "canada"]);
@@ -2134,7 +2155,7 @@ function vividNonUsBasis(country) {
   const value = String(country || "").trim().toLowerCase();
   return Boolean(value) && !VIVID_US_BASIS_COUNTRIES.has(value);
 }
-const lowestFeeNote = (providerSlug) => (providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE);
+const lowestFeeNote = (providerSlug) => (providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE);
 const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 const PRICE_HISTORY_LABEL = "Show price history";
 const LAST_SEEN_MAX_DAYS = 7;
@@ -2237,6 +2258,9 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   }
   if (vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")) {
     text(wrap, "p", VIVID_NON_US_NOTE, "disclosure-note currency-note");
+  }
+  if (STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)) {
+    text(wrap, "p", STUBHUB_FEE_NOTE, "disclosure-note stubhub-fee-note");
   }
   return wrap;
 }
@@ -2440,7 +2464,8 @@ function lowestListedSpec(ctaSpecs, show = null) {
   const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
-  return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
+  const pick = pickLowestListed(priced.map((spec) => ({ provider: spec.provider, price: spec.lane.price, spec })));
+  return pick ? pick.spec : null;
 }
 
 // "Check prices" buttons offered on a date with no matched link on that

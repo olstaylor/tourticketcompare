@@ -150,7 +150,7 @@ async function loadFeed(source, { env = process.env, lane = "", wanted = null, h
   try {
     console.error(`::notice::feed file ${path.basename(file)}: ${fs.statSync(file).size} bytes`);
     const items = await parseFeedFile(file, wanted);
-    items.modifiedAt = url ? await feedModifiedAt(url, env, lane) : null;
+    items.modifiedAt = url ? await feedModifiedAt(url, env, lane) : fs.statSync(file).mtime;
     return items;
   } finally {
     await cleanup();

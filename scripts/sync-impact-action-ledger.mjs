@@ -172,8 +172,17 @@ async function runD1(statements, local, write) {
   const args = write
     ? ["wrangler", "d1", "execute", DATABASE, local ? "--local" : "--remote", "--command", sql, "--json"]
     : buildD1ReadArgs({ database: DATABASE, remote: !local, statements: statements.map((s) => ({ sql: s })) });
-  const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
-  return JSON.parse(stdout);
+  // D1 answers "overloaded" (code 7429) when other jobs burst within a 10 s window; wait and retry.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
+      return JSON.parse(stdout);
+    } catch (error) {
+      const overloaded = /7429|overloaded/i.test(`${error?.stdout || ""}${error?.stderr || ""}`);
+      if (!overloaded || attempt >= 3) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 15000 * (attempt + 1)));
+    }
+  }
 }
 
 // A failed D1 call used to be swallowed, leaving only a flag in the report.

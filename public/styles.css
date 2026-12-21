@@ -3627,3 +3627,26 @@ code {
     padding: 6px 0;
   }
 }
+
+/* One link style and one vertical rhythm for the artist page's opening links
+   (2026-12-21, owner feedback: unclear where to click, loose spacing). */
+.artist-page [data-artist-lead] > p.price-guide-link,
+.artist-page [data-artist-lead] > p.artist-city-report-link,
+.artist-page [data-artist-lead] > p.artist-dates-jump,
+.artist-page [data-artist-lead] > p.artist-embed-link,
+.artist-page [data-artist-lead] > p.presale-link,
+.artist-page [data-artist-lead] > p.artist-presale-link {
+  margin: 6px 0;
+  font-size: .95rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.artist-page [data-artist-lead] > p.price-guide-link a,
+.artist-page [data-artist-lead] > p.artist-city-report-link a,
+.artist-page [data-artist-lead] > p.artist-dates-jump a,
+.artist-page [data-artist-lead] > p.artist-embed-link a,
+.artist-page [data-artist-lead] > p.presale-link a,
+.artist-page [data-artist-lead] > p.artist-presale-link a {
+  display: inline-block;
+  padding: 6px 0;
+}

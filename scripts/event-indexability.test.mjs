@@ -224,7 +224,10 @@ const EVENTS = [STRONG, MULTI_A, MULTI_B, ONE_LANE, TWO_LANES, TWO_PRICE_LANES, 
 
   const single = decide(EVENTS, STRONG);
   assert("19. a single-date artist-city event qualifies", single.eligible && policy.eventArtistCityRelation(EVENTS, STRONG, { now: NOW }) === REL.NOINDEX_SINGLE_DATE);
-  assert("20. a multi-date artist-city event qualifies", decide(EVENTS, MULTI_A).eligible && decide(EVENTS, MULTI_B).eligible && policy.eventArtistCityRelation(EVENTS, MULTI_A, { now: NOW }) === REL.INDEXABLE);
+  // Shelbyville is a two-date run on a new artist-city page, which needs three
+  // dates since 2026-12-21 (ARTIST_CITY_NEW_PAGE_MIN_SHOWS). The relation is
+  // reported, never a gate: both events still qualify on their own.
+  assert("20. a multi-date artist-city event qualifies", decide(EVENTS, MULTI_A).eligible && decide(EVENTS, MULTI_B).eligible && policy.eventArtistCityRelation(EVENTS, MULTI_A, { now: NOW }) === REL.NOINDEX_SINGLE_DATE);
   assert("   a city with no rendered artist-city page is reported absent", policy.eventArtistCityRelation(EVENTS, NO_DESTINATION, { now: NOW }) === REL.ABSENT);
 }
 

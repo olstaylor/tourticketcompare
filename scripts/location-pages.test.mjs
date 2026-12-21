@@ -268,15 +268,18 @@ assert(
 assert(cityText.includes("Thu, Sep 10, 2026"), "city page labels a 01:00Z show with its local date, not the UTC one");
 assert(!cityText.includes("Fri, Sep 11, 2026"), "city page uses no UTC date labels anywhere");
 assert(cityText.includes(MAIN_VENUE) && cityText.includes(SECOND_VENUE), "city page groups shows under both venues");
-// An artist with an indexable artist-city page here (two dates) is linked to
+// An artist with an indexable artist-city page here (three dates) is linked to
 // that page rather than to an event-card anchor on the artist page.
 assert(
   cityPage.main.includes(`href="/artists/${artistA.slug}/tickets/${CITY_SLUG}"`),
   "city page links an artist with an indexable artist-city page to that page"
 );
+// artistB has two Springfield dates. A new artist-city page needs three
+// (ARTIST_CITY_NEW_PAGE_MIN_SHOWS, 2026-12-21), so its cards link the show card
+// on the artist page instead of a noindex artist-city page.
 assert(
-  cityPage.main.includes(`href="/artists/${artistB.slug}/tickets/${CITY_SLUG}"`) && !cityPage.main.includes(`/artists/${artistB.slug}#show-`),
-  "every artist here has two dates, so every card links its artist-city page"
+  !cityPage.main.includes(`href="/artists/${artistB.slug}/tickets/${CITY_SLUG}"`) && cityPage.main.includes(`/artists/${artistB.slug}#show-`),
+  "an artist with two dates on a new artist-city page links the artist-page card instead"
 );
 assert(
   new RegExp(`<article[^>]*class="info-card show-card[^>]*>[\\s\\S]*?href="/artists/${artistA.slug}/tickets/${CITY_SLUG}"[\\s\\S]*?</article>`).test(cityPage.main),

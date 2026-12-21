@@ -4,7 +4,7 @@ seo_title: "Pentatonix tour ticket prices by city"
 description: "Pentatonix tour: the next date in 8 cities, $25.30 in North Little Rock at the low end, $117.30 in Lubbock at the high end."
 summary: "TicketNetwork's lowest listed price for the next Pentatonix date in each of 8 cities, each figure with the time it was captured. Snapshots 11 December to 12 December 2026."
 date: 2026-10-24
-updated: 2026-12-19
+updated: 2026-12-21
 status: published
 tags:
   - tour-data
@@ -22,7 +22,7 @@ Pentatonix's Christmas in the City Tour has 8 dates that TourTicketCompare track
 |---|---|---|---|---|---|
 | [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $25.30 | TicketNetwork | 11 December, 22:28 UTC |
 | [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 (has passed) | Desert Diamond Arena | $60.95 | TicketNetwork | 12 December, 02:26 UTC |
-| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 | Viejas Arena at Aztec Bowl San Diego State University | $64.40 | TicketNetwork | 12 December, 02:26 UTC |
+| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 (has passed) | Viejas Arena at Aztec Bowl San Diego State University | $64.40 | TicketNetwork | 12 December, 02:26 UTC |
 | [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $70.15 | TicketNetwork | 12 December, 02:26 UTC |
 | [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 12 December, 02:26 UTC |
 | [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 (has passed) | Ariat Arena | $93.15 | TicketNetwork | 12 December, 02:26 UTC |

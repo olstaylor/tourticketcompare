@@ -4,6 +4,7 @@ seo_title: "Cheapest Olivia Rodrigo tickets"
 description: "The lowest listed Olivia Rodrigo prices on 18 December 2026, which sellers list each date, and how prices moved before 27 shows that have already played."
 summary: "Olivia Rodrigo ticket prices by date and site on 18 December 2026, and what prices did before 27 shows that have already played."
 date: 2026-12-18
+updated: 2026-12-21
 status: published
 tags:
   - tour-data
@@ -27,7 +28,7 @@ TourTicketCompare tracks 22 upcoming Olivia Rodrigo dates. 21 had a recent price
 | 25 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $441 | $395.60 |
 | 29 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $478 | $425.50 |
 | 16 January 2027 | [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | Intuit Dome | $429 | $755.55 |
-| 20 December 2026 | [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | T-Mobile Arena | $433 | $572.70 |
+| 20 December 2026 (has passed) | [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | T-Mobile Arena | $433 | $572.70 |
 
 Each figure is that site's lowest listed price for that one date, in US dollars, captured between 17 December, 03:34 UTC and 18 December, 09:26 UTC. They are not final totals, and seat location and fees change what you pay. A city link opens every date there, with its latest checked prices.
 

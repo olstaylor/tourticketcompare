@@ -171,7 +171,8 @@ jobs:
             const targeted = '${{ github.event.schedule }}' === '47 * * * *';
             // A near-showtime lookup may legitimately supply no price. Its
             // checkpoint outcome is evidence; it must never force a price.
-            if ((!targeted && (summary.usable < 1 || summary.written < 1)) || failuresAreUnhealthy(summary) || summary.timing_capture_status === 'failed') {
+            // A lane that stopped at Impact's quota reserve deferred work on purpose.
+            if ((!targeted && !summary.quota_deferred && (summary.usable < 1 || summary.written < 1)) || failuresAreUnhealthy(summary) || summary.timing_capture_status === 'failed') {
               throw new Error(`Unhealthy ${summary.provider} snapshot: usable=${summary.usable}, written=${summary.written}, failed=${summary.failed}`);
             }
           }

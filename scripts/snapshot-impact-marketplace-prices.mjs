@@ -499,6 +499,7 @@ async function run(options, deps = {}) {
   let rateLimited = false;
   let quotaRemaining = null;
   let hardLimited = false;
+  let quotaDeferred = false;
   const clock = deps.clock || Date.now;
   const startedAt = clock();
   const deadlineMs = deps.fetchDeadlineMs ?? FETCH_DEADLINE_MS;
@@ -515,6 +516,7 @@ async function run(options, deps = {}) {
     }
     if (quotaRemaining !== null && quotaRemaining <= QUOTA_RESERVE && !hardLimited && consecutiveRateLimited < RATE_LIMIT_BREAKER) {
       deferred = selected.length - index;
+      quotaDeferred = true;
       console.error(`::notice::${config.slug}: Impact reports ${quotaRemaining} Catalogs requests left this hour (reserve ${QUOTA_RESERVE}); stopping after ${index} of ${selected.length} events, ${deferred} deferred to the next run`);
       break;
     }
@@ -538,7 +540,7 @@ async function run(options, deps = {}) {
       if (limit?.remaining !== null && limit?.remaining !== undefined) quotaRemaining = quotaRemaining === null ? limit.remaining : Math.min(quotaRemaining, limit.remaining);
       // A 429 that names Retry-After is Impact telling us to stop: the quota
       // window does not clear in-run, so end the lane now rather than after 10.
-      if (!catalog.ok && /HTTP 429\b/.test(catalog.reason || "") && limit?.retryAfter) hardLimited = true;
+      if (!catalog.ok && /HTTP 429\b/.test(catalog.reason || "") && limit?.retryAfter) { hardLimited = true; rateLimited = true; }
       if (!catalog.ok) {
         consecutiveRateLimited = /HTTP 429\b/.test(catalog.reason || "") ? consecutiveRateLimited + 1 : 0;
         timingObservations.push(timingObservation(item.event, config.slug, item.externalId, "failed", capturedAt));
@@ -561,6 +563,7 @@ async function run(options, deps = {}) {
   return {
     provider: config.slug, mode: options.apply ? "apply" : "dry-run", eligible: selected.length,
     ...(rateLimited ? { rate_limited: true } : {}),
+    ...(quotaDeferred ? { quota_deferred: true } : {}),
     fetched, usable: rows.length, written, skipped: selected.length - rows.length - deferred, deferred, failed: errors.length,
     checks: checks.length, checks_recorded: checkResult.recorded, ...(checkResult.error ? { checks_error: checkResult.error } : {}),
     timing_attempts: timingObservations.length, timing_capture_status: options.apply ? (checkResult.error ? "failed" : "imported") : "dry-run",
@@ -682,11 +685,16 @@ async function selfTest() {
     assert.equal(nearQuota.deferred, 40 - calls);
     assert.equal(nearQuota.failed, 0);
     assert.ok(!nearQuota.rate_limited, "stopping at the reserve is not a failure");
+    assert.equal(nearQuota.quota_deferred, true);
     calls = 0;
     const hard = await run(base, { data: [qEvents, []], now: new Date("2026-07-13T00:00:00Z"),
       async fetchArtistCatalog() { calls += 1; return { ok: false, reason: "Impact Catalogs returned HTTP 429 (request_rejected, upstream HTTP 429)", rateLimit: { remaining: 0, retryAfter: 1200 } }; } });
     assert.equal(calls, FETCH_CONCURRENCY, "a 429 with Retry-After ends the lane after the current batch");
     assert.equal(hard.rate_limited, true);
+    // Retry-After 429 in the final batch must still mark the run rate-limited.
+    const lastBatch = await run(base, { data: [qEvents.slice(0, FETCH_CONCURRENCY), []], now: new Date("2026-07-13T00:00:00Z"),
+      async fetchArtistCatalog() { return { ok: false, reason: "Impact Catalogs returned HTTP 429 (request_rejected, upstream HTTP 429)", rateLimit: { remaining: 0, retryAfter: 1200 } }; } });
+    assert.equal(lastBatch.rate_limited, true);
     assert.equal(readRateLimit({ headers: new Headers({ "ratelimit-remaining": "812", "retry-after": "30" }) }).remaining, 812);
     assert.equal(readRateLimit({ headers: new Headers() }).remaining, null);
   }

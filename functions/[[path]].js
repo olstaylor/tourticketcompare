@@ -8807,9 +8807,12 @@ function renderEventAlertHtml(artist, show, row, held, opts = {}) {
 function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), windowDays = 60, idPrefix = "listing" } = {}) {
   const limit = nowMs + windowDays * 86400000;
   const candidates = (rows || [])
-    .filter((row) => row?.lowest && row.showId && Number.isFinite(Date.parse(row.datetimeISO || "")))
-    .map((row) => ({ row, at: Date.parse(row.datetimeISO), show: showsById?.get?.(row.showId) }))
-    .filter((c) => c.show && c.at >= nowMs && c.at <= limit && isUpcomingShow(c.show, nowMs) && !eventLifecycleHeld(c.show))
+    .filter((row) => row?.lowest && row.showId)
+    .map((row) => {
+      const show = showsById?.get?.(row.showId);
+      return { row, show, at: show ? showStartMs(show) : NaN };
+    })
+    .filter((c) => c.show && Number.isFinite(c.at) && c.at >= nowMs && c.at <= limit && isUpcomingShow(c.show, nowMs) && !eventLifecycleHeld(c.show))
     .sort((a, b) => a.at - b.at);
   const pick = candidates[0];
   if (!pick) return "";

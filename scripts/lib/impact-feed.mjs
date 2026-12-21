@@ -76,7 +76,7 @@ async function parseFeedFile(file, wanted = null) {
 // A local path is used as is. https:// and ftp:// are downloaded with curl
 // (credentials via -u from env, never in the URL or the logs).
 async function fetchFeedFile(source, env = process.env, lane = "", hints = {}) {
-  if (!/^(https?|ftp):\/\//i.test(source)) return { file: source, cleanup: async () => {} };
+  if (!/^(https?|ftp):\/\//i.test(source)) return { file: source, cleanup: async () => {}, url: "" };
   if (/^ftp:\/\/[^/]+\/?$/i.test(source) || /^ftp:\/\/.*\/$/i.test(source)) source = await pickFtpFile(source, env, lane, hints);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "impact-feed-"));
   const file = path.join(dir, source.endsWith(".gz") ? "feed.xml.gz" : "feed.xml");
@@ -91,7 +91,7 @@ async function fetchFeedFile(source, env = process.env, lane = "", hints = {}) {
     fs.rmSync(dir, { recursive: true, force: true });
     throw new Error(`feed download failed: ${String(error.stderr || error.message).replace(/\/\/[^@\s]*@/g, "//").slice(0, 200)}`);
   }
-  return { file, cleanup: async () => fs.rmSync(dir, { recursive: true, force: true }) };
+  return { file, url: source, cleanup: async () => fs.rmSync(dir, { recursive: true, force: true }) };
 }
 
 // FTP address given as a directory. Impact's FTP root holds one folder per brand
@@ -127,11 +127,31 @@ async function pickFtpFile(dirUrl, env, lane, hints = {}) {
   return url + files[0];
 }
 
+// When Impact last wrote the file, from the FTP server (null if unavailable).
+// A feed can be days old; prices taken from it must carry that age, not "now".
+async function feedModifiedAt(url, env, lane) {
+  try {
+    const user = env[`IMPACT_FEED_${lane}_USER`] || "";
+    const pass = env[`IMPACT_FEED_${lane}_PASS`] || "";
+    const args = ["--silent", "--show-error", "--head", "--max-time", "60"];
+    if (user) args.push("--user", `${user}:${pass}`);
+    args.push(url);
+    const { stdout } = await execFileAsync("curl", args, { timeout: 70_000 });
+    const match = stdout.match(/^Last-Modified:\s*(.+)$/im);
+    const date = match ? new Date(match[1].trim()) : null;
+    return date && !Number.isNaN(date.getTime()) ? date : null;
+  } catch {
+    return null;
+  }
+}
+
 async function loadFeed(source, { env = process.env, lane = "", wanted = null, hints = {} } = {}) {
-  const { file, cleanup } = await fetchFeedFile(source, env, lane, hints);
+  const { file, cleanup, url } = await fetchFeedFile(source, env, lane, hints);
   try {
     console.error(`::notice::feed file ${path.basename(file)}: ${fs.statSync(file).size} bytes`);
-    return await parseFeedFile(file, wanted);
+    const items = await parseFeedFile(file, wanted);
+    items.modifiedAt = url ? await feedModifiedAt(url, env, lane) : null;
+    return items;
   } finally {
     await cleanup();
   }

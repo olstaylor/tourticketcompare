@@ -172,8 +172,26 @@ async function runD1(statements, local, write) {
   const args = write
     ? ["wrangler", "d1", "execute", DATABASE, local ? "--local" : "--remote", "--command", sql, "--json"]
     : buildD1ReadArgs({ database: DATABASE, remote: !local, statements: statements.map((s) => ({ sql: s })) });
-  const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
-  return JSON.parse(stdout);
+  // D1 answers "overloaded" (code 7429) when other jobs burst within a 10 s window; wait and retry.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
+      return JSON.parse(stdout);
+    } catch (error) {
+      const overloaded = /7429|overloaded/i.test(`${error?.stdout || ""}${error?.stderr || ""}`);
+      if (!overloaded || attempt >= 3) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 15000 * (attempt + 1)));
+    }
+  }
+}
+
+// A failed D1 call used to be swallowed, leaving only a flag in the report.
+// Print a short, redacted reason (no SQL, tokens or ids) so the cause is visible.
+function logD1Error(stage, error) {
+  // wrangler reports its reason on stdout or stderr; the exec message only repeats the command.
+  const raw = [error?.stdout, error?.stderr].map((v) => String(v || "").trim()).filter(Boolean).join(" | ") || "no output from wrangler";
+  const safe = raw.replace(/\s+/g, " ").replace(/\b[0-9a-f]{24}\b/g, "<id>").replace(/[A-Za-z0-9_-]{32,}/g, "<redacted>").slice(-500);
+  console.error(`D1 ${stage} failed: ${safe}`);
 }
 
 async function main(argv) {
@@ -217,7 +235,7 @@ async function main(argv) {
     try {
       const results = parseWranglerJson(JSON.stringify(await runD1(lookups.map((l) => l.sql), local, false)), lookups);
       rows = Object.values(results).flat();
-    } catch { lookupFailed = true; }
+    } catch (error) { lookupFailed = true; logD1Error("attribution lookup", error); }
   }
   const { matched } = lookupFailed ? { matched: [] } : matchSubIdAttribution(actions, indexClickRows(rows), campaignToProvider);
   const statements = buildLedgerStatements(actions, matched, campaignToProvider, nowIso, { lookupFailed });
@@ -233,6 +251,7 @@ async function main(argv) {
       summaryRows = out[0].results;
       changes = out[1].results[0]?.changes ?? 0;
     } catch (error) {
+      logD1Error("ledger write", error);
       return finish("failed", actions.length, 0, [...flags, "d1_write_failed"]);
     }
   }

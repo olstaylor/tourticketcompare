@@ -2043,7 +2043,8 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       name: route.title,
       description: route.description,
       inLanguage: "en",
-      ...(ISO_DAY.test(String(route.artist.last_verified_at || "")) ? { dateModified: String(route.artist.last_verified_at) } : {}),
+      // Only when the page prints the date (empty boards withhold it, see renderVerificationDisclosure).
+      ...(artistModel.shows.length > 0 && ISO_DAY.test(String(route.artist.last_verified_at || "")) ? { dateModified: String(route.artist.last_verified_at) } : {}),
       publisher: { "@id": `${origin}/#organization` },
       isPartOf: { "@id": `${origin}/#website` },
       about: { "@id": `${origin}${route.path}#artist` }
@@ -4477,7 +4478,12 @@ function renderPriceGuideBody(route, events, env) {
     `${guide.showCount} upcoming ${guide.showCount === 1 ? "date" : "dates"} in ${guide.cityCount} ${guide.cityCount === 1 ? "city" : "cities"}${
       range ? ` (${range})` : ""
     }. These are resale listings, not face value.`
-  )}</p><div class="action-row">${anchor(`Compare ${artist.name} tickets`, artistHref, "button button-primary")}${anchor(
+  )}</p>${
+    // Visible counterpart of the WebPage dateModified (guide.lastmod): same date, same meaning.
+    guide.lastmod && formatVerificationDate(guide.lastmod)
+      ? `<p class="muted">Event dates last checked ${escapeHtml(formatVerificationDate(guide.lastmod))}. Each price shows when it was captured.</p>`
+      : ""
+  }<div class="action-row">${anchor(`Compare ${artist.name} tickets`, artistHref, "button button-primary")}${anchor(
     "See prices by date",
     "#priceGuideDatesTitle",
     "button button-secondary"

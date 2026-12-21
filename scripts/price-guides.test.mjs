@@ -347,9 +347,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(answerLine.includes("GBP 395") && !answerLine.includes("GBP 50"), "a cheaper later date does not become a tour-wide minimum");
   // The first three dates (Manchester) are unpriced, so the next-dates table
   // shows the next dates that have a price, each with its own figure, and says so.
-  const nextDates = artist.html.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-  assert(text(nextDates).includes("Next Lizzy McAlpine dates with a listed price"), "a table of unpriced dates gives way to the next priced dates, and its heading says so");
-  assert(text(nextDates).includes("GBP 395") && !/Sep 12, 2026/.test(text(nextDates)), "the priced dates replace the unpriced ones");
+  assert(!artist.html.includes("artistNextDatesTitle"), "the artist page has no next-dates preview table (owner decision 2026-12-21); the guide keeps its own");
   assert(artist.html.indexOf("GBP 395") < artist.html.indexOf('id="artistShowBoard"'), "the first price now sits above the date board");
   const guideNext = guide.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
   assert(text(guideNext).includes("with a listed price") && text(guideNext).includes("GBP 395"), "the price guide's next dates do the same");

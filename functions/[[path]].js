@@ -9025,7 +9025,7 @@ function renderEventPageBody(route, events, env) {
   // Routes out of the show page, up under the title in the same pill style as the
   // artist page's jump links: the artist's dates, this city's dates, the price guide.
   const routeNavHtml = `<nav class="jump" aria-label="Related pages">${[
-    [`All ${artist.name} dates`, `/artists/${artist.slug}`],
+    ["All dates", `/artists/${artist.slug}`],
     route.artistCityPath ? [`${show.city} dates`, route.artistCityPath] : null,
     priceGuideLive ? ["Price guide", priceGuidePath(artist.slug)] : null
   ].filter(Boolean).map(([label, href]) => `<a href="${escapeAttr(href)}">${escapeHtml(label)}</a>`).join("")}</nav>`;

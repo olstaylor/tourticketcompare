@@ -146,6 +146,24 @@
     return origin;
   }
 
+  // The labels are sent as their own small event, and only when the visitor has
+  // accepted analytics. The first page_view fires before the cookie banner can
+  // be answered, so it is left exactly as it was. The labels are read at page
+  // load (a later read would see a longer history) and held until acceptance.
+  var originKey = "ttc:visit-origin-sent";
+  var pendingOrigin = entry ? visitOrigin() : null;
+  function sendVisitOrigin() {
+    if (!pendingOrigin || !window.ttcConsent || !window.ttcConsent.accepted()) return;
+    var labels = pendingOrigin;
+    pendingOrigin = null;
+    try {
+      if (sessionStorage.getItem(originKey)) return;
+      sessionStorage.setItem(originKey, "1");
+    } catch (error) {}
+    send("visit_origin", Object.assign({ routeType: "server-rendered", pageType: pageType() }, labels));
+  }
+  if (typeof window.addEventListener === "function") window.addEventListener("ttc:consent-accepted", sendVisitOrigin);
+
   var ga4Events = ["artist_view", "provider_cta_view", "provider_click", "email_signup"];
   function mirrorToGa4(eventName, payload, metadata) {
     if (ga4Events.indexOf(eventName) === -1 || typeof window.gtag !== "function") return;
@@ -178,7 +196,6 @@
       };
       if (eventName === "page_view" && entry) {
         enriched.entry = true;
-        Object.assign(enriched, visitOrigin());
         if (funnelSession.referrer) payload.referrer = funnelSession.referrer;
         if (funnelSession.utmSource) enriched.utmSource = funnelSession.utmSource;
         if (funnelSession.utmMedium) enriched.utmMedium = funnelSession.utmMedium;
@@ -194,6 +211,7 @@
   var pageMetadata = { routeType: "server-rendered", pageType: pageType(), guideSlug: guideMatch ? guideMatch[1] : "", artistSlug: artistSlug };
   send("page_view", pageMetadata);
   if (artistSlug) send("artist_view", pageMetadata);
+  sendVisitOrigin();
 
   function attachBrowserIntent(cta, event) {
     // Correlate only consented ordinary activations. Navigation remains native;

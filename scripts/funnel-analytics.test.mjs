@@ -449,13 +449,13 @@ await test("acquisition is recorded on the session entry and left unset after it
   assert.equal(directDb.rows[0].acquisition_source, "direct");
 });
 
-await test("visit-origin labels are kept only as closed values on the entry page_view", async () => {
+await test("visit-origin labels are kept only as closed values on the visit_origin event", async () => {
   const db = fakeDb();
   await analyticsPost({
     request: analyticsRequest({
-      eventName: "page_view",
+      eventName: "visit_origin",
       sourcePath: "/artists/bts",
-      metadata: { entry: true, visitNav: "navigate", visitRefEmpty: true, visitHistory: "2-3" }
+      metadata: { visitNav: "navigate", visitRefEmpty: true, visitHistory: "2-3" }
     }),
     env: { DEMAND_DB: db }
   });
@@ -467,9 +467,9 @@ await test("visit-origin labels are kept only as closed values on the entry page
   const forgedDb = fakeDb();
   await analyticsPost({
     request: analyticsRequest({
-      eventName: "page_view",
+      eventName: "visit_origin",
       sourcePath: "/artists/bts",
-      metadata: { entry: true, visitNav: "https://evil.example/x", visitRefEmpty: "yes", visitHistory: "37" }
+      metadata: { visitNav: "https://evil.example/x", visitRefEmpty: "yes", visitHistory: "37" }
     }),
     env: { DEMAND_DB: forgedDb }
   });
@@ -477,6 +477,7 @@ await test("visit-origin labels are kept only as closed values on the entry page
   assert.equal(dropped.visitNav, undefined);
   assert.equal(dropped.visitRefEmpty, undefined);
   assert.equal(dropped.visitHistory, undefined);
+  assert.equal(forgedDb.rows[0].acquisition_source, null, "visit_origin never labels a visit's acquisition");
 });
 
 await test("affiliate status follows the destination actually redirected to", async () => {
@@ -1058,7 +1059,7 @@ await test("every funnel report query is read-only and free of personal columns"
 // Runs public/shell.js for one page load and returns the beacons and GA4
 // mirrors it sends. `pageArtist` stands in for the event page's
 // data-page-artist marker.
-async function shellPageLoad(pathname, pageArtist = "") {
+async function shellPageLoad(pathname, pageArtist = "", { consent = null } = {}) {
   const { runInNewContext } = await import("node:vm");
   const source = await readFile(new URL("../public/shell.js", import.meta.url), "utf8");
   const beacons = [];
@@ -1074,7 +1075,8 @@ async function shellPageLoad(pathname, pageArtist = "") {
   const window = {
     location: { pathname, search: "", hostname: "tourticketcompare.com" },
     setTimeout: () => 0,
-    gtag: (_kind, name, params) => ga4.push({ name, params })
+    gtag: (_kind, name, params) => ga4.push({ name, params }),
+    ...(consent === null ? {} : { ttcConsent: { accepted: () => consent } })
   };
   runInNewContext(source, {
     window, document,
@@ -1103,6 +1105,19 @@ await test("the shell labels an event page and credits its artist", async () => 
   const plain = await shellPageLoad("/cities/london-united-kingdom");
   assert.equal(plain.beacons[0].artistSlug, "");
   assert.ok(!plain.beacons.some((beacon) => beacon.eventName === "artist_view"));
+});
+
+await test("visit_origin is sent only after analytics is accepted, once, with closed labels", async () => {
+  const declined = await shellPageLoad("/artists/harry-styles", "", { consent: false });
+  assert.ok(!declined.beacons.some((beacon) => beacon.eventName === "visit_origin"), "no origin labels without consent");
+  const noBanner = await shellPageLoad("/artists/harry-styles");
+  assert.ok(!noBanner.beacons.some((beacon) => beacon.eventName === "visit_origin"), "no consent object, no origin labels");
+  const accepted = await shellPageLoad("/artists/harry-styles", "", { consent: true });
+  const origins = accepted.beacons.filter((beacon) => beacon.eventName === "visit_origin");
+  assert.equal(origins.length, 1, "exactly one visit_origin after consent");
+  assert.equal(origins[0].metadata.visitRefEmpty, true);
+  const view = accepted.beacons.find((beacon) => beacon.eventName === "page_view");
+  assert.ok(view && !("visitRefEmpty" in view.metadata) && !("visitHistory" in view.metadata), "the page_view itself is unchanged");
 });
 
 await test("lowestListed survives the metadata sanitiser", () => {

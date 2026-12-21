@@ -55,6 +55,7 @@ export function overFloodLimit(ip, now = Date.now()) {
 // duplicate provider_click / outbound_click. See docs/COMMERCIAL_FUNNEL.md.
 const ALLOWED_EVENTS = new Set([
   "page_view",
+  "visit_origin",
   "artist_view",
   "event_view",
   "provider_cta_view",
@@ -90,7 +91,7 @@ const SAFE_METADATA_KEYS = new Set([
   "utmSource", "utmMedium", "utmCampaign", "entry",
   // How a session began (2026-12-21): browser navigation type, whether the
   // browser sent a referrer, and a bucketed history length ("1", "2-3", "4+").
-  // Labels only, set on the entry page_view.
+  // Labels only, sent as a `visit_origin` event after the visitor accepts analytics.
   "visitNav", "visitRefEmpty", "visitHistory",
   // Commercial funnel additions. All are low-cardinality labels or counts —
   // never free text, never an identifier of a person.

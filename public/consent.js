@@ -115,6 +115,7 @@
     closeBanner();
     if (accepted) {
       loadTags();
+      try { window.dispatchEvent(new CustomEvent("ttc:consent-accepted")); } catch (error) {}
       return;
     }
     if (typeof window.gtag === "function") window.gtag("consent", "update", { analytics_storage: "denied" });

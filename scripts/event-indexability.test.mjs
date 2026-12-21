@@ -15,6 +15,7 @@
 //
 // Usage: node scripts/event-indexability.test.mjs
 
+import { EVENT_SEARCH_HOLDOUT_KEYS } from "../functions/_event-search-holdout.js";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -302,6 +303,7 @@ const EVENTS = [STRONG, MULTI_A, MULTI_B, ONE_LANE, TWO_LANES, TWO_PRICE_LANES, 
   assert("rollout: the flag alone indexes nothing without the key", eventPageIndexingDecision(eligible, on, { pilotKeys: [] }).reason === ROLLOUT.NOT_IN_PILOT);
   assert("rollout: a pilot key never overrides the policy", eventPageIndexingDecision(ineligible, on, { pilotKeys: [ineligible.key] }).reason === ROLLOUT.NOT_ELIGIBLE);
   assert("rollout: eligible AND pilot flag AND stable key listed -> indexable", eventPageIndexingDecision(eligible, on, { pilotKeys: [eligible.key] }).indexable);
+  assert("rollout: a cohort key in the owner search holdout -> noindex", eventPageIndexingDecision(eligible, on, { pilotKeys: [eligible.key], holdoutKeys: new Set([eligible.key]) }).reason === ROLLOUT.OWNER_SEARCH_HOLDOUT);
   const renamed = { ...STRONG, venue: "Renamed Arena" };
   const renamedDecision = decide(EVENTS.map((event) => (event.id === STRONG.id ? renamed : event)), renamed);
   assert(
@@ -463,7 +465,9 @@ const eventUrls = (body) => [...String(body).matchAll(/https:\/\/tourticketcompa
 // id alone, so each row holds a key from EVENT_INDEXING_PILOT_KEYS while every
 // other field is fixture data. Rendered through the real middleware.
 {
-  const pilotIds = readJson("data/event-indexing-pilot.json").members.map((member) => member.event_id);
+  // Pilot ids whose keys the owner search holdout withholds would never index,
+  // so the rendered-pilot fixtures use the ones it leaves in place.
+  const pilotIds = readJson("data/event-indexing-pilot.json").members.map((member) => member.event_id).filter((id) => !EVENT_SEARCH_HOLDOUT_KEYS.has(eventPages.eventKey(id)));
   const PILOT = fixtureEvent(pilotIds[0], "2026-09-27T01:00:00Z", { city: "Pilotville", venue: "Pilot Arena" });
   const PILOT_MULTI = fixtureEvent(pilotIds[1], "2026-09-14T01:00:00Z", { city: "Shelbyville", venue: "Shelby Hall" });
   const PILOT_CANCELLED = fixtureEvent(pilotIds[2], "2026-09-28T01:00:00Z", { city: "Cancelburg", venue: "Cancel Hall", ticketmaster_status_code: "cancelled" });
@@ -598,8 +602,10 @@ Date.now = realNow;
   const pilotKeys = new Set(policy.EVENT_INDEXED_COHORT_KEYS);
   assert(
     "real data: with the flag on, an eligible event is indexable exactly when its key is in the pilot or a staged batch",
-    eligible.every((decision) => eventPageIndexingDecision(decision, { EVENT_PAGES_INDEXING: "pilot" }).indexable === pilotKeys.has(decision.key))
+    eligible.every((decision) => eventPageIndexingDecision(decision, { EVENT_PAGES_INDEXING: "pilot" }).indexable === (pilotKeys.has(decision.key) && !EVENT_SEARCH_HOLDOUT_KEYS.has(decision.key)))
   );
+  assert("owner search holdout: every held key is a cohort key (it withholds, never adds)", [...EVENT_SEARCH_HOLDOUT_KEYS].every((key) => pilotKeys.has(key)));
+  assert("owner search holdout: the 493 keys approved on 2026-12-20", EVENT_SEARCH_HOLDOUT_KEYS.size === 493);
   // A frozen pilot member whose event the owner removed and tombstoned is retired (never replaced), as for staged batches.
   const retiredIds = new Set(readJson("data/deleted-events.json").deleted_events.map((entry) => entry.id));
   const retiredPilotKeys = new Set((readJson("data/event-indexing-pilot.json").members || []).filter((member) => retiredIds.has(member.event_id)).map((member) => member.key));
@@ -734,7 +740,7 @@ function resolveNothing(events, key) {
   // With one active pilot key: a well-formed pilot site, then each mutation
   // the audit exists to catch.
   const policyDecisions = policy.deriveEventIndexability(events, site.data.artistsMeta, { lanesFor: (event) => coverage.publishableLaneSlugs(event, isConfigured, now), now });
-  const pilotDecision = policyDecisions.find((decision) => decision.eligible && policy.EVENT_INDEXING_PILOT_KEYS.includes(decision.key));
+  const pilotDecision = policyDecisions.find((decision) => decision.eligible && policy.EVENT_INDEXING_PILOT_KEYS.includes(decision.key) && !EVENT_SEARCH_HOLDOUT_KEYS.has(decision.key));
   const otherEligible = policyDecisions.find((decision) => decision.eligible && !policy.EVENT_INDEXED_COHORT_KEYS.includes(decision.key));
   const ineligibleServed = policyDecisions.find((decision) => !decision.eligible && decision.inputs.routeAction === "render");
   const pilotEvent = events.find((event) => String(event.id).trim() === pilotDecision.id);

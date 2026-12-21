@@ -373,6 +373,17 @@ It prints the middle half of each tour's dates, the tour count and the date
 count. It is a snapshot, not a forecast. Run it from the `Tour league story`
 workflow (dispatch only; opens a draft PR, never auto-merged).
 
+`npm run stories:build -- --story price-index` writes the monthly
+`/blog/tour-price-index-<month>-<year>` (US Tour Price Index; each edition has its own permanent page and a published one is never rewritten). It reads the league's per-date
+figure (`scripts/lib/price-index.mjs`) at two readings 30 days apart, keeps only
+dates priced at both, and reports the typical lowest listed price, the typical
+change per date and the lower/higher/same counts, USD as listed, never
+converted. Gate: 12+ tours with 6+ matched dates, 500+ matched dates, no tour
+over 10%. A same-sites check repeats the comparison using only sites priced at both readings. No site-versus-site claim, fee-inclusive claim or forecast. `--rows`
+and `--base-rows` replay saved results. Run it from the `US Tour Price Index`
+workflow (dispatch only; opens a draft PR, never auto-merged). Re-run on the
+publish day: the figures must be from that week.
+
 ### Data & Insights engine: artist city research
 
 `npm run stories:build -- --story artist-cities --artist <slug>` is the first

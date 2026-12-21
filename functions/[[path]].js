@@ -3899,7 +3899,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
       });
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}${uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : ""}`
-      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)} · ${escapeHtml(lowestFeeNote(lane.provider))}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
+      )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}${lowestFeeNote(lane.provider) ? ` · ${escapeHtml(lowestFeeNote(lane.provider))}` : ""}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
     })
     .join("");
   if (!items) return "";
@@ -6565,6 +6565,14 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
 // Shows are only the first EMBED_PRICE_LOOKUP_SHOWS dates, bounding D1 reads.
 const EMBED_PRICE_LOOKUP_SHOWS = 40;
 
+export async function loadEmbedArtistChoices(env) {
+  const meta = await loadArtistsMeta(env);
+  return meta
+    .filter((m) => m && m.slug && m.name && !m.demoted && m.indexing_status === "indexable_with_substantial_content")
+    .map((m) => ({ slug: String(m.slug), name: String(m.name) }))
+    .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
 export async function loadEmbedPrices(env, artistSlug) {
   const slug = slugify(artistSlug);
   if (!slug) return null;
@@ -7595,7 +7603,7 @@ const ctaCountLineHtml = (ctaSpecs, show = null) => {
   // Owner-approved 2026-11-24: the line carries the lowest lane's own age and
   // says fees are unconfirmed, because no seller's fee basis is verified.
   return low
-    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))} · ${escapeHtml(lowestFeeNote(low.provider))}</span></p>`
+    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))}${lowestFeeNote(low.provider) ? ` · ${escapeHtml(lowestFeeNote(low.provider))}` : ""}</span></p>`
     : "";
 };
 
@@ -7945,12 +7953,16 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // On these artists, a board with SHORT_BOARD_MIN_DATES or more dates opens
 // with the first SHORT_BOARD_LIMIT dates and one "Show all" button, instead of
 // the usual first 15. Every card stays in the HTML. public/artist-board.js
-// reads data-board-limit. Review against seller clicks before widening.
+// reads data-board-limit.
+// Rolled out to every artist on 2026-12-20 (owner decision after the review:
+// trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
+// still keeps its own page layout (artistUsesRedesignLead). The seller-prominence
+// trial artists keep the default board until that trial's own review.
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
 const SHORT_BOARD_LIMIT = 10;
 const SHORT_BOARD_MIN_DATES = 20;
 function shortBoardLimitAttr(shows, artistSlug) {
-  return SHORT_BOARD_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
+  return !SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
     : "";
 }
@@ -9882,7 +9894,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "Which US tours have the highest ticket prices?",
       "/blog/which-us-tours-have-the-highest-ticket-prices",
       "text-link"
-    )} 124 US tours ranked by their typical lowest listed resale price.</li><li>${anchor("Free embeddable price widget", "/api/embed?artist=u2&view=builder", "text-link")} Copy-paste code showing each ticket site's lowest listed price with its capture time. Change <code>artist=</code> to any artist slug.</li></ul><p>All figures are listed resale prices, not checkout totals or face value. For numbers on a specific tour, city or date, email the address below.</p></section><section class="nested-panel"><h2>What makes it different</h2><ul class="check-list"><li>Every price names its ticket site and the time it was captured.</li><li>Links are checked against the exact show, so a fan does not land on the wrong night or a lookalike listing.</li><li>One page per tour, with every date and the ticket sites that list it, instead of five open tabs.</li><li>It says what it does not know: a listed price is not the checkout total, and fees and availability change.</li></ul></section><section class="nested-panel"><h2>Logos and images</h2><ul class="check-list"><li>${anchor(
+    )} 124 US tours ranked by their typical lowest listed resale price.</li><li>${anchor("Free embeddable price widget", "/api/embed?view=builder", "text-link")} Pick an artist and copy the code. It shows each ticket site's lowest listed price with its capture time.</li></ul><p>All figures are listed resale prices, not checkout totals or face value. For numbers on a specific tour, city or date, email the address below.</p></section><section class="nested-panel"><h2>What makes it different</h2><ul class="check-list"><li>Every price names its ticket site and the time it was captured.</li><li>Links are checked against the exact show, so a fan does not land on the wrong night or a lookalike listing.</li><li>One page per tour, with every date and the ticket sites that list it, instead of five open tabs.</li><li>It says what it does not know: a listed price is not the checkout total, and fees and availability change.</li></ul></section><section class="nested-panel"><h2>Logos and images</h2><ul class="check-list"><li>${anchor(
       "Square logo (PNG, 512 × 512)",
       "/logo.png",
       "text-link"
@@ -10069,7 +10081,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261219c" defer></script>',
+    '<script src="/app.js?v=20261219d" defer></script>',
     '<script src="/shell.js?v=20261219a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

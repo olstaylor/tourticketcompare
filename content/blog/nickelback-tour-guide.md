@@ -4,7 +4,7 @@ seo_title: "Nickelback tour dates and prices"
 description: "Lowest listed Nickelback ticket prices by city from three ticket sites, captured 2026-11-03, with venues and dates to compare before you buy."
 summary: "A city-by-city table of the lowest listed Nickelback prices on Vivid Seats, TicketNetwork and StubHub International, captured 2026-11-03, with each date linked to its Ticketmaster event page."
 date: 2026-11-03
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [nickelback]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

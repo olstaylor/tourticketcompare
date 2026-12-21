@@ -12,10 +12,10 @@
     "ticketmaster_event_id": "0E00658AD602E03E",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/atlanta-georgia-cobb-energy-performing-arts-centre-2027-10-28-8-pm/concert/19080666",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-atlanta-cobb-energy-performing-arts-centre-10-28-2027--concerts-latin-music/production/8042704",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-atlanta-georgia-10-28-2027/event/0E00658AD602E03E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -27,18 +27,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080666,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/atlanta-georgia-cobb-energy-performing-arts-centre-2027-10-28-8-pm/concert/19080666",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042704,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-atlanta-cobb-energy-performing-arts-centre-10-28-2027--concerts-latin-music/production/8042704",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -46,11 +46,35 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420031",
+        "url": "https://www.ticketnetwork.com/en/p/8420031",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692636",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420031",
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Aisle Seat Offer",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2027-10-29T00:00:00Z"
+      }
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
@@ -65,10 +89,10 @@
     "ticketmaster_event_id": "040065898AD72BA9",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/rosemont-illinois-rosemont-theatre-2027-10-29-8-pm/concert/19081009",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-rosemont-rosemont-theatre-10-29-2027/production/8044392",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-rosemont-illinois-10-29-2027/event/040065898AD72BA9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -80,18 +104,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081009,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/rosemont-illinois-rosemont-theatre-2027-10-29-8-pm/concert/19081009",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8044392,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-rosemont-rosemont-theatre-10-29-2027/production/8044392",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -99,11 +123,29 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424330",
+        "url": "https://www.ticketnetwork.com/en/p/8424330",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692313",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330",
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -118,10 +160,10 @@
     "ticketmaster_event_id": "2D0065899B8BA244",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/charlotte-north-carolina-ovens-auditorium-2027-10-31-7-pm/concert/19081075",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-charlotte-ovens-auditorium-10-31-2027/production/8045290",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-charlotte-north-carolina-10-31-2027/event/2D0065899B8BA244",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -133,18 +175,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081075,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/charlotte-north-carolina-ovens-auditorium-2027-10-31-7-pm/concert/19081075",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045290,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-charlotte-ovens-auditorium-10-31-2027/production/8045290",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -152,11 +194,32 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424331",
+        "url": "https://www.ticketnetwork.com/en/p/8424331",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692648",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424331",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
@@ -171,10 +234,10 @@
     "ticketmaster_event_id": "09006589D9541248",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/hollywood-california-dolby-theatre-2027-11-04-8-pm/concert/19080811",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-hollywood-dolby-theatre-11-4-2027--concerts-latin-music/production/8042708",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-hollywood-california-11-04-2027/event/09006589D9541248",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -186,18 +249,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080811,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/hollywood-california-dolby-theatre-2027-11-04-8-pm/concert/19080811",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042708,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-hollywood-dolby-theatre-11-4-2027--concerts-latin-music/production/8042708",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -205,11 +268,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420032",
+        "url": "https://www.ticketnetwork.com/en/p/8420032",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692466",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032",
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
@@ -224,10 +304,10 @@
     "ticketmaster_event_id": "1900658AB2F87010",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/tucson-arizona-centennial-hall-az-2027-11-05-8-pm/concert/19081157",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-tucson-centennial-hall---az-11-5-2027/production/8042838",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-tucson-arizona-11-05-2027/event/1900658AB2F87010",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -239,18 +319,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081157,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/tucson-arizona-centennial-hall-az-2027-11-05-8-pm/concert/19081157",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042838,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-tucson-centennial-hall---az-11-5-2027/production/8042838",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -258,11 +338,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420033",
+        "url": "https://www.ticketnetwork.com/en/p/8420033",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_bGknwX6Z8",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420033",
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-las-vegas-z7r9jz1aakag7",
@@ -277,10 +366,10 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkAG7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-11-06-8-pm/concert/19084378",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-11-6-2027/production/8046181",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAG7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -292,18 +381,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19084378,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-11-06-8-pm/concert/19084378",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8046181,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-11-6-2027/production/8046181",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -311,11 +400,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423853",
+        "url": "https://www.ticketnetwork.com/en/p/8423853",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAG7",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423853",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-san-jose-g5vyz_bcn7szi",
@@ -330,10 +428,10 @@
     "ticketmaster_event_id": "1C00658B63133E28",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/san-jose-california-san-jose-center-for-the-performing-arts-2027-11-07-7-pm/concert/19080929",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-san-jose-san-jose-center-for-performing-arts-11-7-2027/production/8045251",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-san-jose-california-11-07-2027/event/1C00658B63133E28",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -345,18 +443,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080929,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/san-jose-california-san-jose-center-for-the-performing-arts-2027-11-07-7-pm/concert/19080929",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045251,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-san-jose-san-jose-center-for-performing-arts-11-7-2027/production/8045251",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -364,11 +462,31 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8424332",
+        "url": "https://www.ticketnetwork.com/en/p/8424332",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692656",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424332",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
@@ -383,10 +501,10 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkAGA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-11-18-8-pm/concert/19084333",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-11-18-2027/production/8046139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -398,18 +516,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19084333,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-11-18-8-pm/concert/19084333",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8046139,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-11-18-2027/production/8046139",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -417,11 +535,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8422776",
+        "url": "https://www.ticketnetwork.com/en/p/8422776",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAGA",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8422776",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-sugar-land-z7r9jz1aak7_-",
@@ -436,10 +563,10 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7_-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/sugar-land-texas-smart-financial-centre-2027-11-19-8-pm/concert/19081986",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-sugar-land-smart-financial-centre-11-19-2027/production/8042844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7_-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -451,18 +578,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081986,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/sugar-land-texas-smart-financial-centre-2027-11-19-8-pm/concert/19081986",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042844,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-sugar-land-smart-financial-centre-11-19-2027/production/8042844",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -470,11 +597,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8426491",
+        "url": "https://www.ticketnetwork.com/en/p/8426491",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7_-",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426491",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-salt-lake-city-z7r9jz1aak7fb",
@@ -489,10 +625,10 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Fb",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
     "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/salt-lake-city-utah-eccles-theater-2027-11-21-7-pm/concert/19081965",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-salt-lake-city-eccles-theater---salt-lake-city-11-21-2027/production/8041532",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Fb",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -504,18 +640,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19081965,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/salt-lake-city-utah-eccles-theater-2027-11-21-7-pm/concert/19081965",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041532,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-salt-lake-city-eccles-theater---salt-lake-city-11-21-2027/production/8041532",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -523,11 +659,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423503",
+        "url": "https://www.ticketnetwork.com/en/p/8423503",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503",
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",
@@ -545,7 +690,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -576,11 +721,32 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420034",
+        "url": "https://www.ticketnetwork.com/en/p/8420034",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692282",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420034",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
@@ -595,10 +761,10 @@
     "ticketmaster_event_id": "1500658BCBE1AC36",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -617,11 +783,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042710,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -629,11 +795,24 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420035",
+        "url": "https://www.ticketnetwork.com/en/p/8420035",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420035",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -648,10 +827,10 @@
     "ticketmaster_event_id": "0200658AD9F63CB3",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -670,11 +849,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042696,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -682,11 +861,32 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420037",
+        "url": "https://www.ticketnetwork.com/en/p/8420037",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692284",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420037",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
@@ -701,10 +901,10 @@
     "ticketmaster_event_id": "2200658ADD2C59DC",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -723,11 +923,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042694,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -735,11 +935,32 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420038",
+        "url": "https://www.ticketnetwork.com/en/p/8420038",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692307",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420038",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -754,10 +975,10 @@
     "ticketmaster_event_id": "0D00658BDC4E8E82",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -776,11 +997,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042714,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -788,11 +1009,31 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420039",
+        "url": "https://www.ticketnetwork.com/en/p/8420039",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692654",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420039",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
@@ -807,10 +1048,10 @@
     "ticketmaster_event_id": "0D006588E4F0BD47",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-20",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -829,11 +1070,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8042712,
+        "url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
+        "verified": true,
+        "last_verified_at": "2026-12-19",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -841,10 +1082,38 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8420040",
+        "url": "https://www.ticketnetwork.com/en/p/8420040",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692644",
+        "url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644",
+        "verified": true,
+        "last_verified_at": "2026-12-20",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420040",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Aisle Seat Offer",
+        "start": "2026-12-15T15:00:00Z",
+        "end": "2027-12-19T22:00:00Z"
+      }
+    ],
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644"
   }
 ]

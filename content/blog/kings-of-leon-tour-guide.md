@@ -4,7 +4,7 @@ seo_title: "Kings Of Leon tour dates and prices"
 description: "Kings Of Leon US and Canada dates going on sale 13 Nov 2026, with listed prices captured per city, plus the UK, Ireland, Australia and New Zealand dates."
 summary: "Ticketmaster lists the public on-sale for its 29 US and Canada dates as 13 Nov 2026 at 9:00 local venue time. Lowest listed prices captured on 2026-11-07 for each city, plus the UK, Ireland, Australia and New Zealand dates. Compare your exact date before paying."
 date: 2026-11-07
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [kings-of-leon]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

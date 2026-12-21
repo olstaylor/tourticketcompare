@@ -67,7 +67,7 @@ const expectedTitle = new Map([
   ["/terms", "Terms of Use | TourTicketCompare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261219c";
+const APP_ASSET_VERSION = "20261219d";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261215f";
@@ -998,28 +998,7 @@ assert(!/<script[^>]*type="text\/javascript"/.test(indexHtml), "index.html must 
     EXPECTED_CSP.includes(`'sha256-${inlineHash}'`),
     `CSP sha256 hash must match the inline bootstrap in index.html — expected 'sha256-${inlineHash}' in EXPECTED_CSP (update functions/[[path]].js, public/_headers, and EXPECTED_CSP together)`
   );
-  const drive = indexHtml.match(/<script nowprocket([^>]*)>([\s\S]*?)<\/script>/);
-  assert(drive, "the shared head must include the Travelpayouts Drive bootstrap");
-  for (const attribute of ['data-noptimize="1"', 'data-cfasync="false"', 'data-wpfc-render="false"', 'seraph-accel-crit="1"', 'data-no-defer="1"', 'data-cmp-ab="2"']) {
-    assert(drive[1].includes(attribute), `Drive must preserve the supplied ${attribute} attribute`);
-  }
-  const driveHash = createHash("sha256").update(drive[2], "utf8").digest("base64");
-  assert(EXPECTED_CSP.includes(`'sha256-${driveHash}'`), "CSP must authorize the exact inline Drive bootstrap");
-  const { runInNewContext } = await import("node:vm");
-  const scripts = [];
-  runInNewContext(drive[2], { document: {
-    createElement(tag) {
-      assert(tag === "script", "Drive must create a script element");
-      return { setAttribute(name, value) { this[name] = value; } };
-    },
-    head: { appendChild(script) { scripts.push(script); } }
-  } });
-  assert(scripts.length === 1 && scripts[0].src === "https://emrldtp.cc/NjE5MTU4.js?t=619158", "Drive must load the supplied account script exactly once");
-  assert(scripts[0].async === 1 && scripts[0]["data-cmp-ab"] === "2", "Drive must load asynchronously with the supplied CMP attribute");
-  for (const directive of ["script-src", "connect-src"]) {
-    const sources = EXPECTED_CSP.split(";").find((part) => part.trim().startsWith(`${directive} `));
-    assert(sources.includes("https://emrldtp.cc"), `CSP ${directive} must allow Drive's script and configuration requests`);
-  }
+  assert(!indexHtml.includes("emrldtp.cc"), "Travelpayouts Drive must not load from the shared head before consent");
   const staticHeaders = await read("public/_headers");
   assert(staticHeaders.includes(`Content-Security-Policy: ${EXPECTED_CSP}\n`), "static assets must use the same CSP as rendered routes");
 }
@@ -1087,7 +1066,7 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   assert(csp === EXPECTED_CSP, `${pathname} CSP should match expected value, got: ${csp}`);
   assert(!csp.includes("'unsafe-inline'"), `${pathname} CSP must not contain 'unsafe-inline'`);
   assert(csp.includes("https://utt.impactcdn.com"), `${pathname} CSP must allow the account Publisher Tag loader`);
-  assert(text.includes("https://emrldtp.cc/NjE5MTU4.js?t=619158"), `${pathname} must preserve the Drive installation from the shared head`);
+  assert(!text.includes("emrldtp.cc"), `${pathname} must not load Travelpayouts Drive before consent`);
   assert(text.includes('<script src="/consent.js?v=20261216a" defer></script>'), `${pathname} must load the consent manager`);
   assert(!text.includes("/impact-publisher-tag.js"), `${pathname} must not load the Impact publisher tag before consent`);
   assert(!text.includes("googletagmanager.com/gtm.js"), `${pathname} must not load Google Tag Manager before consent`);
@@ -1987,8 +1966,8 @@ assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
 assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
-// Shorter-board trial (2026-12-06): trial artists with 20+ dates open at 10
-// dates; every other artist keeps the default board. Every card stays in the HTML.
+// Shorter board (trial 2026-12-06, rolled out 2026-12-20): artists with 20+ dates
+// open at 10 dates. Every card stays in the HTML.
 {
   const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
   const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
@@ -1996,7 +1975,11 @@ assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "
     olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
     "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
   );
-  assert(!serverMorganWithSeatGeek.text.includes("data-board-limit="), "artists outside the shorter-board trial keep the default board");
+  const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
+  assert(
+    serverMorganWithSeatGeek.text.includes('data-board-limit="10"') === (morganCards >= 20),
+    "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
+  );
 }
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
 // Seller-prominence trial (2026-12-07): on trial artists with dates, the price-alert

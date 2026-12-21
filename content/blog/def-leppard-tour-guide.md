@@ -4,7 +4,7 @@ seo_title: "Def Leppard tour dates and prices"
 description: "Where Def Leppard tour dates had their lowest listed prices on each ticket site on 2026-11-06, city by city, so you can pick a show and compare your date."
 summary: "Each ticket site's lowest listed price for one Def Leppard date per city, captured on 2026-11-06, with links to compare listed prices for your own date."
 date: 2026-11-06
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [def-leppard]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

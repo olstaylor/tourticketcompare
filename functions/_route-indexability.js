@@ -205,6 +205,184 @@ export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "yaamava-theater-highland",
 ]));
 
+// Owner-approved price-guide search holdout (owner decision 2026-12-19, Google
+// quality checklist item 4: thin guides stay out of search until two or more
+// sellers price them). These guides had 0 or 1 Search Console impressions in the
+// 3 months to 12 Dec, no seller clicks from 1 Sep to 19 Dec, and two-seller prices
+// on fewer than 3 dates. They stay `noindex,follow` and out of the sitemap whatever
+// their data gates say, and stay reachable for visitors. Frozen: changes need the
+// owner's OK in a reviewed PR. Evidence: project files seo/quality-check-2026-12-19/.
+export const PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "10cc",
+  "black-stone-cherry",
+  "bryan-adams",
+  "jesse-joy",
+]));
+
+// Owner-approved artist-city search holdout (owner decision 2026-12-19, after his
+// Google quality checklist). Keys are "<artist-slug>/<city-slug>". These pages had
+// 0 or 1 Search Console impressions in the 3 months to 12 Dec, and no seller clicks
+// from 1 Sep to 19 Dec. They stay `noindex,follow` and out of the sitemap whatever their
+// data gates say, and stay reachable for visitors. Frozen: changes need the owner's OK
+// in a reviewed PR. List and evidence: project files seo/quality-check-2026-12-19/.
+export const ARTIST_CITY_SEARCH_HOLDOUT_KEYS = Object.freeze(new Set([
+  "a-boogie-wit-da-hoodie/london-united-kingdom",
+  "a-boogie-wit-da-hoodie/manchester-united-kingdom",
+  "a-perfect-circle/niagara-falls-canada",
+  "alan-walker/montreal-canada",
+  "barry-manilow/estero-united-states",
+  "billy-strings/asheville-united-states",
+  "billy-strings/birmingham-united-states",
+  "billy-strings/duluth-united-states",
+  "billy-strings/greensboro-united-states",
+  "billy-strings/nashville-united-states",
+  "billy-strings/north-charleston-united-states",
+  "billy-strings/saint-augustine-united-states",
+  "billy-strings/saint-louis-united-states",
+  "black-stone-cherry/london-united-kingdom",
+  "blue-october/houston-united-states",
+  "bon-jovi/toronto-canada",
+  "boyz-ii-men/las-vegas-united-states",
+  "boyz-ii-men/national-harbor-united-states",
+  "brandi-carlile/london-united-kingdom",
+  "brandi-carlile/manchester-united-kingdom",
+  "bruno-mars/auckland-new-zealand",
+  "bruno-mars/brisbane-australia",
+  "bruno-mars/perth-australia",
+  "bruno-mars/sydney-australia",
+  "bts/melbourne-australia",
+  "calvin-harris/boston-united-states",
+  "calvin-harris/oakland-united-states",
+  "calvin-harris/san-diego-united-states",
+  "calvin-harris/seattle-united-states",
+  "calvin-harris/vancouver-canada",
+  "carin-leon/las-vegas-united-states",
+  "carly-rae-jepsen/toronto-canada",
+  "chelsea-cutler/washington-united-states",
+  "cody-jinks/fort-worth-united-states",
+  "cody-johnson/albany-united-states",
+  "cody-johnson/austin-united-states",
+  "cody-johnson/charlottesville-united-states",
+  "cody-johnson/evansville-united-states",
+  "dinosaur-jr/brooklyn-united-states",
+  "dropkick-murphys/boston-united-states",
+  "dropkick-murphys/quebec-canada",
+  "dropkick-murphys/winnipeg-canada",
+  "dylan-gossett/glasgow-united-kingdom",
+  "fall-out-boy/manchester-united-kingdom",
+  "feid/brooklyn-united-states",
+  "feid/chicago-united-states",
+  "feid/ciudad-de-m-xico-mexico",
+  "feid/inglewood-united-states",
+  "fontaines-d-c/m-xico-mexico",
+  "fontaines-d-c/nashville-united-states",
+  "fontaines-d-c/vancouver-canada",
+  "foreigner/las-vegas-united-states",
+  "garth-brooks/belfast-united-kingdom",
+  "garth-brooks/birmingham-united-states",
+  "gavin-adcock/helotes-united-states",
+  "gavin-adcock/saint-louis-united-states",
+  "grace-potter/portland-united-states",
+  "gracie-abrams/glasgow-united-kingdom",
+  "harry-styles/madrid-spain",
+  "hilary-duff/anaheim-united-states",
+  "hilary-duff/ciudad-de-m-xico-mexico",
+  "illenium/san-francisco-united-states",
+  "jack-johnson/st-austell-united-kingdom",
+  "jake-bugg/london-united-kingdom",
+  "jhene-aiko/los-angeles-united-states",
+  "jodeci/charlotte-united-states",
+  "kings-of-leon/london-united-kingdom",
+  "kpop-demon-hunters/amsterdam-netherlands",
+  "kpop-demon-hunters/chicago-united-states",
+  "kpop-demon-hunters/columbus-united-states",
+  "kpop-demon-hunters/london-united-kingdom",
+  "kpop-demon-hunters/los-angeles-united-states",
+  "kpop-demon-hunters/newark-united-states",
+  "kpop-demon-hunters/oakland-united-states",
+  "leon-bridges/calgary-canada",
+  "leon-bridges/london-united-kingdom",
+  "lizzy-mcalpine/boston-united-states",
+  "lizzy-mcalpine/glasgow-united-kingdom",
+  "lola-young/chicago-united-states",
+  "lord-huron/los-angeles-united-states",
+  "lord-huron/seattle-united-states",
+  "lord-huron/vancouver-canada",
+  "melissa-etheridge/vashon-united-states",
+  "michelle-branch/nashville-united-states",
+  "michelle-branch/tulsa-united-states",
+  "morgan-wallen/athens-united-states",
+  "muse/valencia-spain",
+  "needtobreathe/memphis-united-states",
+  "niall-horan/ciudad-de-m-xico-mexico",
+  "nickelback/london-united-kingdom",
+  "noah-kahan/detroit-united-states",
+  "noah-kahan/east-rutherford-united-states",
+  "noah-kahan/london-united-kingdom",
+  "nothing-but-thieves/amsterdam-netherlands",
+  "oasis/amsterdam-netherlands",
+  "oasis/barcelona-spain",
+  "phoebe-bridgers/edmonton-canada",
+  "phoebe-bridgers/newark-united-states",
+  "pink-martini/colorado-springs-united-states",
+  "pink-martini/minneapolis-united-states",
+  "raye/london-united-kingdom",
+  "remi-wolf/boston-united-states",
+  "remi-wolf/chicago-united-states",
+  "remi-wolf/phoenix-united-states",
+  "remi-wolf/toronto-canada",
+  "riley-green/gilford-united-states",
+  "riley-green/orange-beach-united-states",
+  "riley-green/toronto-canada",
+  "rod-stewart/dublin-ireland",
+  "rod-stewart/glasgow-united-kingdom",
+  "rod-stewart/london-united-kingdom",
+  "rod-stewart/manchester-united-kingdom",
+  "rod-stewart/morrison-united-states",
+  "rush/glasgow-united-kingdom",
+  "rush/london-united-kingdom",
+  "rush/manchester-united-kingdom",
+  "saint-levant/silver-spring-united-states",
+  "saint-levant/toronto-canada",
+  "sam-fender/cardiff-united-kingdom",
+  "sam-fender/edinburgh-united-kingdom",
+  "sam-fender/newcastle-upon-tyne-united-kingdom",
+  "santana/san-francisco-united-states",
+  "sienna-spiro/dublin-ireland",
+  "sienna-spiro/manchester-united-kingdom",
+  "simply-red/amsterdam-netherlands",
+  "simply-red/halifax-united-kingdom",
+  "sombr/m-xico-mexico",
+  "stella-lefty/brooklyn-united-states",
+  "stella-lefty/nashville-united-states",
+  "sting/las-vegas-united-states",
+  "stray-kids/arnhem-netherlands",
+  "sylvan-esso/portland-united-states",
+  "tame-impala/ciudad-de-m-xico-mexico",
+  "tame-impala/london-united-kingdom",
+  "tame-impala/rotterdam-netherlands",
+  "tame-impala/tulsa-united-states",
+  "teddy-swims/dublin-ireland",
+  "teddy-swims/merksem-antwerpen-belgium",
+  "the-airborne-toxic-event/menlo-park-united-states",
+  "the-avett-brothers/orlando-united-states",
+  "the-dead-south/montreal-canada",
+  "the-doobie-brothers/las-vegas-united-states",
+  "the-red-clay-strays/bend-united-states",
+  "tommy-emmanuel/saint-louis-united-states",
+  "turnpike-troubadours/morrison-united-states",
+  "two-door-cinema-club/hollywood-united-states",
+  "two-friends/ottawa-canada",
+  "u2/ciudad-de-m-xico-mexico",
+  "u2/inglewood-united-states",
+  "u2/sevilla-spain",
+  "yacht-rock-revue/atlanta-united-states",
+  "yuridia/rosemont-united-states",
+  "zach-bryan/chicago-united-states",
+  "zach-bryan/edmonton-canada",
+  "zach-bryan/vancouver-canada"
+]));
+
 // An artist-city page answers "<artist> tickets in <city>". With a single date
 // it is the artist page filtered to one show card and holds no fact the artist
 // page does not already carry, so it is only indexable for a genuine multi-date
@@ -550,10 +728,37 @@ export function onsaleCalendarGate(calendar) {
  * @param {{ showCount: number, indexWindowCount: number }} view
  * @returns {GateDecision}
  */
+// Owner-approved presale search holdout (owner decision 2026-12-19, after his Google
+// quality checklist). These artists' presale pages had 0 or 1 Search Console impressions
+// in the 3 months to 12 Dec and no seller clicks from 1 Sep to 19 Dec. They stay
+// `noindex,follow` and out of the sitemap whatever their windows say, and stay reachable.
+// Frozen: releasing one (say, for a big new tour) needs the owner's OK in a reviewed PR.
+export const PRESALE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
+  "beck",
+  "breaking-benjamin",
+  "chelsea-cutler",
+  "ella-langley",
+  "flans",
+  "fonseca",
+  "hans-zimmer",
+  "jesse-joy",
+  "lukas-graham",
+  "pink-martini",
+  "rush",
+  "simple-plan",
+  "stella-lefty",
+  "the-lemonheads",
+  "tori-kelly",
+  "vnv-nation",
+  "yacht-rock-revue",
+  "yuri"
+]));
+
 export function presalePageGate(view) {
   const reasons = [];
   if (!view?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   if ((view?.indexWindowCount || 0) < PRESALE_PAGE_MIN_WINDOWS) reasons.push(EXCLUSION_REASONS.NO_PRESALE_WINDOW);
+  if (PRESALE_SEARCH_HOLDOUT_SLUGS.has(String(view?.artistSlug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   return { indexable: reasons.length === 0, reasons };
 }
 
@@ -566,6 +771,7 @@ export function presalePageGate(view) {
  */
 export function priceGuideGate(guide) {
   const reasons = [];
+  if (PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS.has(String(guide?.artistSlug || ""))) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   if (!guide?.showCount) reasons.push(EXCLUSION_REASONS.NO_UPCOMING_SHOWS);
   else if (guide.showCount < PRICE_GUIDE_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   const residency = guide?.cityCount === 1 && (guide?.showCount || 0) >= PRICE_GUIDE_RESIDENCY_MIN_SHOWS;
@@ -611,5 +817,6 @@ export function artistCityGate(artistCity) {
   else if (publishable < ARTIST_CITY_MIN_SHOWS) reasons.push(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD);
   if (publishable >= 1 && !(artistCity?.pricedCount > 0)) reasons.push(EXCLUSION_REASONS.NO_LISTED_PRICE);
   if (artistCity?.showCount && (artistCity?.artistCityCount || 0) < ARTIST_CITY_MIN_ARTIST_CITIES) reasons.push(EXCLUSION_REASONS.DUPLICATES_ARTIST_PAGE);
+  if (ARTIST_CITY_SEARCH_HOLDOUT_KEYS.has(`${artistCity?.artistSlug || ""}/${artistCity?.slug || ""}`)) reasons.push(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT);
   return { indexable: reasons.length === 0, reasons };
 }

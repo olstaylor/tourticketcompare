@@ -4,7 +4,7 @@ seo_title: 'Oasis tour dates and listed prices'
 description: 'Where the lowest listed Oasis ticket prices sat on 2026-11-02, by city and site, what moved over 30 days, and how to compare your own date.'
 summary: 'Listed prices captured on 2026-11-02 for one Oasis date per city, attributed to each ticket site, with the 30-day history and how to check your own date before paying.'
 date: 2026-11-02
-status: published
+status: draft
 tags: [tour-buying]
 related_artists: [oasis]
 related_guides: [how-to-read-a-ticket-listing, primary-vs-resale-concert-tickets, ticket-delivery-and-transfer-timing]

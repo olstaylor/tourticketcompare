@@ -150,7 +150,7 @@
     "tour_name": "THE GENTLEMEN'S CLUB TOUR",
     "ticketmaster_event_id": "1C0064D3DF3BB079",
     "ticketmaster_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakland-california-12-19-2026/event/1C0064D3DF3BB079",
-    "seatgeek_url": "https://seatgeek.com/yg-tickets/oakland-california-oakland-arena-2026-12-19-8-pm/concert/18327961",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yg-the-gentlemens-club-tour-oakland-california-12-19-2026/event/1C0064D3DF3BB079",
@@ -166,11 +166,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18327961,
-        "url": "https://seatgeek.com/yg-tickets/oakland-california-oakland-arena-2026-12-19-8-pm/concert/18327961",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -187,11 +187,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8075219",
-        "url": "https://www.ticketnetwork.com/en/p/8075219",
-        "verified": true,
-        "last_verified_at": "2026-12-18",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8075219",
@@ -204,14 +204,14 @@
         "event_id": "107684094",
         "url": "https://www.stubhub.ie/yg-oakland-tickets-12-19-2026/event/107684094",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_u2LCDvy",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8075219",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8075219/YG-tickets-Sat-Dec-19-2026-Oakland-Arena",
     "ticketmaster_status_code": "rescheduled",
     "organizer_names": [
@@ -252,14 +252,14 @@
         "event_id": 19011630,
         "url": "https://seatgeek.com/yg-tickets/inglewood-california-intuit-dome-2027-02-11-8-pm/concert/19011630",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7969420,
         "url": "https://www.vividseats.com/yg---keenon-jackson-tickets-inglewood-intuit-dome-2-11-2027/production/7969420",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -273,7 +273,7 @@
         "event_id": "8400591",
         "url": "https://www.ticketnetwork.com/en/p/8400591",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -287,7 +287,7 @@
         "event_id": "107691026",
         "url": "https://www.stubhub.ie/yg-inglewood-tickets-2-11-2027/event/107691026",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-20",
         "availability_status": "listed"
       }
     },
@@ -348,7 +348,7 @@
         "event_id": 8026525,
         "url": "https://www.vividseats.com/yg---keenon-jackson-tickets-phoenix-9th-and-jackson-2-19-2027/production/8026525",
         "verified": true,
-        "last_verified_at": "2026-12-16",
+        "last_verified_at": "2026-12-19",
         "availability_status": "listed"
       },
       "stubhub": {

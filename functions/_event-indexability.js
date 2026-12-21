@@ -64,6 +64,7 @@ import { PRICE_GUIDE_SNAPSHOT_PROVIDERS, linkVerifiedWithUrl } from "./_price-gu
 import { findArtistCity } from "./_artist-cities.js";
 import { citySlug, slugify } from "./_cities.js";
 import { EVENT_INDEXING_BATCHES } from "./_event-indexing-batches.js";
+import { EVENT_SEARCH_HOLDOUT_KEYS } from "./_event-search-holdout.js";
 
 // ---------------------------------------------------------------------------
 // Thresholds
@@ -553,7 +554,9 @@ export const EVENT_INDEXING_ROLLOUT_REASONS = Object.freeze({
   // preview or production alias): the pilot never activates there.
   HOST_NOT_INDEXABLE: "host_not_indexable",
   // A pilot key that names no single event (unknown, or a key collision).
-  UNKNOWN_KEY: "unknown_key"
+  UNKNOWN_KEY: "unknown_key",
+  // A cohort key the owner withheld from search (EVENT_SEARCH_HOLDOUT_KEYS).
+  OWNER_SEARCH_HOLDOUT: "owner_search_holdout"
 });
 
 /**
@@ -578,7 +581,7 @@ const pilotFlagOn = eventPagesIndexingEnabled;
  *
  * @param {EventIndexabilityDecision} decision
  * @param {Record<string, unknown> | null | undefined} env
- * @param {{ pilotKeys?: readonly string[] }} [options] Tests inject a list; production uses EVENT_INDEXED_COHORT_KEYS.
+ * @param {{ pilotKeys?: readonly string[], holdoutKeys?: ReadonlySet<string> }} [options] Tests inject lists; production uses EVENT_INDEXED_COHORT_KEYS and EVENT_SEARCH_HOLDOUT_KEYS.
  * @returns {{ indexable: boolean, reason: string }}
  */
 export function eventPageIndexingDecision(decision, env, options = {}) {
@@ -587,6 +590,8 @@ export function eventPageIndexingDecision(decision, env, options = {}) {
   if (!pilotFlagOn(env)) return { indexable: false, reason: R.INDEXING_OFF };
   const keys = options.pilotKeys || EVENT_INDEXED_COHORT_KEYS;
   if (!decision.key || !keys.includes(decision.key)) return { indexable: false, reason: R.NOT_IN_PILOT };
+  const holdout = options.holdoutKeys || EVENT_SEARCH_HOLDOUT_KEYS;
+  if (holdout.has(decision.key)) return { indexable: false, reason: R.OWNER_SEARCH_HOLDOUT };
   return { indexable: true, reason: "" };
 }
 
@@ -627,7 +632,7 @@ export function eventPageIndexingDecision(decision, env, options = {}) {
  * @param {any[]} events   Every events.json record — the full file, never an artist partition.
  * @param {any[]} artists  artists.json records.
  * @param {Record<string, unknown> | null | undefined} env
- * @param {{ hostIndexable?: boolean, lanesFor?: (event: any) => string[], now?: number, pilotKeys?: readonly string[] }} [options]
+ * @param {{ hostIndexable?: boolean, lanesFor?: (event: any) => string[], now?: number, pilotKeys?: readonly string[], holdoutKeys?: ReadonlySet<string> }} [options]
  *   `lanesFor` returns the provider lanes whose button renders for an event
  *   (the router's CTA gate); missing means none, which fails every threshold.
  * @returns {EventIndexingPilot}
@@ -651,7 +656,7 @@ export function deriveEventIndexingPilot(events, artists, env, options = {}) {
       continue;
     }
     const decision = eventIndexabilityDecision(list, artists, event, { publishableLanes: lanesFor(event), now });
-    const rollout = eventPageIndexingDecision(decision, env, { pilotKeys });
+    const rollout = eventPageIndexingDecision(decision, env, { pilotKeys, holdoutKeys: options.holdoutKeys });
     members.push({ key, id: decision.id, path: decision.path, indexable: rollout.indexable, reason: rollout.reason, decision, event });
   }
   const indexed = members.filter((member) => member.indexable && member.path);

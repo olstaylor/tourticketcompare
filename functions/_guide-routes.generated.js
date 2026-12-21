@@ -29,7 +29,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","vivid-seats"],
     datePublished: "2026-08-20",
-    lastmod: "2026-12-04"
+    lastmod: "2026-12-21"
   },
   "/guides/ticketmaster-vs-seatgeek-vs-vivid-seats": {
     title: "Ticketmaster vs SeatGeek vs Vivid Seats: Which to Use",
@@ -56,7 +56,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","ticketnetwork"],
     datePublished: "2026-08-19",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-21"
   },
   "/guides/how-to-avoid-overpaying-for-concert-tickets": {
     title: "How to Find Cheap Concert Tickets Without Overpaying",
@@ -104,7 +104,7 @@ export const GUIDE_ROUTES = {
     description: "Compare Ticketmaster and StubHub by checking event source, ticket type, final totals, delivery timing, and provider terms before checkout.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-21"
   },
   "/guides/seatgeek-promo-code-guide": {
     title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
@@ -169,7 +169,7 @@ export const GUIDE_ROUTES = {
     description: "Neither is cheaper or safer for every event. Both are resale marketplaces with buyer protection. Compare fees, protection, delivery and cancelled shows.",
     fullContent: true,
     datePublished: "2026-09-25",
-    lastmod: "2026-11-26"
+    lastmod: "2026-12-21"
   },
   "/guides/vivid-seats-vs-seatgeek": {
     title: "Vivid Seats vs SeatGeek: Which Is Cheaper?",
@@ -186,7 +186,7 @@ export const GUIDE_ROUTES = {
     description: "Both are resale marketplaces where sellers set the price, so the lower one depends on the listing. Guarantees, cancelled shows, delivery and which StubHub site.",
     fullContent: true,
     datePublished: "2026-09-25",
-    lastmod: "2026-12-16"
+    lastmod: "2026-12-21"
   },
   "/guides/is-vivid-seats-legit": {
     title: "Is Vivid Seats Legit? Is It Safe to Buy From?",

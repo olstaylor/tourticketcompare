@@ -7605,10 +7605,8 @@ const pricedCount = (ctaSpecs) => ctaSpecs.filter((spec) => spec.priceAmount && 
 // A visible "email me if it drops" button next to the history toggle. The form
 // itself still lives in the history panel (double opt-in, optional target in
 // the show's own currency); this just stops visitors having to find it behind
-// "Show price history". Left off the seller-button trial artists until their
-// 21 Dec review (#2761).
+// "Show price history".
 function priceHistoryAlertButtonHtml(safeArtist) {
-  if (SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(safeArtist))) return "";
   return ` <button type="button" class="price-history-toggle price-history-alert" data-price-history-alert>Email me if it drops</button>`;
 }
 
@@ -7949,22 +7947,15 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // reads data-board-limit.
 // Rolled out to every artist on 2026-12-20 (owner decision after the review:
 // trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
-// still keeps its own page layout (artistUsesRedesignLead). The seller-prominence
-// trial artists keep the default board until that trial's own review.
+// still keeps its own page layout (artistUsesRedesignLead).
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
 const SHORT_BOARD_LIMIT = 10;
 const SHORT_BOARD_MIN_DATES = 20;
 function shortBoardLimitAttr(shows, artistSlug) {
-  return !SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
+  return Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
     : "";
 }
-// Seller-prominence trial (owner decision 2026-12-07). On these artists the
-// price history and a price-alert interest form sit ABOVE the date board and
-// "Where to buy", so the seller buttons are less dominant at first sight. Pure
-// reorder: no seller, link, label or order changes. Rollback = empty this set.
-// Kept apart from SHORT_BOARD_TRIAL_ARTISTS so the two trials never mix.
-const SELLER_PROMINENCE_TRIAL_ARTISTS = new Set(["phil-wickham", "jhene-aiko", "the-neighbourhood", "john-summit"]);
 // Artist page at-a-glance row and jump links (redesign step 3). Facts already
 // on the page: counts from the date list. The cheapest price and its check time
 // are in the "Cheapest <artist> tickets" panel straight below, so not repeated.
@@ -7990,14 +7981,9 @@ function renderArtistJumpHtml({ hasPriceData, hasFaq }) {
 }
 function artistUsesRedesignLead(slug) {
   const key = String(slug || "");
-  return !SHORT_BOARD_TRIAL_ARTISTS.has(key) && !SELLER_PROMINENCE_TRIAL_ARTISTS.has(key);
+  return !SHORT_BOARD_TRIAL_ARTISTS.has(key);
 }
 
-function renderArtistPriceAlertInterestHtml(artist) {
-  const slug = escapeAttr(artist.slug);
-  const name = escapeHtml(artist.name);
-  return `<section class="nested-panel artist-price-alert-interest" aria-labelledby="artistAlertTitle-${slug}"><h2 id="artistAlertTitle-${slug}">Price-drop emails for ${name}</h2><form class="watchlist-signup" method="post" action="/api/signup"><p class="muted">Interested in ${name} price-drop emails? Leave your email to register interest. It is only used for price alerts, once they launch.</p><input type="hidden" name="intent" value="price_alert" /><input type="hidden" name="artistSlug" value="${slug}" /><input type="hidden" name="sourcePath" value="/artists/${slug}" /><div class="watchlist-signup-row"><label class="sr-only" for="artist-alert-email-${slug}">Email address</label><input type="email" id="artist-alert-email-${slug}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Register interest</button></div></form></section>`;
-}
 function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = [], priceSummaryCovered = false) {
   const venueRuns = venueRunIndex(shows);
   const gridContent = shows.length
@@ -9359,9 +9345,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // for word but start closed (2026-09-24, owner request): visitors come for
     // the dates and buttons, and these sections stacked ~6,000px under them on
     // a phone. They stay in the HTML, so their content is still on the page.
-    const sellerTrial = shows.length > 0 && SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artist.slug || ""));
     const commercialHtml = shows.length
-      ? `${sellerTrial ? `${artistPriceDataBlock}${renderArtistPriceAlertInterestHtml(artist)}` : ""}${showBoardHtml}${providerPanelHtml}${sellerTrial ? "" : artistPriceDataBlock}${collapsedGroupHtml(
+      ? `${showBoardHtml}${providerPanelHtml}${artistPriceDataBlock}${collapsedGroupHtml(
           "How prices and checks work",
           `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}`
         )}`

@@ -182,6 +182,11 @@ function siteBylineHtml() {
 function reviewerBylineHtml() {
   return ` · Reviewed by ${anchor(AUTHOR_NAME, AUTHOR_PATH, "text-link")}`;
 }
+// Blog posts credit the founder as publisher, not reviewer: every post is
+// published under his name, but he has not read each one (owner, 2026-12-21).
+function founderPublisherBylineHtml() {
+  return ` · Published by ${anchor(AUTHOR_NAME, "/how-it-works", "text-link")}, founder`;
+}
 function reviewerSchemaRef(origin) {
   return { "@type": "Person", "@id": authorId(origin), name: AUTHOR_NAME, url: `${origin}${AUTHOR_PATH}` };
 }
@@ -2006,7 +2011,6 @@ function blogPostingSchema(route, origin) {
       post.author === SITE_BYLINE_NAME
         ? { "@id": organizationId }
         : { "@type": "Person", name: post.author },
-    editor: post.author === SITE_BYLINE_NAME && post.review !== "automated" ? reviewerSchemaRef(origin) : undefined,
     publisher: { "@id": organizationId },
     isPartOf: { "@id": `${origin}/#website` },
     inLanguage: "en",
@@ -5594,7 +5598,7 @@ function renderBlogProvenance(post) {
   const dates = [published ? `Published ${published}` : "", updated ? `Updated ${updated}` : ""].filter(Boolean);
   // anchor() escapes its own label — do not pre-escape, or an author name
   // containing & or an apostrophe renders double-escaped.
-  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${post.review === "automated" ? "" : reviewerBylineHtml()}` : `By ${escapeHtml(post.author)}`;
+  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${founderPublisherBylineHtml()}` : `By ${escapeHtml(post.author)}`;
   return `<div class="guide-provenance"><p>${byline}${
     dates.length ? ` · ${escapeHtml(dates.join(" · "))}` : ""
   }</p><p class="disclosure-note">TourTicketCompare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(

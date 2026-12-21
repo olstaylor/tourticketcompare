@@ -229,10 +229,20 @@ This is where the policy makes its substantive change.
 
 | Situation | Response |
 |---|---|
-| Artist editorially indexable **and** ≥ 2 publishable upcoming shows in the city **and** ≥ 1 of them with a listed-price lane **and** the artist plays ≥ 2 cities | **200, `index,follow`**, self-canonical, in the sitemap |
+| Artist editorially indexable **and** ≥ 2 publishable upcoming shows in the city (≥ 3 for a page not in `ARTIST_CITY_ESTABLISHED_KEYS`) **and** ≥ 1 of them with a listed-price lane **and** the artist plays ≥ 2 cities | **200, `index,follow`**, self-canonical, in the sitemap |
 | Artist editorially indexable **and** exactly 1 publishable upcoming show, no date with a listed price, or the artist's only city | **200, `noindex,follow`**, self-canonical, not in the sitemap, still linked |
 | Real footprint in that city but no publishable upcoming show, or artist under review | **301 to `/artists/<artist>`** |
 | Anything else | **404** |
+
+**Why new pages need three dates (owner decision 2026-12-21).** Of the
+artist-city pages created after 5 Dec, 48 drew 0 or 1 Search Console
+impressions and no seller clicks; 39 of them had only two dates. Google's spam
+policy names "pages targeted at specific regions or cities" as doorway abuse.
+The 183 pages in the artist-city sitemap on 21 Dec are frozen in
+`ARTIST_CITY_ESTABLISHED_KEYS` and keep the two-show threshold; any other
+combination needs `ARTIST_CITY_NEW_PAGE_MIN_SHOWS` (3) publishable upcoming
+shows. Never regenerate the established set; a page that later earns demand is
+added only in a reviewed PR.
 
 **Why one price lane is enough here (owner-approved 2026-10-17).** The
 two-lane comparison rule (Comparison data, above) still governs city, venue,

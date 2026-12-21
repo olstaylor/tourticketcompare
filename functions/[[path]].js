@@ -6989,7 +6989,7 @@ export function renderWorthWaitingBody(route) {
   )}</p><section class="nested-panel"><h2>What happened after day one</h2><p>${escapeHtml(dayOneSummary(f))} Prices fell about twice as often as they rose, but at roughly half of shows there was no fall.</p><p>${escapeHtml(
     `Day one here is the first day TourTicketCompare recorded a price (between ${f.firstDayFrom} and ${f.firstDayTo}), not the official on-sale date. Figures as of ${f.asOf}, ${fmt(f.artists)} artists.`
   )} ${anchor("Read the full day-one data", f.blogPath, "text-link")}.</p><p>${escapeHtml(
-    `In the last week before a show, the lowest listed price was lower than a week earlier at 57% of ${FINAL_WEEK_FINDING.shows} US shows (${FINAL_WEEK_FINDING.artists} artists, as of ${FINAL_WEEK_FINDING.asOf}).`
+    `In the last week before a show, the lowest listed price was lower than a week earlier at ${FINAL_WEEK_FINDING.lowerPct}% of ${FINAL_WEEK_FINDING.shows} US shows (${FINAL_WEEK_FINDING.artists} artists, as of ${FINAL_WEEK_FINDING.asOf}).`
   )} ${anchor("Final-week data", FINAL_WEEK_FINDING.blogPath, "text-link")}.</p></section>${table}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell lately can rise tomorrow, and nothing here promises a drop.</li><li><strong>It is the lowest listed resale price, not every seat.</strong> A listed price is not a checkout total: fees, delivery and seat location differ by listing and site.</li><li><strong>US shows only.</strong> TourTicketCompare tracks too few shows elsewhere to say anything yet. Each ticket site is compared only with itself.</li><li><strong>Waiting can cost you.</strong> The cheapest seats may sell out, and official tickets at face value are a different market. This page makes no savings claim: the page shows direction and counts, not prices you would have saved.</li><li><strong>Gaps are not signals.</strong> A show with no reading on either day is left out.</li></ul></section>`
@@ -9905,7 +9905,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "Do concert ticket prices drop in the last week?",
       "/blog/do-concert-ticket-prices-drop-in-the-last-week",
       "text-link"
-    )} The day before a show, the lowest listed price was lower than a week earlier at 57% of ${FINAL_WEEK_FINDING.shows} US shows.</li><li>${anchor(
+    )} The day before a show, the lowest listed price was lower than a week earlier at ${FINAL_WEEK_FINDING.lowerPct}% of ${FINAL_WEEK_FINDING.shows} US shows.</li><li>${anchor(
       "Should you rush to buy resale tickets for a new tour?",
       "/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale",
       "text-link"

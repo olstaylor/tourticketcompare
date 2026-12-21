@@ -22,6 +22,7 @@
 
 export const STEPS = [
   { id: "report:scorecard:self-test", lane: "units", run: "node scripts/report-scorecard.mjs --self-test" },
+  { id: "seller-feed:self-test", lane: "units", run: "node scripts/match-seller-feed.mjs --self-test" },
   { id: "report:recovery:self-test", lane: "units", run: "node scripts/search-recovery-tracker.mjs --self-test" },
   { id: "test:reading-layout", lane: "quick", run: "node scripts/reading-layout.test.mjs" },
   { id: "test:plan-your-concert", lane: "units", run: "node scripts/plan-your-concert.test.mjs" },

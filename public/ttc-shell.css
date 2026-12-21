@@ -333,3 +333,170 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
   .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 }
+
+/* Use the same GET search as the menu. Unsupported browsers keep the menu alone. */
+.ttc-mobile-search, #mobileSearch { display: none; }
+@supports selector(:popover-open) {
+  #mobileSearch:popover-open {
+    display: block;
+    position: fixed;
+    inset: 8px 0 auto;
+    margin: 0 auto;
+    width: min(94vw, 30rem);
+    max-height: 90dvh;
+    padding: 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  #mobileSearch::backdrop { background: rgb(0 0 0 / 25%); }
+  #mobileSearch form { display: flex; flex-wrap: wrap; gap: 8px; }
+  #mobileSearch label { flex-basis: 100%; padding-right: 60px; font-weight: 700; }
+  #mobileSearch input {
+    min-width: 0;
+    flex: 1 1 11rem;
+    font-size: max(1rem, 16px);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 8px;
+    min-height: 44px;
+  }
+  #mobileSearch button { min-height: 44px; }
+  #mobileSearch .button { flex: 1 0 auto; }
+  #mobileSearch > button {
+    position: absolute;
+    right: 8px;
+    top: 2px;
+    background: transparent;
+    color: var(--green);
+    border: 0;
+    min-width: 48px;
+    font-weight: 700;
+  }
+  @media (max-width: 920px) {
+    body .ttc-hd .ttc-hd__in { gap: 8px; flex-wrap: nowrap; }
+    .ttc-hd .ttc-hd__right { display: none; }
+    .ttc-hd .ttc-mobile-search {
+      display: grid;
+      place-items: center;
+      flex: none;
+      margin-left: auto;
+      width: 44px;
+      height: 44px;
+      color: var(--green);
+      border: 1px solid var(--line-strong);
+      border-radius: 9px;
+      background: var(--paper);
+    }
+    body .ttc-hd .ttc-hamb { margin-left: 0; padding-inline: 10px; }
+    .ttc-hd .ttc-nav[data-open] { max-height: calc(100dvh - 74px); overflow-y: auto; }
+    .ttc-hd .ttc-search--menu input { min-width: 0; font-size: max(1rem, 16px); }
+  }
+  @media (max-width: 380px) {
+    .ttc-hd .ttc-brand__mark { display: none; }
+    .ttc-hd .ttc-brand__name { font-size: 14px; }
+  }
+}
+
+/* Keep phone actions legible without changing which sellers or prices appear. */
+@media (max-width: 620px) {
+  .artist-page #artistShowBoard,
+  .artist-page .show-filter-input { scroll-margin-top: 84px; }
+  .artist-page [data-artist-lead] .jump a[href="#artistShowBoard"] {
+    background: var(--green);
+    color: white;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .artist-page .show-filter-bar .show-filter-input { font-size: max(1rem, 16px); }
+  .event-page .show-card .provider-cta-value {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .event-page .show-card .provider-cta-group .provider-cta:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: -3px;
+  }
+  .show-card .price-history { gap: 8px; }
+  .show-card .price-history > .price-history-toggle {
+    flex: 1 1 8rem;
+    padding: 6px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    text-decoration: none;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  .show-card .price-history > .price-history-toggle[aria-expanded="true"] {
+    background: var(--green);
+    color: white;
+  }
+  .show-card .price-history-panel {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+    overflow-wrap: anywhere;
+  }
+  .price-history-panel .price-history-provider + .price-history-provider {
+    border-top: 1px solid var(--line-strong);
+    padding-top: 12px;
+  }
+  .price-history-panel .price-history-caption { font: .875rem/1.5 var(--body); }
+  .price-history-panel .price-alert-interest:not([hidden]) {
+    background: var(--paper);
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .price-history-panel .price-alert-interest-row,
+  .event-alert .price-alert-interest-row { display: grid; grid-template-columns: minmax(0, 1fr); }
+  :is(.price-history-panel, .event-alert) .price-alert-interest :is(input[type=email], input[type=number], .name-fields input, button[type=submit]) {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-size: max(1rem, 16px);
+    border-radius: 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .price-history-panel .price-alert-target:not([hidden]) {
+    display: grid;
+    gap: 6px;
+    margin-block: 10px;
+  }
+  .price-history-panel .price-alert-target input {
+    border: 1px solid var(--line-strong);
+    padding-inline: 12px;
+  }
+  .price-chart-figure .price-chart-head, .price-chart-range { flex-wrap: wrap; }
+  .price-chart-figure .price-chart-head strong,
+  .price-chart-figure .price-readings dd { white-space: normal; overflow-wrap: anywhere; }
+  .price-chart-figure .price-readings { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .price-chart-figure .price-readings > div {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: 8px;
+    padding: 6px 8px;
+    overflow-wrap: anywhere;
+  }
+  .price-chart-figure .price-reading-note { grid-column: 2; }
+  .price-chart-range button { min-height: 44px; flex: 1 1 auto; padding-inline: 8px; }
+  .ttc-home #featured-artists > .home-artist-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Leave the full directory in place. Only animate text, never the hit target. */
+@media (max-width: 620px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .ttc-home #featured-artists > .home-artist-list .home-artist__name {
+      animation: ttc-artist-entry linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+    @keyframes ttc-artist-entry { from { transform: translateX(-6px); } to { transform: translateX(0); } }
+  }
+}

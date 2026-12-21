@@ -5271,6 +5271,30 @@ function hasUserNavigationSignal(request) {
 // Sec-Fetch-User; v2 also accepts a same-origin navigation (see above).
 const RECEIPT_QUALIFICATION = "user_navigation_v2";
 
+// Burst guard for receipts. On 2026-12-20, 8 visitors on the comparison hub
+// produced about 140 redirects, each clicking every seller button 4 times
+// within a minute. Real shoppers do not do that, and each extra receipt is an
+// extra click on the seller's side. Past REDIRECT_BURST_MAX receipts in
+// REDIRECT_BURST_WINDOW_MS from one visitor key, the redirect still happens
+// (Sub ID, destination and status are untouched) but no further receipt is
+// written. Fails open: any lookup error records the click as before.
+export const REDIRECT_BURST_MAX = 6;
+export const REDIRECT_BURST_WINDOW_MS = 60 * 1000;
+
+async function exceedsRedirectBurst(db, requestKey, nowMs = Date.now()) {
+  if (!requestKey || typeof db?.prepare !== "function") return false;
+  try {
+    const since = new Date(nowMs - REDIRECT_BURST_WINDOW_MS).toISOString();
+    const row = await db
+      .prepare("SELECT COUNT(*) AS n FROM (SELECT 1 FROM analytics_events WHERE request_key = ? AND event_name = 'outbound_click' AND created_at >= ? LIMIT ?)")
+      .bind(requestKey, since, REDIRECT_BURST_MAX)
+      .first();
+    return Number(row?.n) >= REDIRECT_BURST_MAX;
+  } catch (error) {
+    return false;
+  }
+}
+
 // The authoritative qualified outbound-click record. Every monetized and
 // unmonetized CTA on the site navigates through here, so this row — not the
 // client beacon — is what the commercial funnel counts. `provider_click` is
@@ -5283,6 +5307,8 @@ async function trackClick({ request, env, link, sourcePath, destinationHost, cta
   // inflated outbound_click far above real demand. Skip the analytics write for
   // them; the redirect itself is untouched and still resolves normally.
   if (isLikelyBot(request.headers.get("user-agent"))) return;
+  const requestKey = await hashRequestKey(request);
+  if (outcome === "redirected" && (await exceedsRedirectBurst(db, requestKey))) return;
   const now = new Date().toISOString();
   const path = normalizeAnalyticsPath(sourcePath);
   const pageType = classifyPageType(path);
@@ -5333,7 +5359,7 @@ async function trackClick({ request, env, link, sourcePath, destinationHost, cta
     source_path: path,
     artist_slug: link.artistSlug || null,
     email: null,
-    request_key: await hashRequestKey(request),
+    request_key: requestKey,
     // Not an acquisition source: under the site's same-origin referrer policy
     // the Referer on this hop is one of our own pages, and that page is already
     // recorded as source_path.

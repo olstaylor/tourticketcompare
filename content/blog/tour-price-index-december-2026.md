@@ -21,6 +21,13 @@ The US Tour Price Index tracks the typical lowest listed resale price for the bi
 - **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.
 - **2,138 dates and 124 tours** are in the sample. No single tour is more than 2% of the dates.
 
+## What these figures can and cannot tell you
+
+- **The overall fall holds up.** Leaving out the 10 tours with the most dates, and counting only days when a price was actually checked, the typical change was -3.5%, close to the headline.
+- **Most of it comes from one site.** On days with an actual price check, TicketNetwork prices fell by a typical 7.8%, against 1.4% on Vivid Seats and 2.5% on StubHub International.
+- **It cannot tell cheaper tours from nearer shows.** Each date is compared a month apart, so every show is also a month closer. The data cannot separate a tour getting cheaper from a show getting nearer.
+- **Per-tour figures are less certain.** About two thirds of the readings were carried last-recorded prices (see "How the Index is built"). Checked on actual price checks only, Def Leppard fell by 19.8% rather than 25.0%, Jhene Aiko by 16.7% rather than 27.3%, and FEID by 16.5% rather than 9.1%. Treat the tour tables below as a guide to direction, not exact percentages.
+
 ## The biggest tours
 
 | Tour | Tour name | Dates compared | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |

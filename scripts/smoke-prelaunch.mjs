@@ -1009,7 +1009,7 @@ assert(!/<script[^>]*type="text\/javascript"/.test(indexHtml), "index.html must 
 assert(!indexHtml.includes("googletagmanager.com/gtm.js"), "index.html must not load Google Tag Manager before consent");
 assert(!indexHtml.includes("googletagmanager.com/ns.html"), "index.html must not include the no-JavaScript GTM frame, which would load without consent");
 assert(!indexHtml.includes("/impact-publisher-tag.js"), "index.html must not load the Impact publisher tag before consent");
-assert(indexHtml.includes('<script src="/consent.js?v=20261221a" defer></script>'), "index.html must load the consent manager");
+assert(indexHtml.includes('<script src="/consent.js?v=20261221c" defer></script>'), "index.html must load the consent manager");
 assert(
   indexHtml.indexOf("/consent.js?v=") < indexHtml.indexOf("/app.js?v="),
   "the consent manager must run before the app bundle"
@@ -1032,7 +1032,7 @@ assert(/<button[^>]*data-consent-open[^>]*>Cookie settings<\/button>/.test(index
     (consentJs.match(/button button-secondary cookie-consent__button/g) || []).length === 1,
     "Reject and Accept share one button style, so rejecting is as easy as accepting"
   );
-  const bannerCopy = consentJs.match(/"Allow Google Analytics[^"]*"/)?.[0] || "";
+  const bannerCopy = consentJs.match(/"Allow analytics[^"]*"/)?.[0] || "";
   assert(bannerCopy && findFirstPersonPlural(bannerCopy).length === 0, "the banner copy follows the site voice");
 }
 assert(
@@ -1067,7 +1067,7 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   assert(!csp.includes("'unsafe-inline'"), `${pathname} CSP must not contain 'unsafe-inline'`);
   assert(csp.includes("https://utt.impactcdn.com"), `${pathname} CSP must allow the account Publisher Tag loader`);
   assert(!text.includes("emrldtp.cc"), `${pathname} must not load Travelpayouts Drive before consent`);
-  assert(text.includes('<script src="/consent.js?v=20261221a" defer></script>'), `${pathname} must load the consent manager`);
+  assert(text.includes('<script src="/consent.js?v=20261221c" defer></script>'), `${pathname} must load the consent manager`);
   assert(!text.includes("/impact-publisher-tag.js"), `${pathname} must not load the Impact publisher tag before consent`);
   assert(!text.includes("googletagmanager.com/gtm.js"), `${pathname} must not load Google Tag Manager before consent`);
   // Every rendered route keeps the browser revalidating, so a deploy that bumps

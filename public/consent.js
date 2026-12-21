@@ -142,7 +142,7 @@
     text.className = "cookie-consent__text";
     text.appendChild(
       document.createTextNode(
-        "Allow Google Analytics, Microsoft Clarity and Impact affiliate cookies? None load unless you accept. "
+        "Allow analytics and affiliate-tracking cookies? None load unless you accept. "
       )
     );
     var policy = document.createElement("a");

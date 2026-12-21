@@ -55,6 +55,12 @@ A resale marketplace shows listings from many sellers, each with their own seats
 
 That is why resale prices do not follow a tidy pattern you can time. Rather than wait for a price you expect to appear, compare the listings actually in front of you: the final total, the seat details, delivery timing, buyer protection, and the refund, transfer, and cancellation terms. TourTicketCompare links to checked destinations but does not vouch for individual sellers or listings. For how the two kinds of ticket differ, see [primary vs resale concert tickets](/guides/primary-vs-resale-concert-tickets).
 
+## What TourTicketCompare's daily price record shows
+
+TourTicketCompare records the lowest listed price each day on Vivid Seats, TicketNetwork and StubHub International. For US shows with at least 30 days of prices between 1 September and 2 November 2026 (1,195, 1,233 and 533 shows on the three sites), the lowest listing was unchanged from one day to the next on 63% to 71% of days. Yet at 47% to 68% of shows it jumped or fell by a fifth or more overnight at least once, so a stable price is the usual day but not a safe assumption. The [full breakdown by site](/blog/how-often-do-resale-ticket-prices-change) lists each table and its limits.
+
+Month to month, the [December 2026 US Tour Price Index](/blog/tour-price-index-december-2026) found a typical lowest listed price of $76 across 2,138 dates on 124 tours, against $81 on the same dates a month earlier. These are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show.
+
 ## A cheaper price is not always the better ticket
 
 Price is only one part of the offer. A lower total can come with terms that do not suit you, so before paying, confirm:

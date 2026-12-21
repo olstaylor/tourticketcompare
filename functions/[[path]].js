@@ -3852,7 +3852,7 @@ function compareLinkHtml(eventLinkFor, row, artist, place, date) {
   return `<p>${anchor("Compare all sellers for this show", href, "text-link", `aria-label="${escapeAttr(`Compare all sellers for ${label}`)}"`)}</p>`;
 }
 
-function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null, eventLinkFor = null }) {
+function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null, eventLinkFor = null, compact = false }) {
   const picks = cheapestAcrossDates(rows).slice(0, 2);
   if (!picks.length) return "";
   const regions = (regionals || (regional ? [regional] : [])).filter((region) => region?.rows?.length);
@@ -3897,6 +3897,13 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         // button cannot be mistaken for the visitor's own city.
         dateLabel: cityOfPlace(place) ? `${date} \u00b7 ${cityOfPlace(place)}` : date
       });
+      if (compact) {
+        // Artist page: the price and seller lead in bold, the date, venue and check
+        // time follow in muted text, then the button. Same facts and wording, in
+        // the order a buyer scans them.
+        const ukNote = uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : "";
+        return `<p><strong>${escapeHtml(`${prefix}: ${amount} on ${lane.name}`)}</strong><br><span class="muted">${escapeHtml(`for ${date}${place ? ` in ${place}` : ""}.${suffix}${ukNote}`)} ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}${lowestFeeNote(lane.provider) ? ` · ${escapeHtml(lowestFeeNote(lane.provider))}` : ""}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
+      }
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}${uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : ""}`
       )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}${lowestFeeNote(lane.provider) ? ` · ${escapeHtml(lowestFeeNote(lane.provider))}` : ""}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
@@ -9341,6 +9348,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
               return city ? `${city} (${row.venue})` : row.venue;
             },
             ctaLocation: "artist_cheapest",
+            compact: true,
             eventLinkFor: eventPageLinker(route.events || events, [artist])
           }
         )
@@ -9355,7 +9363,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const nextDatesHtml = shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : "";
     const redesignLead = shows.length > 0 && isIndexableArtist && artistUsesRedesignLead(artist.slug);
     const redesignGlanceHtml = redesignLead
-      ? `${renderArtistGlanceHtml(shows, cheapestRows)}${renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true })}`
+      ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true })
       : "";
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`

@@ -220,6 +220,7 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
     `date: ${date}`,
     ...(updated ? [`updated: ${updated}`] : []),
     `status: ${status}`,
+    "review: automated",
     "tags:",
     "  - tour-data",
     "  - ticket-prices",
@@ -241,7 +242,7 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
 ## Key figures, ${issue}
 
 - **${money(figures.medianNowUsd)}** was the typical lowest listed resale price across ${num(total)} US dates on ${figures.tourCount} tours, in US dollars as listed. The same dates stood at ${money(figures.medianThenUsd)} a month earlier.
-- **${signed(figures.typicalDateChangePct)}** was the typical change for a single date. Its lowest listed price was lower at ${num(figures.lower)} dates (${share(figures.lower, total)}), higher at ${num(figures.higher)} (${share(figures.higher, total)}) and about the same at ${num(figures.same)} (${share(figures.same, total)}).
+- **${signed(figures.typicalDateChangePct)}** was the typical change for a single date. Its lowest listed price was lower at ${num(figures.lower)} dates (${share(figures.lower, total)}), higher at ${num(figures.higher)} (${share(figures.higher, total)}) and about the same at ${num(figures.same)} (${share(figures.same, total)}). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.
 - **${num(total)} dates and ${figures.tourCount} tours** are in the sample. No single tour is more than ${Math.round(figures.largestTourShare * 100)}% of the dates.
 
 ## The biggest tours

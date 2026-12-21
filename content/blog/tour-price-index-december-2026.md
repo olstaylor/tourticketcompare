@@ -5,6 +5,7 @@ description: "Typical lowest listed resale price across 2,138 US concert dates o
 summary: "The December 2026 issue of the US Tour Price Index: typical lowest listed resale price on 124 tours (2,138 dates) was $76, compared with $81 on the same dates a month earlier. Readings to 20 December 2026."
 date: 2026-12-20
 status: published
+review: automated
 tags:
   - tour-data
   - ticket-prices
@@ -17,8 +18,12 @@ The US Tour Price Index tracks the typical lowest listed resale price for the bi
 ## Key figures, December 2026
 
 - **$76** was the typical lowest listed resale price across 2,138 US dates on 124 tours, in US dollars as listed. The same dates stood at $81 a month earlier.
-- **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%).
+- **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.
 - **2,138 dates and 124 tours** are in the sample. No single tour is more than 2% of the dates.
+
+## What these figures can and cannot tell you
+
+Each date is compared a month apart, so every show is also a month closer. The data cannot separate a tour getting cheaper from a show getting nearer.
 
 ## The biggest tours
 

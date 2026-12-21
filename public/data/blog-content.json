@@ -21,7 +21,7 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 890,
+      "wordCount": 955,
       "sections": [
         {
           "type": "intro",
@@ -30,7 +30,12 @@
         {
           "type": "section",
           "title": "Key figures, December 2026",
-          "content": "- **$76** was the typical lowest listed resale price across 2,138 US dates on 124 tours, in US dollars as listed. The same dates stood at $81 a month earlier.\n- **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%).\n- **2,138 dates and 124 tours** are in the sample. No single tour is more than 2% of the dates."
+          "content": "- **$76** was the typical lowest listed resale price across 2,138 US dates on 124 tours, in US dollars as listed. The same dates stood at $81 a month earlier.\n- **-3.3%** was the typical change for a single date. Its lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.\n- **2,138 dates and 124 tours** are in the sample. No single tour is more than 2% of the dates."
+        },
+        {
+          "type": "section",
+          "title": "What these figures can and cannot tell you",
+          "content": "Each date is compared a month apart, so every show is also a month closer. The data cannot separate a tour getting cheaper from a show getting nearer."
         },
         {
           "type": "section",
@@ -62,7 +67,8 @@
           "title": "Cite this",
           "content": "TourTicketCompare, \"US Tour Price Index, December 2026\", readings 20 November 2026 and 20 December 2026, https://tourticketcompare.com/blog/tour-price-index-december-2026. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.\n\nFor the current price of one date, with the ticket site and the time it was captured, open the artist's page from the tables above."
         }
-      ]
+      ],
+      "review": "automated"
     },
     {
       "slug": "how-to-get-the-cheapest-olivia-rodrigo-tickets",

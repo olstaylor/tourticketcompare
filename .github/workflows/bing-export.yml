@@ -1,0 +1,62 @@
+name: Bing Webmaster export
+
+# Weekly read-only export (Monday 06:30 UTC, before the 09:30 London operator
+# loop, plus dispatch). scripts/export-bing-webmaster.mjs pulls the last 28 days
+# of query and page stats from the Bing Webmaster API with the
+# BING_WEBMASTER_API_KEY secret and rewrites the rolling `automation:bing-export`
+# issue. Writes nothing to the repository or D1. Without the secret the run step
+# is skipped with a notice. The AI Performance report has no API.
+on:
+  schedule:
+    - cron: '30 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: bing-export
+  cancel-in-progress: true
+
+jobs:
+  export:
+    if: github.repository == 'olstaylor/tourticketcompare'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Self-test
+        run: node scripts/export-bing-webmaster.mjs --self-test
+      - name: Check for the Bing key
+        id: key
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: |
+          if [ -z "$BING_WEBMASTER_API_KEY" ]; then
+            echo "::notice::BING_WEBMASTER_API_KEY is not set, so the Bing export was skipped."
+            echo "present=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Export and update the issue
+        if: steps.key.outputs.present == 'true'
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/export-bing-webmaster.mjs --issue --json "$RUNNER_TEMP/bing.json"
+      - name: Keep the full rows
+        if: steps.key.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: bing-export
+          path: ${{ runner.temp }}/bing.json
+          retention-days: 30

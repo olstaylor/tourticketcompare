@@ -449,6 +449,36 @@ await test("acquisition is recorded on the session entry and left unset after it
   assert.equal(directDb.rows[0].acquisition_source, "direct");
 });
 
+await test("visit-origin labels are kept only as closed values on the entry page_view", async () => {
+  const db = fakeDb();
+  await analyticsPost({
+    request: analyticsRequest({
+      eventName: "page_view",
+      sourcePath: "/artists/bts",
+      metadata: { entry: true, visitNav: "navigate", visitRefEmpty: true, visitHistory: "2-3" }
+    }),
+    env: { DEMAND_DB: db }
+  });
+  const kept = JSON.parse(db.rows[0].metadata_json);
+  assert.equal(kept.visitNav, "navigate");
+  assert.equal(kept.visitRefEmpty, true);
+  assert.equal(kept.visitHistory, "2-3");
+
+  const forgedDb = fakeDb();
+  await analyticsPost({
+    request: analyticsRequest({
+      eventName: "page_view",
+      sourcePath: "/artists/bts",
+      metadata: { entry: true, visitNav: "https://evil.example/x", visitRefEmpty: "yes", visitHistory: "37" }
+    }),
+    env: { DEMAND_DB: forgedDb }
+  });
+  const dropped = JSON.parse(forgedDb.rows[0].metadata_json);
+  assert.equal(dropped.visitNav, undefined);
+  assert.equal(dropped.visitRefEmpty, undefined);
+  assert.equal(dropped.visitHistory, undefined);
+});
+
 await test("affiliate status follows the destination actually redirected to", async () => {
   const affiliateDb = fakeDb();
   await outGet({

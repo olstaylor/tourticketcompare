@@ -125,6 +125,27 @@
     return "other";
   }
 
+  // How a visit began, for the first page_view of a session only. Three coarse,
+  // non-identifying labels and nothing else: the navigation type the browser
+  // reports, whether the browser sent any referrer, and a bucketed history
+  // length (1 = opened in a fresh tab or app, 2-3, 4+). No URL, host or id.
+  function visitOrigin() {
+    var origin = {};
+    try {
+      var nav = performance.getEntriesByType("navigation")[0];
+      var type = nav && nav.type;
+      if (type === "navigate" || type === "reload" || type === "back_forward" || type === "prerender") origin.visitNav = type;
+    } catch (error) {}
+    try {
+      origin.visitRefEmpty = !document.referrer;
+    } catch (error) {}
+    try {
+      var length = window.history.length;
+      if (length >= 1) origin.visitHistory = length === 1 ? "1" : length <= 3 ? "2-3" : "4+";
+    } catch (error) {}
+    return origin;
+  }
+
   var ga4Events = ["artist_view", "provider_cta_view", "provider_click", "email_signup"];
   function mirrorToGa4(eventName, payload, metadata) {
     if (ga4Events.indexOf(eventName) === -1 || typeof window.gtag !== "function") return;
@@ -157,6 +178,7 @@
       };
       if (eventName === "page_view" && entry) {
         enriched.entry = true;
+        Object.assign(enriched, visitOrigin());
         if (funnelSession.referrer) payload.referrer = funnelSession.referrer;
         if (funnelSession.utmSource) enriched.utmSource = funnelSession.utmSource;
         if (funnelSession.utmMedium) enriched.utmMedium = funnelSession.utmMedium;

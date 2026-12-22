@@ -464,10 +464,20 @@
   // the HTML, so no-JS visitors, crawlers and desktop see the full card. Set ROWS_FIRST_OPEN to
   // false for "all closed".
   var ROWS_FIRST_OPEN = true;
+  // The toggle's spoken name says which date it opens and what it does.
+  function labelRow(card, isOpen) {
+    var toggle = card.querySelector(":scope > .show-row-toggle");
+    var title = card.querySelector(".show-card-title");
+    var low = toggle ? toggle.querySelector(".row-low") : null;
+    if (!toggle) return;
+    var name = (title ? title.textContent.trim() : "This date");
+    toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    toggle.setAttribute("aria-label", isOpen ? "Hide sellers for " + name : name + ", " + (low ? low.textContent.trim() : "") + ". Show sellers");
+  }
   function openRowCard(card) {
     if (!card || !card.classList.contains("show-card") || !card.querySelector(":scope > .show-row-toggle")) return;
     card.classList.add("row-open");
-    card.querySelector(":scope > .show-row-toggle").setAttribute("aria-expanded", "true");
+    labelRow(card, true);
   }
   function setupRows(section) {
     if (!section || !window.matchMedia) return;
@@ -502,14 +512,14 @@
       open.textContent = "Hide sellers";
       button.append(closed, open);
       body.after(button);
+      labelRow(card, false);
       if (ROWS_FIRST_OPEN && index === 0) openRowCard(card);
     });
     section.addEventListener("click", function (event) {
       var toggle = event.target && event.target.closest ? event.target.closest(".show-row-toggle") : null;
       if (!toggle) return;
       var card = toggle.closest(".show-card");
-      var isOpen = card.classList.toggle("row-open");
-      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      labelRow(card, card.classList.toggle("row-open"));
     });
     var query = window.matchMedia("(max-width: 620px)");
     var sync = function () { section.classList.toggle("rows-on", query.matches); };

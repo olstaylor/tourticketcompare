@@ -3694,3 +3694,18 @@ code {
   .rows-on .show-card { grid-template-columns: 54px minmax(0, 1fr); column-gap: 10px; padding-inline: 10px; }
   .rows-on .show-card > .show-row-toggle { font-size: 0.86rem; gap: 6px; }
 }
+/* Cleaner artist date cards (22 Dec 2026): one font, flat seller rows with hairlines instead of a box per seller, the price in bold. */
+.artist-page .show-card { border-color: transparent; box-shadow: 0 1px 2px rgb(33 64 52 / 8%); padding-block: 16px; }
+.artist-page .show-card .provider-cta-group { gap: 0; border-top: 1px solid var(--line); }
+.artist-page .show-card .provider-cta { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; min-height: 48px; padding: 10px 2px; }
+.artist-page .show-card .provider-cta-primary { background: none; }
+.artist-page .show-card .provider-cta .provider-cta-name { font-weight: 700; }
+.artist-page .show-card .provider-cta .provider-cta-value,
+.artist-page .show-card .provider-cta-lowest { font-family: inherit; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.artist-page .show-card .provider-cta .provider-cta-price { font-size: 1.05rem; font-weight: 800; }
+.artist-page .show-card .provider-cta .provider-cta-check { font-size: 0.92rem; font-weight: 700; color: var(--green); }
+.artist-page .show-card .provider-cta-lowest strong { font-weight: 800; }
+.artist-page .show-card .provider-cta-lowest { margin-bottom: 4px; }
+.artist-page .rows-on .show-card { padding-block: 10px; }
+.rows-on .show-card > .show-row-toggle:focus-visible, .artist-page .show-card .provider-cta:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; border-radius: 6px; }
+.artist-page .show-card .copy-show-link, .artist-page .show-card .show-details-link { display: inline-flex; align-items: center; min-height: 44px; }

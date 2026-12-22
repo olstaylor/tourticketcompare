@@ -302,7 +302,7 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const priced = card(html, PRICED.id);
   assert(/provider-cta-priced/.test(priced), `${pathname}: the priced date shows its snapshot on the button`);
   assert(/USD\s+182/.test(priced), `${pathname}: the Vivid Seats figure is the cached one`);
-  assert(/Checked <time datetime="[^"]+" title="[^"]*Vivid Seats: [^"]*">[^<]+<\/time>/.test(priced), `${pathname}: the shared check age keeps each priced lane's capture time and provider name on its title`);
+  assert(/provider-cta-lowest-note" title="[^"]*Vivid Seats: [^"]*">Checked /.test(priced) || /Checked <time datetime="[^"]+" title="[^"]*Vivid Seats: [^"]*">[^<]+<\/time>/.test(priced), `${pathname}: each priced lane's capture time and provider name stay on the page (the lowest line's tooltip, or the shared check note when the ages differ)`);
 
   }
 

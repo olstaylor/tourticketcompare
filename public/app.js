@@ -2237,7 +2237,7 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   const wrap = document.createElement("div");
   wrap.className = "provider-cta-notes";
   // Keep in sync with renderServerPriceNotes in functions/[[path]].js: one
-  // <time> and provider name per priced lane.
+  // shared check age, left out when the Lowest listed line already says it.
   const note = document.createElement("p");
   note.className = "disclosure-note";
   const time = document.createElement("time");
@@ -2246,8 +2246,10 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   time.dateTime = stamps.length ? new Date(Math.min(...stamps)).toISOString() : "";
   time.title = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
   time.textContent = checkAgeRange(fetched);
+  const lowSpec = lowestListedSpec(ctaSpecs, show);
+  const checkedOnce = lowSpec && checkAgeRange(fetched) === relativeCheckAge(lowSpec.lane.fetchedAt);
   note.append("Checked ", time);
-  wrap.append(note);
+  if (!checkedOnce) wrap.append(note);
   if (["GB", "GBR", "United Kingdom"].includes(displayCountry(show?.country)) && priced.some((spec) => spec.lane?.currency !== "GBP")) {
     text(wrap, "p", "This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.", "disclosure-note currency-note");
   }
@@ -2257,7 +2259,7 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   if (STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)) {
     text(wrap, "p", STUBHUB_FEE_NOTE, "disclosure-note stubhub-fee-note");
   }
-  return wrap;
+  return wrap.childNodes.length ? wrap : null;
 }
 
 // Keep in sync with checkAgeRange in functions/_price-wording.js.
@@ -2665,6 +2667,7 @@ function renderShowCard(show, options = {}) {
         lowLine.append(lowStrong, ` on ${lowest.name}`);
         const lowNote = document.createElement("span");
         lowNote.className = "provider-cta-lowest-note";
+        lowNote.title = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf).map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
         lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)}${lowestFeeNote(lowest.provider) ? ` · ${lowestFeeNote(lowest.provider)}` : ""}`;
         lowLine.append(lowNote);
         body.append(lowLine);

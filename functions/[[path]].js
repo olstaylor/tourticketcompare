@@ -7523,7 +7523,13 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
     ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
   const stubhubNote = STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)
     ? `<p class="disclosure-note stubhub-fee-note">${escapeHtml(STUBHUB_FEE_NOTE)}</p>` : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}${stubhubNote}</div>`;
+  // The "Lowest listed" line already carries its own age; say "Checked" again only when the
+  // sellers' ages differ from it.
+  const lowSpec = lowestListedSpec(ctaSpecs, show);
+  const checkedOnce = lowSpec && checkAgeRange(fetchedAts) === relativeCheckAge(lowSpec.lane.fetchedAt);
+  const checkedHtml = checkedOnce ? "" : `<p class="disclosure-note">Checked ${checkedText}</p>`;
+  const notesHtml = `${checkedHtml}${currencyNote}${vividNote}${stubhubNote}`;
+  return notesHtml ? `<div class="provider-cta-notes">${notesHtml}</div>` : "";
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7641,7 +7647,7 @@ const ctaCountLineHtml = (ctaSpecs, show = null) => {
   // Owner-approved 2026-11-24: the line carries the lowest lane's own age and
   // says fees are unconfirmed, because no seller's fee basis is verified.
   return low
-    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))}${lowestFeeNote(low.provider) ? ` · ${escapeHtml(lowestFeeNote(low.provider))}` : ""}</span></p>`
+    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note" title="${escapeAttr(ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf).map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; "))}">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))}${lowestFeeNote(low.provider) ? ` · ${escapeHtml(lowestFeeNote(low.provider))}` : ""}</span></p>`
     : "";
 };
 
@@ -10206,7 +10212,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261222b" defer></script>',
+    '<script src="/app.js?v=20261222c" defer></script>',
     '<script src="/shell.js?v=20261222a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
@@ -10243,7 +10249,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     route.type === "tours-hub" ||
     route.path === "/artists"
   ) {
-    next = next.replace("</body>", '<script src="/artist-board.js?v=20261222b" defer></script></body>');
+    next = next.replace("</body>", '<script src="/artist-board.js?v=20261222c" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
@@ -10264,8 +10270,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261222c" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222c" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222e" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222e" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

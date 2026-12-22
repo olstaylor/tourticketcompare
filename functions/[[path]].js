@@ -75,7 +75,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, comparablePrice, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { checkAgeRange, LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, comparablePrice, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -7509,15 +7509,14 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   // P2 (owner-approved 2026-09-24): relative age answers "when" at a glance.
   // The absolute UTC capture time stays on every figure, in the <time>
   // element's datetime and title, so the provenance is still on the page.
-  // Every priced lane keeps its own <time> and provider name, even when the
-  // ages read the same: each figure is attributed to its own capture time
-  // (docs/PROVIDER_DATA_POLICY.md).
-  const timeHtml = (spec) => {
-    const fetchedAt = String(spec.lane?.fetchedAt || "");
-    return `<time datetime="${escapeAttr(fetchedAt)}" title="${escapeAttr(spec.priceAsOf)}">${escapeHtml(relativeCheckAge(fetchedAt))}</time>`;
-  };
-  const checked = priced.map((spec) => `${timeHtml(spec)} (${escapeHtml(spec.name)})`);
-  const checkedText = checked.length > 1 ? `${checked.slice(0, -1).join(", ")} and ${checked[checked.length - 1]}` : checked[0];
+  // 22 Dec 2026 (card note trimmed, owner asked): one shared age ("1 hour ago",
+  // or "1 to 3 hours ago" when they differ). Each seller's exact UTC capture
+  // time stays on the <time> title. Keep in sync with the card notes in public/app.js.
+  const fetchedAts = priced.map((spec) => String(spec.lane?.fetchedAt || ""));
+  const stamps = fetchedAts.map((value) => Date.parse(value)).filter(Number.isFinite);
+  const oldestStamp = stamps.length ? new Date(Math.min(...stamps)).toISOString() : "";
+  const sellerTimes = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
+  const checkedText = `<time datetime="${escapeAttr(oldestStamp)}" title="${escapeAttr(sellerTimes)}">${escapeHtml(checkAgeRange(fetchedAts))}</time>`;
   const foreignCurrency = ["UK", "GB", "United Kingdom"].includes(show?.country) && priced.some((spec) => spec.lane?.currency !== "GBP");
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
   const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
@@ -7762,7 +7761,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
           // "Compare ticket options" link (supplementalHtml) leads to the
           // date's page, which carries every seller button.
           countHtml || `<p class="disclosure-note">Ticket options for this date are on its own page.</p>`
-        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
+        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}`;
     } else if (checkButtonHtml) {
       ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p><div class="provider-cta-group">${checkButtonHtml}</div>${checkNoteHtml}`;
     }
@@ -10207,7 +10206,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261222a" defer></script>',
+    '<script src="/app.js?v=20261222b" defer></script>',
     '<script src="/shell.js?v=20261222a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
@@ -10244,7 +10243,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     route.type === "tours-hub" ||
     route.path === "/artists"
   ) {
-    next = next.replace("</body>", '<script src="/artist-board.js?v=20261222a" defer></script></body>');
+    next = next.replace("</body>", '<script src="/artist-board.js?v=20261222b" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
@@ -10265,8 +10264,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261222b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222c" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222c" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

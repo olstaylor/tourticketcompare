@@ -455,7 +455,72 @@
       if (position >= (grouped ? GROUP_LIMIT : BOARD_LIMIT)) expanded = true;
     }
     apply();
+    setupRows(section);
     restoreReturnPosition();
+  }
+
+  // Phone date rows (22 Dec 2026): below 620px each date is a short row (date, city and venue,
+  // lowest listed price) that opens to show every seller in the same order. Cards stay whole in
+  // the HTML, so no-JS visitors, crawlers and desktop see the full card. Set ROWS_FIRST_OPEN to
+  // false for "all closed".
+  var ROWS_FIRST_OPEN = true;
+  function openRowCard(card) {
+    if (!card || !card.classList.contains("show-card") || !card.querySelector(":scope > .show-row-toggle")) return;
+    card.classList.add("row-open");
+    card.querySelector(":scope > .show-row-toggle").setAttribute("aria-expanded", "true");
+  }
+  function setupRows(section) {
+    if (!section || !window.matchMedia) return;
+    var cards = Array.prototype.slice.call(section.querySelectorAll("article.show-card"));
+    if (!cards.length) return;
+    cards.forEach(function (card, index) {
+      var body = card.querySelector(":scope > .show-card-body");
+      if (!body || card.querySelector(":scope > .show-row-toggle")) return;
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "show-row-toggle";
+      button.setAttribute("aria-expanded", "false");
+      var low = card.querySelector(".provider-cta-lowest");
+      var closed = document.createElement("span");
+      closed.className = "row-low";
+      var strong = low ? low.querySelector("strong") : null;
+      if (strong) {
+        var seller = "";
+        Array.prototype.forEach.call(low.childNodes, function (node) {
+          if (node.nodeType === 3) seller += node.textContent;
+        });
+        seller = seller.replace(/^\s*on\s+/, "").trim();
+        var price = document.createElement("b");
+        price.textContent = strong.textContent.replace(/^\s*Lowest listed:\s*/, "");
+        closed.append("Lowest: ", price, seller ? " \u00b7 " + seller : "");
+        if (/stubhub/i.test(seller)) closed.append(" \u00b7 before fees");
+      } else {
+        closed.textContent = "Compare sellers";
+      }
+      var open = document.createElement("span");
+      open.className = "row-hide";
+      open.textContent = "Hide sellers";
+      button.append(closed, open);
+      body.after(button);
+      if (ROWS_FIRST_OPEN && index === 0) openRowCard(card);
+    });
+    section.addEventListener("click", function (event) {
+      var toggle = event.target && event.target.closest ? event.target.closest(".show-row-toggle") : null;
+      if (!toggle) return;
+      var card = toggle.closest(".show-card");
+      var isOpen = card.classList.toggle("row-open");
+      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    var query = window.matchMedia("(max-width: 620px)");
+    var sync = function () { section.classList.toggle("rows-on", query.matches); };
+    sync();
+    if (query.addEventListener) query.addEventListener("change", sync);
+    var fromHash = function () {
+      var id = decodeURIComponent((window.location.hash || "").slice(1));
+      if (id) openRowCard(document.getElementById(id));
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
   }
 
   // Back from a date's page: the browser restores its own scroll offset before the board has
@@ -475,6 +540,7 @@
         if (more) more.click();
       }
       if (card.hidden) return;
+      openRowCard(card);
       if ("scrollRestoration" in history) history.scrollRestoration = "manual";
       var land = function () { card.scrollIntoView({ block: "center" }); };
       land();

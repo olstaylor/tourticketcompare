@@ -53,7 +53,7 @@ export const STUBHUB_FEE_FACTOR = 1.27;
 export const STUBHUB_BEFORE_FEES = "price before fees";
 export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "price before fees";
 export const STUBHUB_FEE_NOTE =
-  "StubHub prices are before fees. StubHub's own page showed about 27% more in our 21 December 2026 check.";
+  "StubHub prices are before fees, about 27% more on its site (21 Dec check).";
 
 /** The note under a card's "Lowest listed" line for the seller named there. */
 export function lowestFeeNote(providerSlug) {
@@ -167,6 +167,20 @@ export function relativeCheckAge(fetchedAt, now = Date.now()) {
   if (hours < 48) return `${hours} hour${hours === 1 ? "" : "s"} ago`;
   const days = Math.round(hours / 24);
   return `${days} day${days === 1 ? "" : "s"} ago`;
+}
+
+/** One shared check age for a card's priced lanes: "1 hour ago", or "1 to 3 hours ago" when
+ *  they differ. Keep in sync with checkAgeRange in public/app.js. */
+export function checkAgeRange(fetchedAts, now = Date.now()) {
+  const times = fetchedAts.map((value) => Date.parse(String(value || ""))).filter(Number.isFinite);
+  if (!times.length) return "recently";
+  const newest = relativeCheckAge(new Date(Math.max(...times)).toISOString(), now);
+  const oldest = relativeCheckAge(new Date(Math.min(...times)).toISOString(), now);
+  if (newest === oldest) return oldest;
+  const a = /^(\d+) (hours?|days?) ago$/.exec(newest);
+  const b = /^(\d+) (hours?|days?) ago$/.exec(oldest);
+  if (a && b && a[2].replace(/s$/, "") === b[2].replace(/s$/, "")) return `${a[1]} to ${oldest}`;
+  return `${newest.replace(/ ago$/, "")} to ${oldest}`;
 }
 
 /** How old a lane's expired snapshot may be and still show as "last seen".

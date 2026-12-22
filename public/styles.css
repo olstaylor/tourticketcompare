@@ -3667,3 +3667,30 @@ code {
 .price-cheapest .price-row .compare-link, .price-cheapest .price-row .action-row ~ p { margin: 0; font-size: 0.85rem; }
 /* One date search: the lead's box drives the board, so the board's own search field is hidden. */
 .artist-page:has([data-artist-date-search]:not([hidden])) .show-board .show-filter-input { display: none; }
+/* Date badge (22 Dec 2026): weekday, day and month-year are centred and always fit, long months included. */
+.show-card .show-date-badge { box-sizing: border-box; width: 100%; min-width: 0; padding: 6px 2px; justify-items: center; text-align: center; }
+.show-card .show-date-weekday, .show-card .show-date-monthyear { font-size: 0.6rem; letter-spacing: 0.03em; white-space: nowrap; }
+@media (max-width: 620px) { .show-card { grid-template-columns: 60px minmax(0, 1fr); } }
+/* Phone date rows: set by artist-board.js (setupRows). One date per row, sellers open on tap. */
+.show-row-toggle { display: none; }
+.rows-on .show-card { padding: 10px 14px; row-gap: 0; }
+.rows-on .show-card > .show-date-badge { grid-row: span 2; align-self: start; }
+.rows-on .show-card > .show-row-toggle { grid-column: 2; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; margin: 0; padding: 4px 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 0.92rem; line-height: 1.35; text-align: left; cursor: pointer; }
+.rows-on .show-card > .show-row-toggle::after { content: ""; flex: none; width: 7px; height: 7px; margin: 0 4px 3px 0; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.rows-on .show-card.row-open > .show-row-toggle::after { margin-bottom: 0; transform: rotate(-135deg); }
+.rows-on .show-card > .show-row-toggle .row-low { min-width: 0; overflow-wrap: anywhere; }
+.rows-on .show-card > .show-row-toggle b { font-weight: 800; }
+.rows-on .show-card > .show-row-toggle .row-hide, .rows-on .show-card.row-open > .show-row-toggle .row-low { display: none; }
+.rows-on .show-card.row-open > .show-row-toggle .row-hide { display: inline; font-weight: 700; color: var(--muted); }
+.rows-on .show-card:not(.row-open) > :not(.show-date-badge):not(.show-card-body):not(.show-row-toggle) { display: none; }
+.rows-on .show-card:not(.row-open) .show-card-meta, .rows-on .show-card:not(.row-open) .show-card-sub, .rows-on .show-card:not(.row-open) .show-card-run { display: none; }
+.rows-on .show-card > .show-card-body { gap: 2px; }
+.rows-on .show-card.row-open > .show-card-actions { grid-column: 1 / -1; }
+/* Card notes read as one short block: the check age and the StubHub fee note run on in one paragraph. */
+.show-card .provider-cta-notes { display: block; }
+.show-card .provider-cta-notes > .disclosure-note { display: inline; margin: 0; }
+.show-card .provider-cta-notes > .disclosure-note + .disclosure-note::before { content: ". "; }
+@media (max-width: 340px) {
+  .rows-on .show-card { grid-template-columns: 54px minmax(0, 1fr); column-gap: 10px; padding-inline: 10px; }
+  .rows-on .show-card > .show-row-toggle { font-size: 0.86rem; gap: 6px; }
+}

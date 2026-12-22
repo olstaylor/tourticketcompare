@@ -1817,7 +1817,7 @@
         "event_id": "107691083",
         "url": "https://www.stubhub.ie/sylvan-esso-dallas-tickets-3-9-2027/event/107691083",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2389,6 +2389,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692787",
+        "url": "https://www.stubhub.ie/sylvan-esso-tickets-manchester-albert-hall-manchester-28-1-2027/event/107692787",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_fUDi7Pq",
@@ -2398,7 +2405,8 @@
       "COMMUNION ONE LTD"
     ],
     "ticket_limit": 6,
-    "genre": "Dance/Electronic"
+    "genre": "Dance/Electronic",
+    "stubhub_international_url": "https://www.stubhub.ie/sylvan-esso-tickets-manchester-albert-hall-manchester-28-1-2027/event/107692787"
   },
   {
     "id": "tm-sylvan-esso-2027-london-g5dzz_fua9vy_",
@@ -2447,6 +2455,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692792",
+        "url": "https://www.stubhub.ie/sylvan-esso-tickets-london-troxy-29-1-2027/event/107692792",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_fUa9vY_",
@@ -2458,6 +2473,7 @@
       "COMMUNION ONE"
     ],
     "ticket_limit": 6,
-    "genre": "Dance/Electronic"
+    "genre": "Dance/Electronic",
+    "stubhub_international_url": "https://www.stubhub.ie/sylvan-esso-tickets-london-troxy-29-1-2027/event/107692792"
   }
 ]

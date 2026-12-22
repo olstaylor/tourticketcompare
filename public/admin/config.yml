@@ -111,6 +111,40 @@ collections:
           One full sentence, 50-160 characters. This is the snippet under the
           link in search results and the lead paragraph on the page.
 
+      - name: buyer_question
+        label: Buyer's question
+        widget: string
+        required: false
+        hint: >-
+          Needed before a new article can be published, with the four fields
+          below. The question a ticket buyer would ask. None of the five is
+          shown on the page.
+
+      - name: new_information
+        label: What is new here
+        widget: string
+        required: false
+        hint: One sentence on what the reader cannot get from an existing page.
+
+      - name: buyer_decision
+        label: Decision it helps with
+        widget: string
+        required: false
+
+      - name: editorial_score
+        label: Editorial score
+        widget: number
+        value_type: int
+        min: 0
+        max: 100
+        required: false
+        hint: Total from the scorecard in docs/CONTENT_RULES.md. 80 or more to publish.
+
+      - name: editorial_reviewer
+        label: Scored by
+        widget: string
+        required: false
+
       - name: status
         label: Status
         widget: select
@@ -299,6 +333,40 @@ collections:
         picker_utc: true
         required: false
         hint: Leave blank unless you are revising an already-published post.
+
+      - name: buyer_question
+        label: Buyer's question
+        widget: string
+        required: false
+        hint: >-
+          Needed before a new article can be published, with the four fields
+          below. The question a ticket buyer would ask. None of the five is
+          shown on the page.
+
+      - name: new_information
+        label: What is new here
+        widget: string
+        required: false
+        hint: One sentence on what the reader cannot get from an existing page.
+
+      - name: buyer_decision
+        label: Decision it helps with
+        widget: string
+        required: false
+
+      - name: editorial_score
+        label: Editorial score
+        widget: number
+        value_type: int
+        min: 0
+        max: 100
+        required: false
+        hint: Total from the scorecard in docs/CONTENT_RULES.md. 80 or more to publish.
+
+      - name: editorial_reviewer
+        label: Scored by
+        widget: string
+        required: false
 
       - name: status
         label: Status

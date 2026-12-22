@@ -33,6 +33,8 @@ sources:
 
 **Short answer:** SeatGeek and StubHub are separate companies, and neither is cheaper or safer for every event. StubHub is a resale marketplace. SeatGeek is also a resale marketplace, and for some leagues and venues it is the primary ticketing platform as well. Both publish a buyer guarantee that covers late, invalid or wrong tickets and events that are cancelled and not rescheduled. The useful comparison is the same ticket, for the same date, at the complete current total on each site.
 
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+
 ## SeatGeek vs StubHub at a glance
 
 | Question | SeatGeek | StubHub |

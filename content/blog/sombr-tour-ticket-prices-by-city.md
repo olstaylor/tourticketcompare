@@ -1,7 +1,7 @@
 ---
 title: "Sombr tour tickets: listed prices city by city"
 seo_title: "Sombr tour ticket prices by city"
-description: "What Sombr tickets were listed at in 8 US cities on 10 November 2026, from $43 to $144. All 8 shows have now played."
+description: "What Sombr tickets were listed at in 8 US cities on 10 November 2026, between $43 and $144. All 8 shows have now played."
 summary: "Vivid Seats' lowest listed price for the next Sombr date in each of 8 cities, each figure with the time it was captured. Snapshots 10 November 2026."
 date: 2026-10-24
 updated: 2026-12-22
@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-All 8 Sombr shows below have now played. This is a record of what was listed on Vivid Seats on 10 November 2026, during the You Are The Reason Tour. The lowest listed price ran from $43 in Buffalo to $144 in Boston, 3.3 times as much. The median city was listed at $73. For the upcoming dates outside the United States, see the [Sombr ticket price guide](/artists/sombr/ticket-prices).
+All 8 Sombr shows below have now played. This is a record of what was listed on Vivid Seats on 10 November 2026, during the You Are The Reason Tour. The lowest listed price was between $43 in Buffalo and $144 in Boston, 3.3 times as much. The median city was listed at $73. For the upcoming dates outside the United States, see the [Sombr ticket price guide](/artists/sombr/ticket-prices).
 
 ## Sombr ticket prices by city
 

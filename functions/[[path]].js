@@ -8437,10 +8437,12 @@ function cityStartingPriceSnippet(route, events, env) {
   const checked = `${iso.slice(0, 16).replace("T", " ")} UTC`;
   const price = `${artist}, ${date}, from ${money} at ${lane.name}${label}`;
   const count = Number(city.showCount) > 1 ? `${city.showCount} concerts in ${place}. Soonest priced: ` : `Concerts in ${place}: `;
+  // Every priced snippet keeps its fee caveat (SAFE_PUBLISHING_RULES.md); a
+  // candidate that cannot carry it is dropped, never published without it.
   return [
-    `${count}${price}; checked ${checked}.`,
-    `Concerts in ${place}: ${price}; checked ${checked}.`,
-    `Concerts in ${place}: ${price}; checked ${iso.slice(0, 10)}.`
+    `${count}${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${iso.slice(0, 10)}. Check fees.`
   ].find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
 }
 

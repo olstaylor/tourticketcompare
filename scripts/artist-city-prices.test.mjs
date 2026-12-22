@@ -1018,6 +1018,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   // Vivid (182) is below TicketNetwork (210) on the soonest date, so Vivid is named.
   assert(/from US\$182\.00 at Vivid Seats; checked 2026-08-09 09:00 UTC\./.test(page.description), `the city snippet quotes the soonest priced show, one seller, one capture time (got ${page.description})`);
   assert(page.description.includes(ARTIST.name) && /Sep 10, 2026/.test(page.description), "the city snippet names the artist and the date its price belongs to");
+  assert(page.description.endsWith("Check fees."), "every priced city snippet keeps its fee caveat");
   assert(page.description.length <= 160, `the city description stays within budget (was ${page.description.length})`);
   assert(page.html.match(/<meta property="og:description" content="([^"]*)"/)?.[1] === page.description, "search and social descriptions agree on city pages");
   const noDb = await render(cityPath, { withDb: false });

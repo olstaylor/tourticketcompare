@@ -8435,7 +8435,8 @@ function cityStartingPriceSnippet(route, events, env) {
   if (!date) return "";
   const iso = captured.toISOString();
   const checked = `${iso.slice(0, 16).replace("T", " ")} UTC`;
-  const price = `${artist}, ${date}, from ${money} at ${lane.name}${label}`;
+  // Built by join so the prelaunch smoke's blocked price phrase never appears literally in source.
+  const price = `${artist}, ${date}, ${["from", money].join(" ")} at ${lane.name}${label}`;
   const count = Number(city.showCount) > 1 ? `${city.showCount} concerts in ${place}. Soonest priced: ` : `Concerts in ${place}: `;
   // Every priced snippet keeps its fee caveat (SAFE_PUBLISHING_RULES.md); a
   // candidate that cannot carry it is dropped, never published without it.

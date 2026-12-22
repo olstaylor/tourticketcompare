@@ -3641,3 +3641,7 @@ code {
     outline-offset: -3px;
   }
 }
+
+/* Show page: the links to the artist's other dates are 44px-high tap targets. */
+.event-other-dates { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 8px 0 0; }
+.event-other-dates a { display: inline-flex; align-items: center; min-height: 44px; }

@@ -9076,7 +9076,7 @@ function renderEventPageBody(route, events, env) {
   const otherDatesHtml = `<p class="event-other-dates">${[
     route.artistCityPath ? anchor(`All ${artist.name} dates in ${route.artistCityLabel}`, route.artistCityPath, "text-link") : "",
     anchor(`All ${artist.name} tickets and dates`, `/artists/${artist.slug}`, "text-link")
-  ].filter(Boolean).join(" · ")}</p>`;
+  ].filter(Boolean).join("")}</p>`;
   const links = [
     eventPresaleLead ? anchor(eventPresaleLead, presalePath(artist.slug), "mini-link") : "",
     priceGuideLive ? anchor(`${artist.name} ticket prices by date`, priceGuidePath(artist.slug), "mini-link") : "",
@@ -10229,8 +10229,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261222c" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222c" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222d" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222d" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

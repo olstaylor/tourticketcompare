@@ -330,4 +330,19 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
   }
 }
 
+// Speed guard (2026-12-22): a page asks for many artist-city groups from one
+// events array, so a repeat question must not re-read every record.
+{
+  let reads = 0;
+  const events = [ev({ id: "s1" }), ev({ id: "s2", artist_slug: "someone-else" })].map((record) => {
+    const slug = record.artist_slug;
+    return Object.defineProperty(record, "artist_slug", { get: () => { reads += 1; return slug; } });
+  });
+  deriveArtistCities(events, "test-artist", opts);
+  const afterFirst = reads;
+  deriveArtistCities(events, "test-artist", opts);
+  deriveArtistCities(events, "someone-else", opts);
+  assert(afterFirst > 0 && reads === afterFirst, "records are grouped by artist once per events array");
+}
+
 console.log(`artist-cities: ${passed} assertions passed`);

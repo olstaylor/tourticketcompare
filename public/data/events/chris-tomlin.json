@@ -1011,6 +1011,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/chris-tomlin-2705241930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA9vg",
@@ -1022,7 +1029,8 @@
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8379101",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389"
+    "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/chris-tomlin-2705241930"
   },
   {
     "id": "tm-chris-tomlin-2027-birmingham-1aezz_9gkmp83ru",

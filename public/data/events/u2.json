@@ -1679,6 +1679,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2708131930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9Anpvtf",
@@ -1698,7 +1705,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387544",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387544/U2-tickets-Fri-Aug-13-2027-Hard-Rock-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-miami-gardens-tickets-8-13-2027/event/107684835"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-miami-gardens-tickets-8-13-2027/event/107684835",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2708131930"
   },
   {
     "id": "tm-u2-2027-atlanta-vvg1zz_9oen-vc",
@@ -1768,6 +1776,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2708171930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9oeN-VC",
@@ -1787,7 +1802,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387545",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387545/U2-tickets-Tue-Aug-17-2027-Mercedes-Benz-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-atlanta-tickets-8-17-2027/event/107684836"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-atlanta-tickets-8-17-2027/event/107684836",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2708171930"
   },
   {
     "id": "tm-u2-2027-east-rutherford-k7vgf_9kczqx4",
@@ -1857,6 +1873,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2708261930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9KczQx4",
@@ -1875,7 +1898,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387548",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387548/U2-tickets-Thu-Aug-26-2027-MetLife-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-east-rutherford-tickets-8-26-2027/event/107684838"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-east-rutherford-tickets-8-26-2027/event/107684838",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2708261930"
   },
   {
     "id": "tm-u2-2027-east-rutherford-k7vgf_9lrnhen",
@@ -1945,6 +1969,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2708281930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9LrNhEN",
@@ -1963,7 +1994,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387549",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387549/U2-tickets-Sat-Aug-28-2027-MetLife-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-east-rutherford-tickets-8-28-2027/event/107684839"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-east-rutherford-tickets-8-28-2027/event/107684839",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2708281930"
   },
   {
     "id": "tm-u2-2027-chicago-vv1a7zk4vgkdpyr0o",
@@ -2343,6 +2375,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2710011930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_92XM4u0",
@@ -2362,7 +2401,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387560",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387560/U2-tickets-Fri-Oct-1-2027-SoFi-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-inglewood-tickets-10-1-2027/event/107684843"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-inglewood-tickets-10-1-2027/event/107684843",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2710011930"
   },
   {
     "id": "tm-u2-2027-inglewood-vvg1iz_9guf1uh",
@@ -2432,6 +2472,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2710021930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_9GUF1uH",
@@ -2451,7 +2498,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387561",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387561/U2-tickets-Sat-Oct-2-2027-SoFi-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-inglewood-tickets-10-2-2027/event/107684844"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-inglewood-tickets-10-2-2027/event/107684844",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2710021930"
   },
   {
     "id": "tm-u2-2027-las-vegas-1avjz_9omopzd8fe",
@@ -2521,6 +2569,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2710091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avjZ_9oMoPZd8Fe",
@@ -2540,7 +2595,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387562",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387562/U2-tickets-Sat-Oct-9-2027-Allegiant-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/u2-las-vegas-tickets-10-9-2027/event/107684845",
-    "ticket_limit": 4
+    "ticket_limit": 4,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2710091930"
   },
   {
     "id": "tm-u2-2027-santa-clara-g5vyz_9cslwoq",
@@ -2610,6 +2666,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2710151930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9CSlwoQ",
@@ -2629,7 +2692,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387563",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387563/U2-tickets-Fri-Oct-15-2027-Levis-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-santa-clara-tickets-10-15-2027/event/107684846"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-santa-clara-tickets-10-15-2027/event/107684846",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2710151930"
   },
   {
     "id": "tm-u2-2027-vancouver-1aozk4vgkdpqxj1",
@@ -2789,6 +2853,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2709041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkezIPiZ",
@@ -2808,7 +2879,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400645",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400645/U2-tickets-Sat-Sep-4-2027-Soldier-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2709041930"
   },
   {
     "id": "tm-u2-2027-miami-vvg1vz_9aldoid",

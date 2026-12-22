@@ -1257,6 +1257,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/eagles-2703262030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_fGkwrpbJf",
@@ -1276,7 +1283,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8395220",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8395220/The-Eagles-tickets-Fri-Mar-26-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-3-26-2027/event/107688360"
+    "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-3-26-2027/event/107688360",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2703262030"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1avjz_fgkwrbfjx",
@@ -1346,6 +1354,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/eagles-2703272030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_fGkwrbFJx",
@@ -1365,6 +1380,7 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8395221",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8395221/The-Eagles-tickets-Sat-Mar-27-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-3-27-2027/event/107688361"
+    "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-3-27-2027/event/107688361",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2703272030"
   }
 ]

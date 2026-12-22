@@ -67,6 +67,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703101930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_pGkmDcQlF",
@@ -91,7 +98,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-saint-louis-tickets-3-10-2027/event/107682942",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375586",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375586/Jhene-Aiko-tickets-Wed-Mar-10-2027-Enterprise-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375586/Jhene-Aiko-tickets-Wed-Mar-10-2027-Enterprise-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703101930"
   },
   {
     "id": "tm-jhene-aiko-2027-minneapolis-vv17bz_pgkm4rom4",
@@ -161,6 +169,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703121930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_pGkM4RoM4",
@@ -189,7 +204,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375589",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375589/Jhene-Aiko-tickets-Fri-Mar-12-2027-Target-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-minneapolis-tickets-3-12-2027/event/107682943"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-minneapolis-tickets-3-12-2027/event/107682943",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703121930"
   },
   {
     "id": "tm-jhene-aiko-2027-milwaukee-vv17jz_pgkuxx_4x",
@@ -447,6 +463,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703181930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_pGkMWl1_H",
@@ -471,7 +494,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375595",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375595/Jhene-Aiko-tickets-Thu-Mar-18-2027-Nationwide-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-columbus-tickets-3-18-2027/event/107682966"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-columbus-tickets-3-18-2027/event/107682966",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703181930"
   },
   {
     "id": "tm-jhene-aiko-2027-buffalo-k7vgf_pm2cxpu",
@@ -541,6 +565,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_pM2CxPu",
@@ -565,7 +596,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375597",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375597/Jhene-Aiko-tickets-Fri-Mar-19-2027-KeyBank-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-buffalo-tickets-3-19-2027/event/107682925"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-buffalo-tickets-3-19-2027/event/107682925",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703191930"
   },
   {
     "id": "tm-jhene-aiko-2027-chicago-vv178z_pgkm4m_1r",
@@ -635,6 +667,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703211930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv178Z_pGkM4M_1r",
@@ -659,7 +698,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375598",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375598/Jhene-Aiko-tickets-Sun-Mar-21-2027-United-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-chicago-tickets-3-21-2027/event/107682928"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-chicago-tickets-3-21-2027/event/107682928",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703211930"
   },
   {
     "id": "tm-jhene-aiko-2027-detroit-vv17oz_pgkwjgvk2",
@@ -729,6 +769,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_pGkwJgVK2",
@@ -753,7 +800,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375599",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375599/Jhene-Aiko-tickets-Mon-Mar-22-2027-Little-Caesars-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-detroit-tickets-3-22-2027/event/107682945"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-detroit-tickets-3-22-2027/event/107682945",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703221930"
   },
   {
     "id": "tm-jhene-aiko-2027-toronto-1avzz_pgkm8-pwg",
@@ -891,6 +939,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703261930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdZZ_pGkwQo0E1",
@@ -910,7 +965,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375601",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375601/Jhene-Aiko-tickets-Fri-Mar-26-2027-Barclays-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-brooklyn-tickets-3-26-2027/event/107682937"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-brooklyn-tickets-3-26-2027/event/107682937",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703261930"
   },
   {
     "id": "tm-jhene-aiko-2027-boston-vv177z_pgkm0b_wn",
@@ -980,6 +1036,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703271930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkm0B_WN",
@@ -1004,7 +1067,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375602",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375602/Jhene-Aiko-tickets-Sat-Mar-27-2027-TD-Garden",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-boston-tickets-3-27-2027/event/107682931"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-boston-tickets-3-27-2027/event/107682931",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2703271930"
   },
   {
     "id": "tm-jhene-aiko-2027-pittsburgh-1avbz_pgkuj2euk",
@@ -1167,6 +1231,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704011930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_pGkIrkQcV",
@@ -1191,7 +1262,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375604",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375604/Jhene-Aiko-tickets-Thu-Apr-1-2027-Capital-One-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-washington-tickets-4-1-2027/event/107682936"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-washington-tickets-4-1-2027/event/107682936",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704011930"
   },
   {
     "id": "tm-jhene-aiko-2027-newark-vv17fz_pgksjk0ub",
@@ -1261,6 +1333,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704021930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_pGkSJk0Ub",
@@ -1290,7 +1369,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375606",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375606/Jhene-Aiko-tickets-Fri-Apr-2-2027-Prudential-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-newark-tickets-4-2-2027/event/107682941"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-newark-tickets-4-2-2027/event/107682941",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704021930"
   },
   {
     "id": "tm-jhene-aiko-2027-philadelphia-1adzz_pgkmceakj",
@@ -1360,6 +1440,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704031930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdZZ_pGkMCeaKj",
@@ -1383,7 +1470,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375607",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375607/Jhene-Aiko-tickets-Sat-Apr-3-2027-Xfinity-Mobile-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-philadelphia-tickets-4-3-2027/event/107682926"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-philadelphia-tickets-4-3-2027/event/107682926",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704031930"
   },
   {
     "id": "tm-jhene-aiko-2027-columbia-g5evz_py95t01",
@@ -1453,6 +1541,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_pY95T01",
@@ -1477,7 +1572,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375608",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375608/Jhene-Aiko-tickets-Mon-Apr-5-2027-Colonial-Life-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-columbia-tickets-4-5-2027/event/107682935"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-columbia-tickets-4-5-2027/event/107682935",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704051930"
   },
   {
     "id": "tm-jhene-aiko-2027-charlotte-g5evz_pdpjkpz",
@@ -1547,6 +1643,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704071930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_pDPJkpZ",
@@ -1570,7 +1673,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375609",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375609/Jhene-Aiko-tickets-Wed-Apr-7-2027-Spectrum-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-charlotte-tickets-4-7-2027/event/107682960"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-charlotte-tickets-4-7-2027/event/107682960",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704071930"
   },
   {
     "id": "tm-jhene-aiko-2027-raleigh-g5evz_9engbxl",
@@ -1640,6 +1744,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704081930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9enGbXl",
@@ -1664,7 +1775,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375610",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375610/Jhene-Aiko-tickets-Thu-Apr-8-2027-Lenovo-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-raleigh-tickets-4-8-2027/event/107682939"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-raleigh-tickets-4-8-2027/event/107682939",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704081930"
   },
   {
     "id": "tm-jhene-aiko-2027-atlanta-vvg1zz_puzair5",
@@ -1734,6 +1846,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704101930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pUzaiR5",
@@ -1758,7 +1877,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375612",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375612/Jhene-Aiko-tickets-Sat-Apr-10-2027-State-Farm-Arena-GA",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-atlanta-tickets-4-10-2027/event/107682955"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-atlanta-tickets-4-10-2027/event/107682955",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704101930"
   },
   {
     "id": "tm-jhene-aiko-2027-orlando-1kfovpjagau4wx9",
@@ -1828,6 +1948,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704121930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kFOvPjaGAu4wX9",
@@ -1852,7 +1979,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375613",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375613/Jhene-Aiko-tickets-Mon-Apr-12-2027-Kia-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-orlando-tickets-4-12-2027/event/107682944"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-orlando-tickets-4-12-2027/event/107682944",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704121930"
   },
   {
     "id": "tm-jhene-aiko-2027-memphis-g5viz_pwsyuuc",
@@ -2016,6 +2144,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704171930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pU7VUyk",
@@ -2040,7 +2175,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375615",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375615/Jhene-Aiko-tickets-Sat-Apr-17-2027-Smoothie-King-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-new-orleans-tickets-4-17-2027/event/107682927"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-new-orleans-tickets-4-17-2027/event/107682927",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704171930"
   },
   {
     "id": "tm-jhene-aiko-2027-fort-worth-vvg1yz_pgce3dm",
@@ -2204,6 +2340,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pVhLiNM",
@@ -2228,7 +2371,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375585",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375585/Jhene-Aiko-tickets-Thu-Apr-22-2027-Moody-Center-ATX",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-austin-tickets-4-22-2027/event/107682956"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-austin-tickets-4-22-2027/event/107682956",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704221930"
   },
   {
     "id": "tm-jhene-aiko-2027-denver-g5vzz_pu930ac",
@@ -2298,6 +2442,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704271930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_pU930ac",
@@ -2322,7 +2473,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375617",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375617/Jhene-Aiko-tickets-Tue-Apr-27-2027-Ball-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-denver-tickets-4-27-2027/event/107682940"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-denver-tickets-4-27-2027/event/107682940",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704271930"
   },
   {
     "id": "tm-jhene-aiko-2027-phoenix-1av0z_pgkmb6tzk",
@@ -2392,6 +2544,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704291930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_pGkMb6tzk",
@@ -2416,7 +2575,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375619",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375619/Jhene-Aiko-tickets-Thu-Apr-29-2027-Mortgage-Matchup-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-phoenix-tickets-4-29-2027/event/107682948"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-phoenix-tickets-4-29-2027/event/107682948",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2704291930"
   },
   {
     "id": "tm-jhene-aiko-2027-anaheim-vv170z_pgks682ex",
@@ -2486,6 +2646,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705011930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_pGkS682eX",
@@ -2515,7 +2682,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375620",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375620/Jhene-Aiko-tickets-Sat-May-1-2027-Honda-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-anaheim-tickets-5-1-2027/event/107682949"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-anaheim-tickets-5-1-2027/event/107682949",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705011930"
   },
   {
     "id": "tm-jhene-aiko-2027-san-francisco-g5vyz_plmqsld",
@@ -2684,6 +2852,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_pSAyvGP",
@@ -2708,7 +2883,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375623",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375623/Jhene-Aiko-tickets-Sun-May-9-2027-Golden-1-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-sacramento-tickets-5-9-2027/event/107682929"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-sacramento-tickets-5-9-2027/event/107682929",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705091930"
   },
   {
     "id": "tm-jhene-aiko-2027-portland-vvg1hz_pr1sldf",
@@ -2871,6 +3047,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705131930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pM77anw",
@@ -2895,7 +3078,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375626",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375626/Jhene-Aiko-tickets-Thu-May-13-2027-Climate-Pledge-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-seattle-tickets-5-13-2027/event/107682951"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-seattle-tickets-5-13-2027/event/107682951",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705131930"
   },
   {
     "id": "tm-jhene-aiko-2027-vancouver-1av7z_pgkwqspc7",
@@ -3147,6 +3331,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705211930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eYZ_pUSYooV",
@@ -3176,7 +3367,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375628",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375628/Jhene-Aiko-tickets-Fri-May-21-2027-Cryptocom-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-los-angeles-tickets-5-21-2027/event/107682962"
+    "stubhub_international_url": "https://www.stubhub.ie/jhene-aiko-los-angeles-tickets-5-21-2027/event/107682962",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/jhene-aiko-2705211930"
   },
   {
     "id": "tm-jhene-aiko-2027-los-angeles-g5eyz_9ditouk",

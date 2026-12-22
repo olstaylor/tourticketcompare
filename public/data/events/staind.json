@@ -1074,6 +1074,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2703121800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_f6ErMdd",
@@ -1097,7 +1104,8 @@
       "LIVE NATION MUSIC"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-tampa-tickets-3-12-2027/event/107677684",
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2703121800"
   },
   {
     "id": "tm-staind-2027-west-palm-beach-vvg1vz_kdb8l2e",
@@ -1355,6 +1363,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2703181800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_KB9NgDb",
@@ -1379,7 +1394,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-oklahoma-city-tickets-3-18-2027/event/107677638",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2703181800"
   },
   {
     "id": "tm-staind-2027-dallas-vvg1yz_ffb7hxs",
@@ -1449,6 +1465,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2703191800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_fFB7hxs",
@@ -1473,7 +1496,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-dallas-tickets-3-19-2027/event/107677642",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2703191800"
   },
   {
     "id": "tm-staind-2027-san-antonio-g5diz_fkhzhba",
@@ -1543,6 +1567,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2703201800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fkhzhba",
@@ -1568,7 +1599,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-san-antonio-tickets-3-20-2027/event/107677647",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2703201800"
   },
   {
     "id": "tm-staind-2027-denver-g5vzz_f7kx5yq",
@@ -1638,6 +1670,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2703221800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_f7KX5yQ",
@@ -1662,7 +1701,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-denver-tickets-3-22-2027/event/107677624",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2703221800"
   },
   {
     "id": "tm-staind-2027-boise-g5vzz_kb7mfuo",
@@ -2546,6 +2586,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2704111800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FbZ_fkeC7ZdGa1",
@@ -2570,7 +2617,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-moline-tickets-4-11-2027/event/107677652",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2704111800"
   },
   {
     "id": "tm-staind-2027-grand-rapids-vv17oz_kgkmqeain",
@@ -2640,6 +2688,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2704131800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_KGkMqeaIN",
@@ -2664,7 +2719,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-grand-rapids-tickets-4-13-2027/event/107677634",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2704131800"
   },
   {
     "id": "tm-staind-2027-evansville-vv17fz_kgkd3hr7l",
@@ -2966,6 +3022,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/staind-2704161800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe_q-",
@@ -2977,7 +3040,8 @@
       "LIVE NATION MUSIC"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/staind-cleveland-tickets-4-16-2027/event/107677632",
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/staind-2704161800"
   },
   {
     "id": "tm-staind-2027-manchester-g5dzz_92jre09",

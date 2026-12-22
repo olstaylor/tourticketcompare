@@ -333,3 +333,17 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
   .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 }
+
+/* Homepage artist list, phones: each name slides in as it scrolls into view. Entry only (no
+   loop), text only (the tap target does not move), and off when the visitor asks for less motion. */
+@media (max-width: 620px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .ttc-home #featured-artists > .home-artist-list .home-artist__name,
+    .ttc-home #featured-artists > .home-artist-list .home-artist__meta {
+      animation: ttc-artist-entry linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes ttc-artist-entry { from { opacity: 0.25; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+  }
+}

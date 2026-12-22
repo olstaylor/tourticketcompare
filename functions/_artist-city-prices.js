@@ -119,7 +119,11 @@ export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked } = /** @t
       lanes: usable,
       // The same-event lowest, which is the comparison the provider grants
       // cover. `usable` is in ascending price order, so this is its head.
-      lowest: usable.length ? usable[0] : null,
+      // StubHub's price is before fees (14-day test from 2026-12-21), so the
+      // lane named lowest is the one pickLowestListed allows. It is always one
+      // of `usable` (so "other sites" still excludes exactly this lane); when
+      // no seller can be named safely, it falls back to the head of `usable`.
+      lowest: usable.length ? (pickLowestListed(usable) || usable[0]) : null,
       claim: usable.length ? pickLowestListed(usable) : null,
       comparedCount: usable.length,
       checked: Boolean(checkedFor(show))

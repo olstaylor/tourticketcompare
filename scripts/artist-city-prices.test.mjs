@@ -411,6 +411,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   );
   assert(body.includes("Other sites"), 'the table column reads "Other sites"');
   assert(/class="price-answer-other"/.test(page.main), "a date priced by two sites lists the other site's own starting price");
+  assert(!/price-answer-other">StubHub[^<]*\d(?![^<]*price before fees)[^<]*</.test(page.main), "a StubHub price listed under Other sites carries the before-fees label");
   {
     // Other-site prices are text; each such row links in-page to its own card.
     const tableHtml = page.main.slice(page.main.indexOf("price-answer-table"), page.main.indexOf("</table>"));
@@ -1119,7 +1120,7 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   const lanes = { a: [spec("stubhub-international", 100), spec("vivid-seats", 120)], b: [spec("vivid-seats", 118)], c: [spec("stubhub-international", 90), spec("ticket-liquidator", 100)] };
   const { rows } = deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true });
   const byId = Object.fromEntries(rows.map((r) => [r.showId, r]));
-  assert(byId.a.claim.provider === "vivid-seats" && byId.a.lowest.provider === "stubhub-international", "row a: StubHub 100 x1.27 is above Vivid 120, so Vivid is named; the button order data is unchanged");
+  assert(byId.a.claim.provider === "vivid-seats" && byId.a.lowest.provider === "vivid-seats" && byId.a.lanes.length === 2, "row a: StubHub 100 x1.27 is above Vivid 120, so Vivid is the lowest named (price cell, meta and tables read row.lowest); both lanes stay listed");
   assert(byId.c.claim === null, "row c: Ticket Liquidator fee basis unknown, nobody named");
   const pick = cheapestAcrossDates(rows)[0];
   assert(pick.row.showId === "b" && pick.lane.provider === "vivid-seats" && pick.pricedDates === 2, "cheapest date skips the unnameable row and compares StubHub with fees allowed for");

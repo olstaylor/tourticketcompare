@@ -411,6 +411,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   );
   assert(body.includes("Other sites"), 'the table column reads "Other sites"');
   assert(/class="price-answer-other"/.test(page.main), "a date priced by two sites lists the other site's own starting price");
+  assert(!/price-answer-other">StubHub[^<]*\d(?![^<]*price before fees)[^<]*</.test(page.main), "a StubHub price listed under Other sites carries the before-fees label");
   {
     // Other-site prices are text; each such row links in-page to its own card.
     const tableHtml = page.main.slice(page.main.indexOf("price-answer-table"), page.main.indexOf("</table>"));

@@ -4063,7 +4063,8 @@ function otherSitesCellHtml(row) {
   return others
     .map((lane) => {
       const amount = formatServerPrice(lane.price, lane.currency);
-      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}</span>` : "";
+      const feeLabel = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}${escapeHtml(feeLabel)}</span>` : "";
     })
     .filter(Boolean)
     .join("<br>");

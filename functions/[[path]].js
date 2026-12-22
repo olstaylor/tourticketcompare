@@ -5272,7 +5272,7 @@ function renderComparisonHubArtistCards(catalog, events = []) {
   // (~1s CPU per request), which tripped Cloudflare's 1102 resource limit and
   // took down concurrent requests on the same isolate.
   const upcomingBySlug = new Map();
-  for (const show of publishableFutureShows(events)) {
+  for (const show of publishableFutureShows(events, Infinity)) {
     upcomingBySlug.set(show.artist_slug, (upcomingBySlug.get(show.artist_slug) || 0) + 1);
   }
   const artists = (catalog.artists || [])

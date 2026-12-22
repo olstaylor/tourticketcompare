@@ -1013,6 +1013,11 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   const ARTIST_PATH = `/artists/${ARTIST.slug}`;
   const page = await render(ARTIST_PATH);
   assert(page.description.includes("Starting from US$182.00 listed at Vivid Seats"), `the artist snippet answers with the next date's listed price (got ${page.description})`);
+  const stubhubArtist = await render(ARTIST_PATH, {
+    priceRows: PRICE_ROWS.filter((row) => row.event_id === RUN_A.id && row.provider === "vivid-seats")
+      .map((row) => ({ ...row, provider: "stubhub-international", source: "stubhub_international_impact_marketplace_api" }))
+  });
+  assert(stubhubArtist.description.includes("listed at StubHub International (before fees);"), `a StubHub price in the artist snippet says it is before fees (got ${stubhubArtist.description})`);
   assert(/next (date )?.*Sep 10, 2026|Sep 10, 2026/.test(page.description) && page.description.includes(RUN_CITY), "the artist snippet names the next date and its city");
   assert(page.description.includes("checked 2026-08-09 09:00 UTC. Check fees."), "the artist snippet carries capture time and a fee caveat");
   assert(page.description.length <= 160, `the artist description stays within budget (was ${page.description.length})`);

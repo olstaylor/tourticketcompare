@@ -531,3 +531,5 @@ body :is(.city-page,.venue-page) .show-card .provider-cta-group .provider-cta::a
 body :is(.city-page,.venue-page) .show-card .provider-cta-check{color:var(--ink);font-weight:700}
 body :is(.city-page,.venue-page) .show-filter-input{margin:0;width:100%}
 body :is(.city-page,.venue-page) .show-filter-bar{grid-template-columns:minmax(0,1fr)}
+body :is(.city-page,.venue-page) .location-money-foot{margin-top:var(--s5);display:grid;gap:var(--s2)}
+body :is(.city-page,.venue-page) .location-money-foot > p{margin:0;font-size:.85rem}

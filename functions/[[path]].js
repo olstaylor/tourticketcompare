@@ -4772,6 +4772,18 @@ function renderLocationGuideLinks() {
   return LOCATION_GUIDE_LINKS.map(([label, path]) => anchor(label, path, "button button-secondary")).join("");
 }
 
+// City and venue boards: the one-line price caveat stays above the dates; the
+// commission line and the "About prices, seller order & affiliate links" fold sit
+// directly under the list, as on the show page (2026-12-22, agreed with the
+// coordinator). Wording for the commission line is shared with the show page.
+const LOCATION_COMMISSION_LINE = "We may earn commission if you buy through these links.";
+function renderLocationPriceSummaryHtml() {
+  return `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>`;
+}
+function renderLocationMoneyFootHtml() {
+  return `<div class="location-money-foot"><p class="disclosure-note">${escapeHtml(LOCATION_COMMISSION_LINE)}</p>${renderMoneyDisclosureHtml({ summary: false })}</div>`;
+}
+
 // The selective-coverage note sits directly under the date list rather than
 // above it (2026-09-25, owner request): stacked between the heading and the
 // first date it pushed the dates below the fold on a phone. It stays visible,
@@ -4831,7 +4843,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
   );
 
   return shell(
-    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -4849,7 +4861,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
           city.artistSlugs
         )
       }
-    )}</section>${renderLocationPageNotesHtml(
+    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event in ${city.city}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more cities",
@@ -4891,7 +4903,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   }
 
   return shell(
-    `${renderLocationSummaryHtml(venueLeadSentence(venue))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
+    `${renderLocationSummaryHtml(venueLeadSentence(venue))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderVenueShowGroups(
       venue,
       events,
       indexableArtistSlugs,
@@ -4901,7 +4913,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
       null,
       route.events || events,
       route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null
-    )}</section>${renderLocationPageNotesHtml(
+    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event at ${venue.venue}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more venues",

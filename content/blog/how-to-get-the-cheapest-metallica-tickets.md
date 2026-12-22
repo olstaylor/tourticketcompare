@@ -4,6 +4,7 @@ seo_title: "Cheapest Metallica tickets"
 description: "The lowest listed Metallica prices on 8 December 2026, which sellers list each date, and how prices moved before 5 shows that have already played."
 summary: "Metallica ticket prices by date and site on 8 December 2026, and what prices did before 5 shows that have already played."
 date: 2026-12-08
+updated: 2026-12-22
 status: published
 tags:
   - tour-data
@@ -32,7 +33,7 @@ Mostly yes, at the 5 shows TourTicketCompare has price history for. A site's low
 | Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |
 | Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |
 
-Each row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates.
+Each row compares one site with its own lowest listed price for the same show, in US dollars, as listed. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates.
 
 ## Cheapest dates on 8 December 2026
 

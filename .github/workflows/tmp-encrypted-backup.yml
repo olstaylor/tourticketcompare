@@ -1,0 +1,38 @@
+name: Temporary encrypted price history copy
+# One-off, never merged. Reads D1 (SELECT only, 3-day slices), encrypts with a
+# public key before anything is uploaded; the private key is not in GitHub.
+on:
+  push:
+    branches: [claude/tmp-encrypted-backup]
+permissions:
+  contents: read
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/export-price-history.mjs --self-test
+      - name: Export and encrypt (no data is printed)
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y -qq age >/dev/null
+          node scripts/export-price-history.mjs --out "$RUNNER_TEMP/plain" > "$RUNNER_TEMP/manifest.out"
+          mkdir -p "$RUNNER_TEMP/enc"
+          cp "$RUNNER_TEMP/plain/manifest.json" "$RUNNER_TEMP/enc/manifest.json"
+          for f in "$RUNNER_TEMP"/plain/*.gz; do age -r age1wwcpsle6fys40tq7tnazcxmshpxg7f3z006zzyks5ryacnzsr5qq5my30g -o "$RUNNER_TEMP/enc/$(basename "$f").age" "$f"; done
+          rm -rf "$RUNNER_TEMP/plain"
+          ls -l "$RUNNER_TEMP/enc"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-price-history
+          path: ${{ runner.temp }}/enc
+          retention-days: 1

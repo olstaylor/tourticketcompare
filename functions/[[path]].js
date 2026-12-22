@@ -4801,7 +4801,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
     `<main id="mainContent"><section class="content-page city-page" aria-labelledby="cityTitle">${renderBreadcrumbHtml(
       route
     )}<h1 id="cityTitle">Concerts in ${escapeHtml(route.cityNameIsAmbiguous ? `${city.city}, ${city.country}` : city.city)}${
-      yearLabel ? `: ${escapeHtml(yearLabel)} dates and venues` : ""
+      yearLabel ? `: <span class="nowrap">${escapeHtml(yearLabel)}</span> dates and venues` : ""
     }</h1>${body}${renderPriceGuideLinksHtml(route.priceGuides, {
       id: "cityPriceGuides",
       heading: `Ticket prices for artists playing ${city.city}`,

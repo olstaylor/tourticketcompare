@@ -75,7 +75,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -181,6 +181,11 @@ function siteBylineHtml() {
 }
 function reviewerBylineHtml() {
   return ` · Reviewed by ${anchor(AUTHOR_NAME, AUTHOR_PATH, "text-link")}`;
+}
+// Blog posts credit the founder as publisher, not reviewer: every post is
+// published under his name, but he has not read each one (owner, 2026-12-21).
+function founderPublisherBylineHtml() {
+  return ` · Published by ${anchor(AUTHOR_NAME, "/how-it-works", "text-link")}, founder`;
 }
 function reviewerSchemaRef(origin) {
   return { "@type": "Person", "@id": authorId(origin), name: AUTHOR_NAME, url: `${origin}${AUTHOR_PATH}` };
@@ -2010,7 +2015,6 @@ function blogPostingSchema(route, origin) {
       post.author === SITE_BYLINE_NAME
         ? { "@id": organizationId }
         : { "@type": "Person", name: post.author },
-    editor: post.author === SITE_BYLINE_NAME && post.review !== "automated" ? reviewerSchemaRef(origin) : undefined,
     publisher: { "@id": organizationId },
     isPartOf: { "@id": `${origin}/#website` },
     inLanguage: "en",
@@ -2047,7 +2051,8 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       name: route.title,
       description: route.description,
       inLanguage: "en",
-      ...(ISO_DAY.test(String(route.artist.last_verified_at || "")) ? { dateModified: String(route.artist.last_verified_at) } : {}),
+      // Only when the page prints the date (empty boards withhold it, see renderVerificationDisclosure).
+      ...(artistModel.shows.length > 0 && ISO_DAY.test(String(route.artist.last_verified_at || "")) ? { dateModified: String(route.artist.last_verified_at) } : {}),
       publisher: { "@id": `${origin}/#organization` },
       isPartOf: { "@id": `${origin}/#website` },
       about: { "@id": `${origin}${route.path}#artist` }
@@ -3127,6 +3132,7 @@ function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(
               includeCopyLink: false,
               titleArtist: true,
               compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
+              eventPagePath,
               supplementalHtml: `${showDetailsLinkHtml(eventPagePath, fullShow, artistLabel)}${detailsLink}`
             }
           );
@@ -3978,11 +3984,15 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
       }
       const options = ticketOptions?.get(row.showId);
       const optionsLabel = options?.count === 1 ? "See ticket site" : `See all ${options?.count} ticket sites`;
+      // The date's own page when the surface has one (one tap to every seller),
+      // else its card on this page. Visitors tapped the date and "See all"
+      // expecting the show page (Clarity, 21 Dec 2026).
+      const eventHref = typeof surface?.eventLinkFor === "function" && rows.length > 1 && !surface?.quietSummary ? surface.eventLinkFor(row.showId) : "";
       const sitesCell = ticketOptions
         ? options?.count && cardHref
-          ? `${anchor(optionsLabel, cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
+          ? `${anchor(optionsLabel, eventHref || cardHref, "text-link", `aria-label="${escapeAttr(`${optionsLabel} for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}${
               row.lowest ? `<span class="price-answer-asof muted">${row.comparedCount} ${row.comparedCount === 1 ? "site priced" : "sites priced"}</span>` : ""
-            }${row.lowest && rows.length > 1 && !surface?.quietSummary ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}${rows.length > 1 && !surface?.quietSummary && typeof surface?.eventLinkFor === "function" && surface.eventLinkFor(row.showId) ? `<br>${anchor("Compare all sellers for this show", surface.eventLinkFor(row.showId), "text-link price-answer-more", `aria-label="${escapeAttr(`Compare all sellers for ${artist.name}, ${placeFor(row)}, ${dateLabel}`)}"`)}` : ""}`
+            }${row.lowest && rows.length > 1 && !surface?.quietSummary ? primaryLineHtml(surface?.primaryByShowId?.get(row.showId), artist, row.showId, surface?.ctaLocation || "artist_city_answer") : ""}`
           : `<span class="muted">${escapeHtml(options?.status || "No ticket links for this date yet.")}</span>`
         : row.lowest ? otherSitesCellHtml(row) + otherSitesLinkHtml(artist, row, cardHref, placeFor(row), dateLabel) : "—";
       // data-label carries each cell's column name for the narrow-screen
@@ -3994,9 +4004,10 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
       const venueCell = singleVenue
         ? ""
         : `<td data-label="Venue">${escapeHtml(placeFor(row) || "Venue confirmed on the date")}</td>`;
-      return `<tr><th scope="row">${escapeHtml(
-        dateLabel
-      )}</th>${venueCell}${showPrices ? `<td class="price-answer-price">${priceCell}</td>` : ""}<td data-label="${ticketOptions ? "Ticket links" : "Other sites"}">${sitesCell}</td></tr>`;
+      const dateHtml = eventHref && ticketOptions
+        ? anchor(dateLabel, eventHref, "price-answer-date-link", `aria-label="${escapeAttr(`${dateLabel}: all sellers for ${artist.name}, ${placeFor(row)}`)}"`)
+        : escapeHtml(dateLabel);
+      return `<tr><th scope="row">${dateHtml}</th>${venueCell}${showPrices ? `<td class="price-answer-price">${priceCell}</td>` : ""}<td data-label="${ticketOptions ? "Ticket links" : "Other sites"}">${sitesCell}</td></tr>`;
     })
     .join("");
 
@@ -4010,7 +4021,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions && rows.length === 1
     ? ""
     : ticketOptions
-    ? `Each date opens its own checked ticket links${singleVenue ? `, all at ${singleVenue}` : ""}.${rows.length > 1 && [...(surface?.primaryByShowId?.values() || [])].some(Boolean) ? " Ticketmaster is the primary seller; the other links are resale." : ""}${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
+    ? `Pick a date to compare its ticket sites${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
   // A panel nested under another section's heading (the guide buy path) uses h3.
   const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
@@ -4481,7 +4492,12 @@ function renderPriceGuideBody(route, events, env) {
     `${guide.showCount} upcoming ${guide.showCount === 1 ? "date" : "dates"} in ${guide.cityCount} ${guide.cityCount === 1 ? "city" : "cities"}${
       range ? ` (${range})` : ""
     }. These are resale listings, not face value.`
-  )}</p><div class="action-row">${anchor(`Compare ${artist.name} tickets`, artistHref, "button button-primary")}${anchor(
+  )}</p>${
+    // Visible counterpart of the WebPage dateModified (guide.lastmod): same date, same meaning.
+    guide.lastmod && formatVerificationDate(guide.lastmod)
+      ? `<p class="muted">Event dates last checked ${escapeHtml(formatVerificationDate(guide.lastmod))}. Each price shows when it was captured.</p>`
+      : ""
+  }<div class="action-row">${anchor(`Compare ${artist.name} tickets`, artistHref, "button button-primary")}${anchor(
     "See prices by date",
     "#priceGuideDatesTitle",
     "button button-secondary"
@@ -4497,7 +4513,8 @@ function renderPriceGuideBody(route, events, env) {
       const show = guideShowsById.get(row.showId);
       return show?.city ? `${show.city} (${row.venue || show.venue})` : row.venue;
     },
-    ctaLocation: "price_guide"
+    ctaLocation: "price_guide",
+    eventLinkFor: eventPageLinker(route.events || events, [artist])
   });
 
   const primaryGuide = GUIDE_ROUTES["/guides/primary-vs-resale-concert-tickets"] ? "/guides/primary-vs-resale-concert-tickets" : "";
@@ -4564,11 +4581,11 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${cityPickerHtml}${tablesHtml}${movesHtml}${missingPricesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
-  })}</section></main>`;
+  })}`)}</section></main>`;
 }
 
 function artistCityShowIdSet(artistCity) {
@@ -4691,6 +4708,7 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
                 {
                   titleArtist: true,
                   compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
+                  eventPagePath,
                   supplementalHtml: showDetailsLinkHtml(eventPagePath, fullShow, group.name)
                 }
               )
@@ -5582,7 +5600,7 @@ function renderBlogProvenance(post) {
   const dates = [published ? `Published ${published}` : "", updated ? `Updated ${updated}` : ""].filter(Boolean);
   // anchor() escapes its own label — do not pre-escape, or an author name
   // containing & or an apostrophe renders double-escaped.
-  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${post.review === "automated" ? "" : reviewerBylineHtml()}` : `By ${escapeHtml(post.author)}`;
+  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${founderPublisherBylineHtml()}` : `By ${escapeHtml(post.author)}`;
   return `<div class="guide-provenance"><p>${byline}${
     dates.length ? ` · ${escapeHtml(dates.join(" · "))}` : ""
   }</p><p class="disclosure-note">TourTicketCompare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
@@ -6633,6 +6651,9 @@ function renderPresaleNextDates(route, events, env) {
 }
 
 // Source-checked UK/IE guidance, separate from ingested Ticketmaster windows.
+// The presale list runs to hundreds of artists; the first dozen stay open and the rest
+// sit in one closed group, so the on-sale lists after it are not 15,000px down a phone.
+const ONSALE_PRESALE_SHOWN = 12;
 function renderEllaLangleyRegistration(slug, now = Date.now()) {
   if (slug !== "ella-langley" || now < Date.parse("2026-12-03T15:00:00Z") || now >= Date.parse("2026-12-11T00:00:00Z")) return "";
   const signupOpen = now < Date.parse("2026-12-07T23:59:00Z");
@@ -6825,7 +6846,7 @@ export function renderOnsaleCalendarBody(route) {
   const presaleHtml = presales.artists.length
     ? `<section aria-labelledby="onsalePresaleTitle"><h2 id="onsalePresaleTitle">Presales open now or opening soon</h2><p>${escapeHtml(
         `${plural(presales.windowCount, "presale", "presales")} for ${plural(presales.artistCount, "artist", "artists")}, opened in the last ${PRESALE_PAGE_FRESH_DAYS} days or opening in the next ${PRESALE_LOOKAHEAD_DAYS} days. Longer-running VIP and card sales are on each artist's presale page. Times are in the first listed venue's local time. Codes aren't shared here.`
-      )}</p>${presales.artists.map(renderOnsalePresaleArtistHtml).join("")}</section>`
+      )}</p>${presales.artists.slice(0, ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")}${collapsedGroupHtml(`Show ${presales.artists.length - ONSALE_PRESALE_SHOWN} more artists with presales`, presales.artists.slice(ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join(""))}</section>`
     : "";
   return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route
@@ -7352,7 +7373,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
   return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
 }
@@ -7491,7 +7512,9 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
   const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
     ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}</div>`;
+  const stubhubNote = STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)
+    ? `<p class="disclosure-note stubhub-fee-note">${escapeHtml(STUBHUB_FEE_NOTE)}</p>` : "";
+  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}${stubhubNote}</div>`;
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7594,7 +7617,11 @@ function lowestListedSpec(ctaSpecs, show = null) {
   const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
-  return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
+  // StubHub's price is before fees, so it is compared with its fee uplift
+  // allowed for, and a seller with unknown fees is not named against it
+  // (pickLowestListed, 14-day test from 2026-12-21).
+  const pick = pickLowestListed(priced.map((spec) => ({ provider: spec.provider, price: spec.lane.price, spec })));
+  return pick ? pick.spec : null;
 }
 
 // The line naming the cheapest listed price on a card, only when two or more
@@ -7614,10 +7641,8 @@ const pricedCount = (ctaSpecs) => ctaSpecs.filter((spec) => spec.priceAmount && 
 // A visible "email me if it drops" button next to the history toggle. The form
 // itself still lives in the history panel (double opt-in, optional target in
 // the show's own currency); this just stops visitors having to find it behind
-// "Show price history". Left off the seller-button trial artists until their
-// 21 Dec review (#2761).
+// "Show price history".
 function priceHistoryAlertButtonHtml(safeArtist) {
-  if (SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(safeArtist))) return "";
   return ` <button type="button" class="price-history-toggle price-history-alert" data-price-history-alert>Email me if it drops</button>`;
 }
 
@@ -7771,6 +7796,9 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
     ? `<p class="show-card-artist muted">${escapeHtml(artistName)}</p>`
     : "";
   const supplementalHtml = typeof presentation.supplementalHtml === "string" ? presentation.supplementalHtml : "";
+  // The card's whole header (date, city, venue, time) opens the date's page:
+  // the title link is stretched over the card in CSS, buttons stay on top.
+  const cardEventPath = typeof presentation.eventPagePath === "string" ? presentation.eventPagePath : "";
   const subHtml =
     location && eventName && eventName.toLowerCase() !== String(artistName || "").trim().toLowerCase()
       ? `<p class="show-card-sub muted">${escapeHtml(eventName)}</p>`
@@ -7816,7 +7844,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
   const rescheduledHtml = eventLifecycle(show) === EVENT_LIFECYCLE.RESCHEDULED
     ? `<p class="show-card-sub muted" data-event-lifecycle="rescheduled">Date changed: this is the new date.${previousDateHtml}</p>`
     : "";
-  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""}${renderedCompact ? " data-card-compact" : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
+  return `<article class="info-card show-card${run ? " show-card-run-night" : ""}"${anchorId ? ` id="${escapeAttr(anchorId)}"` : ""}${show.id ? ` data-event-id="${escapeAttr(String(show.id))}"` : ""}${renderedCompact ? " data-card-compact" : ""} data-show-json="${showJson}">${badgeHtml}<div class="show-card-body">${artistHtml}<h3 class="show-card-title">${cardEventPath ? `<a class="show-card-title-link" href="${escapeAttr(cardEventPath)}" data-event-page-link>${escapeHtml(title)}</a>` : escapeHtml(title)}</h3>${metaHtml}${subHtml}${renderOfficialMetadata(show)}${rescheduledHtml}${runHtml}</div><div class="show-card-actions">${ctaHtml}${copyLinkHtml}${supplementalHtml}</div></article>`;
 }
 
 // Zero-event board state. The primary CTA is the artist-level page of the
@@ -7958,22 +7986,15 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // reads data-board-limit.
 // Rolled out to every artist on 2026-12-20 (owner decision after the review:
 // trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
-// still keeps its own page layout (artistUsesRedesignLead). The seller-prominence
-// trial artists keep the default board until that trial's own review.
+// still keeps its own page layout (artistUsesRedesignLead).
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
 const SHORT_BOARD_LIMIT = 10;
 const SHORT_BOARD_MIN_DATES = 20;
 function shortBoardLimitAttr(shows, artistSlug) {
-  return !SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artistSlug || "")) && Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
+  return Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
     : "";
 }
-// Seller-prominence trial (owner decision 2026-12-07). On these artists the
-// price history and a price-alert interest form sit ABOVE the date board and
-// "Where to buy", so the seller buttons are less dominant at first sight. Pure
-// reorder: no seller, link, label or order changes. Rollback = empty this set.
-// Kept apart from SHORT_BOARD_TRIAL_ARTISTS so the two trials never mix.
-const SELLER_PROMINENCE_TRIAL_ARTISTS = new Set(["phil-wickham", "jhene-aiko", "the-neighbourhood", "john-summit"]);
 // Artist page at-a-glance row and jump links (redesign step 3). Facts already
 // on the page: counts from the date list. The cheapest price and its check time
 // are in the "Cheapest <artist> tickets" panel straight below, so not repeated.
@@ -7999,20 +8020,16 @@ function renderArtistJumpHtml({ hasPriceData, hasFaq }) {
 }
 function artistUsesRedesignLead(slug) {
   const key = String(slug || "");
-  return !SHORT_BOARD_TRIAL_ARTISTS.has(key) && !SELLER_PROMINENCE_TRIAL_ARTISTS.has(key);
+  return !SHORT_BOARD_TRIAL_ARTISTS.has(key);
 }
 
-function renderArtistPriceAlertInterestHtml(artist) {
-  const slug = escapeAttr(artist.slug);
-  const name = escapeHtml(artist.name);
-  return `<section class="nested-panel artist-price-alert-interest" aria-labelledby="artistAlertTitle-${slug}"><h2 id="artistAlertTitle-${slug}">Price-drop emails for ${name}</h2><form class="watchlist-signup" method="post" action="/api/signup"><p class="muted">Interested in ${name} price-drop emails? Leave your email to register interest. It is only used for price alerts, once they launch.</p><input type="hidden" name="intent" value="price_alert" /><input type="hidden" name="artistSlug" value="${slug}" /><input type="hidden" name="sourcePath" value="/artists/${slug}" /><div class="watchlist-signup-row"><label class="sr-only" for="artist-alert-email-${slug}">Email address</label><input type="email" id="artist-alert-email-${slug}" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Register interest</button></div></form></section>`;
-}
 function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexableArtist = true, artistName = "", vividSeatsAvailable = false, emptyStateProviderCta = null, marketplaceAvailability = {}, artistSlug = "", pastShows = [], emptyCopy = null, eventPageLinkFor = null, artistChecks = [], priceSummaryCovered = false) {
   const venueRuns = venueRunIndex(shows);
   const gridContent = shows.length
     ? shows
         .map((show) =>
           renderShowCardServerHtml(show, seatGeekAvailable, isIndexableArtist, vividSeatsAvailable, artistName, marketplaceAvailability, artistSlug, venueRuns, {
+            eventPagePath: eventPageLinkFor ? eventPageLinkFor(show.id) : "",
             supplementalHtml: showDetailsLinkHtml(eventPageLinkFor ? eventPageLinkFor(show.id) : "", show),
             artistChecks
           })
@@ -8809,14 +8826,42 @@ function renderVenueFactsHtml(show) {
 // only behind each date card's history button. It posts through the same
 // handler as the card form (public/price-history.js). The optional target is
 // offered only when every listed site prices this date in one currency.
-function renderEventAlertHtml(artist, show, row, held) {
+function renderEventAlertHtml(artist, show, row, held, opts = {}) {
   if (held) return "";
   const currencies = [...new Set((row?.lanes || []).map((lane) => String(lane?.currency || "").toUpperCase()).filter((c) => /^[A-Z]{3}$/.test(c)))];
   const currency = currencies.length === 1 ? currencies[0] : "";
+  const pfx = opts.idPrefix || "event";
   const target = currency
-    ? `<div class="price-alert-target"><label for="eventAlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="eventAlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
+    ? `<div class="price-alert-target"><label for="${pfx}AlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="${pfx}AlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
     : "";
-  return `<section class="nested-panel event-alert" id="eventAlert" aria-labelledby="eventAlertTitle"><h2 id="eventAlertTitle">Get an email if the price drops</h2><p>Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.</p><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="${escapeAttr(artist.slug)}" data-event-id="${escapeAttr(String(show.id || ""))}"${currency ? ` data-target-currency="${escapeAttr(currency)}"` : ""}><div class="price-alert-interest-row"><label class="sr-only" for="eventAlertEmail">Email address</label><input type="email" id="eventAlertEmail" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Email me price drops</button></div>${target}<p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></section>`;
+  const heading = opts.heading || "Get an email if the price drops";
+  const intro = opts.intro || "Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.";
+  return `<section class="nested-panel event-alert" id="${pfx}Alert" aria-labelledby="${pfx}AlertTitle"><h2 id="${pfx}AlertTitle">${escapeHtml(heading)}</h2><p>${escapeHtml(intro)}</p><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="${escapeAttr(artist.slug)}" data-event-id="${escapeAttr(String(show.id || ""))}"${currency ? ` data-target-currency="${escapeAttr(currency)}"` : ""}><div class="price-alert-interest-row"><label class="sr-only" for="${pfx}AlertEmail">Email address</label><input type="email" id="${pfx}AlertEmail" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-primary" type="submit">Email me price drops</button></div>${target}<p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></section>`;
+}
+
+// Price-drop signup for list pages (artist-city, ticket-prices): offers the
+// soonest priced, upcoming, not-held date within `windowDays`, named with its
+// city and date so the visitor knows exactly which show is watched. Renders
+// nothing when no such date exists; makes no price claim.
+function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), windowDays = 60, idPrefix = "listing" } = {}) {
+  const limit = nowMs + windowDays * 86400000;
+  const candidates = (rows || [])
+    .filter((row) => row?.lowest && row.showId)
+    .map((row) => {
+      const show = showsById?.get?.(row.showId);
+      return { row, show, at: show ? showStartMs(show) : NaN };
+    })
+    .filter((c) => c.show && Number.isFinite(c.at) && c.at >= nowMs && c.at <= limit && isUpcomingShow(c.show, nowMs) && !eventLifecycleHeld(c.show))
+    .sort((a, b) => a.at - b.at);
+  const pick = candidates[0];
+  if (!pick) return "";
+  const dateLabel = formatShowDateServer(pick.row.datetimeISO, pick.row.timezone) || "";
+  const place = [pick.show.city, dateLabel].filter(Boolean).join(", ");
+  return renderEventAlertHtml(artist, pick.show, pick.row, false, {
+    idPrefix,
+    heading: `Email me if ${artist.name} ${place ? `(${place}) ` : ""}tickets drop`,
+    intro: "A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time."
+  });
 }
 
 // One event: the facts, the same show card every board renders (so the same
@@ -8840,7 +8885,7 @@ function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
     const days = Math.ceil((startMs - now) / 86400000);
     cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl><nav class="jump" aria-label="On this page"><a href="#eventTicketsTitle">Compare ticket sites</a>${held ? "" : '<a href="#eventAlertTitle">Price alert</a>'}<a href="#eventFactsTitle">Event details</a><a href="#eventKnowTitle">Before you buy</a></nav>`;
+  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl>`;
 }
 
 function renderEventPageBody(route, events, env) {
@@ -8914,11 +8959,7 @@ function renderEventPageBody(route, events, env) {
   const verdictAmount = row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
   const verdictChecked = row?.lowest ? formatServerSnapshotTime(row.lowest.fetchedAt) : "";
   const verdictHtml = verdictAmount && verdictChecked
-    ? `<p class="lead event-verdict">${
-        normalizeCountry(show.country) === "United States"
-          ? `${escapeHtml(`On ${DAY_ONE_FINDING.shows.toLocaleString("en-US")} US shows tracked, the lowest listed price two weeks after first being recorded was lower at ${Math.round((100 * DAY_ONE_FINDING.lower) / DAY_ONE_FINDING.shows)}% and higher at ${Math.round((100 * DAY_ONE_FINDING.higher) / DAY_ONE_FINDING.shows)}%. Not a forecast.`)} ${anchor("Is it worth waiting?", WORTH_WAITING_PATH, "text-link")}`
-          : anchor("Is it worth waiting?", WORTH_WAITING_PATH, "text-link")
-      }</p>`
+    ? `<p class="lead event-verdict">${anchor("Is it worth waiting for a lower price?", WORTH_WAITING_PATH, "text-link")}</p>`
     : "";
   // Plain-sentence answer to "how much are <artist> tickets at <venue>?", so a
   // reader or an AI assistant can quote one dated, attributed figure. Same lane,
@@ -9050,9 +9091,9 @@ function renderEventPageBody(route, events, env) {
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
   return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerSentenceHtml}${verdictHtml}${answerHtml}${renderEventAlertHtml(artist, show, row, held)}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}${linksHtml}</section></main>`;
+  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {
@@ -9368,9 +9409,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // for word but start closed (2026-09-24, owner request): visitors come for
     // the dates and buttons, and these sections stacked ~6,000px under them on
     // a phone. They stay in the HTML, so their content is still on the page.
-    const sellerTrial = shows.length > 0 && SELLER_PROMINENCE_TRIAL_ARTISTS.has(String(artist.slug || ""));
     const commercialHtml = shows.length
-      ? `${sellerTrial ? `${artistPriceDataBlock}${renderArtistPriceAlertInterestHtml(artist)}` : ""}${showBoardHtml}${providerPanelHtml}${sellerTrial ? "" : artistPriceDataBlock}${collapsedGroupHtml(
+      ? `${showBoardHtml}${providerPanelHtml}${artistPriceDataBlock}${collapsedGroupHtml(
           "How prices and checks work",
           `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}`
         )}`
@@ -9471,13 +9511,17 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         if (move) priceMoveByShowId.set(row.showId, move);
       }
     }
-    const priceAnswerHtml = renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowByShowId, weeklyChangeByShowId, null, priceMoveByShowId);
+    // The date cards below list every date; this table is the quick read, so a
+    // long run shows its first five dates here rather than repeating them all.
+    const quickAnswer = priceAnswer?.rows?.length > 6 ? { ...priceAnswer, rows: priceAnswer.rows.slice(0, 5) } : priceAnswer;
+    const priceAnswerHtml = renderArtistCityPriceAnswer(artist, artistCity, quickAnswer, priceLowByShowId, weeklyChangeByShowId, null, priceMoveByShowId);
     const venueCount = new Set(priceAnswer.rows.map((row) => row.venue).filter(Boolean)).size;
     const cheapestHtml = renderCheapestAcrossDatesHtml(artist, priceAnswer.rows, {
       heading: `Cheapest ${artist.name} tickets in ${artistCity.city}`,
       titleId: "artistCityCheapestTitle",
       placeFor: (row) => (venueCount > 1 ? row.venue : ""),
-      ctaLocation: "artist_city_answer"
+      ctaLocation: "artist_city_answer",
+      eventLinkFor: eventPageLinker(route.events || events, [artist])
     });
     // What the table states, the lead and the at-a-glance panel stop restating.
     // Both fall back to their full form when the table renders nothing, so a
@@ -9537,7 +9581,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       eventPageLinker(route.events || events, [artist]),
       [],
       Boolean(priceAnswerHtml && priceAnswerHtml.includes(PRICE_BOARD_FEE_SENTENCE))
-    )}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
+    )}${renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" })}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
       "How prices and links work, and useful links",
       `${renderArtistTicketHelpHtml(artistTicketHelp())}<section class="nested-panel"><h2>Useful links</h2><div class="mini-link-grid">${anchor(
       `All ${artist.name} tickets and dates`,
@@ -10083,7 +10127,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261219d" defer></script>',
+    '<script src="/app.js?v=20261221b" defer></script>',
     '<script src="/shell.js?v=20261219a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
@@ -10141,8 +10185,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261216b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261216b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261221b" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221b" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

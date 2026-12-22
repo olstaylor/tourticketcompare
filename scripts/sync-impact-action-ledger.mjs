@@ -1,6 +1,6 @@
 // Nightly append-only ledger of Impact orders (actions).
 //
-// The Actions API is read in 45-day windows, so an order's state (pending ->
+// The Actions API is read in short windows, so an order's state (pending ->
 // approved -> reversed) and its lock/clearing dates vanish from every report
 // once it ages out, and no report can say which commissions were ultimately
 // approved. This script keeps one durable row per Impact action id in
@@ -14,7 +14,10 @@
 //   node scripts/sync-impact-action-ledger.mjs [--since YYYY-MM-DD] [--dry-run] [--local] [--markdown <file>]
 //   node scripts/sync-impact-action-ledger.mjs --self-test
 //
-// Default window is the last 45 days, enough for a nightly refresh. Use
+// Default window is the last 120 days: an order stays PENDING until its lock date
+// (up to about 100 days after the sale), and a pending row that falls outside the
+// window never updates again (two October Vivid orders stuck on PENDING after the
+// old 45-day window). Use
 // --since once for the first backfill (Impact returns about 12 months).
 
 import assert from "node:assert/strict";
@@ -172,9 +175,29 @@ async function runD1(statements, local, write) {
   const args = write
     ? ["wrangler", "d1", "execute", DATABASE, local ? "--local" : "--remote", "--command", sql, "--json"]
     : buildD1ReadArgs({ database: DATABASE, remote: !local, statements: statements.map((s) => ({ sql: s })) });
-  const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
-  return JSON.parse(stdout);
+  // D1 answers "overloaded" (code 7429) when other jobs burst within a 10 s window; wait and retry.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
+      return JSON.parse(stdout);
+    } catch (error) {
+      const overloaded = /7429|overloaded/i.test(`${error?.stdout || ""}${error?.stderr || ""}`);
+      if (!overloaded || attempt >= 3) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 15000 * (attempt + 1)));
+    }
+  }
 }
+
+// A failed D1 call used to be swallowed, leaving only a flag in the report.
+// Print a short, redacted reason (no SQL, tokens or ids) so the cause is visible.
+function logD1Error(stage, error) {
+  // wrangler reports its reason on stdout or stderr; the exec message only repeats the command.
+  const raw = [error?.stdout, error?.stderr].map((v) => String(v || "").trim()).filter(Boolean).join(" | ") || "no output from wrangler";
+  const safe = raw.replace(/\s+/g, " ").replace(/\b[0-9a-f]{24}\b/g, "<id>").replace(/[A-Za-z0-9_-]{32,}/g, "<redacted>").slice(-500);
+  console.error(`D1 ${stage} failed: ${safe}`);
+}
+
+const LEDGER_LOOKBACK_DAYS = 120;
 
 async function main(argv) {
   const arg = (name, fallback = "") => { const i = argv.indexOf(name); return i === -1 ? fallback : argv[i + 1]; };
@@ -182,7 +205,7 @@ async function main(argv) {
   const dryRun = argv.includes("--dry-run");
   const now = new Date();
   const nowIso = now.toISOString().replace(/\.\d+Z$/, "Z");
-  const since = arg("--since") ? new Date(`${arg("--since")}T00:00:00Z`) : new Date(now.getTime() - 45 * DAY_MS);
+  const since = arg("--since") ? new Date(`${arg("--since")}T00:00:00Z`) : new Date(now.getTime() - LEDGER_LOOKBACK_DAYS * DAY_MS);
   if (Number.isNaN(since.getTime())) throw new Error("--since must be YYYY-MM-DD");
   const sinceIso = since.toISOString();
   const credentials = impactCredentials({
@@ -217,7 +240,7 @@ async function main(argv) {
     try {
       const results = parseWranglerJson(JSON.stringify(await runD1(lookups.map((l) => l.sql), local, false)), lookups);
       rows = Object.values(results).flat();
-    } catch { lookupFailed = true; }
+    } catch (error) { lookupFailed = true; logD1Error("attribution lookup", error); }
   }
   const { matched } = lookupFailed ? { matched: [] } : matchSubIdAttribution(actions, indexClickRows(rows), campaignToProvider);
   const statements = buildLedgerStatements(actions, matched, campaignToProvider, nowIso, { lookupFailed });
@@ -233,6 +256,7 @@ async function main(argv) {
       summaryRows = out[0].results;
       changes = out[1].results[0]?.changes ?? 0;
     } catch (error) {
+      logD1Error("ledger write", error);
       return finish("failed", actions.length, 0, [...flags, "d1_write_failed"]);
     }
   }

@@ -22,6 +22,7 @@
 
 export const STEPS = [
   { id: "report:scorecard:self-test", lane: "units", run: "node scripts/report-scorecard.mjs --self-test" },
+  { id: "seller-feed:self-test", lane: "units", run: "node scripts/match-seller-feed.mjs --self-test" },
   { id: "report:recovery:self-test", lane: "units", run: "node scripts/search-recovery-tracker.mjs --self-test" },
   { id: "test:reading-layout", lane: "quick", run: "node scripts/reading-layout.test.mjs" },
   { id: "test:plan-your-concert", lane: "units", run: "node scripts/plan-your-concert.test.mjs" },
@@ -52,6 +53,7 @@ export const STEPS = [
   { id: "audit:tm-events:self-test",              lane: "units",  run: "node scripts/audit-tm-events.mjs --self-test" },
   { id: "dates:label:self-test", lane: "units", run: "node scripts/label-passed-dates.mjs --self-test" },
   { id: "gsc:export:self-test", lane: "units", run: "node scripts/export-search-console.mjs --self-test" },
+  { id: "bing:export:self-test", lane: "units", run: "node scripts/export-bing-webmaster.mjs --self-test" },
   { id: "http:retry:self-test", lane: "units", run: "node scripts/http-retry.test.mjs" },
   { id: "tm:snapshot:self-test", lane: "units", run: "node scripts/tm-event-snapshot.test.mjs" },
   { id: "tm:snapshot-artifact:self-test", lane: "units", run: "node scripts/find-tm-snapshot.mjs --self-test" },

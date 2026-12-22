@@ -59,7 +59,7 @@ export function renderExport({ pages, queries, aiPages = [], window }, generated
   ].join("\n");
 }
 
-export async function upsertIssue(body, { fetchImpl = globalThis.fetch, token = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY } = {}) {
+export async function upsertIssue(body, { fetchImpl = globalThis.fetch, token = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY, label = LABEL, title = ISSUE_TITLE } = {}) {
   if (!token || !repo) throw new Error("--issue needs GITHUB_TOKEN and GITHUB_REPOSITORY");
   const gh = async (method, apiPath, payload) => {
     const res = await fetchWithRetry(`https://api.github.com/repos/${repo}${apiPath}`, {
@@ -70,12 +70,12 @@ export async function upsertIssue(body, { fetchImpl = globalThis.fetch, token = 
     if (!res.ok) throw new Error(`GitHub API ${method} ${apiPath} ${res.status}`);
     return res.json();
   };
-  const open = await gh("GET", `/issues?state=open&labels=${encodeURIComponent(LABEL)}`);
+  const open = await gh("GET", `/issues?state=open&labels=${encodeURIComponent(label)}`);
   if (open[0]) {
     await gh("PATCH", `/issues/${open[0].number}`, { body });
     return { number: open[0].number, created: false };
   }
-  const made = await gh("POST", "/issues", { title: ISSUE_TITLE, body, labels: [LABEL] });
+  const made = await gh("POST", "/issues", { title, body, labels: [label] });
   return { number: made?.number, created: true };
 }
 

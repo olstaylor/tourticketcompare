@@ -32,6 +32,8 @@ sources:
 
 **Short answer:** they are not the same kind of seller, so "which is cheaper" is rarely the useful question. Ticketmaster is the official primary ticketing provider for a great many events, and also lists labelled third-party resale. TicketNetwork is a resale marketplace: it does not issue the tickets itself, it hosts listings from professional ticket-selling companies and other trusted sellers.
 
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+
 That difference decides what you should check, what protects you, and whether the two prices in front of you describe the same ticket at all.
 
 ## TicketNetwork vs Ticketmaster at a glance

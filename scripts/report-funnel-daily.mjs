@@ -13,7 +13,7 @@
 // Flags, each from data the site already records (no synthetic clicks: a test
 // redirect would be counted by Impact as a real click):
 //   redirect_leak             most redirects have no page visit behind them, so
-//                             Impact click counts are inflated (WAF not holding)
+//                             Impact click counts are inflated (see the flag text for likely causes)
 //   sub_id_gap                an Impact lane's real redirects lost their Sub ID
 //   provider_redirect_missing a provider got beacons but no redirect receipts
 //   no_clicks                 visitors but no real redirects at all
@@ -213,7 +213,7 @@ export function evaluateFlags(funnel, t = THRESHOLDS) {
   const y = funnel.latest;
   const add = (id, level, text) => flags.push({ id, level, text });
   if (y.unbacked >= t.leakMinUnbacked && y.unbacked > t.leakRatio * Math.max(1, y.realClicks)) {
-    add("redirect_leak", "red", `${y.unbacked} of ${y.redirects} redirects on ${y.day} had no page visit behind them. They still reach the ticket sites, so Impact counts them as clicks: the Cloudflare rule on /api/out is not holding.`);
+    add("redirect_leak", "red", `${y.unbacked} of ${y.redirects} redirects on ${y.day} had no page visit behind them. They still reach the ticket sites, so Impact counts them as clicks. This is not the Cloudflare rule failing: these requests carry same-origin browser headers like a real click. Typical causes are scripted click-throughs (bursts of redirects from one visitor), Linux desktop browsers whose page views are dropped on purpose, and visitors whose page event was blocked. Check D1 for bursts per visitor before changing any rule.`);
   }
   for (const [provider, p] of Object.entries(funnel.providers)) {
     if (IMPACT_LANES.includes(provider) && p.clicks >= t.subIdMinClicks && p.withSubId / p.clicks < t.subIdMinShare) {

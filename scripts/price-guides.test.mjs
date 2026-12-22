@@ -353,6 +353,9 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(artist.html.indexOf("GBP 395") < artist.html.indexOf('id="artistShowBoard"'), "the first price now sits above the date board");
   const guideNext = guide.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
   assert(text(guideNext).includes("with a listed price") && text(guideNext).includes("GBP 395"), "the price guide's next dates do the same");
+  const guideAlert = guide.main.match(/<section[^>]*id="guideListingAlert"[\s\S]*?<\/section>/)?.[0] || "";
+  assert(/Email me if Lizzy McAlpine \(London, [^)]*Sep 18, 2026\) tickets drop/.test(text(guideAlert)), "the guide offers an alert for the soonest priced date, named with city and date");
+  assert(guideAlert.includes('data-price-alert-interest="lizzy-mcalpine"') && guideAlert.includes('data-event-id="') && !/cheapest|save/i.test(text(guideAlert)), "the guide alert posts to the existing handler and makes no price claim");
   assert(artist.html.indexOf(answer.split(" The soonest:")[0]) < artist.html.indexOf('id="artistShowBoard"'), "the answer appears before the date board");
   assert(artist.html.includes('href="/artists/lizzy-mcalpine/ticket-prices"'), "the existing guide remains the detailed price destination");
   assert(!/GBP|395|50/.test(artist.title), "the artist title stays price-free");
@@ -604,7 +607,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(text(section).includes("Vivid Seats: GBP 180 to GBP 191 · 12 days"), "the chart names the site, currency, range and days");
   assert(text(section).includes("may not include all fees") && text(section).includes("final total") && !text(section).includes("before fees") && text(section).includes("sites are not compared"), "the section states the price basis");
   assert(!/\b(cheapest|save|guarantee)/i.test(text(section)), "no cheapest/save/guarantee wording in the history section");
-  assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") < page.main.indexOf("id=\"priceGuideDatesTitle\""), "the history sits above the date tables");
+  assert(page.main.indexOf("id=\"priceGuideHistoryTitle\"") > page.main.indexOf("id=\"priceGuideDatesTitle\""), "the date tables (with the buy buttons) sit above the history chart");
   const none = await render(GUIDE_PATH, { withDb: true, dbOptions: {} });
   assert(!none.main.includes("priceGuideHistoryTitle"), "no recorded history, no section");
 }

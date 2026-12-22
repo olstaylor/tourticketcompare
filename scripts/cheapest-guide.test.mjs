@@ -16,7 +16,10 @@ for (const slug of slugs) {
   // The committed post is exactly what the figures render, so no number is hand-edited.
   const text = renderGuide(figures);
   const onDisk = fs.readFileSync(new URL(`../content/blog/how-to-get-the-cheapest-${slug}-tickets.md`, import.meta.url), "utf8");
-  assert.equal(onDisk, text, `${slug}: post matches its figures`);
+  // scripts/label-passed-dates.mjs may add "(has passed)" to a date cell and set `updated`
+  // once a show has played; those two mechanical edits are the only allowed differences.
+  const unlabelled = onDisk.replace(/ \(has passed\)/g, "").replace(/^updated: .*\n/m, "");
+  assert.equal(unlabelled, text.replace(/^updated: .*\n/m, ""), `${slug}: post matches its figures`);
   // Only the approved wording: no blanket promise, no savings claim, no forecast.
   assert.ok(!UNSUPPORTED_CHEAPEST_CLAIM.test(text), `${slug}: no unsupported cheapest claim`);
   assert.ok(!/\b(save|saving|guarantee|price match|will (drop|fall|rise))\b/i.test(text), `${slug}: no savings, guarantee or forecast wording`);

@@ -67,7 +67,7 @@ const expectedTitle = new Map([
   ["/terms", "Terms of Use | TourTicketCompare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261219d";
+const APP_ASSET_VERSION = "20261221b";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261215f";
@@ -1982,17 +1982,6 @@ assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "
   );
 }
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
-// Seller-prominence trial (2026-12-07): on trial artists with dates, the price-alert
-// interest form precedes the date board; elsewhere it never renders.
-{
-  const trial = await routeResponse("/artists/phil-wickham", seatGeekBaseTrackingEnv);
-  const hasBoard = trial.text.includes('id="artistShowBoard"');
-  if (hasBoard) {
-    const alertAt = trial.text.indexOf("artist-price-alert-interest");
-    assert(alertAt > -1 && alertAt < trial.text.indexOf('id="artistShowBoard"'), "trial artist shows the price-alert form above the date board");
-  }
-  assert(!serverMorganWithSeatGeek.text.includes("artist-price-alert-interest"), "artists outside the seller-prominence trial keep the original order");
-}
 const converterAssets = await routeResponse("/currency-converter");
 assert(converterAssets.text.includes("/currency-converter.js?v=20260821a"), "currency converter must load its route module");
 assert(!converterAssets.text.includes("/app.js?v="), "currency converter must not load the universal app bundle");

@@ -107,8 +107,9 @@ ready or merges anything.
 
 1. **Should this be written?** `scripts/lib/article-questions.mjs` lists the
    questions an article may answer and decides each one for free. It refuses when
-   an existing page answers the question (and names the page), when nobody has
-   shown interest in the artist, or when the price record is thin or unclear.
+   an existing page answers the question (and names the page), when fewer
+   than three visitors clicked through to a seller for the artist in 14 days (unless
+   a person named the topic), or when the price record is thin or unclear.
 2. **Code works out the comparisons.** The same module produces finished findings,
    a table and the limits, all from one site in one currency. Every upcoming date
    it uses is rechecked with Ticketmaster; a date that no longer matches is left
@@ -122,7 +123,7 @@ ready or merges anything.
 
 | Mode | Cost | What it does |
 |---|---|---|
-| `preview` | Free | Yes or no, with the reason, for the named topics or for every question across the priority artists |
+| `preview` | Free | Yes or no, with the reason, for the named topics or for every question across the artists visitors are clicking for |
 | `trial` | Paid | Drafts and scores the named topics into the run's `blog-draft-report` artifact. No branch or PR |
 | `live` | Paid | The same, and opens a draft PR for an article that passes |
 

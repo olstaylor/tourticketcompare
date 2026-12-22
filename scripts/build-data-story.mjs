@@ -42,6 +42,7 @@ import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { splitDocument } from "./lib/content-markdown.mjs";
+import { editorialRecordLines } from "./lib/editorial-standard.mjs";
 import { buildD1ReadArgs } from "./lib/d1-read.mjs";
 import {
   buildTourMapFigures,
@@ -92,7 +93,7 @@ const [events, artists] = await Promise.all([readJson("public/data/events.json")
 async function existingPost(slug) {
   try {
     const { frontMatter } = splitDocument(await fs.readFile(path.join(root, "content/blog", `${slug}.md`), "utf8"));
-    return { date: String(frontMatter.date || ""), status: String(frontMatter.status || "") };
+    return { date: String(frontMatter.date || ""), status: String(frontMatter.status || ""), record: editorialRecordLines(frontMatter) };
   } catch (error) {
     if (error.code !== "ENOENT") throw error;
     return null;
@@ -138,7 +139,10 @@ async function readProviderAvailability() {
 async function writeStory(slug, post, files) {
   const reportDir = path.join(root, "reports/data-stories", slug);
   await fs.mkdir(reportDir, { recursive: true });
-  await fs.writeFile(path.join(root, "content/blog", `${slug}.md`), post.text);
+  // A refresh keeps the editorial record, or a published story stops compiling.
+  const record = (await existingPost(slug))?.record || [];
+  const text = record.length ? post.text.replace(/^status: .*$/m, (line) => [line, ...record].join("\n")) : post.text;
+  await fs.writeFile(path.join(root, "content/blog", `${slug}.md`), text);
   for (const [name, text] of Object.entries(files)) await fs.writeFile(path.join(reportDir, name), text);
   console.log(`data-story: wrote content/blog/${slug}.md (${post.status}) and reports/data-stories/${slug}/`);
 }

@@ -28,12 +28,30 @@ export const GATES = {
   minPlayedCities: 5,
   minUpcoming: 5,
   // Share of shows moving the same way before the record says anything clear.
-  clearShare: 0.65
+  clearShare: 0.65,
+  // Visitors who clicked through to a seller in 14 days, for a topic nobody named.
+  minClickers: 3
 };
 
 export function priceHistorySql(artistSlug) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(artistSlug)) throw new Error("invalid artist slug");
   return `SELECT event_id, observed_date, low_price_last AS price FROM provider_pricing_daily WHERE artist_slug='${artistSlug}' AND observed_date >= date('now','-${HISTORY_DAYS} day') AND provider='${PRICE_SITE.provider}' AND currency='USD' ORDER BY event_id, observed_date`;
+}
+
+/** Browser clicks to a seller by show, one bounded scan. */
+export function buyerInterestSql(now) {
+  return `SELECT event_id, COUNT(DISTINCT request_key || '|' || substr(created_at, 1, 10)) AS n FROM analytics_events WHERE event_name = 'provider_click' AND event_id IS NOT NULL AND request_key IS NOT NULL AND created_at >= '${new Date(now - 14 * DAY).toISOString()}' GROUP BY event_id`;
+}
+
+/** Artists with real recent seller clicks, most first. */
+export function interestByArtist(rows, events) {
+  const artistOf = new Map(events.map((e) => [e.id, e.artist_slug]));
+  const totals = new Map();
+  for (const { event_id: id, n } of rows || []) {
+    const slug = artistOf.get(id);
+    if (slug) totals.set(slug, (totals.get(slug) || 0) + Number(n));
+  }
+  return new Map([...totals].filter(([, n]) => n >= GATES.minClickers).sort((a, b) => b[1] - a[1]));
 }
 
 const isoDay = (ms) => new Date(ms).toISOString().slice(0, 10);
@@ -200,10 +218,10 @@ function waitOrBuy(ctx) {
   const findings = [
     `Played shows, a month before to the day before: ${splitText(whole)}.`,
     `Played shows, a week before to the day before: ${splitText(lastWeek)}.`,
-    `When waiting a month worked, the middle saving was ${fallen.length ? usd(median(fallen)) : "$0"} a ticket (${fallen.length} shows). When it did not, the middle extra cost was ${risen.length ? usd(median(risen)) : "$0"} (${risen.length} shows).`,
+    `${fallen.length ? `When waiting a month worked, the middle saving was ${usd(median(fallen))} a ticket (${fallen.length} shows).` : "Waiting a month saved nothing at any show."} ${risen.length ? `When it did not, the middle extra cost was ${usd(median(risen))} (${risen.length} shows).` : "It cost more at no show."}`,
     `Over that month the price fell by a quarter or more at ${whole.fellQuarter} of ${whole.shows} shows and rose by a quarter or more at ${whole.roseQuarter}.`,
-    `Biggest fall: ${example(moves[0])}.`,
-    `Biggest rise: ${example(moves.at(-1))}.`,
+    ...(fallen.length ? [`Biggest fall: ${example(moves[0])}.`] : []),
+    ...(risen.length ? [`Biggest rise: ${example(moves.at(-1))}.`] : []),
     ...(recent ? [`Upcoming shows, a month ago to now: ${splitText(recent)}.`] : []),
     `Upcoming shows with a price: ${upcoming.length}, ${dayLabel(upcoming[0].date)} to ${dayLabel(upcoming.at(-1).date)}.`
   ];
@@ -257,12 +275,12 @@ export const QUESTIONS = {
 
 /**
  * Decide one topic for free.
- * @param {{ question: string, artistSlug: string, source: any, rows: any[], now: number, rank?: number | null, named?: boolean }} input
- *   `rank` is the artist's best place on the stored show-priority list, built
- *   from real clicks and sales. A topic nobody named needs one.
+ * @param {{ question: string, artistSlug: string, source: any, rows: any[], now: number, clickers?: number, named?: boolean }} input
+ *   `clickers` is how many visitors clicked through to a seller for this artist
+ *   in the last 14 days. A topic nobody named needs some.
  * @returns {{ go: boolean, topic: string, ask: string, reason?: string, answeredBy?: string, evidence?: any }}
  */
-export function considerTopic({ question, artistSlug, source, rows, now, rank = null, named = false }) {
+export function considerTopic({ question, artistSlug, source, rows, now, clickers = 0, named = false }) {
   const spec = QUESTIONS[question];
   const topic = `${question}:${artistSlug}`;
   if (!spec) return { go: false, topic, ask: "", reason: `not a question this site can answer with evidence (known: ${Object.keys(QUESTIONS).join(", ")})` };
@@ -273,14 +291,14 @@ export function considerTopic({ question, artistSlug, source, rows, now, rank = 
   const ctx = { source, slug: artistSlug, now, today: isoDay(now) };
   const answeredBy = spec.answered(ctx);
   if (answeredBy) return no(`${answeredBy} already answers this`, { answeredBy });
-  if (!rank && !named) return no("no recent buyer interest in this artist on the site");
+  if (clickers < GATES.minClickers && !named) return no("no recent buyer interest in this artist on the site");
   const { byEvent, dropped } = cleanHistory(rows);
   const result = spec.evidence({ ...ctx, history: byEvent, shows: artistShows(source, artistSlug, now) });
   if (result.refused) return no(result.refused);
   const guide = priceGuide(ctx);
   return { go: true, topic, ask, evidence: {
     question: ask, decision: spec.decision, artist: artist.name, artistSlug, title: spec.title(artist.name), slug: spec.slug(artistSlug),
-    demand: rank ? `rank ${rank} on the site's list of shows by recent clicks and sales` : "named by an editor; no recent clicks or sales on the site for this artist",
+    demand: clickers >= GATES.minClickers ? `${clickers} visitors clicked through to a seller for this artist in the last 14 days` : "named by an editor; few or no recent seller clicks on the site for this artist",
     subject: result.subject, checkedOn: dayLabel(isoDay(now)), site: PRICE_SITE.label,
     measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day.`,
     findings: result.findings, table: result.table,

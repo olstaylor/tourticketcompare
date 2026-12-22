@@ -6,8 +6,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
-import { considerTopic, cleanHistory, evidenceNumbers, priceHistorySql, dayLabel } from './lib/article-questions.mjs';
-import { SCORECARD, PASS_SCORE, PRE_STANDARD_POSTS, EDITORIAL_KEYS, dullnessProblems, editorialProblems, judgeReview } from './lib/editorial-standard.mjs';
+import { interestByArtist, considerTopic, cleanHistory, evidenceNumbers, priceHistorySql, dayLabel } from './lib/article-questions.mjs';
+import { SCORECARD, PASS_SCORE, PRE_STANDARD_POSTS, EDITORIAL_KEYS, editorialRecordLines, dullnessProblems, editorialProblems, judgeReview } from './lib/editorial-standard.mjs';
 import { MODEL, EFFORT, MAX_CALLS, MAX_ESTIMATED_USD, OUTPUT_LIMITS, anthropicClient, assembleArticle, boundedOverlap, changedShows, checkDraft, generateArticle,
   listEditorialPrs, prBody, remoteMismatches, reserveTopic, spentUsd } from './lib/blog-drafting.mjs';
 import { draftRun, parseTopics, summarise } from './draft-blog-article.mjs';
@@ -67,7 +67,9 @@ test('a question another page answers is refused, with that page named', () => {
 test('no buyer interest, no evidence and no clear answer are each refused', () => {
   const ask = (question, artistSlug, rows, extra = { named: true }) => considerTopic({ question, artistSlug, source, rows, now, ...extra });
   assert.match(ask('which-night', 'run-act', nightRows, {}).reason, /no recent buyer interest/);
-  assert(ask('which-night', 'run-act', nightRows, { rank: 4 }).go);
+  assert(ask('which-night', 'run-act', nightRows, { clickers: 3 }).go);
+  assert(!ask('which-night', 'run-act', nightRows, { clickers: 2 }).go);
+  assert.deepEqual([...interestByArtist([{ event_id: 'run-act-1', n: 2 }, { event_id: 'run-act-2', n: 2 }, { event_id: 'wait-act-1', n: 1 }, { event_id: 'gone', n: 9 }], source.events)], [['run-act', 4]]);
   assert.match(ask('which-night', 'run-act', []).reason, /recent Vivid Seats price/);
   assert.match(ask('which-night', 'wait-act', waitRows).reason, /no venue has/);
   assert.match(ask('which-night', 'run-act', nights.flatMap((e) => [row(e, iso(now), 100), row(e, iso(now - 30 * DAY), 100)])).reason, /too close in price/);
@@ -91,6 +93,9 @@ test('code works out the comparisons', () => {
   assert(wait.go);
   assert.match(wait.evidence.findings[0], /2 of 12 lower, 10 higher, 0 about the same; middle change up 40%/);
   assert.match(wait.evidence.findings[2], /middle saving was \$20 a ticket \(2 shows\).*extra cost was \$40 \(10 shows\)/);
+  // Every show rose: no "biggest fall" is offered.
+  const rose = considerTopic({ question: 'wait-or-buy', artistSlug: 'wait-act', source, rows: waitRows.map((r) => ({ ...r, price: r.price === 80 ? 140 : r.price })), now, named: true });
+  assert.doesNotMatch(rose.evidence.findings.join('\n'), /Biggest fall/);
   assert(evidenceNumbers(wait.evidence).has('$40') && !evidenceNumbers(wait.evidence).has('$41'));
 });
 
@@ -134,6 +139,7 @@ test('no route publishes a new article without the record; the exempt list match
   assert.deepEqual(editorialProblems({ ...post, frontMatter: record }), []);
   assert.match(editorialProblems({ ...post, frontMatter: { ...record, editorial_score: 79 } }).join(), /80 to 100/);
   assert.equal(editorialProblems({ ...post, frontMatter: { ...record, buyer_question: 'TODO the question' } }).length, 1);
+  assert.deepEqual(parseYaml(editorialRecordLines(record).join('\n')), record, 'a refresh can carry the record over unchanged');
   assert.equal(PRE_STANDARD_POSTS.size, 51, 'nothing is ever added to the exempt list');
   for (const builder of ['build-blog-content.mjs', 'build-guide-content.mjs']) assert.match(await fs.readFile(path.join(root, 'scripts', builder), 'utf8'), /problems\.push\(\.\.\.editorialProblems\(/);
   assert.doesNotMatch(await fs.readFile(path.join(root, '.github/workflows/artist-city-reports.yml'), 'utf8'), /--publish/);
@@ -228,11 +234,20 @@ test('a night that moved is left out and the comparison is worked out again', as
   assert.equal(all.drafts[0].outcome, 'refused');
 });
 
+test('shows brought in by a removal are checked too', async () => {
+  const other = [40, 42, 47, 49, 54, 56].map((days, n) => show('run-act', 'Run Act', 20 + n, days, 'Denver', 'Peak Hall'));
+  const rows = [...nightRows, ...other.flatMap((e, i) => [row(e, iso(now), 100 + i * 30), row(e, iso(now - 30 * DAY), 100 + i * 30)])];
+  const checked = [];
+  const report = await draftRun({ ...base, source: { ...source, events: [...source.events, ...other] }, history: async () => rows, mode: 'trial', topics: parseTopics('which-night:run-act'),
+    recheck: async (shows) => { checked.push(...shows.map((s) => s.id)); return shows.filter((s) => s.city === 'Boston').slice(0, 3).map(({ id }) => ({ id, fields: ['localDate'] })); }, client: () => scripted({ reject: 'stop here' }) });
+  assert(report.drafts[0].evidence.shows.every((s) => s.city === 'Denver' && checked.includes(s.id)));
+});
+
 test('a live run opens one draft PR for an accepted article and respects the caps', async () => {
   const live = (prs, client, topics = []) => {
     const calls = [];
     const gh = async (method, url) => { calls.push(`${method} ${url}`); if (url.startsWith('/pulls?')) return prs; if (url.startsWith('/git/ref/')) throw Object.assign(new Error('none'), { status: 404 }); return {}; };
-    return draftRun({ ...base, mode: 'live', topics, ranks: new Map([['run-act', 2], ['wait-act', 3]]), gh, snapshot: 'abc', client,
+    return draftRun({ ...base, mode: 'live', topics, interest: new Map([['run-act', 9], ['wait-act', 4]]), gh, snapshot: 'abc', client,
       compile: async ({ markdown }) => { assert.match(markdown, /^status: draft$/m); return ['checked']; }, publish: async ({ body }) => { calls.push(body); return { html_url: 'https://example.com/pr' }; } })
       .then((report) => ({ report, calls }));
   };

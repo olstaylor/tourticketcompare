@@ -44,7 +44,7 @@
 // This script never reaches the network and never reads or writes event,
 // artist, catalog, provider, pricing or affiliate data.
 
-import { EDITORIAL_KEYS, editorialProblems } from "./lib/editorial-standard.mjs";
+import { EDITORIAL_KEYS, STANDARD_DATE, editorialProblems } from "./lib/editorial-standard.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { UNSUPPORTED_CHEAPEST_CLAIM } from "../functions/_price-wording.js";
@@ -802,11 +802,11 @@ export async function buildGuideOutputs({ write = true } = {}) {
   };
 
   for (const guide of guides) problems.push(...validateGuide(guide, context));
-  // A guide published for the first time meets the editorial standard. Guides
-  // already in the publication ledger were live before it.
+  // A guide first published after the standard began meets it, on every build.
+  // The ledger's first-publication date never moves.
   for (const guide of publishedGuides) {
     const others = publishedGuides.filter((other) => other.slug !== guide.slug);
-    problems.push(...editorialProblems(guide, others, { exempt: Boolean(context.ledger[guide.path]) })
+    problems.push(...editorialProblems(guide, others, { exempt: Boolean(context.ledger[guide.path]?.date_published) && context.ledger[guide.path].date_published <= STANDARD_DATE })
       .map((problem) => `${guide.file}: ${problem} (docs/CONTENT_RULES.md, "Is this article worth publishing?")`));
   }
   problems.push(...validateWithdrawals(context));

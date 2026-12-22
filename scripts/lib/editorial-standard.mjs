@@ -120,6 +120,13 @@ export function editorialProblems(post, others = [], { exempt = PRE_STANDARD_POS
 }
 
 
+/** The record as front-matter lines, so a script that rewrites a post keeps it. */
+export const editorialRecordLines = (frontMatter = {}) => EDITORIAL_KEYS.filter((key) => String(frontMatter[key] ?? "").trim())
+  .map((key) => `${key}: ${key === "editorial_score" ? Number(frontMatter[key]) : JSON.stringify(String(frontMatter[key]))}`);
+
+// A guide first published after this date meets the standard for good.
+export const STANDARD_DATE = "2026-12-22";
+
 // Live before the standard existed. They stay as they are until each is revised
 // or retired under the audit on #2972. Never add to this list: a new article
 // meets the standard instead.

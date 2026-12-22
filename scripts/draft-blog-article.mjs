@@ -7,8 +7,8 @@
 //   live     paid: the same, and opens a draft PR for an accepted article.
 //
 // BLOG_DRAFT_TOPICS names topics as question:artist (which-night:john-mayer).
-// With none named, preview and live consider every question for the artists on
-// the show-priority list. docs/BLOG.md, "AI article drafts".
+// With none named, preview and live consider every question for the artists
+// whose shows visitors have clicked through to sellers for in the last 14 days. docs/BLOG.md, "AI article drafts".
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
@@ -17,8 +17,7 @@ import { promisify } from 'node:util';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { readSource, githubClient } from './propose-blog-ideas.mjs';
 import { buildD1ReadArgs } from './lib/d1-read.mjs';
-import { readPriorityRows } from './lib/show-priority-store.mjs';
-import { QUESTIONS, considerTopic, priceHistorySql } from './lib/article-questions.mjs';
+import { QUESTIONS, buyerInterestSql, considerTopic, interestByArtist, priceHistorySql } from './lib/article-questions.mjs';
 import { MAX_RUN_USD, MAX_DRAFTS_PER_RUN, MAX_OPEN_DRAFTS, MAX_DRAFTS_PER_WEEK, WEEK_MS, PREFIX, anthropicClient, changedShows, draftMarker,
   generateArticle, listEditorialPrs, prBody, reserveTopic, spentUsd } from './lib/blog-drafting.mjs';
 
@@ -41,22 +40,22 @@ export function parseTopics(text) {
   });
 }
 
-async function readHistory(artistSlug) {
-  const { stdout } = await promisify(execFile)('npx', buildD1ReadArgs({ database: 'tourticketcompare-demand', remote: true, statements: [{ sql: priceHistorySql(artistSlug) }] }),
+async function readD1(sql) {
+  const { stdout } = await promisify(execFile)('npx', buildD1ReadArgs({ database: 'tourticketcompare-demand', remote: true, statements: [{ sql }] }),
     { cwd: ROOT, maxBuffer: 20 * 1024 * 1024, timeout: 90000 });
   const parsed = JSON.parse(stdout);
-  if (!parsed?.[0]?.success || !Array.isArray(parsed[0].results)) throw new Error('price history read returned no result set');
+  if (!parsed?.[0]?.success || !Array.isArray(parsed[0].results)) throw new Error('the database read returned no result set');
   return parsed[0].results;
 }
 
 /**
  * The whole run, with every outside call passed in so tests need no network.
  */
-export async function draftRun({ mode, source, topics = [], ranks = new Map(), history, recheck, client, now = Date.now(), gh = null, snapshot = null, compile, publish, reset = async () => {} }) {
+export async function draftRun({ mode, source, topics = [], interest = new Map(), history, recheck, client, now = Date.now(), gh = null, snapshot = null, compile, publish, reset = async () => {} }) {
   if (!['preview', 'trial', 'live'].includes(mode)) throw new Error('mode must be preview, trial or live');
   if (mode === 'trial' && !topics.length) throw new Error('trial needs named topics');
   const named = topics.length > 0;
-  const wanted = named ? topics : [...ranks.keys()].slice(0, MAX_ARTISTS_CONSIDERED)
+  const wanted = named ? topics : [...interest.keys()].slice(0, MAX_ARTISTS_CONSIDERED)
     .flatMap((artistSlug) => Object.keys(QUESTIONS).filter((q) => QUESTIONS[q].evidence).map((question) => ({ question, artistSlug })));
 
   // Free decisions first. Prices are read once per artist, and only when needed.
@@ -64,7 +63,7 @@ export async function draftRun({ mode, source, topics = [], ranks = new Map(), h
   const read = async (slug) => { if (!cache.has(slug)) cache.set(slug, await history(slug)); return cache.get(slug); };
   const decisions = [];
   for (const topic of wanted) {
-    const input = { ...topic, source, now, rank: ranks.get(topic.artistSlug) || null };
+    const input = { ...topic, source, now, clickers: interest.get(topic.artistSlug) || 0 };
     let decision = considerTopic({ ...input, rows: [] });
     if (!decision.go && !decision.answeredBy && QUESTIONS[topic.question].evidence) decision = considerTopic({ ...input, rows: await read(topic.artistSlug) });
     decisions.push({ ...decision, input });
@@ -87,14 +86,25 @@ export async function draftRun({ mode, source, topics = [], ranks = new Map(), h
     if (prs.some((p) => draftMarker(p.body)?.topic === topic)) { report.drafts.push({ topic, outcome: 'skipped', problems: ['this topic already has a PR'] }); continue; }
     // A date that moved or was cancelled would make the comparison wrong, so it
     // is removed and the comparison is worked out again before anything is spent.
-    const changed = await recheck(decision.evidence.shows, source);
-    let evidence = decision.evidence;
-    if (changed.length) {
+    // Removing dates can bring other shows in, so repeat until every show used
+    // has passed.
+    let { evidence } = decision;
+    const checked = new Set();
+    const changed = [];
+    let refused = null;
+    for (;;) {
+      const unchecked = evidence.shows.filter((s) => !checked.has(s.id));
+      if (!unchecked.length) break;
+      const moved = await recheck(unchecked, source);
+      for (const s of unchecked) checked.add(s.id);
+      if (!moved.length) break;
+      changed.push(...moved);
       const gone = new Set(changed.map((c) => c.id));
       const again = considerTopic({ ...input, source: { ...source, events: source.events.filter((e) => !gone.has(e.id)) }, rows: await read(input.artistSlug) });
-      if (!again.go) { report.drafts.push({ topic, outcome: 'refused', problems: [`${changed.length} dates no longer match Ticketmaster; ${again.reason}`], changed }); continue; }
+      if (!again.go) { refused = again.reason; break; }
       evidence = again.evidence;
     }
+    if (refused) { report.drafts.push({ topic, outcome: 'refused', problems: [`${changed.length} dates no longer match Ticketmaster; ${refused}`], changed }); continue; }
     const branch = mode === 'live' ? await reserveTopic(gh, { slug: evidence.slug, baseSha: snapshot, retries: named }) : null;
     if (mode === 'live' && !branch) { report.drafts.push({ topic, outcome: 'skipped', problems: ['an earlier paid draft of this topic was rejected'] }); continue; }
     slots -= 1;
@@ -139,14 +149,14 @@ async function main() {
   const snapshot = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
   const gh = mode === 'live' ? githubClient(REPOSITORY, process.env.GITHUB_TOKEN) : null;
   if (gh && (await gh('GET', '/commits/main')).sha !== snapshot) throw new Error('Live drafting must run on current main');
-  const ranks = new Map();
-  for (const row of await readPriorityRows({ top: 300 })) if (!ranks.has(row.artist_slug)) ranks.set(row.artist_slug, row.rank);
+  const source = readSource(ROOT);
+  const interest = interestByArtist(await readD1(buyerInterestSql(Date.now())), source.events);
   const reset = async () => {
     run('git', ['checkout', '-q', '--detach', snapshot]);
     run('git', ['reset', '-q', '--hard', snapshot]);
     run('git', ['clean', '-fdq', 'content/blog']);
   };
-  const report = await draftRun({ mode, topics, ranks, snapshot, gh, reset, source: readSource(ROOT), history: readHistory,
+  const report = await draftRun({ mode, topics, interest, snapshot, gh, reset, source, history: (slug) => readD1(priceHistorySql(slug)),
     recheck: (shows, source) => changedShows(shows, source, { apiKey: process.env.TICKETMASTER_API_KEY }),
     client: () => anthropicClient({ apiKey: process.env.ANTHROPIC_API_KEY }),
     compile: async ({ slug, markdown }) => {

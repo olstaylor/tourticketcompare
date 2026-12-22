@@ -77,7 +77,7 @@ jobs:
           GITHUB_TOKEN: ${{ steps.identity.outputs.token || secrets.GITHUB_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
-          # Read-only: price history and the show-priority list.
+          # Read-only: price history and seller clicks per show.
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/draft-blog-article.mjs

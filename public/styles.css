@@ -3835,3 +3835,10 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
 .event-page.event-page--priced .show-card .provider-cta-group a.provider-cta { padding-right: 52px; }
 .event-page.event-page--priced .price-answer-table td.price-answer-price a.provider-cta .provider-cta-name { color: var(--ink); text-transform: none; letter-spacing: 0; }
 .event-page.event-page--priced .price-answer-table td.price-answer-price a.provider-cta { padding-right: 52px; }
+/* Round 3 fixes: true circles; alert form stacks so the email field is full width. */
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta::after,
+.event-page--priced .show-card .provider-cta-group .provider-cta::after { box-sizing: border-box; flex: none; width: 30px; height: 30px; min-width: 30px; padding: 0 0 2px; aspect-ratio: 1; }
+.event-page .event-alert .price-alert-interest { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.event-page .event-alert .price-alert-interest input, .event-page .event-alert .price-alert-interest button { width: 100%; min-width: 0; }
+.event-page .event-alert .price-alert-interest-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.event-page .event-alert .price-alert-interest-row input[type="email"] { width: 100%; max-width: none; min-width: 0; }

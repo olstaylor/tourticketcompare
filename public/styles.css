@@ -3890,3 +3890,9 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
   .artist-page .show-board > .section-intro > h2, .artist-page .show-board > .section-intro > .price-disclosure { margin-bottom: 4px; }
   .artist-page .show-board-jump > :first-child:not(a) { display: none; }
 }
+@media (max-width: 620px) {
+  .artist-page { row-gap: 0; }
+  .artist-page > :not(nav):not([data-artist-lead]) { margin-top: 22px; }
+  .artist-page > [data-artist-lead] > * { margin-top: 14px; }
+  .artist-page > [data-artist-lead] > h1 { margin-top: 24px; }
+}

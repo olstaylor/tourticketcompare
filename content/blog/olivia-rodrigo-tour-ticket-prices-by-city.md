@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-On 20 November 2026, 8 US cities on Olivia Rodrigo's The Unraveled Tour had a listed price on Vivid Seats. Six of the shows below have since played. The two still to come were listed at $475 in Brooklyn on 11 February 2027 and $477 in Inglewood on 12 January 2027. These are a record of that day, so check the [Olivia Rodrigo ticket price guide](/artists/olivia-rodrigo/ticket-prices) for current prices. Across all 8 cities, prices ran from $312 in Seattle to $518 in Sunrise, 1.6 times as much, with a median of $383.
+On 20 November 2026, 8 US cities on Olivia Rodrigo's The Unraveled Tour had a listed price on Vivid Seats. Six of the shows below have since played. The two still to come were listed at $475 in Brooklyn on 11 February 2027 and $477 in Inglewood on 12 January 2027. These are a record of that day, so check the [Olivia Rodrigo ticket price guide](/artists/olivia-rodrigo/ticket-prices) for current prices. Across all 8 cities, prices were between $312 in Seattle and $518 in Sunrise, 1.6 times as much, with a median of $383.
 
 ## Olivia Rodrigo ticket prices by city
 

@@ -2165,6 +2165,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/tame-impala-2702102359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZk4JGkeXPfxk",
@@ -2183,7 +2190,8 @@
         "start": "2026-11-20T18:00:00Z",
         "end": "2027-02-10T20:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/tame-impala-2702102359"
   },
   {
     "id": "tm-tame-impala-2027-tlajomulco-de-zuniga-g5dvz_pmifp7m",
@@ -2433,6 +2441,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/tame-impala-2702112359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeZZ_pGkmxE71M",
@@ -2451,7 +2466,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381732",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381732/Tame-Impala-tickets-Thu-Feb-11-2027-BOK-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381732/Tame-Impala-tickets-Thu-Feb-11-2027-BOK-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/tame-impala-2702112359"
   },
   {
     "id": "tm-tame-impala-2027-ciudad-de-mexico-1av8z_pgklvjory",

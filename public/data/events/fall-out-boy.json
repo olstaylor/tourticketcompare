@@ -903,6 +903,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706161730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pKn5gmk",
@@ -922,7 +929,8 @@
         "end": "2027-07-10T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-atlanta-tickets-7-16-2027/event/107680883"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-atlanta-tickets-7-16-2027/event/107680883",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706161730"
   },
   {
     "id": "tm-fall-out-boy-2027-washington-1avfz_4gkhvu21c",
@@ -992,6 +1000,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706181730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_4GkHvU21c",
@@ -1011,7 +1026,8 @@
         "end": "2027-07-12T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-washington-tickets-7-18-2027/event/107680890"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-washington-tickets-7-18-2027/event/107680890",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706181730"
   },
   {
     "id": "tm-fall-out-boy-2027-detroit-vv1afzk4jgkdvw4eb",
@@ -1229,6 +1245,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707241730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv118Z_pQp44qd",
@@ -1248,7 +1271,8 @@
         "end": "2027-07-18T03:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-chicago-tickets-7-24-2027/event/107680891"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-chicago-tickets-7-24-2027/event/107680891",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707241730"
   },
   {
     "id": "tm-fall-out-boy-2027-queens-g5vvz_pkqtkyp",
@@ -1297,6 +1321,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708011730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_pKQTKYP",
@@ -1313,7 +1344,8 @@
         "start": "2026-11-12T15:00:00Z",
         "end": "2027-07-26T02:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708011730"
   },
   {
     "id": "tm-fall-out-boy-2027-atlantic-city-vv1aezk4pgkdw5r4k",
@@ -1458,6 +1490,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708041730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk40Gkd_HDKn",
@@ -1476,7 +1515,8 @@
         "start": "2026-11-12T15:00:00Z",
         "end": "2027-07-29T02:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708041730"
   },
   {
     "id": "tm-fall-out-boy-2027-kansas-city-1a-zk40gkd1psok",
@@ -1609,6 +1649,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708101730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_p3slSMJ",
@@ -1627,7 +1674,8 @@
         "start": "2026-11-12T17:00:00Z",
         "end": "2027-08-04T04:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708101730"
   },
   {
     "id": "tm-fall-out-boy-2027-san-francisco-g5vyz_p3s9d3l",
@@ -1786,6 +1834,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708171730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_pC9ifhq",
@@ -1804,7 +1859,8 @@
         "end": "2027-08-11T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-san-diego-tickets-8-17-2027/event/107680897"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-san-diego-tickets-8-17-2027/event/107680897",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708171730"
   },
   {
     "id": "tm-fall-out-boy-2027-phoenix-1a_zk4xgkdxdu-e",
@@ -1874,6 +1930,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708191730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4xGkdxDU-e",
@@ -1892,7 +1955,8 @@
         "end": "2027-08-13T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-phoenix-tickets-8-19-2027/event/107680884"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-phoenix-tickets-8-19-2027/event/107680884",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708191730"
   },
   {
     "id": "tm-fall-out-boy-2027-los-angeles-vvg1iz_p4zt_kr",
@@ -2043,6 +2107,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708262359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAA0k",
@@ -2050,7 +2121,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362651",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8362651/Fall-Out-Boy-tickets-Thu-Aug-26-2027-Providence-Park",
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2708262359"
   },
   {
     "id": "tm-fall-out-boy-2027-seattle-vvg1hz_p5fubur",
@@ -2487,6 +2559,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707301700",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7M8e",
@@ -2497,6 +2576,7 @@
     ],
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362638",
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-boston-tickets-7-30-2027/event/107680899"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-boston-tickets-7-30-2027/event/107680899",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707301700"
   }
 ]

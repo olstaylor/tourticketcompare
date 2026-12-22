@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703022000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_KGkS7LiFe",
@@ -68,7 +75,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307184",
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307184/Rod-Stewart-tickets-Tue-Mar-2-2027-Santander-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307184/Rod-Stewart-tickets-Tue-Mar-2-2027-Santander-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703022000"
   },
   {
     "id": "tm-rod-stewart-2027-niagara-falls-16vzzbmcag7m0q9",
@@ -187,6 +195,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703082000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_KeXGeBo",
@@ -195,7 +210,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8277059/Rod-Stewart-tickets-Mon-Mar-8-2027-Enmarket-Arena",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277059",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703082000"
   },
   {
     "id": "tm-rod-stewart-2027-biloxi-g5viz_kjgqiyx",
@@ -258,6 +274,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703101930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_KJGQIYX",
@@ -268,7 +291,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703101930"
   },
   {
     "id": "tm-rod-stewart-2027-hollywood-vvg1vz_3j9ejp4",
@@ -410,6 +434,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703161930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvYbs",
@@ -417,7 +448,8 @@
     "status": "on-sale",
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8267706",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267706/Rod-Stewart-tickets-Tue-Mar-16-2027-St-Augustine-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267706/Rod-Stewart-tickets-Tue-Mar-16-2027-St-Augustine-Amphitheatre",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703161930"
   },
   {
     "id": "tm-rod-stewart-2027-uncasville-g5vvz_flfx92d",
@@ -480,6 +512,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_fLFX92d",
@@ -495,7 +534,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319868/Rod-Stewart-tickets-Fri-Mar-19-2027-Mohegan-Sun-Arena-CT",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319868",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703191930"
   },
   {
     "id": "tm-rod-stewart-2027-dublin-1avoz_kgkw68xnf",
@@ -1740,6 +1780,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-morrison-2709021930-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7qU14",
@@ -1752,7 +1799,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-morrison-2709021930-tix"
   },
   {
     "id": "tm-rod-stewart-2027-morrison-z7r9jz1a7r6o4",
@@ -1822,6 +1870,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-morrison-2709031930-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7r6o4",
@@ -1834,7 +1889,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-morrison-2709031930-tix"
   },
   {
     "id": "tm-rod-stewart-2027-dublin-1kkzvpcfga1_k0w",
@@ -2129,6 +2185,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703061500",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk49GkdDVpRj",
@@ -2140,7 +2203,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703061500"
   },
   {
     "id": "tm-rod-stewart-2027-lincoln-g5vyz_4ho4bgw",
@@ -2203,6 +2267,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2708141300",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_4ho4Bgw",
@@ -2211,7 +2282,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343679",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343679/Rod-Stewart-tickets-Sat-Aug-14-2027-The-Venue-At-Thunder-Valley-Casino-Resort",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2708141300"
   },
   {
     "id": "tm-rod-stewart-2027-london-1agzkfzgkdu5qoy",
@@ -2484,6 +2556,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703211830",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_pGkw52AaZ",
@@ -2492,7 +2571,8 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373810",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373810/Rod-Stewart-tickets-Sun-Mar-21-2027-Rupp-Arena-At-Central-Bank-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373810/Rod-Stewart-tickets-Sun-Mar-21-2027-Rupp-Arena-At-Central-Bank-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703211830"
   },
   {
     "id": "tm-rod-stewart-2027-paso-robles-vv1aazkpegkeybzdr",

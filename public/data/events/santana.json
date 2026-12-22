@@ -2938,6 +2938,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/santana-2704032000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4tGkeO56Zw",
@@ -2957,7 +2964,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375853",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375853/Santana-tickets-Sat-Apr-3-2027-MGM-Music-Hall-at-Fenway-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/santana-boston-tickets-4-3-2027/event/107683885"
+    "stubhub_international_url": "https://www.stubhub.ie/santana-boston-tickets-4-3-2027/event/107683885",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/santana-2704032000"
   },
   {
     "id": "tm-santana-2027-uncasville-g5vvz_9dli7ln",
@@ -3118,6 +3126,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/santana-2704062000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_prxUxs3",
@@ -3146,7 +3161,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8375861",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8375861/Santana-tickets-Tue-Apr-6-2027-Radio-City-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/santana-new-york-tickets-4-6-2027/event/107682880"
+    "stubhub_international_url": "https://www.stubhub.ie/santana-new-york-tickets-4-6-2027/event/107682880",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/santana-2704062000"
   },
   {
     "id": "tm-santana-2027-verona-k7vgf_psngfze",

@@ -3201,6 +3201,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704231945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3NPi4Df",
@@ -3213,7 +3220,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704231945"
   },
   {
     "id": "tm-harry-styles-2027-pasadena-vvg1iz_3ntnu7b",
@@ -3283,6 +3291,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704241945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3NtnU7b",
@@ -3295,7 +3310,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704241945"
   },
   {
     "id": "tm-harry-styles-2027-toronto-1a8zkftgkdpce50",
@@ -3483,6 +3499,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2705211945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_3NnLpPu",
@@ -3495,7 +3518,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2705211945"
   },
   {
     "id": "tm-harry-styles-2027-atlanta-vvg1zz_3ef8eqn",
@@ -3565,6 +3589,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2705221945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_3Ef8eQn",
@@ -3577,7 +3608,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2705221945"
   },
   {
     "id": "tm-harry-styles-2027-chicago-vv1a7zkftgkdrmtch",
@@ -3647,6 +3679,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2705281945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkftGkdrmTcH",
@@ -3658,7 +3697,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2705281945"
   },
   {
     "id": "tm-harry-styles-2027-chicago-vv1a7zkftgkdgsgdj",
@@ -3728,6 +3768,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2705291945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkftGkdgSgdj",
@@ -3739,7 +3786,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2705291945"
   },
   {
     "id": "tm-harry-styles-2027-madrid-z698xz2qz16v0sptae",
@@ -4385,6 +4433,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704091945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvP49",
@@ -4392,7 +4447,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8257671",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-arlington-tickets-4-9-2027/event/107666028",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257671/Harry-Styles-tickets-Fri-Apr-9-2027-ATT-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257671/Harry-Styles-tickets-Fri-Apr-9-2027-ATT-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704091945"
   },
   {
     "id": "tm-harry-styles-2027-arlington-z7r9jz1aavp4p",
@@ -4462,6 +4518,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704101945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvP4p",
@@ -4469,7 +4532,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8257672",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-arlington-tickets-4-10-2027/event/107667647",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257672/Harry-Styles-tickets-Sat-Apr-10-2027-ATT-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257672/Harry-Styles-tickets-Sat-Apr-10-2027-ATT-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704101945"
   },
   {
     "id": "tm-harry-styles-2027-arlington-z7r9jz1aavsoa",
@@ -4539,6 +4603,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704161945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvsoa",
@@ -4546,7 +4617,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8266038",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-arlington-tickets-4-16-2027/event/107668117",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8266038/Harry-Styles-tickets-Fri-Apr-16-2027-ATT-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8266038/Harry-Styles-tickets-Fri-Apr-16-2027-ATT-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704161945"
   },
   {
     "id": "tm-harry-styles-2027-pasadena-vvg1iz_3bgqfli",
@@ -4616,6 +4688,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704301945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3Bgqfli",
@@ -4628,7 +4707,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704301945"
   },
   {
     "id": "tm-harry-styles-2027-pasadena-vvg1iz_3bg-0lz",
@@ -4898,6 +4978,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2706041945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkftGkdBxpoY",
@@ -4909,7 +4996,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2706041945"
   },
   {
     "id": "tm-harry-styles-2027-chicago-vv1a7zkftgkdwejgw",
@@ -4979,6 +5067,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2706051945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkftGkdWeJgw",
@@ -4990,7 +5085,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2706051945"
   },
   {
     "id": "tm-harry-styles-2027-madrid-z698xz2qz1ko4op48",
@@ -5141,6 +5237,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704141945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvSZI",
@@ -5148,7 +5251,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268342",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-arlington-tickets-4-14-2027/event/107668149",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268342/Harry-Styles-tickets-Wed-Apr-14-2027-ATT-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268342/Harry-Styles-tickets-Wed-Apr-14-2027-ATT-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704141945"
   },
   {
     "id": "tm-harry-styles-2027-arlington-z7r9jz1aavw00",
@@ -5218,6 +5322,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704171945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvw00",
@@ -5225,7 +5336,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8267109",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-arlington-tickets-4-17-2027/event/107668118",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267109/Harry-Styles-tickets-Sat-Apr-17-2027-ATT-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267109/Harry-Styles-tickets-Sat-Apr-17-2027-ATT-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704171945"
   },
   {
     "id": "tm-harry-styles-2027-chicago-vv1a7zkftgkdxye23",
@@ -5295,6 +5407,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2705311945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkftGkdXYE23",
@@ -5306,7 +5425,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2705311945"
   },
   {
     "id": "tm-harry-styles-2027-glendale-z7r9jz1aavp4_",
@@ -5376,6 +5496,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704021945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvP4_",
@@ -5383,7 +5510,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8257669",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-glendale-tickets-4-2-2027/event/107667646",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257669/Harry-Styles-tickets-Fri-Apr-2-2027-State-Farm-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257669/Harry-Styles-tickets-Fri-Apr-2-2027-State-Farm-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704021945"
   },
   {
     "id": "tm-harry-styles-2027-glendale-z7r9jz1aavp4b",
@@ -5453,6 +5581,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704031945",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvP4b",
@@ -5460,6 +5595,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8257670",
     "stubhub_international_url": "https://www.stubhub.ie/harry-styles-glendale-tickets-4-3-2027/event/107666027",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257670/Harry-Styles-tickets-Sat-Apr-3-2027-State-Farm-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8257670/Harry-Styles-tickets-Sat-Apr-3-2027-State-Farm-Stadium",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704031945"
   }
 ]

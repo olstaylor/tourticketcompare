@@ -70,13 +70,19 @@ const providerCopy = {
   "stubhub-international": {
     name: "StubHub International",
     label: "Check ticket site"
+  },
+  ticombo: {
+    name: "Ticombo",
+    label: "Check ticket site"
   }
 };
 
 const IMPACT_MARKETPLACE_PROVIDERS = [
   { slug: "ticketnetwork", name: "TicketNetwork", urlField: "ticketnetwork_url", allowedHosts: ["ticketnetwork.com"], priceSource: "ticketnetwork_impact_marketplace_api" },
   { slug: "ticket-liquidator", name: "Ticket Liquidator", urlField: "ticketliquidator_url", allowedHosts: ["ticketliquidator.com"], priceSource: "ticketliquidator_impact_marketplace_api" },
-  { slug: "stubhub-international", name: "StubHub International", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api" }
+  { slug: "stubhub-international", name: "StubHub International", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api" },
+  // Partnerize, not Impact: no price source, so it is link only.
+  { slug: "ticombo", name: "Ticombo", urlField: "ticombo_url", allowedHosts: ["ticombo.com"], eventPathPattern: /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i }
 ];
 
 const guidePages = [
@@ -1952,6 +1958,7 @@ function safeImpactMarketplaceEventUrl(value, provider) {
     if (!provider.allowedHosts.some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) return null;
     const path = decodeURIComponent(parsed.pathname || "/").replace(/\/+$/, "");
     if (!path || path === "/" || /^\/(search|home|about|help|support|faq|contact|terms|privacy)(?:\/|$)/i.test(path)) return null;
+    if (provider.eventPathPattern && (parsed.search || parsed.hash || !provider.eventPathPattern.test(parsed.pathname))) return null;
     return safeUrl;
   } catch (error) { return null; }
 }
@@ -4760,7 +4767,7 @@ document.addEventListener("click", async (event) => {
 // Delegated provider-CTA click analytics. Covers server-rendered and hydrated
 // CTAs alike via the data-cta-* attributes: artist, event, provider, snapshot
 // present/absent, and CTA location. Never blocks or rewrites the navigation.
-const AFFILIATE_CTA_PROVIDERS = ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international"];
+const AFFILIATE_CTA_PROVIDERS = ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international", "ticombo"];
 
 function attachBrowserIntent(cta, event) {
   // Correlate only consented ordinary activations. Navigation remains native;

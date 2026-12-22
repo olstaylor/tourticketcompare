@@ -1732,6 +1732,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802052000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_u1sfm0B",
@@ -1751,7 +1758,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802052000"
   },
   {
     "id": "tm-don-omar-2027-seattle-vvg1hz_u4jzxck",
@@ -1821,6 +1829,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_u4JzxCk",
@@ -1840,7 +1855,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802072000"
   },
   {
     "id": "tm-don-omar-2027-san-diego-z7r9jz1a7pggy",
@@ -1910,6 +1926,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7PgGY",
@@ -1918,7 +1941,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8086304",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8086304/Don-Omar-tickets-Wed-Feb-10-2027-Pechanga-Arena-San-Diego",
     "genre": "World",
-    "stubhub_international_url": "https://www.stubhub.ie/don-omar-san-diego-tickets-2-10-2027/event/107418003"
+    "stubhub_international_url": "https://www.stubhub.ie/don-omar-san-diego-tickets-2-10-2027/event/107418003",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802102000"
   },
   {
     "id": "tm-don-omar-2027-fresno-g5vyz_u5k7ws7",
@@ -1988,6 +2012,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_u5k7wS7",
@@ -2007,7 +2038,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802112000"
   },
   {
     "id": "tm-don-omar-2027-inglewood-vvg10z_u2a3ul3",
@@ -2077,6 +2109,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802122000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_u2a3ul3",
@@ -2096,7 +2135,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802122000"
   },
   {
     "id": "tm-don-omar-2027-toronto-177zv0g6u2fwanb",
@@ -2411,6 +2451,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802282000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17GZv0G6u15uw7e",
@@ -2430,7 +2477,8 @@
     "genre": "Hip-Hop/Rap",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8071963",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8071963/Don-Omar-tickets-Sun-Feb-28-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/don-omar-elmont-tickets-2-28-2027/event/107447676"
+    "stubhub_international_url": "https://www.stubhub.ie/don-omar-elmont-tickets-2-28-2027/event/107447676",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802282000"
   },
   {
     "id": "tm-don-omar-2027-newark-vvg1fz_u5xkezy",
@@ -2500,6 +2548,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803032000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1FZ_u5XkezY",
@@ -2519,7 +2574,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803032000"
   },
   {
     "id": "tm-don-omar-2027-baltimore-17a8v0g6ukar9g1",
@@ -2763,6 +2819,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_u3MKhZT",
@@ -2787,7 +2850,8 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803072000"
   },
   {
     "id": "tm-don-omar-2027-tampa-vvg1vz_uc-buha",
@@ -2857,6 +2921,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_uC-BUha",
@@ -2875,7 +2946,8 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803102000"
   },
   {
     "id": "tm-don-omar-2027-miami-vvg1vz_uk8ovtf",
@@ -2945,6 +3017,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803122000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_uk8OVtf",
@@ -2963,7 +3042,8 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803122000"
   },
   {
     "id": "tm-don-omar-2027-orlando-17fov0g6u6m7kw6",
@@ -3033,6 +3113,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803142000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17FOv0G6u6M7kw6",
@@ -3057,6 +3144,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap"
+    "genre": "Hip-Hop/Rap",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803142000"
   }
 ]

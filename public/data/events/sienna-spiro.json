@@ -2714,6 +2714,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sienna-spiro-2708172000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_46DA3Nv",
@@ -2737,7 +2744,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332325",
     "stubhub_international_url": "https://www.stubhub.ie/sienna-spiro-new-york-tickets-8-17-2027/event/107678122",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sienna-spiro-2708172000"
   },
   {
     "id": "tm-sienna-spiro-2027-detroit-vv1afzk48gkebo40x",

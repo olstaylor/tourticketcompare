@@ -967,6 +967,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_pbvG7sogY",
@@ -979,7 +986,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630"
   },
   {
     "id": "tm-sam-fender-2027-new-york-g5dyz_pnxxsdo",
@@ -1049,6 +1057,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_pnXxSdo",
@@ -1072,7 +1087,8 @@
         "end": "2027-04-23T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930"
   },
   {
     "id": "tm-sam-fender-2027-toronto-1avzz_pgkl1qlzt",
@@ -1196,6 +1212,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2705012000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_pGkRZFIGp",
@@ -1207,7 +1230,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2705012000"
   },
   {
     "id": "tm-sam-fender-2027-los-angeles-vv170z_pgklllved",
@@ -1277,6 +1301,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2705032000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_pGklllvED",
@@ -1289,7 +1320,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-los-angeles-tickets-5-3-2027/event/107681050"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-los-angeles-tickets-5-3-2027/event/107681050",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2705032000"
   },
   {
     "id": "tm-sam-fender-2027-seattle-vvg1hz_pmbc1yg",
@@ -1359,6 +1391,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2705072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pmBC1YG",
@@ -1371,7 +1410,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-seattle-tickets-5-7-2027/event/107681051"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-seattle-tickets-5-7-2027/event/107681051",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2705072000"
   },
   {
     "id": "tm-sam-fender-2027-vancouver-16ozk4ekdza2k2ve",

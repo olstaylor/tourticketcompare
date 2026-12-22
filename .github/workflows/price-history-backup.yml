@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: price-history-backup
@@ -46,17 +46,22 @@ jobs:
       - name: Export price history tables
         run: node scripts/export-price-history.mjs --out "$RUNNER_TEMP/price-history-backup"
 
-      - name: Keep as workflow artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: price-history-backup
-          path: ${{ runner.temp }}/price-history-backup
-          retention-days: 90
-
-      - name: Keep as release assets
+      - name: Upload to private R2 bucket
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_BACKUP_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_BACKUP_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_BUCKET: ttc-price-history-backups
         run: |
-          TAG="price-history-backup-$(date -u +%Y-%m-%d)"
+          set -euo pipefail
+          # Fails the job if the secrets are missing or the upload fails; never falls back to a public copy.
+          : "${AWS_ACCESS_KEY_ID:?R2_BACKUP_ACCESS_KEY_ID secret missing}" "${AWS_SECRET_ACCESS_KEY:?R2_BACKUP_SECRET_ACCESS_KEY secret missing}"
+          EP="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          PREFIX="price-history-backup-$(date -u +%Y-%m-%d)"
           cd "$RUNNER_TEMP/price-history-backup"
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "Price history backup $(date -u +%Y-%m-%d)" --notes "Weekly export of the D1 price history tables. See manifest.json for row counts and checksums." 
-          gh release upload "$TAG" ./*.gz manifest.json --clobber
+          for f in ./*.gz manifest.json; do aws s3 cp "$f" "s3://$R2_BUCKET/$PREFIX/$(basename "$f")" --endpoint-url "$EP"; done
+          # Read back and compare checksums with the local files.
+          mkdir -p "$RUNNER_TEMP/verify"
+          aws s3 cp "s3://$R2_BUCKET/$PREFIX/" "$RUNNER_TEMP/verify/" --recursive --endpoint-url "$EP"
+          for f in ./*.gz manifest.json; do cmp "$f" "$RUNNER_TEMP/verify/$(basename "$f")"; done
           cat manifest.json

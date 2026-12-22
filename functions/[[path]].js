@@ -2890,7 +2890,7 @@ function renderHomepagePriceAnswers(route, catalog, events, env) {
     )
     .filter(Boolean);
   if (!panels.length) return "";
-  return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}</section>`;
+  return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}<p class="muted">${anchor("US concerts this week with listed prices", TICKETS_THIS_WEEK_PATH, "text-link")}</p></section>`;
 }
 
 function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {

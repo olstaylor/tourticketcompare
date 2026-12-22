@@ -19,6 +19,11 @@ export const ISSUE_TITLE = "Bing Webmaster export (last 28 days)";
 const API = "https://ssl.bing.com/webmaster/api.svc/json";
 const DAYS = 28;
 const TOP = 100;
+// Per-page queries: the pages with the most impressions, a few queries each.
+// GetPageQueryStats is one read-only call per page, so the count stays small.
+const PAGE_QUERY_PAGES = 15;
+const PAGE_QUERY_MIN_IMPRESSIONS = 20;
+const PAGE_QUERY_TOP = 10;
 
 export const parseDate = (s) => {
   const m = /\/Date\((-?\d+)/.exec(String(s || ""));
@@ -52,7 +57,21 @@ function table(title, rows) {
   return out.join("\n");
 }
 
-export function render({ queries, pages }, generatedAt = new Date().toISOString()) {
+function pageQueryTables(pageQueries) {
+  const out = [];
+  for (const { page, rows } of pageQueries || []) {
+    const top = rows.slice(0, PAGE_QUERY_TOP);
+    if (!top.length) continue;
+    out.push(`### ${cell(page)}`, "", "| Clicks | Impressions | Avg position | Query |", "|---:|---:|---:|---|");
+    for (const r of top) out.push(`| ${r.clicks} | ${r.impressions} | ${r.position.toFixed(1)} | ${cell(r.key)} |`);
+    out.push("");
+  }
+  return out.length
+    ? [`## Queries per page (top ${PAGE_QUERY_PAGES} pages by impressions, ${PAGE_QUERY_MIN_IMPRESSIONS}+ impressions)`, "", ...out].join("\n")
+    : "";
+}
+
+export function render({ queries, pages, pageQueries = [] }, generatedAt = new Date().toISOString()) {
   const sum = (rows, k) => rows.reduce((s, r) => s + r[k], 0);
   return [
     `# ${ISSUE_TITLE}`,
@@ -64,13 +83,15 @@ export function render({ queries, pages }, generatedAt = new Date().toISOString(
     table("Pages", pages),
     "",
     table("Queries", queries),
+    "",
+    pageQueryTables(pageQueries),
     ""
   ].join("\n");
 }
 
-async function call(method, key, fetchImpl = globalThis.fetch) {
+async function call(method, key, fetchImpl = globalThis.fetch, extra = "") {
   // The key travels in the query string; never print the URL.
-  const url = `${API}/${method}?apikey=${encodeURIComponent(key)}&siteUrl=${encodeURIComponent(SITE)}`;
+  const url = `${API}/${method}?apikey=${encodeURIComponent(key)}&siteUrl=${encodeURIComponent(SITE)}${extra}`;
   const res = await fetchImpl(url, { headers: { Accept: "application/json" } });
   if (!res.ok) throw new Error(`Bing ${method} returned ${res.status}`);
   const body = await res.json();
@@ -80,7 +101,22 @@ async function call(method, key, fetchImpl = globalThis.fetch) {
 
 export async function fetchBing(key, fetchImpl, now = new Date()) {
   const [q, p] = [await call("GetQueryStats", key, fetchImpl), await call("GetPageStats", key, fetchImpl)];
-  return { queries: aggregate(q, "Query", now), pages: aggregate(p, "Query", now) };
+  const queries = aggregate(q, "Query", now);
+  const pages = aggregate(p, "Query", now);
+  // One page failing must not lose the rest of the export: skip it and go on.
+  const pageQueries = [];
+  const targets = pages.filter((row) => row.impressions >= PAGE_QUERY_MIN_IMPRESSIONS)
+    .sort((a, b) => b.impressions - a.impressions || b.clicks - a.clicks)
+    .slice(0, PAGE_QUERY_PAGES);
+  for (const { key: page } of targets) {
+    try {
+      const rows = await call("GetPageQueryStats", key, fetchImpl, `&page=${encodeURIComponent(page)}`);
+      pageQueries.push({ page, rows: aggregate(rows, "Query", now) });
+    } catch {
+      // read-only extra; the page and query tables above are the contract
+    }
+  }
+  return { queries, pages, pageQueries };
 }
 
 async function selfTest() {
@@ -105,6 +141,22 @@ async function selfTest() {
   }, now);
   assert.ok(seen[0].includes("GetQueryStats") && seen[1].includes("GetPageStats"));
   assert.equal(out.queries.length, 2);
+  // Per-page queries: only pages with enough impressions, one read-only call each, key never in output.
+  assert.ok(seen.slice(2).every((url) => url.includes("GetPageQueryStats") && url.includes("&page=")), "per-page calls use GetPageQueryStats");
+  assert.equal(seen.length, 2 + out.pageQueries.length, "one call per qualifying page");
+  assert.ok(out.pageQueries.length >= 1 && out.pageQueries.every((entry) => entry.rows.length >= 1));
+  const withPages = render(out, "t");
+  assert.ok(withPages.includes("## Queries per page") && !withPages.includes("SECRETKEY"));
+  assert.ok(!render({ queries: agg, pages: agg }, "t").includes("## Queries per page"), "no section without per-page data");
+  // A failing per-page call is skipped, not fatal.
+  let n = 0;
+  const partial = await fetchBing("SECRETKEY", async () => {
+    n += 1;
+    if (n > 2) return { ok: false, status: 500 };
+    return { ok: true, status: 200, json: async () => ({ d: rows }) };
+  }, now);
+  assert.equal(partial.pageQueries.length, 0, "per-page failures are skipped");
+  assert.equal(partial.queries.length, 2);
   await assert.rejects(() => fetchBing("SECRETKEY", async () => ({ ok: false, status: 401 }), now), (e) => !e.message.includes("SECRETKEY") && /401/.test(e.message));
   console.log("export-bing-webmaster: ok");
 }

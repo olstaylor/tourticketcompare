@@ -996,6 +996,18 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(/from US\$182\.00 at StubHub International \(price before fees\)/.test(stubhub.description), `a StubHub price in a city snippet says it is before fees (got ${stubhub.description})`);
 }
 
+// ── city page: one summary line, and closed phone rows can show the lowest price ──
+{
+  const page = await render(`/cities/${RUN_CITY_SLUG}`);
+  assert(/<p class="location-summary">3 upcoming shows in Springfield, United States: 1 artist at 1 venue, [^<]+\.<\/p>/.test(page.main), "the city page opens with its one summary sentence under the title, not stat boxes");
+  assert(text(page.main).split("3 upcoming shows").length === 2, "the summary sentence is said once, not again below the dates");
+  assert(!/class="glance"/.test(page.main), "the city page no longer renders stat boxes");
+  const groupCards = page.main.slice(page.main.indexOf("data-show-group"));
+  assert(/<p class="provider-cta-lowest"><strong>Lowest listed: USD\s[\d.,]+<\/strong>/.test(groupCards), "a city date priced by two sellers carries the shared lowest-listed line that the phone row reads");
+  assert(/\/artist-board\.js/.test(page.html), "the city page loads the board script that builds the closed rows");
+  assert(!/class="glance"/.test((await render(`/cities/${RUN_CITY_SLUG}`, { withDb: false })).main), "the summary line does not depend on prices");
+}
+
 // ── the artist page snippet quotes its next date, never a tour-wide minimum ──
 {
   const ARTIST_PATH = `/artists/${ARTIST.slug}`;

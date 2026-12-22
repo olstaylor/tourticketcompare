@@ -412,3 +412,17 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
     @keyframes ttc-artist-entry { from { opacity: 0.25; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
   }
 }
+
+/* Homepage "Next <artist> date" panels hold one row, so the Date / Starting price / Ticket links header row is
+   hidden from view (still read by screen readers); the row labels itself. */
+.ttc-home .home-next-dates .price-answer-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

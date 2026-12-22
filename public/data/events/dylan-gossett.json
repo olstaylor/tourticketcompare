@@ -2742,7 +2742,7 @@
     "ticketmaster_event_id": "1F006566D2497950",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dylan-gossett-nottingham-20-05-2027/event/1F006566D2497950",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dylan-gossett-tickets-nottingham-rock-city-7-6-2027/production/7839522",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dylan-gossett-nottingham-20-05-2027/event/1F006566D2497950",
     "last_verified_at": "2026-11-13",
@@ -2764,11 +2764,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7839522,
+        "url": "https://www.vividseats.com/dylan-gossett-tickets-nottingham-rock-city-7-6-2027/production/7839522",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2800,7 +2800,7 @@
     "ticketmaster_event_id": "3E00656998573CA9",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dylan-gossett-bournemouth-05-07-2027/event/3E00656998573CA9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dylan-gossett-tickets-bournemouth-o2-academy-bournemouth-7-5-2027/production/7839388",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dylan-gossett-bournemouth-05-07-2027/event/3E00656998573CA9",
     "last_verified_at": "2026-11-13",
@@ -2822,11 +2822,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7839388,
+        "url": "https://www.vividseats.com/dylan-gossett-tickets-bournemouth-o2-academy-bournemouth-7-5-2027/production/7839388",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

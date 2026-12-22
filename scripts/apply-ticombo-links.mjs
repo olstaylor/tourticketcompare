@@ -51,9 +51,32 @@ export function destinationOf(deepLink) {
   } catch { return ""; }
 }
 
+// Pages that sell something other than one seat at one show: multi-day tickets,
+// weekend or festival passes, packages, VIP/hotel/parking bundles. A single
+// performance's record must never lead to one of these (Codex finding, 2026-12-22).
+export const NOT_A_SINGLE_SHOW = /\b(\d+|two|three|multi)[\s-]*(day|days|night|nights|show|shows|date|dates|event|events)\b|\b(weekend|pass|passes|package|packages|bundle|vip|hotel|parking|camping|season|combo|combined|add[- ]?on|upgrade|lounge|suite|hospitality|meet|experience|premium|travel|flight|shuttle|festival)\b/i;
+
+export function isSingleShowListing(record) {
+  const slug = String(record?.deep_link || "").replace(/^.*\//, "");
+  return !NOT_A_SINGLE_SHOW.test([record?.event_name, record?.event_full_name, decodeURIComponent(slug).replace(/-/g, " ")].join(" "));
+}
+
+const REQUIRED_COLUMNS = ["event_id", "event_name", "category", "venue_name", "venue_city", "deep_link", "event_start_date"];
+
+// An access-denied page, a login page or a truncated download must stop the run
+// before it can look like "no links match" and delete every stored link.
+export function validateFeedRecords(records) {
+  const columns = Object.keys(records?.[0] || {});
+  const missing = REQUIRED_COLUMNS.filter((c) => !columns.includes(c));
+  if (missing.length) throw new Error(`Feed is not the Ticombo product feed: missing columns ${missing.join(", ")}. Nothing was changed.`);
+  const usable = feedRowsToListings(records).length;
+  if (usable < 100) throw new Error(`Feed has only ${usable} usable music listings (expected thousands). Nothing was changed.`);
+  return usable;
+}
+
 export function feedRowsToListings(records) {
   return records
-    .filter((r) => r.category === "music")
+    .filter((r) => r.category === "music" && isSingleShowListing(r))
     .map((r) => ({ id: r.event_id, name: r.event_name, venue: r.venue_name, city: r.venue_city, date: String(r.event_start_date || "").slice(0, 10), start: String(r.event_start_date || "").slice(0, 16), url: destinationOf(r.deep_link) }))
     .filter((r) => r.id && r.url && /^\d{4}-\d{2}-\d{2}$/.test(r.date))
     // Ticombo page addresses end in the local start (yymmddHHMM). When that date
@@ -108,7 +131,12 @@ function selfTest() {
   assert.deepEqual(applyLinks(stale, [], "2026-12-22"), { written: 0, removed: 1 }, "unmatched link is dropped on refresh");
   assert.equal(stale[0].ticombo_url, undefined);
   assert.deepEqual(Object.keys(stale[0].provider_links), ["seatgeek"], "other sellers untouched");
-  return 10;
+  assert.equal(isSingleShowListing({ event_name: "Metallica", event_full_name: "Metallica: Life Burns Faster 2 Day Ticket", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2Fmetallica-life-burns-faster-2-day-ticket-2702042359" }), false, "multi-day ticket rejected");
+  for (const name of ["Taylor Swift VIP Package", "Band Weekend Pass", "Band + Hotel", "Band Parking", "3 Day Pass", "Band Meet & Greet"]) assert.equal(isSingleShowListing({ event_name: name, event_full_name: "", deep_link: "" }), false, `${name} rejected`);
+  assert.equal(isSingleShowListing({ event_name: "Kings of Leon", event_full_name: "Kings of Leon with Band of Horses", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2Fkings-of-leon-2705081900" }), true, "ordinary show kept");
+  assert.throws(() => validateFeedRecords(parseCsv("<html>Access denied</html>")), /not the Ticombo product feed/, "an error page is rejected");
+  assert.throws(() => validateFeedRecords(parseCsv("event_id,event_name,category,venue_name,venue_city,deep_link,event_start_date\n")), /Nothing was changed/, "an empty feed is rejected");
+  return 17;
 }
 
 async function main() {
@@ -120,11 +148,17 @@ async function main() {
   const events = await read("public/data/events.json");
   const registryPayload = await read("data/provider-identities.json");
   const artists = await read("public/data/artists.json");
-  const listings = feedRowsToListings(parseCsv(await fs.readFile(feedPath, "utf8")));
+  const records = parseCsv(await fs.readFile(feedPath, "utf8"));
+  validateFeedRecords(records);
+  const listings = feedRowsToListings(records);
   const result = matchFeed({ rows: listings, events, registry: Array.isArray(registryPayload) ? registryPayload : registryPayload?.artists, artists, allowedHosts: ["ticombo.com"] });
   const usAdds = result.outcomes.filter((o) => o.action === "add" && isUs(events.find((e) => e.id === o.id)));
   console.log(`${listings.length} music listings; ${result.eventsChecked} events checked; ${result.wouldAdd} exact matches (${usAdds.length} US); ${result.ambiguous} ambiguous skipped.`);
   if (!args.includes("--apply")) return console.log("Dry run. Re-run with --apply to write public/data/events.json.");
+  const existing = events.filter((e) => e.ticombo_url).length;
+  if (existing >= 20 && usAdds.length < existing / 2 && !args.includes("--allow-shrink")) {
+    throw new Error(`This would cut Ticombo links from ${existing} to ${usAdds.length}. Check the feed, then re-run with --allow-shrink if that is right. Nothing was changed.`);
+  }
   const today = new Date().toISOString().slice(0, 10);
   const { written, removed } = applyLinks(events, result.outcomes, today);
   await fs.writeFile(path.join(ROOT, "public/data/events.json"), JSON.stringify(events, null, 2) + "\n");

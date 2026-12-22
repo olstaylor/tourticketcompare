@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { eventPublishableLaneSlugs } from '../functions/[[path]].js';
+import { NOT_A_SINGLE_SHOW } from './apply-ticombo-links.mjs';
+import { PROVIDER_LANES, providerConfiguredTest } from './lib/event-link-coverage.mjs';
 
 const events = JSON.parse(readFileSync(new URL('../public/data/events.json', import.meta.url), 'utf8'));
 const withTicombo = events.filter((e) => e.ticombo_url && e.provider_links?.ticombo?.verified === true);
@@ -44,4 +46,20 @@ test('unverified provenance or a non-event URL never shows a button', () => {
   const e = upcoming[0];
   assert.ok(!eventPublishableLaneSlugs({ ...e, provider_links: { ...e.provider_links, ticombo: { ...e.provider_links.ticombo, verified: false } } }, ON).includes('ticombo'));
   assert.ok(!eventPublishableLaneSlugs({ ...e, ticombo_url: 'https://www.ticombo.com/en' }, ON).includes('ticombo'));
+});
+
+test('data: no link goes to a multi-day ticket, pass, package or bundle page', () => {
+  for (const e of withTicombo) {
+    const slug = e.ticombo_url.split('/').pop().replace(/-/g, ' ');
+    assert.ok(!NOT_A_SINGLE_SHOW.test(slug), `${e.id} links to ${e.ticombo_url}`);
+  }
+});
+
+test('coverage mirror: the Ticombo lane needs the same flag and camref as the renderer', () => {
+  assert.ok(PROVIDER_LANES.some((lane) => lane.slug === 'ticombo'));
+  const configured = providerConfiguredTest({ providers: [{ slug: 'ticombo', public_enabled: true }] }, {});
+  assert.equal(configured('ticombo'), false);
+  assert.equal(providerConfiguredTest({ providers: [{ slug: 'ticombo', public_enabled: true }] }, { TICOMBO_PUBLIC_ENABLED: 'true' })('ticombo'), false);
+  assert.equal(providerConfiguredTest({ providers: [{ slug: 'ticombo', public_enabled: true }] }, { TICOMBO_CAMREF: '1011l6yNFK' })('ticombo'), false);
+  assert.equal(providerConfiguredTest({ providers: [{ slug: 'ticombo', public_enabled: true }] }, { TICOMBO_PUBLIC_ENABLED: 'true', TICOMBO_CAMREF: '1011l6yNFK' })('ticombo'), true);
 });

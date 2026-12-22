@@ -76,8 +76,8 @@ export function summarize({ clicks, conversions, camref }) {
 export function toMarkdown({ since, until, camref, summary }) {
   const lines = [`# Partnerize check (${since} to ${until} UTC)`, "", `Campaign ${camref}: **${summary.target.clicks} click(s)**, ${summary.target.withPubref} carrying our click id (publisher reference).`];
   if (summary.target.times.length) lines.push("", `Click times (UTC): ${[...summary.target.times].sort().slice(0, 50).join(", ")}`);
-  lines.push("", "## Clicks by campaign", "", "| Campaign | Clicks |", "|---|---|");
-  for (const [id, row] of [...summary.byCampaign].sort((a, b) => b[1].clicks - a[1].clicks)) lines.push(`| ${id} | ${row.clicks} |`);
+  lines.push("", "## Clicks by campaign", "", "| Campaign | Clicks | Click times (UTC, up to 20) |", "|---|---|---|");
+  for (const [id, row] of [...summary.byCampaign].sort((a, b) => b[1].clicks - a[1].clicks)) lines.push(`| ${id} | ${row.clicks} | ${[...row.times].sort().slice(0, 20).join(", ")} |`);
   lines.push("", "## Conversions by campaign", "", "| Campaign | Conversions | Statuses |", "|---|---|---|");
   if (!summary.convByCampaign.size) lines.push("| none | 0 | |");
   for (const [id, row] of summary.convByCampaign) lines.push(`| ${id} | ${row.total} | ${Object.entries(row.statuses).map(([k, v]) => `${k}: ${v}`).join(", ")} |`);

@@ -40,7 +40,16 @@ export function parseTopics(text) {
   });
 }
 
-async function readD1(sql) {
+// One retry: the read is free and the database sometimes times out.
+async function readD1(sql, tries = 2) {
+  try { return await readOnce(sql); }
+  catch (error) {
+    if (tries > 1) { await new Promise((resolve) => setTimeout(resolve, 5000)); return readD1(sql, tries - 1); }
+    throw new Error(`database read failed: ${String(error.stderr || error.message).replace(/\s+/g, ' ').slice(0, 300)}`);
+  }
+}
+
+async function readOnce(sql) {
   const { stdout } = await promisify(execFile)('npx', buildD1ReadArgs({ database: 'tourticketcompare-demand', remote: true, statements: [{ sql }] }),
     { cwd: ROOT, maxBuffer: 20 * 1024 * 1024, timeout: 90000 });
   const parsed = JSON.parse(stdout);
@@ -65,7 +74,11 @@ export async function draftRun({ mode, source, topics = [], interest = new Map()
   for (const topic of wanted) {
     const input = { ...topic, source, now, clickers: interest.get(topic.artistSlug) || 0 };
     let decision = considerTopic({ ...input, rows: [] });
-    if (!decision.go && !decision.answeredBy && QUESTIONS[topic.question].evidence) decision = considerTopic({ ...input, rows: await read(topic.artistSlug) });
+    if (!decision.go && !decision.answeredBy && QUESTIONS[topic.question].evidence) {
+      // One unreadable artist is refused, not a reason to stop the whole run.
+      try { decision = considerTopic({ ...input, rows: await read(topic.artistSlug) }); }
+      catch (error) { decision = { ...decision, reason: `the price history could not be read (${error.message})` }; }
+    }
     decisions.push({ ...decision, input });
   }
   const report = { mode, decisions: decisions.map(({ topic, ask, go, reason }) => ({ topic, ask, go, ...(reason ? { reason } : {}) })), drafts: [], costUsd: 0 };

@@ -4776,7 +4776,7 @@ function renderLocationGuideLinks() {
 // commission line and the "About prices, seller order & affiliate links" fold sit
 // directly under the list, as on the show page (2026-12-22, agreed with the
 // coordinator). Wording for the commission line is shared with the show page.
-const LOCATION_COMMISSION_LINE = "We may earn commission if you buy through these links.";
+const LOCATION_COMMISSION_LINE = "TourTicketCompare may earn a commission if you buy through these links.";
 function renderLocationPriceSummaryHtml() {
   return `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>`;
 }

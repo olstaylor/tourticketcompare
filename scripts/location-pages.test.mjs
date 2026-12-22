@@ -445,7 +445,7 @@ for (const [label, page] of [["city", cityPage], ["venue", venuePage]]) {
   const moneyAt = page.main.indexOf("About prices, seller order");
   assert(moneyAt > firstCardAt && moneyAt < notesAt, `${label} page states how the site makes money directly under the date list`);
   assert(page.main.includes("Starting prices only. Seats and fees vary") && page.main.indexOf("Starting prices only. Seats and fees vary") < firstCardAt, `${label} page keeps the price caveat above the first date`);
-  assert(page.main.includes("We may earn commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
+  assert(page.main.includes("TourTicketCompare may earn a commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
   assert(occurrences(page.main, "About prices, seller order") === 1, `${label} page states how the site makes money once`);
   assert(page.main.includes("<h2>Upcoming dates</h2>"), `${label} page's board heading does not repeat the page title`);
 }

@@ -44,7 +44,19 @@ export function ndjson(rows) {
 
 async function d1(sql, options, runner) {
   const args = ["wrangler", "d1", "execute", options.database, "--remote", "--json", "--command", sql];
-  const { stdout } = await (runner ? runner(args) : execFileAsync("npx", args, { maxBuffer: 64 * 1024 * 1024 }));
+  // D1 answers "overloaded" (code 7429) when other jobs burst within a 10 s window:
+  // wait and retry, since the export is read-only and safe to repeat.
+  let stdout;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      ({ stdout } = await (runner ? runner(args) : execFileAsync("npx", args, { maxBuffer: 64 * 1024 * 1024 })));
+      break;
+    } catch (error) {
+      const overloaded = /7429|overloaded/i.test(`${error?.stdout || ""}${error?.stderr || ""}${error?.message || ""}`);
+      if (!overloaded || attempt >= 6) throw error;
+      await new Promise((resolve) => setTimeout(resolve, options.retryDelayMs ?? 15000 * (attempt + 1)));
+    }
+  }
   const root = JSON.parse(stdout);
   return (Array.isArray(root) ? root[0] : root)?.results || [];
 }

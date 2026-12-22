@@ -145,7 +145,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "**Short answer:** Vivid Seats isn't owned by Ticketmaster, and neither is better for every event. Ticketmaster is often the official primary seller and also lists labelled resale tickets. Vivid Seats is a resale marketplace. For an official on-sale, start with the seller named by the artist, venue or promoter. For resale, compare the exact event, ticket type, quantity, seats, full total, delivery and buyer protection."
+        "content": "**Short answer:** Vivid Seats isn't owned by Ticketmaster, and neither is better for every event. Ticketmaster is often the official primary seller and also lists labelled resale tickets. Vivid Seats is a resale marketplace. For an official on-sale, start with the seller named by the artist, venue or promoter. For resale, compare the exact event, ticket type, quantity, seats, full total, delivery and buyer protection.\n\n**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked."
       },
       {
         "type": "section",
@@ -551,7 +551,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "**Short answer:** they are not the same kind of seller, so \"which is cheaper\" is rarely the useful question. Ticketmaster is the official primary ticketing provider for a great many events, and also lists labelled third-party resale. TicketNetwork is a resale marketplace: it does not issue the tickets itself, it hosts listings from professional ticket-selling companies and other trusted sellers.\n\nThat difference decides what you should check, what protects you, and whether the two prices in front of you describe the same ticket at all."
+        "content": "**Short answer:** they are not the same kind of seller, so \"which is cheaper\" is rarely the useful question. Ticketmaster is the official primary ticketing provider for a great many events, and also lists labelled third-party resale. TicketNetwork is a resale marketplace: it does not issue the tickets itself, it hosts listings from professional ticket-selling companies and other trusted sellers.\n\n**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.\n\nThat difference decides what you should check, what protects you, and whether the two prices in front of you describe the same ticket at all."
       },
       {
         "type": "section",
@@ -985,6 +985,11 @@
       },
       {
         "type": "section",
+        "title": "What TourTicketCompare's daily price record shows",
+        "content": "TourTicketCompare records the lowest listed price each day on Vivid Seats, TicketNetwork and StubHub International. For US shows with at least 30 days of prices between 1 September and 2 November 2026 (1,195, 1,233 and 533 shows on the three sites), the lowest listing was unchanged from one day to the next on 63% to 71% of days. Yet at 47% to 68% of shows it jumped or fell by a fifth or more overnight at least once, so a stable price is the usual day but not a safe assumption. The [full breakdown by site](/blog/how-often-do-resale-ticket-prices-change) lists each table and its limits.\n\nMonth to month, the [December 2026 US Tour Price Index](/blog/tour-price-index-december-2026) found that the typical date across 2,138 dates on 124 tours had a lowest listed price 3.3% lower than a month earlier, with 1,202 dates lower, 547 higher and 389 about the same. These are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show."
+      },
+      {
+        "type": "section",
         "title": "A cheaper price is not always the better ticket",
         "content": "Price is only one part of the offer. A lower total can come with terms that do not suit you, so before paying, confirm:\n\n- How the ticket is delivered, and when it becomes transferable.\n- Whether the ticket type has transfer, resale, or entry restrictions.\n- What the provider does if the show is postponed, moved, or cancelled.\n- What refund or credit terms apply to your exact order.\n\nIf any of those terms is unclear, slow down before you enter payment details."
       },
@@ -1037,7 +1042,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "Ticketmaster and StubHub can turn up in the same ticket search, but they usually mean different buying paths. Ticketmaster handles a lot of official primary ticketing, along with some official resale. StubHub is a resale marketplace, where sellers list tickets under the marketplace's rules. Neither is cheaper or safer every time; the comparison only works for a specific event and seat."
+        "content": "Ticketmaster and StubHub can turn up in the same ticket search, but they usually mean different buying paths. Ticketmaster handles a lot of official primary ticketing, along with some official resale. StubHub is a resale marketplace, where sellers list tickets under the marketplace's rules. Neither is cheaper or safer every time; the comparison only works for a specific event and seat.\n\n**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked."
       },
       {
         "type": "section",
@@ -1325,7 +1330,7 @@
       {
         "type": "section",
         "title": "Why you can't time the price",
-        "content": "\"Prices always drop the week before.\" \"Weeknights are cheaper.\" Resale doesn't follow rules like these. Two dates on the same tour can behave completely differently, depending on the venue, demand, the seat map and how many sellers are holding tickets.\n\nWaiting does lower the total on some listings. On others it leaves you with worse seats, a tighter delivery window, or a higher price than the one you passed on. Because you can't know which way it will go, the listing you can see now (its seats, total and terms) is better evidence than any general pattern."
+        "content": "\"Prices always drop the week before.\" \"Weeknights are cheaper.\" Resale doesn't follow rules like these. Two dates on the same tour can behave completely differently, depending on the venue, demand, the seat map and how many sellers are holding tickets.\n\nTourTicketCompare's own record shows the same split. Across 1,177 US concerts tracked between late July and mid-December 2026, the lowest listed resale price the day before the show was lower than a week earlier at 57% of them and higher at 34%. The [final-week study](/blog/do-concert-ticket-prices-drop-in-the-last-week) gives the sample, the sites and the limits.\n\nWaiting does lower the total on some listings. On others it leaves you with worse seats, a tighter delivery window, or a higher price than the one you passed on. Because you can't know which way it will go, the listing you can see now (its seats, total and terms) is better evidence than any general pattern."
       },
       {
         "type": "section",
@@ -1587,7 +1592,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "**Short answer:** SeatGeek and StubHub are separate companies, and neither is cheaper or safer for every event. StubHub is a resale marketplace. SeatGeek is also a resale marketplace, and for some leagues and venues it is the primary ticketing platform as well. Both publish a buyer guarantee that covers late, invalid or wrong tickets and events that are cancelled and not rescheduled. The useful comparison is the same ticket, for the same date, at the complete current total on each site."
+        "content": "**Short answer:** SeatGeek and StubHub are separate companies, and neither is cheaper or safer for every event. StubHub is a resale marketplace. SeatGeek is also a resale marketplace, and for some leagues and venues it is the primary ticketing platform as well. Both publish a buyer guarantee that covers late, invalid or wrong tickets and events that are cancelled and not rescheduled. The useful comparison is the same ticket, for the same date, at the complete current total on each site.\n\n**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked."
       },
       {
         "type": "section",
@@ -1808,7 +1813,7 @@
     "sections": [
       {
         "type": "intro",
-        "content": "**Short answer:** Vivid Seats and StubHub do the same basic job. Both are resale marketplaces where independent sellers set the price, and neither is the official seller for a concert. Both publish a buyer guarantee covering tickets that arrive late or do not get you in, and both refund in some form when a show is cancelled and not rescheduled. Which one is lower for your show depends on the individual listings, so compare the same seats at the full order total on both."
+        "content": "**Short answer:** Vivid Seats and StubHub do the same basic job. Both are resale marketplaces where independent sellers set the price, and neither is the official seller for a concert. Both publish a buyer guarantee covering tickets that arrive late or do not get you in, and both refund in some form when a show is cancelled and not rescheduled. Which one is lower for your show depends on the individual listings, so compare the same seats at the full order total on both.\n\n**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked."
       },
       {
         "type": "section",

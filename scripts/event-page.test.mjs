@@ -301,7 +301,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/Cheapest listed price for this date/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
   const sentence = meta(page.html, /(<p class="lead event-price-sentence"[\s\S]*?<\/p>)/);
   assert(sentence && /lowest listed starting price we have is USD\s+182/.test(text(sentence)) && /Vivid Seats/.test(text(sentence)) && /checked .* UTC/.test(text(sentence)) && !/cheapest|save/i.test(text(sentence)), `a priced date states one dated, attributed price in plain words (got ${text(sentence || "").slice(0, 200)})`);
-  assert(mainOf(page.html).indexOf("event-price-sentence") < mainOf(page.html).indexOf("eventAnswerTitle"), "the plain price sentence comes before the answer table");
+  assert(mainOf(page.html).indexOf("event-price-sentence") > mainOf(page.html).indexOf("eventAnswerTitle"), "the plain price sentence sits under the seller buttons, not above them");
   const answerOut = [...answer.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
   assert(answerOut.length === 1 && answerOut[0].includes("ctaLocation=event_answer"), "the answer has one ticket button, reported as event_answer");
   assert(CTA_LOCATIONS.includes("event_answer"), "event_answer is in the allowlist, or /api/out discards it");

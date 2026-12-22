@@ -81,7 +81,7 @@ const ALLOWED_KEYS = new Set([
 const REQUIRED_KEYS = ["title", "description", "summary", "date"];
 const ALLOWED_STATUS = new Set(["published", "draft"]);
 // `review: automated` marks a post that went live through a gated automated
-// check with no person reading it first, so it carries no "Reviewed by" credit.
+// check with no person reading it first. Every post carries "Published by Ollie Taylor, founder"; none carries "Reviewed by".
 // Omit the key for a post a person reviewed.
 const ALLOWED_REVIEW = new Set(["automated"]);
 // Posts are credited to the site. The `author` front-matter key is still
@@ -194,7 +194,7 @@ function validatePost(post, context) {
 
   if (!post.sections.length) problems.push(`${where}: the post body is empty`);
   // Owner direction 2026-09-24: bylines credit the site; since 2026-10-23 the
-  // renderer adds "Reviewed by Ollie Taylor". See docs/CONTENT_RULES.md.
+  // renderer adds "Published by Ollie Taylor, founder". See docs/CONTENT_RULES.md.
   if (post.review && !ALLOWED_REVIEW.has(post.review)) {
     problems.push(`${where}: "review" must be "automated" or omitted (got "${post.review}")`);
   }

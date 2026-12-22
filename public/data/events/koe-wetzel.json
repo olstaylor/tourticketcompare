@@ -619,7 +619,7 @@
         "event_id": "8353314",
         "url": "https://www.ticketnetwork.com/en/p/8353314",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -677,11 +677,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8434290",
+        "url": "https://www.ticketnetwork.com/en/p/8434290",
+        "verified": true,
+        "last_verified_at": "2026-12-21",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7zjf",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8434290"
   },
   {
     "id": "tm-koe-wetzel-2027-north-platte-z7r9jz1aak74m",
@@ -788,7 +796,7 @@
         "event_id": "8399824",
         "url": "https://www.ticketnetwork.com/en/p/8399824",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },

@@ -51,6 +51,8 @@ On TourTicketCompare, the resale buttons for Vivid Seats, TicketNetwork and Stub
 
 "Prices always drop the week before." "Weeknights are cheaper." Resale doesn't follow rules like these. Two dates on the same tour can behave completely differently, depending on the venue, demand, the seat map and how many sellers are holding tickets.
 
+TourTicketCompare's own record shows the same split. Across 1,177 US concerts tracked between late July and mid-December 2026, the lowest listed resale price the day before the show was lower than a week earlier at 57% of them and higher at 34%. The [final-week study](/blog/do-concert-ticket-prices-drop-in-the-last-week) gives the sample, the sites and the limits.
+
 Waiting does lower the total on some listings. On others it leaves you with worse seats, a tighter delivery window, or a higher price than the one you passed on. Because you can't know which way it will go, the listing you can see now (its seats, total and terms) is better evidence than any general pattern.
 
 ## Judging whether a listing is worth it

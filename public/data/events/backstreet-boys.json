@@ -58,14 +58,14 @@
         "event_id": "107524102",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-26-2026/event/107524102",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8223803",
         "url": "https://www.ticketnetwork.com/en/p/8223803",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -97,7 +97,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-27-2026/production/7458998",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-27-2026/event/170064FFDAFD8BF9",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -140,27 +140,20 @@
         "event_id": "107524103",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-27-2026/event/107524103",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8223802",
         "url": "https://www.ticketnetwork.com/en/p/8223802",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AYv0G62TQTbRy",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-21T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8223802/Backstreet-Boys-tickets-Sun-Dec-27-2026-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-27-2026/event/107524103",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8223802",
@@ -229,14 +222,14 @@
         "event_id": "107484115",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-31-2026/event/107484115",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8194445",
         "url": "https://www.ticketnetwork.com/en/p/8194445",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -318,14 +311,14 @@
         "event_id": "107484116",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-1-2027/event/107484116",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8194446",
         "url": "https://www.ticketnetwork.com/en/p/8194446",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -407,14 +400,14 @@
         "event_id": "107484117",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-2-2027/event/107484117",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8194447",
         "url": "https://www.ticketnetwork.com/en/p/8194447",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1398,14 +1391,14 @@
         "event_id": "107677322",
         "url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-29-2026/event/107677322",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8330023",
         "url": "https://www.ticketnetwork.com/en/p/8330023",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1480,7 +1473,7 @@
         "event_id": "8392537",
         "url": "https://www.ticketnetwork.com/en/p/8392537",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1558,7 +1551,7 @@
         "event_id": "8392538",
         "url": "https://www.ticketnetwork.com/en/p/8392538",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1572,7 +1565,7 @@
         "event_id": "107685200",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-9-6-2027/event/107685200",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1636,7 +1629,7 @@
         "event_id": "8392539",
         "url": "https://www.ticketnetwork.com/en/p/8392539",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1650,7 +1643,7 @@
         "event_id": "107685201",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-11-6-2027/event/107685201",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1714,7 +1707,7 @@
         "event_id": "8392540",
         "url": "https://www.ticketnetwork.com/en/p/8392540",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1728,7 +1721,7 @@
         "event_id": "107685202",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-12-6-2027/event/107685202",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1792,14 +1785,14 @@
         "event_id": "8397280",
         "url": "https://www.ticketnetwork.com/en/p/8397280",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685206",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-vienna-ernst-happel-stadium-24-6-2027/event/107685206",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1873,14 +1866,14 @@
         "event_id": "8397281",
         "url": "https://www.ticketnetwork.com/en/p/8397281",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686439",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-vienna-ernst-happel-stadium-25-6-2027/event/107686439",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1954,14 +1947,14 @@
         "event_id": "8397285",
         "url": "https://www.ticketnetwork.com/en/p/8397285",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685209",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-2-7-2027/event/107685209",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2035,7 +2028,7 @@
         "event_id": "107685207",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-zurich-stadion-letzigrund-16-7-2027/event/107685207",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2100,14 +2093,14 @@
         "event_id": "8397291",
         "url": "https://www.ticketnetwork.com/en/p/8397291",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685208",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-hamburg-volksparkstadion-hamburg-23-7-2027/event/107685208",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2181,14 +2174,14 @@
         "event_id": "8397292",
         "url": "https://www.ticketnetwork.com/en/p/8397292",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107686441",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-30-7-2027/event/107686441",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2262,14 +2255,14 @@
         "event_id": "8397294",
         "url": "https://www.ticketnetwork.com/en/p/8397294",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685210",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-31-7-2027/event/107685210",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2343,7 +2336,7 @@
         "event_id": "8407185",
         "url": "https://www.ticketnetwork.com/en/p/8407185",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2357,7 +2350,7 @@
         "event_id": "107690838",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-17-4-2027/event/107690838",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2431,7 +2424,7 @@
         "event_id": "8407186",
         "url": "https://www.ticketnetwork.com/en/p/8407186",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2445,7 +2438,7 @@
         "event_id": "107690839",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-18-4-2027/event/107690839",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2519,7 +2512,7 @@
         "event_id": "8397361",
         "url": "https://www.ticketnetwork.com/en/p/8397361",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2533,7 +2526,7 @@
         "event_id": "107690336",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-6-2027/event/107690336",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2597,7 +2590,7 @@
         "event_id": "8397362",
         "url": "https://www.ticketnetwork.com/en/p/8397362",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2611,7 +2604,7 @@
         "event_id": "107690337",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-15-6-2027/event/107690337",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2675,7 +2668,7 @@
         "event_id": "8397363",
         "url": "https://www.ticketnetwork.com/en/p/8397363",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2689,7 +2682,7 @@
         "event_id": "107690338",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-16-6-2027/event/107690338",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2753,7 +2746,7 @@
         "event_id": "8397364",
         "url": "https://www.ticketnetwork.com/en/p/8397364",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2767,7 +2760,7 @@
         "event_id": "107690339",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-18-6-2027/event/107690339",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2838,14 +2831,14 @@
         "event_id": "107689814",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-19-6-2027/event/107689814",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8404104",
         "url": "https://www.ticketnetwork.com/en/p/8404104",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2916,14 +2909,14 @@
         "event_id": "107690879",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-20-6-2027/event/107690879",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8404105",
         "url": "https://www.ticketnetwork.com/en/p/8404105",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2987,14 +2980,14 @@
         "event_id": "107690870",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-3-7-2027/event/107690870",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8411980",
         "url": "https://www.ticketnetwork.com/en/p/8411980",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3068,7 +3061,7 @@
         "event_id": "107690657",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-zurich-stadion-letzigrund-17-7-2027/event/107690657",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3133,7 +3126,7 @@
         "event_id": "8399661",
         "url": "https://www.ticketnetwork.com/en/p/8399661",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3147,7 +3140,7 @@
         "event_id": "107690660",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-hamburg-volksparkstadion-hamburg-24-7-2027/event/107690660",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3214,7 +3207,7 @@
         "event_id": "8399699",
         "url": "https://www.ticketnetwork.com/en/p/8399699",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3228,7 +3221,7 @@
         "event_id": "107690661",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-munich-allianz-arena-1-8-2027/event/107690661",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3295,7 +3288,7 @@
         "event_id": "8411981",
         "url": "https://www.ticketnetwork.com/en/p/8411981",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3309,7 +3302,7 @@
         "event_id": "107691238",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-amsterdam-johan-cruijff-arena-4-7-2027/event/107691238",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3376,7 +3369,7 @@
         "event_id": "8403834",
         "url": "https://www.ticketnetwork.com/en/p/8403834",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3390,7 +3383,7 @@
         "event_id": "107691237",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-hamburg-volksparkstadion-hamburg-25-7-2027/event/107691237",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3457,7 +3450,7 @@
         "event_id": "107691233",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-4-8-2027/event/107691233",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3573,7 +3566,7 @@
         "event_id": "107691235",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-7-8-2027/event/107691235",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3635,7 +3628,7 @@
         "event_id": "8404107",
         "url": "https://www.ticketnetwork.com/en/p/8404107",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3649,7 +3642,7 @@
         "event_id": "107691236",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-8-8-2027/event/107691236",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3713,7 +3706,7 @@
         "event_id": "107689836",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-10-8-2027/event/107689836",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3775,7 +3768,7 @@
         "event_id": "107691250",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-11-8-2027/event/107691250",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3837,7 +3830,7 @@
         "event_id": "107691251",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-8-2027/event/107691251",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3899,7 +3892,7 @@
         "event_id": "107691447",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-20-4-2027/event/107691447",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3971,7 +3964,7 @@
         "event_id": "107691464",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-14-8-2027/event/107691464",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4033,7 +4026,7 @@
         "event_id": "107691465",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-15-8-2027/event/107691465",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4095,7 +4088,7 @@
         "event_id": "107691466",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-17-8-2027/event/107691466",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4157,7 +4150,7 @@
         "event_id": "107689997",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-21-4-2027/event/107689997",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4229,7 +4222,7 @@
         "event_id": "107689998",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-23-4-2027/event/107689998",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4301,7 +4294,7 @@
         "event_id": "107690252",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-24-4-2027/event/107690252",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4373,7 +4366,7 @@
         "event_id": "107692322",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-25-4-2027/event/107692322",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -4445,7 +4438,7 @@
         "event_id": "107691797",
         "url": "https://www.stubhub.ie/backstreet-boys-tickets-vienna-ernst-happel-stadium-26-6-2027/event/107691797",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },

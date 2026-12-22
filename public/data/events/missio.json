@@ -934,7 +934,7 @@
         "event_id": "8200547",
         "url": "https://www.ticketnetwork.com/en/p/8200547",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1003,7 +1003,7 @@
         "event_id": "8200548",
         "url": "https://www.ticketnetwork.com/en/p/8200548",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1072,7 +1072,7 @@
         "event_id": "8200549",
         "url": "https://www.ticketnetwork.com/en/p/8200549",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1098,7 +1098,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/missio-cleveland-ohio-01-17-2027/event/0500650AC74ADF45",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-21",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1141,7 +1141,7 @@
         "event_id": "8200550",
         "url": "https://www.ticketnetwork.com/en/p/8200550",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1151,11 +1151,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8200550/Missio-tickets-Sun-Jan-17-2027-Cambridge-Room-At-The-House-Of-Blues-Cleveland",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8200550",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-08-14T13:00:00Z",
-        "end": "2026-12-21T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-08-14T13:00:00Z",
@@ -1227,7 +1222,7 @@
         "event_id": "8200552",
         "url": "https://www.ticketnetwork.com/en/p/8200552",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1296,7 +1291,7 @@
         "event_id": "8200554",
         "url": "https://www.ticketnetwork.com/en/p/8200554",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1365,7 +1360,7 @@
         "event_id": "8200555",
         "url": "https://www.ticketnetwork.com/en/p/8200555",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1451,7 +1446,7 @@
         "event_id": "8200515",
         "url": "https://www.ticketnetwork.com/en/p/8200515",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1520,7 +1515,7 @@
         "event_id": "8200559",
         "url": "https://www.ticketnetwork.com/en/p/8200559",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1651,7 +1646,7 @@
         "event_id": "8200563",
         "url": "https://www.ticketnetwork.com/en/p/8200563",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1692,7 +1687,7 @@
         "event_id": 18835278,
         "url": "https://seatgeek.com/missio-tickets/dallas-texas-puzzles-deep-ellum-2027-04-08-6-pm/concert/18835278",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1720,7 +1715,7 @@
         "event_id": "8200564",
         "url": "https://www.ticketnetwork.com/en/p/8200564",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1761,7 +1756,7 @@
         "event_id": 18853293,
         "url": "https://seatgeek.com/missio-tickets/san-antonio-texas-the-rock-box-2027-04-09-7-pm/concert/18853293",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1789,7 +1784,7 @@
         "event_id": "8200566",
         "url": "https://www.ticketnetwork.com/en/p/8200566",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1830,7 +1825,7 @@
         "event_id": 18823420,
         "url": "https://seatgeek.com/missio-tickets/austin-texas-come-and-take-it-live-2027-04-10-6-pm/concert/18823420",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1858,7 +1853,7 @@
         "event_id": "8200568",
         "url": "https://www.ticketnetwork.com/en/p/8200568",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },

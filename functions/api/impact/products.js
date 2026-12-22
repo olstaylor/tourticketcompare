@@ -66,9 +66,22 @@ function safeProduct(product) {
 // snapshot client treats every non-2xx as a failure, so behaviour is unchanged.
 const UPSTREAM_FAILURE_STATUS = 424;
 
+// Impact's Catalogs quota is 3,600 requests/hour shared across all catalogs
+// (Impact support, 2026-12-21). Pass its counters through so the snapshot jobs
+// can stop before the limit instead of running into a 429.
 function retryAfterHeaders(response) {
-  const value = response.headers.get("retry-after");
-  return value && /^\d{1,6}$/.test(value.trim()) ? { "Retry-After": value.trim() } : undefined;
+  const out = {};
+  const number = (name) => {
+    const value = response.headers.get(name);
+    return value && /^\d{1,6}$/.test(value.trim()) ? value.trim() : "";
+  };
+  const retryAfter = number("retry-after");
+  const remaining = number("ratelimit-remaining") || number("x-ratelimit-remaining-hour");
+  const reset = number("ratelimit-reset");
+  if (retryAfter) out["Retry-After"] = retryAfter;
+  if (remaining) out["RateLimit-Remaining"] = remaining;
+  if (reset) out["RateLimit-Reset"] = reset;
+  return Object.keys(out).length ? out : undefined;
 }
 
 export async function onRequestGet({ request, env }) {
@@ -148,7 +161,7 @@ export async function onRequestGet({ request, env }) {
       pageSize: payload?.PageSize ?? payload?.["@pagesize"] ?? null,
       total: payload?.Total ?? payload?.["@total"] ?? null,
       products: products.map(safeProduct)
-    });
+    }, 200, retryAfterHeaders(response));
   } catch (error) {
     return json({
       ok: false,

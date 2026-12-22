@@ -2,6 +2,14 @@
   "description": "Owner artist requests (2026-09-24). Add an artist by name and the next daily auto-promote run (auto-promote.yml, 10:45 UTC) captures both provider identities from their APIs, screens it, promotes it and ingests its dates in one auto-merged PR; the same run posts the verdict to the automation:roster-candidates issue. Requests skip the volume thresholds D3/D4 (a named request is the human judgement they stand in for) but never identity (D1), the denylist, music classification (D2), a dead artist page or the title checks (D5). Optional ticketmaster_attraction_id pins the Ticketmaster identity when the name is ambiguous; only use an id copied from Ticketmaster. An entry whose artist is already on the site is ignored, so it is safe to leave entries in place. Validate with `npm run artists:requests:check`. Runbook: docs/ARTIST_INGESTION.md.",
   "requests": [
     {
+      "name": "Widespread Panic",
+      "note": "2026-12-21 Ollie OK (missing-shows pilot): TM on sale, 30-31 Dec Charlotte Bojangles Coliseum (3 listings). Pilot stop rule: review 2 Jan 2027. Screen D6 must find real seller prices or it is not promoted."
+    },
+    {
+      "name": "Alanis Morissette",
+      "note": "2026-12-21 Ollie OK (missing-shows pilot): TM on sale, Las Vegas Fontainebleau 1 Jan and Atlantic City Hard Rock Live 2 Jan. Pilot stop rule: review 2 Jan 2027. Screen D6 must find real seller prices or it is not promoted."
+    },
+    {
       "name": "Maná",
       "note": "2026-10-11 2027 coverage list: 9 upcoming Ticketmaster dates at screen. 2026-11-27 moved up: Latin act, 6 Ticketmaster US dates seen 27 Nov (sales report: Latin acts = 56% of commission). Screen still verifies identity and dates."
     },

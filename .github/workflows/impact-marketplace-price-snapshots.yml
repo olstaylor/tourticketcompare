@@ -124,6 +124,23 @@ jobs:
       IMPACT_STUBHUB_INTERNATIONAL_CAMPAIGN_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_CAMPAIGN_ID }}
       IMPACT_STUBHUB_INTERNATIONAL_CATALOG_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_CATALOG_ID }}
       IMPACT_STUBHUB_INTERNATIONAL_PROGRAM_ID: ${{ secrets.IMPACT_STUBHUB_INTERNATIONAL_PROGRAM_ID }}
+      # Optional bulk catalog feeds (Impact Manage > More > My Products). When a
+      # URL secret is set the lane reads prices from the feed, not the Catalogs
+      # API (3,600 requests/hour); unset or unreachable falls back to the API.
+      IMPACT_FEED_TICKETNETWORK_URL: ${{ secrets.IMPACT_FEED_TICKETNETWORK_URL }}
+      IMPACT_FEED_TICKETNETWORK_USER: ${{ secrets.IMPACT_FEED_TICKETNETWORK_USER }}
+      IMPACT_FEED_TICKETNETWORK_PASS: ${{ secrets.IMPACT_FEED_TICKETNETWORK_PASS }}
+      IMPACT_FEED_STUBHUB_INTERNATIONAL_URL: ${{ secrets.IMPACT_FEED_STUBHUB_INTERNATIONAL_URL }}
+      IMPACT_FEED_STUBHUB_INTERNATIONAL_USER: ${{ secrets.IMPACT_FEED_STUBHUB_INTERNATIONAL_USER }}
+      IMPACT_FEED_STUBHUB_INTERNATIONAL_PASS: ${{ secrets.IMPACT_FEED_STUBHUB_INTERNATIONAL_PASS }}
+      IMPACT_FEED_TN_FTP_HOST: ${{ secrets.IMPACT_FEED_TN_FTP_HOST }}
+      IMPACT_FEED_TN_FTP_USER: ${{ secrets.IMPACT_FEED_TN_FTP_USER }}
+      IMPACT_FEED_TN_FTP_PASS: ${{ secrets.IMPACT_FEED_TN_FTP_PASS }}
+      IMPACT_FEED_TN_FTP_PATH: ${{ secrets.IMPACT_FEED_TN_FTP_PATH }}
+      IMPACT_FEED_SH_FTP_HOST: ${{ secrets.IMPACT_FEED_SH_FTP_HOST }}
+      IMPACT_FEED_SH_FTP_USER: ${{ secrets.IMPACT_FEED_SH_FTP_USER }}
+      IMPACT_FEED_SH_FTP_PASS: ${{ secrets.IMPACT_FEED_SH_FTP_PASS }}
+      IMPACT_FEED_SH_FTP_PATH: ${{ secrets.IMPACT_FEED_SH_FTP_PATH }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
@@ -171,7 +188,8 @@ jobs:
             const targeted = '${{ github.event.schedule }}' === '47 * * * *';
             // A near-showtime lookup may legitimately supply no price. Its
             // checkpoint outcome is evidence; it must never force a price.
-            if ((!targeted && (summary.usable < 1 || summary.written < 1)) || failuresAreUnhealthy(summary) || summary.timing_capture_status === 'failed') {
+            // A lane that stopped at Impact's quota reserve deferred work on purpose.
+            if ((!targeted && !summary.quota_deferred && (summary.usable < 1 || summary.written < 1)) || failuresAreUnhealthy(summary) || summary.timing_capture_status === 'failed') {
               throw new Error(`Unhealthy ${summary.provider} snapshot: usable=${summary.usable}, written=${summary.written}, failed=${summary.failed}`);
             }
           }

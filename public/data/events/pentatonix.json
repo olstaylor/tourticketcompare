@@ -2033,11 +2033,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184448",
-        "url": "https://www.ticketnetwork.com/en/p/8184448",
-        "verified": true,
-        "last_verified_at": "2026-12-20",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8184448",
@@ -2050,7 +2050,7 @@
     "ticketmaster_discovery_event_id": "vvG1IZ_2I-g3fB",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184448",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184448/Pentatonix-tickets-Sun-Dec-20-2026-Viejas-Arena-At-Aztec-Bowl",
     "presales": [
       {
@@ -2117,7 +2117,7 @@
         "event_id": "8184452",
         "url": "https://www.ticketnetwork.com/en/p/8184452",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2131,7 +2131,7 @@
         "event_id": "107469569",
         "url": "https://www.stubhub.ie/pentatonix-inglewood-tickets-12-22-2026/event/107469569",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },

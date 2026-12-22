@@ -40,6 +40,7 @@
 // figures from the answer table would be inconsistent as well as unhelpful.
 
 import { eventLifecycleHeld } from "./_route-indexability.js";
+import { comparablePrice, pickLowestListed } from "./_price-wording.js";
 
 /**
  * @typedef {Object} CityPriceLane
@@ -61,6 +62,9 @@ import { eventLifecycleHeld } from "./_route-indexability.js";
  * @property {string} currency            "" when the row has no eligible lane.
  * @property {CityPriceLane[]} lanes      Eligible lanes only, in ascending price order.
  * @property {CityPriceLane|null} lowest  Same-event lowest. Never cross-event.
+ * @property {CityPriceLane|null} claim   The lane that may be called the lowest once
+ *   StubHub's before-fee price is allowed for (pickLowestListed); null when no seller
+ *   can be named safely. Equals `lowest` when StubHub is not priced on the row.
  * @property {number} comparedCount       lanes.length.
  * @property {boolean} checked            Did the server query this show's lanes?
  */
@@ -116,6 +120,7 @@ export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked } = /** @t
       // The same-event lowest, which is the comparison the provider grants
       // cover. `usable` is in ascending price order, so this is its head.
       lowest: usable.length ? usable[0] : null,
+      claim: usable.length ? pickLowestListed(usable) : null,
       comparedCount: usable.length,
       checked: Boolean(checkedFor(show))
     });
@@ -188,15 +193,19 @@ export function cheapestAcrossDates(rows) {
   /** @type {Map<string, { currency: string, row: CityPriceRow, lane: CityPriceLane, pricedDates: number }>} */
   const byCurrency = new Map();
   for (const row of Array.isArray(rows) ? rows : []) {
-    if (!row?.lowest || !row.checked) continue;
+    // A date whose lowest cannot be named safely (StubHub's before-fee price
+    // against a seller with unknown fees) cannot be called the cheapest.
+    const lane = "claim" in row ? row.claim : row.lowest;
+    if (!lane || !row.checked) continue;
     const pick = byCurrency.get(row.currency);
     if (!pick) {
-      byCurrency.set(row.currency, { currency: row.currency, row, lane: row.lowest, pricedDates: 1 });
+      byCurrency.set(row.currency, { currency: row.currency, row, lane, pricedDates: 1 });
       continue;
     }
     pick.pricedDates += 1;
-    // Strictly lower wins, so a tie keeps the earlier date.
-    if (row.lowest.price < pick.lane.price) Object.assign(pick, { row, lane: row.lowest });
+    // Strictly lower wins, so a tie keeps the earlier date. StubHub is compared
+    // with its fee uplift allowed for; the figure shown stays the listed price.
+    if (comparablePrice(lane.provider, lane.price) < comparablePrice(pick.lane.provider, pick.lane.price)) Object.assign(pick, { row, lane });
   }
   return [...byCurrency.values()]
     .filter((pick) => pick.pricedDates >= 2)

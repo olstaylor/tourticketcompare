@@ -290,7 +290,8 @@ async function main(argv) {
   const today = new Date().toISOString().slice(0, 10);
   const data = { artists, catalog, registry, outSource, allowedHosts };
   const newsHits = await attachTourNews(manifest.artists || []);
-  if (newsHits) console.log(`tour news: ${newsHits} candidate(s) with a fresh tour announcement (ranking tiebreak only)`);
+  const newsRows = (manifest.artists || []).filter((r) => r.tour_news_sources);
+  console.log(`tour news: ${newsHits} candidate(s) with a fresh tour announcement (ranking tiebreak only)${newsRows.length ? `: ${newsRows.map((r) => `${r.slug} (${r.tour_news_sources} feed${r.tour_news_sources > 1 ? "s" : ""})`).join(", ")}` : ""}`);
   const recaptured = new Map();
   for (const row of (manifest.artists || []).filter((r) => !r.exclusion && r.screen?.eligible)) {
     recaptured.set(row.slug, await recaptureById(row));

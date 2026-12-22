@@ -5239,7 +5239,7 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
   );
   const seen = new Set();
   const shows = [];
-  for (const show of publishableFutureShows(events, 5000, Number.isFinite(now) ? now : null)) {
+  for (const show of publishableFutureShows(events, Infinity, Number.isFinite(now) ? now : null)) {
     if (shows.length >= TOURS_HUB_NEXT_MAX) break;
     if (!allowed.has(show.artist_slug) || seen.has(show.artist_slug)) continue;
     if (eventLifecycleHeld(show) || publicOnsalePending(show, clock)) continue;
@@ -5266,13 +5266,13 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
     .join("")}</div></section>`;
 }
 
-function renderComparisonHubArtistCards(catalog, events = []) {
+export function renderComparisonHubArtistCards(catalog, events = []) {
   // One publishable pass shared by every card. Counting per artist re-ran
   // publishableFutureShows over the whole events array once per catalog artist
   // (~1s CPU per request), which tripped Cloudflare's 1102 resource limit and
   // took down concurrent requests on the same isolate.
   const upcomingBySlug = new Map();
-  for (const show of publishableFutureShows(events)) {
+  for (const show of publishableFutureShows(events, Infinity)) {
     upcomingBySlug.set(show.artist_slug, (upcomingBySlug.get(show.artist_slug) || 0) + 1);
   }
   const artists = (catalog.artists || [])

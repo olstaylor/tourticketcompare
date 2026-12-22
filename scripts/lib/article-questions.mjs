@@ -124,7 +124,7 @@ function tally(pairs) {
     fellQuarter: changes.filter((c) => c <= -0.25).length, roseQuarter: changes.filter((c) => c >= 0.25).length };
 }
 const clear = (t) => (t.lower / t.shows >= GATES.clearShare && t.middle < -SAME_BAND ? "lower" : t.higher / t.shows >= GATES.clearShare && t.middle > SAME_BAND ? "higher" : null);
-const splitText = (t) => `${t.lower} of ${t.shows} lower, ${t.higher} higher, ${t.same} about the same; middle change ${t.middleText}`;
+const splitText = (t) => `${t.lower} of ${t.shows} lower, ${t.higher} higher, ${t.same} about the same; typical change ${t.middleText}`;
 
 const refuse = (reason) => ({ refused: reason });
 
@@ -173,19 +173,25 @@ function whichNight(ctx) {
   const other = priced.filter((n) => !/Friday|Saturday/.test(weekday(n.date)));
   const move = tally(both.map((n) => ({ from: n.before.price, to: n.now.price })));
   const name = (n) => dayLabel(n.date);
+  const blocked = blocks.length >= 3 && blocks.every((block) => block.length <= 5);
+  const span = (block) => `${name(block[0])}${block.length > 1 ? ` to ${name(block.at(-1))}` : ""}`;
   const findings = [
     `The lowest-priced night is ${name(low)} at ${usd(low.now.price)}. The dearest is ${name(high)} at ${usd(high.now.price)}, ${(Math.floor((high.now.price / low.now.price) * 10) / 10)} times as much.`,
     `The gap between those two nights is ${usd(high.now.price - low.now.price)} a ticket, or ${usd(2 * (high.now.price - low.now.price))} for two.`,
     `The three lowest-priced nights: ${ranked.slice(0, 3).map((n) => `${name(n)} ${usd(n.now.price)}`).join("; ")}.`,
     `The three dearest nights: ${ranked.slice(-3).reverse().map((n) => `${name(n)} ${usd(n.now.price)}`).join("; ")}.`,
-    ...(blocks.length >= 3 && blocks.every((block) => block.length <= 5) ? [`Middle price by block of nights: ${blocks.map((block) => `${name(block[0])}${block.length > 1 ? ` to ${name(block.at(-1))}` : ""} ${usd(median(block.map((n) => n.now.price)))}`).join("; ")}.`] : []),
-    ...(weekend.length >= 3 && other.length >= 3 ? [`Middle price of the ${weekend.length} Friday and Saturday nights: ${usd(median(weekend.map((n) => n.now.price)))}. Middle price of the ${other.length} other nights: ${usd(median(other.map((n) => n.now.price)))}.`] : []),
+    ...(blocked ? [`Typical price by block of nights: ${blocks.map((block) => `${span(block)} ${usd(median(block.map((n) => n.now.price)))}`).join("; ")}.`] : []),
+    ...(weekend.length >= 3 && other.length >= 3 ? [`Typical price of the ${weekend.length} Friday and Saturday nights: ${usd(median(weekend.map((n) => n.now.price)))}. Typical price of the ${other.length} other nights: ${usd(median(other.map((n) => n.now.price)))}.`] : []),
     ...swaps.map((s) => `Moving from ${name(s.from)} (${usd(s.from.now.price)}) to ${name(s.to)} (${usd(s.to.now.price)}) is ${usd(s.saves)} less a ticket, ${usd(2 * s.saves)} for two.`),
     `The order has held: ${held} of the ${third} lowest-priced nights now were also among the ${third} lowest a month ago.`,
     `Over the last month, night by night: ${splitText(move)}.`
   ];
-  return { subject: `${low.venue}, ${low.city}`, shows: priced, findings,
-    table: ["| Night | Lowest listed now | A month ago |", "|---|---|---|", ...priced.map((n) => `| ${name(n)} | ${usd(n.now.price)} | ${n.before ? usd(n.before.price) : "not recorded"} |`)].join("\n"),
+  const every = priced.map((n) => `| ${name(n)} | ${usd(n.now.price)} | ${n.before ? usd(n.before.price) : "not recorded"} |`);
+  return { subject: `${low.venue}, ${low.city}`, shows: priced, findings, everyDate: every.join("\n"),
+    // The price page already lists every night, so a long run is shown by block.
+    table: (blocked && priced.length > 10
+      ? ["| Nights | Typical price | Lowest-priced night |", "|---|---|---|", ...blocks.map((block) => { const best = [...block].sort((a, b) => a.now.price - b.now.price)[0]; return `| ${span(block)} | ${usd(median(block.map((n) => n.now.price)))} | ${name(best)}, ${usd(best.now.price)} |`; })]
+      : ["| Night | Lowest listed now | A month ago |", "|---|---|---|", ...every]).join("\n"),
     limits: ["It is the same act at the same venue on every night, but the lowest listing can be a different section on each night.", ...(priced.length < nights.length ? [`${nights.length - priced.length} of the ${nights.length} nights had no recent price and are left out.`] : [])] };
 }
 
@@ -213,25 +219,28 @@ function waitOrBuy(ctx) {
   }
   const moves = played.map((s) => ({ ...s, change: s.eve.price - s.month.price })).sort((a, b) => a.change - b.change);
   const example = (s) => `${s.city}, ${dayLabel(s.date)}: ${usd(s.month.price)} a month before, ${usd(s.week.price)} a week before, ${usd(s.eve.price)} the day before`;
-  const fallen = moves.filter((s) => s.change < 0).map((s) => -s.change);
-  const risen = moves.filter((s) => s.change > 0).map((s) => s.change);
+  // The same 2% band as the counts, or the two would disagree about how many rose.
+  const share = (s) => s.change / s.month.price;
+  const fallen = moves.filter((s) => direction(share(s)) === "lower").map((s) => -s.change);
+  const risen = moves.filter((s) => direction(share(s)) === "higher").map((s) => s.change);
   const findings = [
     `Played shows, a month before to the day before: ${splitText(whole)}.`,
     `Played shows, a week before to the day before: ${splitText(lastWeek)}.`,
-    `${fallen.length ? `When waiting a month worked, the middle saving was ${usd(median(fallen))} a ticket (${fallen.length} shows).` : "Waiting a month saved nothing at any show."} ${risen.length ? `When it did not, the middle extra cost was ${usd(median(risen))} (${risen.length} shows).` : "It cost more at no show."}`,
+    `${fallen.length ? `When waiting a month worked, the typical saving was ${usd(median(fallen))} a ticket (${fallen.length} shows).` : "Waiting a month saved more than 2% at no show."} ${risen.length ? `When it did not, the typical extra cost was ${usd(median(risen))} (${risen.length} shows).` : "It cost more than 2% extra at no show."}`,
     `Over that month the price fell by a quarter or more at ${whole.fellQuarter} of ${whole.shows} shows and rose by a quarter or more at ${whole.roseQuarter}.`,
     ...(fallen.length ? [`Biggest fall: ${example(moves[0])}.`] : []),
     ...(risen.length ? [`Biggest rise: ${example(moves.at(-1))}.`] : []),
     ...(recent ? [`Upcoming shows, a month ago to now: ${splitText(recent)}.`] : []),
-    `Upcoming shows with a price: ${upcoming.length}, ${dayLabel(upcoming[0].date)} to ${dayLabel(upcoming.at(-1).date)}.`
+    `Upcoming shows with a price: ${upcoming.length}, ${dayLabel(upcoming[0].date)} to ${dayLabel(upcoming.at(-1).date)}.`,
+    `The final month before the first of them, in ${upcoming[0].city}, starts on ${dayLabel(isoDay(Date.parse(upcoming[0].date) - 30 * DAY))}.`
   ];
-  const byCity = new Map();
-  for (const s of played) byCity.set(s.city, [...(byCity.get(s.city) || []), s]);
-  return { subject: `${played.length} played US shows, ${dayLabel(played[0].date)} to ${dayLabel(played.at(-1).date)}`, shows: upcoming, findings,
-    table: ["| City | Shows | A month before | A week before | The day before |", "|---|---|---|---|---|",
-      ...[...byCity].map(([city, list]) => `| ${city} | ${list.length} | ${usd(median(list.map((s) => s.month.price)))} | ${usd(median(list.map((s) => s.week.price)))} | ${usd(median(list.map((s) => s.eve.price)))} |`)].join("\n"),
-    limits: ["This is a record of shows already played, not a prediction for the ones to come.", "Two nights in one city tend to move together, so the shows are not fully independent.",
-      ...([...byCity.values()].some((list) => list.length > 1) ? ["Where a city had more than one show, the table gives the middle of its shows."] : [])] };
+  const repeatCities = cities.size < played.length;
+  const outcome = (label, test) => `| ${label} | ${moves.filter((s) => test(share(s))).length} |`;
+  return { subject: `${played.length} played US shows, ${dayLabel(played[0].date)} to ${dayLabel(played.at(-1).date)}`, shows: upcoming, findings, everyDate: played.map(example).join("\n"),
+    table: ["| Price the day before, against a month earlier | Shows |", "|---|---|",
+      outcome("Down 25% or more", (c) => c <= -0.25), outcome("Down 2% to 25%", (c) => c > -0.25 && c < -SAME_BAND), outcome("Within 2% either way", (c) => Math.abs(c) <= SAME_BAND),
+      outcome("Up 2% to 25%", (c) => c > SAME_BAND && c < 0.25), outcome("Up 25% or more", (c) => c >= 0.25)].join("\n"),
+    limits: ["This is a record of shows already played, not a prediction for the ones to come.", ...(repeatCities ? ["Some cities had more than one night, and those nights tend to move together."] : [])] };
 }
 
 // ---- The catalogue ---------------------------------------------------------
@@ -300,8 +309,9 @@ export function considerTopic({ question, artistSlug, source, rows, now, clicker
     question: ask, decision: spec.decision, artist: artist.name, artistSlug, title: spec.title(artist.name), slug: spec.slug(artistSlug),
     demand: clickers >= GATES.minClickers ? `${clickers} visitors clicked through to a seller for this artist in the last 14 days` : "named by an editor; few or no recent seller clicks on the site for this artist",
     subject: result.subject, checkedOn: dayLabel(isoDay(now)), site: PRICE_SITE.label,
-    measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day.`,
-    findings: result.findings, table: result.table,
+    measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day. "Typical" is the middle value (the median).`,
+    // For checking general claims; the article prints the shorter table.
+    findings: result.findings, table: result.table, every_date: result.everyDate,
     limits: [...result.limits, ...(dropped ? [`${dropped} daily readings under a fifth of the show's usual price were left out as placeholders.`] : [])],
     links: [`/artists/${artistSlug}`, ...(guide ? [guide] : [])],
     shows: result.shows.map(({ id, date, city, venue }) => ({ id, date, city, venue }))
@@ -310,6 +320,6 @@ export function considerTopic({ question, artistSlug, source, rows, now, clicker
 
 /** Every dollar figure, count and date part the evidence contains. */
 export function evidenceNumbers(evidence) {
-  const text = [evidence.subject, evidence.checkedOn, evidence.measure, ...evidence.findings, evidence.table, ...evidence.limits, evidence.artist, ...evidence.shows.map((s) => `${s.venue} ${s.city}`)].join("\n");
+  const text = [evidence.subject, evidence.checkedOn, evidence.measure, ...evidence.findings, evidence.table, evidence.every_date, ...evidence.limits, evidence.artist, ...evidence.shows.map((s) => `${s.venue} ${s.city}`)].join("\n");
   return new Set((text.match(/\$?\d[\d,]*(?:\.\d+)?%?/g) || []).map((n) => n.replace(/,/g, "").replace(/\.$/, "")));
 }

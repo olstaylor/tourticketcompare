@@ -118,8 +118,9 @@ ready or merges anything.
    has no minimum length and may answer "reject".
 4. **Checks, then a review.** `checkDraft` catches stray figures, links, filler and
    copied templates. A separate review call scores the article on the scorecard in
-   [CONTENT_RULES.md](CONTENT_RULES.md) ("Is this article worth publishing?"). One
-   rewrite is allowed; after that it is rejected.
+   [CONTENT_RULES.md](CONTENT_RULES.md) ("Is this article worth publishing?"). Each
+   draft gets at most one rewrite, including a passing one with changes still to make.
+   After that it is kept or rejected.
 
 | Mode | Cost | What it does |
 |---|---|---|

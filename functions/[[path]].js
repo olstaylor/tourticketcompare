@@ -8941,19 +8941,21 @@ function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), 
 // listed price with its seller and check time, and days to go. Facts already on
 // the page; nothing is computed across dates or sellers.
 function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now(), dealText = "") {
-  const cells = [["Date", escapeHtml(dateLabel)], ["Where", escapeHtml([show.venue, show.city].filter(Boolean).join(", "))]];
-  const amount = !held && row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
-  if (amount) {
-    cells.push(["Lowest listed for this date", `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(row.lowest.name)}</span>`]);
-    cells.push(["Last checked", checkedTimeHtml(row.lowest.fetchedAt, formatServerSnapshotTime(row.lowest.fetchedAt), true)]);
-    if (dealText) cells.push(["Last 30 days", escapeHtml(dealText)]);
-  }
+  // Short facts under the title. Date, venue and city are in the title and the
+  // lowest price and its check time are in the price answer and the seller card
+  // below, so only what the title lacks is stated here: start time, days to go
+  // and the dated 30-day low.
+  if (held) return "";
+  const facts = [];
+  const localTime = showLocalTimeServer(show.dateTimeISO, show.timezone);
+  if (localTime) facts.push(`${localTime} local time`);
   const startMs = Date.parse(show.dateTimeISO || "");
-  if (!held && Number.isFinite(startMs) && startMs > now) {
+  if (Number.isFinite(startMs) && startMs > now) {
     const days = Math.ceil((startMs - now) / 86400000);
-    cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
+    facts.push(days === 1 ? "1 day to go" : `${days} days to go`);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl>`;
+  if (dealText && row?.lowest) facts.push(dealText);
+  return facts.length ? `<ul class="event-meta" data-event-meta>${facts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul>` : "";
 }
 
 function renderEventPageBody(route, events, env) {
@@ -9019,7 +9021,7 @@ function renderEventPageBody(route, events, env) {
   // site.
   const answerHtml = row?.lowest
     ? renderArtistNextDatesPriceAnswer(artist, [show], { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }, {
-        heading: "Cheapest listed price for this date",
+        heading: "Lowest listed price",
         caption: `Lowest listed price for ${artist.name} at ${show.venue}`,
         titleId: "eventAnswerTitle",
         ctaLocation: "event_answer"
@@ -9063,12 +9065,12 @@ function renderEventPageBody(route, events, env) {
   const previousDate = eventPreviousStartDate(show);
   const facts = [
     ["Artist", anchor(artist.name, `/artists/${artist.slug}`, "text-link")],
+    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     eventName && eventName.toLowerCase() !== artist.name.toLowerCase() ? ["Billed as", escapeHtml(eventName)] : null,
     show.tour_name ? ["Tour", escapeHtml(show.tour_name)] : null,
     eventEndDate(show) ? ["Ends", escapeHtml(`${formatShowDateServer(show.end_datetime_iso, show.timezone)} ${showLocalTimeServer(show.end_datetime_iso, show.timezone, true)}`)] : null,
     ["Venue", escapeHtml(show.venue)],
     ["City", escapeHtml([show.city, show.country ? normalizeCountry(show.country) : ""].filter(Boolean).join(", "))],
-    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     localTime ? ["Start time", `${escapeHtml(localTime)} local time`] : null,
     status ? ["Status", escapeHtml(status)] : null,
     // Buying facts from this date's own Ticketmaster record (owner pick
@@ -9098,8 +9100,6 @@ function renderEventPageBody(route, events, env) {
   const links = [
     eventPresaleLead ? anchor(eventPresaleLead, presalePath(artist.slug), "mini-link") : "",
     priceGuideLive ? anchor(`${artist.name} ticket prices by date`, priceGuidePath(artist.slug), "mini-link") : "",
-    route.artistCityPath ? anchor(`All ${artist.name} dates in ${route.artistCityLabel}`, route.artistCityPath, "mini-link") : "",
-    anchor(`All ${artist.name} tickets and dates`, `/artists/${artist.slug}`, "mini-link"),
     route.venuePath ? anchor(`Concerts at ${show.venue}`, route.venuePath, "mini-link") : "",
     route.cityPath ? anchor(`Concerts in ${show.city}`, route.cityPath, "mini-link") : ""
   ].filter(Boolean);
@@ -9110,7 +9110,7 @@ function renderEventPageBody(route, events, env) {
     route.artistCityPath ? [`${show.city} dates`, route.artistCityPath] : null,
     priceGuideLive ? ["Price guide", priceGuidePath(artist.slug)] : null
   ].filter(Boolean).map(([label, href]) => `<a href="${escapeAttr(href)}">${escapeHtml(label)}</a>`).join("")}</nav>`;
-  const linksHtml = `<section class="nested-panel"><h2>More ${escapeHtml(artist.name)} dates</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
+  const linksHtml = `<section class="nested-panel"><h2>More about ${escapeHtml(artist.name)}</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
 
   // "What to know": the page's own facts restated as a buyer's checklist, plus
   // links to the guides that cover delivery, scams and cancellations. No door
@@ -9143,15 +9143,7 @@ function renderEventPageBody(route, events, env) {
     .map((item) => `<li>${item}</li>`)
     .join("")}</ul>${knowGuides.length ? `<div class="mini-link-grid">${knowGuides.join("")}</div>` : ""}</section>`;
 
-  // The answer-first lead: who, where, when and which ticket sites, in one
-  // place under the title, so a reader or an answer engine quoting the top of
-  // the page gets the facts. Stated once: "What to know" keeps only the
-  // door-time caveat. A held date gets no lead (its status is the answer).
-  const leadText = held
-    ? ""
-    : `${localTime ? `Listed start time: ${localTime} local time. ` : ""}`.trim();
-  const leadHtml = leadText ? `<p class="lead">${escapeHtml(leadText)}</p>` : "";
-  const ticketsHeading = held ? "Ticket status" : "Explore ticket options";
+  const ticketsHeading = held ? "Ticket status" : "Compare sellers";
   // "Plan your concert" (functions/_plan-your-concert.js): hotels experiment,
   // under the ticket comparison, off unless the flag and affiliate id are set.
   const planHtml = renderPlanYourConcertHtml({
@@ -9168,11 +9160,11 @@ function renderEventPageBody(route, events, env) {
   // The lead's dated sentence already says seats and fees vary and the total is
   // confirmed at checkout, so the "Starting prices only" line is not repeated.
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
-  return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
+  return `<main id="mainContent"><section class="content-page event-page${row?.lowest ? " event-page--priced" : ""}" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${routeNavHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${routeNavHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
+  )}</h2></div><div class="card-grid show-card-grid">${cardHtml}</div>${disclosure}</section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${priceRangeHtml}${collapsedGroupHtml("Price notes, event details, nearby shows and buying notes", `${pricesHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {
@@ -10267,8 +10259,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261222f" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222f" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222w" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222w" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

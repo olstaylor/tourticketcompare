@@ -35,6 +35,9 @@ import {
   venueGate,
   artistCityGate,
   ARTIST_CITY_SEARCH_HOLDOUT_KEYS,
+  ARTIST_CITY_ESTABLISHED_KEYS,
+  ARTIST_CITY_NEW_PAGE_MIN_SHOWS,
+  artistCityMinShows,
   PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS,
   priceGuideGate
 } from "../functions/_route-indexability.js";
@@ -255,7 +258,7 @@ const priced = {
     "a multi-date artist-city with no listed price on any date reports no_listed_price"
   );
   assert(
-    artistCityGate({ showCount: 2, publishableCount: 2, comparableCount: 0, pricedCount: 1, artistCityCount: 2 }).indexable,
+    artistCityGate({ showCount: 3, publishableCount: 3, comparableCount: 0, pricedCount: 1, artistCityCount: 2 }).indexable,
     "a multi-date artist-city with one listed-price lane is indexable without a two-lane comparison"
   );
   assert(
@@ -302,9 +305,25 @@ const priced = {
     "a venue with no publishable destination is excluded"
   );
 
+  assert(ARTIST_CITY_ESTABLISHED_KEYS.size === 183, "the established artist-city set is the 183 pages in the sitemap on 2026-12-21");
+  assert(ARTIST_CITY_NEW_PAGE_MIN_SHOWS === 3, "a new artist-city page needs three publishable shows (owner decision 2026-12-21)");
+  for (const key of ARTIST_CITY_ESTABLISHED_KEYS) {
+    assert(!ARTIST_CITY_SEARCH_HOLDOUT_KEYS.has(key), `established artist-city key ${key} is not also in the owner holdout`);
+  }
+  const [estArtist, estCity] = [...ARTIST_CITY_ESTABLISHED_KEYS][0].split("/");
+  const onThreshold = { showCount: 2, publishableCount: ARTIST_CITY_MIN_SHOWS, comparableCount: 1, pricedCount: 1, artistCityCount: 2 };
+  assert(artistCityMinShows({ artistSlug: estArtist, slug: estCity }) === ARTIST_CITY_MIN_SHOWS, "an established page keeps the two-show threshold");
   assert(
-    artistCityGate({ showCount: 2, publishableCount: ARTIST_CITY_MIN_SHOWS, comparableCount: 1, pricedCount: 1, artistCityCount: 2 }).indexable,
-    "an artist-city run on the threshold is indexable"
+    artistCityGate({ ...onThreshold, artistSlug: estArtist, slug: estCity }).indexable,
+    "an established artist-city run on the two-show threshold is indexable"
+  );
+  assert(
+    artistCityGate({ ...onThreshold, artistSlug: "new-artist", slug: "new-city" }).reasons.includes(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD),
+    "a new artist-city page with two shows reports below_show_threshold"
+  );
+  assert(
+    artistCityGate({ ...onThreshold, showCount: 3, publishableCount: ARTIST_CITY_NEW_PAGE_MIN_SHOWS, artistSlug: "new-artist", slug: "new-city" }).indexable,
+    "a new artist-city page with three publishable shows is indexable"
   );
   assert(
     artistCityGate({ showCount: 1, publishableCount: 1 }).reasons.includes(EXCLUSION_REASONS.BELOW_SHOW_THRESHOLD),

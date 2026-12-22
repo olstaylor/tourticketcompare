@@ -75,7 +75,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -181,6 +181,11 @@ function siteBylineHtml() {
 }
 function reviewerBylineHtml() {
   return ` · Reviewed by ${anchor(AUTHOR_NAME, AUTHOR_PATH, "text-link")}`;
+}
+// Blog posts credit the founder as publisher, not reviewer: every post is
+// published under his name, but he has not read each one (owner, 2026-12-21).
+function founderPublisherBylineHtml() {
+  return ` · Published by ${anchor(AUTHOR_NAME, "/how-it-works", "text-link")}, founder`;
 }
 function reviewerSchemaRef(origin) {
   return { "@type": "Person", "@id": authorId(origin), name: AUTHOR_NAME, url: `${origin}${AUTHOR_PATH}` };
@@ -2006,7 +2011,6 @@ function blogPostingSchema(route, origin) {
       post.author === SITE_BYLINE_NAME
         ? { "@id": organizationId }
         : { "@type": "Person", name: post.author },
-    editor: post.author === SITE_BYLINE_NAME && post.review !== "automated" ? reviewerSchemaRef(origin) : undefined,
     publisher: { "@id": organizationId },
     isPartOf: { "@id": `${origin}/#website` },
     inLanguage: "en",
@@ -5608,7 +5612,7 @@ function renderBlogProvenance(post) {
   const dates = [published ? `Published ${published}` : "", updated ? `Updated ${updated}` : ""].filter(Boolean);
   // anchor() escapes its own label — do not pre-escape, or an author name
   // containing & or an apostrophe renders double-escaped.
-  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${post.review === "automated" ? "" : reviewerBylineHtml()}` : `By ${escapeHtml(post.author)}`;
+  const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${founderPublisherBylineHtml()}` : `By ${escapeHtml(post.author)}`;
   return `<div class="guide-provenance"><p>${byline}${
     dates.length ? ` · ${escapeHtml(dates.join(" · "))}` : ""
   }</p><p class="disclosure-note">TourTicketCompare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
@@ -6659,6 +6663,9 @@ function renderPresaleNextDates(route, events, env) {
 }
 
 // Source-checked UK/IE guidance, separate from ingested Ticketmaster windows.
+// The presale list runs to hundreds of artists; the first dozen stay open and the rest
+// sit in one closed group, so the on-sale lists after it are not 15,000px down a phone.
+const ONSALE_PRESALE_SHOWN = 12;
 function renderEllaLangleyRegistration(slug, now = Date.now()) {
   if (slug !== "ella-langley" || now < Date.parse("2026-12-03T15:00:00Z") || now >= Date.parse("2026-12-11T00:00:00Z")) return "";
   const signupOpen = now < Date.parse("2026-12-07T23:59:00Z");
@@ -6851,7 +6858,7 @@ export function renderOnsaleCalendarBody(route) {
   const presaleHtml = presales.artists.length
     ? `<section aria-labelledby="onsalePresaleTitle"><h2 id="onsalePresaleTitle">Presales open now or opening soon</h2><p>${escapeHtml(
         `${plural(presales.windowCount, "presale", "presales")} for ${plural(presales.artistCount, "artist", "artists")}, opened in the last ${PRESALE_PAGE_FRESH_DAYS} days or opening in the next ${PRESALE_LOOKAHEAD_DAYS} days. Longer-running VIP and card sales are on each artist's presale page. Times are in the first listed venue's local time. Codes aren't shared here.`
-      )}</p>${presales.artists.map(renderOnsalePresaleArtistHtml).join("")}</section>`
+      )}</p>${presales.artists.slice(0, ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")}${collapsedGroupHtml(`Show ${presales.artists.length - ONSALE_PRESALE_SHOWN} more artists with presales`, presales.artists.slice(ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join(""))}</section>`
     : "";
   return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route
@@ -7373,7 +7380,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
   return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
@@ -7512,7 +7519,9 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
   const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
     ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}</div>`;
+  const stubhubNote = STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)
+    ? `<p class="disclosure-note stubhub-fee-note">${escapeHtml(STUBHUB_FEE_NOTE)}</p>` : "";
+  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}${stubhubNote}</div>`;
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7615,7 +7624,11 @@ function lowestListedSpec(ctaSpecs, show = null) {
   const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
-  return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
+  // StubHub's price is before fees, so it is compared with its fee uplift
+  // allowed for, and a seller with unknown fees is not named against it
+  // (pickLowestListed, 14-day test from 2026-12-21).
+  const pick = pickLowestListed(priced.map((spec) => ({ provider: spec.provider, price: spec.lane.price, spec })));
+  return pick ? pick.spec : null;
 }
 
 // The line naming the cheapest listed price on a card, only when two or more
@@ -10138,7 +10151,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261221a" defer></script>',
+    '<script src="/app.js?v=20261221b" defer></script>',
     '<script src="/shell.js?v=20261219a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

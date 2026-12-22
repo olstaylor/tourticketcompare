@@ -2108,11 +2108,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8231624",
-        "url": "https://www.ticketnetwork.com/en/p/8231624",
-        "verified": true,
-        "last_verified_at": "2026-12-20",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8231624",
@@ -2125,7 +2125,7 @@
     "ticketmaster_discovery_event_id": "G5eVZ_oK-zl2C",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231624",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231624/Jodeci-tickets-Sun-Dec-20-2026-Ovens-Auditorium",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -2185,7 +2185,7 @@
         "event_id": "8167859",
         "url": "https://www.ticketnetwork.com/en/p/8167859",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2267,7 +2267,7 @@
         "event_id": "8167860",
         "url": "https://www.ticketnetwork.com/en/p/8167860",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2342,7 +2342,7 @@
         "event_id": "8167863",
         "url": "https://www.ticketnetwork.com/en/p/8167863",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2424,7 +2424,7 @@
         "event_id": "8165300",
         "url": "https://www.ticketnetwork.com/en/p/8165300",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2506,7 +2506,7 @@
         "event_id": "8167861",
         "url": "https://www.ticketnetwork.com/en/p/8167861",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

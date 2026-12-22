@@ -1,9 +1,11 @@
 name: Blog article draft
 
 # Trusted main only. Discovery remains unchanged. No issue/comment/PR triggers.
-# Live by default: after each Weekly blog opportunities run (Monday, Thursday).
+# PAUSED by default since 22 Dec 2026: automatic runs after Weekly blog
+# opportunities (Monday, Thursday) need repository variable BLOG_DRAFT_ENABLED=true.
+# A manual run still works. Why and how to resume: docs/BLOG.md.
 # Each run drafts at most 2 articles as draft PRs and none while 4 automated
-# drafts wait for review. Kill switch: repository variable BLOG_DRAFT_ENABLED=false.
+# drafts wait for review.
 on:
   workflow_dispatch:
     inputs:
@@ -37,7 +39,7 @@ jobs:
     if: >-
       github.repository == 'olstaylor/tourticketcompare' &&
       (github.event_name == 'workflow_dispatch' ||
-       (vars.BLOG_DRAFT_ENABLED != 'false' &&
+       (vars.BLOG_DRAFT_ENABLED == 'true' &&
         github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.head_branch == 'main' &&
         github.event.workflow_run.head_repository.full_name == github.repository &&

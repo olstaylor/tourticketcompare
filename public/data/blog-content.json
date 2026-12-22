@@ -128,7 +128,7 @@
       "description": "The lowest listed Metallica prices on 8 December 2026, which sellers list each date, and how prices moved before 5 shows that have already played.",
       "summary": "Metallica ticket prices by date and site on 8 December 2026, and what prices did before 5 shows that have already played.",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "Tour Ticket Compare",
       "tags": [
@@ -142,7 +142,7 @@
       "relatedArtists": [
         "metallica"
       ],
-      "wordCount": 917,
+      "wordCount": 914,
       "sections": [
         {
           "type": "intro",
@@ -151,7 +151,7 @@
         {
           "type": "section",
           "title": "Did Metallica tickets get cheaper closer to the show?",
-          "content": "Mostly yes, at the 5 shows Tour Ticket Compare has price history for. A site's lowest listed price two days before the show was lower than its own price about a month earlier in 7 of 8 comparisons, and higher in 1. 5 shows in two cities are a record, not a forecast, and say little about the upcoming dates.\n\n| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|\n| Las Vegas, 18 October 2026 | TicketNetwork | $1,242 (26 September, 22 days out) | $908.50 (16 October) | −26.9% |\n| Las Vegas, 25 October 2026 | TicketNetwork | $1,163.80 (26 September, 29 days out) | $983.25 (23 October) | −15.5% |\n| Las Vegas, 25 October 2026 | Vivid Seats | $922 (29 September, 26 days out) | $608 (23 October) | −34.1% |\n| Las Vegas, 1 November 2026 | TicketNetwork | $1,173 (2 October, 30 days out) | $359.95 (30 October) | −69.3% |\n| Las Vegas, 1 November 2026 | Vivid Seats | $838 (2 October, 30 days out) | $352 (30 October) | −58.0% |\n| Las Vegas, 8 November 2026 | TicketNetwork | $1,075.25 (9 October, 30 days out) | $753.25 (6 November) | −29.9% |\n| Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |\n| Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |\n\nEach row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
+          "content": "Mostly yes, at the 5 shows Tour Ticket Compare has price history for. A site's lowest listed price two days before the show was lower than its own price about a month earlier in 7 of 8 comparisons, and higher in 1. 5 shows in two cities are a record, not a forecast, and say little about the upcoming dates.\n\n| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|\n| Las Vegas, 18 October 2026 | TicketNetwork | $1,242 (26 September, 22 days out) | $908.50 (16 October) | −26.9% |\n| Las Vegas, 25 October 2026 | TicketNetwork | $1,163.80 (26 September, 29 days out) | $983.25 (23 October) | −15.5% |\n| Las Vegas, 25 October 2026 | Vivid Seats | $922 (29 September, 26 days out) | $608 (23 October) | −34.1% |\n| Las Vegas, 1 November 2026 | TicketNetwork | $1,173 (2 October, 30 days out) | $359.95 (30 October) | −69.3% |\n| Las Vegas, 1 November 2026 | Vivid Seats | $838 (2 October, 30 days out) | $352 (30 October) | −58.0% |\n| Las Vegas, 8 November 2026 | TicketNetwork | $1,075.25 (9 October, 30 days out) | $753.25 (6 November) | −29.9% |\n| Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |\n| Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |\n\nEach row compares one site with its own lowest listed price for the same show, in US dollars, as listed. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
         },
         {
           "type": "section",
@@ -2780,10 +2780,10 @@
       "path": "/blog/olivia-rodrigo-tour-ticket-prices-by-city",
       "title": "Olivia Rodrigo tour tickets: listed prices city by city",
       "seoTitle": "Olivia Rodrigo ticket prices by city | Tour Ticket Compare",
-      "description": "Olivia Rodrigo tour: the next date in 8 cities, $312 in Seattle at the low end, $518 in Sunrise at the high end.",
+      "description": "What Olivia Rodrigo tickets were listed at in 8 US cities on 20 November 2026. Six of those shows have played; Inglewood and Brooklyn are still to come.",
       "summary": "Vivid Seats' lowest listed price for the next Olivia Rodrigo date in each of 8 cities, each figure with the time it was captured. Snapshots 20 November 2026.",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "Tour Ticket Compare",
       "tags": [
@@ -2795,26 +2795,26 @@
       "relatedArtists": [
         "olivia-rodrigo"
       ],
-      "wordCount": 686,
+      "wordCount": 723,
       "sections": [
         {
           "type": "intro",
-          "content": "Olivia Rodrigo's The Unraveled Tour has 54 dates that Tour Ticket Compare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $312 at the low end, and the next date in Sunrise at $518 at the high end, 1.6 times as much. The median city was listed at $383."
+          "content": "On 20 November 2026, 8 US cities on Olivia Rodrigo's The Unraveled Tour had a listed price on Vivid Seats. Six of the shows below have since played. The two still to come were listed at $475 in Brooklyn on 11 February 2027 and $477 in Inglewood on 12 January 2027. These are a record of that day, so check the [Olivia Rodrigo ticket price guide](/artists/olivia-rodrigo/ticket-prices) for current prices. Across all 8 cities, prices were between $312 in Seattle and $518 in Sunrise. The highest was 1.6 times the lowest, and the median was $383."
         },
         {
           "type": "section",
           "title": "Olivia Rodrigo ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 (has passed) | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "TicketNetwork, same cities (not ranked)",
-          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
+          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 (has passed) | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
         },
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (11), the Netherlands (4), Spain (4), Canada (2), Germany (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (11), the Netherlands (4), Spain (4), Canada (2), Germany (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
@@ -4661,7 +4661,7 @@
       "description": "Saw a price on a ticket button earlier and now it's gone? Here's why that happens, and why the button still works.",
       "summary": "A price that was on a ticket button an hour ago can be gone now. That's on purpose. A price only shows while it's fresh and checked, and a blank is better than an old number that looks current.",
       "datePublished": "2026-08-19",
-      "dateModified": "2026-10-11",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "Tour Ticket Compare",
       "tags": [
@@ -4674,7 +4674,7 @@
         "how-resale-ticket-pricing-works"
       ],
       "relatedArtists": [],
-      "wordCount": 543,
+      "wordCount": 569,
       "sections": [
         {
           "type": "intro",
@@ -4698,7 +4698,7 @@
         {
           "type": "section",
           "title": "What doesn't happen when a price comes down",
-          "content": "No old price is kept up. No \"from\" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price: the order is always the same (sites that pay a commission first, Ticketmaster last), and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile."
+          "content": "No old price is kept up. No \"from\" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price or because it pays this site. The primary ticket site comes first, then the resale sites in alphabetical or reverse-alphabetical order, depending on the date. Ticombo, which never shows a price here, comes last. Commission doesn't decide the order, and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile."
         },
         {
           "type": "section",

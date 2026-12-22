@@ -32,7 +32,7 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 export function buildQuery(since) {
   assert.match(since, ISO_DAY);
   return `SELECT l.action_id, l.provider, l.state, l.event_date, l.lock_date, l.payout, l.currency,
-  l.attribution, l.artist_slug, l.clicked_at, l.source_path,
+  l.attribution, l.artist_slug, l.clicked_at, l.source_path, l.click_id,
   COALESCE(v.lp, l.source_path) landing,
   v.lp visit_landing, v.ref referrer, v.src acquisition_source
 FROM impact_action_ledger l
@@ -209,16 +209,23 @@ export function sourceOf(row) {
     return "other referral";
   }
   if (row.acquisition_source === "ai_assistant") return "AI assistant (unnamed)";
-  // A recorded visit with no referrer is direct; no recorded visit is unknown.
-  return row.visit_landing ? "direct" : "unknown";
+  // A source recorded without a referrer host is that source, not direct.
+  if (row.acquisition_source === "referral") return "referral (host not recorded)";
+  if (row.acquisition_source === "organic_search") return "search (engine not recorded)";
+  if (row.acquisition_source === "social") return "social (network not recorded)";
+  // A recorded visit with no referrer and no source may be direct or unattributed
+  // (privacy-stripped referrers look the same); no recorded visit is unknown.
+  return row.visit_landing ? "direct or unattributed" : "unknown";
 }
 
 export function summarise(rows) {
   const bySource = new Map();
   for (const r of rows) {
     const key = sourceOf(r);
-    const s = bySource.get(key) || { orders: 0, PENDING: 0, APPROVED: 0, REVERSED: 0 };
+    const s = bySource.get(key) || { orders: 0, clicks: new Set(), PENDING: 0, APPROVED: 0, REVERSED: 0 };
     s.orders += 1;
+    // One click can carry more than one order: count distinct converting clicks too.
+    s.clicks.add(r.click_id || `order:${r.action_id}`);
     s[r.state] = (s[r.state] || 0) + Number(r.payout || 0);
     bySource.set(key, s);
   }
@@ -234,8 +241,8 @@ export function renderMarkdown(rows, since) {
   const lines = [`## Revenue by source and page (orders from ${since})`, "",
     "Tracked = pending, Approved = locked by Impact, Reversed = removed. **Paid status is not available** from the Impact Actions API, so approved is the strongest state shown. Only orders matched to a TTC click are attributed below.", ""];
   const bySource = [...summarise(matched).entries()].sort((a, b) => (b[1].PENDING + b[1].APPROVED) - (a[1].PENDING + a[1].APPROVED));
-  lines.push("| Source | Orders | Tracked (pending) | Approved | Reversed |", "|---|---|---|---|---|");
-  for (const [k, s] of bySource) lines.push(`| ${k} | ${s.orders} | ${money(s.PENDING)} | ${money(s.APPROVED)} | ${money(s.REVERSED)} |`);
+  lines.push("| Source | Orders | Distinct converting clicks | Tracked (pending) | Approved | Reversed |", "|---|---|---|---|---|---|");
+  for (const [k, s] of bySource) lines.push(`| ${k} | ${s.orders} | ${s.clicks.size} | ${money(s.PENDING)} | ${money(s.APPROVED)} | ${money(s.REVERSED)} |`);
   lines.push("", "| Order date | Source | Landing page | Artist | Seller | Click date | State | Commission | Locks |", "|---|---|---|---|---|---|---|---|---|");
   for (const r of matched) lines.push(`| ${r.event_date} | ${sourceOf(r)} | ${r.landing || ""} | ${r.artist_slug || ""} | ${r.provider || ""} | ${clickDay(r.clicked_at)} | ${r.state} | ${money(r.payout)} | ${r.lock_date || ""} |`);
   if (unmatched.length) {
@@ -248,13 +255,17 @@ export function renderMarkdown(rows, since) {
 function selfTest() {
   assert.equal(sourceOf({ referrer: "https://chatgpt.com", landing: "/x" }), "ChatGPT");
   assert.equal(sourceOf({ referrer: "https://duckduckgo.com", landing: "/x" }), "DuckDuckGo");
-  assert.equal(sourceOf({ referrer: null, visit_landing: "/x" }), "direct");
+  assert.equal(sourceOf({ referrer: null, visit_landing: "/x" }), "direct or unattributed");
+  assert.equal(sourceOf({ referrer: null, acquisition_source: "referral", visit_landing: "/x" }), "referral (host not recorded)");
   assert.equal(sourceOf({ referrer: null, landing: "/x", visit_landing: null }), "unknown");
   const rows = [
     { state: "PENDING", payout: 50.48, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" },
     { state: "APPROVED", payout: 10, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" },
     { state: "REVERSED", payout: 5, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" }
   ];
+  const dup = summarise([{ state: "PENDING", payout: 1, referrer: "https://chatgpt.com", click_id: "a" }, { state: "PENDING", payout: 2, referrer: "https://chatgpt.com", click_id: "a" }]).get("ChatGPT");
+  assert.equal(dup.orders, 2);
+  assert.equal(dup.clicks.size, 1);
   const s = summarise(rows).get("ChatGPT");
   assert.deepEqual([s.orders, s.PENDING, s.APPROVED, s.REVERSED], [3, 50.48, 10, 5]);
   assert.throws(() => buildQuery("x'; DROP"));

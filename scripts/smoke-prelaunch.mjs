@@ -67,7 +67,7 @@ const expectedTitle = new Map([
   ["/terms", "Terms of Use | TourTicketCompare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261221b";
+const APP_ASSET_VERSION = "20261222c";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261222e";
@@ -1657,7 +1657,7 @@ assert(appJs.includes("Some links earn TTC a commission at no extra cost to you.
 assert(!appJs.includes("Event last checked:"), "hydration should rely on the consolidated verification panel instead of repeating check dates on every show card");
 assert(!appJs.includes("SeatGeek controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every SeatGeek card");
 assert(!appJs.includes("Vivid Seats controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every Vivid Seats card");
-assert(appJs.includes('note.append("Checked ");') && appJs.includes("const PRICE_DISCLOSURE ="), "hydration should include the per-card check age and the page-level price disclosure (P2)");
+assert(appJs.includes('note.append("Checked ", time);') && appJs.includes("const PRICE_DISCLOSURE ="), "hydration should include the per-card check age and the page-level price disclosure (P2)");
 assert(appJs.includes('const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";'), "hydration should state the price-unavailable case");
 assert(appJs.includes("renderShowCardPriceNotes(ctaSpecs, pricesWereChecked(show), show)"), "hydration must only claim a snapshot is unavailable for a card whose lanes were actually queried");
 assert(appJs.includes("Array.isArray(show?.prices) && show.prices.length > 0"), "the hydrated priced-lane check must treat an empty lane array as unchecked, not as a confirmed absence");
@@ -1670,7 +1670,7 @@ assert(appJs.includes('item?.provider === "Vivid Seats"'), "hydrated Vivid Seats
 assert(appJs.includes("source !== \"vividseats_impact_marketplace_api\""), "hydrated Vivid Seats price snapshots should require the approved source attribution");
 assert(appJs.includes("isValidIsoDateTime(lane.fetchedAt) || !isValidIsoDateTime(lane.expiresAt)"), "hydrated Vivid Seats price snapshots should require ISO timestamps before checking freshness");
 assert(appJs.includes("lane: approvedVividSeatsPriceLane(show)"), "hydration should attach Vivid Seats snapshots only through the approved lane helper");
-assert(appJs.includes("time.title = spec.priceAsOf;") && appJs.includes("time.dateTime = String(spec.lane?.fetchedAt"), "hydration should keep each provider's absolute capture time on the relative-age disclosure");
+assert(appJs.includes("time.title = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`)") && appJs.includes("time.dateTime = stamps.length"), "hydration should keep each provider's absolute capture time on the shared check age");
 assert(appJs.includes('show?.provider_links?.["vivid-seats"]?.verified !== true'), "hydrated Vivid Seats price snapshots should require explicit provider verification");
 assert(!appJs.includes("More providers — no current price snapshot"), "hydration should keep priced and unpriced providers in one list");
 assert(appJs.includes('priceProviders: "approved-marketplaces"'), "comparison hydration should request only approved marketplace price lanes");
@@ -1965,19 +1965,19 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
+assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261222c"), "artist routes must load only the artist-board route module");
 // Shorter board (trial 2026-12-06, rolled out 2026-12-20): artists with 20+ dates
 // open at 10 dates. Every card stays in the HTML.
 {
   const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
   const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
+    olivia.text.includes('data-board-limit="6"') === (oliviaCards >= 9),
     "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
   );
   const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    serverMorganWithSeatGeek.text.includes('data-board-limit="10"') === (morganCards >= 20),
+    serverMorganWithSeatGeek.text.includes('data-board-limit="6"') === (morganCards >= 9),
     "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
   );
 }

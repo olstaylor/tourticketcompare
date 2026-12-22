@@ -75,7 +75,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -7364,7 +7364,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
   return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
 }
@@ -7503,7 +7503,9 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
   const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
     ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}</div>`;
+  const stubhubNote = STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)
+    ? `<p class="disclosure-note stubhub-fee-note">${escapeHtml(STUBHUB_FEE_NOTE)}</p>` : "";
+  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}${stubhubNote}</div>`;
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7606,7 +7608,11 @@ function lowestListedSpec(ctaSpecs, show = null) {
   const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
-  return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
+  // StubHub's price is before fees, so it is compared with its fee uplift
+  // allowed for, and a seller with unknown fees is not named against it
+  // (pickLowestListed, 14-day test from 2026-12-21).
+  const pick = pickLowestListed(priced.map((spec) => ({ provider: spec.provider, price: spec.lane.price, spec })));
+  return pick ? pick.spec : null;
 }
 
 // The line naming the cheapest listed price on a card, only when two or more
@@ -9085,7 +9091,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/privacy") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="privacyTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
+    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time. If you accept cookies it also records three labels about how your visit began: the browser's navigation type, whether the browser sent a referring page at all, and a rounded count of the pages in the tab's history (1, 2-3 or 4+). No address or identifier is added.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
       "Google's privacy policy",
       "https://policies.google.com/privacy",
       "text-link"
@@ -10112,8 +10118,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261221a" defer></script>',
-    '<script src="/shell.js?v=20261219a" defer></script>'
+    '<script src="/app.js?v=20261221b" defer></script>',
+    '<script src="/shell.js?v=20261221a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.

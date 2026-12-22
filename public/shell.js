@@ -125,6 +125,45 @@
     return "other";
   }
 
+  // How a visit began, for the first page_view of a session only. Three coarse,
+  // non-identifying labels and nothing else: the navigation type the browser
+  // reports, whether the browser sent any referrer, and a bucketed history
+  // length (1 = opened in a fresh tab or app, 2-3, 4+). No URL, host or id.
+  function visitOrigin() {
+    var origin = {};
+    try {
+      var nav = performance.getEntriesByType("navigation")[0];
+      var type = nav && nav.type;
+      if (type === "navigate" || type === "reload" || type === "back_forward" || type === "prerender") origin.visitNav = type;
+    } catch (error) {}
+    try {
+      origin.visitRefEmpty = !document.referrer;
+    } catch (error) {}
+    try {
+      var length = window.history.length;
+      if (length >= 1) origin.visitHistory = length === 1 ? "1" : length <= 3 ? "2-3" : "4+";
+    } catch (error) {}
+    return origin;
+  }
+
+  // The labels are sent as their own small event, and only when the visitor has
+  // accepted analytics. The first page_view fires before the cookie banner can
+  // be answered, so it is left exactly as it was. The labels are read at page
+  // load (a later read would see a longer history) and held until acceptance.
+  var originKey = "ttc:visit-origin-sent";
+  var pendingOrigin = entry ? visitOrigin() : null;
+  function sendVisitOrigin() {
+    if (!pendingOrigin || !window.ttcConsent || !window.ttcConsent.accepted()) return;
+    var labels = pendingOrigin;
+    pendingOrigin = null;
+    try {
+      if (sessionStorage.getItem(originKey)) return;
+      sessionStorage.setItem(originKey, "1");
+    } catch (error) {}
+    send("visit_origin", Object.assign({ routeType: "server-rendered", pageType: pageType() }, labels));
+  }
+  if (typeof window.addEventListener === "function") window.addEventListener("ttc:consent-accepted", sendVisitOrigin);
+
   var ga4Events = ["artist_view", "provider_cta_view", "provider_click", "email_signup"];
   function mirrorToGa4(eventName, payload, metadata) {
     if (ga4Events.indexOf(eventName) === -1 || typeof window.gtag !== "function") return;
@@ -172,6 +211,7 @@
   var pageMetadata = { routeType: "server-rendered", pageType: pageType(), guideSlug: guideMatch ? guideMatch[1] : "", artistSlug: artistSlug };
   send("page_view", pageMetadata);
   if (artistSlug) send("artist_view", pageMetadata);
+  sendVisitOrigin();
 
   function attachBrowserIntent(cta, event) {
     // Correlate only consented ordinary activations. Navigation remains native;

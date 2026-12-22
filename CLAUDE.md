@@ -70,6 +70,7 @@ Keep interactive validation proportional to the change:
 - Confirm scope first for routing, schema or protected-file changes.
 - Artist onboarding, provider changes and event-data changes follow their own gated workflows (see the docs below).
 - After a change, summarise the files changed, the checks run and what was left alone.
+- A PR that changes seller matching or links, prices or fees, tracking, or commercial reports needs a completed Codex review of its final commit before merge, whether or not it carries a label. The full rule, including urgent repairs when Codex is out of quota, is step 5 of [#2972](https://github.com/olstaylor/tourticketcompare/issues/2972) (22 Dec 2026).
 - Do not merge a PR that touches `public/data/`, `data/` or `content/guides/` while a `Daily data audit` run is in progress: it cancels the audit and withholds the day's verification dates ([OPERATIONS](docs/OPERATIONS.md), "Audit window"). Never merge workflow changes while any scheduled run is in flight.
 - Internal-only working copy (reports labelled internal, PR packages, approval checklists) never goes on `main`; keep it in the shared project folder (owner rule 2026-10-23).
 - Do not add status, handover or governance docs. Update the file that owns the topic ([docs/DOCS_MAINTENANCE.md](docs/DOCS_MAINTENANCE.md)); git history keeps the rest.

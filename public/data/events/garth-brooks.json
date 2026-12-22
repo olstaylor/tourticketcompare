@@ -2696,7 +2696,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "2D006587E0321DB0",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-21-2-pm/concert/19102469",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-21-2027--concerts-country-and-folk/production/8067699",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
@@ -2712,11 +2712,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102469,
+        "url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-21-2-pm/concert/19102469",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8067699,
@@ -2762,7 +2762,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600658F4D6161A7",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-15-7-30-pm/concert/19102520",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-15-2027/production/8069341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
@@ -2778,11 +2778,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102520,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-15-7-30-pm/concert/19102520",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8069341,
@@ -2828,7 +2828,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600658F4D6861B1",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-18-2-pm/concert/19102518",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-18-2027/production/8068825",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
@@ -2844,11 +2844,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102518,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-18-2-pm/concert/19102518",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8068825,

@@ -2856,6 +2856,8 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
 export function renderThisWeekTicketsBody(route) {
   const body = route.weekTicketsHtml
     ? route.weekTicketsHtml
+    : route.weekPricesUnavailable
+    ? `<section class="nested-panel"><h2>Prices could not be loaded just now</h2><p>This is a temporary problem on our side, not a sign that there are no tickets. Try again in a minute, or open an artist page for its latest checked prices.</p></section>`
     : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the US concerts in the next 7 days has two or more checked listed prices at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
   return `<main id="mainContent"><section class="content-page" aria-labelledby="weekTicketsTitle">${renderBreadcrumbHtml(
     route
@@ -10785,6 +10787,7 @@ async function renderRequest(context) {
   let homeCityRuns = null;
   let onsalePicks = null;
   let weekPicks = null;
+  let weekPriceReadFailed = false;
   let guideBuyPicks = null;
   if ((route.type === "artist" || route.type === "artist-city" || route.type === "price-guide" || route.type === "presale" || route.type === "city" || route.type === "venue" || route.type === "comparison-hub" || route.type === "event" || route.path === "/" || route.type === "onsale-calendar" || route.type === "this-week-tickets" || GUIDE_BUY_PATHS.has(route.path)) && events.length) {
     // Query prices for exactly the cards each route renders, not a fixed prefix
@@ -10908,6 +10911,9 @@ async function renderRequest(context) {
         ).catch(() => new Map())
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
+    // A failed cache read says nothing about any date's price (attachApprovedMarketplacePrices
+    // marks it). On the this-week page that must not read as "no priced date".
+    if (route.type === "this-week-tickets" && pricedShows.some((show) => show?.priceQueryFailed)) weekPriceReadFailed = true;
     if (route.type === "price-guide" || route.type === "artist" || route.type === "city" || route.type === "venue") edgeValidUntil = edgeValidUntilFor(pricedShows);
     else if (route.path === "/") edgeValidUntil = edgeHomeValidUntil(pricedShows, events);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
@@ -10950,7 +10956,12 @@ async function renderRequest(context) {
   if (route.type === "this-week-tickets") {
     const weekTicketsHtml = renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env));
     // A day with no priced date is a near-empty page: keep it out of the index.
-    renderRoute = { ...renderRoute, weekTicketsHtml, indexable: Boolean(route.indexable && weekTicketsHtml) };
+    // A price read that failed is not "no priced date": the page is served as a
+    // temporary 503 (below) and keeps its indexable signal, so a crawl during a
+    // brief database problem neither drops the page nor sees wrong prices.
+    renderRoute = weekPriceReadFailed && !weekTicketsHtml
+      ? { ...renderRoute, weekTicketsHtml, weekPricesUnavailable: true }
+      : { ...renderRoute, weekTicketsHtml, indexable: Boolean(route.indexable && weekTicketsHtml) };
   }
   if (onsalePicks?.length) {
     const onsalePriceHtml = renderOnsalePriceAnswers(onsalePicks, catalog, renderEvents, env);
@@ -11029,5 +11040,11 @@ async function renderRequest(context) {
   // Read and stripped by onRequest's edge cache; never reaches a visitor.
   if (edgeValidUntil !== null) headers.set(EDGE_VALID_UNTIL_HEADER, String(edgeValidUntil));
   applySecurityHeaders(headers);
+  if (renderRoute.weekPricesUnavailable) {
+    // Temporary: never cached, and crawlers retry instead of dropping the page.
+    headers.set("Cache-Control", "no-store");
+    headers.set("Retry-After", "120");
+    return new Response(injected, { status: 503, headers });
+  }
   return new Response(injected, { status: 200, headers });
 }

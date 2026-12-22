@@ -1171,6 +1171,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692500",
+        "url": "https://www.stubhub.ie/the-psychedelic-furs-tickets-birmingham-o2-academy-birmingham-26-1-2027/event/107692500",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_Kk-V07Y",
@@ -1180,7 +1187,8 @@
       "AEG PRESENTS",
       "ACADEMY MUSIC GROUP (O2 ACADEMY BIRMINGHAM)"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/the-psychedelic-furs-tickets-birmingham-o2-academy-birmingham-26-1-2027/event/107692500"
   },
   {
     "id": "tm-the-psychedelic-furs-2027-london-1amzkfwgkeiysgf",
@@ -2037,7 +2045,7 @@
         "event_id": "107691117",
         "url": "https://www.stubhub.ie/psychedelic-furs-houston-tickets-3-27-2027/event/107691117",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2132,7 +2140,7 @@
         "event_id": "107691120",
         "url": "https://www.stubhub.ie/psychedelic-furs-dallas-tickets-3-28-2027/event/107691120",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2304,7 +2312,7 @@
         "event_id": "107689578",
         "url": "https://www.stubhub.ie/psychedelic-furs-orlando-tickets-4-11-2027/event/107689578",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },

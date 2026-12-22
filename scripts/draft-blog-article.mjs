@@ -25,6 +25,7 @@ const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const REPOSITORY = 'olstaylor/tourticketcompare';
 const MAX_NAMED_TOPICS = 4;
 const MAX_ARTISTS_CONSIDERED = 25;
+const MAX_FAILED_READS = 3;
 // A draft has no route, so the content lane covers what it can change. The
 // full suite runs on the PR itself.
 export const CHECKS = ['npm run test:content', 'git diff --check'];
@@ -68,8 +69,18 @@ export async function draftRun({ mode, source, topics = [], interest = new Map()
     .flatMap((artistSlug) => Object.keys(QUESTIONS).filter((q) => QUESTIONS[q].evidence).map((question) => ({ question, artistSlug })));
 
   // Free decisions first. Prices are read once per artist, and only when needed.
+  // A failed read is remembered too, and three of them mean the database is down:
+  // each can take minutes, so the rest are refused without waiting.
   const cache = new Map();
-  const read = async (slug) => { if (!cache.has(slug)) cache.set(slug, await history(slug)); return cache.get(slug); };
+  let failedReads = 0;
+  const read = (slug) => {
+    if (!cache.has(slug)) {
+      cache.set(slug, failedReads >= MAX_FAILED_READS
+        ? Promise.reject(new Error(`${MAX_FAILED_READS} other artists already failed`))
+        : Promise.resolve(history(slug)).catch((error) => { failedReads += 1; throw error; }));
+    }
+    return cache.get(slug);
+  };
   const decisions = [];
   for (const topic of wanted) {
     const input = { ...topic, source, now, clickers: interest.get(topic.artistSlug) || 0 };

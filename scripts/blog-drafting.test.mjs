@@ -236,6 +236,16 @@ test('preview is free and reads prices only when a topic needs them', async () =
   const broken = await draftRun({ ...base, mode: 'preview', topics: parseTopics('which-night:run-act,wait-or-buy:wait-act'), client: never, history: async (slug) => { if (slug === 'run-act') throw new Error('timed out'); return history(slug); } });
   assert.deepEqual(broken.decisions.map((d) => d.go), [false, true]);
   assert.match(broken.decisions[0].reason, /could not be read \(timed out\)/);
+  // An unnamed run asks two questions of each artist: a failed read is not repeated,
+  // and after three failures the database is treated as down.
+  const tried = [];
+  const copies = ['a', 'b', 'c', 'd', 'e'].map((n) => `run-act-${n}`);
+  const source = { ...base.source, artists: copies.map((slug) => ({ ...base.source.artists.find((x) => x.slug === 'run-act'), slug })),
+    events: copies.flatMap((slug) => base.source.events.filter((e) => e.artist_slug === 'run-act').map((e) => ({ ...e, id: `${slug}-${e.id}`, artist_slug: slug }))) };
+  const down = await draftRun({ ...base, source, mode: 'preview', interest: new Map(copies.map((slug) => [slug, 5])), client: never, history: async (slug) => { tried.push(slug); throw new Error('timed out'); } });
+  assert.deepEqual(tried, copies.slice(0, 3));
+  assert.equal(down.decisions.length, 10);
+  assert.ok(down.decisions.every((d) => !d.go));
   assert.throws(() => parseTopics('fun-facts:run-act'), /question:artist/);
   assert.throws(() => parseTopics('which-night:run-act;rm'), /question:artist/);
   assert.throws(() => parseTopics('which-night:a,which-night:b,which-night:c,which-night:d,which-night:e'), /up to 4/);

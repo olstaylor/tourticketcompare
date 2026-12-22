@@ -1,10 +1,10 @@
 ---
-title: "Which US tours have the highest and lowest ticket prices right now?"
+title: "US tours with the highest and lowest ticket prices, December 2026"
 seo_title: "US concert ticket prices by tour"
 description: "149 US tours ranked by their typical lowest listed resale price, ranging between $33 and $391, checked 4 December 2026."
 summary: "A ranking of 149 US tours by the typical lowest listed resale price across 2648 dates. Prices checked up to 4 December 2026."
 date: 2026-11-02
-updated: 2026-12-04
+updated: 2026-12-22
 status: published
 tags:
   - tour-data

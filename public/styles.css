@@ -2392,6 +2392,13 @@ summary {
     display: none;
   }
 
+  /* StubHub's "price before fees" label must stay visible on a phone (owner rule 2026-12-21). */
+  .price-answer-table td.price-answer-price .provider-cta[data-cta-provider="stubhub-international"] .provider-cta-role {
+    display: block;
+    grid-row: 3;
+    font-size: 0.68rem;
+  }
+
   .price-answer-table td.price-answer-price .provider-cta-name {
     grid-row: 1;
     font-size: 0.72rem;

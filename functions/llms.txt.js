@@ -235,7 +235,7 @@ export const onRequestGet = withEdgeCache(async function llmsHandler({ request, 
   const blogPosts = await loadIndexableBlogPosts(env);
   const blogLines = blogPosts.length
     ? [
-        linkLine(origin, "/blog", "TourTicketCompare blog", "How this site verifies links, reports prices, and decides what to publish."),
+        linkLine(origin, "/blog", "Tour Ticket Compare blog", "How this site verifies links, reports prices, and decides what to publish."),
         ...blogPosts.map((post) => linkLine(origin, post.path, post.title, post.description))
       ]
     : [];
@@ -333,9 +333,9 @@ export const onRequestGet = withEdgeCache(async function llmsHandler({ request, 
   const methodologyPaths = new Set(["/compare-concert-ticket-prices", "/how-it-works", "/editorial-policy", "/affiliate-disclosure"]);
   const trustLines = Object.entries(TRUST_ROUTES)
     .filter(([path, route]) => path !== "/" && !methodologyPaths.has(path) && route.indexable)
-    .map(([path, route]) => linkLine(origin, path, route.title.replace(" | TourTicketCompare", ""), route.description));
+    .map(([path, route]) => linkLine(origin, path, route.title.replace(" | Tour Ticket Compare", ""), route.description));
 
-  const body = `# TourTicketCompare
+  const body = `# Tour Ticket Compare
 
 > Independent, unofficial ticket research for major live music tours. The site publishes verified ticket links, reviewed event details, and timestamped provider-supplied listed-price snapshots when approved data passes exact-event, source, and freshness checks. It does not sell tickets or claim live inventory, guaranteed availability, or final checkout totals.
 
@@ -343,7 +343,7 @@ Updated: ${new Date().toISOString().slice(0, 10)}. Artist dates, city counts and
 
 Key facts:
 
-- TourTicketCompare is independent and unofficial; it is not affiliated with any artist or ticket provider.
+- Tour Ticket Compare is independent and unofficial; it is not affiliated with any artist or ticket provider.
 - Ticket links are published only after the destination has been verified; unverified links are hidden.
 - Event details (date, venue, city) appear only for reviewed event records.
 - Provider listed-price snapshots appear only for the same verified event when approved provider data is fresh and correctly attributed. Not every linked provider supplies price snapshots; a provider can carry a verified ticket link without any displayed price.
@@ -353,7 +353,7 @@ Key facts:
 ## Comparison methodology
 
 - [Compare concert ticket prices](${origin}/compare-concert-ticket-prices): Browse exact-event comparisons and the checks to make before buying.
-- [How TourTicketCompare works](${origin}/how-it-works): Read the verification, source, and freshness rules.${
+- [How Tour Ticket Compare works](${origin}/how-it-works): Read the verification, source, and freshness rules.${
   locations.onsale?.indexable
     ? `\n${linkLine(origin, "/on-sale", "Concert tickets going on sale", `Ticketmaster public on-sale times for ${locations.onsale.upcomingCount} tracked upcoming ${locations.onsale.upcomingCount === 1 ? "date" : "dates"}, plus dates that went on sale in the last week.`)}`
     : ""

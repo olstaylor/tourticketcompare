@@ -92,7 +92,7 @@ collections:
         label: Search title
         widget: string
         hint: >-
-          The headline in search results. " | TourTicketCompare" is added
+          The headline in search results. " | Tour Ticket Compare" is added
           automatically when the two fit in 60 characters, so write the guide's
           own title here and leave the suffix off.
 
@@ -267,7 +267,7 @@ collections:
         required: false
         hint: >-
           Optional shorter title used in the browser tab and search results.
-          " | TourTicketCompare" is appended, so keep this under 40 characters.
+          " | Tour Ticket Compare" is appended, so keep this under 40 characters.
           Leave blank to reuse the title.
 
       - name: description

@@ -1,5 +1,5 @@
 ---
-title: How a ticket link gets published on TourTicketCompare
+title: How a ticket link gets published on Tour Ticket Compare
 seo_title: How a ticket link gets published
 description: What has to be true before a ticket button appears here, which checks a person does and which are automatic, and what happens when a link stops working.
 summary: Some of the checking behind a ticket button here is done by a person, and some is done automatically under strict rules. Here's which is which, and what happens when a link breaks.

@@ -21,7 +21,7 @@ export const THRESHOLDS = {
   maxTitleLength: 60, // TSO (65) and The Psychedelic Furs (61) overflowed at Promote
 };
 
-const SUFFIX = " | TourTicketCompare";
+const SUFFIX = " | Tour Ticket Compare";
 
 export function normalizeName(value) {
   return String(value || "")
@@ -177,9 +177,9 @@ function selfTest() {
   check(run({ urlStatus: { seatgeek: 403, ticketmaster: 429 } }).eligible, "a bot-protection block (403/429) is not a dead page");
   check(!run({ urlStatus: { seatgeek: 404, ticketmaster: 200 } }).eligible, "a confirmed 404 artist page is rejected");
   check(!run({ urlStatus: { seatgeek: 200, ticketmaster: 0 } }).eligible, "no response is rejected");
-  check(proposedTitle("Trans-Siberian Orchestra") === "Trans-Siberian Orchestra Tickets & Dates | TourTicketCompare", "TSO falls back to the short title form (60 chars)");
+  check(proposedTitle("Trans-Siberian Orchestra") === "Trans-Siberian Orchestra Tickets & Dates | Tour Ticket Compare", "TSO falls back to the short title form (60 chars)");
   check(proposedTitle("The Psychedelic Furs").length <= 60, "The Psychedelic Furs gets a title within budget");
-  check(!run({ existingTitles: new Set(["Kenny Chesney Tickets & Tour Dates | TourTicketCompare"]) }).eligible, "a duplicate title is rejected");
+  check(!run({ existingTitles: new Set(["Kenny Chesney Tickets & Tour Dates | Tour Ticket Compare"]) }).eligible, "a duplicate title is rejected");
   check(!run({ name: "A Very Long Artist Name That Cannot Fit", sg: { ...good.sg, api_name: "A Very Long Artist Name That Cannot Fit" }, tm: { ...good.tm, api_name: "A Very Long Artist Name That Cannot Fit" } }).eligible, "a name no title form can fit is rejected");
 
   check(!run({ tm: { ...good.tm, segment: "Arts & Theatre" } }).eligible, "a comedian (Arts & Theatre) is rejected");

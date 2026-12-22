@@ -59,7 +59,7 @@ That is a hospitality package, not the standard concert ticket, and the two aren
 
 ## What the Hilary Duff page shows
 
-The [Hilary Duff page](/artists/hilary-duff) lists every tracked date, including dates added since this post was first written, with the ticket sites that have a checked link for each one. Where a price appears, it is one provider's listed price at the time shown beside it, not a final checkout total. TourTicketCompare doesn't sell tickets or run presales.
+The [Hilary Duff page](/artists/hilary-duff) lists every tracked date, including dates added since this post was first written, with the ticket sites that have a checked link for each one. Where a price appears, it is one provider's listed price at the time shown beside it, not a final checkout total. Tour Ticket Compare doesn't sell tickets or run presales.
 
 For other tours with a public on-sale still to come, the [on-sale calendar](/on-sale) lists them by day in each venue's local time.
 

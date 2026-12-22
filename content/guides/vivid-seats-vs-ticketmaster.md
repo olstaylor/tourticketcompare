@@ -48,7 +48,7 @@ sources:
 
 **Short answer:** Vivid Seats isn't owned by Ticketmaster, and neither is better for every event. Ticketmaster is often the official primary seller and also lists labelled resale tickets. Vivid Seats is a resale marketplace. For an official on-sale, start with the seller named by the artist, venue or promoter. For resale, compare the exact event, ticket type, quantity, seats, full total, delivery and buyer protection.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## What is the difference between Ticketmaster and Vivid Seats?
 
@@ -56,7 +56,7 @@ The main difference is the ticket source: Ticketmaster sells primary tickets for
 
 A Ticketmaster primary ticket and a Vivid Seats resale listing aren't automatically equivalent. Even for the same artist, date and venue, the seats, transfer timing and terms can differ. Use the authorised seller for an official onsale; for resale, compare the same ticket type, quantity and complete current total.
 
-On TourTicketCompare, the Vivid Seats button on a date shows Vivid Seats' lowest listed price for that date when its feed supplies one, with how long ago it was checked. The Ticketmaster button is a plain link with no price. Use the figure to decide whether the Vivid Seats listings are worth opening, not as the total you'll pay.
+On Tour Ticket Compare, the Vivid Seats button on a date shows Vivid Seats' lowest listed price for that date when its feed supplies one, with how long ago it was checked. The Ticketmaster button is a plain link with no price. Use the figure to decide whether the Vivid Seats listings are worth opening, not as the total you'll pay.
 
 ## Is it better to buy from Ticketmaster or Vivid Seats?
 

@@ -43,7 +43,7 @@ const HOME_STEPS = [
 const ARTISTS_INDEX_LEAD = "Choose an artist, then pick the date you want to compare ticket prices for.";
 const ARTISTS_INDEX_NOTE = "Coverage varies by artist and region.";
 const HOW_IT_WORKS_LEAD =
-  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. TourTicketCompare is independent and doesn't sell tickets.";
+  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. Tour Ticket Compare is independent and doesn't sell tickets.";
 // <<< site-proposition <<<
 
 const providerCopy = {
@@ -88,7 +88,7 @@ const IMPACT_MARKETPLACE_PROVIDERS = [
 const guidePages = [
   {
     slug: "how-to-compare-concert-ticket-prices",
-    title: "How to Compare Concert Ticket Prices | TourTicketCompare",
+    title: "How to Compare Concert Ticket Prices | Tour Ticket Compare",
     description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     h1: "How to Compare Concert Ticket Prices Safely",
     serverRendered: true
@@ -116,7 +116,7 @@ const guidePages = [
   },
   {
     slug: "when-is-the-best-time-to-buy-concert-tickets",
-    title: "When to Buy Concert Tickets | TourTicketCompare",
+    title: "When to Buy Concert Tickets | Tour Ticket Compare",
     description: "Learn how to choose when to buy concert tickets by weighing certainty, seat choice, group seating, budget, delivery timing, provider terms, and risk tolerance.",
     h1: "When should I buy concert tickets?",
     serverRendered: true
@@ -130,28 +130,28 @@ const guidePages = [
   },
   {
     slug: "how-to-avoid-ticket-scams",
-    title: "How to Avoid Ticket Scams | TourTicketCompare",
+    title: "How to Avoid Ticket Scams | Tour Ticket Compare",
     description: "Learn how to spot fraudulent ticket sellers, fake platforms, counterfeit tickets, and scam tactics. Use verified platforms and protect yourself at checkout.",
     h1: "How do I avoid ticket scams and fake listings?",
     serverRendered: true
   },
   {
     slug: "why-ticket-prices-change",
-    title: "Why Do Concert Ticket Prices Change? | TourTicketCompare",
+    title: "Why Do Concert Ticket Prices Change? | Tour Ticket Compare",
     description: "Learn why concert ticket totals can change because of onsale demand, provider pricing methods, resale seller decisions, fees, seat details, delivery, and terms.",
     h1: "Why do concert ticket prices change?",
     serverRendered: true
   },
   {
     slug: "ticketmaster-vs-stubhub",
-    title: "Ticketmaster vs StubHub: Compare Safely | TourTicketCompare",
+    title: "Ticketmaster vs StubHub: Compare Safely",
     description: "Compare Ticketmaster and StubHub by checking event source, ticket type, final totals, delivery timing, and provider terms before checkout.",
     h1: "How should I compare Ticketmaster and StubHub?",
     serverRendered: true
   },
   {
     slug: "seatgeek-promo-code-guide",
-    title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
+    title: "SeatGeek Promo Code Guide: Verify Safely",
     description: "Does a SeatGeek promo code work? Only checkout can say. How codes usually work, why they fail and how to test one safely before you pay.",
     h1: "How should I verify a SeatGeek promo code safely?",
     serverRendered: true
@@ -165,7 +165,7 @@ const guidePages = [
   },
   {
     slug: "ticket-delivery-and-transfer-timing",
-    title: "Ticket Delivery & Transfer Timing | TourTicketCompare",
+    title: "Ticket Delivery & Transfer Timing | Tour Ticket Compare",
     description: "Learn how to check ticket delivery methods and transfer timing so checkout terms match your travel and event plans.",
     h1: "How do ticket delivery and transfer timing affect risk?",
     serverRendered: true
@@ -179,21 +179,21 @@ const guidePages = [
   },
   {
     slug: "how-to-prepare-for-a-ticket-onsale",
-    title: "How to Prepare for a Concert Onsale | TourTicketCompare",
+    title: "How to Prepare for a Concert Onsale | Tour Ticket Compare",
     description: "Practical pre-onsale and onsale-day routine for major concert tickets, covering presales, account setup, queues, listing checks, and what to do if you miss out.",
     h1: "How do I prepare for a concert ticket onsale?",
     serverRendered: true
   },
   {
     slug: "how-to-read-a-ticket-listing",
-    title: "How to Read a Concert Ticket Listing | TourTicketCompare",
+    title: "How to Read a Concert Ticket Listing | Tour Ticket Compare",
     description: "Learn how to read concert ticket listings by checking section, row, seat, listing notes, ticket type, delivery method, and cross-checks before checkout.",
     h1: "How do I read a concert ticket listing?",
     serverRendered: true
   },
   {
     slug: "what-to-do-if-a-concert-is-postponed-or-cancelled",
-    title: "Concert Postponed or Cancelled | TourTicketCompare",
+    title: "Concert Postponed or Cancelled | Tour Ticket Compare",
     description: "Learn what to check if a concert is postponed, rescheduled, or cancelled, including provider updates, refunds, transfers, resale rules, and ticket delivery.",
     h1: "What should I do if a concert is postponed or cancelled?",
     serverRendered: true
@@ -249,58 +249,58 @@ const guideClusters = [
 
 const routeMeta = {
   "/": {
-    title: "Compare Concert Ticket Prices by Artist | TourTicketCompare",
+    title: "Compare Concert Ticket Prices | Tour Ticket Compare",
     description:
       "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total."
   },
   "/compare-concert-ticket-prices": {
-    title: "Compare Artist Ticket Prices by Show | TourTicketCompare",
+    title: "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
     description:
       "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total."
   },
   "/artists": {
-    title: "Artists | TourTicketCompare",
+    title: "Artists | Tour Ticket Compare",
     description:
       "Browse major artist pages with verified ticket links where available and practical buying guidance on what to check before checkout."
   },
   "/guides": {
-    title: "Concert Ticket Buying Guides | TourTicketCompare",
+    title: "Concert Ticket Buying Guides | Tour Ticket Compare",
     description:
       "Practical concert-ticket guides on matching listings, checking final totals, choosing primary or resale, timing a purchase, and confirming provider terms."
   },
   "/how-it-works": {
-    title: "How TourTicketCompare Works",
+    title: "How Tour Ticket Compare Works",
     description:
-      "How TourTicketCompare checks official sources, keeps ticket links specific, and gives you clear guidance on what to confirm before checkout."
+      "How Tour Ticket Compare checks official sources, keeps ticket links specific, and gives you clear guidance on what to confirm before checkout."
   },
   "/about": {
-    title: "About TourTicketCompare",
+    title: "About Tour Ticket Compare",
     description:
-      "TourTicketCompare is an independent, unofficial ticket research site for major live music tours and verified links where available."
+      "Tour Ticket Compare is an independent, unofficial ticket research site for major live music tours and verified links where available."
   },
   "/contact": {
-    title: "Contact TourTicketCompare",
-    description: "Contact TourTicketCompare about broken ticket links, incorrect event details, provider-link issues, or general site feedback."
+    title: "Contact Tour Ticket Compare",
+    description: "Contact Tour Ticket Compare about broken ticket links, incorrect event details, provider-link issues, or general site feedback."
   },
   "/editorial-policy": {
-    title: "Editorial Policy | TourTicketCompare",
+    title: "Editorial Policy | Tour Ticket Compare",
     description:
-      "The editorial rules TourTicketCompare follows before publishing artist facts, tour pages, provider links, prices, or availability."
+      "The editorial rules Tour Ticket Compare follows before publishing artist facts, tour pages, provider links, prices, or availability."
   },
   "/affiliate-disclosure": {
-    title: "Affiliate Disclosure | TourTicketCompare",
+    title: "Affiliate Disclosure | Tour Ticket Compare",
     description:
-      "How TourTicketCompare uses affiliate links while staying independent, unofficial, and focused on checked ticket destinations."
+      "How Tour Ticket Compare uses affiliate links while staying independent, unofficial, and focused on checked ticket destinations."
   },
   "/privacy": {
-    title: "Privacy Policy | TourTicketCompare",
+    title: "Privacy Policy | Tour Ticket Compare",
     description:
-      "How TourTicketCompare handles analytics, watchlist signups, and information when you browse or follow a ticket link."
+      "How Tour Ticket Compare handles analytics, watchlist signups, and information when you browse or follow a ticket link."
   },
   "/terms": {
-    title: "Terms of Use | TourTicketCompare",
+    title: "Terms of Use | Tour Ticket Compare",
     description:
-      "The ground rules for using TourTicketCompare's independent ticket-research pages and external provider links."
+      "The ground rules for using Tour Ticket Compare's independent ticket-research pages and external provider links."
   }
 };
 
@@ -1433,7 +1433,7 @@ function renderTrustSection() {
   text(header, "h2", "How the site stays honest").id = "trustTitle";
   const panel = document.createElement("div");
   panel.className = "nested-panel";
-  text(panel, "p", "TourTicketCompare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.");
+  text(panel, "p", "Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.");
   const links = document.createElement("p");
   links.append(
     document.createTextNode("Learn more: "),
@@ -3813,8 +3813,8 @@ function renderArtistFaq(artist) {
           "No. This page does not publish tour dates unless event details have been verified. Use the verified ticket link, when available, to check current platform information."
         ],
         [
-          `Does TourTicketCompare sell ${artist.name} tickets?`,
-          "No. TourTicketCompare does not sell tickets directly. It links to external ticketing platforms when a destination is verified."
+          `Does Tour Ticket Compare sell ${artist.name} tickets?`,
+          "No. Tour Ticket Compare does not sell tickets directly. It links to external ticketing platforms when a destination is verified."
         ],
         [
           "Are prices shown here?",
@@ -3920,7 +3920,7 @@ function renderGuide(guide) {
   const next = document.createElement("section");
   next.className = "nested-panel";
   text(next, "h2", "Next steps");
-  text(next, "p", "Use an artist page to look for checked event links where available, read how TourTicketCompare decides what to publish, or review how affiliate links are disclosed before leaving for a provider site.");
+  text(next, "p", "Use an artist page to look for checked event links where available, read how Tour Ticket Compare decides what to publish, or review how affiliate links are disclosed before leaving for a provider site.");
   const actions = document.createElement("div");
   actions.className = "action-row";
   actions.append(buttonLink("Find an artist", "/artists", "primary"), buttonLink("How it works", "/how-it-works", "secondary"), buttonLink("Affiliate disclosure", "/affiliate-disclosure", "secondary"));
@@ -3953,12 +3953,12 @@ function renderHowItWorks() {
   const section = document.createElement("section");
   section.className = "content-page";
   section.append(renderBreadcrumb([{ label: "Home", href: "/" }, { label: "How it works" }]));
-  text(section, "h1", "How TourTicketCompare works");
+  text(section, "h1", "How Tour Ticket Compare works");
   text(section, "p", HOW_IT_WORKS_LEAD, "lead");
 
   const whatWeDo = document.createElement("section");
   whatWeDo.className = "nested-panel";
-  text(whatWeDo, "h2", "What TourTicketCompare does");
+  text(whatWeDo, "h2", "What Tour Ticket Compare does");
   whatWeDo.append(
     createList([
       "Organises verified ticket links from official providers like Ticketmaster.",
@@ -3971,7 +3971,7 @@ function renderHowItWorks() {
 
   const whatWeDont = document.createElement("section");
   whatWeDont.className = "nested-panel";
-  text(whatWeDont, "h2", "What TourTicketCompare does not do");
+  text(whatWeDont, "h2", "What Tour Ticket Compare does not do");
   whatWeDont.append(
     createList([
       "Sell tickets directly.",
@@ -3988,7 +3988,7 @@ function renderHowItWorks() {
   text(
     howLinks,
     "p",
-    "Ticket buttons on event cards link to external ticketing platforms. Some links may be affiliate links, which means TourTicketCompare may earn a commission if you purchase through them at no extra cost to you."
+    "Ticket buttons on event cards link to external ticketing platforms. Some links may be affiliate links, which means Tour Ticket Compare may earn a commission if you purchase through them at no extra cost to you."
   );
   text(
     howLinks,
@@ -4024,7 +4024,7 @@ function renderGeneralFaq() {
   faq.className = "nested-panel faq-panel";
   text(faq, "h2", "FAQ");
   [
-    ["Is TourTicketCompare official?", "No. TourTicketCompare is independent and unofficial."],
+    ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial."],
     ["Does the site sell tickets directly?", "No. Ticket buying happens on the external provider site."],
     ["Why are some ticket buttons missing?", "Ticket buttons are hidden until the destination can be verified."],
     ["Can final prices change?", "Yes. External ticketing sites set their own prices, fees, availability, and checkout terms."]
@@ -4056,7 +4056,7 @@ function renderSimplePage(type) {
   if (serverRenderedTitleId && document.getElementById(serverRenderedTitleId)) return;
   const section = document.createElement("section");
   section.className = "content-page";
-  section.append(renderBreadcrumb([{ label: "Home", href: "/" }, { label: routeMeta[`/${type}`].title.replace(" | TourTicketCompare", "") }]));
+  section.append(renderBreadcrumb([{ label: "Home", href: "/" }, { label: routeMeta[`/${type}`].title.replace(" | Tour Ticket Compare", "") }]));
 
   // Policy copy mirrors the server renderer in functions/[[path]].js. Each
   // paragraph is a list of parts: a string is text, a [label, href] pair is a
@@ -4079,8 +4079,8 @@ function renderSimplePage(type) {
 
   if (type === "privacy") {
     text(section, "h1", "Privacy policy");
-    text(section, "p", "This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.", "lead");
-    const actions = document.createElement("div"); actions.className = "action-row"; actions.append(buttonLink("About TourTicketCompare", "/about", "primary"), buttonLink("Contact", "/contact", "secondary"), buttonLink("Affiliate disclosure", "/affiliate-disclosure", "secondary"), buttonLink("Terms of use", "/terms", "secondary"));
+    text(section, "p", "This page explains what information Tour Ticket Compare handles when you browse the site, leave an email address, or follow a ticket link.", "lead");
+    const actions = document.createElement("div"); actions.className = "action-row"; actions.append(buttonLink("About Tour Ticket Compare", "/about", "primary"), buttonLink("Contact", "/contact", "secondary"), buttonLink("Affiliate disclosure", "/affiliate-disclosure", "secondary"), buttonLink("Terms of use", "/terms", "secondary"));
     section.append(
       policySection("Information the site collects", [], [
         "Email forms. The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. A first and last name are optional on these forms and on the “My shows” email box; if you give them they are stored with your address. If you ask on “My shows” for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.",
@@ -4090,7 +4090,7 @@ function renderSimplePage(type) {
       policySection("Cookies and browser storage", [[
         "Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ",
         ["Google's privacy policy", "https://policies.google.com/privacy"],
-        ", and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies. If you reject, neither loads. You can change your choice at any time with “Cookie settings” at the bottom of every page. TourTicketCompare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited."
+        ", and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies. If you reject, neither loads. You can change your choice at any time with “Cookie settings” at the bottom of every page. Tour Ticket Compare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited."
       ]]),
       policySection("How the information is used", [], [
         "To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.",
@@ -4103,7 +4103,7 @@ function renderSimplePage(type) {
         "Cloudflare hosts the site. It processes every request, including your IP address, to serve and protect the site, and stores the form and measurement records described above.",
         "Google receives analytics data through Google Analytics, if you accept cookies.",
         "Impact, an affiliate network, receives a page-impression request from each page you view through its publisher tag, if you accept cookies.",
-        "Ticket sites receive your visit when you click a ticket button. TourTicketCompare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there."
+        "Ticket sites receive your visit when you click a ticket button. Tour Ticket Compare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there."
       ]),
       policySection("How long it is kept", [[
         "Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule."
@@ -4124,20 +4124,20 @@ function renderSimplePage(type) {
 
   if (type === "terms") {
     text(section, "h1", "Terms of use");
-    text(section, "p", "These terms set the ground rules for using TourTicketCompare, an independent and unofficial ticket-research site. By using the site you accept them.", "lead");
-    const actions = document.createElement("div"); actions.className = "action-row"; actions.append(buttonLink("About TourTicketCompare", "/about", "primary"), buttonLink("Privacy policy", "/privacy", "secondary"), buttonLink("Contact", "/contact", "secondary"));
+    text(section, "p", "These terms set the ground rules for using Tour Ticket Compare, an independent and unofficial ticket-research site. By using the site you accept them.", "lead");
+    const actions = document.createElement("div"); actions.className = "action-row"; actions.append(buttonLink("About Tour Ticket Compare", "/about", "primary"), buttonLink("Privacy policy", "/privacy", "secondary"), buttonLink("Contact", "/contact", "secondary"));
     section.append(
-      policySection("What the site provides", [["TourTicketCompare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site."]]),
+      policySection("What the site provides", [["Tour Ticket Compare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site."]]),
       policySection("Prices, dates and provider information", [["Prices and other details change. A price shown here is a listed price captured at the time stamped beside it, not a live quote, a promise of availability, or a final checkout total. Before buying, confirm the event, seat details, final price, fees, delivery, refund, transfer and resale terms on the ticket site."]]),
-      policySection("Ticket sites and affiliate links", [["Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn TourTicketCompare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ", ["affiliate disclosure", "/affiliate-disclosure"], "."]]),
+      policySection("Ticket sites and affiliate links", [["Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn Tour Ticket Compare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ", ["affiliate disclosure", "/affiliate-disclosure"], "."]]),
       policySection("Email alerts", [["Leaving an email address on the site is optional. How that address is stored and used, and how to have it removed, is set out in the ", ["privacy policy", "/privacy"], "."]]),
       policySection("Using the site responsibly", [], [
         "Use the site lawfully and do not interfere with its operation or security.",
         "Do not copy, republish, overload, probe, or attempt to bypass access controls on the site or its services.",
         "Do not treat general guidance as financial, legal, ticketing, or travel advice for your individual circumstances."
       ]),
-      policySection("Content and trademarks", [["The site's text, design and compiled data belong to TourTicketCompare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them."]]),
-      policySection("Accuracy and liability", [["Information is checked automatically before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, TourTicketCompare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ", ["contact page", "/contact"], "."]]),
+      policySection("Content and trademarks", [["The site's text, design and compiled data belong to Tour Ticket Compare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them."]]),
+      policySection("Accuracy and liability", [["Information is checked automatically before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, Tour Ticket Compare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ", ["contact page", "/contact"], "."]]),
       policySection("Changes and contact", [["The site and these terms may change as the service develops; the version on this page is the one that applies. Questions about these terms can be sent to ", helloEmail, "."]])
     );
     text(section, "p", "This is a plain-language policy, not legal advice.", "disclosure-note");
@@ -4149,7 +4149,7 @@ function renderSimplePage(type) {
     text(
       section,
       "p",
-      "TourTicketCompare is an independent, unofficial ticket research site. Some ticket links are affiliate links, which means the site may earn a commission when you buy. You do not pay extra because of it.",
+      "Tour Ticket Compare is an independent, unofficial ticket research site. Some ticket links are affiliate links, which means the site may earn a commission when you buy. You do not pay extra because of it.",
       "lead"
     );
 
@@ -4183,7 +4183,7 @@ function renderSimplePage(type) {
     sources.append(
       createList(
         [
-          "Official sources: Artist-level and event pages on official ticketing sites (typically Ticketmaster). These are plain links — TourTicketCompare has no Ticketmaster affiliate relationship and earns nothing when you use them.",
+          "Official sources: Artist-level and event pages on official ticketing sites (typically Ticketmaster). These are plain links — Tour Ticket Compare has no Ticketmaster affiliate relationship and earns nothing when you use them.",
           "Resale marketplaces: Verified platforms like SeatGeek and Vivid Seats. These links may be affiliate links and may generate commission when you buy.",
           "Guidance: Buying guides and checklists are informational; the site does not sell tickets directly."
         ],
@@ -4213,7 +4213,7 @@ function renderSimplePage(type) {
     text(
       checkout,
       "p",
-      "Read the provider's terms and conditions. Confirm the event date, venue, seat information, final total, delivery method, refund policy, and transfer rules. These details come from the ticket provider, not from TourTicketCompare."
+      "Read the provider's terms and conditions. Confirm the event date, venue, seat information, final total, delivery method, refund policy, and transfer rules. These details come from the ticket provider, not from Tour Ticket Compare."
     );
 
     const disclosure = document.createElement("section");
@@ -4222,7 +4222,7 @@ function renderSimplePage(type) {
     text(
       disclosure,
       "p",
-      "When you click through an affiliate link and complete a purchase, the provider may pay TourTicketCompare a commission. That commission keeps the site running and the guides free. It does not cost you any extra."
+      "When you click through an affiliate link and complete a purchase, the provider may pay Tour Ticket Compare a commission. That commission keeps the site running and the guides free. It does not cost you any extra."
     );
 
     const actions = document.createElement("div");
@@ -4249,7 +4249,7 @@ function renderSimplePage(type) {
     routeCopy.append(
       document.createTextNode("Email "),
       link("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com", "text-link"),
-      document.createTextNode(" — that's the quickest way to reach a person. TourTicketCompare is also on X as "),
+      document.createTextNode(" — that's the quickest way to reach a person. Tour Ticket Compare is also on X as "),
       link("@tourticketcomp", "https://x.com/tourticketcomp", "text-link"),
       document.createTextNode(" and on Instagram as "),
       link("@tourticketcompare", "https://www.instagram.com/tourticketcompare", "text-link"),
@@ -4287,7 +4287,7 @@ function renderSimplePage(type) {
     text(
       limits,
       "p",
-      "TourTicketCompare doesn't sell tickets, so it can't do anything about an order, a refund, a transfer, a delivery that hasn't turned up, a payment problem, or an account you're locked out of. Those all have to go to the ticket site you bought from — the one on your confirmation email."
+      "Tour Ticket Compare doesn't sell tickets, so it can't do anything about an order, a refund, a transfer, a delivery that hasn't turned up, a payment problem, or an account you're locked out of. Those all have to go to the ticket site you bought from — the one on your confirmation email."
     );
 
     const actions = document.createElement("div");
@@ -4299,11 +4299,11 @@ function renderSimplePage(type) {
   }
 
   if (type === "about") {
-    text(section, "h1", "About TourTicketCompare");
+    text(section, "h1", "About Tour Ticket Compare");
     text(
       section,
       "p",
-      "TourTicketCompare is an independent site for working out where to buy tickets to a big tour — and what you'll actually pay.",
+      "Tour Ticket Compare is an independent site for working out where to buy tickets to a big tour — and what you'll actually pay.",
       "lead"
     );
 
@@ -4343,7 +4343,7 @@ function renderSimplePage(type) {
     text(
       affiliateNote,
       "p",
-      "Some links earn TourTicketCompare a commission when you buy. That's how the site pays for itself — and it has no say in what gets published. A link goes up once its destination has been checked, whether or not it earns anything."
+      "Some links earn Tour Ticket Compare a commission when you buy. That's how the site pays for itself — and it has no say in what gets published. A link goes up once its destination has been checked, whether or not it earns anything."
     );
 
     const actions = document.createElement("div");
@@ -4467,7 +4467,7 @@ function renderComparisonHub() {
 }
 
 function renderNotFound() {
-  setMeta({ title: "Page Not Found | TourTicketCompare", description: "This TourTicketCompare page is not published." }, true);
+  setMeta({ title: "Page Not Found | Tour Ticket Compare", description: "This Tour Ticket Compare page is not published." }, true);
   const section = document.createElement("section");
   section.className = "content-page";
   text(section, "h1", "Page not found");

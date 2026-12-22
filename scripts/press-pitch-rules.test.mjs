@@ -3,7 +3,7 @@ import { OPT_OUT_LINE, buildEmail, checkPitch, parseList } from "./lib/press-pit
 
 const now = Date.parse("2026-12-08T16:00:00Z");
 const item = (extra = {}) => ({ id: "a", kit: "u2", name: "A Writer", outlet: "Example Times", email: "a@example.com", articleUrl: "https://example.com/story",
-  subject: "s", text: `Hi A. Median lowest listed price, as of 8 Dec 14:30 UTC, fell.\n\nCite as: TourTicketCompare, test, as of 8 Dec 2026.\n\n${OPT_OUT_LINE}`, ...extra });
+  subject: "s", text: `Hi A. Median lowest listed price, as of 8 Dec 14:30 UTC, fell.\n\nCite as: Tour Ticket Compare, test, as of 8 Dec 2026.\n\n${OPT_OUT_LINE}`, ...extra });
 const dnc = parseList("Line of Best Fit; Rolling Stone; Consequence (consequence.net); Billboard");
 const run = (it, o = {}) => checkPitch(it, { dnc, now, ...o });
 
@@ -32,6 +32,6 @@ assert.ok(mail.headers["List-Unsubscribe"].includes("STOP"));
 assert.ok(mail.text.includes("TTC data desk") && !/ollie/i.test(mail.text));
 console.log("press-pitch-rules tests passed");
 
-const named = buildEmail(item(), { from: "TourTicketCompare <alerts@tourticketcompare.com>", replyTo: "o@example.com", postalAddress: "1 Test Street" });
+const named = buildEmail(item(), { from: "Tour Ticket Compare <alerts@tourticketcompare.com>", replyTo: "o@example.com", postalAddress: "1 Test Street" });
 assert.equal(named.from, "TTC data desk <alerts@tourticketcompare.com>");
 assert.equal(named.headers["List-Unsubscribe"], "<mailto:alerts@tourticketcompare.com?subject=STOP>");

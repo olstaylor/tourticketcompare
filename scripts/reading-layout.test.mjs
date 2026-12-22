@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readingLayout } from "../functions/_reading-layout.js";
 
-const article = `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle"><nav>Breadcrumbs</nav><h1 id="guideTitle">Buying tickets</h1><p class="lead">An introduction.</p><div class="guide-provenance">By TourTicketCompare</div><section class="nested-panel"><p>The opening paragraph.</p></section><section class="nested-panel"><h2 id="reading-section-1">Seats &amp; views</h2><p>Seat advice.</p></section><section class="nested-panel"><h2>Fees &lt; checkout total</h2><p>Fee advice.</p></section><section class="nested-panel"><h2><em>Delivery</em></h2><a href="/artists">Find tickets</a></section><div class="action-row">Next steps</div></section></main>`;
+const article = `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle"><nav>Breadcrumbs</nav><h1 id="guideTitle">Buying tickets</h1><p class="lead">An introduction.</p><div class="guide-provenance">By Tour Ticket Compare</div><section class="nested-panel"><p>The opening paragraph.</p></section><section class="nested-panel"><h2 id="reading-section-1">Seats &amp; views</h2><p>Seat advice.</p></section><section class="nested-panel"><h2>Fees &lt; checkout total</h2><p>Fee advice.</p></section><section class="nested-panel"><h2><em>Delivery</em></h2><a href="/artists">Find tickets</a></section><div class="action-row">Next steps</div></section></main>`;
 const rendered = readingLayout(article, { type: "guide", path: "/guides/buying-tickets" });
 assert.match(rendered, /reading-page/);
 const header = rendered.match(/<header class="reading-heading">([\s\S]*?)<\/header>/)[1];

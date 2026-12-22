@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Doja Cat's Tour Ma Vie World Tour has 10 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Charlotte was listed at $59 at the low end, and the next date in New York at $128 at the high end, 2.1 times as much. The median city was listed at $73.50.
+Doja Cat's Tour Ma Vie World Tour has 10 dates that Tour Ticket Compare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Charlotte was listed at $59 at the low end, and the next date in New York at $128 at the high end, 2.1 times as much. The median city was listed at $73.50.
 
 ## Doja Cat ticket prices by city
 
@@ -58,6 +58,6 @@ TicketNetwork also had a recent listed price for the next date in 8 of these cit
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Doja Cat ticket price guide](/artists/doja-cat/ticket-prices).

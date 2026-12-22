@@ -11,7 +11,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-TourTicketCompare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
+Tour Ticket Compare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
 
 | Site | Dates | Lower | Higher | About the same |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ Artists with fewer than 5 dates on StubHub International are counted above but n
 
 ## What this does and doesn't say
 
-- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and TourTicketCompare doesn't have enough history yet to answer it reliably.
+- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and Tour Ticket Compare doesn't have enough history yet to answer it reliably.
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 - **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.
 

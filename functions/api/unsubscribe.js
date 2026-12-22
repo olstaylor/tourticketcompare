@@ -1,6 +1,6 @@
 import { EMAIL_ALERT_SCHEMA_STATEMENTS, isUnsubscribeToken } from "../_email-alerts.js";
 
-// Unsubscribe from TourTicketCompare emails, from the link in a date-alert
+// Unsubscribe from Tour Ticket Compare emails, from the link in a date-alert
 // email (scripts/send-date-alerts.mjs).
 //
 // GET shows a confirmation page with one button and changes nothing, so a mail
@@ -24,13 +24,13 @@ async function ensureSchema(db) {
 const PAGES = {
   confirm: {
     status: 200,
-    heading: "Unsubscribe from TourTicketCompare emails",
-    message: "Press the button to stop all emails from TourTicketCompare, including artist date alerts."
+    heading: "Unsubscribe from Tour Ticket Compare emails",
+    message: "Press the button to stop all emails from Tour Ticket Compare, including artist date alerts."
   },
   done: {
     status: 200,
     heading: "You're unsubscribed",
-    message: "You won't get any more emails from TourTicketCompare. If you sign up for an artist alert again later, that new signup will be honoured."
+    message: "You won't get any more emails from Tour Ticket Compare. If you sign up for an artist alert again later, that new signup will be honoured."
   },
   invalid: {
     status: 400,
@@ -49,8 +49,8 @@ function page(kind, token = "") {
   const form =
     kind === "confirm"
       ? `<form method="post" action="/api/unsubscribe?t=${token}"><button class="button button-primary" type="submit">Unsubscribe</button></form><p class="muted"><a href="/api/my-data?t=${token}">Or delete the information we hold about you</a></p>`
-      : `<div class="action-row"><a class="button button-secondary" href="/">Back to TourTicketCompare</a></div>`;
-  const body = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>${heading} | TourTicketCompare</title><link rel="stylesheet" href="/styles.css?v=20261106a" /></head><body><main id="mainContent"><section class="content-page"><h1>${heading}</h1><p class="lead">${message}</p>${form}</section></main></body></html>`;
+      : `<div class="action-row"><a class="button button-secondary" href="/">Back to Tour Ticket Compare</a></div>`;
+  const body = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>${heading} | Tour Ticket Compare</title><link rel="stylesheet" href="/styles.css?v=20261106a" /></head><body><main id="mainContent"><section class="content-page"><h1>${heading}</h1><p class="lead">${message}</p>${form}</section></main></body></html>`;
   return new Response(body, {
     status,
     headers: {

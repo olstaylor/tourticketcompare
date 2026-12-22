@@ -54,7 +54,7 @@ Fees aren't always hidden or added late. But the headline price isn't a reliable
 
 ## What each site says about its own fees
 
-This table repeats what the sites publish about their own checkout pages, with the date TourTicketCompare last read each source. It is not a comparison of which site is cheaper, and it does not describe the prices TourTicketCompare records.
+This table repeats what the sites publish about their own checkout pages, with the date Tour Ticket Compare last read each source. It is not a comparison of which site is cheaper, and it does not describe the prices Tour Ticket Compare records.
 
 | Site | What it says about fees on its own site | Source | Last read |
 |---|---|---|---|
@@ -64,7 +64,7 @@ This table repeats what the sites publish about their own checkout pages, with t
 | StubHub | Covered by the same US rule as every other seller: mandatory fees must be in the upfront total, which may still exclude taxes and shipping | FTC fees rule FAQ | 21 Sep 2026 |
 | TicketNetwork, Ticket Liquidator | Not stated in the sources checked, so no claim is made here; read the order summary | n/a | n/a |
 
-The prices TourTicketCompare lists are starting prices supplied by approved partner sources. Whether a listed price includes fees is not confirmed for these sites, so a listed price on this site is never a checkout total. Open the matched event and compare the final total for the tickets you choose.
+The prices Tour Ticket Compare lists are starting prices supplied by approved partner sources. Whether a listed price includes fees is not confirmed for these sites, so a listed price on this site is never a checkout total. Open the matched event and compare the final total for the tickets you choose.
 
 ## How to compare the total fairly
 
@@ -75,7 +75,7 @@ Compare the final checkout total for genuinely equivalent tickets, not the first
 - Check delivery timing alongside the total: the lowest total may rely on a method that does not suit your plans.
 - Treat optional extras separately so you know whether they changed the result.
 
-If you are still only looking at a generic provider page, return to the [artist index](/artists) and choose the event first. TourTicketCompare never says one ticket site is always cheaper. The listed price on a date's button helps you pick which pages to open; the comparison itself happens at checkout.
+If you are still only looking at a generic provider page, return to the [artist index](/artists) and choose the event first. Tour Ticket Compare never says one ticket site is always cheaper. The listed price on a date's button helps you pick which pages to open; the comparison itself happens at checkout.
 
 ## Practical checklist
 

@@ -4,7 +4,7 @@ seo_title: How a ticket link gets published
 description: What has to be true before a ticket button appears here, which checks a person does and which are automatic, and what happens when a link stops working.
 summary: Some of the checking behind a ticket button here is done by a person, and some is done automatically under strict rules. Here's which is which, and what happens when a link breaks.
 date: 2026-08-01
-updated: 2026-10-11
+updated: 2026-12-22
 status: published
 tags:
   - how-we-work
@@ -20,7 +20,7 @@ A ticket button only appears here once its link has been checked. If a link can'
 
 When an artist is first added, their page is bare on purpose: a name, a short summary, and nothing else. No ticket buttons, no ticket-site logos, no dates. The page is also kept out of search results until it's ready.
 
-There are two ways an artist gets their buttons. Either a person opens the link in a browser and checks three things: it loads, it's the right artist (not someone with the same name), and it's the ticket site's own page rather than a chain of redirects. Or it happens automatically, but only when both SeatGeek and Ticketmaster return an exact match for the name, Ticketmaster lists the act as music and not a tribute act, the name isn't on a block list, and both artist pages exist. No more than five artists a day go through that way, and any of them can be undone in one step.
+There are two ways an artist gets their buttons. Either a person opens the link in a browser and checks three things: it loads, it's the right artist (not someone with the same name), and it's the ticket site's own page rather than a chain of redirects. Or it happens automatically, but only when both SeatGeek and Ticketmaster return an exact match for the name, Ticketmaster lists the act as music and not a tribute act, the name isn't on a block list, and both artist pages exist. No more than one artist a day, and three in any seven days, go through that way, and any of them can be undone in one step.
 
 ## Show dates are added automatically
 

@@ -158,7 +158,7 @@ assert(multiLinks.map((u) => u.searchParams.get("provider")).join() === "seatgee
 for (const link of multiLinks.slice(1)) {
   assert(link.searchParams.get("linkType") === "search" && !link.searchParams.has("showId") && !link.searchParams.has("destinationUrl"), "a search button names no show and carries no destination");
 }
-assert(new RegExp(`a search for ${withSg.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")} on TicketNetwork, Ticket Liquidator, Vivid Seats and StubHub International, not this date`).test(multiUnmatched), "the note says it opens a search, not this date");
+assert(!multiUnmatched.includes("data-artist-check-note") && /Site search · not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
 assert(checkLinks(multiMatched).length === 4 && !/SeatGeek, /.test(multiMatched), "a matched SeatGeek date still gets the four search buttons but not SeatGeek's");
 const published = JSON.parse((multi.board.match(/data-artist-checks="([^"]*)"/)[1]).replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
 assert(published.length === 5 && published.every((check) => check.href.startsWith("/api/out?")), "the board publishes all five links for hydration");

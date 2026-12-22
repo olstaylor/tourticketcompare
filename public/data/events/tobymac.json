@@ -2729,7 +2729,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk3_-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-22",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2764,6 +2764,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk3_-",
     "timezone": "America/Indiana/Indianapolis",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Hip-Hop/Rap"
   }
 ]

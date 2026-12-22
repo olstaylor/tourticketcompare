@@ -347,9 +347,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(answerLine.includes("GBP 395") && !answerLine.includes("GBP 50"), "a cheaper later date does not become a tour-wide minimum");
   // The first three dates (Manchester) are unpriced, so the next-dates table
   // shows the next dates that have a price, each with its own figure, and says so.
-  const nextDates = artist.html.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-  assert(text(nextDates).includes("Next Lizzy McAlpine dates with a listed price"), "a table of unpriced dates gives way to the next priced dates, and its heading says so");
-  assert(text(nextDates).includes("GBP 395") && !/Sep 12, 2026/.test(text(nextDates)), "the priced dates replace the unpriced ones");
+  assert(!artist.html.includes("artistNextDatesTitle"), "the artist page has no next-dates preview table (owner decision 2026-12-21); the guide keeps its own");
   assert(artist.html.indexOf("GBP 395") < artist.html.indexOf('id="artistShowBoard"'), "the first price now sits above the date board");
   const guideNext = guide.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
   assert(text(guideNext).includes("with a listed price") && text(guideNext).includes("GBP 395"), "the price guide's next dates do the same");
@@ -372,11 +370,11 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     ["failing", {}, "Prices couldn't be loaded"]
   ]) {
     const fallback = await render("/artists/lizzy-mcalpine", { withDb, events: lizzyEvents, dbOptions });
-    const fallbackLead = text(fallback.html.match(/<div data-artist-lead>([\s\S]*?)<\/div>/)?.[1]);
+    const fallbackLead = text(fallback.html.match(/<div data-artist-lead>([\s\S]*?)id="artistShowBoard"/)?.[1]);
     assert(fallbackLead.includes(expected) && !fallbackLead.includes("GBP 395"), "missing, expired or unavailable snapshots retain the guide's honest fallback");
   }
   const other = await render("/artists/oasis");
-  const otherLead = text(other.html.match(/<div data-artist-lead>([\s\S]*?)<\/div>/)?.[1]);
+  const otherLead = text(other.html.match(/<div data-artist-lead>([\s\S]*?)id="artistShowBoard"/)?.[1]);
   assert(!otherLead.includes("dates show a listed resale price right now"), "other artist leads do not receive the Lizzy pilot");
 }
 
@@ -505,12 +503,12 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   const artistCheapest = artistLead.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
   assert(/<h2 id="artistCheapestTitle">Cheapest Oasis tickets<\/h2>/.test(artistCheapest), "the artist page lead names the cheapest ticket");
   assert(
-    text(artistCheapest).includes("Cheapest listed price of 2 priced dates: GBP 182 on Vivid Seats for Fri, Sep 11, 2026 in Manchester (Heaton Park).") && /datetime="2026-08-09T09:00/.test(artistCheapest),
+    (() => { const t = text(artistCheapest); return t.includes("GBP 182") && t.includes("listed price · fees not confirmed") && t.includes("Fri, Sep 11, 2026 · Manchester (Heaton Park)") && t.includes("View on Vivid Seats") && t.includes("Cheapest listed price of 2 priced dates."); })() && /datetime="2026-08-09T09:00/.test(artistCheapest),
     `the artist-page pick carries site, date, place and check time (got ${text(artistCheapest).slice(0, 240)})`
   );
   assert(artistCheapest.replace(/&amp;/g, "&").includes("ctaLocation=artist_cheapest") && artistLead.indexOf("price-cheapest") < artistLead.indexOf("price-guide-link"), "the artist-page pick sits under the intro, before the price-guide link, and reports its own cta location");
-  assert(/<span class="provider-cta-role">Resale marketplace \u00b7 Fri, Sep 11, 2026 \u00b7 Manchester<\/span>/.test(artistCheapest), "the cross-city cheapest button names the city as well as the date");
-  assert(/checked/i.test(text(artistCheapest)) && !/fees not confirmed/.test(text(artistCheapest)), "the artist-page pick shows its check time without a repeated fee caveat");
+  assert(text(artistCheapest).includes("from GBP 182, Fri, Sep 11, 2026 · Manchester"), "the cheapest button names its price, date and city for screen readers (the visible label is \"View on <seller>\")");
+  assert(/checked/i.test(text(artistCheapest)) && (text(artistCheapest).match(/fees not confirmed/g) || []).length === 1, "the artist-page pick shows its check time and states the fee basis once, beside the price");
   // 2026-11-22: the artist page also counts recent same-site price changes,
   // and says nothing about which date is dearest or cheapest.
   const dataBlock = artistPage.html.match(/<section class="nested-panel" aria-labelledby="artistPriceDataTitle"[\s\S]*?<\/section>/)?.[0] || "";

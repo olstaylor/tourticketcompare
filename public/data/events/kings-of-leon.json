@@ -922,6 +922,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705182230",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk4xGkdUrF5s",
@@ -940,7 +947,8 @@
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-04-19T02:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705182230"
   },
   {
     "id": "tm-kings-of-leon-2027-clarkston-vv1afzk4pgkdf_fbn",
@@ -1010,6 +1018,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-and-dexter-and-the-moonrocks-2705231530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk4PGkdF_fBN",
@@ -1028,7 +1043,8 @@
         "end": "2027-04-26T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-clarkston-tickets-5-23-2027/event/107680926"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-clarkston-tickets-5-23-2027/event/107680926",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-and-dexter-and-the-moonrocks-2705231530"
   },
   {
     "id": "tm-kings-of-leon-2027-bridgeport-g5vvz_pclhssb",
@@ -1098,6 +1114,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705252330",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_pCLHsSB",
@@ -1127,7 +1150,8 @@
         "end": "2027-05-26T00:30:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bridgeport-tickets-5-25-2027/event/107680920"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bridgeport-tickets-5-25-2027/event/107680920",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705252330"
   },
   {
     "id": "tm-kings-of-leon-2027-saratoga-springs-k7vgf_p52u5pn",
@@ -1271,6 +1295,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705291500",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPbyGAGbkh_",
@@ -1290,7 +1321,8 @@
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-04-30T02:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705291500"
   },
   {
     "id": "tm-kings-of-leon-2027-bethel-k7vgf_pkjzmnn",
@@ -1360,6 +1392,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705301530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_pKjzmnN",
@@ -1379,7 +1418,8 @@
         "end": "2027-05-03T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bethel-tickets-5-30-2027/event/107680956"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bethel-tickets-5-30-2027/event/107680956",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705301530"
   },
   {
     "id": "tm-kings-of-leon-2027-toronto-16vzz_poyg7venm",
@@ -1591,6 +1631,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2706061930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPbyGACp7L6",
@@ -1610,7 +1657,8 @@
         "end": "2027-05-08T03:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-tinley-park-tickets-6-6-2027/event/107680937"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-tinley-park-tickets-6-6-2027/event/107680937",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2706061930"
   },
   {
     "id": "tm-kings-of-leon-2027-west-valley-city-g5vzz_p2iqpnf",
@@ -1673,6 +1721,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709111330",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_p2iQpNF",
@@ -1696,7 +1751,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8359353",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8359353/Kings-Of-Leon-tickets-Sat-Sep-11-2027-Utah-First-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8359353/Kings-Of-Leon-tickets-Sat-Sep-11-2027-Utah-First-Credit-Union-Amphitheatre",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709111330"
   },
   {
     "id": "tm-kings-of-leon-2027-vancouver-16v7z_ppfg7nnqo",
@@ -1858,6 +1914,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709151230",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_p57x6W0",
@@ -1877,7 +1940,8 @@
         "end": "2027-08-17T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-seattle-tickets-9-15-2027/event/107680303"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-seattle-tickets-9-15-2027/event/107680303",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709151230"
   },
   {
     "id": "tm-kings-of-leon-2027-mountain-view-g5vyz_p1j_6oc",
@@ -1947,6 +2011,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709171200",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_p1j_6OC",
@@ -1971,7 +2042,8 @@
         "end": "2027-09-15T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-mountain-view-tickets-9-17-2027/event/107680923"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-mountain-view-tickets-9-17-2027/event/107680923",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709171200"
   },
   {
     "id": "tm-kings-of-leon-2027-inglewood-vv1aazk4ngkdyvvz_",
@@ -2041,6 +2113,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709181230",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZk4NGkdYVvZ_",
@@ -2060,7 +2139,8 @@
         "end": "2027-08-20T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-inglewood-tickets-9-18-2027/event/107680304"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-inglewood-tickets-9-18-2027/event/107680304",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709181230"
   },
   {
     "id": "tm-kings-of-leon-2027-phoenix-1a_zk4xgkewyfnx",
@@ -2130,6 +2210,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709241230",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4xGkeWyfnx",
@@ -2149,7 +2236,8 @@
         "end": "2027-08-26T05:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-phoenix-tickets-9-24-2027/event/107680938"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-phoenix-tickets-9-24-2027/event/107680938",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709241230"
   },
   {
     "id": "tm-kings-of-leon-2027-austin-g5diz_pk2f12g",
@@ -2219,6 +2307,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709261930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pK2f12G",
@@ -2243,7 +2338,8 @@
         "end": "2027-08-30T03:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-austin-tickets-9-26-2027/event/107680305"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-austin-tickets-9-26-2027/event/107680305",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709261930"
   },
   {
     "id": "tm-kings-of-leon-2027-fort-worth-vvg1yz_4lzyuso",
@@ -2313,6 +2409,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2709281930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_4lZyUSo",
@@ -2332,7 +2435,8 @@
         "end": "2027-08-30T03:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-fort-worth-tickets-9-28-2027/event/107680747"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-fort-worth-tickets-9-28-2027/event/107680747",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2709281930"
   },
   {
     "id": "tm-kings-of-leon-2027-alpharetta-vvg1zz_pch0zpt",
@@ -2402,6 +2506,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2709301530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pCh0zpT",
@@ -2421,7 +2532,8 @@
         "end": "2027-09-01T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-alpharetta-tickets-9-30-2027/event/107680947"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-alpharetta-tickets-9-30-2027/event/107680947",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2709301530"
   },
   {
     "id": "tm-kings-of-leon-2027-orlando-1axzk40gkdkpvf2",
@@ -2491,6 +2603,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710011500",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AxZk40GkdkpVF2",
@@ -2510,7 +2629,8 @@
         "end": "2027-09-02T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-orlando-tickets-10-1-2027/event/107680749"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-orlando-tickets-10-1-2027/event/107680749",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710011500"
   },
   {
     "id": "tm-kings-of-leon-2027-raleigh-g5evz_p3nejt5",
@@ -2580,6 +2700,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710031530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_p3NEJT5",
@@ -2599,7 +2726,8 @@
         "end": "2027-09-04T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-raleigh-tickets-10-3-2027/event/107680951"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-raleigh-tickets-10-3-2027/event/107680951",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710031530"
   },
   {
     "id": "tm-kings-of-leon-2027-charlotte-g5evz_p5ab5ro",
@@ -2669,6 +2797,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710061530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_p5AB5ro",
@@ -2688,7 +2823,8 @@
         "end": "2027-09-07T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-charlotte-tickets-10-6-2027/event/107680925"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-charlotte-tickets-10-6-2027/event/107680925",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2710061530"
   },
   {
     "id": "tm-kings-of-leon-2027-franklin-g5viz_p28lhsa",
@@ -2758,6 +2894,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2710081930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_p28LHsA",
@@ -2777,7 +2920,8 @@
         "end": "2027-09-12T03:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-franklin-tickets-10-8-2027/event/107680934"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-franklin-tickets-10-8-2027/event/107680934",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-2710081930"
   },
   {
     "id": "tm-kings-of-leon-2027-cincinnati-1apzk4ngkdmfbs-",
@@ -2840,6 +2984,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710122330",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZk4NGkdmFBs-",
@@ -2858,7 +3009,8 @@
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-10-12T18:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710122330"
   },
   {
     "id": "tm-kings-of-leon-2027-mansfield-vv1avzk40gkelbik2",
@@ -2928,6 +3080,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710141530",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk40GkelbIK2",
@@ -2947,7 +3106,8 @@
         "end": "2027-09-17T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-mansfield-tickets-10-14-2027/event/107680927"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-mansfield-tickets-10-14-2027/event/107680927",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710141530"
   },
   {
     "id": "tm-kings-of-leon-2027-new-york-g5diz_4_hy-cs",
@@ -3017,6 +3177,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710151600",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_4_HY-cs",
@@ -3040,7 +3207,8 @@
         "end": "2027-10-16T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-new-york-tickets-10-15-2027/event/107680753"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-new-york-tickets-10-15-2027/event/107680753",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2710151600"
   },
   {
     "id": "tm-kings-of-leon-2027-morrison-z7r9jz1aaadok",
@@ -3110,6 +3278,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709201330",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAdoK",
@@ -3121,6 +3296,7 @@
     "genre": "Alternative",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8359357/Kings-Of-Leon-tickets-Mon-Sep-20-2027-Red-Rocks-Amphitheatre",
     "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-morrison-tickets-9-20-2027/event/107680939",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8359357"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8359357",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-dexter-and-the-moonrocks-2709201330"
   }
 ]

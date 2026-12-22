@@ -433,15 +433,19 @@ for (const [label, page] of [["city", cityPage], ["venue", venuePage]]) {
     `${label} page carries the how-this-site-makes-money disclosure with its link`
   );
   assert(page.main.includes("Dates checked nightly for changes"), `${label} page states the nightly re-check (P8)`);
-  // 2026-09-25 (owner request): the summary sentence and coverage note sit under
-  // the date list; only the one-line money statement stays above the dates.
+  // 2026-09-25 (owner request): the coverage note sits under the date list.
+  // 2026-12-22 (agreed with the coordinator): the summary sentence is under the title;
+  // the one-line price caveat stays above the dates, and the commission line and the
+  // "About prices, seller order & affiliate links" fold sit directly under the list.
   const listAt = page.main.indexOf("data-show-list");
   const notesAt = page.main.indexOf('class="location-page-notes"');
   const firstCardAt = page.main.indexOf('class="show-card', listAt);
   assert(listAt !== -1 && notesAt > listAt, `${label} page renders its summary and coverage note after the date list`);
   assert(page.main.indexOf("Checked tour dates only") > listAt, `${label} page has no coverage note above the date list`);
   const moneyAt = page.main.indexOf("About prices, seller order");
-  assert(moneyAt > listAt && moneyAt < firstCardAt, `${label} page states how the site makes money in the board header, above the first date`);
+  assert(moneyAt > firstCardAt && moneyAt < notesAt, `${label} page states how the site makes money directly under the date list`);
+  assert(page.main.includes("Starting prices only. Seats and fees vary") && page.main.indexOf("Starting prices only. Seats and fees vary") < firstCardAt, `${label} page keeps the price caveat above the first date`);
+  assert(page.main.includes("TourTicketCompare may earn a commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
   assert(occurrences(page.main, "About prices, seller order") === 1, `${label} page states how the site makes money once`);
   assert(page.main.includes("<h2>Upcoming dates</h2>"), `${label} page's board heading does not repeat the page title`);
 }

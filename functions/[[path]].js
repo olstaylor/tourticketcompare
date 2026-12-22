@@ -4771,42 +4771,24 @@ function renderLocationGuideLinks() {
   return LOCATION_GUIDE_LINKS.map(([label, path]) => anchor(label, path, "button button-secondary")).join("");
 }
 
-// The summary sentence and the selective-coverage note sit directly under the
-// date list rather than above it (2026-09-25, owner request): stacked between
-// the heading and the first date they pushed the dates below the fold on a
-// phone. Both stay visible, not collapsed. The one-line money statement stays
+// The selective-coverage note sits directly under the date list rather than
+// above it (2026-09-25, owner request): stacked between the heading and the
+// first date it pushed the dates below the fold on a phone. It stays visible,
+// not collapsed. The summary sentence moved up under the title on 2026-12-22
+// (one line, renderLocationSummaryHtml). The one-line money statement stays
 // above the dates, in the board header, beside the buttons it describes.
-function renderLocationPageNotesHtml(summary, coverageNote) {
-  return `<section class="location-page-notes"><p>${escapeHtml(summary)}</p><p class="disclosure-note">${escapeHtml(
+function renderLocationPageNotesHtml(coverageNote) {
+  return `<section class="location-page-notes"><p class="disclosure-note">${escapeHtml(
     coverageNote
   )}</p></section>`;
 }
 
-// Plain facts about a city or venue page's dates, in the same row artist pages
-// use. Counts only; no prices (a city or venue mixes artists, so a single
-// lowest price would compare unlike shows).
-function renderLocationGlanceHtml(shows, { venueCount = false } = {}) {
-  // Held (cancelled or postponed) dates are not upcoming: leave them out, as
-  // summaryShows does for the page's other counts.
-  const list = (Array.isArray(shows) ? shows : []).filter((show) => show && !show.held);
-  if (!list.length) return "";
-  const isoOf = (show) => String(show.datetime_iso || show.datetimeISO || "");
-  const artists = new Set(list.map((show) => String(show.artist_slug || show.artistSlug || "")).filter(Boolean));
-  const venues = new Set(list.map((show) => String(show.venue_slug || show.venueSlug || show.venue || "")).filter(Boolean));
-  // Same ordering the location pages use: the venue-timezone instant (ts).
-  const instantOf = (show) => (Number.isFinite(show.ts) ? show.ts : Date.parse(isoOf(show)));
-  const dated = list.filter((show) => Number.isFinite(instantOf(show))).sort((a, b) => instantOf(a) - instantOf(b));
-  const cells = [["Upcoming dates", String(list.length)]];
-  if (artists.size) cells.push(["Artists", String(artists.size)]);
-  if (venueCount && venues.size > 1) cells.push(["Venues", String(venues.size)]);
-  if (dated.length) {
-    const next = dated[0];
-    const when = formatShowDateServer(isoOf(next), next.timezone);
-    if (when) cells.push(["Next date", `${escapeHtml(when)}${next.artist_name ? ` <span class="glance-note">${escapeHtml(String(next.artist_name))}</span>` : ""}`, true]);
-  }
-  return `<dl class="glance">${cells
-    .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
-    .join("")}</dl>`;
+// The page's one summary sentence (counts and date span), set directly under
+// the title like the artist page's opening line. It used to sit below the dates
+// with four stat boxes above them saying the same counts; the boxes pushed the
+// first date ~190px further down a phone. Said once, here.
+function renderLocationSummaryHtml(sentence) {
+  return `<p class="location-summary">${escapeHtml(sentence)}</p>`;
 }
 
 export function renderCityPageBody(route, events = [], options = {}) {
@@ -4848,7 +4830,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
   );
 
   return shell(
-    `${renderLocationGlanceHtml(city.shows, { venueCount: true })}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -4867,7 +4849,6 @@ export function renderCityPageBody(route, events = [], options = {}) {
         )
       }
     )}</section>${renderLocationPageNotesHtml(
-      cityLeadSentence(city),
       `Checked tour dates only, not every event in ${city.city}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more cities",
@@ -4909,7 +4890,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   }
 
   return shell(
-    `${renderLocationGlanceHtml(venue.shows)}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
+    `${renderLocationSummaryHtml(venueLeadSentence(venue))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
       venue,
       events,
       indexableArtistSlugs,
@@ -4920,7 +4901,6 @@ export function renderVenuePageBody(route, events = [], options = {}) {
       route.events || events,
       route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null
     )}</section>${renderLocationPageNotesHtml(
-      venueLeadSentence(venue),
       `Checked tour dates only, not every event at ${venue.venue}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more venues",

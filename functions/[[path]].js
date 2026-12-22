@@ -8395,8 +8395,58 @@ function runSnippetCandidates(artistName, city, rows, soonestDate, priceTail) {
   ];
 }
 
+// A city page's snippet quotes one show: the soonest in the city with a listed
+// price a seller may be named for (row.claim, from pickLowestListed). One date,
+// one site, one capture time, never a city-wide minimum. StubHub's figure
+// carries "price before fees" (the 2026-12-21 label test). With no nameable
+// seller the snippet is the page's price-free description.
+function cityStartingPriceSnippet(route, events, env) {
+  const city = route.city;
+  if (!city) return "";
+  const ids = new Set((city.shows || []).filter((show) => !show?.held).map((show) => String(show?.id || "")));
+  const shows = events
+    .filter((event) => ids.has(String(event?.id || "")))
+    .map((event) => futureShowsForArtist([event], event.artist_slug, 1)[0])
+    .filter(Boolean);
+  if (!shows.length) return "";
+  const availability = {
+    seatGeekAvailable: isSeatGeekConfigured(env),
+    vividSeatsAvailable: isVividSeatsConfigured(env),
+    marketplaceAvailability: Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map(
+      (provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)]
+    ))
+  };
+  const rows = deriveCityDatePrices(shows, {
+    ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability),
+    wasChecked: pricesWereChecked
+  }).rows;
+  const row = rows.find((candidate) => candidate.checked && candidate.claim);
+  if (!row) return "";
+  const lane = row.claim;
+  const captured = new Date(lane.fetchedAt);
+  if (!Number.isFinite(captured.getTime())) return "";
+  const artist = String(shows.find((show) => String(show.id) === row.showId)?.artist_name || "").trim();
+  const place = String(city.city || "").trim();
+  if (!artist || !place) return "";
+  const amount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(lane.price);
+  const money = `${lane.currency === "USD" ? "US$" : `${lane.currency} `}${amount}`;
+  const label = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+  const date = formatShortDateServer(row.datetimeISO, row.timezone);
+  if (!date) return "";
+  const iso = captured.toISOString();
+  const checked = `${iso.slice(0, 16).replace("T", " ")} UTC`;
+  const price = `${artist}, ${date}, from ${money} at ${lane.name}${label}`;
+  const count = Number(city.showCount) > 1 ? `${city.showCount} concerts in ${place}. Soonest priced: ` : `Concerts in ${place}: `;
+  return [
+    `${count}${price}; checked ${checked}.`,
+    `Concerts in ${place}: ${price}; checked ${checked}.`,
+    `Concerts in ${place}: ${price}; checked ${iso.slice(0, 10)}.`
+  ].find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
+}
+
 function startingPriceMetaDescription(route, events, env) {
   if (route.type === "price-guide") return priceGuideSnippet(route, events, env);
+  if (route.type === "city") return cityStartingPriceSnippet(route, events, env);
   if (route.type !== "artist-city" && route.type !== "event" && route.type !== "artist") return "";
   if (route.type === "event" && !route.eventState?.commerciallyLive) return "";
   // The artist page quotes its soonest priced date: one date, one site, one

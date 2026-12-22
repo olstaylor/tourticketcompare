@@ -9172,7 +9172,7 @@ function renderEventPageBody(route, events, env) {
     route
   )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${routeNavHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${priceRangeHtml}${collapsedGroupHtml("Price notes, event details, nearby shows and buying notes", `${pricesHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
+  )}</h2></div><div class="card-grid show-card-grid">${cardHtml}</div>${disclosure}</section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${priceRangeHtml}${collapsedGroupHtml("Price notes, event details, nearby shows and buying notes", `${pricesHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {
@@ -10267,8 +10267,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261222s" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222s" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222u" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222u" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

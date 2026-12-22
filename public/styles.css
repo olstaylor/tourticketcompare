@@ -3793,3 +3793,45 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
   .event-page--priced .artist-city-price-answer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
   .event-page--priced .artist-city-price-answer h2 { margin: 0; }
 }
+
+/* Show page, round 3 (22 Dec 2026). */
+/* 1. Lowest-price box: one row. Seller, price and check time on the left, one arrow button on the right. */
+.event-page--priced .artist-city-price-answer { display: block; padding: 10px 14px; }
+.event-page--priced .artist-city-price-answer h2 { margin: 0 0 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.event-page--priced .price-answer-table td:nth-of-type(2) { display: none; }
+.event-page--priced .price-answer-table tbody tr { display: block; padding: 0; border: 0; }
+.event-page--priced .price-answer-table td.price-answer-price { display: block; padding: 0; }
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; width: 100%; min-height: 48px; padding: 8px 52px 8px 12px; position: relative; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--paper); }
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta .provider-cta-name { font-weight: 800; font-size: 1rem; }
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta .provider-cta-role { order: 3; flex-basis: 100%; font-size: .8rem; color: var(--muted); }
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta .provider-cta-value { margin-left: auto; font-size: 1.15rem; }
+.event-page--priced .price-answer-table .price-answer-asof { margin: 4px 0 0; font-size: .8rem; }
+/* One arrow treatment on every seller row and on the lowest-price row; nobody is singled out. */
+.event-page--priced .price-answer-table td.price-answer-price .provider-cta::after,
+.event-page--priced .show-card .provider-cta-group .provider-cta::after {
+  content: "\203A" / ""; position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--green); color: #fff; font-size: 1.3rem; line-height: 1; padding-bottom: 3px;
+}
+.event-page--priced .show-card .provider-cta-group .provider-cta { position: relative; padding-right: 52px; }
+.event-page .provider-cta-check { color: var(--ink); font-weight: 700; }
+/* 3. Gaps. */
+.event-page--priced { margin-top: -10px; }
+.event-page .show-board .money-disclosure { margin-top: 2px; }
+.event-page .show-board .money-disclosure summary { padding: 4px 0; }
+/* 5. Breadcrumb: the last crumb repeats the title just below it, and four short crumbs fit one line. */
+.event-page .breadcrumbs li[aria-current="page"] { display: none; }
+.event-page .breadcrumbs li:nth-last-child(2)::after { display: none; }
+.event-page .breadcrumbs ol { gap: 6px; font-size: 0.85rem; flex-wrap: nowrap; overflow: hidden; }
+.event-page .breadcrumbs li { white-space: nowrap; }
+@media (max-width: 400px) { .event-page .breadcrumbs li:nth-child(2) { display: none; } .event-page .breadcrumbs li:nth-child(1)::after { content: "/"; } }
+/* 4. Desktop: price alert beside the sellers instead of under them, so the right side is used. */
+@media (min-width: 980px) {
+  .event-page--priced { display: grid; grid-template-columns: minmax(0, 1fr) 340px; column-gap: 32px; align-items: start; }
+  .event-page--priced > * { max-width: none; grid-column: 1; }
+  .event-page--priced > .breadcrumbs, .event-page--priced > h1, .event-page--priced > .event-meta, .event-page--priced > .jump { grid-column: 1 / -1; }
+  .event-page--priced > .event-alert { grid-column: 2; grid-row: 5 / span 2; position: sticky; top: 16px; }
+}
+.event-page.event-page--priced .show-card .provider-cta-group a.provider-cta { padding-right: 52px; }
+.event-page.event-page--priced .price-answer-table td.price-answer-price a.provider-cta .provider-cta-name { color: var(--ink); text-transform: none; letter-spacing: 0; }
+.event-page.event-page--priced .price-answer-table td.price-answer-price a.provider-cta { padding-right: 52px; }

@@ -120,6 +120,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701222030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1F0Z_4G337ZdG5u",
@@ -131,7 +138,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701222030"
   },
   {
     "id": "tm-pancho-barraza-2027-glendale-1a_zk4pgkdzzaau",
@@ -201,6 +209,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701232000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4pGkdzzaau",
@@ -210,7 +225,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8344120/Pancho-Barraza-tickets-Sat-Jan-23-2027-Desert-Diamond-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701232000"
   },
   {
     "id": "tm-pancho-barraza-2027-grand-prairie-z7r9jz1aa7v8o",
@@ -273,13 +289,21 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701292000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7V8O",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8349765",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349765/Pancho-Barraza-tickets-Fri-Jan-29-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8349765/Pancho-Barraza-tickets-Fri-Jan-29-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2701292000"
   },
   {
     "id": "tm-pancho-barraza-2027-houston-g5diz_4bamr6p",
@@ -505,6 +529,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2702142100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_pOcKncF",
@@ -514,7 +545,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8366305/Pancho-Barraza-tickets-Sun-Feb-14-2027-SAP-Center",
     "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737",
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2702142100"
   },
   {
     "id": "tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th",
@@ -577,6 +609,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2703272030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_p1RT_th",
@@ -585,7 +624,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361253",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361253/Pancho-Barraza-tickets-Sat-Mar-27-2027-Save-Mart-Center",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2703272030"
   },
   {
     "id": "tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9",
@@ -655,6 +695,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2706262030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_ph4iZH9",
@@ -664,6 +711,7 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8363074/Pancho-Barraza-tickets-Sat-Jun-26-2027-Golden-1-Center",
     "stubhub_international_url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745",
     "ticket_limit": 10,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2706262030"
   }
 ]

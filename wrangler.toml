@@ -17,6 +17,11 @@ cpu_ms = 10000
 # "Plan your concert" hotels experiment (2026-12-09). Renders only when this is
 # "true" AND the STAY22_AID secret is set. Set to "false" to switch it off.
 PLAN_HOTELS_ENABLED = "false"
+# Ticombo (Partnerize) event link, US shows only, link only (no price). Renders and
+# redirects only when this is "true" AND TICOMBO_CAMREF is set. TICOMBO_CAMREF is our
+# Ticombo US campaign reference (not a secret). Roll back by setting this to "false".
+TICOMBO_PUBLIC_ENABLED = "true"
+TICOMBO_CAMREF = "1011l6yNFK"
 MOCK_MODE = "false"
 ALLOW_MOCK_PRICES = "false"
 CACHE_TTL_MINUTES = "60"

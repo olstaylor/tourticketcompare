@@ -1,3 +1,4 @@
+import { ticomboEnabled } from "./_ticombo-config.js";
 import {
   TRUST_ROUTES,
   GUIDE_ROUTES,
@@ -5226,6 +5227,7 @@ function publishableFutureShowsUncached(events, now = Date.now()) {
       ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
       ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
       stubhub_international_url: String(ev.stubhub_international_url || "").trim(),
+      ticombo_url: String(ev.ticombo_url || "").trim(),
       publishable: Boolean(
         (eventLinkPublishable(ev) && safeShowTicketUrl(ev.ticketmaster_url)) ||
         (providerEventPublishable(ev, "seatgeek") && safeSeatGeekTicketUrl(ev.seatgeek_url)) ||
@@ -5747,10 +5749,13 @@ function providerVerificationNote(item) {
   return date ? `Provider link last checked: ${date}.` : "";
 }
 
+// Ticombo rides this list for event buttons but is Partnerize, not Impact: no
+// price source (link only), and availability comes from ticomboEnabled().
 const IMPACT_MARKETPLACE_PROVIDERS = [
   { slug: "ticketnetwork", name: "TicketNetwork", envPrefix: "IMPACT_TICKETNETWORK", urlField: "ticketnetwork_url", allowedHosts: ["ticketnetwork.com"], priceSource: "ticketnetwork_impact_marketplace_api", publicFlag: "TICKETNETWORK_PUBLIC_ENABLED" },
   { slug: "ticket-liquidator", name: "Ticket Liquidator", envPrefix: "IMPACT_TICKETLIQUIDATOR", urlField: "ticketliquidator_url", allowedHosts: ["ticketliquidator.com"], priceSource: "ticketliquidator_impact_marketplace_api", publicFlag: "TICKETLIQUIDATOR_PUBLIC_ENABLED" },
-  { slug: "stubhub-international", name: "StubHub International", envPrefix: "IMPACT_STUBHUB_INTERNATIONAL", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api", publicFlag: "STUBHUB_INTERNATIONAL_PUBLIC_ENABLED" }
+  { slug: "stubhub-international", name: "StubHub International", envPrefix: "IMPACT_STUBHUB_INTERNATIONAL", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api", publicFlag: "STUBHUB_INTERNATIONAL_PUBLIC_ENABLED" },
+  { slug: "ticombo", name: "Ticombo", urlField: "ticombo_url", allowedHosts: ["ticombo.com"], publicFlag: "TICOMBO_PUBLIC_ENABLED", eventPathPattern: /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i }
 ];
 
 // Owner-approved lanes for machine-readable price redistribution in JSON-LD
@@ -6005,6 +6010,7 @@ function enrichEventAsShow(ev) {
     ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
     ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
     stubhub_international_url: String(ev.stubhub_international_url || "").trim(),
+    ticombo_url: String(ev.ticombo_url || "").trim(),
     last_verified_at: String(ev.last_verified_at || "").trim(),
     verification_status: String(ev.verification_status || "").trim(),
     provider_links: ev.provider_links && typeof ev.provider_links === "object" ? ev.provider_links : {},
@@ -7281,11 +7287,13 @@ function safeImpactMarketplaceTicketUrl(value, provider) {
     if (!provider.allowedHosts.some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) return null;
     const path = decodeURIComponent(parsed.pathname || "/").replace(/\/+$/, "");
     if (!path || path === "/" || /^\/(search|home|about|help|support|faq|contact|terms|privacy)(?:\/|$)/i.test(path)) return null;
+    if (provider.eventPathPattern && (parsed.search || parsed.hash || !provider.eventPathPattern.test(parsed.pathname))) return null;
     return safeUrl;
   } catch { return null; }
 }
 
 function isImpactMarketplaceConfigured(env = {}, provider) {
+  if (provider?.slug === "ticombo") return ticomboEnabled(env);
   return Boolean(provider && impactMarketplaceRuntimeConfig(env, provider.slug)?.configured);
 }
 

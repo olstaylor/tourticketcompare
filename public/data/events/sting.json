@@ -1334,6 +1334,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2703042000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkecv9ix",
@@ -1350,7 +1357,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2703042000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkecemih",
@@ -1420,6 +1428,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2703062000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkeceMiH",
@@ -1436,7 +1451,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2703062000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkec79cl",
@@ -1506,6 +1522,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2703072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkec79cL",
@@ -1522,7 +1545,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2703072000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkecamcg",
@@ -1592,6 +1616,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2703102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkecAMcg",
@@ -1608,7 +1639,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2703102000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkec6msw",
@@ -1678,6 +1710,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2703122000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkec6MsW",
@@ -1694,7 +1733,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2703122000"
   },
   {
     "id": "tm-sting-2027-gliwice-z698xzqpz1kckp0pa",
@@ -2420,6 +2460,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710142000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkeca9wi",
@@ -2436,7 +2483,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710142000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkec1mvn",
@@ -2506,6 +2554,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710162000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkec1MVn",
@@ -2522,7 +2577,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710162000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkecg6m7",
@@ -2592,6 +2648,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710172000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkecG6M7",
@@ -2608,7 +2671,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710172000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkecumyj",
@@ -2678,6 +2742,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710202000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkecuMyj",
@@ -2694,7 +2765,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710202000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkec2mbz",
@@ -2764,6 +2836,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710222000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkec2MBZ",
@@ -2780,7 +2859,8 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710222000"
   },
   {
     "id": "tm-sting-2027-las-vegas-1ayzk4agkecoebs",
@@ -2850,6 +2930,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/sting-2710232000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk4aGkecoEBs",
@@ -2866,6 +2953,7 @@
       }
     ],
     "ticket_limit": 20,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/sting-2710232000"
   }
 ]

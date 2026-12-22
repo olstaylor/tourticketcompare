@@ -958,6 +958,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705151900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_pGkntTpbB",
@@ -982,7 +989,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373268",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373268/Megadeth-tickets-Sat-May-15-2027-Talking-Stick-Resort-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-phoenix-tickets-5-15-2027/event/107683743"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-phoenix-tickets-5-15-2027/event/107683743",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705151900"
   },
   {
     "id": "tm-megadeth-2027-chula-vista-vvg1iz_pjb5pwc",
@@ -1052,6 +1060,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705181900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_pJB5pwc",
@@ -1076,7 +1091,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373269",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373269/Megadeth-tickets-Tue-May-18-2027-North-Island-Credit-Union-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-chula-vista-tickets-5-18-2027/event/107682746"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-chula-vista-tickets-5-18-2027/event/107682746",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705181900"
   },
   {
     "id": "tm-megadeth-2027-inglewood-vv16azk4ev7zauakk1",
@@ -1146,6 +1162,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705191900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16aZk4Ev7ZAuAkk1",
@@ -1170,7 +1193,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373270",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373270/Megadeth-tickets-Wed-May-19-2027-The-Kia-Forum",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-inglewood-tickets-5-19-2027/event/107682733"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-inglewood-tickets-5-19-2027/event/107682733",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705191900"
   },
   {
     "id": "tm-megadeth-2027-ridgefield-vvg1hz_pj4m0zq",
@@ -1319,6 +1343,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705221900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_ph-KtDL",
@@ -1347,7 +1378,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373272",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373272/Megadeth-tickets-Sat-May-22-2027-White-River-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373272/Megadeth-tickets-Sat-May-22-2027-White-River-Amphitheatre",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705221900"
   },
   {
     "id": "tm-megadeth-2027-west-valley-city-g5vzz_pjgpffk",
@@ -1410,6 +1442,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_pJgPffK",
@@ -1443,7 +1482,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373273",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373273/Megadeth-tickets-Mon-May-24-2027-Utah-First-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373273/Megadeth-tickets-Mon-May-24-2027-Utah-First-Credit-Union-Amphitheatre",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705241900"
   },
   {
     "id": "tm-megadeth-2027-tinley-park-vv1a7zk4tgkdt6btl",
@@ -1513,6 +1553,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4tGkdt6btl",
@@ -1537,7 +1584,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373276",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373276/Megadeth-tickets-Fri-May-28-2027-Credit-Union-1-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-tinley-park-tickets-5-28-2027/event/107693349"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-tinley-park-tickets-5-28-2027/event/107693349",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705281900"
   },
   {
     "id": "tm-megadeth-2027-shakopee-1ae7z_pgkcukysu",
@@ -1600,6 +1648,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2705291900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Ae7Z_pGkcUkYSU",
@@ -1623,7 +1678,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373277",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373277/Megadeth-tickets-Sat-May-29-2027-Mystic-Lake-Amphitheatre-Shakopee"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373277/Megadeth-tickets-Sat-May-29-2027-Mystic-Lake-Amphitheatre-Shakopee",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2705291900"
   },
   {
     "id": "tm-megadeth-2027-kansas-city-1ae7z_pgki7igc3",
@@ -1756,6 +1812,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706021900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_pGkmGtNqb",
@@ -1779,7 +1842,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373279",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373279/Megadeth-tickets-Wed-Jun-2-2027-Acrisure-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373279/Megadeth-tickets-Wed-Jun-2-2027-Acrisure-Amphitheater",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706021900"
   },
   {
     "id": "tm-megadeth-2027-clarkston-vv17oz_pgks8s9m3",
@@ -1849,6 +1913,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706041900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_pGkS8S9m3",
@@ -1872,7 +1943,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373280",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373280/Megadeth-tickets-Fri-Jun-4-2027-Pine-Knob-Music-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-clarkston-tickets-6-4-2027/event/107683734"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-clarkston-tickets-6-4-2027/event/107683734",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706041900"
   },
   {
     "id": "tm-megadeth-2027-cincinnati-1avbz_pgkn_24l6",
@@ -1942,6 +2014,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706051900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_pGkn_24L6",
@@ -1961,7 +2040,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373281",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373281/Megadeth-tickets-Sat-Jun-5-2027-Riverbend-Music-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-cincinnati-tickets-6-5-2027/event/107683751"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-cincinnati-tickets-6-5-2027/event/107683751",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706051900"
   },
   {
     "id": "tm-megadeth-2027-burgettstown-1avbz_pgkwkmpmi",
@@ -2031,6 +2111,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706071900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_pGkwKMpmI",
@@ -2055,7 +2142,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373283",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373283/Megadeth-tickets-Mon-Jun-7-2027-The-Pavilion-At-Star-Lake",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-burgettstown-tickets-6-7-2027/event/107683748"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-burgettstown-tickets-6-7-2027/event/107683748",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706071900"
   },
   {
     "id": "tm-megadeth-2027-bristow-1avfz_pgknmlaeb",
@@ -2125,6 +2213,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706081900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_pGknmlaeb",
@@ -2154,7 +2249,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373284",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373284/Megadeth-tickets-Tue-Jun-8-2027-Jiffy-Lube-Live",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-bristow-tickets-6-8-2027/event/107683760"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-bristow-tickets-6-8-2027/event/107683760",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706081900"
   },
   {
     "id": "tm-megadeth-2027-toronto-1avzz_pgksfsdba",
@@ -2292,6 +2388,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706121900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkmJH1ou",
@@ -2321,7 +2424,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373285",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373285/Megadeth-tickets-Sat-Jun-12-2027-Xfinity-Center-MA",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-mansfield-tickets-6-12-2027/event/107683757"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-mansfield-tickets-6-12-2027/event/107683757",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706121900"
   },
   {
     "id": "tm-megadeth-2027-camden-vv17fz_pgkmjnhj7",
@@ -2391,6 +2495,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_pGkmJnHj7",
@@ -2415,7 +2526,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373287",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373287/Megadeth-tickets-Sun-Jun-13-2027-Freedom-Mortgage-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-camden-tickets-6-13-2027/event/107683747"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-camden-tickets-6-13-2027/event/107683747",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706131900"
   },
   {
     "id": "tm-megadeth-2027-new-york-g5diz_prtfsjt",
@@ -2485,6 +2597,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706151900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_prTFSjT",
@@ -2513,7 +2632,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373289",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373289/Megadeth-tickets-Tue-Jun-15-2027-Madison-Square-Garden",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-new-york-tickets-6-15-2027/event/107682758"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-new-york-tickets-6-15-2027/event/107682758",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706151900"
   },
   {
     "id": "tm-megadeth-2027-charlotte-g5evz_pjm1iz7",
@@ -2669,6 +2789,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706181900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pnf8Blb",
@@ -2698,7 +2825,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373291",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373291/Megadeth-tickets-Fri-Jun-18-2027-Ameris-Bank-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-alpharetta-tickets-6-18-2027/event/107683756"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-alpharetta-tickets-6-18-2027/event/107683756",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706181900"
   },
   {
     "id": "tm-megadeth-2027-the-woodlands-g5diz_penjw6e",
@@ -2768,6 +2896,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pENjW6e",
@@ -2792,7 +2927,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/megadeth-the-woodlands-tickets-6-20-2027/event/107682756",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373292",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373292/Megadeth-tickets-Sun-Jun-20-2027-The-Cynthia-Woods-Mitchell-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373292/Megadeth-tickets-Sun-Jun-20-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706201900"
   },
   {
     "id": "tm-megadeth-2027-irving-vvg1yz_psnfnkd",
@@ -2862,6 +2998,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706221900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_pSNfnKd",
@@ -2886,7 +3029,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373293",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373293/Megadeth-tickets-Tue-Jun-22-2027-The-Pavilion-at-Toyota-Music-Factory",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-irving-tickets-6-22-2027/event/107683752"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-irving-tickets-6-22-2027/event/107683752",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706221900"
   },
   {
     "id": "tm-megadeth-2027-austin-g5diz_pevm_m_",
@@ -2956,6 +3100,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2706231800",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pEvM_m_",
@@ -2980,7 +3131,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373294",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373294/Megadeth-tickets-Wed-Jun-23-2027-Germania-Insurance-Amphitheater",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-austin-tickets-6-23-2027/event/107683758"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-austin-tickets-6-23-2027/event/107683758",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2706231800"
   },
   {
     "id": "tm-megadeth-2027-north-little-rock-g5viz_pnjetpo",
@@ -3043,6 +3195,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709061900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pnjetpO",
@@ -3066,7 +3225,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373298",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373298/Megadeth-tickets-Mon-Sep-6-2027-Simmons-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373298/Megadeth-tickets-Mon-Sep-6-2027-Simmons-Bank-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709061900"
   },
   {
     "id": "tm-megadeth-2027-biloxi-g5viz_plz_cl1",
@@ -3129,6 +3289,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709071900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_plZ_cl1",
@@ -3152,7 +3319,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373299",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373299/Megadeth-tickets-Tue-Sep-7-2027-Mississippi-Coast-Coliseum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373299/Megadeth-tickets-Tue-Sep-7-2027-Mississippi-Coast-Coliseum",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709071900"
   },
   {
     "id": "tm-megadeth-2027-nashville-g5viz_pmzogzi",
@@ -3222,6 +3390,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709091900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pmZOgZI",
@@ -3250,7 +3425,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373301",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373301/Megadeth-tickets-Thu-Sep-9-2027-Bridgestone-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-nashville-tickets-9-9-2027/event/107683761"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-nashville-tickets-9-9-2027/event/107683761",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709091900"
   },
   {
     "id": "tm-megadeth-2027-virginia-beach-vv177z_pgkl4llwn",
@@ -3313,6 +3489,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709111900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkl4LLwN",
@@ -3336,7 +3519,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373304",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373304/Megadeth-tickets-Sat-Sep-11-2027-Veterans-United-Home-Loans-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373304/Megadeth-tickets-Sat-Sep-11-2027-Veterans-United-Home-Loans-Amphitheater",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709111900"
   },
   {
     "id": "tm-megadeth-2027-allentown-1adzz_pgkmxuggq",
@@ -3575,6 +3759,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709161900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_pR36-mz",
@@ -3599,7 +3790,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373306",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373306/Megadeth-tickets-Thu-Sep-16-2027-KeyBank-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/megadeth-buffalo-tickets-9-16-2027/event/107683749"
+    "stubhub_international_url": "https://www.stubhub.ie/megadeth-buffalo-tickets-9-16-2027/event/107683749",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709161900"
   },
   {
     "id": "tm-megadeth-2027-toledo-vv1afzk4tgkdzzv33",
@@ -3662,6 +3854,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709181900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk4tGkdZZV33",
@@ -3685,7 +3884,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373307",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373307/Megadeth-tickets-Sat-Sep-18-2027-Huntington-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373307/Megadeth-tickets-Sat-Sep-18-2027-Huntington-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709181900"
   },
   {
     "id": "tm-megadeth-2027-columbus-vv17fz_pgksfzclm",
@@ -3748,6 +3948,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709191900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_pGkSFZCLm",
@@ -3771,7 +3978,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373312",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373312/Megadeth-tickets-Sun-Sep-19-2027-Value-City-Arena-at-The-Schottenstein-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373312/Megadeth-tickets-Sun-Sep-19-2027-Value-City-Arena-at-The-Schottenstein-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709191900"
   },
   {
     "id": "tm-megadeth-2027-milwaukee-vv17jz_pgkrcmzyk",
@@ -3834,6 +4042,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709211900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17jZ_pGkRCmzyk",
@@ -3858,7 +4073,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373315",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373315/Megadeth-tickets-Tue-Sep-21-2027-BMO-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373315/Megadeth-tickets-Tue-Sep-21-2027-BMO-Pavilion",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709211900"
   },
   {
     "id": "tm-megadeth-2027-fargo-vv1kvovpq_ga53kds",
@@ -3921,6 +4137,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709221900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvPQ_GA53kdS",
@@ -3949,7 +4172,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373316",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373316/Megadeth-tickets-Wed-Sep-22-2027-Fargodome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373316/Megadeth-tickets-Wed-Sep-22-2027-Fargodome",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709221900"
   },
   {
     "id": "tm-megadeth-2027-lincoln-vv17bz_pgkmwzqwq",
@@ -4012,6 +4236,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_pGkmWZQwQ",
@@ -4039,7 +4270,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373317",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373317/Megadeth-tickets-Fri-Sep-24-2027-Pinnacle-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373317/Megadeth-tickets-Fri-Sep-24-2027-Pinnacle-Bank-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709241900"
   },
   {
     "id": "tm-megadeth-2027-wichita-vv17bz_pgkr9vwea",
@@ -4102,6 +4334,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709251900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_pGkR9VWEA",
@@ -4130,7 +4369,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373318",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373318/Megadeth-tickets-Sat-Sep-25-2027-INTRUST-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373318/Megadeth-tickets-Sat-Sep-25-2027-INTRUST-Bank-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709251900"
   },
   {
     "id": "tm-megadeth-2027-morrison-z7r9jz1aaa3_o",
@@ -4420,6 +4660,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/megadeth-2709301900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA3_0",
@@ -4430,6 +4677,7 @@
     ],
     "genre": "Rock",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8373322/Megadeth-tickets-Thu-Sep-30-2027-Numerica-Veterans-Arena",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373322"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373322",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/megadeth-2709301900"
   }
 ]

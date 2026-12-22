@@ -225,6 +225,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-san-jose-2704152000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_8RMVL2x",
@@ -251,7 +258,8 @@
         "start": "2026-12-31T18:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-san-jose-2704152000-tix"
   },
   {
     "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
@@ -321,6 +329,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-san-diego-2704182000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_8YfEWN5",
@@ -345,7 +360,8 @@
         "start": "2026-12-31T18:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-san-diego-2704182000-tix"
   },
   {
     "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
@@ -415,6 +431,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-ontario-2704232000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_8GkDfGunC",
@@ -434,7 +457,8 @@
         "start": "2026-08-21T17:00:00Z",
         "end": "2027-04-17T05:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-ontario-2704232000-tix"
   },
   {
     "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
@@ -603,6 +627,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-el-paso-2704252000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_8Bft9nm",
@@ -621,7 +652,8 @@
         "start": "2026-08-21T16:00:00Z",
         "end": "2027-04-19T04:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-el-paso-2704252000-tix"
   },
   {
     "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
@@ -691,6 +723,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-rosemont-2705012000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkfkGkeBChIA",
@@ -716,7 +755,8 @@
         "start": "2026-12-31T16:00:00Z",
         "end": "2027-01-04T04:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-rosemont-2705012000-tix"
   },
   {
     "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",

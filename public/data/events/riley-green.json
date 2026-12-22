@@ -399,6 +399,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2704021900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_KeoQ4YP",
@@ -423,7 +430,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2704021900"
   },
   {
     "id": "tm-riley-green-2027-eugene-vvg1hz_3divdk0",
@@ -1466,6 +1474,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2705211900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_K1h0IPI",
@@ -1495,7 +1510,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/riley-green-dallas-tickets-5-21-2027/event/107679610",
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2705211900"
   },
   {
     "id": "tm-riley-green-2027-lafayette-g5viz_3r9l7s7",
@@ -2286,6 +2302,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2706251600",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkfwGkdw_jCp",
@@ -2310,7 +2333,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/riley-green-clarkston-tickets-6-25-2027/event/107679602",
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2706251600"
   },
   {
     "id": "tm-riley-green-2027-clarkston-vv1afzkfygkenvgq1",
@@ -2380,6 +2404,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2706261600",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkfyGkeNVgq1",
@@ -2404,7 +2435,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/riley-green-clarkston-tickets-6-26-2027/event/107679605",
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2706261600"
   },
   {
     "id": "tm-riley-green-2027-syracuse-k7vgf_k1rwxjy",
@@ -2650,6 +2682,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2707221900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkfwGkdaJCIk",
@@ -2674,7 +2713,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/riley-green-columbia-tickets-7-22-2027/event/107679601",
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2707221900"
   },
   {
     "id": "tm-riley-green-2027-bethel-k7vgf_kkxvsto",
@@ -2830,6 +2870,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/riley-green-2707241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkfwGke0hYNm",
@@ -2854,7 +2901,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/riley-green-2707241900"
   },
   {
     "id": "tm-riley-green-2027-evansville-vv16azkfwxpza8acgv",

@@ -67,6 +67,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/eros-ramazzotti-2710022000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_oU7Is1Y",
@@ -85,7 +92,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Pop",
-    "stubhub_international_url": "https://www.stubhub.ie/eros-ramazzotti-new-york-tickets-10-2-2027/event/107688345"
+    "stubhub_international_url": "https://www.stubhub.ie/eros-ramazzotti-new-york-tickets-10-2-2027/event/107688345",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/eros-ramazzotti-2710022000"
   },
   {
     "id": "tm-eros-ramazzotti-2027-toronto-1avzzbigklzuxko",
@@ -298,6 +306,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/eros-ramazzotti-rescheduled-from-10-slash-22-slash-2026-2709292000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk1FGkd0RIV2",
@@ -311,7 +326,8 @@
     "ticket_limit": 10,
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7091992",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7091992/Eros-Ramazzotti-tickets-Wed-Sep-29-2027-Wang-Theater-At-The-Boch-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7091992/Eros-Ramazzotti-tickets-Wed-Sep-29-2027-Wang-Theater-At-The-Boch-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/eros-ramazzotti-rescheduled-from-10-slash-22-slash-2026-2709292000"
   },
   {
     "id": "tm-eros-ramazzotti-2027-rosemont-vv1a7zk1egkeidoc0",

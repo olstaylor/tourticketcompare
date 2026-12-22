@@ -593,6 +593,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/banda-ms-2709112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkoAGkdoOkIn",
@@ -601,7 +608,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7732766",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7732766/Banda-MS-tickets-Sat-Sep-11-2027-Grand-Sierra-Theatre",
     "ticketmaster_status_code": "rescheduled",
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/banda-ms-2709112000"
   },
   {
     "id": "tm-banda-ms-2027-phoenix-1a_zkosgkderzs4",

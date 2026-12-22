@@ -163,6 +163,8 @@ export const STEPS = [
   { id: "test:affiliate-attribution", lane: "units", run: "npm run test:affiliate-attribution" },
   { id: "test:out-show-lookup", lane: "units", run: "npm run test:out-show-lookup" },
   { id: "test:out-ticombo", lane: "units", run: "node --test scripts/out-ticombo.test.mjs" },
+  { id: "test:ticombo-lane", lane: "units", run: "node --test scripts/ticombo-lane.test.mjs" },
+  { id: "ticombo-links:self-test", lane: "units", run: "node scripts/apply-ticombo-links.mjs --self-test" },
   { id: "test:events-assets", lane: "units", run: "node scripts/events-assets.test.mjs" },
   { id: "test:bot-traffic", lane: "units", run: "npm run test:bot-traffic" },
   { id: "report:affiliate-performance:self-test", lane: "units",  run: "npm run report:affiliate-performance:self-test" },

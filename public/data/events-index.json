@@ -80418,5 +80418,17 @@
     "timezone": "America/Mexico_City",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-tobymac-2027-goshen-z7r9jz1aak3_-",
+    "artist_slug": "tobymac",
+    "artist_name": "TobyMac",
+    "country": "United States Of America",
+    "city": "Goshen",
+    "venue": "Elkhart County 4-H Fairgrounds",
+    "datetime_iso": "2027-07-28T00:00:00Z",
+    "timezone": "America/Indiana/Indianapolis",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

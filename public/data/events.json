@@ -500612,5 +500612,58 @@
       "OCESA"
     ],
     "genre": "Latin"
+  },
+  {
+    "id": "tm-tobymac-2027-goshen-z7r9jz1aak3_-",
+    "artist_slug": "tobymac",
+    "artist_name": "TobyMac",
+    "event_name": "Toby Mac - Must be 12 Years or Older for Track Standing Area",
+    "city": "Goshen",
+    "country": "United States Of America",
+    "venue": "Elkhart County 4-H Fairgrounds",
+    "datetime_iso": "2027-07-28T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk3_-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk3_-",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk3_-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk3_-",
+        "discovery_event_id": "Z7r9jZ1AAk3_-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk3_-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk3_-",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "on-sale"
   }
 ]

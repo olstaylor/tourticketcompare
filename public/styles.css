@@ -3869,3 +3869,24 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
 :is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li:nth-last-child(2)::after { display: none; }
 :is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs ol { gap: 6px; font-size: 0.85rem; flex-wrap: nowrap; overflow: hidden; }
 :is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li { white-space: nowrap; }
+/* Artist page on phones (22 Dec 2026): reach the first date sooner. The lead block's children join the page grid so the
+   guide links can sit under the dates; the cheapest panel's regional rows lose their second line; the price fold stays with the dates. */
+@media (max-width: 620px) {
+  .artist-page > [data-artist-lead] { display: contents; }
+  .artist-page > .show-board { order: 1; }
+  .artist-page > [data-artist-lead] > .price-guide-link,
+  .artist-page > [data-artist-lead] > .artist-city-report-link { order: 2; margin: 0; }
+  .artist-page > :not([data-artist-lead]):not(nav):not(.show-board) { order: 3; }
+  .artist-page .price-cheapest .price-row .provider-cta-role { display: none; }
+  .artist-page .price-cheapest .price-row { margin-top: 8px; padding-top: 8px; gap: 6px; }
+  .artist-page .price-cheapest .price-row .provider-cta { min-height: 44px; padding-block: 6px; }
+  .artist-page .price-cheapest .price-hero .price-hero__amount { font-size: 2.4rem; }
+}
+@media (max-width: 620px) {
+  .artist-page .show-board { display: flex; flex-direction: column; }
+  .artist-page .show-board > .section-intro { display: contents; }
+  .artist-page .show-board > .section-intro > .money-disclosure { order: 5; }
+  .artist-page .show-board > .show-board-more { order: 4; }
+  .artist-page .show-board > .section-intro > h2, .artist-page .show-board > .section-intro > .price-disclosure { margin-bottom: 4px; }
+  .artist-page .show-board-jump > :first-child:not(a) { display: none; }
+}

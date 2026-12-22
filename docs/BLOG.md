@@ -93,7 +93,12 @@ lane. Ordinary event expiry or a shortage of strong topics produces an explicit
 empty shortlist. There are no AI API calls, provider lookups, D1 reads or new paid
 services. Test with `npm run blog:ideas:test` (also in `test:mvp`).
 
-## Claude article drafts (manual pilot; weekly mode disabled)
+## Claude article drafts (manual only; automatic drafts paused)
+
+Automatic drafts were paused on 22 December 2026: the last six paid attempts were
+all rejected, and all ten drafts the lane ever produced were tour guides, none
+still live. To resume, set the repository Actions variable
+`BLOG_DRAFT_ENABLED=true`; this also restarts the new-tour detector's drafts.
 
 `blog-draft.yml` adds a separate **editorial PR stage** to the existing weekly
 opportunities issue; discovery and deployment are unchanged. It never approves,
@@ -283,18 +288,16 @@ contract, **not an actual Cloudflare deployment**.
 
 ### Enable weekly drafting only after a real manual test
 
-Both repository Actions variables must explicitly equal `true`:
+The repository Actions variable must explicitly equal `true`:
 
-- **`BLOG_DRAFT_LIVE_PROVEN`**: owner confirms a real manual live draft PR was
-  created and its quality/evidence/authentication were reviewed.
 - **`BLOG_DRAFT_ENABLED`**: owner opts into weekly drafting. Unset or `false`
-  disables it. Both variables are left unset by this implementation.
+  disables it. It is unset today.
 
 Optionally set **`BLOG_IDEAS_ISSUE`** to the managed issue number (default 1538).
 Automatic mode runs only after the existing **Weekly blog opportunities** workflow
 succeeds on upstream `main`, first run attempt only. It does not consume artifacts
-or execute code from the triggering run. Set `BLOG_DRAFT_ENABLED=false` to stop
-automatic drafting. Enabling it authorises at most one new draft PR per week,
+or execute code from the triggering run. Remove the variable or set it to `false` to
+stop automatic drafting. Enabling it authorises at most one new draft PR per week,
 not article approval, merge or unattended publication. Automated drafting is capped at one new draft PR in any rolling 7 days
 (owner decision 2026-11-20; `MAX_DRAFTS_PER_WEEK` in `scripts/lib/blog-drafting.mjs`),
 counted from existing automated draft PRs of any state, so the Monday and

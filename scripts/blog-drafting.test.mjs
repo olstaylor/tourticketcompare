@@ -423,13 +423,13 @@ test('PR body states the kind, listed sale times and real cost for review', () =
   assert.match(body, /Reviewed by Ollie Taylor/);
 });
 
-test('workflow runs live on trusted main twice a week, has a kill switch, is serial and never auto-merges', async () => {
+test('workflow runs on trusted main only when switched on, is serial and never auto-merges', async () => {
   const raw = await fs.readFile(path.join(root, '.github/workflows/blog-draft.yml'), 'utf8');
   const wf = parseYaml(raw);
   assert(wf.on.workflow_dispatch); assert.equal(wf.on.workflow_dispatch.inputs.mode.default, 'preview');
   assert.equal(wf.on.pull_request_target, undefined); assert.equal(wf.on.issue_comment, undefined);
   assert.deepEqual(wf.on.workflow_run.workflows, ['Weekly blog opportunities']); assert.equal(wf.on.schedule, undefined);
-  assert.match(wf.jobs.draft.if, /BLOG_DRAFT_ENABLED != 'false'/);
+  assert.match(wf.jobs.draft.if, /vars\.BLOG_DRAFT_ENABLED == 'true'/);
   const ideas = parseYaml(await fs.readFile(path.join(root, '.github/workflows/blog-ideas.yml'), 'utf8'));
   assert.deepEqual(ideas.on.schedule.map((s) => s.cron), ['20 11 * * 1', '20 11 * * 4']);
   assert.equal(wf.concurrency['cancel-in-progress'], false); assert.equal(wf.jobs.draft['timeout-minutes'], 50);

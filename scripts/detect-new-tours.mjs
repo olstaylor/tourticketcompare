@@ -229,8 +229,8 @@ async function main() {
   if (!tours.length) return console.log("No new tours.");
   const seen = reportedMarkers(await gh("GET", `/issues?state=all&labels=${encodeURIComponent(LABEL)}&per_page=100`));
   const fresh = watched.filter((t) => !seen.has(marker(t)));
-  // Kill switch: the workflow passes BLOG_DRAFT_ENABLED (the blog lane's own) and NEW_TOUR_GUIDE_DRAFT.
-  const draftsOn = process.env.BLOG_DRAFT_ENABLED !== "false" && process.env.NEW_TOUR_GUIDE_DRAFT !== "false" && process.env.GUIDE_DRAFT_DISPATCH === "true";
+  // Paused unless BLOG_DRAFT_ENABLED (the blog lane's own switch) is "true"; NEW_TOUR_GUIDE_DRAFT=false also stops it.
+  const draftsOn = process.env.BLOG_DRAFT_ENABLED === "true" && process.env.NEW_TOUR_GUIDE_DRAFT !== "false" && process.env.GUIDE_DRAFT_DISPATCH === "true";
   let drafts = 0;
   for (const tour of fresh.slice(0, MAX_ISSUES_PER_RUN)) {
     let guideDraft = false;

@@ -55,6 +55,7 @@ export function overFloodLimit(ip, now = Date.now()) {
 // duplicate provider_click / outbound_click. See docs/COMMERCIAL_FUNNEL.md.
 const ALLOWED_EVENTS = new Set([
   "page_view",
+  "visit_origin",
   "artist_view",
   "event_view",
   "provider_cta_view",
@@ -88,6 +89,10 @@ const SAFE_METADATA_KEYS = new Set([
   "comparisonProviders", "result", "priceSnapshot", "ctaLocation",
   "ttfb", "fcp", "lcp", "lcpRenderDelay", "inp", "cls", "navigationType", "routeTemplate", "lcpCategory",
   "utmSource", "utmMedium", "utmCampaign", "entry",
+  // How a session began (2026-12-21): browser navigation type, whether the
+  // browser sent a referrer, and a bucketed history length ("1", "2-3", "4+").
+  // Labels only, sent as a `visit_origin` event after the visitor accepts analytics.
+  "visitNav", "visitRefEmpty", "visitHistory",
   // Commercial funnel additions. All are low-cardinality labels or counts —
   // never free text, never an identifier of a person.
   "pageType", "ctaProviders", "ctaCount", "upcomingShows", "position",
@@ -116,6 +121,19 @@ export function sanitizeMetadata(value) {
       continue;
     }
     if (!SAFE_METADATA_KEYS.has(key)) continue;
+    // Visit-origin labels are closed vocabularies, so nothing free-form can ride along.
+    if (key === "visitNav") {
+      if (["navigate", "reload", "back_forward", "prerender"].includes(raw)) output[key] = raw;
+      continue;
+    }
+    if (key === "visitHistory") {
+      if (["1", "2-3", "4+"].includes(raw)) output[key] = raw;
+      continue;
+    }
+    if (key === "visitRefEmpty") {
+      if (typeof raw === "boolean") output[key] = raw;
+      continue;
+    }
     if (typeof raw === "boolean") {
       output[key] = raw;
       continue;

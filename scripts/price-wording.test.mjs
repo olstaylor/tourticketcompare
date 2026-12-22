@@ -15,7 +15,24 @@ for (const name of ["PRICE_SUMMARY", "PRICE_DISCLOSURE", "NO_PRICE_NOTE", "PRICE
   assert(appJs.includes(JSON.stringify(wording[name])), `public/app.js mirrors ${name} (${JSON.stringify(wording[name])})`);
 }
 assert(appJs.includes(JSON.stringify(wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL).replace(/\\u0027/g, "'")) || appJs.includes(wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL), "public/app.js mirrors LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL");
-assert(wording.lowestFeeNote("stubhub-international") === wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL && wording.lowestFeeNote("vivid-seats") === wording.LOWEST_FEE_NOTE && wording.lowestFeeNote() === wording.LOWEST_FEE_NOTE, "only StubHub International gets the longer note");
+assert(wording.lowestFeeNote("stubhub-international") === wording.LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL && wording.lowestFeeNote("vivid-seats") === wording.LOWEST_FEE_NOTE && wording.lowestFeeNote() === wording.LOWEST_FEE_NOTE, "only StubHub International gets a note");
+// StubHub before-fees test (owner-approved 2026-12-21): the list price is compared with its
+// fee uplift allowed for, and a seller with unknown fees is never named against it.
+for (const name of ["STUBHUB_FEE_NOTE", "STUBHUB_BEFORE_FEES"]) assert(appJs.includes(JSON.stringify(wording[name])), `public/app.js mirrors ${name}`);
+assert(appJs.includes(`const STUBHUB_FEE_FACTOR = ${wording.STUBHUB_FEE_FACTOR};`) && appJs.includes("const STUBHUB_FEE_TEST = true;") && wording.STUBHUB_FEE_TEST === true, "public/app.js mirrors the StubHub fee factor and switch");
+{
+  const L = (provider, price) => ({ provider, price });
+  const sh = "stubhub-international";
+  assert(wording.pickLowestListed([L("vivid-seats", 100), L("ticketnetwork", 90)]).provider === "ticketnetwork", "no StubHub: plain minimum, unchanged");
+  assert(wording.pickLowestListed([L(sh, 100), L("vivid-seats", 120)]).provider === "vivid-seats", "StubHub before fees x1.27 is above Vivid at 120");
+  assert(wording.pickLowestListed([L(sh, 100), L("vivid-seats", 130)]).provider === sh, "StubHub stays lowest when 127 is below Vivid at 130");
+  assert(wording.pickLowestListed([L(sh, 100), L("ticketnetwork", 110)]).provider === "ticketnetwork", "TicketNetwork is treated as fees included (owner check 2026-12-21): named when below StubHub x1.27");
+  assert(wording.pickLowestListed([L(sh, 100), L("ticket-liquidator", 110)]) === null, "Ticket Liquidator fee basis unknown: nobody named");
+  assert(wording.pickLowestListed([L(sh, 100), L("ticketnetwork", 130)]).provider === sh, "StubHub still lowest at 127 against TicketNetwork 130");
+  assert(wording.pickLowestListed([L(sh, 100)]).provider === sh && wording.pickLowestListed([]) === null, "single lane and empty set");
+  assert(wording.comparablePrice(sh, 100) === 127 && wording.comparablePrice("vivid-seats", 100) === 100, "only StubHub is scaled, and only for comparison");
+  assert(wording.lowestFeeNote(sh) === "price before fees", "StubHub note says before fees");
+}
 assert(appJs.includes(JSON.stringify(wording.LAST_SEEN_TAIL)), "public/app.js mirrors LAST_SEEN_TAIL");
 assert(appJs.includes(`const LAST_SEEN_MAX_DAYS = ${wording.LAST_SEEN_MAX_DAYS};`), "public/app.js mirrors LAST_SEEN_MAX_DAYS");
 {

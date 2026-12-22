@@ -109,6 +109,9 @@ const decode = (value) =>
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">");
 
+// Findings that only matter while the sitemap lists the page.
+const isListingProblem = (problem) => /listed in the sitemap|^answers HTTP 404$/.test(problem);
+
 /** Problems on one rendered page, from its status, final URL and HTML. */
 export function pageProblems(url, { status, location = "", html = "" }, now = Date.now()) {
   if (status >= 300 && status < 400) return [`redirects (${status}) to ${location || "?"} but is listed in the sitemap`];
@@ -361,6 +364,18 @@ export async function runHealthCheck({ baseUrl, fetchImpl = globalThis.fetch, to
     const title = decode((result.html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").trim();
     if (title) byTitle.set(title, [...(byTitle.get(title) || []), path]);
   }
+  // A run that starts as a data merge deploys can crawl new pages against the
+  // old sitemap (2026-12-22, /on-sale). Before reporting a listed page as gone
+  // or noindex, confirm the sitemap still lists it.
+  if (failures.some((f) => f.problems.some(isListingProblem))) {
+    const latest = await collectSitemapUrlsOnce(baseUrl, fetchImpl);
+    if (!latest.problems.length && latest.urls.length) {
+      const listed = new Set(latest.urls.map((loc) => new URL(loc).pathname));
+      for (let i = failures.length - 1; i >= 0; i--) {
+        if (!listed.has(failures[i].path) && failures[i].problems.every(isListingProblem)) failures.splice(i, 1);
+      }
+    }
+  }
   const duplicateTitles = [...byTitle].filter(([, paths]) => paths.length > 1).map(([title, paths]) => ({ title, paths }));
   let apiHealth = { ok: false, detail: "unreachable" };
   try {
@@ -543,6 +558,16 @@ async function selfTest() {
     if (path === "/sitemap.xml" || path === "/sitemaps/pages.xml") return new Response("<urlset></urlset>", { status: 200 });
     return fakeFetch(url);
   };
+  // A page the sitemap has dropped by the time it is re-read is not a finding;
+  // one it still lists stays one (asserted on `report` above).
+  let crawled = false;
+  const droppedFetch = async (url) => {
+    const path = new URL(url).pathname;
+    if (path === "/gone") crawled = true;
+    if (path === "/sitemap.xml" && crawled) return new Response("<urlset><url><loc>https://x.test/a</loc></url><url><loc>https://x.test/b</loc></url></urlset>", { status: 200 });
+    return fakeFetch(url);
+  };
+  assert.deepEqual((await runHealthCheck({ baseUrl: "https://x.test", fetchImpl: droppedFetch, retryDelayMs: 0 })).pages.failures, []);
   const empty = await runHealthCheck({ baseUrl: "https://x.test", fetchImpl: emptyFetch, retryDelayMs: 0 });
   assert.equal(empty.ok, false, "an empty sitemap is never all clear");
   assert.ok(empty.sitemap_problems.some((p) => /lists no URLs/.test(p)));

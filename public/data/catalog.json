@@ -9199,6 +9199,45 @@
       "affiliate_disclosure": "This link directs to StubHub International and may be an affiliate link.",
       "terms_accepted_at": null,
       "activation_note": "Activated 2026-07-13 with SeatGeek-scoped Impact campaign 24092 / catalog 17571, verified international event destinations, tracked redirects, and exact-ID price snapshots. This is not StubHub US/Canada."
+    },
+    {
+      "slug": "ticombo",
+      "name": "Ticombo",
+      "contact": {
+        "support_email": "affiliates@ticombo.com",
+        "source_url": "https://www.ticombo.com/support/en/articles/10038267-ticombo-affiliate-and-partner-program",
+        "last_checked_at": "2026-12-21"
+      },
+      "provider_type": "marketplace",
+      "public_enabled": true,
+      "requires_verified_destination": true,
+      "credential_type": "partnerize",
+      "credential_fields": [
+        "TICOMBO_CAMREF",
+        "TICOMBO_PUBLIC_ENABLED"
+      ],
+      "geographic_coverage": [],
+      "allowed_destination_hosts": [
+        "ticombo.com"
+      ],
+      "trusted_affiliate_hosts": [],
+      "api_config": {
+        "type": "partnerize_product_feed",
+        "supports_event_search": false,
+        "supports_inventory_fetch": false,
+        "supports_pricing": false,
+        "pricing_type": "none"
+      },
+      "features": {
+        "primary_ticket_sales": false,
+        "resale_platform": true,
+        "international_coverage": true,
+        "real_time_inventory": false,
+        "price_aggregation": false
+      },
+      "affiliate_disclosure": "This link directs to Ticombo and may be an affiliate link.",
+      "terms_accepted_at": null,
+      "activation_note": "Prepared 2026-12-22, dark. Partnerize campaign; link only, no price (feed is EUR and fee basis unconfirmed). Needs TICOMBO_CAMREF and TICOMBO_PUBLIC_ENABLED=true, and confirmation that the camref pays on US sales."
     }
   ],
   "ticket_links": [

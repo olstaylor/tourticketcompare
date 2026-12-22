@@ -1266,6 +1266,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705141900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_fSxRnwp",
@@ -1277,7 +1284,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705141900"
   },
   {
     "id": "tm-zach-bryan-2027-east-rutherford-k7vgf_fs0cbhd",
@@ -1347,6 +1355,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705151900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_fS0cBHD",
@@ -1358,7 +1373,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705151900"
   },
   {
     "id": "tm-zach-bryan-2027-philadelphia-vv17fz_fgksiy1rz",
@@ -1428,6 +1444,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705251900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_fGkSIy1RZ",
@@ -1440,7 +1463,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/zach-bryan-philadelphia-tickets-5-25-2027/event/107674280",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705251900"
   },
   {
     "id": "tm-zach-bryan-2027-atlanta-vvg1zz_fwy55os",
@@ -1510,6 +1534,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705291900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fwy55oS",
@@ -1522,7 +1553,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2705291900"
   },
   {
     "id": "tm-zach-bryan-2027-orchard-park-vv17gz_fgksis3fj",
@@ -1592,6 +1624,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2706021900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17GZ_fGkSIs3FJ",
@@ -1604,7 +1643,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/zach-bryan-orchard-park-tickets-6-2-2027/event/107674282",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2706021900"
   },
   {
     "id": "tm-zach-bryan-2027-las-vegas-1avjz_fgkwbrzg6",
@@ -1674,6 +1714,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707161900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_fGkwbrzG6",
@@ -1685,7 +1732,8 @@
       "AEG LIVE"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/zach-bryan-las-vegas-tickets-7-16-2027/event/107674226",
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707161900"
   },
   {
     "id": "tm-zach-bryan-2027-inglewood-vvg1iz_frht9v6",
@@ -1755,6 +1803,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_frht9V6",
@@ -1766,7 +1821,8 @@
       "AEG - TICKETING"
     ],
     "stubhub_international_url": "https://www.stubhub.ie/zach-bryan-inglewood-tickets-7-20-2027/event/107674901",
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707201900"
   },
   {
     "id": "tm-zach-bryan-2027-seattle-vvg1hz_fytloed",
@@ -1836,6 +1892,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_fYTLoed",
@@ -1855,7 +1918,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/zach-bryan-seattle-tickets-7-24-2027/event/107674230",
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/zach-bryan-2707241900"
   },
   {
     "id": "tm-zach-bryan-2027-vancouver-1av7z_fgks885w5",

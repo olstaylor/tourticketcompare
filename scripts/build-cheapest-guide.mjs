@@ -84,7 +84,7 @@ export function renderGuide(figures) {
       .join("\n");
     lines.push(`${readHead}\n${readBody}`);
     lines.push(
-      `Each row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. ` +
+      `Each row compares one site with its own lowest listed price for the same show, in US dollars, as listed. ` +
         runUp.bySeller.map((row) => `${row.site} had both readings for ${row.comparisons} show${row.comparisons === 1 ? "" : "s"}`).join(" and ") +
         `; a site with a missing reading is left out. The typical change was ` +
         runUp.bySeller.map((row) => `${pct(row.medianPct)} on ${row.site}`).join(" and ") +
@@ -167,6 +167,7 @@ export function renderGuide(figures) {
     `description: "${description.replace(/"/g, "'")}"`,
     `summary: "${artist} ticket prices by date and site on ${nextDate}, and what prices did before ${runUp.shows} shows that have already played."`,
     `date: ${asOf}`,
+    ...(figures.updated ? [`updated: ${figures.updated}`] : []),
     `status: ${figures.status === "draft" ? "draft" : "published"}`,
     "tags:",
     "  - tour-data",

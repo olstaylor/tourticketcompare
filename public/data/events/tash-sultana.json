@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/tash-sultana-dublin-11-03-2027/event/18006313EF7B833E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -67,7 +67,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324659",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324659/Tash-Sultana-tickets-Thu-Mar-11-2027-3Arena-Dublin",
-    "ticketmaster_status_code": "rescheduled",
+    "ticketmaster_status_code": "cancelled",
     "organizer_names": [
       "SINGULAR ARTISTS",
       "AMPHITHEATRE IRELAND"

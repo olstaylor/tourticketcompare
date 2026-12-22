@@ -9,6 +9,8 @@
 //     seller, currency and check time. Dates are never compared with each other.
 //   * No price -> the row says so. Nothing is estimated or filled in.
 
+import { beforeFeesSuffix } from "./_price-wording.js";
+
 const CANONICAL_ORIGIN = "https://tourticketcompare.com";
 export const EMBED_DEFAULT_LIMIT = 5;
 export const EMBED_MAX_LIMIT = 8;
@@ -100,9 +102,9 @@ export function renderEmbedHtml({ artist, entries, totalDates, theme, src }) {
     for (const lane of row.lanes) latest = Math.max(latest, Date.parse(lane.fetchedAt) || 0);
     const low = row.lowest;
     const sellers = row.lanes
-      .map((lane) => `${escapeEmbed(lane.name)} ${escapeEmbed(money(lane.price, lane.currency))}`)
+      .map((lane) => `${escapeEmbed(lane.name)} ${escapeEmbed(money(lane.price, lane.currency))}${escapeEmbed(beforeFeesSuffix(lane.provider))}`)
       .join(" · ");
-    return `<li><div class="d">${escapeEmbed(when)} <span class="p">· ${escapeEmbed(place)}</span></div><div class="lo">Lowest listed: ${escapeEmbed(money(low.price, low.currency))} <span class="p">on ${escapeEmbed(low.name)}</span></div><div class="s">${sellers}</div></li>`;
+    return `<li><div class="d">${escapeEmbed(when)} <span class="p">· ${escapeEmbed(place)}</span></div><div class="lo">Lowest listed: ${escapeEmbed(money(low.price, low.currency))} <span class="p">on ${escapeEmbed(low.name)}${escapeEmbed(beforeFeesSuffix(low.provider))}</span></div><div class="s">${sellers}</div></li>`;
   }).join("");
   const checked = latest ? `Prices checked ${escapeEmbed(checkedLabel(new Date(latest).toISOString()))}.` : "";
   const body = items

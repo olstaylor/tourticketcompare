@@ -128,7 +128,7 @@
       "description": "The lowest listed Metallica prices on 8 December 2026, which sellers list each date, and how prices moved before 5 shows that have already played.",
       "summary": "Metallica ticket prices by date and site on 8 December 2026, and what prices did before 5 shows that have already played.",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -142,7 +142,7 @@
       "relatedArtists": [
         "metallica"
       ],
-      "wordCount": 911,
+      "wordCount": 908,
       "sections": [
         {
           "type": "intro",
@@ -151,7 +151,7 @@
         {
           "type": "section",
           "title": "Did Metallica tickets get cheaper closer to the show?",
-          "content": "Mostly yes, at the 5 shows TourTicketCompare has price history for. A site's lowest listed price two days before the show was lower than its own price about a month earlier in 7 of 8 comparisons, and higher in 1. 5 shows in two cities are a record, not a forecast, and say little about the upcoming dates.\n\n| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|\n| Las Vegas, 18 October 2026 | TicketNetwork | $1,242 (26 September, 22 days out) | $908.50 (16 October) | −26.9% |\n| Las Vegas, 25 October 2026 | TicketNetwork | $1,163.80 (26 September, 29 days out) | $983.25 (23 October) | −15.5% |\n| Las Vegas, 25 October 2026 | Vivid Seats | $922 (29 September, 26 days out) | $608 (23 October) | −34.1% |\n| Las Vegas, 1 November 2026 | TicketNetwork | $1,173 (2 October, 30 days out) | $359.95 (30 October) | −69.3% |\n| Las Vegas, 1 November 2026 | Vivid Seats | $838 (2 October, 30 days out) | $352 (30 October) | −58.0% |\n| Las Vegas, 8 November 2026 | TicketNetwork | $1,075.25 (9 October, 30 days out) | $753.25 (6 November) | −29.9% |\n| Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |\n| Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |\n\nEach row compares one site with its own lowest listed price for the same show, in US dollars, as listed and before fees. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
+          "content": "Mostly yes, at the 5 shows TourTicketCompare has price history for. A site's lowest listed price two days before the show was lower than its own price about a month earlier in 7 of 8 comparisons, and higher in 1. 5 shows in two cities are a record, not a forecast, and say little about the upcoming dates.\n\n| Show (UTC date) | Site | About a month out | Two days out | Change |\n|---|---|---|---|---|\n| Las Vegas, 18 October 2026 | TicketNetwork | $1,242 (26 September, 22 days out) | $908.50 (16 October) | −26.9% |\n| Las Vegas, 25 October 2026 | TicketNetwork | $1,163.80 (26 September, 29 days out) | $983.25 (23 October) | −15.5% |\n| Las Vegas, 25 October 2026 | Vivid Seats | $922 (29 September, 26 days out) | $608 (23 October) | −34.1% |\n| Las Vegas, 1 November 2026 | TicketNetwork | $1,173 (2 October, 30 days out) | $359.95 (30 October) | −69.3% |\n| Las Vegas, 1 November 2026 | Vivid Seats | $838 (2 October, 30 days out) | $352 (30 October) | −58.0% |\n| Las Vegas, 8 November 2026 | TicketNetwork | $1,075.25 (9 October, 30 days out) | $753.25 (6 November) | −29.9% |\n| Las Vegas, 8 November 2026 | Vivid Seats | $806 (9 October, 30 days out) | $597 (6 November) | −25.9% |\n| Uncasville, 20 November 2026 | TicketNetwork | $592.25 (21 October, 30 days out) | $794.65 (18 November) | +34.2% |\n\nEach row compares one site with its own lowest listed price for the same show, in US dollars, as listed. Vivid Seats had both readings for 3 shows and TicketNetwork had both readings for 5 shows; a site with a missing reading is left out. The typical change was −34.1% on Vivid Seats and −26.9% on TicketNetwork. The four Las Vegas shows were lower on every site that had a reading. The one Uncasville comparison, on TicketNetwork, was higher. Five shows in two cities say little about the 2027 stadium dates."
         },
         {
           "type": "section",
@@ -2543,12 +2543,12 @@
     {
       "slug": "which-us-tours-have-the-highest-ticket-prices",
       "path": "/blog/which-us-tours-have-the-highest-ticket-prices",
-      "title": "Which US tours have the highest and lowest ticket prices right now?",
+      "title": "US tours with the highest and lowest ticket prices, December 2026",
       "seoTitle": "US concert ticket prices by tour | TourTicketCompare",
       "description": "149 US tours ranked by their typical lowest listed resale price, ranging between $33 and $391, checked 4 December 2026.",
       "summary": "A ranking of 149 US tours by the typical lowest listed resale price across 2648 dates. Prices checked up to 4 December 2026.",
       "datePublished": "2026-11-02",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -2780,10 +2780,10 @@
       "path": "/blog/olivia-rodrigo-tour-ticket-prices-by-city",
       "title": "Olivia Rodrigo tour tickets: listed prices city by city",
       "seoTitle": "Olivia Rodrigo ticket prices by city | TourTicketCompare",
-      "description": "Olivia Rodrigo tour: the next date in 8 cities, $312 in Seattle at the low end, $518 in Sunrise at the high end.",
+      "description": "What Olivia Rodrigo tickets were listed at in 8 US cities on 20 November 2026. Six of those shows have played; Inglewood and Brooklyn are still to come.",
       "summary": "Vivid Seats' lowest listed price for the next Olivia Rodrigo date in each of 8 cities, each figure with the time it was captured. Snapshots 20 November 2026.",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -2795,26 +2795,26 @@
       "relatedArtists": [
         "olivia-rodrigo"
       ],
-      "wordCount": 682,
+      "wordCount": 721,
       "sections": [
         {
           "type": "intro",
-          "content": "Olivia Rodrigo's The Unraveled Tour has 54 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $312 at the low end, and the next date in Sunrise at $518 at the high end, 1.6 times as much. The median city was listed at $383."
+          "content": "On 20 November 2026, 8 US cities on Olivia Rodrigo's The Unraveled Tour had a listed price on Vivid Seats. Six of the shows below have since played. The two still to come were listed at $475 in Brooklyn on 11 February 2027 and $477 in Inglewood on 12 January 2027. These are a record of that day, so check the [Olivia Rodrigo ticket price guide](/artists/olivia-rodrigo/ticket-prices) for current prices. Across all 8 cities, prices were between $312 in Seattle and $518 in Sunrise. The highest was 1.6 times the lowest, and the median was $383."
         },
         {
           "type": "section",
           "title": "Olivia Rodrigo ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $312 | Vivid Seats | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $363 | Vivid Seats | 20 November, 18:52 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $368 | Vivid Seats | 20 November, 18:52 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $369 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397 | Vivid Seats | 20 November, 18:52 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $475 | Vivid Seats | 20 November, 18:52 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $477 | Vivid Seats | 20 November, 18:52 UTC |\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 (has passed) | Amerant Bank Arena | $518 | Vivid Seats | 20 November, 20:19 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "TicketNetwork, same cities (not ranked)",
-          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
+          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Sunrise](/artists/olivia-rodrigo/tickets/sunrise-united-states) | 20 November 2026 (has passed) | Amerant Bank Arena | $646.30 | TicketNetwork | 20 November, 18:52 UTC |\n| [Nashville](/artists/olivia-rodrigo/tickets/nashville-united-states) | 23 November 2026 (has passed) | Bridgestone Arena | $477.25 | TicketNetwork | 20 November, 12:59 UTC |\n| [Seattle](/artists/olivia-rodrigo/tickets/seattle-united-states) | 7 December 2026 (has passed) | Climate Pledge Arena | $340.40 | TicketNetwork | 20 November, 12:59 UTC |\n| [Oakland](/artists/olivia-rodrigo/tickets/oakland-united-states) | 11 December 2026 (has passed) | Oakland Arena | $468.05 | TicketNetwork | 20 November, 12:59 UTC |\n| [Sacramento](/artists/olivia-rodrigo/tickets/sacramento-united-states) | 15 December 2026 (has passed) | Golden 1 Center | $397.90 | TicketNetwork | 20 November, 12:59 UTC |\n| [Las Vegas](/artists/olivia-rodrigo/tickets/las-vegas-united-states) | 19 December 2026 (has passed) | T-Mobile Arena | $469.20 | TicketNetwork | 20 November, 12:59 UTC |\n| [Inglewood](/artists/olivia-rodrigo/tickets/inglewood-united-states) | 12 January 2027 | Intuit Dome | $600.30 | TicketNetwork | 20 November, 12:59 UTC |\n| [Brooklyn](/artists/olivia-rodrigo/tickets/brooklyn-united-states) | 11 February 2027 | Barclays Center | $455.40 | TicketNetwork | 20 November, 12:59 UTC |"
         },
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (11), the Netherlands (4), Spain (4), Canada (2), Germany (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (11), the Netherlands (4), Spain (4), Canada (2), Germany (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
@@ -3179,10 +3179,10 @@
       "path": "/blog/trivium-tour-ticket-prices-by-city",
       "title": "Trivium tour tickets: listed prices city by city",
       "seoTitle": "Trivium tour ticket prices by city | TourTicketCompare",
-      "description": "Trivium tour: the next date in 8 cities, $39.10 in Denver at the low end, $98.90 in Charlotte at the high end.",
+      "description": "What Trivium tickets were listed at in 8 US cities on 5 December 2026, between $39.10 and $98.90. All 8 shows have now played.",
       "summary": "TicketNetwork's lowest listed price for the next Trivium date in each of 8 cities, each figure with the time it was captured. Snapshots 5 December 2026.",
       "datePublished": "2026-10-26",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3194,16 +3194,16 @@
       "relatedArtists": [
         "trivium"
       ],
-      "wordCount": 637,
+      "wordCount": 650,
       "sections": [
         {
           "type": "intro",
-          "content": "Trivium's Crown In The Grave World Tour has 10 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on TicketNetwork. The next date in Denver was listed at $39.10 at the low end, and the next date in Charlotte at $98.90 at the high end, 2.5 times as much. The median city was listed at $73.60."
+          "content": "All 8 Trivium shows below have now played. This is a record of what was listed on TicketNetwork on 5 December 2026, during the Crown In The Grave World Tour. The lowest listed price was between $39.10 in Denver and $98.90 in Charlotte. The highest was 2.5 times the lowest. The median city was listed at $73.60. For the 2027 dates in the UK and Ireland, see the [Trivium ticket price guide](/artists/trivium/ticket-prices)."
         },
         {
           "type": "section",
           "title": "Trivium ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 (has passed) | Mission Ballroom | $39.10 | TicketNetwork | 5 December, 19:16 UTC |\n| [Pittsburgh](/artists/trivium/tickets/pittsburgh-united-states) | 18 December 2026 (has passed) | Citizens Live at The Wylie | $42.55 | TicketNetwork | 5 December, 19:16 UTC |\n| [Omaha](/artists/trivium/tickets/omaha-united-states) | 16 December 2026 (has passed) | Steelhouse Omaha | $63.25 | TicketNetwork | 5 December, 19:16 UTC |\n| [Reno](/artists/trivium/tickets/reno-united-states) | 11 December 2026 (has passed) | Grand Sierra Resort and Casino | $72.45 | TicketNetwork | 5 December, 19:16 UTC |\n| [Tulsa](/artists/trivium/tickets/tulsa-united-states) | 15 December 2026 (has passed) | Tulsa Theater | $74.75 | TicketNetwork | 5 December, 19:16 UTC |\n| [San Francisco](/artists/trivium/tickets/san-francisco-united-states) | 5 December 2026 | The Masonic | $85.10 | TicketNetwork | 5 December, 19:33 UTC |\n| [Seattle](/artists/trivium/tickets/seattle-united-states) | 9 December 2026 (has passed) | Paramount Theatre | $97.75 | TicketNetwork | 5 December, 19:16 UTC |\n| [Charlotte](/artists/trivium/tickets/charlotte-united-states) | 19 December 2026 (has passed) | The Fillmore Charlotte | $98.90 | TicketNetwork | 5 December, 19:16 UTC |\n\nEach figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Denver](/artists/trivium/tickets/denver-united-states) | 13 December 2026 (has passed) | Mission Ballroom | $39.10 | TicketNetwork | 5 December, 19:16 UTC |\n| [Pittsburgh](/artists/trivium/tickets/pittsburgh-united-states) | 18 December 2026 (has passed) | Citizens Live at The Wylie | $42.55 | TicketNetwork | 5 December, 19:16 UTC |\n| [Omaha](/artists/trivium/tickets/omaha-united-states) | 16 December 2026 (has passed) | Steelhouse Omaha | $63.25 | TicketNetwork | 5 December, 19:16 UTC |\n| [Reno](/artists/trivium/tickets/reno-united-states) | 11 December 2026 (has passed) | Grand Sierra Resort and Casino | $72.45 | TicketNetwork | 5 December, 19:16 UTC |\n| [Tulsa](/artists/trivium/tickets/tulsa-united-states) | 15 December 2026 (has passed) | Tulsa Theater | $74.75 | TicketNetwork | 5 December, 19:16 UTC |\n| [San Francisco](/artists/trivium/tickets/san-francisco-united-states) | 5 December 2026 (has passed) | The Masonic | $85.10 | TicketNetwork | 5 December, 19:33 UTC |\n| [Seattle](/artists/trivium/tickets/seattle-united-states) | 9 December 2026 (has passed) | Paramount Theatre | $97.75 | TicketNetwork | 5 December, 19:16 UTC |\n| [Charlotte](/artists/trivium/tickets/charlotte-united-states) | 19 December 2026 (has passed) | The Fillmore Charlotte | $98.90 | TicketNetwork | 5 December, 19:16 UTC |\n\nEach figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
@@ -3213,7 +3213,7 @@
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from TicketNetwork, the site with recent listed prices in the most cities for this tour. The second table is Vivid Seats, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in Canada (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from TicketNetwork, the site with recent listed prices in the most cities for this tour. The second table is Vivid Seats, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in Canada (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
@@ -3227,10 +3227,10 @@
       "path": "/blog/doja-cat-tour-ticket-prices-by-city",
       "title": "Doja Cat tour tickets: listed prices city by city",
       "seoTitle": "Doja Cat tour ticket prices by city | TourTicketCompare",
-      "description": "Doja Cat's tour in the United States: the lowest listed price for the next date in 8 cities, $59 in Charlotte at the low end, $128 in New York at the high end.",
+      "description": "What Doja Cat tickets were listed at in 8 US cities on 14 November 2026, between $59 and $128. All 8 shows have now played.",
       "summary": "Vivid Seats' lowest listed price for the next Doja Cat date in each of 8 cities, each figure with the time it was captured. Snapshots 14 November 2026.",
       "datePublished": "2026-10-24",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3242,31 +3242,31 @@
       "relatedArtists": [
         "doja-cat"
       ],
-      "wordCount": 684,
+      "wordCount": 686,
       "sections": [
         {
           "type": "intro",
-          "content": "Doja Cat's Tour Ma Vie World Tour has 10 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Charlotte was listed at $59 at the low end, and the next date in New York at $128 at the high end, 2.1 times as much. The median city was listed at $73.50."
+          "content": "All 8 Doja Cat shows below have now played, and TourTicketCompare tracks no upcoming date. This is a record of what was listed on Vivid Seats on 14 November 2026, during the Tour Ma Vie World Tour. The lowest listed price was between $59 in Charlotte and $128 in New York. The highest was 2.1 times the lowest. The median city was listed at $73.50."
         },
         {
           "type": "section",
           "title": "Doja Cat ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Charlotte](/artists/doja-cat/tickets/charlotte-united-states) | 18 November 2026 (has passed) | Spectrum Center | $59 | Vivid Seats | 14 November, 14:34 UTC |\n| [Orlando](/artists/doja-cat/tickets/orlando-united-states) | 14 November 2026 | Kia Center | $63 | Vivid Seats | 14 November, 17:08 UTC |\n| [Baltimore](/artists/doja-cat/tickets/baltimore-united-states) | 20 November 2026 (has passed) | CFG Bank Arena | $71 | Vivid Seats | 14 November, 14:34 UTC |\n| [Philadelphia](/artists/doja-cat/tickets/philadelphia-united-states) | 29 November 2026 (has passed) | Xfinity Mobile Arena | $73 | Vivid Seats | 14 November, 14:34 UTC |\n| [Atlanta](/artists/doja-cat/tickets/atlanta-united-states) | 17 November 2026 (has passed) | State Farm Arena | $74 | Vivid Seats | 14 November, 14:34 UTC |\n| [Washington](/artists/doja-cat/tickets/washington-united-states) | 21 November 2026 (has passed) | Capital One Arena | $93 | Vivid Seats | 14 November, 14:34 UTC |\n| [Boston](/artists/doja-cat/tickets/boston-united-states) | 23 November 2026 (has passed) | TD Garden | $102 | Vivid Seats | 14 November, 14:34 UTC |\n| [New York](/artists/doja-cat/tickets/new-york-united-states) | 1 December 2026 (has passed) | Madison Square Garden | $128 | Vivid Seats | 14 November, 14:34 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Charlotte](/artists/doja-cat/tickets/charlotte-united-states) | 18 November 2026 (has passed) | Spectrum Center | $59 | Vivid Seats | 14 November, 14:34 UTC |\n| [Orlando](/artists/doja-cat/tickets/orlando-united-states) | 14 November 2026 (has passed) | Kia Center | $63 | Vivid Seats | 14 November, 17:08 UTC |\n| [Baltimore](/artists/doja-cat/tickets/baltimore-united-states) | 20 November 2026 (has passed) | CFG Bank Arena | $71 | Vivid Seats | 14 November, 14:34 UTC |\n| [Philadelphia](/artists/doja-cat/tickets/philadelphia-united-states) | 29 November 2026 (has passed) | Xfinity Mobile Arena | $73 | Vivid Seats | 14 November, 14:34 UTC |\n| [Atlanta](/artists/doja-cat/tickets/atlanta-united-states) | 17 November 2026 (has passed) | State Farm Arena | $74 | Vivid Seats | 14 November, 14:34 UTC |\n| [Washington](/artists/doja-cat/tickets/washington-united-states) | 21 November 2026 (has passed) | Capital One Arena | $93 | Vivid Seats | 14 November, 14:34 UTC |\n| [Boston](/artists/doja-cat/tickets/boston-united-states) | 23 November 2026 (has passed) | TD Garden | $102 | Vivid Seats | 14 November, 14:34 UTC |\n| [New York](/artists/doja-cat/tickets/new-york-united-states) | 1 December 2026 (has passed) | Madison Square Garden | $128 | Vivid Seats | 14 November, 14:34 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "TicketNetwork, same cities (not ranked)",
-          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Orlando](/artists/doja-cat/tickets/orlando-united-states) | 14 November 2026 | Kia Center | $78.20 | TicketNetwork | 14 November, 14:34 UTC |\n| [Atlanta](/artists/doja-cat/tickets/atlanta-united-states) | 17 November 2026 (has passed) | State Farm Arena | $75.90 | TicketNetwork | 14 November, 11:31 UTC |\n| [Charlotte](/artists/doja-cat/tickets/charlotte-united-states) | 18 November 2026 (has passed) | Spectrum Center | $59.80 | TicketNetwork | 14 November, 11:31 UTC |\n| [Baltimore](/artists/doja-cat/tickets/baltimore-united-states) | 20 November 2026 (has passed) | CFG Bank Arena | $64.40 | TicketNetwork | 14 November, 11:31 UTC |\n| [Washington](/artists/doja-cat/tickets/washington-united-states) | 21 November 2026 (has passed) | Capital One Arena | $115 | TicketNetwork | 14 November, 11:31 UTC |\n| [Boston](/artists/doja-cat/tickets/boston-united-states) | 23 November 2026 (has passed) | TD Garden | $126.50 | TicketNetwork | 14 November, 11:31 UTC |\n| [Philadelphia](/artists/doja-cat/tickets/philadelphia-united-states) | 29 November 2026 (has passed) | Xfinity Mobile Arena | $63.25 | TicketNetwork | 14 November, 11:31 UTC |\n| [New York](/artists/doja-cat/tickets/new-york-united-states) | 1 December 2026 (has passed) | Madison Square Garden | $162.15 | TicketNetwork | 14 November, 11:31 UTC |"
+          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Orlando](/artists/doja-cat/tickets/orlando-united-states) | 14 November 2026 (has passed) | Kia Center | $78.20 | TicketNetwork | 14 November, 14:34 UTC |\n| [Atlanta](/artists/doja-cat/tickets/atlanta-united-states) | 17 November 2026 (has passed) | State Farm Arena | $75.90 | TicketNetwork | 14 November, 11:31 UTC |\n| [Charlotte](/artists/doja-cat/tickets/charlotte-united-states) | 18 November 2026 (has passed) | Spectrum Center | $59.80 | TicketNetwork | 14 November, 11:31 UTC |\n| [Baltimore](/artists/doja-cat/tickets/baltimore-united-states) | 20 November 2026 (has passed) | CFG Bank Arena | $64.40 | TicketNetwork | 14 November, 11:31 UTC |\n| [Washington](/artists/doja-cat/tickets/washington-united-states) | 21 November 2026 (has passed) | Capital One Arena | $115 | TicketNetwork | 14 November, 11:31 UTC |\n| [Boston](/artists/doja-cat/tickets/boston-united-states) | 23 November 2026 (has passed) | TD Garden | $126.50 | TicketNetwork | 14 November, 11:31 UTC |\n| [Philadelphia](/artists/doja-cat/tickets/philadelphia-united-states) | 29 November 2026 (has passed) | Xfinity Mobile Arena | $63.25 | TicketNetwork | 14 November, 11:31 UTC |\n| [New York](/artists/doja-cat/tickets/new-york-united-states) | 1 December 2026 (has passed) | Madison Square Garden | $162.15 | TicketNetwork | 14 November, 11:31 UTC |"
         },
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in Canada (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in Canada (2). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
           "title": "What this does and doesn't say",
-          "content": "- **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.\n- **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.\n- **Only the dates TourTicketCompare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.\n\nFor every date and every site, with the current price, open the [Doja Cat ticket price guide](/artists/doja-cat/ticket-prices)."
+          "content": "- **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.\n- **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.\n- **Only the dates TourTicketCompare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.\n\nIf new dates are announced, they will be on the [Doja Cat page](/artists/doja-cat)."
         }
       ]
     },
@@ -3371,10 +3371,10 @@
       "path": "/blog/pentatonix-tour-ticket-prices-by-city",
       "title": "Pentatonix tour tickets: listed prices city by city",
       "seoTitle": "Pentatonix tour ticket prices by city | TourTicketCompare",
-      "description": "Pentatonix tour: the next date in 8 cities, $25.30 in North Little Rock at the low end, $117.30 in Lubbock at the high end.",
+      "description": "What Pentatonix tickets were listed at in 8 US cities on 11 and 12 December 2026, between $25.30 and $117.30. The last of those shows is on 22 December.",
       "summary": "TicketNetwork's lowest listed price for the next Pentatonix date in each of 8 cities, each figure with the time it was captured. Snapshots 11 December to 12 December 2026.",
       "datePublished": "2026-10-24",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3386,26 +3386,26 @@
       "relatedArtists": [
         "pentatonix"
       ],
-      "wordCount": 648,
+      "wordCount": 661,
       "sections": [
         {
           "type": "intro",
-          "content": "Pentatonix's Christmas in the City Tour has 8 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on TicketNetwork. The next date in North Little Rock was listed at $25.30 at the low end, and the next date in Lubbock at $117.30 at the high end, 4.6 times as much. The median city was listed at $77.63."
+          "content": "Seven of the 8 Pentatonix shows below have played, and the last is in Inglewood on 22 December 2026. This is a record of what was listed on TicketNetwork on 11 and 12 December 2026, during the Christmas in the City Tour. The lowest listed price was between $25.30 in North Little Rock and $117.30 in Lubbock. The highest was 4.6 times the lowest. The median city was listed at $77.63."
         },
         {
           "type": "section",
           "title": "Pentatonix ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $25.30 | TicketNetwork | 11 December, 22:28 UTC |\n| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 (has passed) | Desert Diamond Arena | $60.95 | TicketNetwork | 12 December, 02:26 UTC |\n| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 (has passed) | Viejas Arena at Aztec Bowl San Diego State University | $64.40 | TicketNetwork | 12 December, 02:26 UTC |\n| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $70.15 | TicketNetwork | 12 December, 02:26 UTC |\n| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 12 December, 02:26 UTC |\n| [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 (has passed) | Ariat Arena | $93.15 | TicketNetwork | 12 December, 02:26 UTC |\n| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $101.20 | TicketNetwork | 12 December, 02:26 UTC |\n| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $117.30 | TicketNetwork | 12 December, 02:26 UTC |\n\nEach figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 (has passed) | Simmons Bank Arena | $25.30 | TicketNetwork | 11 December, 22:28 UTC |\n| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 (has passed) | Desert Diamond Arena | $60.95 | TicketNetwork | 12 December, 02:26 UTC |\n| [San Diego](/artists/pentatonix/tickets/san-diego-united-states) | 20 December 2026 (has passed) | Viejas Arena at Aztec Bowl San Diego State University | $64.40 | TicketNetwork | 12 December, 02:26 UTC |\n| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $70.15 | TicketNetwork | 12 December, 02:26 UTC |\n| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $85.10 | TicketNetwork | 12 December, 02:26 UTC |\n| [Fort Worth](/artists/pentatonix/tickets/fort-worth-united-states) | 16 December 2026 (has passed) | Ariat Arena | $93.15 | TicketNetwork | 12 December, 02:26 UTC |\n| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $101.20 | TicketNetwork | 12 December, 02:26 UTC |\n| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $117.30 | TicketNetwork | 12 December, 02:26 UTC |\n\nEach figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "Vivid Seats, same cities (not ranked)",
-          "content": "Vivid Seats also had a recent listed price for the next date in 6 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 | Simmons Bank Arena | $30 | Vivid Seats | 12 December, 05:26 UTC |\n| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $49 | Vivid Seats | 12 December, 05:26 UTC |\n| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $69 | Vivid Seats | 12 December, 05:26 UTC |\n| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $76 | Vivid Seats | 12 December, 05:26 UTC |\n| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 (has passed) | Desert Diamond Arena | $99 | Vivid Seats | 12 December, 05:26 UTC |\n| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $66 | Vivid Seats | 12 December, 05:26 UTC |"
+          "content": "Vivid Seats also had a recent listed price for the next date in 6 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [North Little Rock](/artists/pentatonix/tickets/north-little-rock-united-states) | 12 December 2026 (has passed) | Simmons Bank Arena | $30 | Vivid Seats | 12 December, 05:26 UTC |\n| [Bossier City](/artists/pentatonix/tickets/bossier-city-united-states) | 13 December 2026 (has passed) | Brookshire Grocery Arena | $49 | Vivid Seats | 12 December, 05:26 UTC |\n| [Austin](/artists/pentatonix/tickets/austin-united-states) | 15 December 2026 (has passed) | Moody Center ATX | $69 | Vivid Seats | 12 December, 05:26 UTC |\n| [Lubbock](/artists/pentatonix/tickets/lubbock-united-states) | 17 December 2026 (has passed) | United Supermarkets Arena | $76 | Vivid Seats | 12 December, 05:26 UTC |\n| [Glendale](/artists/pentatonix/tickets/glendale-united-states) | 19 December 2026 (has passed) | Desert Diamond Arena | $99 | Vivid Seats | 12 December, 05:26 UTC |\n| [Inglewood](/artists/pentatonix/tickets/inglewood-united-states) | 22 December 2026 | Kia Forum | $66 | Vivid Seats | 12 December, 05:26 UTC |"
         },
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from TicketNetwork, the site with recent listed prices in the most cities for this tour. The second table is Vivid Seats, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** All figures are in USD for the United States.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from TicketNetwork, the site with recent listed prices in the most cities for this tour. The second table is Vivid Seats, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** All figures are in USD for the United States.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
@@ -3419,10 +3419,10 @@
       "path": "/blog/sombr-tour-ticket-prices-by-city",
       "title": "Sombr tour tickets: listed prices city by city",
       "seoTitle": "Sombr tour ticket prices by city | TourTicketCompare",
-      "description": "Sombr's tour in the United States: the lowest listed price for the next date in 8 cities, $43 in Buffalo at the low end, $144 in Boston at the high end.",
+      "description": "What Sombr tickets were listed at in 8 US cities on 10 November 2026, between $43 and $144. All 8 shows have now played.",
       "summary": "Vivid Seats' lowest listed price for the next Sombr date in each of 8 cities, each figure with the time it was captured. Snapshots 10 November 2026.",
       "datePublished": "2026-10-24",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3434,26 +3434,26 @@
       "relatedArtists": [
         "sombr"
       ],
-      "wordCount": 705,
+      "wordCount": 719,
       "sections": [
         {
           "type": "intro",
-          "content": "Sombr's You Are The Reason Tour has 30 dates that TourTicketCompare tracks. In the United States, 8 cities had a recent listed price on Vivid Seats. The next date in Buffalo was listed at $43 at the low end, and the next date in Boston at $144 at the high end, 3.3 times as much. The median city was listed at $73."
+          "content": "All 8 Sombr shows below have now played. This is a record of what was listed on Vivid Seats on 10 November 2026, during the You Are The Reason Tour. The lowest listed price was between $43 in Buffalo and $144 in Boston. The highest was 3.3 times the lowest. The median city was listed at $73. For the upcoming dates outside the United States, see the [Sombr ticket price guide](/artists/sombr/ticket-prices)."
         },
         {
           "type": "section",
           "title": "Sombr ticket prices by city",
-          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Buffalo](/artists/sombr/tickets/buffalo-united-states) | 14 November 2026 (has passed) | KeyBank Center | $43 | Vivid Seats | 10 November, 13:02 UTC |\n| [Pittsburgh](/artists/sombr/tickets/pittsburgh-united-states) | 12 November 2026 (has passed) | PPG Paints Arena | $53 | Vivid Seats | 10 November, 13:02 UTC |\n| [Cleveland](/artists/sombr/tickets/cleveland-united-states) | 13 November 2026 (has passed) | Rocket Arena | $61 | Vivid Seats | 10 November, 13:02 UTC |\n| [Philadelphia](/artists/sombr/tickets/philadelphia-united-states) | 19 November 2026 (has passed) | Xfinity Mobile Arena | $68 | Vivid Seats | 10 November, 13:02 UTC |\n| [Washington](/artists/sombr/tickets/washington-united-states) | 10 November 2026 | Capital One Arena | $78 | Vivid Seats | 10 November, 17:50 UTC |\n| [Newark](/artists/sombr/tickets/newark-united-states) | 21 November 2026 (has passed) | Prudential Center | $87 | Vivid Seats | 10 November, 13:02 UTC |\n| [New York](/artists/sombr/tickets/new-york-united-states) | 23 November 2026 (has passed) | Madison Square Garden | $113 | Vivid Seats | 10 November, 13:02 UTC |\n| [Boston](/artists/sombr/tickets/boston-united-states) | 18 November 2026 (has passed) | TD Garden | $144 | Vivid Seats | 10 November, 13:02 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
+          "content": "| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Buffalo](/artists/sombr/tickets/buffalo-united-states) | 14 November 2026 (has passed) | KeyBank Center | $43 | Vivid Seats | 10 November, 13:02 UTC |\n| [Pittsburgh](/artists/sombr/tickets/pittsburgh-united-states) | 12 November 2026 (has passed) | PPG Paints Arena | $53 | Vivid Seats | 10 November, 13:02 UTC |\n| [Cleveland](/artists/sombr/tickets/cleveland-united-states) | 13 November 2026 (has passed) | Rocket Arena | $61 | Vivid Seats | 10 November, 13:02 UTC |\n| [Philadelphia](/artists/sombr/tickets/philadelphia-united-states) | 19 November 2026 (has passed) | Xfinity Mobile Arena | $68 | Vivid Seats | 10 November, 13:02 UTC |\n| [Washington](/artists/sombr/tickets/washington-united-states) | 10 November 2026 (has passed) | Capital One Arena | $78 | Vivid Seats | 10 November, 17:50 UTC |\n| [Newark](/artists/sombr/tickets/newark-united-states) | 21 November 2026 (has passed) | Prudential Center | $87 | Vivid Seats | 10 November, 13:02 UTC |\n| [New York](/artists/sombr/tickets/new-york-united-states) | 23 November 2026 (has passed) | Madison Square Garden | $113 | Vivid Seats | 10 November, 13:02 UTC |\n| [Boston](/artists/sombr/tickets/boston-united-states) | 18 November 2026 (has passed) | TD Garden | $144 | Vivid Seats | 10 November, 13:02 UTC |\n\nEach figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there."
         },
         {
           "type": "section",
           "title": "TicketNetwork, same cities (not ranked)",
-          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Washington](/artists/sombr/tickets/washington-united-states) | 10 November 2026 | Capital One Arena | $79.35 | TicketNetwork | 10 November, 13:03 UTC |\n| [Pittsburgh](/artists/sombr/tickets/pittsburgh-united-states) | 12 November 2026 (has passed) | PPG Paints Arena | $48.30 | TicketNetwork | 10 November, 17:56 UTC |\n| [Cleveland](/artists/sombr/tickets/cleveland-united-states) | 13 November 2026 (has passed) | Rocket Arena | $58.65 | TicketNetwork | 10 November, 17:56 UTC |\n| [Buffalo](/artists/sombr/tickets/buffalo-united-states) | 14 November 2026 (has passed) | KeyBank Center | $37.95 | TicketNetwork | 10 November, 17:56 UTC |\n| [Boston](/artists/sombr/tickets/boston-united-states) | 18 November 2026 (has passed) | TD Garden | $136.85 | TicketNetwork | 10 November, 09:57 UTC |\n| [Philadelphia](/artists/sombr/tickets/philadelphia-united-states) | 19 November 2026 (has passed) | Xfinity Mobile Arena | $54.05 | TicketNetwork | 10 November, 09:57 UTC |\n| [Newark](/artists/sombr/tickets/newark-united-states) | 21 November 2026 (has passed) | Prudential Center | $81.65 | TicketNetwork | 10 November, 09:57 UTC |\n| [New York](/artists/sombr/tickets/new-york-united-states) | 23 November 2026 (has passed) | Madison Square Garden | $101.20 | TicketNetwork | 10 November, 09:57 UTC |"
+          "content": "TicketNetwork also had a recent listed price for the next date in 8 of these cities. They are set out below by date, not ranked, and are not netted against the table above: the two sites list different tickets, so a gap between them says nothing about which is better value.\n\n| City | Next date | Venue | Lowest listed | Site | Captured |\n|---|---|---|---|---|---|\n| [Washington](/artists/sombr/tickets/washington-united-states) | 10 November 2026 (has passed) | Capital One Arena | $79.35 | TicketNetwork | 10 November, 13:03 UTC |\n| [Pittsburgh](/artists/sombr/tickets/pittsburgh-united-states) | 12 November 2026 (has passed) | PPG Paints Arena | $48.30 | TicketNetwork | 10 November, 17:56 UTC |\n| [Cleveland](/artists/sombr/tickets/cleveland-united-states) | 13 November 2026 (has passed) | Rocket Arena | $58.65 | TicketNetwork | 10 November, 17:56 UTC |\n| [Buffalo](/artists/sombr/tickets/buffalo-united-states) | 14 November 2026 (has passed) | KeyBank Center | $37.95 | TicketNetwork | 10 November, 17:56 UTC |\n| [Boston](/artists/sombr/tickets/boston-united-states) | 18 November 2026 (has passed) | TD Garden | $136.85 | TicketNetwork | 10 November, 09:57 UTC |\n| [Philadelphia](/artists/sombr/tickets/philadelphia-united-states) | 19 November 2026 (has passed) | Xfinity Mobile Arena | $54.05 | TicketNetwork | 10 November, 09:57 UTC |\n| [Newark](/artists/sombr/tickets/newark-united-states) | 21 November 2026 (has passed) | Prudential Center | $81.65 | TicketNetwork | 10 November, 09:57 UTC |\n| [New York](/artists/sombr/tickets/new-york-united-states) | 23 November 2026 (has passed) | Madison Square Garden | $101.20 | TicketNetwork | 10 November, 09:57 UTC |"
         },
         {
           "type": "section",
           "title": "How this was worked out",
-          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (7), Germany (3), the Netherlands (2), Austria (1), Belgium (1), Canada (1), the Czech Republic (1), Finland (1), Ireland (1), Italy (1), Norway (1), Switzerland (1). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before this page was updated. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
+          "content": "- **Main table: one site.** Every price in the first table is from Vivid Seats, the site with recent listed prices in the most cities for this tour. The second table is TicketNetwork, labelled and in date order. Sites are shown side by side but not ranked.\n- **One country, one currency.** The tour also has dates in the United Kingdom (7), Germany (3), the Netherlands (2), Austria (1), Belgium (1), Canada (1), the Czech Republic (1), Finland (1), Ireland (1), Italy (1), Norway (1), Switzerland (1). They are left out, because comparing across countries would mix markets and currencies.\n- **Next date only.** A city's figure is its first upcoming date, not the lowest of all its dates.\n- **Recent prices only.** A price is used only if it was captured in the 72 hours before these figures were put together. Captured times are in the table.\n- **Coverage.** All 8 cities on the tour in the United States are priced."
         },
         {
           "type": "section",
@@ -3722,10 +3722,10 @@
       "path": "/blog/same-tour-different-city-ticket-prices",
       "title": "Same tour, different city: how listed ticket prices vary",
       "seoTitle": "Same tour, different city: ticket prices | TourTicketCompare",
-      "description": "For 10 big tours, one resale site's lowest listed price for the next date in each city. On 8 of them the highest city was at least twice the lowest.",
+      "description": "For 10 big tours, one resale site's lowest listed price in each city, up to 18 October 2026. On 8, the highest city was at least twice the lowest.",
       "summary": "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026.",
       "datePublished": "2026-10-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3735,11 +3735,11 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 1967,
+      "wordCount": 1995,
       "sections": [
         {
           "type": "intro",
-          "content": "The same tour can cost very different amounts depending on which city you see it in. TourTicketCompare records the lowest listed price on each resale site for the dates it tracks. This page takes the 10 tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side.\n\nOn 8 of the 10 tours, the next date in the highest-priced city was listed at two or more times the next date in the lowest.\n\n| Artist | Tour | Site | Country | Cities | Lowest city | Highest city | Gap |\n|---|---|---|---|---|---|---|---|\n| [Blue October](/artists/blue-october/ticket-prices) | The Foiled 20th Anniversary World Tour | Vivid Seats | United States | 47 | $37 (Irving) | $123 (Cleveland) | 3.3× |\n| [Greta Van Fleet](/artists/greta-van-fleet/ticket-prices) | Into The Beginning Tour | Vivid Seats | United States | 35 | $55 (Grand Rapids) | $117 (Uncasville) | 2.1× |\n| [Daughtry](/artists/daughtry/ticket-prices) | 20 Years Unplugged Tour | Vivid Seats | United States | 34 | $37 (Durant) | $348 (Melbourne) | 9.4× |\n| [The Red Clay Strays](/artists/the-red-clay-strays/ticket-prices) | Grateful Tour | Vivid Seats | United States | 28 | $47 (Birmingham) | $141 (Uncasville) | 3× |\n| [Pentatonix](/artists/pentatonix/ticket-prices) | Christmas in the City Tour | TicketNetwork | United States | 26 | $37.95 (Nashville) | $124.20 (Lubbock) | 3.2× |\n| [Hans Zimmer](/artists/hans-zimmer/ticket-prices) | Hans Zimmer Live – The Next Level | TicketNetwork | United States | 25 | $54.05 (Orlando) | $265.65 (Anaheim) | 4.9× |\n| [TobyMac](/artists/tobymac/ticket-prices) | Hits Deep Tour | Vivid Seats | United States | 25 | $32 (Duluth) | $54 (Cape Girardeau) | 1.6× |\n| [Riley Green](/artists/riley-green/ticket-prices) | That's Just Me Tour | Vivid Seats | United States | 23 | $63 (Tulsa) | $123 (Brandon) | 1.9× |\n| [Trivium](/artists/trivium/ticket-prices) | Crown In The Grave World Tour | TicketNetwork | United States | 23 | $35.65 (Atlanta) | $105.80 (Tulsa) | 2.9× |\n| [Lizzy McAlpine](/artists/lizzy-mcalpine/ticket-prices) | The Over Country Tour | Vivid Seats | United States | 22 | $46 (San Francisco) | $288 (Kansas City) | 6.2× |\n\nEach tour uses one site, the one with listed prices in the most of its cities, so cities are compared on the same site's listings. Sites are not compared with each other here. Each tour is compared within one country and one currency, and each city's figure is its next date only, not the lowest of all its dates."
+          "content": "The same tour can cost very different amounts depending on which city you see it in. TourTicketCompare records the lowest listed price on each resale site for the dates it tracks. This page takes the 10 tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side. Prices are from 18 October 2026 or earlier, and many of these shows have since played, so this is a record and not a guide to today's prices.\n\nOn 8 of the 10 tours, the next date in the highest-priced city was listed at two or more times the next date in the lowest.\n\n| Artist | Tour | Site | Country | Cities | Lowest city | Highest city | Gap |\n|---|---|---|---|---|---|---|---|\n| [Blue October](/artists/blue-october/ticket-prices) | The Foiled 20th Anniversary World Tour | Vivid Seats | United States | 47 | $37 (Irving) | $123 (Cleveland) | 3.3× |\n| [Greta Van Fleet](/artists/greta-van-fleet/ticket-prices) | Into The Beginning Tour | Vivid Seats | United States | 35 | $55 (Grand Rapids) | $117 (Uncasville) | 2.1× |\n| [Daughtry](/artists/daughtry/ticket-prices) | 20 Years Unplugged Tour | Vivid Seats | United States | 34 | $37 (Durant) | $348 (Melbourne) | 9.4× |\n| [The Red Clay Strays](/artists/the-red-clay-strays/ticket-prices) | Grateful Tour | Vivid Seats | United States | 28 | $47 (Birmingham) | $141 (Uncasville) | 3× |\n| [Pentatonix](/artists/pentatonix/ticket-prices) | Christmas in the City Tour | TicketNetwork | United States | 26 | $37.95 (Nashville) | $124.20 (Lubbock) | 3.2× |\n| [Hans Zimmer](/artists/hans-zimmer/ticket-prices) | Hans Zimmer Live – The Next Level | TicketNetwork | United States | 25 | $54.05 (Orlando) | $265.65 (Anaheim) | 4.9× |\n| [TobyMac](/artists/tobymac/ticket-prices) | Hits Deep Tour | Vivid Seats | United States | 25 | $32 (Duluth) | $54 (Cape Girardeau) | 1.6× |\n| [Riley Green](/artists/riley-green/ticket-prices) | That's Just Me Tour | Vivid Seats | United States | 23 | $63 (Tulsa) | $123 (Brandon) | 1.9× |\n| [Trivium](/artists/trivium/ticket-prices) | Crown In The Grave World Tour | TicketNetwork | United States | 23 | $35.65 (Atlanta) | $105.80 (Tulsa) | 2.9× |\n| [Lizzy McAlpine](/artists/lizzy-mcalpine/ticket-prices) | The Over Country Tour | Vivid Seats | United States | 22 | $46 (San Francisco) | $288 (Kansas City) | 6.2× |\n\nEach tour uses one site, the one with listed prices in the most of its cities, so cities are compared on the same site's listings. Sites are not compared with each other here. Each tour is compared within one country and one currency, and each city's figure is its next date only, not the lowest of all its dates."
         },
         {
           "type": "section",
@@ -3801,12 +3801,12 @@
     {
       "slug": "how-resale-ticket-prices-moved-this-month",
       "path": "/blog/how-resale-ticket-prices-moved-this-month",
-      "title": "How resale ticket prices moved in the last 30 days",
-      "seoTitle": "Resale ticket prices: 30-day moves | TourTicketCompare",
+      "title": "How resale ticket prices moved, mid-September to mid-October 2026",
+      "seoTitle": "Resale ticket prices, Sept to Oct 2026 | TourTicketCompare",
       "description": "For 827 upcoming concert dates, how often each resale site's lowest listed price went down, up or stayed about the same between 16 September and 17 October.",
       "summary": "A count, site by site, of upcoming dates whose lowest listed resale price was lower, higher or about the same as 30 days earlier. Readings between 16 September and 17 October 2026.",
       "datePublished": "2026-10-17",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -3816,7 +3816,7 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 597,
+      "wordCount": 598,
       "sections": [
         {
           "type": "intro",
@@ -3840,7 +3840,7 @@
         {
           "type": "section",
           "title": "What this does and doesn't say",
-          "content": "- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and TourTicketCompare doesn't have enough history yet to answer it reliably.\n- **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.\n- **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.\n\nTo buy for one of these shows, start on the artist's page, which links the official sale and any checked resale listings for each date."
+          "content": "- **It is a record of those 30 days, not a forecast.** A date that went down in that period could go up in the next. Whether prices tend to fall as a show gets closer is a different question, answered in [do concert ticket prices drop in the last week?](/blog/do-concert-ticket-prices-drop-in-the-last-week)\n- **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.\n- **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.\n\nTo buy for one of these shows, start on the artist's page, which links the official sale and any checked resale listings for each date."
         }
       ]
     },
@@ -4177,10 +4177,10 @@
       "path": "/blog/choosing-a-harry-styles-madison-square-garden-night",
       "title": "Choosing a Harry Styles night at Madison Square Garden",
       "seoTitle": "Choosing a Harry Styles MSG night | TourTicketCompare",
-      "description": "Harry Styles’ 2026 MSG residency repeats the same venue across 30 nights. Check the exact date, ticket details and delivery terms before buying.",
+      "description": "Harry Styles’ 30-night Madison Square Garden run ended on 31 October 2026. How to tell one night from another at any residency, and where he plays next.",
       "summary": "A residency breaks the habit most ticket buyers rely on. When the artist, the tour and the venue are identical across every listing, the date is the only thing distinguishing what you are about to buy — and it is the field people skim.",
       "datePublished": "2026-09-25",
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -4194,31 +4194,31 @@
       "relatedArtists": [
         "harry-styles"
       ],
-      "wordCount": 770,
+      "wordCount": 783,
       "sections": [
         {
           "type": "intro",
-          "content": "Most ticket buying leans on a shortcut nobody articulates: you recognise the city, you recognise the venue, and you assume that between them they have identified the show. A residency quietly removes that shortcut. Madison Square Garden announced Harry Styles' Together, Together run as 30 consecutive shows at the arena, every Wednesday, Friday and Saturday from 26 August to 31 October 2026. Every listing therefore carries the same artist, the same tour name and the same building. The date is doing all the work of telling one from another, and the date is the field people skim.\n\nAs of 5 October 2026, the run was past its halfway point. Twelve nights remained on that schedule, from Wednesday 7 October to Saturday 31 October, and the last of them has now passed. A listing for a night that has already happened is worthless, and with so many past nights in the same building, it is an easy mistake to make."
+          "content": "**Update, 22 December 2026:** this run ended on 31 October 2026, so there are no nights left to choose. The advice on checking the date still applies to any residency. For his 2027 shows, see [Harry Styles tour dates](/artists/harry-styles).\n\nMost ticket buying leans on a shortcut nobody articulates: you recognise the city, you recognise the venue, and you assume that between them they have identified the show. A residency quietly removes that shortcut. Madison Square Garden announced Harry Styles' Together, Together run as 30 consecutive shows at the arena, every Wednesday, Friday and Saturday from 26 August to 31 October 2026. Every listing therefore carries the same artist, the same tour name and the same building. The date is doing all the work of telling one from another, and the date is the field people skim.\n\nAs of 5 October 2026, the run was past its halfway point. Twelve nights remained on that schedule, from Wednesday 7 October to Saturday 31 October, and the last of them has now passed. A listing for a night that has already happened is worthless, and with so many past nights in the same building, it is an easy mistake to make."
         },
         {
           "type": "section",
-          "title": "Compare the currently listed New York dates",
-          "content": "Open the [Harry Styles New York date-by-date ticket comparison](/artists/harry-styles/ticket-prices#priceGuideCity-new-york-united-states) and choose the exact night before opening a ticket site. Where fresh snapshots can be shown, each figure belongs to that date and names its provider and check time. For other stops, use the [Harry Styles ticket price guide](/artists/harry-styles/ticket-prices). Confirm the date, seat details and final total on the provider's own listing."
+          "title": "Compare the dates still to come",
+          "content": "For upcoming shows, use the [Harry Styles ticket price guide](/artists/harry-styles/ticket-prices) and choose the exact night before opening a ticket site. Where fresh snapshots can be shown, each figure belongs to that date and names its provider and check time. Confirm the date, seat details and final total on the provider's own listing."
         },
         {
           "type": "section",
           "title": "The venue name is not an identifier here",
-          "content": "For a single-night stop, the artist and venue may be enough to identify the show. For this residency, they are not. A resale listing, a screenshot sent by a friend, a search result, an old browser tab — none of them are self-identifying, and two of them can look identical while pointing at nights weeks apart.\n\nThe practical version of this is short. Take the date from the card on the [Harry Styles page](/artists/harry-styles), open the ticket site through that date's own button, then check the date twice more: once on the provider's listing, once on the order summary before you pay. The order summary is the one that counts, because it is the last screen where a mistake is still free to fix.\n\nA distinctive listing title is still not a substitute for the event date. Check the full calendar date on the listing and order summary, even when the artist and building look familiar."
+          "content": "For a single-night stop, the artist and venue may be enough to identify the show. For this residency, they were not. A resale listing, a screenshot sent by a friend, a search result, an old browser tab — none of them are self-identifying, and two of them can look identical while pointing at nights weeks apart.\n\nThe practical version of this is short. Take the date from the card on the [Harry Styles page](/artists/harry-styles), open the ticket site through that date's own button, then check the date twice more: once on the provider's listing, once on the order summary before you pay. The order summary is the one that counts, because it is the last screen where a mistake is still free to fix.\n\nA distinctive listing title is still not a substitute for the event date. Check the full calendar date on the listing and order summary, even when the artist and building look familiar."
         },
         {
           "type": "section",
-          "title": "What genuinely differs between the nights",
-          "content": "Less than people assume, which is worth saying plainly rather than manufacturing distinctions.\n\nTicketmaster's tour announcement says Jamie xx opens all Madison Square Garden dates, so the support billing is not a reason to pick one night over another. Doors, stage times and the venue's own entry rules are Madison Square Garden's to set and publish, and they are published per event rather than per residency — the venue's FAQs are the place to read them, not a third-party page.\n\nThe original sale schedule was staggered, but not by months. Ticketmaster lists general sale for the first twenty shows on 30 January 2026, split between two times, and for the final ten on 4 February. Those dates explain the original release structure; they do not establish today’s prices or availability. Compare the listings for the nights you can attend, including the ticket category, seat details, fees and delivery terms."
+          "title": "What genuinely differed between the nights",
+          "content": "Less than people assume, which is worth saying plainly rather than manufacturing distinctions.\n\nTicketmaster's tour announcement says Jamie xx opened all Madison Square Garden dates, so the support billing was not a reason to pick one night over another. Doors, stage times and the venue's own entry rules are Madison Square Garden's to set and publish, and they are published per event rather than per residency — the venue's FAQs are the place to read them, not a third-party page.\n\nThe original sale schedule was staggered, but not by months. Ticketmaster lists general sale for the first twenty shows on 30 January 2026, split between two times, and for the final ten on 4 February. Those dates explain the original release structure; they said nothing about resale prices or availability on a given night."
         },
         {
           "type": "section",
           "title": "Where the artist page can and cannot help",
-          "content": "The date board on the artist page carries the nights verified from the source, each with the ticket sites that have their own checked destination for that exact night. Where a figure appears next to a button, it is one provider's listed price for that one night, captured at the time shown beside it — per-date, never per-residency. That is the whole reason the site does not publish a \"prices for the Harry Styles residency\" number: there is no such thing, only 30 separate sets of listings that happen to share an address.\n\nTwo limits are worth stating. First, a night that is not on the artist page is a night that has not been verified, which is not the same as a night that does not exist — the venue's own announcement is the authority on the shape of the run. Second, nothing on the artist page describes a seat. Section, row, obstruction notes and delivery method live on the provider's listing, and for a building with as many seat categories as this one, the [guide to reading a ticket listing](/guides/how-to-read-a-ticket-listing) is more useful than any figure.\n\nIf you take one thing from this: on a residency, treat the date as the identifier and everything else as decoration."
+          "content": "The date board on the artist page carries the upcoming nights verified from the source, each with the ticket sites that have their own checked destination for that exact night. Where a figure appears next to a button, it is one provider's listed price for that one night, captured at the time shown beside it — per-date, never per-residency. That is the whole reason the site does not publish a \"prices for the Harry Styles residency\" number: there is no such thing, only 30 separate sets of listings that happened to share an address.\n\nTwo limits are worth stating. First, a night that is not on the artist page is a night that has not been verified, which is not the same as a night that does not exist — the venue's own announcement is the authority on the shape of the run. Second, nothing on the artist page describes a seat. Section, row, obstruction notes and delivery method live on the provider's listing, and for a building with as many seat categories as this one, the [guide to reading a ticket listing](/guides/how-to-read-a-ticket-listing) is more useful than any figure.\n\nIf you take one thing from this: on a residency, treat the date as the identifier and everything else as decoration."
         }
       ],
       "sources": [
@@ -4661,7 +4661,7 @@
       "description": "Saw a price on a ticket button earlier and now it's gone? Here's why that happens, and why the button still works.",
       "summary": "A price that was on a ticket button an hour ago can be gone now. That's on purpose. A price only shows while it's fresh and checked, and a blank is better than an old number that looks current.",
       "datePublished": "2026-08-19",
-      "dateModified": "2026-10-11",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -4674,7 +4674,7 @@
         "how-resale-ticket-pricing-works"
       ],
       "relatedArtists": [],
-      "wordCount": 543,
+      "wordCount": 569,
       "sections": [
         {
           "type": "intro",
@@ -4698,7 +4698,7 @@
         {
           "type": "section",
           "title": "What doesn't happen when a price comes down",
-          "content": "No old price is kept up. No \"from\" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price: the order is always the same (sites that pay a commission first, Ticketmaster last), and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile."
+          "content": "No old price is kept up. No \"from\" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price or because it pays this site. The primary ticket site comes first, then the resale sites in alphabetical or reverse-alphabetical order, depending on the date. Ticombo, which never shows a price here, comes last. Commission doesn't decide the order, and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile."
         },
         {
           "type": "section",
@@ -4715,7 +4715,7 @@
       "description": "What has to be true before a ticket button appears here, which checks a person does and which are automatic, and what happens when a link stops working.",
       "summary": "Some of the checking behind a ticket button here is done by a person, and some is done automatically under strict rules. Here's which is which, and what happens when a link breaks.",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-10-11",
+      "dateModified": "2026-12-22",
       "status": "published",
       "author": "TourTicketCompare",
       "tags": [
@@ -4727,7 +4727,7 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 718,
+      "wordCount": 724,
       "sections": [
         {
           "type": "intro",
@@ -4736,7 +4736,7 @@
         {
           "type": "section",
           "title": "A new artist starts with no buttons",
-          "content": "When an artist is first added, their page is bare on purpose: a name, a short summary, and nothing else. No ticket buttons, no ticket-site logos, no dates. The page is also kept out of search results until it's ready.\n\nThere are two ways an artist gets their buttons. Either a person opens the link in a browser and checks three things: it loads, it's the right artist (not someone with the same name), and it's the ticket site's own page rather than a chain of redirects. Or it happens automatically, but only when both SeatGeek and Ticketmaster return an exact match for the name, Ticketmaster lists the act as music and not a tribute act, the name isn't on a block list, and both artist pages exist. No more than five artists a day go through that way, and any of them can be undone in one step."
+          "content": "When an artist is first added, their page is bare on purpose: a name, a short summary, and nothing else. No ticket buttons, no ticket-site logos, no dates. The page is also kept out of search results until it's ready.\n\nThere are two ways an artist gets their buttons. Either a person opens the link in a browser and checks three things: it loads, it's the right artist (not someone with the same name), and it's the ticket site's own page rather than a chain of redirects. Or it happens automatically, but only when both SeatGeek and Ticketmaster return an exact match for the name, Ticketmaster lists the act as music and not a tribute act, the name isn't on a block list, and both artist pages exist. No more than one artist a day, and three in any seven days, go through that way, and any of them can be undone in one step."
         },
         {
           "type": "section",

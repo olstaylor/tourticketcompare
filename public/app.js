@@ -8,9 +8,9 @@ let fallbackCatalog = { artists: [], tours: [], providers: [], ticket_links: [] 
 // byte-identical — scripts/homepage-proposition.test.mjs fails the build the
 // moment it drifts.
 // >>> homepage-proposition >>>
-const HOME_HEADLINE = "Compare resale ticket prices for your show, site by site.";
+const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
 const HOME_SUBCOPY =
-  "Pick an artist and date for each site's listed price where available and when it was checked. Confirm the total on the ticket site.";
+  "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.";
 const HOME_PRIMARY_CTA_LABEL = "Compare a show";
 const HOME_PRIMARY_CTA_HREF = "/artists";
 const HOME_STEPS = [
@@ -70,13 +70,19 @@ const providerCopy = {
   "stubhub-international": {
     name: "StubHub International",
     label: "Check ticket site"
+  },
+  ticombo: {
+    name: "Ticombo",
+    label: "Check ticket site"
   }
 };
 
 const IMPACT_MARKETPLACE_PROVIDERS = [
   { slug: "ticketnetwork", name: "TicketNetwork", urlField: "ticketnetwork_url", allowedHosts: ["ticketnetwork.com"], priceSource: "ticketnetwork_impact_marketplace_api" },
   { slug: "ticket-liquidator", name: "Ticket Liquidator", urlField: "ticketliquidator_url", allowedHosts: ["ticketliquidator.com"], priceSource: "ticketliquidator_impact_marketplace_api" },
-  { slug: "stubhub-international", name: "StubHub International", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api" }
+  { slug: "stubhub-international", name: "StubHub International", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api" },
+  // Partnerize, not Impact: no price source, so it is link only.
+  { slug: "ticombo", name: "Ticombo", urlField: "ticombo_url", allowedHosts: ["ticombo.com"], eventPathPattern: /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i }
 ];
 
 const guidePages = [
@@ -413,7 +419,7 @@ function renderCopyShowLinkAction(article) {
   action.type = "button";
   action.className = "text-link copy-show-link";
   action.dataset.copyShowLink = article.id;
-  action.textContent = "Copy link to this date";
+  action.textContent = "Copy link";
   return action;
 }
 
@@ -1952,6 +1958,7 @@ function safeImpactMarketplaceEventUrl(value, provider) {
     if (!provider.allowedHosts.some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) return null;
     const path = decodeURIComponent(parsed.pathname || "/").replace(/\/+$/, "");
     if (!path || path === "/" || /^\/(search|home|about|help|support|faq|contact|terms|privacy)(?:\/|$)/i.test(path)) return null;
+    if (provider.eventPathPattern && (parsed.search || parsed.hash || !provider.eventPathPattern.test(parsed.pathname))) return null;
     return safeUrl;
   } catch (error) { return null; }
 }
@@ -2132,7 +2139,7 @@ const STUBHUB_FEE_FACTOR = 1.27;
 const STUBHUB_BEFORE_FEES = "price before fees";
 const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "price before fees";
 const STUBHUB_FEE_NOTE =
-  "StubHub prices are before fees. StubHub's own page showed about 27% more in our 21 December 2026 check.";
+  "StubHub prices are before fees, about 27% more on its site (21 Dec check).";
 const comparablePrice = (providerSlug, price) => (providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? price * STUBHUB_FEE_FACTOR : price);
 const FEES_INCLUDED_SLUGS = new Set(["vivid-seats", "ticketnetwork"]);
 // Keep in sync with pickLowestListed in functions/_price-wording.js.
@@ -2237,22 +2244,19 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   const wrap = document.createElement("div");
   wrap.className = "provider-cta-notes";
   // Keep in sync with renderServerPriceNotes in functions/[[path]].js: one
-  // <time> and provider name per priced lane.
+  // shared check age, left out when the Lowest listed line already says it.
   const note = document.createElement("p");
   note.className = "disclosure-note";
-  const timeFor = (spec) => {
-    const time = document.createElement("time");
-    time.dateTime = String(spec.lane?.fetchedAt || "");
-    time.title = spec.priceAsOf;
-    time.textContent = relativeCheckAge(spec.lane?.fetchedAt);
-    return time;
-  };
-  note.append("Checked ");
-  priced.forEach((spec, index) => {
-    if (index) note.append(index === priced.length - 1 ? " and " : ", ");
-    note.append(timeFor(spec), ` (${spec.name})`);
-  });
-  wrap.append(note);
+  const time = document.createElement("time");
+  const fetched = priced.map((spec) => String(spec.lane?.fetchedAt || ""));
+  const stamps = fetched.map((value) => Date.parse(value)).filter(Number.isFinite);
+  time.dateTime = stamps.length ? new Date(Math.min(...stamps)).toISOString() : "";
+  time.title = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
+  time.textContent = checkAgeRange(fetched);
+  const lowSpec = lowestListedSpec(ctaSpecs, show);
+  const checkedOnce = lowSpec && checkAgeRange(fetched) === relativeCheckAge(lowSpec.lane.fetchedAt);
+  note.append("Checked ", time);
+  if (!checkedOnce) wrap.append(note);
   if (["GB", "GBR", "United Kingdom"].includes(displayCountry(show?.country)) && priced.some((spec) => spec.lane?.currency !== "GBP")) {
     text(wrap, "p", "This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.", "disclosure-note currency-note");
   }
@@ -2262,7 +2266,20 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   if (STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)) {
     text(wrap, "p", STUBHUB_FEE_NOTE, "disclosure-note stubhub-fee-note");
   }
-  return wrap;
+  return wrap.childNodes.length ? wrap : null;
+}
+
+// Keep in sync with checkAgeRange in functions/_price-wording.js.
+function checkAgeRange(fetchedAts, now = Date.now()) {
+  const times = fetchedAts.map((value) => Date.parse(String(value || ""))).filter(Number.isFinite);
+  if (!times.length) return "recently";
+  const newest = relativeCheckAge(new Date(Math.max(...times)).toISOString(), now);
+  const oldest = relativeCheckAge(new Date(Math.min(...times)).toISOString(), now);
+  if (newest === oldest) return oldest;
+  const a = /^(\d+) (hours?|days?) ago$/.exec(newest);
+  const b = /^(\d+) (hours?|days?) ago$/.exec(oldest);
+  if (a && b && a[2].replace(/s$/, "") === b[2].replace(/s$/, "")) return `${a[1]} to ${oldest}`;
+  return `${newest.replace(/ ago$/, "")} to ${oldest}`;
 }
 
 // Keep in sync with relativeCheckAge in functions/[[path]].js.
@@ -2657,6 +2674,7 @@ function renderShowCard(show, options = {}) {
         lowLine.append(lowStrong, ` on ${lowest.name}`);
         const lowNote = document.createElement("span");
         lowNote.className = "provider-cta-lowest-note";
+        lowNote.title = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf).map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
         lowNote.textContent = `Checked ${relativeCheckAge(lowest.lane.fetchedAt)}${lowestFeeNote(lowest.provider) ? ` · ${lowestFeeNote(lowest.provider)}` : ""}`;
         lowLine.append(lowNote);
         body.append(lowLine);
@@ -2685,7 +2703,6 @@ function renderShowCard(show, options = {}) {
         const historyPanel = renderPriceHistoryPanel(show, options);
         if (historyPanel) body.append(historyPanel);
       }
-      if (checks.length) body.append(artistCheckNote(options, checks));
     } else {
       text(
         body,
@@ -4753,14 +4770,14 @@ document.addEventListener("click", async (event) => {
     action.textContent = "Copy failed";
   }
   window.setTimeout(() => {
-    action.textContent = originalLabel || "Copy link to this date";
+    action.textContent = originalLabel || "Copy link";
   }, 1800);
 });
 
 // Delegated provider-CTA click analytics. Covers server-rendered and hydrated
 // CTAs alike via the data-cta-* attributes: artist, event, provider, snapshot
 // present/absent, and CTA location. Never blocks or rewrites the navigation.
-const AFFILIATE_CTA_PROVIDERS = ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international"];
+const AFFILIATE_CTA_PROVIDERS = ["seatgeek", "vivid-seats", "ticketnetwork", "ticket-liquidator", "stubhub-international", "ticombo"];
 
 function attachBrowserIntent(cta, event) {
   // Correlate only consented ordinary activations. Navigation remains native;

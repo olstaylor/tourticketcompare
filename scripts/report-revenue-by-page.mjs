@@ -32,16 +32,17 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 export function buildQuery(since) {
   assert.match(since, ISO_DAY);
   return `SELECT l.action_id, l.provider, l.state, l.event_date, l.lock_date, l.payout, l.currency,
-  l.attribution, l.artist_slug, l.clicked_at, l.source_path,
+  l.attribution, l.artist_slug, l.clicked_at, l.source_path, l.click_id,
   COALESCE(v.lp, l.source_path) landing,
   v.lp visit_landing, v.ref referrer, v.src acquisition_source
 FROM impact_action_ledger l
 LEFT JOIN (
-  SELECT c.click_id,
-    (SELECT MIN(COALESCE(p.landing_path, p.source_path)) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view') lp,
-    (SELECT MIN(p.referrer) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view' AND p.referrer IS NOT NULL) ref,
-    (SELECT MIN(p.acquisition_source) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view' AND p.acquisition_source IN ('ai_assistant','organic_search','social','referral')) src
-  FROM analytics_events c WHERE c.event_name = 'outbound_click' AND c.click_id IS NOT NULL AND c.created_at >= date('${since}', '-3 days') AND c.click_id IN (SELECT click_id FROM impact_action_ledger WHERE event_date >= '${since}') GROUP BY c.click_id
+  SELECT c.click_id, pv.lp, pv.ref, pv.src FROM (
+    SELECT c0.click_id, c0.request_key, c0.created_at,
+      (SELECT p.id FROM analytics_events p WHERE p.request_key = c0.request_key AND p.created_at >= date('${since}', '-30 days') AND p.created_at <= c0.created_at AND p.event_name = 'page_view' ORDER BY (p.acquisition_source IS NULL), p.created_at DESC LIMIT 1) pid
+    FROM analytics_events c0 WHERE c0.event_name = 'outbound_click' AND c0.click_id IS NOT NULL AND c0.created_at >= date('${since}', '-30 days') AND c0.click_id IN (SELECT click_id FROM impact_action_ledger WHERE event_date >= '${since}') GROUP BY c0.click_id
+  ) c
+  LEFT JOIN (SELECT id, COALESCE(landing_path, source_path) lp, referrer ref, CASE WHEN acquisition_source IN ('ai_assistant','organic_search','social','referral') THEN acquisition_source END src FROM analytics_events) pv ON pv.id = c.pid
 ) v ON v.click_id = l.click_id
 WHERE l.event_date >= '${since}'
 ORDER BY l.event_date, l.action_id`;
@@ -78,16 +79,16 @@ export function renderPageTypes(clickRows, orders, since) {
 export function buildAiQuery(since) {
   assert.match(since, ISO_DAY);
   return `WITH ai AS (
-  SELECT request_key FROM analytics_events
+  SELECT request_key, MIN(created_at) first_ai FROM analytics_events
   WHERE event_name = 'page_view' AND acquisition_source = 'ai_assistant' AND created_at >= '${since}' GROUP BY request_key),
 clk AS (
-  SELECT DISTINCT request_key, click_id FROM analytics_events
-  WHERE event_name = 'outbound_click' AND created_at >= '${since}' AND request_key IN (SELECT request_key FROM ai))
+  SELECT DISTINCT c.request_key, c.click_id FROM analytics_events c JOIN ai ON ai.request_key = c.request_key
+  WHERE c.event_name = 'outbound_click' AND c.created_at >= ai.first_ai)
 SELECT (SELECT COUNT(*) FROM ai) visitors,
   COUNT(DISTINCT clk.request_key) clickers,
-  COUNT(DISTINCT l.action_id) orders,
-  ROUND(COALESCE(SUM(CASE WHEN l.state = 'PENDING' THEN l.payout END), 0), 2) pending_gbp,
-  ROUND(COALESCE(SUM(CASE WHEN l.state = 'APPROVED' THEN l.payout END), 0), 2) locked_gbp
+  COUNT(DISTINCT CASE WHEN l.currency IS NULL OR l.currency = 'GBP' THEN l.action_id END) orders,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'PENDING' AND (l.currency IS NULL OR l.currency = 'GBP') THEN l.payout END), 0), 2) pending_gbp,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'APPROVED' AND (l.currency IS NULL OR l.currency = 'GBP') THEN l.payout END), 0), 2) locked_gbp
 FROM clk LEFT JOIN impact_action_ledger l ON l.click_id = clk.click_id`;
 }
 
@@ -208,16 +209,23 @@ export function sourceOf(row) {
     return "other referral";
   }
   if (row.acquisition_source === "ai_assistant") return "AI assistant (unnamed)";
-  // A recorded visit with no referrer is direct; no recorded visit is unknown.
-  return row.visit_landing ? "direct" : "unknown";
+  // A source recorded without a referrer host is that source, not direct.
+  if (row.acquisition_source === "referral") return "referral (host not recorded)";
+  if (row.acquisition_source === "organic_search") return "search (engine not recorded)";
+  if (row.acquisition_source === "social") return "social (network not recorded)";
+  // A recorded visit with no referrer and no source may be direct or unattributed
+  // (privacy-stripped referrers look the same); no recorded visit is unknown.
+  return row.visit_landing ? "direct or unattributed" : "unknown";
 }
 
 export function summarise(rows) {
   const bySource = new Map();
   for (const r of rows) {
     const key = sourceOf(r);
-    const s = bySource.get(key) || { orders: 0, PENDING: 0, APPROVED: 0, REVERSED: 0 };
+    const s = bySource.get(key) || { orders: 0, clicks: new Set(), PENDING: 0, APPROVED: 0, REVERSED: 0 };
     s.orders += 1;
+    // One click can carry more than one order: count distinct converting clicks too.
+    s.clicks.add(r.click_id || `order:${r.action_id}`);
     s[r.state] = (s[r.state] || 0) + Number(r.payout || 0);
     bySource.set(key, s);
   }
@@ -233,8 +241,8 @@ export function renderMarkdown(rows, since) {
   const lines = [`## Revenue by source and page (orders from ${since})`, "",
     "Tracked = pending, Approved = locked by Impact, Reversed = removed. **Paid status is not available** from the Impact Actions API, so approved is the strongest state shown. Only orders matched to a TTC click are attributed below.", ""];
   const bySource = [...summarise(matched).entries()].sort((a, b) => (b[1].PENDING + b[1].APPROVED) - (a[1].PENDING + a[1].APPROVED));
-  lines.push("| Source | Orders | Tracked (pending) | Approved | Reversed |", "|---|---|---|---|---|");
-  for (const [k, s] of bySource) lines.push(`| ${k} | ${s.orders} | ${money(s.PENDING)} | ${money(s.APPROVED)} | ${money(s.REVERSED)} |`);
+  lines.push("| Source | Orders | Distinct converting clicks | Tracked (pending) | Approved | Reversed |", "|---|---|---|---|---|---|");
+  for (const [k, s] of bySource) lines.push(`| ${k} | ${s.orders} | ${s.clicks.size} | ${money(s.PENDING)} | ${money(s.APPROVED)} | ${money(s.REVERSED)} |`);
   lines.push("", "| Order date | Source | Landing page | Artist | Seller | Click date | State | Commission | Locks |", "|---|---|---|---|---|---|---|---|---|");
   for (const r of matched) lines.push(`| ${r.event_date} | ${sourceOf(r)} | ${r.landing || ""} | ${r.artist_slug || ""} | ${r.provider || ""} | ${clickDay(r.clicked_at)} | ${r.state} | ${money(r.payout)} | ${r.lock_date || ""} |`);
   if (unmatched.length) {
@@ -247,13 +255,17 @@ export function renderMarkdown(rows, since) {
 function selfTest() {
   assert.equal(sourceOf({ referrer: "https://chatgpt.com", landing: "/x" }), "ChatGPT");
   assert.equal(sourceOf({ referrer: "https://duckduckgo.com", landing: "/x" }), "DuckDuckGo");
-  assert.equal(sourceOf({ referrer: null, visit_landing: "/x" }), "direct");
+  assert.equal(sourceOf({ referrer: null, visit_landing: "/x" }), "direct or unattributed");
+  assert.equal(sourceOf({ referrer: null, acquisition_source: "referral", visit_landing: "/x" }), "referral (host not recorded)");
   assert.equal(sourceOf({ referrer: null, landing: "/x", visit_landing: null }), "unknown");
   const rows = [
     { state: "PENDING", payout: 50.48, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" },
     { state: "APPROVED", payout: 10, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" },
     { state: "REVERSED", payout: 5, referrer: "https://chatgpt.com", landing: "/e", attribution: "matched" }
   ];
+  const dup = summarise([{ state: "PENDING", payout: 1, referrer: "https://chatgpt.com", click_id: "a" }, { state: "PENDING", payout: 2, referrer: "https://chatgpt.com", click_id: "a" }]).get("ChatGPT");
+  assert.equal(dup.orders, 2);
+  assert.equal(dup.clicks.size, 1);
   const s = summarise(rows).get("ChatGPT");
   assert.deepEqual([s.orders, s.PENDING, s.APPROVED, s.REVERSED], [3, 50.48, 10, 5]);
   assert.throws(() => buildQuery("x'; DROP"));

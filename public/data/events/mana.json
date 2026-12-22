@@ -752,6 +752,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/mana-2704112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7x_7",
@@ -759,7 +766,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8334768",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8334768/Mana-tickets-Sun-Apr-11-2027-Yaamava-Theater-at-Yaamava-Resort-Casino",
-    "genre": "World"
+    "genre": "World",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/mana-2704112000"
   },
   {
     "id": "tm-mana-2027-highland-z7r9jz1aa7x_6",

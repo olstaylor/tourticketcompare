@@ -1455,6 +1455,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/the-red-clay-strays-2701281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv178Z_KGkSOzisM",
@@ -1489,7 +1496,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/the-red-clay-strays-2701281900"
   },
   {
     "id": "tm-the-red-clay-strays-2027-saint-louis-vv17bz_3gkxtmyfx",
@@ -3453,6 +3461,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/the-red-clay-strays-2709191900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_KMBAUV1",
@@ -3477,7 +3492,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/the-red-clay-strays-2709191900"
   },
   {
     "id": "tm-the-red-clay-strays-2027-lubbock-z7r9jz1aaef4t",

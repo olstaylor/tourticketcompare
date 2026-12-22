@@ -301,6 +301,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703051900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWmfH8",
@@ -325,7 +332,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402500",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402500/Ella-Langley-tickets-Fri-Mar-5-2027-American-Airlines-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-5-2027/event/107691391"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-5-2027/event/107691391",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703051900"
   },
   {
     "id": "tm-ella-langley-2027-dallas-vvg1yz_bkwnvh7",
@@ -395,6 +403,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703061900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bkWnVH7",
@@ -419,7 +434,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402501",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402501/Ella-Langley-tickets-Sat-Mar-6-2027-American-Airlines-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-6-2027/event/107689926"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-dallas-tickets-3-6-2027/event/107689926",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703061900"
   },
   {
     "id": "tm-ella-langley-2027-phoenix-1a_zkpegked5gjk",
@@ -489,6 +505,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703111900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkpeGkeD5gJK",
@@ -513,7 +536,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402502",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402502/Ella-Langley-tickets-Thu-Mar-11-2027-Mortgage-Matchup-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-phoenix-tickets-3-11-2027/event/107691390"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-phoenix-tickets-3-11-2027/event/107691390",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703111900"
   },
   {
     "id": "tm-ella-langley-2027-vancouver-1aozkpegkddcfsm",
@@ -677,6 +701,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703191900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b6dUUvf",
@@ -706,7 +737,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402503",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402503/Ella-Langley-tickets-Fri-Mar-19-2027-Moda-Center-at-the-Rose-Quarter",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-portland-tickets-3-19-2027/event/107691399"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-portland-tickets-3-19-2027/event/107691399",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703191900"
   },
   {
     "id": "tm-ella-langley-2027-tacoma-vvg1hz_b1cies3",
@@ -776,6 +808,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b1cIES3",
@@ -800,7 +839,8 @@
         "end": "2027-03-21T04:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-tacoma-tickets-3-20-2027/event/107689910"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-tacoma-tickets-3-20-2027/event/107689910",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703201900"
   },
   {
     "id": "tm-ella-langley-2027-sacramento-g5vyz_b52esfm",
@@ -870,6 +910,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703251900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b52esFm",
@@ -904,7 +951,8 @@
         "end": "2027-03-26T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-sacramento-tickets-3-25-2027/event/107689927"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-sacramento-tickets-3-25-2027/event/107689927",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703251900"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyozyv",
@@ -974,6 +1022,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703261900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYOzyv",
@@ -998,7 +1053,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402508",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402508/Ella-Langley-tickets-Fri-Mar-26-2027-The-Kia-Forum",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-26-2027/event/107691397"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-26-2027/event/107691397",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703261900"
   },
   {
     "id": "tm-ella-langley-2027-inglewood-vv1aazkpegkeyxzyk",
@@ -1068,6 +1124,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703271900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkeYxzyK",
@@ -1092,7 +1155,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402509",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402509/Ella-Langley-tickets-Sat-Mar-27-2027-The-Kia-Forum",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-27-2027/event/107689920"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-inglewood-tickets-3-27-2027/event/107689920",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703271900"
   },
   {
     "id": "tm-ella-langley-2027-pittsburgh-16vbz_b1bg7wviw",
@@ -1162,6 +1226,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704081900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_b1bG7WVIw",
@@ -1185,7 +1256,8 @@
         "end": "2027-04-08T23:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-pittsburgh-tickets-4-8-2027/event/107691393"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-pittsburgh-tickets-4-8-2027/event/107691393",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704081900"
   },
   {
     "id": "tm-ella-langley-2027-philadelphia-16dzz_bfdg7xyzf",
@@ -1255,6 +1327,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704091900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16dZZ_bFdG7XyZF",
@@ -1278,7 +1357,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402513",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402513/Ella-Langley-tickets-Fri-Apr-9-2027-Xfinity-Mobile-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-philadelphia-tickets-4-9-2027/event/107691392"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-philadelphia-tickets-4-9-2027/event/107691392",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704091900"
   },
   {
     "id": "tm-ella-langley-2027-boston-vv1k7z_bkfg7wukr",
@@ -1348,6 +1428,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704101900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_bkfG7WUKr",
@@ -1372,7 +1459,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402515",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402515/Ella-Langley-tickets-Sat-Apr-10-2027-TD-Garden",
     "stubhub_international_url": "https://www.stubhub.ie/ella-langley-boston-tickets-4-10-2027/event/107689914",
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704101900"
   },
   {
     "id": "tm-ella-langley-2027-charlotte-g5evz_b6rz2-w",
@@ -1442,6 +1530,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704221900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b6rZ2-w",
@@ -1475,7 +1570,8 @@
         "end": "2027-04-23T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-charlotte-tickets-4-22-2027/event/107691394"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-charlotte-tickets-4-22-2027/event/107691394",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704221900"
   },
   {
     "id": "tm-ella-langley-2027-milwaukee-vv1a6zkpegkev_auu",
@@ -1545,6 +1641,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpeGkeV_AUu",
@@ -1569,7 +1672,8 @@
         "end": "2027-04-25T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-milwaukee-tickets-4-24-2027/event/107691389"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-milwaukee-tickets-4-24-2027/event/107691389",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704241900"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfane-y",
@@ -1639,6 +1743,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705061900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaNE-Y",
@@ -1663,7 +1774,8 @@
         "end": "2027-05-07T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-6-2027/event/107689922"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-nashville-tickets-5-6-2027/event/107689922",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705061900"
   },
   {
     "id": "tm-ella-langley-2027-nashville-g5viz_bfaxetj",
@@ -1733,6 +1845,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705071900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bFaXEtJ",
@@ -1757,7 +1876,8 @@
         "start": "2026-12-10T18:00:00Z",
         "end": "2027-05-08T02:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705071900"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdgvgca",
@@ -1827,6 +1947,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGVgCa",
@@ -1861,7 +1988,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402524",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402524/Ella-Langley-tickets-Thu-May-20-2027-Legacy-Arena-at-The-BJCC",
     "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-20-2027/event/107689921",
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705201900"
   },
   {
     "id": "tm-ella-langley-2027-birmingham-1aozkpegkdguach",
@@ -1931,6 +2059,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705211900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpeGkdGUACh",
@@ -1965,7 +2100,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402526",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402526/Ella-Langley-tickets-Fri-May-21-2027-Legacy-Arena-at-The-BJCC",
     "stubhub_international_url": "https://www.stubhub.ie/ella-langley-north-birmingham-tickets-5-21-2027/event/107689916",
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705211900"
   },
   {
     "id": "tm-ella-langley-2027-indianapolis-vv1aazkpvgkde8s3s",
@@ -2035,6 +2171,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2706111900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpvGkde8s3S",
@@ -2059,7 +2202,8 @@
         "end": "2027-06-12T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-indianapolis-tickets-6-11-2027/event/107689911"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-indianapolis-tickets-6-11-2027/event/107689911",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2706111900"
   },
   {
     "id": "tm-ella-langley-2027-detroit-vv1afzkpvgkeybvlp",
@@ -2129,6 +2273,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2706121900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpvGkeybVLp",
@@ -2153,7 +2304,8 @@
         "end": "2027-06-12T23:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-detroit-tickets-6-12-2027/event/107689925"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-detroit-tickets-6-12-2027/event/107689925",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2706121900"
   },
   {
     "id": "tm-ella-langley-2027-dublin-1kkzvpotga27tzg",
@@ -2350,13 +2502,21 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703121900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_e",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402536",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-las-vegas-tickets-3-12-2027/event/107690308"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-las-vegas-tickets-3-12-2027/event/107690308",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703121900"
   },
   {
     "id": "tm-ella-langley-2027-san-diego-z7r9jz1aaas_f",
@@ -2412,12 +2572,20 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2703131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_F",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402537"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402537",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2703131900"
   },
   {
     "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasby",
@@ -2473,12 +2641,20 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704161900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAASbY",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402538"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402538",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704161900"
   },
   {
     "id": "tm-ella-langley-2027-oklahoma-city-z7r9jz1aaasqi",
@@ -2534,12 +2710,20 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704171900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAASqI",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402539"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402539",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704171900"
   },
   {
     "id": "tm-ella-langley-2027-louisville-z7r9jz1aaasp7",
@@ -2595,12 +2779,20 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2704231900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAsp7",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402540"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402540",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2704231900"
   },
   {
     "id": "tm-ella-langley-2027-new-york-g5diz_b5cj4cb",
@@ -2663,6 +2855,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705271900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_b5cJ4cB",
@@ -2695,7 +2894,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402527",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-new-york-tickets-5-27-2027/event/107691400"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-new-york-tickets-5-27-2027/event/107691400",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705271900"
   },
   {
     "id": "tm-ella-langley-2027-cleveland-z7r9jz1aaas_o",
@@ -2751,12 +2951,20 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2706101900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAS_o",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402541"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402541",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2706101900"
   },
   {
     "id": "tm-ella-langley-2027-glasgow-16dbz_bc6g7xx3y",
@@ -2887,6 +3095,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705081900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b2LCdV0",
@@ -2909,7 +3124,8 @@
         "end": "2027-05-09T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415463"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415463",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705081900"
   },
   {
     "id": "tm-ella-langley-2027-new-york-g5diz_b5ctpct",
@@ -2972,6 +3188,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/ella-langley-2705281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_b5ctPcT",
@@ -3004,6 +3227,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402528",
-    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-new-york-tickets-5-28-2027/event/107689923"
+    "stubhub_international_url": "https://www.stubhub.ie/ella-langley-new-york-tickets-5-28-2027/event/107689923",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/ella-langley-2705281900"
   }
 ]

@@ -8,8 +8,8 @@ name: New tour detector
 # on its own and what still needs a human. Writes no repository file and
 # publishes nothing. For a watched act's first detection (at most 2 a run) it
 # starts one Blog article draft run for that artist, which keeps its own
-# budget, evidence and editorial gates. Kill switches: BLOG_DRAFT_ENABLED=false
-# (the blog lane's) or NEW_TOUR_GUIDE_DRAFT=false.
+# budget, evidence and editorial gates. Paused unless BLOG_DRAFT_ENABLED=true
+# (the blog lane's switch); NEW_TOUR_GUIDE_DRAFT=false also stops it.
 # Detections are deduplicated by marker, so the 6-hour lookback is safe to overlap.
 
 on:

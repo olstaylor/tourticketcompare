@@ -990,6 +990,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705111730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6Zk4zGkdCi4xt",
@@ -1003,7 +1010,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399947",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399947/Foo-Fighters-tickets-Tue-May-11-2027-American-Family-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-milwaukee-tickets-5-11-2027/event/107690851"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-milwaukee-tickets-5-11-2027/event/107690851",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705111730"
   },
   {
     "id": "tm-foo-fighters-2027-kansas-city-vv17bz_9gkb9epsa",
@@ -1073,6 +1081,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705141730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkB9ePSa",
@@ -1085,7 +1100,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399948",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399948/Foo-Fighters-tickets-Fri-May-14-2027-Kauffman-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-kansas-city-tickets-5-14-2027/event/107690852"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-kansas-city-tickets-5-14-2027/event/107690852",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705141730"
   },
   {
     "id": "tm-foo-fighters-2027-minneapolis-vv17bz_9gkdm2cky",
@@ -1155,6 +1171,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705191730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_9GkDm2CKy",
@@ -1167,7 +1190,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399950",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399950/Foo-Fighters-tickets-Wed-May-19-2027-Target-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-minneapolis-tickets-5-19-2027/event/107690853"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-minneapolis-tickets-5-19-2027/event/107690853",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705191730"
   },
   {
     "id": "tm-foo-fighters-2027-houston-g5diz_9jcdpbs",
@@ -1237,6 +1261,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705221730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_9Jcdpbs",
@@ -1249,7 +1280,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399951",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399951/Foo-Fighters-tickets-Sat-May-22-2027-Daikin-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-houston-tickets-5-22-2027/event/107690854"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-houston-tickets-5-22-2027/event/107690854",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705221730"
   },
   {
     "id": "tm-foo-fighters-2027-atlanta-vvg1zz_90knpdz",
@@ -1319,6 +1351,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705241730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_90knPDz",
@@ -1331,7 +1370,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399952",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399952/Foo-Fighters-tickets-Mon-May-24-2027-Truist-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-atlanta-tickets-5-24-2027/event/107690855"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-atlanta-tickets-5-24-2027/event/107690855",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2705241730"
   },
   {
     "id": "tm-foo-fighters-2027-queens-g5vvz_9di-ve0",
@@ -1460,6 +1500,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2707181730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZk4yGkdvSbrR",
@@ -1471,7 +1518,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399959",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399959/Foo-Fighters-tickets-Sun-Jul-18-2027-PNC-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-pittsburgh-tickets-7-18-2027/event/107690857"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-pittsburgh-tickets-7-18-2027/event/107690857",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2707181730"
   },
   {
     "id": "tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob",
@@ -1534,6 +1582,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2707201700",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPq3GAC0zob",
@@ -1546,7 +1601,8 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399960",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399960/Foo-Fighters-tickets-Tue-Jul-20-2027-Maine-Savings-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399960/Foo-Fighters-tickets-Tue-Jul-20-2027-Maine-Savings-Amphitheater",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2707201700"
   },
   {
     "id": "tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv",
@@ -1850,6 +1906,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708161730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9Nh_TjI",
@@ -1862,7 +1925,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399966",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399966/Foo-Fighters-tickets-Mon-Aug-16-2027-Shoreline-Amphitheatre-CA",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-mountain-view-tickets-8-16-2027/event/107690860"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-mountain-view-tickets-8-16-2027/event/107690860",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708161730"
   },
   {
     "id": "tm-foo-fighters-2027-mountain-view-g5vyz_9nqvreo",
@@ -1932,6 +1996,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708181730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9NqvREo",
@@ -1944,7 +2015,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399967",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399967/Foo-Fighters-tickets-Wed-Aug-18-2027-Shoreline-Amphitheatre-CA",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-mountain-view-tickets-8-18-2027/event/107690861"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-mountain-view-tickets-8-18-2027/event/107690861",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708181730"
   },
   {
     "id": "tm-foo-fighters-2027-phoenix-1av0z_9gkbxluxa",
@@ -2014,6 +2086,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708201730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_9GkBXLUxA",
@@ -2025,7 +2104,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399969",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399969/Foo-Fighters-tickets-Fri-Aug-20-2027-Chase-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-phoenix-tickets-8-20-2027/event/107690862"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-phoenix-tickets-8-20-2027/event/107690862",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708201730"
   },
   {
     "id": "tm-foo-fighters-2027-seattle-vvg1hz_9csl13m",
@@ -2095,6 +2175,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708251730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9CSL13M",
@@ -2106,7 +2193,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399970",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399970/Foo-Fighters-tickets-Wed-Aug-25-2027-T-Mobile-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-seattle-tickets-8-25-2027/event/107690863"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-seattle-tickets-8-25-2027/event/107690863",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708251730"
   },
   {
     "id": "tm-foo-fighters-2027-portland-z7r9jz1aaai_z",
@@ -2169,6 +2257,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708271730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_z",
@@ -2176,7 +2271,8 @@
     "status": "on-sale",
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399972",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399972/Foo-Fighters-tickets-Fri-Aug-27-2027-Providence-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399972/Foo-Fighters-tickets-Fri-Aug-27-2027-Providence-Park",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708271730"
   },
   {
     "id": "tm-foo-fighters-2027-saint-charles-z7r9jz1aaai_s",
@@ -2290,6 +2386,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708141730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAI_M",
@@ -2298,6 +2401,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Alternative"
+    "genre": "Alternative",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708141730"
   }
 ]

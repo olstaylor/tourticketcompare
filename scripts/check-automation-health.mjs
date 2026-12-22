@@ -192,8 +192,6 @@ export const WATCHED_LANES = [
   // Weekly price-history repair: idempotent D1 fills and rollup upserts only;
   // writes nothing to the repository and validates nothing against main.
   { file: "pricing-history-repair.yml", name: "Price history weekly repair", cadence: "weekly Sun 05:23", maxAgeHours: 8 * 24 + 6, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
-  // Weekly price-history backup: SELECT-only reads of D1, uploads a release asset; validates nothing against main.
-  { file: "price-history-backup.yml", name: "Price history weekly backup", cadence: "weekly Sun 06:23", maxAgeHours: 8 * 24 + 6, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
   // Daily price-drop alert send: reads D1 and emails only confirmed opt-ins, records each
   // send in D1 and deletes lapsed unconfirmed requests; writes nothing to the repository.
   { file: "price-alerts.yml", name: "Price-drop alerts", cadence: "daily 17:37", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
@@ -754,7 +752,7 @@ if (SELF_TEST) {
   );
   assert.deepEqual(
     WATCHED_LANES.filter((lane) => !lane.sharesMainGate).map((lane) => lane.file).sort(),
-    ["artist-city-reports.yml", "automation-health.yml", "autopublish-digest.yml", "beyonce-watch.yml", "bing-export.yml", "blog-ideas.yml", "funnel-daily.yml", "generated-freshness.yml", "label-passed-dates.yml", "plan-scoreboard.yml", "pr-validation-head-guard.yml", "price-alerts.yml", "price-coverage-report.yml", "price-drop-drafts.yml", "price-guide-candidates.yml", "price-history-backup.yml", "pricing-history-repair.yml", "show-priority.yml", "site-health.yml"],
+    ["artist-city-reports.yml", "automation-health.yml", "autopublish-digest.yml", "beyonce-watch.yml", "bing-export.yml", "blog-ideas.yml", "funnel-daily.yml", "generated-freshness.yml", "label-passed-dates.yml", "plan-scoreboard.yml", "pr-validation-head-guard.yml", "price-alerts.yml", "price-coverage-report.yml", "price-drop-drafts.yml", "price-guide-candidates.yml", "pricing-history-repair.yml", "show-priority.yml", "site-health.yml"],
     "the sensors, digest, editorial screen, coverage report, site health, scoreboard, funnel check, show-priority ranking and price-history repair are excluded from writer correlation"
   );
   // GitHub accepts either extension for a workflow file, so the coverage scan

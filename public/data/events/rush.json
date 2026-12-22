@@ -1606,6 +1606,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rush-2705212000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgO-1b",
@@ -1630,7 +1637,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357197",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357197/Rush-tickets-Fri-May-21-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-21-2027/event/107679979"
+    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-21-2027/event/107679979",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rush-2705212000"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgo-1h",
@@ -1700,6 +1708,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rush-2705232000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgO-1h",
@@ -1724,7 +1739,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357200",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357200/Rush-tickets-Sun-May-23-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-23-2027/event/107679986"
+    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-23-2027/event/107679986",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rush-2705232000"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgos1r",
@@ -1794,6 +1810,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rush-2705262000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgOs1r",
@@ -1818,7 +1841,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357201",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357201/Rush-tickets-Wed-May-26-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-26-2027/event/107679991"
+    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-26-2027/event/107679991",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rush-2705262000"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdgos10",
@@ -1888,6 +1912,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rush-2705282000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdgOs10",
@@ -1912,7 +1943,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357202",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357202/Rush-tickets-Fri-May-28-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-28-2027/event/107679995"
+    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-28-2027/event/107679995",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rush-2705282000"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdg-v1t",
@@ -1982,6 +2014,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/rush-2705302000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4xGkdg-v1t",
@@ -2006,7 +2045,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357203",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357203/Rush-tickets-Sun-May-30-2027-Sphere",
-    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-30-2027/event/107679998"
+    "stubhub_international_url": "https://www.stubhub.ie/rush-las-vegas-tickets-5-30-2027/event/107679998",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/rush-2705302000"
   },
   {
     "id": "tm-rush-2027-las-vegas-1a9zk4xgkdg-o1r",

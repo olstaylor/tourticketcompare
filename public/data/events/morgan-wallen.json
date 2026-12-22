@@ -1117,6 +1117,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706111730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_p0fZNeo",
@@ -1140,7 +1147,8 @@
         "end": "2027-05-29T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-tampa-tickets-6-11-2027/event/107680997"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-tampa-tickets-6-11-2027/event/107680997",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706111730"
   },
   {
     "id": "tm-morgan-wallen-2027-tampa-vvg1vz_pl9zvgh",
@@ -1210,6 +1218,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706121730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_pl9ZVGH",
@@ -1233,7 +1248,8 @@
         "end": "2027-05-29T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-tampa-tickets-6-12-2027/event/107682209"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-tampa-tickets-6-12-2027/event/107682209",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706121730"
   },
   {
     "id": "tm-morgan-wallen-2027-foxborough-vv177z_4gkthgswc",
@@ -1303,6 +1319,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706251900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_4GkThGswC",
@@ -1327,7 +1350,8 @@
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-foxborough-tickets-6-25-2027/event/107680998",
-    "ticket_limit": 8
+    "ticket_limit": 8,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706251900"
   },
   {
     "id": "tm-morgan-wallen-2027-foxborough-vv177z_pgki9euav",
@@ -1397,6 +1421,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706261900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkI9euAv",
@@ -1421,7 +1452,8 @@
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-foxborough-tickets-6-26-2027/event/107680999",
-    "ticket_limit": 8
+    "ticket_limit": 8,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2706261900"
   },
   {
     "id": "tm-morgan-wallen-2027-orchard-park-vv1fgz_pjac8zdu62",
@@ -1491,6 +1523,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2707231730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FGZ_pJaC8Zdu62",
@@ -1515,7 +1554,8 @@
         "end": "2027-07-10T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-orchard-park-tickets-7-23-2027/event/107681000"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-orchard-park-tickets-7-23-2027/event/107681000",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2707231730"
   },
   {
     "id": "tm-morgan-wallen-2027-orchard-park-vv16dzk4txkza2vufv",
@@ -1585,6 +1625,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2707241730",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16dZk4txKZA2vuFv",
@@ -1609,7 +1656,8 @@
         "end": "2027-07-10T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-orchard-park-tickets-7-24-2027/event/107682210"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-orchard-park-tickets-7-24-2027/event/107682210",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2707241730"
   },
   {
     "id": "tm-morgan-wallen-2027-columbus-vv1aazk4tgkdvhpe8",
@@ -1679,6 +1727,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2708061630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk4tGkdvhpE8",
@@ -1703,7 +1758,8 @@
         "end": "2027-07-24T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-columbus-tickets-8-6-2027/event/107682211"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-columbus-tickets-8-6-2027/event/107682211",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2708061630"
   },
   {
     "id": "tm-morgan-wallen-2027-columbus-vv17fz_pgkneyw0-",
@@ -1773,6 +1829,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2708071630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_pGkneyw0-",
@@ -1797,7 +1860,8 @@
         "end": "2027-07-24T03:59:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-columbus-tickets-8-7-2027/event/107682212"
+    "stubhub_international_url": "https://www.stubhub.ie/morgan-wallen-columbus-tickets-8-7-2027/event/107682212",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/morgan-wallen-2708071630"
   },
   {
     "id": "tm-morgan-wallen-2027-arlington-z7r9jz1aaa8aa",

@@ -198,9 +198,9 @@ function reviewerSchemaRef(origin) {
 // copied verbatim into all three files. Keep the block byte-identical —
 // scripts/homepage-proposition.test.mjs fails the build the moment it drifts.
 // >>> homepage-proposition >>>
-const HOME_HEADLINE = "Compare resale ticket prices for your show, site by site.";
+const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
 const HOME_SUBCOPY =
-  "Pick an artist and date for each site's listed price where available and when it was checked. Confirm the total on the ticket site.";
+  "Pick an artist and date to see each site's listed price and when it was checked. Always confirm the total on the ticket site.";
 const HOME_PRIMARY_CTA_LABEL = "Compare a show";
 const HOME_PRIMARY_CTA_HREF = "/artists";
 const HOME_STEPS = [
@@ -10232,8 +10232,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261221b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

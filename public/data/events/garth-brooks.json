@@ -779,7 +779,7 @@
         "event_id": 7839310,
         "url": "https://www.vividseats.com/garth-brooks-tickets-belfast-boucher-road-playing-fields-5-21-2027/production/7839310",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -793,7 +793,7 @@
         "event_id": "107681021",
         "url": "https://www.stubhub.ie/garth-brooks-tickets-belfast-boucher-playing-fields-21-5-2027/event/107681021",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -1509,7 +1509,7 @@
         "event_id": "8366616",
         "url": "https://www.ticketnetwork.com/en/p/8366616",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1583,7 +1583,7 @@
         "event_id": "8366617",
         "url": "https://www.ticketnetwork.com/en/p/8366617",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1618,7 +1618,7 @@
     "ticketmaster_event_id": "3800656BBC701DF1",
     "ticketmaster_url": "https://www.ticketmaster.ie/garth-brooks-the-irish-tour-2027-belfast-23-05-2027/event/3800656BBC701DF1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-belfast-boucher-road-playing-fields-5-23-2027/production/7860402",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/garth-brooks-the-irish-tour-2027-belfast-23-05-2027/event/3800656BBC701DF1",
     "last_verified_at": "2026-11-12",
@@ -1640,11 +1640,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7860402,
+        "url": "https://www.vividseats.com/garth-brooks-tickets-belfast-boucher-road-playing-fields-5-23-2027/production/7860402",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1785,7 +1785,7 @@
         "event_id": "8386279",
         "url": "https://www.ticketnetwork.com/en/p/8386279",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1859,7 +1859,7 @@
         "event_id": "8386280",
         "url": "https://www.ticketnetwork.com/en/p/8386280",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1919,7 +1919,7 @@
         "event_id": 7926372,
         "url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-19-2027--concerts-country-and-folk/production/7926372",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1933,7 +1933,7 @@
         "event_id": "8387775",
         "url": "https://www.ticketnetwork.com/en/p/8387775",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1993,7 +1993,7 @@
         "event_id": 7926374,
         "url": "https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-20-2027--concerts-country-and-folk/production/7926374",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2007,7 +2007,7 @@
         "event_id": "8387947",
         "url": "https://www.ticketnetwork.com/en/p/8387947",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2081,7 +2081,7 @@
         "event_id": "8397635",
         "url": "https://www.ticketnetwork.com/en/p/8397635",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2155,7 +2155,7 @@
         "event_id": "8397636",
         "url": "https://www.ticketnetwork.com/en/p/8397636",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2229,7 +2229,7 @@
         "event_id": "8399933",
         "url": "https://www.ticketnetwork.com/en/p/8399933",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2302,7 +2302,7 @@
         "event_id": "8399934",
         "url": "https://www.ticketnetwork.com/en/p/8399934",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2361,7 +2361,7 @@
         "event_id": 7998435,
         "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2375,7 +2375,7 @@
         "event_id": "8409967",
         "url": "https://www.ticketnetwork.com/en/p/8409967",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2435,7 +2435,7 @@
         "event_id": 7998437,
         "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-20-2027/production/7998437",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2449,7 +2449,7 @@
         "event_id": "8409968",
         "url": "https://www.ticketnetwork.com/en/p/8409968",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2509,7 +2509,7 @@
         "event_id": 8006887,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-16-2027--concerts-country-and-folk/production/8006887",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2523,7 +2523,7 @@
         "event_id": "8413076",
         "url": "https://www.ticketnetwork.com/en/p/8413076",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2583,7 +2583,7 @@
         "event_id": 8006885,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-17-2027--concerts-country-and-folk/production/8006885",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2597,7 +2597,7 @@
         "event_id": "8413077",
         "url": "https://www.ticketnetwork.com/en/p/8413077",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2671,7 +2671,7 @@
         "event_id": "8416930",
         "url": "https://www.ticketnetwork.com/en/p/8416930",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2696,7 +2696,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "2D006587E0321DB0",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-21-2-pm/concert/19102469",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-21-2027--concerts-country-and-folk/production/8067699",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-raleigh-north-carolina-03-21-2027/event/2D006587E0321DB0",
@@ -2712,17 +2712,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102469,
+        "url": "https://seatgeek.com/garth-brooks-tickets/raleigh-north-carolina-lenovo-center-2027-03-21-2-pm/concert/19102469",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8067699,
         "url": "https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-21-2027--concerts-country-and-folk/production/8067699",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2736,7 +2736,7 @@
         "event_id": "8429434",
         "url": "https://www.ticketnetwork.com/en/p/8429434",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2762,7 +2762,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600658F4D6161A7",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-15-7-30-pm/concert/19102520",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-15-2027/production/8069341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-15-2027/event/0600658F4D6161A7",
@@ -2778,17 +2778,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102520,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-15-7-30-pm/concert/19102520",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8069341,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-15-2027/production/8069341",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2802,7 +2802,7 @@
         "event_id": "8431366",
         "url": "https://www.ticketnetwork.com/en/p/8431366",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -2828,7 +2828,7 @@
     "tour_name": "Blame It All On My Roots Arena Tour",
     "ticketmaster_event_id": "0600658F4D6861B1",
     "ticketmaster_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-18-2-pm/concert/19102518",
     "vividseats_url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-18-2027/production/8068825",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-sioux-falls-south-dakota-04-18-2027/event/0600658F4D6861B1",
@@ -2844,17 +2844,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102518,
+        "url": "https://seatgeek.com/garth-brooks-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-18-2-pm/concert/19102518",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8068825,
         "url": "https://www.vividseats.com/garth-brooks-tickets-sioux-falls-denny-sanford-premier-center-4-18-2027/production/8068825",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2868,7 +2868,7 @@
         "event_id": "8430925",
         "url": "https://www.ticketnetwork.com/en/p/8430925",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },

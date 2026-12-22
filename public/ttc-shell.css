@@ -285,3 +285,118 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-ft__legal { gap: 0 20px; }
   .guide-card-link { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Phone homepage only. Keep search stacked when the label needs more room. */
+@media (max-width: 620px) {
+  .ttc-home > .hero-panel { padding: 20px 16px; }
+  .ttc-home .hero-panel .hero-copy-block { grid-template-columns: minmax(0, 1fr); }
+  .ttc-home .hero-panel .hero-title {
+    font-size: clamp(1.875rem, 8vw, 2.375rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+  .ttc-home .hero-panel .hero-subcopy { margin-top: 10px; line-height: 1.5; }
+  .ttc-home .hero-panel .hero-search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .ttc-home .hero-panel .hero-search-input { flex: 1 1 12.5rem; padding-inline: 10px; }
+  #ttc-main.ttc-home .hero-search-submit {
+    flex: 1 0 auto;
+    width: auto;
+    padding-inline: 14px;
+  }
+
+  /* Both lists also occur on other routes. Leave their shared markup intact. */
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul {
+    display: grid;
+    gap: 0;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul > li {
+    border-top: 1px solid var(--line);
+    padding-block: 10px;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+  }
+  .ttc-home .selling-soon li > .muted,
+  .ttc-home .this-week-onsale li > a > span {
+    display: block;
+    margin-top: 4px;
+    font-size: .9375rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
+  .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+}
+
+/* Phone header: a Search button beside Menu opens a small search box (native popover, no JS).
+   Same GET search as the menu field. Browsers without popover keep the menu search alone. */
+.ttc-mobile-search, #mobileSearch { display: none; }
+@supports selector(:popover-open) {
+  #mobileSearch:popover-open {
+    display: block;
+    position: fixed;
+    inset: 8px 0 auto;
+    margin: 0 auto;
+    width: min(94vw, 30rem);
+    max-height: 90dvh;
+    padding: 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  #mobileSearch::backdrop { background: rgb(0 0 0 / 25%); }
+  #mobileSearch form { display: flex; flex-wrap: wrap; gap: 8px; }
+  #mobileSearch label { flex-basis: 100%; padding-right: 60px; font-weight: 700; }
+  #mobileSearch input {
+    min-width: 0;
+    flex: 1 1 11rem;
+    font-size: max(1rem, 16px);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 8px;
+    min-height: 44px;
+  }
+  #mobileSearch button { min-height: 44px; }
+  #mobileSearch .button { flex: 1 0 auto; }
+  #mobileSearch > button {
+    position: absolute;
+    right: 8px;
+    top: 2px;
+    background: transparent;
+    color: var(--green);
+    border: 0;
+    min-width: 48px;
+    font-weight: 700;
+  }
+  @media (max-width: 920px) {
+    body .ttc-hd .ttc-hd__in { gap: 8px; flex-wrap: nowrap; }
+    .ttc-hd .ttc-hd__right { display: none; }
+    .ttc-hd .ttc-mobile-search {
+      display: grid;
+      place-items: center;
+      flex: none;
+      margin-left: auto;
+      width: 44px;
+      height: 44px;
+      color: var(--green);
+      border: 1px solid var(--line-strong);
+      border-radius: 9px;
+      background: var(--paper);
+      cursor: pointer;
+    }
+    body .ttc-hd .ttc-hamb { margin-left: 0; padding-inline: 10px; }
+    .ttc-hd .ttc-nav[data-open] { max-height: calc(100dvh - 74px); overflow-y: auto; }
+    .ttc-hd .ttc-search--menu input { min-width: 0; font-size: max(1rem, 16px); }
+  }
+  @media (max-width: 380px) {
+    .ttc-hd .ttc-brand__mark { display: none; }
+    .ttc-hd .ttc-brand__name { font-size: 14px; }
+  }
+}

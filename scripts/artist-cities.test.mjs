@@ -14,7 +14,7 @@ import {
   deriveIndexableArtistCities,
   deriveRenderedArtistCities
 } from "../functions/_artist-cities.js";
-import { ARTIST_CITY_MIN_SHOWS, EXCLUSION_REASONS } from "../functions/_route-indexability.js";
+import { ARTIST_CITY_MIN_SHOWS, ARTIST_CITY_NEW_PAGE_MIN_SHOWS, EXCLUSION_REASONS } from "../functions/_route-indexability.js";
 
 let passed = 0;
 function assert(condition, message) {
@@ -101,14 +101,16 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
   const events = [
     ev({ id: "b1", datetime_iso: future1, ...priced }),
     ev({ id: "b2", datetime_iso: future2 }),
+    ev({ id: "b3", datetime_iso: future3 }),
     ev({ id: "b0", ...elsewhere })
   ];
   const city = deriveArtistCities(events, "test-artist", opts)[0];
-  assert(city.showCount === 2 && city.venueCount === 1, "two dates at one venue");
-  assert(city.multiNightSameVenue === true, "two dates at one venue is a multi-night run");
-  assert(city.earliestISO === future1 && city.latestISO === future2, "earliest/latest span both dates");
+  assert(city.showCount === 3 && city.venueCount === 1, "three dates at one venue");
+  assert(city.multiNightSameVenue === true, "three dates at one venue is a multi-night run");
+  assert(city.earliestISO === future1 && city.latestISO === future3, "earliest/latest span every date");
   assert(city.shows[0].id === "b1", "shows sort chronologically");
-  assert(ARTIST_CITY_MIN_SHOWS === 2, "the artist-city threshold this suite encodes is two publishable shows");
+  assert(ARTIST_CITY_MIN_SHOWS === 2, "established artist-city pages keep the two-show threshold");
+  assert(ARTIST_CITY_NEW_PAGE_MIN_SHOWS === 3, "a new artist-city page (like this fixture) needs three publishable shows");
   assert(city.indexable === true, "a multi-date city run is indexable");
   assert(city.exclusionReasons.length === 0, "an indexable run reports no exclusion reasons");
   assert(deriveIndexableArtistCities(events, ["test-artist"], opts).length === 1, "the multi-date run enters the indexable set");
@@ -131,7 +133,7 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
     provider_links: { "stubhub-international": { verified: true, url: "https://www.stubhub.ie/test-artist-tickets/event/2" } }
   };
   const oneLane = deriveArtistCities(
-    [ev({ id: "r1", datetime_iso: future1, ...onePriceSite }), ev({ id: "r2", datetime_iso: future2 }), ev({ id: "r0", ...elsewhere })],
+    [ev({ id: "r1", datetime_iso: future1, ...onePriceSite }), ev({ id: "r2", datetime_iso: future2 }), ev({ id: "r3", datetime_iso: future3 }), ev({ id: "r0", ...elsewhere })],
     "test-artist",
     opts
   ).find((city) => city.slug === "london-united-kingdom");
@@ -236,14 +238,14 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
 
 // --- Indexable set gates on the caller-supplied artist allowlist ------------
 {
-  const events = [ev({ id: "j1", ...priced }), ev({ id: "j2", datetime_iso: future2 }), ev({ id: "j0", ...elsewhere })];
+  const events = [ev({ id: "j1", ...priced }), ev({ id: "j2", datetime_iso: future2 }), ev({ id: "j3", datetime_iso: future3 }), ev({ id: "j0", ...elsewhere })];
   assert(deriveIndexableArtistCities(events, [], opts).length === 0, "no indexable artists -> no indexable artist-city pages");
   assert(deriveRenderedArtistCities(events, [], opts).length === 0, "an editorially non-indexable artist renders no artist-city pages either");
   const entries = deriveIndexableArtistCities(events, ["test-artist"], opts);
   assert(entries.length === 1, "an indexable artist with a qualifying city run yields one entry");
   assert(entries[0].path === "/artists/test-artist/tickets/london-united-kingdom", "entry path is the canonical route shape");
   assert(entries[0].lastmod === "2026-06-01", "entry carries the latest verification date as lastmod");
-  assert(entries[0].publishableCount === 2, "entry carries the publishable count the gate was decided on");
+  assert(entries[0].publishableCount === 3, "entry carries the publishable count the gate was decided on");
   assert(entries[0].indexable === true, "entries returned by deriveIndexableArtistCities are indexable by construction");
 }
 
@@ -286,11 +288,13 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
   const fs = await import("node:fs/promises");
   const { onRequest } = await import("../functions/[[path]].js");
   const catalog = JSON.parse(await fs.readFile(new URL("../public/data/catalog.json", import.meta.url), "utf8"));
-  const artist = catalog.artists[0];
+  // An established artist-city key (two-show threshold), so a two-date London
+  // run clears its own gate while the parent can still fall below its floor.
+  const artist = catalog.artists.find((entry) => entry.slug === "olivia-rodrigo");
   const at = (days) => new Date(Date.now() + days * 86400000).toISOString();
   const fixture = (id, city, days) => ev({
     id, artist_slug: artist.slug, artist_name: artist.name, city,
-    country: "Great Britain", venue: `Fixture Hall ${city}`, datetime_iso: at(days), timezone: "Europe/London",
+    country: "United Kingdom", venue: `Fixture Hall ${city}`, datetime_iso: at(days), timezone: "Europe/London",
     ticketmaster_event_id: "0000000000000001", ticketmaster_url: "https://www.ticketmaster.co.uk/event/0000000000000001",
     provider_links: {
       ticketmaster: { verified: true },

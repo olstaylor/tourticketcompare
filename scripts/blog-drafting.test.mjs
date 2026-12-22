@@ -89,6 +89,13 @@ test('code works out the comparisons', () => {
   assert.match(text, /\$190 a ticket, or \$380 for two/);
   assert.match(text, /3 of the 3 lowest-priced nights/);
   assert.equal(night.evidence.table.split('\n').length, 10);
+  // A run over ten nights prints a block table; both models still get every night.
+  const long = [...nights, ...[68, 70, 75].map((days, n) => show('run-act', 'Run Act', 30 + n, days, 'Boston', 'Harbour Hall'))];
+  const longRun = considerTopic({ question: 'which-night', artistSlug: 'run-act', source: { ...source, events: long }, now, named: true,
+    rows: [...nightRows, ...long.slice(8).flatMap((e, i) => [row(e, iso(now), 220 + i), row(e, iso(now - 30 * DAY), 225 + i)])] }).evidence;
+  assert.match(longRun.table, /^\| Nights \|/);
+  assert.equal(longRun.every_date.split('\n').length, 11);
+  assert(longRun.shows.every((s) => longRun.every_date.includes(dayLabel(s.date))));
   const wait = considerTopic({ question: 'wait-or-buy', artistSlug: 'wait-act', source, rows: waitRows, now, named: true });
   assert(wait.go);
   assert.match(wait.evidence.findings[0], /2 of 12 lower, 10 higher, 0 about the same; typical change up 40%/);
@@ -96,6 +103,8 @@ test('code works out the comparisons', () => {
   // Every show rose: no "biggest fall" is offered.
   const rose = considerTopic({ question: 'wait-or-buy', artistSlug: 'wait-act', source, rows: waitRows.map((r) => ({ ...r, price: r.price === 80 ? 140 : r.price })), now, named: true });
   assert.doesNotMatch(rose.evidence.findings.join('\n'), /Biggest fall/);
+  assert.match(rose.evidence.findings[2], /saved more than 2% at no show/);
+  assert.equal(rose.evidence.every_date.split('\n').length, 12);
   assert.match(wait.evidence.table, /Up 25% or more \| 10 \|/);
   assert.match(wait.evidence.findings.at(-1), /^The final month before the first of them, in Austin, starts on /);
   assert(evidenceNumbers(wait.evidence).has('$40') && !evidenceNumbers(wait.evidence).has('$41'));

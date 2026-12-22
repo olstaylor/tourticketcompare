@@ -186,11 +186,12 @@ function whichNight(ctx) {
     `The order has held: ${held} of the ${third} lowest-priced nights now were also among the ${third} lowest a month ago.`,
     `Over the last month, night by night: ${splitText(move)}.`
   ];
-  return { subject: `${low.venue}, ${low.city}`, shows: priced, findings,
+  const every = priced.map((n) => `| ${name(n)} | ${usd(n.now.price)} | ${n.before ? usd(n.before.price) : "not recorded"} |`);
+  return { subject: `${low.venue}, ${low.city}`, shows: priced, findings, everyDate: every.join("\n"),
     // The price page already lists every night, so a long run is shown by block.
     table: (blocked && priced.length > 10
       ? ["| Nights | Typical price | Lowest-priced night |", "|---|---|---|", ...blocks.map((block) => { const best = [...block].sort((a, b) => a.now.price - b.now.price)[0]; return `| ${span(block)} | ${usd(median(block.map((n) => n.now.price)))} | ${name(best)}, ${usd(best.now.price)} |`; })]
-      : ["| Night | Lowest listed now | A month ago |", "|---|---|---|", ...priced.map((n) => `| ${name(n)} | ${usd(n.now.price)} | ${n.before ? usd(n.before.price) : "not recorded"} |`)]).join("\n"),
+      : ["| Night | Lowest listed now | A month ago |", "|---|---|---|", ...every]).join("\n"),
     limits: ["It is the same act at the same venue on every night, but the lowest listing can be a different section on each night.", ...(priced.length < nights.length ? [`${nights.length - priced.length} of the ${nights.length} nights had no recent price and are left out.`] : [])] };
 }
 
@@ -225,7 +226,7 @@ function waitOrBuy(ctx) {
   const findings = [
     `Played shows, a month before to the day before: ${splitText(whole)}.`,
     `Played shows, a week before to the day before: ${splitText(lastWeek)}.`,
-    `${fallen.length ? `When waiting a month worked, the typical saving was ${usd(median(fallen))} a ticket (${fallen.length} shows).` : "Waiting a month saved nothing at any show."} ${risen.length ? `When it did not, the typical extra cost was ${usd(median(risen))} (${risen.length} shows).` : "It cost more at no show."}`,
+    `${fallen.length ? `When waiting a month worked, the typical saving was ${usd(median(fallen))} a ticket (${fallen.length} shows).` : "Waiting a month saved more than 2% at no show."} ${risen.length ? `When it did not, the typical extra cost was ${usd(median(risen))} (${risen.length} shows).` : "It cost more than 2% extra at no show."}`,
     `Over that month the price fell by a quarter or more at ${whole.fellQuarter} of ${whole.shows} shows and rose by a quarter or more at ${whole.roseQuarter}.`,
     ...(fallen.length ? [`Biggest fall: ${example(moves[0])}.`] : []),
     ...(risen.length ? [`Biggest rise: ${example(moves.at(-1))}.`] : []),
@@ -235,7 +236,7 @@ function waitOrBuy(ctx) {
   ];
   const repeatCities = cities.size < played.length;
   const outcome = (label, test) => `| ${label} | ${moves.filter((s) => test(share(s))).length} |`;
-  return { subject: `${played.length} played US shows, ${dayLabel(played[0].date)} to ${dayLabel(played.at(-1).date)}`, shows: upcoming, findings,
+  return { subject: `${played.length} played US shows, ${dayLabel(played[0].date)} to ${dayLabel(played.at(-1).date)}`, shows: upcoming, findings, everyDate: played.map(example).join("\n"),
     table: ["| Price the day before, against a month earlier | Shows |", "|---|---|",
       outcome("Down 25% or more", (c) => c <= -0.25), outcome("Down 2% to 25%", (c) => c > -0.25 && c < -SAME_BAND), outcome("Within 2% either way", (c) => Math.abs(c) <= SAME_BAND),
       outcome("Up 2% to 25%", (c) => c > SAME_BAND && c < 0.25), outcome("Up 25% or more", (c) => c >= 0.25)].join("\n"),
@@ -309,7 +310,8 @@ export function considerTopic({ question, artistSlug, source, rows, now, clicker
     demand: clickers >= GATES.minClickers ? `${clickers} visitors clicked through to a seller for this artist in the last 14 days` : "named by an editor; few or no recent seller clicks on the site for this artist",
     subject: result.subject, checkedOn: dayLabel(isoDay(now)), site: PRICE_SITE.label,
     measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day. "Typical" is the middle value (the median).`,
-    findings: result.findings, table: result.table,
+    // For checking general claims; the article prints the shorter table.
+    findings: result.findings, table: result.table, every_date: result.everyDate,
     limits: [...result.limits, ...(dropped ? [`${dropped} daily readings under a fifth of the show's usual price were left out as placeholders.`] : [])],
     links: [`/artists/${artistSlug}`, ...(guide ? [guide] : [])],
     shows: result.shows.map(({ id, date, city, venue }) => ({ id, date, city, venue }))
@@ -318,6 +320,6 @@ export function considerTopic({ question, artistSlug, source, rows, now, clicker
 
 /** Every dollar figure, count and date part the evidence contains. */
 export function evidenceNumbers(evidence) {
-  const text = [evidence.subject, evidence.checkedOn, evidence.measure, ...evidence.findings, evidence.table, ...evidence.limits, evidence.artist, ...evidence.shows.map((s) => `${s.venue} ${s.city}`)].join("\n");
+  const text = [evidence.subject, evidence.checkedOn, evidence.measure, ...evidence.findings, evidence.table, evidence.every_date, ...evidence.limits, evidence.artist, ...evidence.shows.map((s) => `${s.venue} ${s.city}`)].join("\n");
   return new Set((text.match(/\$?\d[\d,]*(?:\.\d+)?%?/g) || []).map((n) => n.replace(/,/g, "").replace(/\.$/, "")));
 }

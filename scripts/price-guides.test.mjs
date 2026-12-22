@@ -370,11 +370,11 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     ["failing", {}, "Prices couldn't be loaded"]
   ]) {
     const fallback = await render("/artists/lizzy-mcalpine", { withDb, events: lizzyEvents, dbOptions });
-    const fallbackLead = text(fallback.html.match(/<div data-artist-lead>([\s\S]*?)<\/div>/)?.[1]);
+    const fallbackLead = text(fallback.html.match(/<div data-artist-lead>([\s\S]*?)id="artistShowBoard"/)?.[1]);
     assert(fallbackLead.includes(expected) && !fallbackLead.includes("GBP 395"), "missing, expired or unavailable snapshots retain the guide's honest fallback");
   }
   const other = await render("/artists/oasis");
-  const otherLead = text(other.html.match(/<div data-artist-lead>([\s\S]*?)<\/div>/)?.[1]);
+  const otherLead = text(other.html.match(/<div data-artist-lead>([\s\S]*?)id="artistShowBoard"/)?.[1]);
   assert(!otherLead.includes("dates show a listed resale price right now"), "other artist leads do not receive the Lizzy pilot");
 }
 

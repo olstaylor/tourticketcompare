@@ -22,7 +22,7 @@ Zach Bryan, Stella Lefty and Jonas Brothers dates had the largest falls among th
 
 For more recent changes, use [Is it worth waiting?](/is-it-worth-waiting), which states the dates being compared. For the latest listed price of a particular show, open the relevant artist's page and read the check time beside it.
 
-TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both observation windows, and compared each one with itself. That gave 3,220 comparisons across 1,530 dates by 93 artists. The lowest listed price was lower at 1,246 of them, higher at 1,162, and within 2% at the other 812. The typical move was 0%.
+Tour Ticket Compare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both observation windows, and compared each one with itself. That gave 3,220 comparisons across 1,530 dates by 93 artists. The lowest listed price was lower at 1,246 of them, higher at 1,162, and within 2% at the other 812. The typical move was 0%.
 
 That is a change from the [earlier October-to-November comparison](/blog/which-tours-got-cheaper-on-resale-november-2026), when falls outnumbered rises by about two to one. In this later comparison the tracked dates were roughly level, and Vivid Seats went the other way.
 
@@ -83,7 +83,7 @@ Olivia Rodrigo's 28 US dates, from December 2026 to March 2027, rose on Vivid Se
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 - **The readings end on 19 November.** The comparison was made on 20 November 2026, so prices have moved since.
 
-Each reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out, and so were comparisons where either reading was $1,000 or more, which are treated as placeholders. TourTicketCompare repeats this comparison each month.
+Each reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out, and so were comparisons where either reading was $1,000 or more, which are treated as placeholders. Tour Ticket Compare repeats this comparison each month.
 
 For the current listed price of any date, with the time it was captured, open the artist's page. The [guide to why ticket prices change](/guides/why-ticket-prices-change) explains what moves them.
 
@@ -91,4 +91,4 @@ For the current listed price of any date, with the time it was captured, open th
 
 The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/monthly-movers-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.
 
-To cite: TourTicketCompare, "Which US tours got cheaper? October to November 2026", readings from 18 to 20 October and 17 to 19 November 2026, tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026.
+To cite: Tour Ticket Compare, "Which US tours got cheaper? October to November 2026", readings from 18 to 20 October and 17 to 19 November 2026, tourticketcompare.com/blog/which-tours-got-cheaper-on-resale-december-2026.

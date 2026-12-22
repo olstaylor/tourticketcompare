@@ -46,7 +46,7 @@ These are Ticketmaster's public on-sale times. The site did not track presales w
 
 ## Why resale listings came first
 
-On September 24, the day before the public on-sale, TourTicketCompare checked resale links for all ten dates, at sites including Vivid Seats, TicketNetwork and StubHub International. That is normal for a big stadium announcement. It is also worth pausing on, because a listing that exists before the public sale opened was not bought in that sale.
+On September 24, the day before the public on-sale, Tour Ticket Compare checked resale links for all ten dates, at sites including Vivid Seats, TicketNetwork and StubHub International. That is normal for a big stadium announcement. It is also worth pausing on, because a listing that exists before the public sale opened was not bought in that sale.
 
 It might come from a presale, or it might be a seller's promise to buy and deliver a ticket later. Either way, the questions are the same:
 
@@ -63,7 +63,7 @@ After each date's on-sale time, the Metallica page shows the Ticketmaster link f
 
 ## What the Metallica page shows
 
-The [Metallica page](/artists/metallica) lists every tracked date, including the Sphere residency and Mohegan Sun. Before a date's public on-sale, its card shows the on-sale time and no Ticketmaster button. Where a resale price appears, it is that site's listed price when it was last checked, with the time shown. It isn't the face value or a final checkout total. TourTicketCompare doesn't sell tickets or run presales.
+The [Metallica page](/artists/metallica) lists every tracked date, including the Sphere residency and Mohegan Sun. Before a date's public on-sale, its card shows the on-sale time and no Ticketmaster button. Where a resale price appears, it is that site's listed price when it was last checked, with the time shown. It isn't the face value or a final checkout total. Tour Ticket Compare doesn't sell tickets or run presales.
 
 For other tours with a public on-sale coming up, the [on-sale calendar](/on-sale) lists them by day, in each venue's local time.
 

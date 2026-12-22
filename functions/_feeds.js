@@ -134,7 +134,7 @@ export function renderAtom({ origin, selfPath, title, subtitle, entries, now = D
   <link rel="self" type="application/atom+xml" href="${escapeXml(`${origin}${selfPath}`)}" />
   <link rel="alternate" type="text/html" href="${escapeXml(origin)}" />
   <updated>${feedUpdated}</updated>
-  <author><name>TourTicketCompare</name></author>
+  <author><name>Tour Ticket Compare</name></author>
 ${body}
 </feed>
 `;

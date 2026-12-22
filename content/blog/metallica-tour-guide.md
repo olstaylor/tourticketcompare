@@ -71,7 +71,7 @@ The [Vancouver listing](https://www.ticketmaster.ca/metallica-m72-world-tour-van
 
 ## What a checked link means
 
-TourTicketCompare keeps resale links that were matched to the exact event, and the [Metallica page](/artists/metallica) shows them for each date. A matched link does not tell you what is listed there right now, what it costs or whether the seats suit you. Open the ticket site to find out.
+Tour Ticket Compare keeps resale links that were matched to the exact event, and the [Metallica page](/artists/metallica) shows them for each date. A matched link does not tell you what is listed there right now, what it costs or whether the seats suit you. Open the ticket site to find out.
 
 ## Before you pay
 

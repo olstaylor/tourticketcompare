@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Carly Rae Jepsen's Day and Night Tour has 27 dates that TourTicketCompare tracks. In the United States, 20 cities had a recent listed price on TicketNetwork. The next date in Charlotte was listed at $46 at the low end, and the next date in Chicago at $225.40 at the high end, 4.9 times as much. The median city was listed at $90.85.
+Carly Rae Jepsen's Day and Night Tour has 27 dates that Tour Ticket Compare tracks. In the United States, 20 cities had a recent listed price on TicketNetwork. The next date in Charlotte was listed at $46 at the low end, and the next date in Chicago at $225.40 at the high end, 4.9 times as much. The median city was listed at $90.85.
 
 ## Carly Rae Jepsen ticket prices by city
 
@@ -80,6 +80,6 @@ Vivid Seats also had a recent listed price for the next date in 18 of these citi
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Carly Rae Jepsen ticket price guide](/artists/carly-rae-jepsen/ticket-prices).

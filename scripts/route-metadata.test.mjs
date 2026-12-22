@@ -168,27 +168,27 @@ assert(yearRangeLabel([2026]) === "2026", "one year");
 assert(yearRangeLabel([2027, 2026, 2026, NaN]) === "2026–2027", "a span, deduplicated and sorted");
 assert(yearRangeLabel([]) === "", "no years, no label");
 
-const bts = { name: "BTS", seo_title: "BTS Tickets & Tour Dates | TourTicketCompare" };
+const bts = { name: "BTS", seo_title: "BTS Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(bts, "2027") === "BTS Tickets 2027 | Compare Prices & Tour Dates",
   "the house template becomes the explicit tickets-year-compare title"
 );
 assert(artistPageTitle(bts, "") === bts.seo_title, "no upcoming dates keeps the authored title");
-const harry = { name: "Harry Styles", seo_title: "Harry Styles Tickets & Tour Dates | TourTicketCompare" };
+const harry = { name: "Harry Styles", seo_title: "Harry Styles Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(harry, "2026–2027") === "Harry Styles Tickets 2026–2027 | Compare Prices & Tour Dates",
   "a two-year span still fits the full title"
 );
-const tso = { name: "Trans-Siberian Orchestra", seo_title: "Trans-Siberian Orchestra Tickets & Dates | TourTicketCompare" };
+const tso = { name: "Trans-Siberian Orchestra", seo_title: "Trans-Siberian Orchestra Tickets & Dates | Tour Ticket Compare" };
 assert(artistPageTitle(tso, "2026–2027").length <= TITLE_LENGTH_LIMIT, "a shortened house title stays in budget");
 assert(artistPageTitle(tso, "2026–2027").includes("2026–2027"), "and still carries the year");
-const custom = { name: "Oasis", seo_title: "Oasis Live '25 Reunion Tickets | TourTicketCompare" };
+const custom = { name: "Oasis", seo_title: "Oasis Live '25 Reunion Tickets | Tour Ticket Compare" };
 assert(artistPageTitle(custom, "2026") === custom.seo_title, "a hand-written title is never rewritten");
 assert(
   artistPageTitle({ name: "Nobody" }, "2026") === "Nobody Tickets 2026 | Compare Prices & Tour Dates",
   "a missing seo_title gets the year too"
 );
-const fivefdp = { name: "Five Finger Death Punch", seo_title: "Five Finger Death Punch Tickets & Tour Dates | TourTicketCompare" };
+const fivefdp = { name: "Five Finger Death Punch", seo_title: "Five Finger Death Punch Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(fivefdp, "2026–2027") === "Five Finger Death Punch Tickets 2026–2027 | Compare Prices",
   "the tail is shed before the year"
@@ -204,7 +204,7 @@ assert(artistTourLabel(["Tour A", "Tour B"]) === "", "two tours on one board nam
 assert(artistTourLabel([" Tour A ", "Tour A", null]) === "Tour A", "names are trimmed before comparing");
 assert(artistTourLabel([]) === "" && artistTourLabel(undefined) === "", "no dates, no tour");
 
-const olivia = { name: "Olivia Rodrigo", seo_title: "Olivia Rodrigo Tickets & Tour Dates | TourTicketCompare" };
+const olivia = { name: "Olivia Rodrigo", seo_title: "Olivia Rodrigo Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(olivia, "2026–2027", "The Unraveled Tour", { priced: false }) === "Olivia Rodrigo Tickets 2026–2027 | The Unraveled Tour Dates",
   "on an unpriced board a shared tour name replaces the generic tail"
@@ -213,12 +213,12 @@ assert(
   artistPageTitle(olivia, "2026–2027", "The Unraveled Tour") === "Olivia Rodrigo Tickets 2026–2027 | Compare Prices & Dates",
   "a priced board keeps \"Compare Prices\" ahead of the tour name"
 );
-const oasis = { name: "Oasis", seo_title: "Oasis Tickets & Tour Dates | TourTicketCompare" };
+const oasis = { name: "Oasis", seo_title: "Oasis Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(oasis, "2027", "Oasis Live '27", { priced: false }) === "Oasis Tickets 2027 | Oasis Live '27 Tour Dates",
   "\"Tour\" is appended only when the name lacks it"
 );
-const gracie = { name: "Gracie Abrams", seo_title: "Gracie Abrams Tickets & Tour Dates | TourTicketCompare" };
+const gracie = { name: "Gracie Abrams", seo_title: "Gracie Abrams Tickets & Tour Dates | Tour Ticket Compare" };
 assert(
   artistPageTitle(gracie, "2026–2027", "The Look at My Life Tour", { priced: false }) === "Gracie Abrams Look at My Life Tour Tickets 2026–2027",
   "an over-budget tour tail falls back to the tour-led query form, dropping a leading \"The\""

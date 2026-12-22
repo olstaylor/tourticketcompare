@@ -55,7 +55,7 @@ const SELF_TEST = process.argv.includes("--self-test");
 // time, rather than from the internal-link audit at the end of a CI run.
 const TITLE_LENGTH_LIMIT = 60;
 const META_DESCRIPTION_LENGTH_LIMIT = 160;
-const TITLE_SUFFIX = " | TourTicketCompare";
+const TITLE_SUFFIX = " | Tour Ticket Compare";
 
 // A post below this many body words is thin for a "read this article" query and
 // is published noindex,follow rather than entering the sitemap. The gate lives
@@ -86,7 +86,7 @@ const ALLOWED_STATUS = new Set(["published", "draft"]);
 const ALLOWED_REVIEW = new Set(["automated"]);
 // Posts are credited to the site. The `author` front-matter key is still
 // parsed, but validatePost() rejects any value other than this one.
-const DEFAULT_AUTHOR = "TourTicketCompare";
+const DEFAULT_AUTHOR = "Tour Ticket Compare";
 
 // Route shapes a post body may link to, as complete patterns rather than
 // prefixes. A prefix test accepts /artists/harry-styles/bogus and

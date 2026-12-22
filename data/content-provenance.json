@@ -3,204 +3,204 @@
   "note": "Content fingerprints for static routes. content_updated_at advances only when content_hash changes, so a published \"Updated\" date never moves without the copy moving. Do not hand-edit; run `npm run content:provenance`.",
   "routes": {
     "/guides/how-to-compare-concert-ticket-prices": {
-      "content_hash": "70e3441a38f05e88",
+      "content_hash": "8e2706f7bb85d896",
       "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-ticketmaster": {
-      "content_hash": "de123991b3a2664b",
+      "content_hash": "ee101e650903e1c8",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/ticketmaster-vs-seatgeek-vs-vivid-seats": {
-      "content_hash": "05851e6c1a51fd5d",
+      "content_hash": "3b35e0301d6b4916",
       "content_updated_at": "2026-11-26",
       "fingerprint_scheme": 2
     },
     "/guides/seatgeek-vs-ticketmaster": {
-      "content_hash": "b7b0a096f0ed51e6",
+      "content_hash": "54f03d621fa227bd",
       "content_updated_at": "2026-12-04",
       "fingerprint_scheme": 2
     },
     "/guides/ticketnetwork-vs-ticketmaster": {
-      "content_hash": "b182c3d4607d9318",
+      "content_hash": "1d8a8733c2452ff1",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/how-to-avoid-overpaying-for-concert-tickets": {
-      "content_hash": "5441a52f711b170e",
+      "content_hash": "d055b9eb7ebd7b8c",
       "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/when-is-the-best-time-to-buy-concert-tickets": {
-      "content_hash": "ce14ca7eae9cbced",
+      "content_hash": "b89d8c30f21e14b3",
       "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/primary-vs-resale-concert-tickets": {
-      "content_hash": "5e678aac94b370d8",
+      "content_hash": "f673b729af995bd3",
       "content_updated_at": "2026-11-29",
       "fingerprint_scheme": 2
     },
     "/guides/how-to-avoid-ticket-scams": {
-      "content_hash": "d039458bb30e2e32",
+      "content_hash": "488616534f16ffac",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/why-ticket-prices-change": {
-      "content_hash": "ad2d04addcd496a9",
+      "content_hash": "48cc576d255618fd",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/ticketmaster-vs-stubhub": {
-      "content_hash": "0fe6703cf102fb21",
+      "content_hash": "aa6549023bd6f915",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/seatgeek-promo-code-guide": {
-      "content_hash": "5c9251b8e7dec8bb",
+      "content_hash": "c87291ff3d5a52f8",
       "content_updated_at": "2026-11-26",
       "fingerprint_scheme": 2
     },
     "/guides/concert-ticket-fees-explained": {
-      "content_hash": "b2837ae7a6e29cab",
+      "content_hash": "0d9d3b6a3b06f17f",
       "content_updated_at": "2026-12-18",
       "fingerprint_scheme": 2
     },
     "/guides/ticket-delivery-and-transfer-timing": {
-      "content_hash": "5d3e2a0da958ba11",
+      "content_hash": "916068271f8702f0",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/how-resale-ticket-pricing-works": {
-      "content_hash": "4ddc78b74e5ff2ec",
+      "content_hash": "4b71180e5ad3c62d",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/how-to-prepare-for-a-ticket-onsale": {
-      "content_hash": "79c01df1fd811b7e",
+      "content_hash": "573e65d6d6e2d668",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/how-to-read-a-ticket-listing": {
-      "content_hash": "13656fecebb3369b",
+      "content_hash": "7df1154671712318",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/what-to-do-if-a-concert-is-postponed-or-cancelled": {
-      "content_hash": "5326ec1871c9e12d",
+      "content_hash": "f2f3834ba5da1dc9",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/seatgeek-vs-stubhub": {
-      "content_hash": "f63f5158d8427db6",
+      "content_hash": "cc7598670c69f317",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-seatgeek": {
-      "content_hash": "39c8f7c829297500",
+      "content_hash": "89e7a9924bcffc3e",
       "content_updated_at": "2026-11-26",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-stubhub": {
-      "content_hash": "5b80770c2d2a498e",
+      "content_hash": "42973019de0aaaae",
       "content_updated_at": "2026-12-21",
       "fingerprint_scheme": 2
     },
     "/guides/is-vivid-seats-legit": {
-      "content_hash": "d833bb63131940ec",
+      "content_hash": "f409f2f0b3b730df",
       "content_updated_at": "2026-11-29",
       "fingerprint_scheme": 2
     },
     "/guides/is-seatgeek-legit": {
-      "content_hash": "db8723c9a7b45a92",
+      "content_hash": "8c17cf7ed138393c",
       "content_updated_at": "2026-12-04",
       "fingerprint_scheme": 2
     },
     "/guides/is-ticket-liquidator-legit": {
-      "content_hash": "98ef22825e94cc42",
+      "content_hash": "f29ac601d9e77ad6",
       "content_updated_at": "2026-11-26",
       "fingerprint_scheme": 2
     },
     "/guides/is-ticketnetwork-legit": {
-      "content_hash": "83e1ddd2e770a029",
+      "content_hash": "0dede4da3bdc1574",
       "content_updated_at": "2026-11-26",
       "fingerprint_scheme": 2
     },
     "/guides/no-tickets-left-on-ticketmaster": {
-      "content_hash": "aee4125d20bcadb8",
+      "content_hash": "693e555682ad1fb2",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/stubhub-international-explained": {
-      "content_hash": "3361c377baa15533",
+      "content_hash": "82611b77eb869b64",
       "content_updated_at": "2026-11-20",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-promo-codes-and-fees": {
-      "content_hash": "1d65040f742b639c",
+      "content_hash": "15378a2069449218",
       "content_updated_at": "2026-12-17",
       "fingerprint_scheme": 2
     },
     "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
-      "content_hash": "066404c77666cdc9",
+      "content_hash": "fe44afb39aa50716",
       "content_updated_at": "2026-12-16",
       "fingerprint_scheme": 2
     },
     "/": {
-      "content_hash": "def19a25d1e8e8de",
+      "content_hash": "94a86ea72a493d0f",
       "content_updated_at": "2026-12-22"
     },
     "/compare-concert-ticket-prices": {
-      "content_hash": "365f8972671e2585",
+      "content_hash": "afba5845739e948e",
       "content_updated_at": "2026-12-22"
     },
     "/artists": {
-      "content_hash": "b311c0ee426d8be9",
+      "content_hash": "0561fcbecb2dcfb8",
       "content_updated_at": "2026-12-22"
     },
     "/guides": {
-      "content_hash": "49c0deeb71a35dc5",
+      "content_hash": "63ef2f0ae4c0fc85",
       "content_updated_at": "2026-10-26"
     },
     "/how-it-works": {
-      "content_hash": "c04d9b41e7f57feb",
+      "content_hash": "dccf34b38ac09576",
       "content_updated_at": "2026-11-21"
     },
     "/currency-converter": {
-      "content_hash": "ff786a47a04a1a8e",
+      "content_hash": "768d3240e70909ae",
       "content_updated_at": "2026-10-06"
     },
     "/about": {
-      "content_hash": "6a76edca9382be16",
+      "content_hash": "a4afc42667a4177a",
       "content_updated_at": "2026-10-23"
     },
     "/about/ollie-taylor": {
-      "content_hash": "b639edd07afca6ef",
+      "content_hash": "b6c3483338f9a5c9",
       "content_updated_at": "2026-09-24"
     },
     "/contact": {
-      "content_hash": "3e8a300b6997ac44",
+      "content_hash": "371d8b4a0c5073d0",
       "content_updated_at": "2026-10-23"
     },
     "/press": {
-      "content_hash": "a5369e5df0c58468",
+      "content_hash": "3be398e17b5430d4",
       "content_updated_at": "2026-12-19"
     },
     "/editorial-policy": {
-      "content_hash": "777e7fec65ff1ff3",
+      "content_hash": "b57419abb4e5b9ef",
       "content_updated_at": "2026-09-24"
     },
     "/affiliate-disclosure": {
-      "content_hash": "30aff492afca067c",
+      "content_hash": "45b9b9080de9936a",
       "content_updated_at": "2026-09-24"
     },
     "/privacy": {
-      "content_hash": "26a6d73350e49a8c",
+      "content_hash": "10c8ad13c9fbec3e",
       "content_updated_at": "2026-12-21"
     },
     "/terms": {
-      "content_hash": "a0e52b2f50c20a43",
+      "content_hash": "31b2114b0f1e4ebf",
       "content_updated_at": "2026-09-24"
     }
   },

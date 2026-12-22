@@ -62,7 +62,7 @@
     <link rel="dns-prefetch" href="https://api.tourticketcompare.com" />
 
     <link rel="stylesheet" href="/styles.css?v=20261222a" />
-    <link rel="stylesheet" href="/ttc-shell.css?v=20261221c" />
+    <link rel="stylesheet" href="/ttc-shell.css?v=20261222b" />
     <link rel="stylesheet" href="/seatgeek-promo.css?v=20261010s" />
   </head>
   <body>
@@ -86,6 +86,17 @@
         </nav>
         <div class="ttc-hd__right">
           <div class="ttc-hd__search" id="ttc-hd-search"></div>
+        </div>
+        <button class="ttc-mobile-search" type="button" aria-label="Search artists, cities or venues" popovertarget="mobileSearch">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        </button>
+        <div id="mobileSearch" popover>
+          <form role="search" aria-label="Find a show" method="get" action="/">
+            <label for="mobileSearchQuery">Artist, city or venue</label>
+            <input id="mobileSearchQuery" type="search" name="q" maxlength="80" enterkeyhint="search" autocomplete="off" autofocus />
+            <button type="submit" class="button button-primary">Search</button>
+          </form>
+          <button type="button" popovertarget="mobileSearch" popovertargetaction="hide" aria-label="Close search">Close</button>
         </div>
         <button class="ttc-hamb" type="button" aria-expanded="false" aria-controls="primaryNavigation" data-nav-toggle>Menu</button>
       </div>

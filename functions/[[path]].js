@@ -9391,7 +9391,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       : "";
     // The next-dates preview table repeated the first dates of the board that follows
     // it (owner decision 2026-12-21); the cheapest panel above and the board carry those buttons.
-    const nextDatesHtml = shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : "";
+    const nextDatesHtml = shows.length === 1 ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : "";
     const redesignLead = shows.length > 0 && isIndexableArtist && artistUsesRedesignLead(artist.slug);
     const redesignGlanceHtml = redesignLead
       ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true, cityReportPath: route.cityReport?.path || "" })
@@ -10209,8 +10209,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261221e" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221e" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261222b" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261222b" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

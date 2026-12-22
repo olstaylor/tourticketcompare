@@ -42,7 +42,7 @@ These are the windows Ticketmaster lists for both new dates. All times are Pacif
 | Venue presale | Thu 29 Oct, 10:00 | Fri 30 Oct, 09:59 |
 | General public on-sale | Fri 30 Oct, 10:00 | |
 
-Ticketmaster lists both the Friday and Saturday shows at 8:30 PM, Las Vegas time (checked 28 October 2026). Presale names come from Ticketmaster's event listings. TourTicketCompare does not hold or publish presale codes, and how to qualify for each presale is set by whoever runs it. The [Eagles page](/artists/eagles) links the presale times for each date, and drops them once they close.
+Ticketmaster lists both the Friday and Saturday shows at 8:30 PM, Las Vegas time (checked 28 October 2026). Presale names come from Ticketmaster's event listings. Tour Ticket Compare does not hold or publish presale codes, and how to qualify for each presale is set by whoever runs it. The [Eagles page](/artists/eagles) links the presale times for each date, and drops them once they close.
 
 For UK readers, 10:00 Pacific on 28, 29 and 30 October is 17:00 in London. The clocks change in the UK on 25 October and in the US on 1 November, so the gap that week is seven hours, not the usual eight.
 

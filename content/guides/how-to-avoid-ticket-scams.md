@@ -25,7 +25,7 @@ The safest rule is short: pay only through the ticket platform's own checkout, a
 
 They work because a popular show makes tickets feel scarce and time feel short, so an offer that skips the usual checks looks like a shortcut rather than a warning. You end up paying for a ticket that is invalid, can't be transferred, or never arrives.
 
-TourTicketCompare checks that its buttons lead to the right event page. It doesn't vet individual sellers or listings, or whether a ticket on another platform is genuine. Buyer protection, disputes and purchase terms come from the platform or payment method you use.
+Tour Ticket Compare checks that its buttons lead to the right event page. It doesn't vet individual sellers or listings, or whether a ticket on another platform is genuine. Buyer protection, disputes and purchase terms come from the platform or payment method you use.
 
 ## Scams, resale risk, and normal price variation
 
@@ -128,9 +128,9 @@ It carries additional risk unless you can complete a verified in-account transfe
 
 No. HTTPS confirms the connection is encrypted but does not verify that the site is legitimate or that any ticket is valid. Always check the full domain carefully and start from official sources rather than following links in messages or search engine results.
 
-**What does TourTicketCompare verify?**
+**What does Tour Ticket Compare verify?**
 
-TourTicketCompare checks that each button leads to the right event page before it goes up. It doesn't verify individual resale sellers, the accuracy of listings on other platforms, or whether a ticket will scan at the venue. Buyer protection, dispute processes, and final purchase terms are set by the provider you buy through.
+Tour Ticket Compare checks that each button leads to the right event page before it goes up. It doesn't verify individual resale sellers, the accuracy of listings on other platforms, or whether a ticket will scan at the venue. Buyer protection, dispute processes, and final purchase terms are set by the provider you buy through.
 
 **Can I recover money paid by bank transfer?**
 

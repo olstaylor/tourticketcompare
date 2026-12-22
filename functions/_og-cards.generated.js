@@ -714,7 +714,7 @@ export const OG_CARDS = {
   "/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed": {"url":"/og/blog-have-2027-concert-ticket-prices-gone-down-since-first-listed.png","alt":"Blog: Have 2027 concert ticket prices gone down since they were listed?"},
   "/blog/hilary-duff-lucky-me-tour-2027-on-sale": {"url":"/og/blog-hilary-duff-lucky-me-tour-2027-on-sale.png","alt":"Blog: Hilary Duff's lucky me tour: how the 2027 dates went on sale"},
   "/blog/hilary-duff-tour-ticket-prices-by-city": {"url":"/og/blog-hilary-duff-tour-ticket-prices-by-city.png","alt":"Blog: Hilary Duff tour tickets: listed prices city by city"},
-  "/blog/how-a-ticket-link-gets-published": {"url":"/og/blog-how-a-ticket-link-gets-published.png","alt":"Blog: How a ticket link gets published on TourTicketCompare"},
+  "/blog/how-a-ticket-link-gets-published": {"url":"/og/blog-how-a-ticket-link-gets-published.png","alt":"Blog: How a ticket link gets published on Tour Ticket Compare"},
   "/blog/how-often-do-resale-ticket-prices-change": {"url":"/og/blog-how-often-do-resale-ticket-prices-change.png","alt":"Blog: How much do resale concert ticket prices move from day to day?"},
   "/blog/how-resale-ticket-prices-moved-this-month": {"url":"/og/blog-how-resale-ticket-prices-moved-this-month.png","alt":"Blog: How resale ticket prices moved, mid-September to mid-October 2026…"},
   "/blog/how-to-get-the-cheapest-metallica-tickets": {"url":"/og/blog-how-to-get-the-cheapest-metallica-tickets.png","alt":"Blog: How to get the cheapest Metallica tickets"},

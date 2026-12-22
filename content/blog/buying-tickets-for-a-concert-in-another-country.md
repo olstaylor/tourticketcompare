@@ -24,7 +24,7 @@ sources:
     url: https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions
 ---
 
-Plenty of the biggest tours on TourTicketCompare cross borders. [Harry Styles](/artists/harry-styles) has dates listed in the United States, Canada, Australia, Ireland, Spain and the UK; [Karol G](/artists/karol-g) in the United States and across Europe; [Oasis](/artists/oasis) in Scotland, England, Ireland, Germany, Spain and the Netherlands; and [BTS](/artists/bts) in Australia. For some fans the nearest date, or the only one left, is in another country. Buying a ticket for that show works much like buying one at home, with a handful of extra checks that are easy to miss.
+Plenty of the biggest tours on Tour Ticket Compare cross borders. [Harry Styles](/artists/harry-styles) has dates listed in the United States, Canada, Australia, Ireland, Spain and the UK; [Karol G](/artists/karol-g) in the United States and across Europe; [Oasis](/artists/oasis) in Scotland, England, Ireland, Germany, Spain and the Netherlands; and [BTS](/artists/bts) in Australia. For some fans the nearest date, or the only one left, is in another country. Buying a ticket for that show works much like buying one at home, with a handful of extra checks that are easy to miss.
 
 ## Read every time in the right zone
 

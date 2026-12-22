@@ -80,7 +80,7 @@ The platforms also provide different research or loyalty features, but those fea
 
 Treat these as differences in the shopping experience. The exact event, ticket, complete current total, delivery timing, and order terms still decide whether an option fits your needs.
 
-## What TourTicketCompare compares
+## What Tour Ticket Compare compares
 
 Choosing between two sites? Read the focused comparisons of [Vivid Seats and SeatGeek buying guide](/guides/vivid-seats-vs-seatgeek), [SeatGeek vs Ticketmaster](/guides/seatgeek-vs-ticketmaster) or [Vivid Seats vs Ticketmaster](/guides/vivid-seats-vs-ticketmaster) for their fees, delivery and buyer protections. To start with a show, [choose an artist and concert date](/artists). For a specific tour, start from a live page such as [U2](/artists/u2), [Foo Fighters](/artists/foo-fighters), [Olivia Rodrigo](/artists/olivia-rodrigo) or [Lizzy McAlpine](/artists/lizzy-mcalpine).
 
@@ -100,7 +100,7 @@ A lower price may be for a single ticket, a different section, an obstructed vie
 
 Check when and how each ticket will arrive: mobile transfer, delayed transfer, instant delivery, will-call, or post. Then read the provider's current protection terms and exclusions. SeatGeek and Vivid Seats each publish order-protection terms, but the exact remedy depends on the order and circumstances. Timing differs too: SeatGeek's delivery help page says some tickets are available straight after purchase while others are released closer to the event, often 24 to 48 hours before the start time, and that the delivery destination shown before checkout cannot be changed after purchase. Ticketmaster terms differ between primary and resale inventory.
 
-Use the primary-source links below for the current rules. TourTicketCompare does not administer orders, refunds, replacements, transfers, or event cancellations.
+Use the primary-source links below for the current rules. Tour Ticket Compare does not administer orders, refunds, replacements, transfers, or event cancellations.
 
 ## Which site should I choose?
 
@@ -132,13 +132,13 @@ For primary tickets, start with the seller named by the artist, venue, or promot
 
 Both operate ticket marketplaces. SeatGeek also supplies primary ticketing for some partners. Check the listing label because the ticket source can vary by event.
 
-**Does TourTicketCompare rank the three providers?**
+**Does Tour Ticket Compare rank the three providers?**
 
 No. It shows each site's lowest listed price for the same date where the site supplies one, but it never calls one site better or cheaper in general.
 
 **Do the prices include fees?**
 
-Provider pages currently use upfront or all-in displays for mandatory fees in the US, subject to taxes, shipping, and optional extras. A listed price on TourTicketCompare may leave out fees, and the note under the buttons says so. Confirm the final order total on the provider site.
+Provider pages currently use upfront or all-in displays for mandatory fees in the US, subject to taxes, shipping, and optional extras. A listed price on Tour Ticket Compare may leave out fees, and the note under the buttons says so. Confirm the final order total on the provider site.
 
 **How do the order-protection terms differ?**
 

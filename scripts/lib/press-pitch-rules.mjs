@@ -46,6 +46,6 @@ export function buildEmail(item, { from, replyTo, postalAddress }) {
     reply_to: replyTo,
     subject: item.subject,
     headers: { "List-Unsubscribe": `<mailto:${addr}?subject=STOP>` },
-    text: `${item.text.trim()}\n\n--\nTTC data desk\nTourTicketCompare: independent concert ticket research\nhttps://tourticketcompare.com\n${address}\n`,
+    text: `${item.text.trim()}\n\n--\nTTC data desk\nTour Ticket Compare: independent concert ticket research\nhttps://tourticketcompare.com\n${address}\n`,
   };
 }

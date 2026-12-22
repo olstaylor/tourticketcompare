@@ -1,7 +1,7 @@
 // /is-it-worth-waiting: how often resale prices fell after a tour's first
 // recorded day, and what each US tour's listed prices have done lately.
 //
-// Two parts, both counts over TourTicketCompare's own price records:
+// Two parts, both counts over Tour Ticket Compare's own price records:
 //
 //   1. The published day-one finding (a constant mirroring
 //      reports/data-stories/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale/figures.json,
@@ -182,5 +182,5 @@ export function worthWaitingRowText(row) {
 }
 
 export function dayOneSummary(f = DAY_ONE_FINDING) {
-  return `For ${num(f.shows)} US shows on newly listed tours, the lowest listed resale price two weeks after TourTicketCompare first recorded it was lower at ${num(f.lower)} (${pct(f.lower, f.shows)}%), higher at ${num(f.higher)} (${pct(f.higher, f.shows)}%) and about the same at ${num(f.same)}.`;
+  return `For ${num(f.shows)} US shows on newly listed tours, the lowest listed resale price two weeks after Tour Ticket Compare first recorded it was lower at ${num(f.lower)} (${pct(f.lower, f.shows)}%), higher at ${num(f.higher)} (${pct(f.higher, f.shows)}%) and about the same at ${num(f.same)}.`;
 }

@@ -41,7 +41,7 @@ sources:
 
 **Short answer:** Vivid Seats and StubHub do the same basic job. Both are resale marketplaces where independent sellers set the price, and neither is the official seller for a concert. Both publish a buyer guarantee covering tickets that arrive late or do not get you in, and both refund in some form when a show is cancelled and not rescheduled. Which one is lower for your show depends on the individual listings, so compare the same seats at the full order total on both.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## Vivid Seats vs StubHub at a glance
 
@@ -81,7 +81,7 @@ A like-for-like check:
 
 **Short answer:** on resale there is usually no fee-free route, so the aim is to compare the full order total for the same seats on both. Fees are part of the price you pay, and the amount can differ by listing and by site.
 
-- **What TourTicketCompare shows:** each seller's lowest listed price with its currency and the time it was checked. Those are listed resale prices, not checkout totals, and whether fees are included in them is not confirmed here. One seller's listed price next to another's is not proof of which is cheaper after fees.
+- **What Tour Ticket Compare shows:** each seller's lowest listed price with its currency and the time it was checked. Those are listed resale prices, not checkout totals, and whether fees are included in them is not confirmed here. One seller's listed price next to another's is not proof of which is cheaper after fees.
 - **How to compare:** open the same event on both sellers (the [comparison guide](/guides/how-to-compare-concert-ticket-prices) shows how), pick the same quantity and section, and compare the final total in the same currency at checkout.
 - **Check before paying:** whether the total includes fees, taxes and delivery, and which StubHub site the listing is on.
 
@@ -106,7 +106,7 @@ On both sites, delivery depends on how the venue issues tickets. Vivid Seats ema
 
 ## Check which StubHub site you're on
 
-StubHub's support site says stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland, much of Europe and Mexico belong to [StubHub International](/guides/stubhub-international-explained), a separately owned business with its own accounts. If you are buying for a show outside the US or Canada, read the terms of the StubHub site the listing is on. On TourTicketCompare, every StubHub button is a StubHub International link that opens a stubhub.ie event page, including for US shows, so the StubHub terms that apply to an order placed from this site are StubHub International's.
+StubHub's support site says stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland, much of Europe and Mexico belong to [StubHub International](/guides/stubhub-international-explained), a separately owned business with its own accounts. If you are buying for a show outside the US or Canada, read the terms of the StubHub site the listing is on. On Tour Ticket Compare, every StubHub button is a StubHub International link that opens a stubhub.ie event page, including for US shows, so the StubHub terms that apply to an order placed from this site are StubHub International's.
 
 ## Which should you use?
 
@@ -136,7 +136,7 @@ Both publish a buyer guarantee covering on-time delivery and valid tickets. Stub
 
 On both sites your tickets stay valid for the new date. A postponement is not a refund case under FanProtect, and Vivid Seats compensates only for events cancelled and not rescheduled.
 
-**Does TourTicketCompare sell Vivid Seats or StubHub tickets?**
+**Does Tour Ticket Compare sell Vivid Seats or StubHub tickets?**
 
 No. The site links to providers and explains how they differ; the order is between you and the marketplace.
 

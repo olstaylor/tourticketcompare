@@ -63,7 +63,7 @@ export function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
-const INDEPENDENCE = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
+const INDEPENDENCE = "Tour Ticket Compare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
 
 export const confirmUrl = (token) => `${SITE_URL}/api/price-alert-confirm?t=${token}`;
 export const unsubscribeUrl = (token) => `${SITE_URL}/api/unsubscribe?t=${token}`;
@@ -73,7 +73,7 @@ function footerFor(why, unsubscribeToken, postalAddress) {
   return {
     why,
     links: [
-      { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribeUrl(unsubscribeToken) },
+      { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all Tour Ticket Compare emails", href: unsubscribeUrl(unsubscribeToken) },
       { label: "Delete my data", textLabel: "Delete the information we hold about you", href: deleteDataUrl(unsubscribeToken) }
     ],
     independence: INDEPENDENCE,
@@ -93,7 +93,7 @@ export function buildConfirmEmail({ showLabel, confirmToken, unsubscribeToken, p
     headline: "Confirm your price alert",
     sub: showLabel,
     lines: [
-      "Someone entered this address on TourTicketCompare to get an email when the lowest listed ticket price drops for this show. If that was you, confirm below. If not, ignore this email and nothing will be sent."
+      "Someone entered this address on Tour Ticket Compare to get an email when the lowest listed ticket price drops for this show. If that was you, confirm below. If not, ignore this email and nothing will be sent."
     ],
     cta: { label: "Confirm price alert", href: confirmUrl(confirmToken) },
     notes: [`You get this once. The confirm link works for ${PRICE_ALERT_CAPS.confirmValidDays} days.`],

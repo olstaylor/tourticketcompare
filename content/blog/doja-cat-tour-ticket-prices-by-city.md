@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-All 8 Doja Cat shows below have now played, and TourTicketCompare tracks no upcoming date. This is a record of what was listed on Vivid Seats on 14 November 2026, during the Tour Ma Vie World Tour. The lowest listed price was between $59 in Charlotte and $128 in New York. The highest was 2.1 times the lowest. The median city was listed at $73.50.
+All 8 Doja Cat shows below have now played, and Tour Ticket Compare tracks no upcoming date. This is a record of what was listed on Vivid Seats on 14 November 2026, during the Tour Ma Vie World Tour. The lowest listed price was between $59 in Charlotte and $128 in New York. The highest was 2.1 times the lowest. The median city was listed at $73.50.
 
 ## Doja Cat ticket prices by city
 
@@ -58,6 +58,6 @@ TicketNetwork also had a recent listed price for the next date in 8 of these cit
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
 
 If new dates are announced, they will be on the [Doja Cat page](/artists/doja-cat).

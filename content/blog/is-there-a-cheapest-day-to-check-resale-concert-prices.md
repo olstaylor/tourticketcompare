@@ -2,7 +2,7 @@
 title: "Is there a cheapest day of the week to check resale concert prices?"
 seo_title: "Cheapest day to check concert prices?"
 description: "Across 269,153 daily readings for 3,924 shows, resale prices were about 0.7% higher early in the week than on Fridays and Saturdays. Too small to plan around."
-summary: "Advice columns often name a best weekday for concert tickets. TourTicketCompare tested it on 269,153 daily readings of the lowest listed resale price. Mondays and Tuesdays ran slightly higher and Fridays and Saturdays slightly lower, but the gap was under one percentage point, about a dollar on a typical ticket."
+summary: "Advice columns often name a best weekday for concert tickets. Tour Ticket Compare tested it on 269,153 daily readings of the lowest listed resale price. Mondays and Tuesdays ran slightly higher and Fridays and Saturdays slightly lower, but the gap was under one percentage point, about a dollar on a typical ticket."
 date: 2026-11-22
 status: published
 review: automated
@@ -14,7 +14,7 @@ related_guides:
   - why-ticket-prices-change
 ---
 
-Plenty of money sites say there is a best day of the week to buy concert tickets. TourTicketCompare tested that on the daily record it keeps of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International. There is a pattern, but it is small: across 269,153 readings, prices were about 0.7% higher on Monday to Wednesday than on Friday and Saturday. On the typical listed price in this sample, $129, that is roughly a dollar.
+Plenty of money sites say there is a best day of the week to buy concert tickets. Tour Ticket Compare tested that on the daily record it keeps of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International. There is a pattern, but it is small: across 269,153 readings, prices were about 0.7% higher on Monday to Wednesday than on Friday and Saturday. On the typical listed price in this sample, $129, that is roughly a dollar.
 
 ## How it was tested
 
@@ -48,7 +48,7 @@ So this is not advice to wait for Friday. Which show you want, and how close it 
 
 ## Where the bigger moves are
 
-Two timing patterns in the site's data were larger and met a stricter evidence bar. For US shows, the lowest listed price the day before a show was [lower than a week earlier at 57% of 1,177 shows](/blog/do-concert-ticket-prices-drop-in-the-last-week). Two weeks after TourTicketCompare first recorded a price for a new tour's shows, it was [lower at 49% of 1,608 shows and higher at 24%](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale). Both are records of past shows, not forecasts.
+Two timing patterns in the site's data were larger and met a stricter evidence bar. For US shows, the lowest listed price the day before a show was [lower than a week earlier at 57% of 1,177 shows](/blog/do-concert-ticket-prices-drop-in-the-last-week). Two weeks after Tour Ticket Compare first recorded a price for a new tour's shows, it was [lower at 49% of 1,608 shows and higher at 24%](/blog/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale). Both are records of past shows, not forecasts.
 
 ## What this does and doesn't say
 

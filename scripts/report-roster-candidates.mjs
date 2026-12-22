@@ -88,7 +88,7 @@ function selfTest() {
   const body = renderCandidates({
     generated_at: "2026-09-24",
     artists: [
-      { name: "Kenny Chesney", slug: "kenny-chesney", screen: { eligible: true, reasons: [], seo_title: "Kenny Chesney Tickets & Tour Dates | TourTicketCompare", stats: { qualifying: 12, cities: 9, primary_share: 1 } } },
+      { name: "Kenny Chesney", slug: "kenny-chesney", screen: { eligible: true, reasons: [], seo_title: "Kenny Chesney Tickets & Tour Dates | Tour Ticket Compare", stats: { qualifying: 12, cities: 9, primary_share: 1 } } },
       { name: "Avery Anna", slug: "avery-anna", screen: { eligible: false, reasons: ["D3: primary-attraction share 8% (< 80%)"] } },
     ],
     excluded: [{ name: "Journey", exclusion: "no exact-name SeatGeek performer match — identity unresolved" }],

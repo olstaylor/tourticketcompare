@@ -37,11 +37,11 @@ const expectedH1 = new Map([
   ["/on-sale", "Concert tickets going on sale"],
   ["/guides", "Ticket buying guides"],
   ["/guides/vivid-seats-vs-ticketmaster", "Vivid Seats vs Ticketmaster: Which Is Better?"],
-  ["/blog", "TourTicketCompare blog"],
+  ["/blog", "Tour Ticket Compare blog"],
   ["/compare-concert-ticket-prices", "Compare concert ticket prices by site"],
-  ["/how-it-works", "How TourTicketCompare works"],
+  ["/how-it-works", "How Tour Ticket Compare works"],
   ["/currency-converter", "Currency converter"],
-  ["/about", "About TourTicketCompare"],
+  ["/about", "About Tour Ticket Compare"],
   ["/contact", "Contact"],
   ["/editorial-policy", "Editorial policy"],
   ["/affiliate-disclosure", "Affiliate disclosure"],
@@ -49,25 +49,25 @@ const expectedH1 = new Map([
   ["/terms", "Terms of use"]
 ]);
 const expectedTitle = new Map([
-  ["/", "Compare Concert Ticket Prices by Artist | TourTicketCompare"],
-  ["/artists", "Artists | TourTicketCompare"],
-  ["/cities", "Concerts by City | Upcoming Tour Dates | TourTicketCompare"],
-  ["/on-sale", "Concert Tickets On Sale This Week | TourTicketCompare"],
-  ["/guides", "Concert Ticket Buying Guides | TourTicketCompare"],
+  ["/", "Compare Concert Ticket Prices | Tour Ticket Compare"],
+  ["/artists", "Artists | Tour Ticket Compare"],
+  ["/cities", "Concerts by City | Upcoming Tour Dates | Tour Ticket Compare"],
+  ["/on-sale", "Concert Tickets On Sale This Week | Tour Ticket Compare"],
+  ["/guides", "Concert Ticket Buying Guides | Tour Ticket Compare"],
   ["/guides/vivid-seats-vs-ticketmaster", "Vivid Seats vs Ticketmaster 2026: Fees and Which Is Better"],
-  ["/blog", "Ticket Research Blog | TourTicketCompare"],
-  ["/compare-concert-ticket-prices", "Compare Artist Ticket Prices by Show | TourTicketCompare"],
-  ["/how-it-works", "How TourTicketCompare Works"],
-  ["/currency-converter", "Currency Converter for Concert Tickets | TourTicketCompare"],
-  ["/about", "About TourTicketCompare"],
-  ["/contact", "Contact TourTicketCompare"],
-  ["/editorial-policy", "Editorial Policy | TourTicketCompare"],
-  ["/affiliate-disclosure", "Affiliate Disclosure | TourTicketCompare"],
-  ["/privacy", "Privacy Policy | TourTicketCompare"],
-  ["/terms", "Terms of Use | TourTicketCompare"]
+  ["/blog", "Ticket Research Blog | Tour Ticket Compare"],
+  ["/compare-concert-ticket-prices", "Compare Artist Ticket Prices by Show | Tour Ticket Compare"],
+  ["/how-it-works", "How Tour Ticket Compare Works"],
+  ["/currency-converter", "Currency Converter for Concert Tickets | Tour Ticket Compare"],
+  ["/about", "About Tour Ticket Compare"],
+  ["/contact", "Contact Tour Ticket Compare"],
+  ["/editorial-policy", "Editorial Policy | Tour Ticket Compare"],
+  ["/affiliate-disclosure", "Affiliate Disclosure | Tour Ticket Compare"],
+  ["/privacy", "Privacy Policy | Tour Ticket Compare"],
+  ["/terms", "Terms of Use | Tour Ticket Compare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261222c";
+const APP_ASSET_VERSION = "20261222d";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261223k";
@@ -102,8 +102,8 @@ const routeMarkers = new Map([
   ["/affiliate-disclosure", "Whether a link pays has nothing to do with whether it's shown"],
   ["/about", "Earning a commission does not decide whether a checked link is published"],
   ["/contact", "hello@tourticketcompare.com"],
-  ["/privacy", "TourTicketCompare sets no cookies of its own"],
-  ["/terms", "TourTicketCompare publishes checked artist and event links"]
+  ["/privacy", "Tour Ticket Compare sets no cookies of its own"],
+  ["/terms", "Tour Ticket Compare publishes checked artist and event links"]
 ]);
 
 function assert(condition, message) {
@@ -341,7 +341,7 @@ async function assertNoStaticSeatGeekPriceClaims(files) {
     },
     {
       label: "unconditional SeatGeek price-availability claim",
-      pattern: /\b(?:we|this\s+(?:site|page)|TTC|TourTicketCompare)\s+(?:(?:always|now|currently)\s+)*(?:display|show|displays|shows)\s+SeatGeek\s+prices?\b/i
+      pattern: /\b(?:we|this\s+(?:site|page)|TTC|Tour Ticket Compare)\s+(?:(?:always|now|currently)\s+)*(?:display|show|displays|shows)\s+SeatGeek\s+prices?\b/i
     }
   ];
 
@@ -567,11 +567,11 @@ assert(
   "index.html must not advertise the retired sitelinks SearchAction or create a crawlable template-query URL"
 );
 const expectedClientMetadata = [
-  "Compare Concert Ticket Prices by Artist | TourTicketCompare",
+  "Compare Concert Ticket Prices | Tour Ticket Compare",
   homepageDescription,
-  "Compare Artist Ticket Prices by Show | TourTicketCompare",
+  "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
   "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total.",
-  "How to Compare Concert Ticket Prices | TourTicketCompare"
+  "How to Compare Concert Ticket Prices | Tour Ticket Compare"
   // Guide title/h1/description parity is asserted field-by-field against
   // GUIDE_ROUTES further down — see "guide client metadata parity".
 ];
@@ -579,7 +579,7 @@ for (const value of expectedClientMetadata) {
   assert(clientApp.includes(value), `public/app.js should preserve client metadata parity for "${value}"`);
 }
 assert(
-  clientIndexHtml.includes("<title>Compare Concert Ticket Prices by Artist | TourTicketCompare</title>"),
+  clientIndexHtml.includes("<title>Compare Concert Ticket Prices | Tour Ticket Compare</title>"),
   "public/index.html fallback title should match the homepage metadata source of truth"
 );
 assert(
@@ -587,11 +587,11 @@ assert(
   "public/index.html fallback description should match the homepage metadata source of truth"
 );
 for (const staleTitle of [
-  "Compare Concert Ticket Prices & Find Tour Dates | TourTicketCompare",
-  "Find Tour Dates and Compare Ticket Prices | TourTicketCompare",
+  "Compare Concert Ticket Prices & Find Tour Dates | Tour Ticket Compare",
+  "Find Tour Dates and Compare Ticket Prices | Tour Ticket Compare",
   "Compare Concert Ticket Prices Across Trusted Sites | Tour Ticket Compare",
-  "How to Compare Concert Ticket Prices Safely | TourTicketCompare",
-  "Why Ticket Prices Vary Between Sites | TourTicketCompare"
+  "How to Compare Concert Ticket Prices Safely | Tour Ticket Compare",
+  "Why Ticket Prices Vary Between Sites | Tour Ticket Compare"
 ]) {
   assert(!clientApp.includes(staleTitle), `public/app.js should not restore stale title "${staleTitle}" after hydration`);
 }
@@ -665,7 +665,7 @@ for (const slug of artistSlugs) {
   assert(catalog.artists.some((artist) => artist.slug === slug), `catalog missing artist ${slug}`);
 }
 const harryStylesArtist = catalog.artists.find((artist) => artist.slug === "harry-styles");
-assert(harryStylesArtist?.seo_title === "Harry Styles Tickets & Tour Dates | TourTicketCompare", "Harry Styles metadata should target the observed tickets-and-tour-dates search intent");
+assert(harryStylesArtist?.seo_title === "Harry Styles Tickets & Tour Dates | Tour Ticket Compare", "Harry Styles metadata should target the observed tickets-and-tour-dates search intent");
 assert(harryStylesArtist?.meta_description?.includes("available price snapshots"), "Harry Styles search copy should explain the page's distinctive comparison value");
 
 // The generated per-page Open Graph card manifest, so the social assertions
@@ -1286,7 +1286,7 @@ for (const { pathname, expectTypes, noTypes } of jsonLdRoutes) {
 
 const seoGuide = await routeResponse("/guides/how-to-compare-concert-ticket-prices");
 assert(
-  seoGuide.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a> · Reviewed by <a class="text-link" href="/about/ollie-taylor">Ollie Taylor</a>`),
+  seoGuide.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a> · Reviewed by <a class="text-link" href="/about/ollie-taylor">Ollie Taylor</a>`),
   "guide raw HTML should expose the site byline and the reviewer, linked to the creator page"
 );
 assert(/<h2\b[^>]*>Sources<\/h2>/.test(seoGuide.text), "guide raw HTML should expose primary sources");
@@ -1758,7 +1758,7 @@ assert(
   "server-rendered trust copy should state both what is and is not verified"
 );
 assert(
-  pathSource.includes("Some ticket links earn TourTicketCompare a commission. See the"),
+  pathSource.includes("Some ticket links earn Tour Ticket Compare a commission. See the"),
   "server-rendered trust copy should keep the affiliate-commission disclosure"
 );
 assert(
@@ -3851,7 +3851,7 @@ for (const [label, page] of [["many", manyBoard.html]]) {
   assert(page.includes('href="/affiliate-disclosure"'), `artist page (${label}) provenance should link the affiliate disclosure`);
   assert(page.includes('href="/contact"'), `artist page (${label}) provenance should link a corrections route`);
   assert(
-    page.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`) && !page.includes('href="/about/ollie-taylor"'),
+    page.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`) && !page.includes('href="/about/ollie-taylor"'),
     `artist page (${label}) should carry the site byline`
   );
   // Automated verification must never be presented as a human editorial review.
@@ -3867,7 +3867,7 @@ assert(
   "empty artist pages should still carry the provenance block"
 );
 assert(
-  beyonceEmptyStatePage.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`),
+  beyonceEmptyStatePage.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`),
   "empty artist pages should carry the site byline"
 );
 assert(
@@ -4137,7 +4137,7 @@ assert(venueDetail.text.includes('"@type":"MusicVenue"'), "venue detail page sho
 assert(!venueDetail.text.includes('"@type":"FAQPage"'), "venue detail page should not emit FAQPage structured data without a visible FAQ");
 assert(!venueDetail.text.includes("<details>"), "venue detail page should not render a templated FAQ");
 assert(
-  venueDetail.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`),
+  venueDetail.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`),
   "venue detail page should show the site byline"
 );
 assert(/href="\/artists\/[a-z0-9-]+"/.test(venueDetail.text), "venue detail page should link out to artist pages");

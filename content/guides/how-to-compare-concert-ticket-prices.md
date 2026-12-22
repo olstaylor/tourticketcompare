@@ -45,11 +45,11 @@ howto:
 
 Pin down the show first: artist, local date and venue. Then compare each ticket site's listed price for that date, open the ones worth a look, and decide on the total at each site's order screen. Two prices for "the same show" often turn out to be a different night, a different section, or resale against primary.
 
-Where a ticket site supplies one, TourTicketCompare shows its listed price for a date, with when it was checked. To see it on a real show, open the [event comparison hub](/compare-concert-ticket-prices), or go to an [artist page](/artists) and pick a date.
+Where a ticket site supplies one, Tour Ticket Compare shows its listed price for a date, with when it was checked. To see it on a real show, open the [event comparison hub](/compare-concert-ticket-prices), or go to an [artist page](/artists) and pick a date.
 
 ## Which is cheapest: TicketNetwork, Vivid Seats or StubHub?
 
-TourTicketCompare's data does not establish one resale site as the cheapest for every concert. Compare the exact show, similar seats and the same quantity on each site, then decide on the complete order total in the same currency. A lower starting price can lead to a higher total or a different seat.
+Tour Ticket Compare's data does not establish one resale site as the cheapest for every concert. Compare the exact show, similar seats and the same quantity on each site, then decide on the complete order total in the same currency. A lower starting price can lead to a higher total or a different seat.
 
 The site's price records cover Vivid Seats, TicketNetwork and **StubHub International**, where each supplies a usable listed price. StubHub International is separate from StubHub in the US and Canada. These records cannot establish whether stubhub.com is cheaper than the other two sites, and the figures on TTC are not verified checkout totals.
 
@@ -90,7 +90,7 @@ If any of these differ, you've found another option, not a cheaper version of th
 
 ## 2. Use listed prices to decide where to look next
 
-Each price on a TourTicketCompare date is one ticket site's listed price for that date, with how long ago it was checked. It drops off the page once it is more than 24 hours old. When two sites have a price for the same date in the same currency, the lower one is marked.
+Each price on a Tour Ticket Compare date is one ticket site's listed price for that date, with how long ago it was checked. It drops off the page once it is more than 24 hours old. When two sites have a price for the same date in the same currency, the lower one is marked.
 
 That tells you which pages to open first. It doesn't tell you the seats are equivalent, that they're still there, or which order will cost less. Open both listings before you choose.
 
@@ -127,9 +127,9 @@ A cheaper ticket is no use if it arrives after you've left for the venue. Check 
 
 For resale, read the marketplace's current buyer-protection terms, including the exclusions: invalid tickets, non-delivery, cancellations, postponements and replacements. Those terms belong to the marketplace and change, so check the source links below rather than relying on a summary.
 
-## How TourTicketCompare produces a comparison
+## How Tour Ticket Compare produces a comparison
 
-TourTicketCompare doesn't scrape. Vivid Seats, TicketNetwork and StubHub International share listed prices with this site; SeatGeek and Ticketmaster buttons are checked links without a figure. A price that can't be matched to the exact date, or is too old, is left off rather than estimated, and the site never calls one ticket site cheaper across the board. [How it works](/how-it-works) has the detail.
+Tour Ticket Compare doesn't scrape. Vivid Seats, TicketNetwork and StubHub International share listed prices with this site; SeatGeek and Ticketmaster buttons are checked links without a figure. A price that can't be matched to the exact date, or is too old, is left off rather than estimated, and the site never calls one ticket site cheaper across the board. [How it works](/how-it-works) has the detail.
 
 ## FAQ
 
@@ -137,7 +137,7 @@ TourTicketCompare doesn't scrape. Vivid Seats, TicketNetwork and StubHub Interna
 
 Match the exact event and ticket details first, then compare the final order totals and terms on each ticket site.
 
-**Does TourTicketCompare compare live concert ticket prices?**
+**Does Tour Ticket Compare compare live concert ticket prices?**
 
 No. It shows each site's listed price with the time it was checked, when the site supplies one and the date matches. Live availability and the amount you pay are confirmed on the ticket site.
 
@@ -145,7 +145,7 @@ No. It shows each site's listed price with the time it was checked, when the sit
 
 Either the site doesn't supply prices (SeatGeek and Ticketmaster don't supply them to this site), its feed had nothing usable for that date at the last check, the price has passed its 24-hour limit, or the date hasn't yet been matched to that site's event page. A missing price is hidden rather than estimated.
 
-**Can TourTicketCompare guarantee availability?**
+**Can Tour Ticket Compare guarantee availability?**
 
 No. Availability changes on the ticket site and is confirmed there when you buy.
 

@@ -166,7 +166,7 @@ assert(/no saving is claimed/.test(pr), "no travel saving is claimed without tra
 // Search title: 60 characters including the site suffix, whatever the artist's name length.
 for (const artist of ["Sombr", "Lizzy McAlpine", "Greta Van Fleet", "Carly Rae Jepsen", "An Artist With A Remarkably Long Name Indeed"]) {
   const seo = renderArtistCityPost({ ...figures, artist }).match(/^seo_title: "(.+)"$/m)?.[1] || "";
-  assert(seo.startsWith(artist) && (seo + " | TourTicketCompare").length <= 60 || artist.length > 40, `${artist}: seo_title fits the 60-character budget`);
+  assert(seo.startsWith(artist) && (seo + " | Tour Ticket Compare").length <= 60 || artist.length > 40, `${artist}: seo_title fits the 60-character budget`);
 }
 
 // Chart.

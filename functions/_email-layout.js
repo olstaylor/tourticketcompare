@@ -1,4 +1,4 @@
-// One layout for every TourTicketCompare email (price-drop alerts and their
+// One layout for every Tour Ticket Compare email (price-drop alerts and their
 // confirmation, artist date alerts, the weekly digest), so they look and read
 // alike and the plain-text part always matches the HTML part.
 //
@@ -142,7 +142,7 @@ export function renderEmail(spec) {
     + `<table role="presentation" class="bg-page" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${BRAND.cream}" style="background:${BRAND.cream}"><tr><td class="outer" align="center" style="padding:24px 12px">`
     + `<!--[if mso]><table role="presentation" width="560" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->`
     + `<table role="presentation" class="wrap" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%">`
-    + `<tr><td bgcolor="${BRAND.ink}" class="pad" style="background:${BRAND.ink};padding:16px 28px;border-top:4px solid ${BRAND.rust};border-radius:12px 12px 0 0"><a href="${SITE}" style="font-family:${SERIF};font-size:20px;line-height:1.2;font-weight:bold;color:${BRAND.cream};text-decoration:none">Tour<span style="color:${BRAND.rust}">Ticket</span>Compare</a></td></tr>`
+    + `<tr><td bgcolor="${BRAND.ink}" class="pad" style="background:${BRAND.ink};padding:16px 28px;border-top:4px solid ${BRAND.rust};border-radius:12px 12px 0 0"><a href="${SITE}" style="font-family:${SERIF};font-size:20px;line-height:1.2;font-weight:bold;color:${BRAND.cream};text-decoration:none">Tour <span style="color:${BRAND.rust}">Ticket</span> Compare</a></td></tr>`
     + `<tr><td class="bg-card pad" bgcolor="#ffffff" style="background:#ffffff;padding:28px 28px 8px;border:1px solid ${BRAND.line};border-top:0;border-radius:0 0 12px 12px">${body}</td></tr>`
     + `<tr><td class="pad" style="padding:20px 28px 0">${footerHtml(footer)}</td></tr>`
     + `</table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>`;

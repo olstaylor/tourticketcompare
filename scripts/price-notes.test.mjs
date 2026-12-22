@@ -425,4 +425,13 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   assert(gates.length === 2, `both hydration gates let last-seen-only cards through (found ${gates.length})`);
 }
 
+// A phone date row must never answer "lowest" differently from its open card: the row only reads the
+// card's own "Lowest listed" line (the pickLowestListed result) and computes no price of its own.
+{
+  const boardJs = await fs.readFile(path.join(root, "public/artist-board.js"), "utf8");
+  const rows = boardJs.slice(boardJs.indexOf("function setupRows"));
+  assert(rows.includes('card.querySelector(".provider-cta-lowest")') && rows.includes("strong.textContent"), "the date row reads the card's own lowest-listed line");
+  assert(!/pickLowest|lowestListed|Math\.min|\* ?1\.27/.test(rows), "the date row computes no lowest price of its own, so open and closed always agree");
+}
+
 console.log(`price-notes: ${passed} assertions passed`);

@@ -333,3 +333,10 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
   .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 }
+
+/* Phone header: a visible Search button beside Menu (shell.js adds it off the home page). */
+.ttc-hd__searchbtn{display:none}
+@media (max-width:920px){
+  .ttc-hd__searchbtn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0;margin-left:auto;border:1px solid var(--ttc-border-strong);border-radius:9px;background:var(--ttc-surface);color:inherit;cursor:pointer}
+  .ttc-hd__searchbtn + .ttc-hamb{margin-left:8px}
+}

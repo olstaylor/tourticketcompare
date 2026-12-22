@@ -60,6 +60,13 @@ assert.deepEqual(
 );
 assert.equal(lowestListedPrice([{ provider: "ticketnetwork", price: 100, currency: "USD", status: "ok", fetchedAt }, { provider: "vivid-seats", price: 90, currency: "GBP", status: "ok", fetchedAt }]), null, "mixed currencies claim no price");
 assert.equal(lowestListedPrice([{ provider: "ticketnetwork", price: 100, currency: "USD", status: "ok" }]), null, "no snapshot time, no price");
+// StubHub before-fees test (2026-12-21): StubHub is compared at x1.27 and flagged before_fees.
+assert.equal(lowestListedPrice([{ provider: "stubhub-international", price: 200, currency: "USD", status: "ok", fetchedAt }, { provider: "vivid-seats", price: 240, currency: "USD", status: "ok", fetchedAt }]).provider, "Vivid Seats", "StubHub 200 (about 254 with fees) is not named lowest against Vivid 240");
+{
+  const low = lowestListedPrice([{ provider: "stubhub-international", price: 150, currency: "USD", status: "ok", fetchedAt }, { provider: "vivid-seats", price: 240, currency: "USD", status: "ok", fetchedAt }]);
+  assert.ok(low.provider === "StubHub International" && low.before_fees === true && low.amount === 150, "StubHub still named when lowest with fees allowed for, flagged before_fees");
+}
+assert.equal(lowestListedPrice([{ provider: "vivid-seats", price: 100, currency: "USD", status: "ok", fetchedAt }]).before_fees, undefined, "no flag for other sellers");
 assert.deepEqual(sellingSoonLinks(candidates, new Map([["a2", lowestListedPrice([{ provider: "vivid-seats", price: 306, currency: "USD", status: "ok", fetchedAt }])]]), 8, now)[0].lowest.provider, "Vivid Seats");
 
 // Fail-open: no database, a failing database or an empty list gives [].

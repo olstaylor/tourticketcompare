@@ -378,6 +378,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2702202000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv178Z_pGkRPyrnn",
@@ -394,7 +401,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373879",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-chicago-tickets-2-20-2027/event/107682785"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-chicago-tickets-2-20-2027/event/107682785",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2702202000"
   },
   {
     "id": "tm-intocable-2027-duluth-vvg1zz_pwe5ag0",
@@ -457,6 +465,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2702281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pwE5aG0",
@@ -471,7 +486,8 @@
         "end": "2027-02-22T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373880"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373880",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2702281900"
   },
   {
     "id": "tm-intocable-2027-fresno-g5vyz_pmjs49u",
@@ -541,6 +557,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2703052000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_pMjs49U",
@@ -560,7 +583,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373881",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-fresno-tickets-3-5-2027/event/107682782"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-fresno-tickets-3-5-2027/event/107682782",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2703052000"
   },
   {
     "id": "tm-intocable-2027-inglewood-vv170z_pgkrollqf",
@@ -630,6 +654,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2703062000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_pGkRoLLqF",
@@ -645,7 +676,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373882",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-inglewood-tickets-3-6-2027/event/107682290"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-inglewood-tickets-3-6-2027/event/107682290",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2703062000"
   },
   {
     "id": "tm-intocable-2027-san-jose-g5vyz_pi39fpd",
@@ -715,6 +747,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2703192000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_pi39fPD",
@@ -731,7 +770,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373883",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-san-jose-tickets-3-19-2027/event/107681246"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-san-jose-tickets-3-19-2027/event/107681246",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2703192000"
   },
   {
     "id": "tm-intocable-2027-miami-vvg1vz_pmzxge8",
@@ -801,6 +841,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2706112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_pmzXGE8",
@@ -816,7 +863,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373885",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-miami-tickets-6-11-2027/event/107683784"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-miami-tickets-6-11-2027/event/107683784",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2706112000"
   },
   {
     "id": "tm-intocable-2027-sacramento-g5vyz_pulkwxh",
@@ -886,6 +934,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2708282000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_pUlkWxH",
@@ -905,7 +960,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8373887",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-sacramento-tickets-8-28-2027/event/107683516"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-sacramento-tickets-8-28-2027/event/107683516",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2708282000"
   },
   {
     "id": "tm-intocable-2027-nashville-z7r9jz1aaak0d",
@@ -975,6 +1031,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2702272000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAK0d",
@@ -983,7 +1046,8 @@
     "genre": "World",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381449/Intocable-tickets-Sat-Feb-27-2027-The-Pinnacle-At-Nashville-Yards",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381449",
-    "stubhub_international_url": "https://www.stubhub.ie/intocable-nashville-tickets-2-27-2027/event/107685024"
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-nashville-tickets-2-27-2027/event/107685024",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2702272000"
   },
   {
     "id": "tm-intocable-2027-indio-z7r9jz1aaak07",
@@ -1046,6 +1110,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/intocable-2703202000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAK07",
@@ -1053,6 +1124,7 @@
     "status": "on-sale",
     "genre": "World",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381645/Intocable-tickets-Sat-Mar-20-2027-Fantasy-Springs-Resort-Casino",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381645"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381645",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2703202000"
   }
 ]

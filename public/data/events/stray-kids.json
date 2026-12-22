@@ -67,6 +67,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2705161930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pF4iifZ",
@@ -86,7 +93,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361510/Stray-Kids-tickets-Sun-May-16-2027-Lumen-Field",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361510",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-seattle-tickets-5-16-2027/event/107680736"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-seattle-tickets-5-16-2027/event/107680736",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2705161930"
   },
   {
     "id": "tm-stray-kids-2027-vancouver-1aozk4pgkepqkay",
@@ -246,6 +254,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2705221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_p1sRtgV",
@@ -265,7 +280,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361511/Stray-Kids-tickets-Sat-May-22-2027-Levis-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361511",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-santa-clara-tickets-5-22-2027/event/107680741"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-santa-clara-tickets-5-22-2027/event/107680741",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2705221930"
   },
   {
     "id": "tm-stray-kids-2027-san-diego-vvg1iz_plbqdhe",
@@ -335,6 +351,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2705251930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_pLBQdhE",
@@ -354,7 +377,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361512/Stray-Kids-tickets-Tue-May-25-2027-Petco-Park",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361512",
     "stubhub_international_url": "https://www.stubhub.ie/stray-kids-san-diego-tickets-5-25-2027/event/107681345",
-    "ticket_limit": 4
+    "ticket_limit": 4,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2705251930"
   },
   {
     "id": "tm-stray-kids-2027-inglewood-vvg1iz_4slsivl",
@@ -424,6 +448,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2705291930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4SlsIVl",
@@ -443,7 +474,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361513/Stray-Kids-tickets-Sat-May-29-2027-SoFi-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361513",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-inglewood-tickets-5-29-2027/event/107680300"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-inglewood-tickets-5-29-2027/event/107680300",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2705291930"
   },
   {
     "id": "tm-stray-kids-2027-houston-g5diz_p4wwnf8",
@@ -513,6 +545,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_p4WWnf8",
@@ -531,7 +570,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361515/Stray-Kids-tickets-Sat-Jun-5-2027-Reliant-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361515",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-houston-tickets-6-5-2027/event/107681340"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-houston-tickets-6-5-2027/event/107681340",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706051930"
   },
   {
     "id": "tm-stray-kids-2027-atlanta-vvg1zz_phzq3g7",
@@ -601,6 +641,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706081930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_phZq3g7",
@@ -620,7 +667,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361516/Stray-Kids-tickets-Tue-Jun-8-2027-Mercedes-Benz-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361516",
     "stubhub_international_url": "https://www.stubhub.ie/stray-kids-atlanta-tickets-6-8-2027/event/107680301",
-    "ticket_limit": 4
+    "ticket_limit": 4,
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706081930"
   },
   {
     "id": "tm-stray-kids-2027-miami-vvg1vz_ppnraxv",
@@ -690,6 +738,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_ppNRAxv",
@@ -709,7 +764,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361517/Stray-Kids-tickets-Fri-Jun-11-2027-Hard-Rock-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361517",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-miami-gardens-tickets-6-11-2027/event/107680302"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-miami-gardens-tickets-6-11-2027/event/107680302",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706111930"
   },
   {
     "id": "tm-stray-kids-2027-orlando-1axzk40gkdehatj",
@@ -868,6 +924,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706181930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4NGkdhgI8m",
@@ -887,7 +950,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361519/Stray-Kids-tickets-Fri-Jun-18-2027-Soldier-Field",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361519",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-chicago-tickets-6-18-2027/event/107680744"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-chicago-tickets-6-18-2027/event/107680744",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706181930"
   },
   {
     "id": "tm-stray-kids-2027-toronto-1avzz_4gkdmari8",
@@ -1023,6 +1087,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706291930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_pCNX6a9",
@@ -1041,7 +1112,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361522/Stray-Kids-tickets-Tue-Jun-29-2027-MetLife-Stadium",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361522",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-east-rutherford-tickets-6-29-2027/event/107680746"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-east-rutherford-tickets-6-29-2027/event/107680746",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706291930"
   },
   {
     "id": "tm-stray-kids-2027-munich-z698xzc2z1kazaygz",
@@ -1427,6 +1499,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv167Zk4YjAZAue56a",
@@ -1446,7 +1525,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381019",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381019/Stray-Kids-tickets-Sat-Jun-19-2027-Soldier-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-chicago-tickets-6-19-2027/event/107683978"
+    "stubhub_international_url": "https://www.stubhub.ie/stray-kids-chicago-tickets-6-19-2027/event/107683978",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706191930"
   },
   {
     "id": "tm-stray-kids-2027-munich-z698xzc2z1kb0z0om",
@@ -1678,6 +1758,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706031930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAAPU",
@@ -1688,7 +1775,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361514/Stray-Kids-tickets-Thu-Jun-3-2027-ATT-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/stray-kids-arlington-tickets-6-3-2027/event/107680743",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361514"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361514",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706031930"
   },
   {
     "id": "tm-stray-kids-2027-baltimore-z7r9jz1aaaapm",
@@ -1758,6 +1846,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/stray-kids-2706221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAAPM",
@@ -1768,6 +1863,7 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361521/Stray-Kids-tickets-Tue-Jun-22-2027-MT-Bank-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/stray-kids-baltimore-tickets-6-22-2027/event/107681344",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361521"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361521",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/stray-kids-2706221930"
   }
 ]

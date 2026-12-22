@@ -148,7 +148,7 @@
       "fingerprint_scheme": 2
     },
     "/": {
-      "content_hash": "7f4c98fd5cbf9847",
+      "content_hash": "def19a25d1e8e8de",
       "content_updated_at": "2026-12-22"
     },
     "/compare-concert-ticket-prices": {
@@ -156,8 +156,8 @@
       "content_updated_at": "2026-12-22"
     },
     "/artists": {
-      "content_hash": "f65d76440d98b213",
-      "content_updated_at": "2026-12-14"
+      "content_hash": "b311c0ee426d8be9",
+      "content_updated_at": "2026-12-22"
     },
     "/guides": {
       "content_hash": "49c0deeb71a35dc5",

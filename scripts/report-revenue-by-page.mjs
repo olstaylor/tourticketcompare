@@ -37,11 +37,12 @@ export function buildQuery(since) {
   v.lp visit_landing, v.ref referrer, v.src acquisition_source
 FROM impact_action_ledger l
 LEFT JOIN (
-  SELECT c.click_id,
-    (SELECT MIN(COALESCE(p.landing_path, p.source_path)) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view') lp,
-    (SELECT MIN(p.referrer) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view' AND p.referrer IS NOT NULL) ref,
-    (SELECT MIN(p.acquisition_source) FROM analytics_events p WHERE p.request_key = c.request_key AND p.created_at >= date('${since}', '-3 days') AND p.created_at <= c.created_at AND p.event_name = 'page_view' AND p.acquisition_source IN ('ai_assistant','organic_search','social','referral')) src
-  FROM analytics_events c WHERE c.event_name = 'outbound_click' AND c.click_id IS NOT NULL AND c.created_at >= date('${since}', '-3 days') AND c.click_id IN (SELECT click_id FROM impact_action_ledger WHERE event_date >= '${since}') GROUP BY c.click_id
+  SELECT c.click_id, pv.lp, pv.ref, pv.src FROM (
+    SELECT c0.click_id, c0.request_key, c0.created_at,
+      (SELECT p.id FROM analytics_events p WHERE p.request_key = c0.request_key AND p.created_at >= date('${since}', '-30 days') AND p.created_at <= c0.created_at AND p.event_name = 'page_view' ORDER BY (p.acquisition_source IS NULL), p.created_at DESC LIMIT 1) pid
+    FROM analytics_events c0 WHERE c0.event_name = 'outbound_click' AND c0.click_id IS NOT NULL AND c0.created_at >= date('${since}', '-30 days') AND c0.click_id IN (SELECT click_id FROM impact_action_ledger WHERE event_date >= '${since}') GROUP BY c0.click_id
+  ) c
+  LEFT JOIN (SELECT id, COALESCE(landing_path, source_path) lp, referrer ref, CASE WHEN acquisition_source IN ('ai_assistant','organic_search','social','referral') THEN acquisition_source END src FROM analytics_events) pv ON pv.id = c.pid
 ) v ON v.click_id = l.click_id
 WHERE l.event_date >= '${since}'
 ORDER BY l.event_date, l.action_id`;
@@ -78,16 +79,16 @@ export function renderPageTypes(clickRows, orders, since) {
 export function buildAiQuery(since) {
   assert.match(since, ISO_DAY);
   return `WITH ai AS (
-  SELECT request_key FROM analytics_events
+  SELECT request_key, MIN(created_at) first_ai FROM analytics_events
   WHERE event_name = 'page_view' AND acquisition_source = 'ai_assistant' AND created_at >= '${since}' GROUP BY request_key),
 clk AS (
-  SELECT DISTINCT request_key, click_id FROM analytics_events
-  WHERE event_name = 'outbound_click' AND created_at >= '${since}' AND request_key IN (SELECT request_key FROM ai))
+  SELECT DISTINCT c.request_key, c.click_id FROM analytics_events c JOIN ai ON ai.request_key = c.request_key
+  WHERE c.event_name = 'outbound_click' AND c.created_at >= ai.first_ai)
 SELECT (SELECT COUNT(*) FROM ai) visitors,
   COUNT(DISTINCT clk.request_key) clickers,
-  COUNT(DISTINCT l.action_id) orders,
-  ROUND(COALESCE(SUM(CASE WHEN l.state = 'PENDING' THEN l.payout END), 0), 2) pending_gbp,
-  ROUND(COALESCE(SUM(CASE WHEN l.state = 'APPROVED' THEN l.payout END), 0), 2) locked_gbp
+  COUNT(DISTINCT CASE WHEN l.currency IS NULL OR l.currency = 'GBP' THEN l.action_id END) orders,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'PENDING' AND (l.currency IS NULL OR l.currency = 'GBP') THEN l.payout END), 0), 2) pending_gbp,
+  ROUND(COALESCE(SUM(CASE WHEN l.state = 'APPROVED' AND (l.currency IS NULL OR l.currency = 'GBP') THEN l.payout END), 0), 2) locked_gbp
 FROM clk LEFT JOIN impact_action_ledger l ON l.click_id = clk.click_id`;
 }
 

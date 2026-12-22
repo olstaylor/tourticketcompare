@@ -291,19 +291,19 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/8:00 PM local time/.test(text(mainOf(page.html))), "the page states the local start time");
   assert(/About prices, seller order/.test(page.html), "the money disclosure sits with the buttons");
   // Answer-first lead: who, where, when and the linked sites, directly under the title, said once.
-  const lead = text(meta(page.html, /<\/h1>(<p class="lead"[^>]*>[\s\S]*?<\/p>)/));
-  assert(/Listed start time: 8:00 PM local time\./.test(lead), `the lead states local time (got ${lead})`);
+  const lead = text(meta(page.html, /<\/h1>(<ul class="event-meta"[^>]*>[\s\S]*?<\/ul>)/));
+  assert(/8:00 PM local time/.test(lead), `the lead states local time (got ${lead})`);
   assert(!/plays Fixture Arena/.test(lead), "the lead does not repeat the title's venue and date");
   // Buyer-journey trim (2026-12-21): no five-tile glance block repeating the title and price, the way back to the
-  // other dates sits under the seller list, and details/price notes are folded into the closed group.
+  // other dates is the pill row under the title, and details/price notes are folded into the closed group.
   assert(!/class="glance/.test(page.html), "no glance tile block repeats the title, date and price");
-  assert(mainOf(page.html).indexOf("event-other-dates") > mainOf(page.html).indexOf(`id="eventTicketsTitle"`) && mainOf(page.html).indexOf("event-other-dates") < mainOf(page.html).indexOf("event-price-sentence"), "the link to the artist's other dates sits right under the seller list");
+  assert(mainOf(page.html).indexOf("aria-label=\"Related pages\"") > mainOf(page.html).indexOf("</h1>") && mainOf(page.html).indexOf("aria-label=\"Related pages\"") < mainOf(page.html).indexOf("eventAnswerTitle"), "the links to the artist's other dates sit under the title, above the price answer");
   assert(/<details[^>]*>[\s\S]*?<summary[^>]*>[^<]*Event details[^<]*<\/summary>[\s\S]*eventFactsTitle/.test(mainOf(page.html)) || mainOf(page.html).indexOf("eventFactsTitle") > mainOf(page.html).indexOf("Price notes, event details"), "event details sit inside the folded group");
   // Revenue-per-visitor test 1 (2026-10-23): the cheapest listed price as a
   // button right under the lead, above the card, with its own cta_location.
   const answer = meta(page.html, /(<section[^>]*aria-labelledby="eventAnswerTitle"[\s\S]*?<\/section>)/);
   assert(answer && mainOf(page.html).indexOf("eventAnswerTitle") < mainOf(page.html).indexOf(`id="eventTicketsTitle"`), "a priced date opens with its cheapest-price answer, above the card");
-  assert(/Cheapest listed price for this date/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
+  assert(/Lowest listed price/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
   const sentence = meta(page.html, /(<p class="lead event-price-sentence"[\s\S]*?<\/p>)/);
   assert(sentence && /lowest listed starting price we have is USD\s+182/.test(text(sentence)) && /Vivid Seats/.test(text(sentence)) && /checked .* UTC/.test(text(sentence)) && !/cheapest|save/i.test(text(sentence)), `a priced date states one dated, attributed price in plain words (got ${text(sentence || "").slice(0, 200)})`);
   assert(mainOf(page.html).indexOf("event-price-sentence") > mainOf(page.html).indexOf("eventAnswerTitle"), "the plain price sentence sits under the seller buttons, not above them");
@@ -337,6 +337,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/From USD\s+182 on Vivid Seats, checked Aug 9, 2026, 9:00 AM UTC/.test(prices), `the cheapest listed price matches the button, counts the sites and states its capture time (got ${prices.slice(0, 200)})`);
   assert(!/\bnow:/.test(prices), "a cached price is never labelled as current");
   assert(/30-day low USD\s+150 · Vivid Seats/.test(prices), "the recorded 30-day low is stated");
+  assert(/<ul class="event-meta" data-event-meta>[\s\S]*?<li>30-day low USD\s+150 · Vivid Seats/.test(page.html), "the one-line header under the title carries the same dated 30-day low");
   assert(text(parent.html).includes("30-day low USD 150 · Vivid Seats"), "the parent price answer states the same low");
   assert(/Latest price change: Vivid Seats down USD\s+18: was USD\s+200 on/.test(prices), "the latest recorded move is stated");
 

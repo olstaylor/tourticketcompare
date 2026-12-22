@@ -91632,7 +91632,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pink-martini-ft-lauderdale-florida-01-17-2027/event/0D00649CD8F15C3E",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -91692,6 +91692,11 @@
         "name": "TD Bank Visa® Credit Card Offer",
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-01-18T00:00:00Z"
+      },
+      {
+        "name": "NYE BOGO",
+        "start": "2026-12-28T15:00:00Z",
+        "end": "2027-01-04T03:00:00Z"
       }
     ],
     "ticket_limit": 9,
@@ -198527,7 +198532,7 @@
     "id": "tm-latto-2026-boston-z7r9jz1aae_7z",
     "artist_slug": "latto",
     "artist_name": "Latto",
-    "event_name": "Latto - Ages 21+",
+    "event_name": "Latto",
     "city": "Boston",
     "country": "United States Of America",
     "venue": "Roadrunner-Boston",
@@ -198539,7 +198544,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_7z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-22",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -198574,7 +198579,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe_7z",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketmaster_status_code": "cancelled"
   },
   {
     "id": "tm-death-cab-for-cutie-2027-dallas-z7r9jz1aavuug",
@@ -353158,7 +353164,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/tash-sultana-dublin-11-03-2027/event/18006313EF7B833E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -353210,7 +353216,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8324659",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8324659/Tash-Sultana-tickets-Thu-Mar-11-2027-3Arena-Dublin",
-    "ticketmaster_status_code": "rescheduled",
+    "ticketmaster_status_code": "cancelled",
     "organizer_names": [
       "SINGULAR ARTISTS",
       "AMPHITHEATRE IRELAND"
@@ -406036,7 +406042,7 @@
     "vividseats_url": "https://www.vividseats.com/sam-fender-tickets-new-york-radio-city-music-hall-4-22-2027--concerts-alternative/production/7863246",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sam-fender-north-america-tour-27-new-york-new-york-04-22-2027/event/3C00656ABE8B30D1",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -406100,11 +406106,6 @@
     ],
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-11-19T15:00:00Z",
-        "end": "2026-12-21T15:00:00Z"
-      },
       {
         "name": "Chase Cardholder Preferred",
         "start": "2026-11-19T15:00:00Z",
@@ -425138,7 +425139,7 @@
     "vividseats_url": "https://www.vividseats.com/santana-tickets-new-york-radio-city-music-hall-4-6-2027/production/7886357",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/santana-planet-of-free-will-global-new-york-new-york-04-06-2027/event/3C006567A2DA2C52",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -425200,11 +425201,6 @@
     ],
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-11-20T15:00:00Z",
-        "end": "2026-12-21T15:00:00Z"
-      },
       {
         "name": "VIP Packages",
         "start": "2026-11-20T15:00:00Z",
@@ -463235,7 +463231,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -463271,7 +463267,14 @@
     "ticketmaster_discovery_event_id": "G5vzZ_p3wvSzt",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T17:00:00Z",
+        "end": "2026-12-27T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",
@@ -465705,7 +465708,7 @@
     "vividseats_url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-reading-pennsylvania-03-24-2027/event/0200654D98D06A2D",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -465761,7 +465764,14 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 6,
-    "genre": "Latin"
+    "genre": "Latin",
+    "presales": [
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-21T13:16:00Z",
+        "end": "2027-01-06T04:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-fonseca-2027-new-york-g5dyz_fjroefm",
@@ -497365,7 +497375,7 @@
     "city": "Madrid",
     "country": "Spain",
     "venue": "Movistar Arena",
-    "datetime_iso": "2027-07-22T18:00:00Z",
+    "datetime_iso": "2027-07-22T18:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "155569929",
     "ticketmaster_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
@@ -497373,7 +497383,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -497408,8 +497418,7 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1kA44t0t",
     "timezone": "Europe/Madrid",
-    "status": "announced",
-    "public_onsale_at": "2026-12-21T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Éxito en Vena, A.I.E"
     ],
@@ -498103,7 +498112,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-orlando-hard-rock-live---orlando-4-2-2027/production/8070403",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-orlando-florida-04-02-2027/event/2200659001C6952C",
-    "last_verified_at": "2026-12-19",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -498145,8 +498154,7 @@
     },
     "ticketmaster_discovery_event_id": "16eFZ__ZvG7stfi",
     "timezone": "America/New_York",
-    "status": "announced",
-    "public_onsale_at": "2026-12-21T16:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -500629,7 +500637,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk3_-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-22",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -500664,6 +500672,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk3_-",
     "timezone": "America/Indiana/Indianapolis",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Hip-Hop/Rap"
   }
 ]

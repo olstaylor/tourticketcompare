@@ -54,4 +54,18 @@ const venueShows = deriveVenues(fixture, { now: NOW }).flatMap((venue) => venue.
 assert(cityShows.every((show) => show.id !== "fixture-past"), "city lists drop the past date with the same predicate");
 assert(venueShows.every((show) => show.id !== "fixture-past"), "venue lists drop the past date with the same predicate");
 
+// Regression (2026-12-22): the hub artist tiles counted with the default 500
+// limit, i.e. only the soonest 500 shows site-wide, so later artists were
+// undercounted (Olivia Rodrigo 11 vs 41). 600 earlier shows must not hide the
+// 5 later ones.
+const clone = (ev, n, slug, name, day) => ({ ...ev, id: `fixture-${slug}-${n}`, artist_slug: slug, artist_name: name, dateTimeISO: `2099-01-${String(day).padStart(2, "0")}T19:00:00Z`, datetime_iso: `2099-01-${String(day).padStart(2, "0")}T19:00:00Z` });
+const bigFixture = [
+  ...Array.from({ length: 600 }, (_, n) => clone(raw[1], n, "early-act", "Early Act", 1)),
+  ...Array.from({ length: 5 }, (_, n) => clone(raw[1], n, "late-act", "Late Act", 20))
+];
+const hubCatalog = { artists: [{ slug: "early-act", name: "Early Act" }, { slug: "late-act", name: "Late Act" }] };
+const tiles = pathModule.renderComparisonHubArtistCards(hubCatalog, bigFixture);
+assert(tiles.includes("600 upcoming shows"), "the hub counts all 600 early shows");
+assert(tiles.includes("5 upcoming shows"), "the hub counts the 5 later shows past the 500th");
+
 console.log(`upcoming-shows: ${passed} assertions passed`);

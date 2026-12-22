@@ -177,7 +177,7 @@ function personSchema(origin) {
 // Bylines credit the site. The visible byline and every Article/BlogPosting/
 // HowTo `author` name the Organization node baseSchema emits on every page, so
 // the @id always resolves inside the document it appears in.
-const SITE_BYLINE_NAME = "TourTicketCompare";
+const SITE_BYLINE_NAME = "Tour Ticket Compare";
 function siteBylineHtml() {
   return `By ${anchor(SITE_BYLINE_NAME, "/about", "text-link")}`;
 }
@@ -235,7 +235,7 @@ const HOME_STEPS = [
 const ARTISTS_INDEX_LEAD = "Choose an artist, then pick the date you want to compare ticket prices for.";
 const ARTISTS_INDEX_NOTE = "Coverage varies by artist and region.";
 const HOW_IT_WORKS_LEAD =
-  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. TourTicketCompare is independent and doesn't sell tickets.";
+  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. Tour Ticket Compare is independent and doesn't sell tickets.";
 // <<< site-proposition <<<
 
 const RESERVED_PREFIXES = ["/api/", "/data/", "/admin/"];
@@ -706,7 +706,7 @@ async function resolveRoute(pathname, env) {
       ...(GUIDE_UPCOMING_ARTIST_PATHS.has(path) ? { artistsMeta: await loadArtistsMeta(env) } : {}),
       breadcrumb: [
         { name: "Guides", path: "/guides" },
-        { name: guide.title.replace(" | TourTicketCompare", ""), path }
+        { name: guide.title.replace(" | Tour Ticket Compare", ""), path }
       ]
     };
   }
@@ -728,10 +728,10 @@ async function resolveRoute(pathname, env) {
         type: "blog-index",
         path,
         indexable: blogIndexIndexable(posts),
-        title: "Ticket Research Blog | TourTicketCompare",
+        title: "Ticket Research Blog | Tour Ticket Compare",
         description: hasPosts
           ? "Notes from an independent ticket research site: how links get verified, what a price snapshot means, and what gets published or withheld and why."
-          : "No posts are published on the TourTicketCompare blog right now. The ticket buying guides cover the practical research questions in the meantime.",
+          : "No posts are published on the Tour Ticket Compare blog right now. The ticket buying guides cover the practical research questions in the meantime.",
         posts,
         tags,
         breadcrumb: [{ name: "Blog", path: BLOG_INDEX_PATH }]
@@ -746,10 +746,10 @@ async function resolveRoute(pathname, env) {
         type: "blog-tag",
         path,
         indexable: tag.indexable,
-        title: fitTitleToBudget([`${tag.label} | TourTicketCompare Blog`, `${tag.label} | TourTicketCompare`, tag.label]),
+        title: fitTitleToBudget([`${tag.label} | Tour Ticket Compare Blog`, `${tag.label} | Tour Ticket Compare`, tag.label]),
         description: fitMetaDescription(
-          `Every TourTicketCompare blog post tagged ${tag.label.toLowerCase()}: ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"} on how this site verifies links, reports prices, and decides what to publish.`,
-          `TourTicketCompare blog posts tagged ${tag.label.toLowerCase()} — ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"}.`
+          `Every Tour Ticket Compare blog post tagged ${tag.label.toLowerCase()}: ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"} on how this site verifies links, reports prices, and decides what to publish.`,
+          `Tour Ticket Compare blog posts tagged ${tag.label.toLowerCase()} — ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"}.`
         ),
         tag,
         posts,
@@ -795,7 +795,7 @@ async function resolveRoute(pathname, env) {
       type: "onsale-calendar",
       path,
       indexable: calendar.indexable,
-      title: "Concert Tickets On Sale This Week | TourTicketCompare",
+      title: "Concert Tickets On Sale This Week | Tour Ticket Compare",
       description:
         "Upcoming public on-sale dates and times from Ticketmaster for tracked concert tours, plus dates that went on sale in the last week.",
       calendar,
@@ -828,7 +828,7 @@ async function resolveRoute(pathname, env) {
       type: "tours-hub",
       path,
       indexable: hub.indexable,
-      title: `${TOURS_HUB_YEAR} World Tours and Concert Dates | TourTicketCompare`,
+      title: `${TOURS_HUB_YEAR} World Tours and Concert Dates | Tour Ticket Compare`,
       description: `Every tracked artist with ${TOURS_HUB_YEAR} tour dates, with how many dates, cities and months each tour covers. Open an artist for every date and its checked ticket links.`,
       hub,
       breadcrumb: [{ name: `${TOURS_HUB_YEAR} tours`, path }]
@@ -844,7 +844,7 @@ async function resolveRoute(pathname, env) {
       type: "rumoured-tours",
       path,
       indexable: rumoured.indexable,
-      title: `Rumoured ${TOURS_HUB_YEAR} Tours (Unconfirmed) | TourTicketCompare`,
+      title: `Rumoured ${TOURS_HUB_YEAR} Tours (Unconfirmed) | Tour Ticket Compare`,
       description: `Artists rumoured to be planning a ${TOURS_HUB_YEAR} tour, each with the report it comes from. None of these tours is confirmed, and there are no dates or tickets yet.`,
       rumoured,
       breadcrumb: [{ name: `${TOURS_HUB_YEAR} tours`, path: TOURS_HUB_PATH }, { name: "Rumoured", path }]
@@ -864,7 +864,7 @@ async function resolveRoute(pathname, env) {
       type: "worth-waiting",
       path,
       indexable: worth.indexable,
-      title: "Is It Worth Waiting to Buy Tickets? | TourTicketCompare",
+      title: "Is It Worth Waiting to Buy Tickets? | Tour Ticket Compare",
       description: "How often resale ticket prices fell after a tour's first recorded day, and which US tours have seen listed prices fall or rise lately. Counts, not a forecast.",
       worth,
       breadcrumb: [{ name: "Is it worth waiting?", path }]
@@ -878,7 +878,7 @@ async function resolveRoute(pathname, env) {
       type: "my-shows",
       path,
       indexable: false,
-      title: "My Saved Shows | TourTicketCompare",
+      title: "My Saved Shows | Tour Ticket Compare",
       description: "Concert dates you saved on this device, with the current lowest listed price next to the price recorded when you saved them.",
       breadcrumb: [{ name: "My shows", path }]
     };
@@ -900,7 +900,7 @@ async function resolveRoute(pathname, env) {
       type: "price-movers",
       path,
       indexable: movers.indexable,
-      title: "Concert Ticket Price Drops This Week | TourTicketCompare",
+      title: "Concert Ticket Price Drops This Week | Tour Ticket Compare",
       description: "Shows where a ticket site's lowest listed price has fallen over the last week, with both prices, the site and when it was checked. Not a forecast.",
       movers,
       lastMinute,
@@ -916,7 +916,7 @@ async function resolveRoute(pathname, env) {
       type: "this-week-tickets",
       path,
       indexable: TICKETS_THIS_WEEK_INDEXABLE,
-      title: "US Concert Tickets This Week: Listed Prices | TourTicketCompare",
+      title: "US Concert Tickets This Week: Listed Prices | Tour Ticket Compare",
       description: "US concerts in the next 7 days where at least two ticket sites have a listed price, with each price, when it was checked and where to open each site. Listed prices, not checkout totals.",
       breadcrumb: [{ name: "Tickets this week", path }]
     };
@@ -948,7 +948,7 @@ async function resolveRoute(pathname, env) {
         type: "cities-index",
         path,
         indexable: true,
-        title: "Concerts by City | Upcoming Tour Dates | TourTicketCompare",
+        title: "Concerts by City | Upcoming Tour Dates | Tour Ticket Compare",
         description:
           "Browse cities with multiple upcoming tracked concerts across major artists, then open a city to match the artist, venue, date, and checked ticket options.",
         cities,
@@ -1053,7 +1053,7 @@ async function resolveRoute(pathname, env) {
         type: "venues-index",
         path,
         indexable: true,
-        title: "Concert Venues & Upcoming Tour Dates | TourTicketCompare",
+        title: "Concert Venues & Upcoming Tour Dates | Tour Ticket Compare",
         description:
           "Browse concert venues and the upcoming tracked tour dates at each, with links to verified artist ticket pages and approved price snapshots where available.",
         venues,
@@ -1399,7 +1399,7 @@ async function resolveRoute(pathname, env) {
       type: "tour",
       path,
       indexable: tour.verified === true,
-      title: tour.seo_title || `${tour.tour_name} Tickets | TourTicketCompare`,
+      title: tour.seo_title || `${tour.tour_name} Tickets | Tour Ticket Compare`,
       description: tour.meta_description || `Verified ticket information for ${tour.tour_name} by ${artist.name}.`,
       artist,
       tour,
@@ -1433,8 +1433,8 @@ function baseSchema(origin) {
     {
       "@type": "Organization",
       "@id": organizationId,
-      name: "TourTicketCompare",
-      alternateName: "Tour Ticket Compare",
+      name: "Tour Ticket Compare",
+      alternateName: "TourTicketCompare",
       url: `${origin}/`,
       description: "Independent ticket research for major live music tours with verified links and timestamped listed prices where available.",
       email: "hello@tourticketcompare.com",
@@ -1460,8 +1460,8 @@ function baseSchema(origin) {
     {
       "@type": "WebSite",
       "@id": websiteId,
-      name: "TourTicketCompare",
-      alternateName: "Tour Ticket Compare",
+      name: "Tour Ticket Compare",
+      alternateName: "TourTicketCompare",
       url: `${origin}/`,
       publisher: { "@id": organizationId },
       inLanguage: "en",
@@ -1497,8 +1497,8 @@ function guideFaqEntries(guideEntry) {
 // FAQPage JSON-LD. Site policy only: no figure, provider claim or date that
 // could go stale.
 const HOME_FAQ = [
-  ["Is TourTicketCompare official?", "No. TourTicketCompare is independent and unofficial, and isn't connected to any artist, venue or promoter."],
-  ["Does TourTicketCompare sell tickets?", "No. You buy on the ticket site itself. The site links to the official sale where it can verify one, and to approved resale sites for the same date."],
+  ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial, and isn't connected to any artist, venue or promoter."],
+  ["Does Tour Ticket Compare sell tickets?", "No. You buy on the ticket site itself. The site links to the official sale where it can verify one, and to approved resale sites for the same date."],
   ["How does the site make money?", "Some ticket links earn a commission if you buy, at no extra cost to you. The affiliate disclosure explains how it works."],
   ["Are the prices shown final?", "No. Each price is a ticket site's listed price for one date at the time shown. Fees, taxes, delivery and the final total are set at the ticket site's checkout."]
 ];
@@ -1519,7 +1519,7 @@ function faqPageSchema(questions) {
 
 function faqSchema(route) {
   return faqPageSchema([
-    ["Is TourTicketCompare official?", "No. TourTicketCompare is independent and unofficial."],
+    ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial."],
     ["Does the site sell tickets directly?", "No. Ticket buying happens on the external provider site."],
     ["Why are some ticket buttons missing?", "Ticket buttons are hidden until the destination can be verified."],
     ["Can final prices change?", "Yes. External ticketing sites set their own prices, fees, availability, and checkout terms."]
@@ -1977,7 +1977,7 @@ function articleSchema(route, origin, guideEntry = {}) {
   return {
     "@type": "Article",
     "@id": `${origin}${route.path}#article`,
-    headline: route.title.replace(" | TourTicketCompare", ""),
+    headline: route.title.replace(" | Tour Ticket Compare", ""),
     description: route.description,
     mainEntityOfPage: `${origin}${route.path}`,
     url: `${origin}${route.path}`,
@@ -2089,10 +2089,10 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       "@type": route.type === "blog-index" ? "Blog" : "CollectionPage",
       "@id": `${origin}${route.path}#webpage`,
       url: `${origin}${route.path}`,
-      // Not route.title.replace(" | TourTicketCompare", ""): a tag title ends
-      // " | TourTicketCompare Blog", so that replace would leave "<Tag> Blog".
+      // Not route.title.replace(" | Tour Ticket Compare", ""): a tag title ends
+      // " | Tour Ticket Compare Blog", so that replace would leave "<Tag> Blog".
       // The visible H1 is the correct name for both page types.
-      name: route.type === "blog-tag" ? route.tag.label : "TourTicketCompare blog",
+      name: route.type === "blog-tag" ? route.tag.label : "Tour Ticket Compare blog",
       description: route.description,
       inLanguage: "en",
       dateModified: listed.map((post) => post.dateModified).sort().at(-1) || undefined,
@@ -2118,7 +2118,7 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       url: `${origin}${route.path}`,
       name: route.title,
       description: route.description,
-      isPartOf: { "@type": "WebSite", url: `${origin}/`, name: "TourTicketCompare" }
+      isPartOf: { "@type": "WebSite", url: `${origin}/`, name: "Tour Ticket Compare" }
     });
     graph.push(faqPageSchema(comparisonHubFaqEntries()));
     graph.push(...comparisonHubItemListSchema(route, origin, catalog, events));
@@ -4597,7 +4597,7 @@ function renderPriceGuideBody(route, events, env) {
   // a link back. It describes what the data is; it adds no new claim.
   const citeHtml = `<section class="nested-panel" aria-labelledby="priceGuideCiteTitle"><h2 id="priceGuideCiteTitle">Quoting these prices</h2><p>${escapeHtml(
     `You're welcome to quote these figures. They are the lowest listed resale prices for each ${artist.name} date, as shown on the ticket sites named above at the time given. They aren't prices people paid or checkout totals. Please credit and link this page:`
-  )}</p><p><code>${escapeHtml(`Source: TourTicketCompare, ${artist.name} ticket prices, ${canonicalOrigin("")}${route.path}`)}</code></p></section>`;
+  )}</p><p><code>${escapeHtml(`Source: Tour Ticket Compare, ${artist.name} ticket prices, ${canonicalOrigin("")}${route.path}`)}</code></p></section>`;
   const relatedHtml = `<section class="nested-panel" aria-labelledby="priceGuideRelatedTitle"><h2 id="priceGuideRelatedTitle">More on ${escapeHtml(
     artist.name
   )} tickets</h2><ul class="guide-link-list"><li>${anchor(`${artist.name} tickets and tour dates`, artistHref)}</li>${cityLinks}${postLinks}${guideLinks}</ul></section>`;
@@ -4783,7 +4783,7 @@ function renderLocationGuideLinks() {
 // commission line and the "About prices, seller order & affiliate links" fold sit
 // directly under the list, as on the show page (2026-12-22, agreed with the
 // coordinator). Wording for the commission line is shared with the show page.
-const LOCATION_COMMISSION_LINE = "TourTicketCompare may earn a commission if you buy through these links.";
+const LOCATION_COMMISSION_LINE = "Tour Ticket Compare may earn a commission if you buy through these links.";
 function renderLocationPriceSummaryHtml() {
   return `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>`;
 }
@@ -5017,7 +5017,7 @@ function renderGuideProviderLinks(route, bodyHtml = "") {
     .slice(0, 6)
     .map(({ path }) => {
       const guide = GUIDE_ROUTES[path];
-      return `<li>${anchor(guide.h1 || guide.title.replace(" | TourTicketCompare", ""), path)}</li>`;
+      return `<li>${anchor(guide.h1 || guide.title.replace(" | Tour Ticket Compare", ""), path)}</li>`;
     })
     .join("");
   if (!items) return "";
@@ -5393,7 +5393,7 @@ function renderComparisonTrustPanel(events = []) {
 
 function comparisonHubFaqEntries() {
   return [
-    ["What is a ticket comparison site?", "It is a place to see your options for one show before you commit to any of them. TourTicketCompare collects ticket links for major tours, checks where each one lands before publishing it, and shows each ticket site's listed-price snapshot, with when it was checked, where the site supplies one. You still buy on the ticket site, and it sets the seats, fees, availability and final total."],
+    ["What is a ticket comparison site?", "It is a place to see your options for one show before you commit to any of them. Tour Ticket Compare collects ticket links for major tours, checks where each one lands before publishing it, and shows each ticket site's listed-price snapshot, with when it was checked, where the site supplies one. You still buy on the ticket site, and it sets the seats, fees, availability and final total."],
     ["What is the best way to compare concert ticket prices?", "Pin down the exact show first: artist, city, venue and date. Comparing anything looser than one date tells you nothing. Then open your options side by side and take each one to the order screen, because that is where the fees land. Check the seat, the ticket type, the delivery timing and any restrictions before you judge the total."],
     ["Why are concert ticket prices different on each site?", "Usually because you are not looking at the same product. One may be a primary ticket from the box office and the other a resale listing priced by whoever is holding it. Seat location, how close the show is, how much stock is left, and where each site adds its fees all move the number too."],
     ["Do resale ticket prices include fees?", "It varies by site and sometimes by event. Some show an all-in price up front, others add service, delivery, tax and handling later in checkout. That is why a headline price is a poor comparison: take both options to the final order screen and compare there."],
@@ -5619,7 +5619,7 @@ function renderBlogProvenance(post) {
   const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${founderPublisherBylineHtml()}` : `By ${escapeHtml(post.author)}`;
   return `<div class="guide-provenance"><p>${byline}${
     dates.length ? ` · ${escapeHtml(dates.join(" · "))}` : ""
-  }</p><p class="disclosure-note">TourTicketCompare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
+  }</p><p class="disclosure-note">Tour Ticket Compare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
     "affiliate disclosure",
     "/affiliate-disclosure",
     "text-link"
@@ -5679,7 +5679,7 @@ function renderBlogPostOnwardLinks(post, posts, catalog) {
     .map((slug) => {
       const guidePath = `/guides/${slug}`;
       const guide = GUIDE_ROUTES[guidePath];
-      return guide ? `<li>${anchor(guide.h1 || guide.title.replace(" | TourTicketCompare", ""), guidePath)}</li>` : "";
+      return guide ? `<li>${anchor(guide.h1 || guide.title.replace(" | Tour Ticket Compare", ""), guidePath)}</li>` : "";
     })
     .filter(Boolean)
     .join("");
@@ -5958,9 +5958,9 @@ function renderVerificationDisclosure(artist, hasShows = true) {
     : `<p><strong>What's checked:</strong> TTC has not verified any upcoming ${escapeHtml(
         artist.name
       )} dates. This does not mean no shows have been announced. A date only goes up once its day, venue and city are confirmed, and a ticket button only once its link opens that exact show.</p>`;
-  return `<section class="nested-panel verification-disclosure" data-artist-trust aria-labelledby="artistProvenance"><h2 id="artistProvenance">How this page is checked</h2><p>${siteBylineHtml()}. TourTicketCompare is independent and unofficial, and is not affiliated with ${escapeHtml(
+  return `<section class="nested-panel verification-disclosure" data-artist-trust aria-labelledby="artistProvenance"><h2 id="artistProvenance">How this page is checked</h2><p>${siteBylineHtml()}. Tour Ticket Compare is independent and unofficial, and is not affiliated with ${escapeHtml(
     artist.name
-  )}, any promoter, or any ticket site.</p>${checkedLine}${verificationLines}<p class="disclosure-note">Some ticket links earn TourTicketCompare a commission. See the ${anchor(
+  )}, any promoter, or any ticket site.</p>${checkedLine}${verificationLines}<p class="disclosure-note">Some ticket links earn Tour Ticket Compare a commission. See the ${anchor(
     "affiliate disclosure",
     "/affiliate-disclosure",
     "text-link"
@@ -6347,9 +6347,9 @@ function presalePageTitle(artist, presales) {
   const year = presalePageYear(presales);
   const lead = presales.windowCount ? `${artist.name} Presale ${year}` : `${artist.name} Presale`;
   return fitTitleToBudget([
-    `${lead}: Times & On-Sale Dates | TourTicketCompare`,
-    `${lead} Times | TourTicketCompare`,
-    `${lead} | TourTicketCompare`,
+    `${lead}: Times & On-Sale Dates | Tour Ticket Compare`,
+    `${lead} Times | Tour Ticket Compare`,
+    `${lead} | Tour Ticket Compare`,
     lead
   ]);
 }
@@ -7013,14 +7013,14 @@ export function renderWorthWaitingBody(route) {
   return `<main id="mainContent"><section class="content-page" aria-labelledby="worthWaitingTitle">${renderBreadcrumbHtml(
     route
   )}<h1 id="worthWaitingTitle">Is it worth waiting for cheaper tickets?</h1><p class="lead">${escapeHtml(
-    "Sometimes. In TourTicketCompare's price records, the lowest resale price fell at about half of shows in a tour's first fortnight and rose at about a quarter, so waiting is a gamble, not a rule. Here is what the records show, with sample sizes."
+    "Sometimes. In Tour Ticket Compare's price records, the lowest resale price fell at about half of shows in a tour's first fortnight and rose at about a quarter, so waiting is a gamble, not a rule. Here is what the records show, with sample sizes."
   )}</p><section class="nested-panel"><h2>What happened after day one</h2><p>${escapeHtml(dayOneSummary(f))} Prices fell about twice as often as they rose, but at roughly half of shows there was no fall.</p><p>${escapeHtml(
-    `Day one here is the first day TourTicketCompare recorded a price (between ${f.firstDayFrom} and ${f.firstDayTo}), not the official on-sale date. Figures as of ${f.asOf}, ${fmt(f.artists)} artists.`
+    `Day one here is the first day Tour Ticket Compare recorded a price (between ${f.firstDayFrom} and ${f.firstDayTo}), not the official on-sale date. Figures as of ${f.asOf}, ${fmt(f.artists)} artists.`
   )} ${anchor("Read the full day-one data", f.blogPath, "text-link")}.</p><p>${escapeHtml(
     `In the last week before a show, the lowest listed price was lower than a week earlier at 57% of ${FINAL_WEEK_FINDING.shows} US shows (${FINAL_WEEK_FINDING.artists} artists, as of ${FINAL_WEEK_FINDING.asOf}).`
   )} ${anchor("Final-week data", FINAL_WEEK_FINDING.blogPath, "text-link")}.</p></section>${table}${collapsedGroupHtml(
     "Limits to keep in mind",
-    `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell lately can rise tomorrow, and nothing here promises a drop.</li><li><strong>It is the lowest listed resale price, not every seat.</strong> A listed price is not a checkout total: fees, delivery and seat location differ by listing and site.</li><li><strong>US shows only.</strong> TourTicketCompare tracks too few shows elsewhere to say anything yet. Each ticket site is compared only with itself.</li><li><strong>Waiting can cost you.</strong> The cheapest seats may sell out, and official tickets at face value are a different market. This page makes no savings claim: the page shows direction and counts, not prices you would have saved.</li><li><strong>Gaps are not signals.</strong> A show with no reading on either day is left out.</li></ul></section>`
+    `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell lately can rise tomorrow, and nothing here promises a drop.</li><li><strong>It is the lowest listed resale price, not every seat.</strong> A listed price is not a checkout total: fees, delivery and seat location differ by listing and site.</li><li><strong>US shows only.</strong> Tour Ticket Compare tracks too few shows elsewhere to say anything yet. Each ticket site is compared only with itself.</li><li><strong>Waiting can cost you.</strong> The cheapest seats may sell out, and official tickets at face value are a different market. This page makes no savings claim: the page shows direction and counts, not prices you would have saved.</li><li><strong>Gaps are not signals.</strong> A show with no reading on either day is left out.</li></ul></section>`
   )}<div class="action-row">${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("When to buy tickets", "/guides/when-is-the-best-time-to-buy-concert-tickets", "button button-secondary")}</div></section></main>`;
 }
 
@@ -8268,7 +8268,7 @@ function eventPageTitle(artistName, venue, city, dateLabel, lifecycle) {
     : [];
   return fitTitleToBudget([
     ...searchOrder,
-    `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets} | TourTicketCompare`,
+    `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets} | Tour Ticket Compare`,
     `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets}`,
     `${artistName} at ${venue} — ${dateLabel}${suffix}${tickets}`,
     `${artistName}, ${city} — ${dateLabel}${suffix}`
@@ -9190,11 +9190,11 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/privacy") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="privacyTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time. If you accept cookies it also records three labels about how your visit began: the browser's navigation type, whether the browser sent a referring page at all, and a rounded count of the pages in the tab's history (1, 2-3 or 4+). No address or identifier is added.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
+    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information Tour Ticket Compare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time. If you accept cookies it also records three labels about how your visit began: the browser's navigation type, whether the browser sent a referring page at all, and a rounded count of the pages in the tab's history (1, 2-3 or 4+). No address or identifier is added.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
       "Google's privacy policy",
       "https://policies.google.com/privacy",
       "text-link"
-    )}, and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies, and Microsoft Clarity, which records how visitors use pages (clicks, scrolling and page layout, with form fields masked) so the site can be improved. If you reject, none of them loads. You can change your choice at any time with &ldquo;Cookie settings&rdquo; at the bottom of every page. TourTicketCompare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited.</p></section><section class="nested-panel"><h2>How the information is used</h2><ul class="check-list"><li>To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.</li><li>To send a weekly email of presales and on-sales coming up, only if you ticked the optional box for it. Every email has a link to unsubscribe from all TourTicketCompare emails.</li><li>To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.</li><li>To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. You get at most two price emails a week, and every email has a link to unsubscribe from all TourTicketCompare emails.</li><li>To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.</li><li>To investigate broken links, incorrect event details, abuse, and technical problems.</li></ul></section><section class="nested-panel"><h2>Who else handles it</h2><ul class="check-list"><li><strong>Cloudflare</strong> hosts the site. It processes every request, including your IP address, to serve and protect the site, and stores the form and measurement records described above.</li><li><strong>Google</strong> receives analytics data through Google Analytics, if you accept cookies.</li><li><strong>Microsoft</strong> receives usage recordings and heatmaps through Microsoft Clarity, if you accept cookies. Form fields are masked. See <a class="text-link" href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft's privacy statement</a>.</li><li><strong>Impact</strong>, an affiliate network, receives a page-impression request from each page you view through its publisher tag, if you accept cookies. Impact also receives the random click ID when you follow a supported affiliate ticket link, independently of whether its publisher tag loads. This is separate from the consent-gated page-impression tag described above. Impact and the ticket site's own privacy notices apply to information they collect after you follow a link.</li><li><strong>Resend</strong>, an email delivery service, receives your email address and the content of the email when the site sends you an artist date alert, a price-drop alert or its confirmation email, or the weekly email you opted into, so that it can deliver it.</li><li><strong>Stay22</strong>, a hotel-search affiliate service, receives your visit if you click a hotel search link in the &ldquo;Plan your concert&rdquo; section of an event page. The link carries the venue, the show date and a campaign label, never your name or email. Stay22 and the booking site it sends you to apply their own privacy notices.</li><li><strong>Ticket sites</strong> receive your visit when you click a ticket button. TourTicketCompare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there.</li></ul></section><section class="nested-panel"><h2>How long it is kept</h2><p>Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule.</p></section><section class="nested-panel"><h2>Your choices and rights</h2><p>You don't need to give an email address to use the site. You can delete your information yourself with the &ldquo;delete the information stored about you&rdquo; link in any email from the site. To have your email address removed another way, to see what the site holds about you, or to correct it, email ${anchor(
+    )}, and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies, and Microsoft Clarity, which records how visitors use pages (clicks, scrolling and page layout, with form fields masked) so the site can be improved. If you reject, none of them loads. You can change your choice at any time with &ldquo;Cookie settings&rdquo; at the bottom of every page. Tour Ticket Compare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited.</p></section><section class="nested-panel"><h2>How the information is used</h2><ul class="check-list"><li>To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.</li><li>To send a weekly email of presales and on-sales coming up, only if you ticked the optional box for it. Every email has a link to unsubscribe from all Tour Ticket Compare emails.</li><li>To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.</li><li>To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. You get at most two price emails a week, and every email has a link to unsubscribe from all Tour Ticket Compare emails.</li><li>To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.</li><li>To investigate broken links, incorrect event details, abuse, and technical problems.</li></ul></section><section class="nested-panel"><h2>Who else handles it</h2><ul class="check-list"><li><strong>Cloudflare</strong> hosts the site. It processes every request, including your IP address, to serve and protect the site, and stores the form and measurement records described above.</li><li><strong>Google</strong> receives analytics data through Google Analytics, if you accept cookies.</li><li><strong>Microsoft</strong> receives usage recordings and heatmaps through Microsoft Clarity, if you accept cookies. Form fields are masked. See <a class="text-link" href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft's privacy statement</a>.</li><li><strong>Impact</strong>, an affiliate network, receives a page-impression request from each page you view through its publisher tag, if you accept cookies. Impact also receives the random click ID when you follow a supported affiliate ticket link, independently of whether its publisher tag loads. This is separate from the consent-gated page-impression tag described above. Impact and the ticket site's own privacy notices apply to information they collect after you follow a link.</li><li><strong>Resend</strong>, an email delivery service, receives your email address and the content of the email when the site sends you an artist date alert, a price-drop alert or its confirmation email, or the weekly email you opted into, so that it can deliver it.</li><li><strong>Stay22</strong>, a hotel-search affiliate service, receives your visit if you click a hotel search link in the &ldquo;Plan your concert&rdquo; section of an event page. The link carries the venue, the show date and a campaign label, never your name or email. Stay22 and the booking site it sends you to apply their own privacy notices.</li><li><strong>Ticket sites</strong> receive your visit when you click a ticket button. Tour Ticket Compare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there.</li></ul></section><section class="nested-panel"><h2>How long it is kept</h2><p>Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule.</p></section><section class="nested-panel"><h2>Your choices and rights</h2><p>You don't need to give an email address to use the site. You can delete your information yourself with the &ldquo;delete the information stored about you&rdquo; link in any email from the site. To have your email address removed another way, to see what the site holds about you, or to correct it, email ${anchor(
       "hello@tourticketcompare.com",
       "mailto:hello@tourticketcompare.com",
       "text-link"
@@ -9207,7 +9207,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "https://ico.org.uk/make-a-complaint/",
       "text-link"
     )}.</p></section><p class="disclosure-note">This is a plain-language policy, not legal advice. It is updated when the site's data practices change.</p><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Contact", "/contact", "button button-secondary")}${anchor(
@@ -9220,7 +9220,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/terms") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="termsTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="termsTitle">Terms of use</h1><p class="lead">These terms set the ground rules for using TourTicketCompare, an independent and unofficial ticket-research site. By using the site you accept them.</p><section class="nested-panel"><h2>What the site provides</h2><p>TourTicketCompare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site.</p></section><section class="nested-panel"><h2>Prices, dates and provider information</h2><p>Prices and other details change. A price shown here is a listed price captured at the time stamped beside it, not a live quote, a promise of availability, or a final checkout total. Before buying, confirm the event, seat details, final price, fees, delivery, refund, transfer and resale terms on the ticket site.</p></section><section class="nested-panel"><h2>Ticket sites and affiliate links</h2><p>Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn TourTicketCompare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ${anchor(
+    )}<h1 id="termsTitle">Terms of use</h1><p class="lead">These terms set the ground rules for using Tour Ticket Compare, an independent and unofficial ticket-research site. By using the site you accept them.</p><section class="nested-panel"><h2>What the site provides</h2><p>Tour Ticket Compare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site.</p></section><section class="nested-panel"><h2>Prices, dates and provider information</h2><p>Prices and other details change. A price shown here is a listed price captured at the time stamped beside it, not a live quote, a promise of availability, or a final checkout total. Before buying, confirm the event, seat details, final price, fees, delivery, refund, transfer and resale terms on the ticket site.</p></section><section class="nested-panel"><h2>Ticket sites and affiliate links</h2><p>Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn Tour Ticket Compare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ${anchor(
       "affiliate disclosure",
       "/affiliate-disclosure",
       "text-link"
@@ -9228,7 +9228,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "privacy policy",
       "/privacy",
       "text-link"
-    )}.</p></section><section class="nested-panel"><h2>Using the site responsibly</h2><ul class="check-list"><li>Use the site lawfully and do not interfere with its operation or security.</li><li>Do not copy, republish, overload, probe, or attempt to bypass access controls on the site or its services.</li><li>Do not treat general guidance as financial, legal, ticketing, or travel advice for your individual circumstances.</li></ul></section><section class="nested-panel"><h2>Content and trademarks</h2><p>The site's text, design and compiled data belong to TourTicketCompare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them.</p></section><section class="nested-panel"><h2>Accuracy and liability</h2><p>Information is checked before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, TourTicketCompare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ${anchor(
+    )}.</p></section><section class="nested-panel"><h2>Using the site responsibly</h2><ul class="check-list"><li>Use the site lawfully and do not interfere with its operation or security.</li><li>Do not copy, republish, overload, probe, or attempt to bypass access controls on the site or its services.</li><li>Do not treat general guidance as financial, legal, ticketing, or travel advice for your individual circumstances.</li></ul></section><section class="nested-panel"><h2>Content and trademarks</h2><p>The site's text, design and compiled data belong to Tour Ticket Compare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them.</p></section><section class="nested-panel"><h2>Accuracy and liability</h2><p>Information is checked before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, Tour Ticket Compare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ${anchor(
       "contact page",
       "/contact",
       "text-link"
@@ -9237,7 +9237,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "mailto:hello@tourticketcompare.com",
       "text-link"
     )}.</p></section><p class="disclosure-note">This is a plain-language policy, not legal advice.</p><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Privacy policy", "/privacy", "button button-secondary")}${anchor(
@@ -9281,7 +9281,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       // Kept word for word, folded below the dates (2026-09-24, owner request).
       `${renderComparisonIntentCards()}${renderProviderChecklistSection()}<section class="nested-panel"><h2>Why the same show costs different amounts</h2><div class="card-grid"><article class="info-card"><h3>Who's selling it</h3><p>A ticket straight from the box office and a resale listing are different products with different rules.</p></article><article class="info-card"><h3>Where you're sitting</h3><p>Section, row, sightline and how close you are to the stage all move the number.</p></article><article class="info-card"><h3>When you look</h3><p>Onsales, extra releases and resale supply all shift in the weeks before a show.</p></article><article class="info-card"><h3>Fees</h3><p>The first number you see is rarely the last. Service, delivery, tax and handling get added later.</p></article></div></section>${renderComparisonTrustPanel(
       events
-    )}<section class="nested-panel"><h2>Ticket sites and sources</h2><p>TourTicketCompare collects checked ticket links and explains how to read them. Use them as a starting point, then confirm the price, fees, seat restrictions, delivery, refunds and event terms on the provider before you pay.</p><p class="disclosure-note">This site doesn't sell tickets, can't guarantee availability, and won't claim one provider is always cheaper.</p><div class="action-row">${anchor(
+    )}<section class="nested-panel"><h2>Ticket sites and sources</h2><p>Tour Ticket Compare collects checked ticket links and explains how to read them. Use them as a starting point, then confirm the price, fees, seat restrictions, delivery, refunds and event terms on the provider before you pay.</p><p class="disclosure-note">This site doesn't sell tickets, can't guarantee availability, and won't claim one provider is always cheaper.</p><div class="action-row">${anchor(
       "How it works",
       "/how-it-works",
       "button button-secondary"
@@ -9322,7 +9322,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         const guide = Object.entries(GUIDE_ROUTES).find(([path]) => path === guidePath);
         if (!guide) return "";
         const [path, guideData] = guide;
-        return `<li>${anchor(guideData.h1 || guideData.title.replace(" | TourTicketCompare", ""), path)}</li>`;
+        return `<li>${anchor(guideData.h1 || guideData.title.replace(" | Tour Ticket Compare", ""), path)}</li>`;
       })
       .filter(Boolean)
       .join("");
@@ -9697,11 +9697,11 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       : "";
     const contentHtml = fullContent
       ? fullContent
-      : `<section class="nested-panel"><h2>What this guide covers</h2><p>This guide explains what to check, red flags to avoid, what to confirm before buying, and what TourTicketCompare does and does not verify. Final prices, fees, availability, delivery, and checkout terms should always be confirmed on the provider site.</p></section>`;
+      : `<section class="nested-panel"><h2>What this guide covers</h2><p>This guide explains what to check, red flags to avoid, what to confirm before buying, and what Tour Ticket Compare does and does not verify. Final prices, fees, availability, delivery, and checkout terms should always be confirmed on the provider site.</p></section>`;
     const providerPairHtml = fullContent && insertAfter >= 0 ? "" : datesHtml;
     return `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | TourTicketCompare", ""))}</h1><p class="lead">${escapeHtml(
+    )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | Tour Ticket Compare", ""))}</h1><p class="lead">${escapeHtml(
       route.description
     )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${contentHtml}${providerPairHtml}${route.guideBuyHtml || ""}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
       guideContent[route.path]?.sources
@@ -9726,7 +9726,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     if (!latest) {
       return `<main id="mainContent"><section class="content-page" aria-labelledby="blogTitle">${renderBreadcrumbHtml(
         route
-      )}<h1 id="blogTitle">TourTicketCompare blog</h1><p class="lead">No posts are published right now. The buying guides cover the practical ticket-research questions in the meantime.</p><section class="nested-panel"><h2>Keep researching</h2><div class="mini-link-grid">${anchor(
+      )}<h1 id="blogTitle">Tour Ticket Compare blog</h1><p class="lead">No posts are published right now. The buying guides cover the practical ticket-research questions in the meantime.</p><section class="nested-panel"><h2>Keep researching</h2><div class="mini-link-grid">${anchor(
         "Ticket buying guides",
         "/guides",
         "mini-link"
@@ -9738,7 +9738,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     }
     return `<main id="mainContent"><section class="content-page" aria-labelledby="blogTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="blogTitle">TourTicketCompare blog</h1><p class="lead">Notes on how this site works: what gets checked before a ticket link goes up, what a price snapshot does and does not claim, and why some pages deliberately say there is nothing to show. Step-by-step buying advice lives in the ${anchor(
+    )}<h1 id="blogTitle">Tour Ticket Compare blog</h1><p class="lead">Notes on how this site works: what gets checked before a ticket link goes up, what a price snapshot does and does not claim, and why some pages deliberately say there is nothing to show. Step-by-step buying advice lives in the ${anchor(
       "buying guides",
       "/guides",
       "text-link"
@@ -9920,7 +9920,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/how-it-works") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="pageTitle">${renderBreadcrumbHtml(route)}<h1 id="pageTitle">How TourTicketCompare works</h1><p class="lead">${HOW_IT_WORKS_LEAD}</p><section class="nested-panel"><h2>1. Find your show</h2><p>Search for an artist, city or venue, then choose the date you want. Check the venue and local date before opening a ticket link.</p><p>${anchor("Browse artists", "/artists")} · ${anchor("Browse cities", "/cities")} · ${anchor("Browse venues", "/venues")}</p></section><section class="nested-panel"><h2>2. Compare ticket options</h2><p>Each date shows links to ticket sites with a checked page for that show. Where a listed price is shown, it names the ticket site and when the price was checked. Prices can change, and the listed amount may exclude fees.</p><p>Ticket sites may offer different sections, rows and ticket types. Compare equivalent seats and quantities before deciding.</p></section><section class="nested-panel"><h2>3. Check the total and buy on the ticket site</h2><p>Ticket buttons open an external site, where you choose your seats and pay. Confirm the final total, fees, delivery timing and refund or transfer terms there.</p><p>TourTicketCompare does not sell tickets or handle orders. For a purchase or refund enquiry, contact the seller named on your confirmation email.</p></section><section class="nested-panel"><h2>How links and prices are checked</h2><p>Event details come from confirmed source records. Ticket buttons are checked against the artist, date and venue. If a destination cannot be confirmed, its button is withheld.</p><p>Listed prices come from the ticket sites' own approved partner feeds and APIs. The site does not scrape pages, estimate prices or type them in by hand.</p><ul class="check-list"><li>Each figure is the lowest listing a ticket site reported for that exact show when it was checked. It is not an average, a live quote or a final checkout total, and it does not mean tickets are still available. The seats behind it may differ from the seats you want, and fees, delivery charges and taxes are often added at checkout.</li><li>Every price names its ticket site and shows when it was captured. A price that has gone out of date is hidden rather than shown.</li><li>Prices appear in the ticket site's own currency and are never converted, so two sites are only set side by side when they list the same show in the same currency.</li><li>Not every ticket site supplies prices for every show. Where there is no usable price, the page says so and still links to the show.</li></ul><p>Refresh schedule: Vivid Seats, TicketNetwork and StubHub International prices are re-checked hourly. A price older than 24 hours is hidden. Event dates, venues and times are re-checked against Ticketmaster nightly. Last reviewed 21 November 2026.</p><p>Spotted a price that looks wrong? ${anchor("Report it on the contact page", "/contact", "text-link")} with the page and ticket site.</p></section><section class="nested-panel"><h2>How the site earns money</h2><p>Some ticket links earn TourTicketCompare a commission if you buy, at no extra cost to you. Affiliate links appear before the unpaid Ticketmaster link; this order is not a price ranking. A link must pass the same checks whether it earns a commission or not.</p><p>${anchor("Read the affiliate disclosure", "/affiliate-disclosure")}</p></section><section class="nested-panel faq-panel"><h2>FAQ</h2><details><summary>Is TourTicketCompare official?</summary><p>No — it's independent, and not connected to any artist, venue, promoter, or ticket seller.</p></details><details><summary>Can I buy tickets here?</summary><p>No. You buy on the ticket site itself; this site just points you to it.</p></details><details><summary>Why does one show have buttons and another doesn't?</summary><p>Because that link's destination hasn't been confirmed yet. Showing nothing is better than sending you somewhere wrong.</p></details><details><summary>Will the price change?</summary><p>It can. The ticket site sets its own prices, fees, availability and terms, and they move.</p></details></section><div class="action-row">${anchor("Find your show", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="pageTitle">${renderBreadcrumbHtml(route)}<h1 id="pageTitle">How Tour Ticket Compare works</h1><p class="lead">${HOW_IT_WORKS_LEAD}</p><section class="nested-panel"><h2>1. Find your show</h2><p>Search for an artist, city or venue, then choose the date you want. Check the venue and local date before opening a ticket link.</p><p>${anchor("Browse artists", "/artists")} · ${anchor("Browse cities", "/cities")} · ${anchor("Browse venues", "/venues")}</p></section><section class="nested-panel"><h2>2. Compare ticket options</h2><p>Each date shows links to ticket sites with a checked page for that show. Where a listed price is shown, it names the ticket site and when the price was checked. Prices can change, and the listed amount may exclude fees.</p><p>Ticket sites may offer different sections, rows and ticket types. Compare equivalent seats and quantities before deciding.</p></section><section class="nested-panel"><h2>3. Check the total and buy on the ticket site</h2><p>Ticket buttons open an external site, where you choose your seats and pay. Confirm the final total, fees, delivery timing and refund or transfer terms there.</p><p>Tour Ticket Compare does not sell tickets or handle orders. For a purchase or refund enquiry, contact the seller named on your confirmation email.</p></section><section class="nested-panel"><h2>How links and prices are checked</h2><p>Event details come from confirmed source records. Ticket buttons are checked against the artist, date and venue. If a destination cannot be confirmed, its button is withheld.</p><p>Listed prices come from the ticket sites' own approved partner feeds and APIs. The site does not scrape pages, estimate prices or type them in by hand.</p><ul class="check-list"><li>Each figure is the lowest listing a ticket site reported for that exact show when it was checked. It is not an average, a live quote or a final checkout total, and it does not mean tickets are still available. The seats behind it may differ from the seats you want, and fees, delivery charges and taxes are often added at checkout.</li><li>Every price names its ticket site and shows when it was captured. A price that has gone out of date is hidden rather than shown.</li><li>Prices appear in the ticket site's own currency and are never converted, so two sites are only set side by side when they list the same show in the same currency.</li><li>Not every ticket site supplies prices for every show. Where there is no usable price, the page says so and still links to the show.</li></ul><p>Refresh schedule: Vivid Seats, TicketNetwork and StubHub International prices are re-checked hourly. A price older than 24 hours is hidden. Event dates, venues and times are re-checked against Ticketmaster nightly. Last reviewed 21 November 2026.</p><p>Spotted a price that looks wrong? ${anchor("Report it on the contact page", "/contact", "text-link")} with the page and ticket site.</p></section><section class="nested-panel"><h2>How the site earns money</h2><p>Some ticket links earn Tour Ticket Compare a commission if you buy, at no extra cost to you. Affiliate links appear before the unpaid Ticketmaster link; this order is not a price ranking. A link must pass the same checks whether it earns a commission or not.</p><p>${anchor("Read the affiliate disclosure", "/affiliate-disclosure")}</p></section><section class="nested-panel faq-panel"><h2>FAQ</h2><details><summary>Is Tour Ticket Compare official?</summary><p>No — it's independent, and not connected to any artist, venue, promoter, or ticket seller.</p></details><details><summary>Can I buy tickets here?</summary><p>No. You buy on the ticket site itself; this site just points you to it.</p></details><details><summary>Why does one show have buttons and another doesn't?</summary><p>Because that link's destination hasn't been confirmed yet. Showing nothing is better than sending you somewhere wrong.</p></details><details><summary>Will the price change?</summary><p>It can. The ticket site sets its own prices, fees, availability and terms, and they move.</p></details></section><div class="action-row">${anchor("Find your show", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
   }
 
   if (route.path === "/currency-converter") {
@@ -9943,7 +9943,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/affiliate-disclosure") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="affiliateTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="affiliateTitle">Affiliate disclosure</h1><p class="lead">Some of the ticket links on TourTicketCompare earn the site a commission if you buy through them. You don't pay a penny more for it. Here's exactly how that works.</p><section class="nested-panel"><h2>The short version</h2><ul class="check-list"><li>The site links to ticket sites, and some of those links pay a commission if you buy.</li><li>It doesn't add anything to your price or your fees.</li><li>This page says which links are affiliate links and which aren't.</li><li>Whether a link pays has nothing to do with whether it's shown.</li></ul></section><section class="nested-panel"><h2>Why that doesn't change what gets published</h2><p>Fake prices, made-up dates, venues that don't exist and rankings that can't be backed up never go on this site — not for a commission, not for anything. A ticket button appears when the artist, the event, and the link's destination can be confirmed. If they can't, it doesn't go up.</p></section><section class="nested-panel"><h2>Which links pay</h2><ul class="check-list"><li><strong>Official sellers</strong> — artist and event pages on official ticketing sites, usually Ticketmaster. Plain links. TourTicketCompare isn't in their affiliate programme and earns nothing from these.</li><li><strong>Resale marketplaces</strong> — sites like SeatGeek and Vivid Seats, where sellers list tickets. These are affiliate links and may pay a commission.</li><li><strong>Guides</strong> — just writing. Nothing to buy.</li></ul></section><section class="nested-panel"><h2>What only the provider can tell you</h2><ul class="check-list"><li>The final price, with fees, taxes, and delivery.</li><li>Where the seat is and whether the view is restricted.</li><li>Whether those exact seats are still available.</li><li>Refund, cancellation, transfer, and resale rules.</li><li>How the payment and checkout are handled.</li></ul></section><section class="nested-panel"><h2>Before you pay</h2><p>Read the provider's terms. Check the date, venue, seat details, final total, delivery method, refund policy, and transfer rules. All of that comes from the provider, not from this site — it can point you at the page, but it can't see your basket.</p></section><section class="nested-panel"><h2>Where the money goes</h2><p>Commission is what keeps the site running and the guides free. It's the site's only source of income.</p></section><div class="action-row">${anchor(
+    )}<h1 id="affiliateTitle">Affiliate disclosure</h1><p class="lead">Some of the ticket links on Tour Ticket Compare earn the site a commission if you buy through them. You don't pay a penny more for it. Here's exactly how that works.</p><section class="nested-panel"><h2>The short version</h2><ul class="check-list"><li>The site links to ticket sites, and some of those links pay a commission if you buy.</li><li>It doesn't add anything to your price or your fees.</li><li>This page says which links are affiliate links and which aren't.</li><li>Whether a link pays has nothing to do with whether it's shown.</li></ul></section><section class="nested-panel"><h2>Why that doesn't change what gets published</h2><p>Fake prices, made-up dates, venues that don't exist and rankings that can't be backed up never go on this site — not for a commission, not for anything. A ticket button appears when the artist, the event, and the link's destination can be confirmed. If they can't, it doesn't go up.</p></section><section class="nested-panel"><h2>Which links pay</h2><ul class="check-list"><li><strong>Official sellers</strong> — artist and event pages on official ticketing sites, usually Ticketmaster. Plain links. Tour Ticket Compare isn't in their affiliate programme and earns nothing from these.</li><li><strong>Resale marketplaces</strong> — sites like SeatGeek and Vivid Seats, where sellers list tickets. These are affiliate links and may pay a commission.</li><li><strong>Guides</strong> — just writing. Nothing to buy.</li></ul></section><section class="nested-panel"><h2>What only the provider can tell you</h2><ul class="check-list"><li>The final price, with fees, taxes, and delivery.</li><li>Where the seat is and whether the view is restricted.</li><li>Whether those exact seats are still available.</li><li>Refund, cancellation, transfer, and resale rules.</li><li>How the payment and checkout are handled.</li></ul></section><section class="nested-panel"><h2>Before you pay</h2><p>Read the provider's terms. Check the date, venue, seat details, final total, delivery method, refund policy, and transfer rules. All of that comes from the provider, not from this site — it can point you at the page, but it can't see your basket.</p></section><section class="nested-panel"><h2>Where the money goes</h2><p>Commission is what keeps the site running and the guides free. It's the site's only source of income.</p></section><div class="action-row">${anchor(
       "Compare concert ticket prices",
       "/compare-concert-ticket-prices",
       "button button-primary"
@@ -9951,7 +9951,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/contact") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="contactTitle">${renderBreadcrumbHtml(route)}<h1 id="contactTitle">Contact</h1><p class="lead">Report an incorrect date, flag a broken ticket link, or ask about TourTicketCompare.</p><section class="nested-panel"><h2>Email TourTicketCompare</h2><p>${anchor("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com")}</p><p>For a correction, include the page URL, artist, show date and a short description of the problem. If a ticket button took you to the wrong show, include the ticket site's name.</p></section><section class="nested-panel"><h2>Need help with an order?</h2><p>Contact the ticket seller named on your confirmation email. TourTicketCompare does not sell tickets and cannot access bookings, process refunds, arrange transfers or resolve payment and delivery problems.</p></section><section class="nested-panel"><h2>Follow the site</h2><p>${anchor("@tourticketcomp on X", SITE_X_URL)} · ${anchor("@tourticketcompare on Instagram", SITE_INSTAGRAM_URL)}</p></section></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="contactTitle">${renderBreadcrumbHtml(route)}<h1 id="contactTitle">Contact</h1><p class="lead">Report an incorrect date, flag a broken ticket link, or ask about Tour Ticket Compare.</p><section class="nested-panel"><h2>Email Tour Ticket Compare</h2><p>${anchor("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com")}</p><p>For a correction, include the page URL, artist, show date and a short description of the problem. If a ticket button took you to the wrong show, include the ticket site's name.</p></section><section class="nested-panel"><h2>Need help with an order?</h2><p>Contact the ticket seller named on your confirmation email. Tour Ticket Compare does not sell tickets and cannot access bookings, process refunds, arrange transfers or resolve payment and delivery problems.</p></section><section class="nested-panel"><h2>Follow the site</h2><p>${anchor("@tourticketcomp on X", SITE_X_URL)} · ${anchor("@tourticketcompare on Instagram", SITE_INSTAGRAM_URL)}</p></section></section></main>`;
   }
 
   if (route.path === AUTHOR_PATH) {
@@ -9992,7 +9992,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       SITE_INSTAGRAM_URL,
       "text-link"
     )}.</p></section><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Editorial policy", "/editorial-policy", "button button-secondary")}${anchor(
@@ -10005,7 +10005,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/press") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="pressTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="pressTitle">Press</h1><p class="lead">Facts, a short description and logos for anyone writing about TourTicketCompare. Use them freely when covering the site.</p><section class="nested-panel"><h2>In one line</h2><p>TourTicketCompare is a free, independent site that shows, for every date on a major concert tour, which ticket sites list it, with links checked against the exact show and timestamped resale price snapshots side by side.</p></section><section class="nested-panel"><h2>About TourTicketCompare</h2><p>TourTicketCompare (tourticketcompare.com) is an independent ticket research site for major live music tours. It tracks upcoming dates for major touring artists, checks each ticket link against the exact event before publishing it, and shows timestamped listed-price snapshots from resale sites side by side, plus price guides and plain-English buying guides. It is free, needs no account, and is not a ticket seller or affiliated with any artist or venue. Some outbound links earn a commission.</p></section><section class="nested-panel"><h2>Fact sheet</h2><ul class="check-list"><li><strong>Based:</strong> Brighton, UK</li><li><strong>Founder:</strong> Ollie Taylor</li><li><strong>Ticket sites linked:</strong> Ticketmaster for the primary sale; SeatGeek, Vivid Seats, TicketNetwork, Ticket Liquidator and StubHub International for resale</li><li><strong>Price data:</strong> the lowest listed price per site for each date, with the time it was captured. Never a checkout total, and never a promise of availability.</li><li><strong>Cost to fans:</strong> free, no account needed</li><li><strong>Business model:</strong> some ticket links earn a commission from the ticket site. A link is published once its destination has been checked, whether or not it earns anything. Details are in the ${anchor(
+    )}<h1 id="pressTitle">Press</h1><p class="lead">Facts, a short description and logos for anyone writing about Tour Ticket Compare. Use them freely when covering the site.</p><section class="nested-panel"><h2>In one line</h2><p>Tour Ticket Compare is a free, independent site that shows, for every date on a major concert tour, which ticket sites list it, with links checked against the exact show and timestamped resale price snapshots side by side.</p></section><section class="nested-panel"><h2>About Tour Ticket Compare</h2><p>Tour Ticket Compare (tourticketcompare.com) is an independent ticket research site for major live music tours. It tracks upcoming dates for major touring artists, checks each ticket link against the exact event before publishing it, and shows timestamped listed-price snapshots from resale sites side by side, plus price guides and plain-English buying guides. It is free, needs no account, and is not a ticket seller or affiliated with any artist or venue. Some outbound links earn a commission.</p></section><section class="nested-panel"><h2>Fact sheet</h2><ul class="check-list"><li><strong>Based:</strong> Brighton, UK</li><li><strong>Founder:</strong> Ollie Taylor</li><li><strong>Ticket sites linked:</strong> Ticketmaster for the primary sale; SeatGeek, Vivid Seats, TicketNetwork, Ticket Liquidator and StubHub International for resale</li><li><strong>Price data:</strong> the lowest listed price per site for each date, with the time it was captured. Never a checkout total, and never a promise of availability.</li><li><strong>Cost to fans:</strong> free, no account needed</li><li><strong>Business model:</strong> some ticket links earn a commission from the ticket site. A link is published once its destination has been checked, whether or not it earns anything. Details are in the ${anchor(
       "affiliate disclosure",
       "/affiliate-disclosure",
       "text-link"
@@ -10013,7 +10013,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "artists page",
       "/artists",
       "text-link"
-    )}, and every artist with ${TOURS_HUB_YEAR} dates is on the ${anchor(`${TOURS_HUB_YEAR} tours page`, TOURS_HUB_PATH, "text-link")}.</li></ul></section><section class="nested-panel"><h2>Data for journalists</h2><p>TourTicketCompare keeps a daily record of the lowest listed resale price per ticket site for the shows it tracks. These studies use it. Each one names its ticket sites, dates and sample size, and you are welcome to quote the figures with credit to TourTicketCompare.</p><ul class="check-list"><li>${anchor(
+    )}, and every artist with ${TOURS_HUB_YEAR} dates is on the ${anchor(`${TOURS_HUB_YEAR} tours page`, TOURS_HUB_PATH, "text-link")}.</li></ul></section><section class="nested-panel"><h2>Data for journalists</h2><p>Tour Ticket Compare keeps a daily record of the lowest listed resale price per ticket site for the shows it tracks. These studies use it. Each one names its ticket sites, dates and sample size, and you are welcome to quote the figures with credit to Tour Ticket Compare.</p><ul class="check-list"><li>${anchor(
       "Do concert ticket prices drop in the last week?",
       "/blog/do-concert-ticket-prices-drop-in-the-last-week",
       "text-link"
@@ -10049,12 +10049,12 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "hello@tourticketcompare.com",
       "mailto:hello@tourticketcompare.com",
       "text-link"
-    )} and a person will reply. TourTicketCompare is also on X as ${anchor(
+    )} and a person will reply. Tour Ticket Compare is also on X as ${anchor(
       "@tourticketcomp",
       SITE_X_URL,
       "text-link"
     )} and on Instagram as ${anchor("@tourticketcompare", SITE_INSTAGRAM_URL, "text-link")}.</p></section><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("How it works", "/how-it-works", "button button-secondary")}${anchor(
@@ -10065,7 +10065,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/about") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="aboutTitle">${renderBreadcrumbHtml(route)}<h1 id="aboutTitle">About TourTicketCompare</h1><p class="lead">One place to find your concert date, compare ticket options and understand what you're buying.</p><section class="nested-panel"><h2>Built by a fan, for the ticket search</h2><p>TourTicketCompare was started by Ollie Taylor after too many evenings switching between ticket sites to compare the same show. It is an independent project run in his spare time.</p><p>${anchor("Meet Ollie Taylor", AUTHOR_PATH)}</p></section><section class="nested-panel"><h2>What you can do here</h2><ul class="check-list"><li>Find upcoming dates by artist, city or venue.</li><li>Open checked ticket links for the exact show you want.</li><li>Compare listed prices where shown, with each ticket site's name and the time checked.</li><li>Read practical guides to fees, resale, delivery and buying tickets.</li></ul><p>Prices can change. The ticket site confirms the final total, seat details and availability when you buy.</p></section><section class="nested-panel"><h2>Independent, and free to use</h2><p>TourTicketCompare does not sell tickets and is not affiliated with an artist, venue or promoter. Some ticket links earn the site a commission at no extra cost to you. Earning a commission does not decide whether a checked link is published.</p><p>${anchor("How the site works", "/how-it-works")} · ${anchor("Affiliate disclosure", "/affiliate-disclosure")} · ${anchor("Editorial policy", "/editorial-policy")}</p></section><section class="nested-panel"><h2>Get in touch</h2><p>Spotted a wrong date or a broken link? ${anchor("Send a correction", "/contact")}. For facts and logos, visit the ${anchor("press page", "/press")}.</p><p>Follow TourTicketCompare on ${anchor("X", SITE_X_URL)} and ${anchor("Instagram", SITE_INSTAGRAM_URL)}.</p></section><div class="action-row">${anchor("Find your artist", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="aboutTitle">${renderBreadcrumbHtml(route)}<h1 id="aboutTitle">About Tour Ticket Compare</h1><p class="lead">One place to find your concert date, compare ticket options and understand what you're buying.</p><section class="nested-panel"><h2>Built by a fan, for the ticket search</h2><p>Tour Ticket Compare was started by Ollie Taylor after too many evenings switching between ticket sites to compare the same show. It is an independent project run in his spare time.</p><p>${anchor("Meet Ollie Taylor", AUTHOR_PATH)}</p></section><section class="nested-panel"><h2>What you can do here</h2><ul class="check-list"><li>Find upcoming dates by artist, city or venue.</li><li>Open checked ticket links for the exact show you want.</li><li>Compare listed prices where shown, with each ticket site's name and the time checked.</li><li>Read practical guides to fees, resale, delivery and buying tickets.</li></ul><p>Prices can change. The ticket site confirms the final total, seat details and availability when you buy.</p></section><section class="nested-panel"><h2>Independent, and free to use</h2><p>Tour Ticket Compare does not sell tickets and is not affiliated with an artist, venue or promoter. Some ticket links earn the site a commission at no extra cost to you. Earning a commission does not decide whether a checked link is published.</p><p>${anchor("How the site works", "/how-it-works")} · ${anchor("Affiliate disclosure", "/affiliate-disclosure")} · ${anchor("Editorial policy", "/editorial-policy")}</p></section><section class="nested-panel"><h2>Get in touch</h2><p>Spotted a wrong date or a broken link? ${anchor("Send a correction", "/contact")}. For facts and logos, visit the ${anchor("press page", "/press")}.</p><p>Follow Tour Ticket Compare on ${anchor("X", SITE_X_URL)} and ${anchor("Instagram", SITE_INSTAGRAM_URL)}.</p></section><div class="action-row">${anchor("Find your artist", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
   }
 
   if (route.path === "/editorial-policy") {
@@ -10103,7 +10103,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }</section><details class="home-more home-about" id="how-it-works"><summary>How it works and how the site stays honest</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
     (step) =>
       `<article class="info-card"><h3>${escapeHtml(step.title)}</h3><p>${escapeHtml(step.body)}</p>${anchor(step.ctaLabel, step.href, "text-link")}</article>`
-  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>TourTicketCompare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
+  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
     ([question, answer]) => `<h3>${escapeHtml(question)}</h3><p>${escapeHtml(answer)}</p>`
   ).join("")}</div><div class="action-row">${anchor(
     HOME_PRIMARY_CTA_LABEL,
@@ -10178,7 +10178,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   if (ogCard?.alt) {
     // Some headlines already name the site (a blog title, say), so the brand
     // suffix is appended only when it is not already there.
-    const ogImageAlt = /tourticketcompare/i.test(ogCard.alt) ? ogCard.alt : `${ogCard.alt} — TourTicketCompare`;
+    const ogImageAlt = /tour ?ticket ?compare/i.test(ogCard.alt) ? ogCard.alt : `${ogCard.alt} — Tour Ticket Compare`;
     next = next.replace(
       /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i,
       () => `<meta property="og:image:alt" content="${escapeAttr(ogImageAlt)}" />`
@@ -10212,7 +10212,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Footer copyright year. public/app.js fills #currentYear on load, so every
   // JS visitor saw the right year and nobody noticed that the served HTML ships
   // an empty span — crawlers and no-JS visitors were reading a bare
-  // "Copyright  TourTicketCompare". Filling it server-side makes the rendered
+  // "Copyright  Tour Ticket Compare". Filling it server-side makes the rendered
   // year correct before any script runs; app.js then writes the same value.
   next = next.replace(
     /(<span\s+id="currentYear">)[^<]*(<\/span>)/i,
@@ -10220,7 +10220,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261222c" defer></script>',
+    '<script src="/app.js?v=20261222d" defer></script>',
     '<script src="/shell.js?v=20261222c" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
@@ -10228,7 +10228,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   if (route.type === "blog-index" || route.type === "blog-tag" || route.type === "blog-post") {
     next = next.replace(
       "</head>",
-      '<link rel="alternate" type="application/rss+xml" title="TourTicketCompare blog" href="/blog/rss.xml" /></head>'
+      '<link rel="alternate" type="application/rss+xml" title="Tour Ticket Compare blog" href="/blog/rss.xml" /></head>'
     );
   }
   // Autodiscovery for the price-drop and on-sale Atom feeds (functions/_feeds.js).
@@ -10242,7 +10242,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   if (feedLinks.length) {
     next = next.replace(
       "</head>",
-      `${feedLinks.map(([label, href]) => `<link rel="alternate" type="application/atom+xml" title="TourTicketCompare ${label}" href="${href}" />`).join("")}</head>`
+      `${feedLinks.map(([label, href]) => `<link rel="alternate" type="application/atom+xml" title="Tour Ticket Compare ${label}" href="${href}" />`).join("")}</head>`
     );
   }
   // The board module also runs the grouped city/venue boards and the filter box
@@ -10433,7 +10433,7 @@ async function renderInternalImpactTagTest(request, env, url) {
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex,nofollow" />
 <meta name="referrer" content="same-origin" />
-<title>Impact Publisher Tag Test (internal) | TourTicketCompare</title>
+<title>Impact Publisher Tag Test (internal) | Tour Ticket Compare</title>
 ${sgTagMeta}
 <link rel="stylesheet" href="/internal/impact-tag-test.css" />
 </head>
@@ -10486,8 +10486,8 @@ function renderNotFoundHtml(html, pathname, origin) {
   const route = {
     type: "not-found",
     path: pathname,
-    title: "Page Not Found | TourTicketCompare",
-    description: "This TourTicketCompare page is not published.",
+    title: "Page Not Found | Tour Ticket Compare",
+    description: "This Tour Ticket Compare page is not published.",
     indexable: false
   };
   let next = injectRoute(html, route, origin, { artists: [], ticket_links: [], providers: [] });

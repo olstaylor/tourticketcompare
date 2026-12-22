@@ -159,8 +159,8 @@ export const UNSUPPORTED_CHEAPEST_CLAIM = new RegExp(
     String.raw`\b${CHEAP_WORD}\b(?:\s+[\w'-]+){0,3}?\s+(?:anywhere|online|guaranteed|on\s+the\s+(?:web|internet|market)|in\s+the\s+(?:market|world))\b`,
     // "best price guarantee", "lowest price promise", "price match"
     String.raw`\b(?:best|lowest)\s+price\s+(?:guarantee|promise)|\bprice[\s-]+match(?:ing|ed)?\b`,
-    // "we find the cheapest", "TourTicketCompare finds you the best price"
-    String.raw`\b(?:we|tourticketcompare|this\s+site|the\s+site)\s+(?:always\s+|will\s+)?(?:finds?|gets?|shows?|has|have|offers?|sells?)\s+(?:you\s+)?(?:the\s+)?${CHEAP_WORD}\b`
+    // "we find the cheapest", "Tour Ticket Compare finds you the best price"
+    String.raw`\b(?:we|tour\s*ticket\s*compare|this\s+site|the\s+site)\s+(?:always\s+|will\s+)?(?:finds?|gets?|shows?|has|have|offers?|sells?)\s+(?:you\s+)?(?:the\s+)?${CHEAP_WORD}\b`
   ].join("|"),
   "i"
 );

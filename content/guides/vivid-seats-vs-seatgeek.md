@@ -133,7 +133,7 @@ If an event is cancelled and not rescheduled, Vivid Seats gives a refund or stor
 
 Venues decide how tickets are issued. Some tickets are transferred through the venue's ticketing platform, so you accept them in that app rather than on the marketplace.
 
-**Does TourTicketCompare rank Vivid Seats and SeatGeek?**
+**Does Tour Ticket Compare rank Vivid Seats and SeatGeek?**
 
 No. The site explains how they differ and links to them. It does not call either one better or cheaper in general.
 

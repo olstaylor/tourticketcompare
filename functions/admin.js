@@ -41,7 +41,7 @@ const HTML = `<!doctype html>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Content editor | TourTicketCompare</title>
+    <title>Content editor | Tour Ticket Compare</title>
     <link rel="icon" href="/favicon.svg?v=20260925a" />
   </head>
   <body>

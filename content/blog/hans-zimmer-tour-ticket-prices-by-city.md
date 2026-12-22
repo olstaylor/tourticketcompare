@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Hans Zimmer's Hans Zimmer Live – The Next Level has 30 dates that TourTicketCompare tracks. In the United States, 26 cities had a recent listed price on TicketNetwork. The next date in Orlando was listed at $73.60 at the low end, and the next date in Salt Lake City at $272.55 at the high end, 3.7 times as much. The median city was listed at $136.28.
+Hans Zimmer's Hans Zimmer Live – The Next Level has 30 dates that Tour Ticket Compare tracks. In the United States, 26 cities had a recent listed price on TicketNetwork. The next date in Orlando was listed at $73.60 at the low end, and the next date in Salt Lake City at $272.55 at the high end, 3.7 times as much. The median city was listed at $136.28.
 
 ## Hans Zimmer ticket prices by city
 
@@ -91,6 +91,6 @@ Vivid Seats also had a recent listed price for the next date in 23 of these citi
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Hans Zimmer ticket price guide](/artists/hans-zimmer/ticket-prices).

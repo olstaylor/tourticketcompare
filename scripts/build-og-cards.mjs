@@ -239,7 +239,7 @@ export function renderCardSvg({ eyebrow, headline, sub }) {
 
   <circle cx="130" cy="140" r="46" fill="url(#mark)"/>
   <text x="130" y="150" font-family="${SANS}" font-size="30" font-weight="700" letter-spacing="3" fill="#ffffff" text-anchor="middle">TTC</text>
-  <text x="200" y="151" font-family="${SANS}" font-size="40" font-weight="800" letter-spacing="-1" fill="${INK}">TourTicketCompare</text>
+  <text x="200" y="151" font-family="${SANS}" font-size="40" font-weight="800" letter-spacing="-1" fill="${INK}">Tour Ticket Compare</text>
 
   <text x="${TEXT_X}" y="232" font-family="${SANS}" font-size="26" font-weight="700" letter-spacing="4" fill="${MUTED}">${escapeXml(
     eyebrow.toUpperCase()
@@ -359,7 +359,7 @@ async function collectCards() {
     cards.push({
       path: routePath,
       eyebrow: "Guide",
-      headline: route.h1 || String(route.title || "").replace(" | TourTicketCompare", ""),
+      headline: route.h1 || String(route.title || "").replace(" | Tour Ticket Compare", ""),
       sub: "Practical, sourced buying guidance"
     });
   }
@@ -374,7 +374,7 @@ async function collectCards() {
   for (const entry of deriveIndexableBlogEntries(blogContent)) {
     if (entry.type !== "blog-post") continue;
     const post = postsByPath.get(entry.path) || {};
-    const title = String(post.title || post.h1 || "").replace(" | TourTicketCompare", "").trim();
+    const title = String(post.title || post.h1 || "").replace(" | Tour Ticket Compare", "").trim();
     if (!title) continue;
     cards.push({
       path: entry.path,
@@ -731,7 +731,7 @@ async function selfTest() {
 
   const svg = renderCardSvg({ eyebrow: "Tickets", headline: short, sub: { size: 32, text: "Checked event links" } });
   assert(svg.includes(`width="${CARD_W}"`) && svg.includes(`height="${CARD_H}"`), "a card renders at the 1200x630 OG size");
-  assert(svg.includes("TourTicketCompare"), "a card carries the brand mark");
+  assert(svg.includes("Tour Ticket Compare"), "a card carries the brand mark");
 
   const { info } = await sharp(Buffer.from(svg)).png().toBuffer({ resolveWithObject: true });
   assert(info.width === CARD_W && info.height === CARD_H, "the rasterised card is exactly 1200x630");

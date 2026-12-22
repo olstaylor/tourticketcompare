@@ -13,7 +13,7 @@
   Fonts: the DejaVu stack, matching og-image.svg. Rasterise on Linux or the
   substituted face will change the metrics.
 -->
-<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TourTicketCompare">
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tour Ticket Compare">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fffaf0"/>

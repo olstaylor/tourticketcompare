@@ -257,10 +257,10 @@ export function renderArtistCityPost(figures, existing = null) {
     ? `The tour also has dates in ${coverage.otherCountries.map((row) => `${countryName(row.country)} (${row.dates})`).join(", ")}. They are left out, because comparing across countries would mix markets and currencies.`
     : "";
 
-  // Search title budget: 60 characters including the " | TourTicketCompare" suffix.
+  // Search title budget: 60 characters including the " | Tour Ticket Compare" suffix.
   const seoTitle = (name) => ["tour ticket prices by city", "ticket prices by city", "ticket prices"]
     .map((tail) => `${name} ${tail}`)
-    .find((candidate) => candidate.length + " | TourTicketCompare".length <= 60) || `${name} ticket prices`;
+    .find((candidate) => candidate.length + " | Tour Ticket Compare".length <= 60) || `${name} ticket prices`;
 
   const front = [
     "---",
@@ -292,7 +292,7 @@ ${second.cities.map((row) => tableLine(row, second.siteLabel)).join("\n")}
 `
     : "";
 
-  const body = `${possessive(artist)} ${tourName} has ${figures.tourDates} dates that TourTicketCompare tracks. In ${place(figures)}, ${cities.length} cities had a recent listed price on ${siteLabel}. The next date in ${low.city} was listed at ${money(low.price, currency)} at the low end, and the next date in ${high.city} at ${money(high.price, currency)} at the high end, ${figures.ratio} times as much. The median city was listed at ${money(figures.median, currency)}.
+  const body = `${possessive(artist)} ${tourName} has ${figures.tourDates} dates that Tour Ticket Compare tracks. In ${place(figures)}, ${cities.length} cities had a recent listed price on ${siteLabel}. The next date in ${low.city} was listed at ${money(low.price, currency)} at the low end, and the next date in ${high.city} at ${money(high.price, currency)} at the high end, ${figures.ratio} times as much. The median city was listed at ${money(figures.median, currency)}.
 
 ## ${artist} ticket prices by city
 
@@ -313,7 +313,7 @@ ${secondSection}## How this was worked out
 
 - **These are listed prices.** ${PRICE_DISCLOSURE}
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on ${siteLabel}, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on ${siteLabel}, not every ticket for the tour.
 
 For every date and every site, with the current price, open the ${guide}.
 `;
@@ -343,7 +343,7 @@ export function renderArtistCityChart(figures) {
     .join("");
   const title = `${figures.artist}, ${figures.tourName}: lowest listed price by city`;
   const note = `${figures.siteLabel}, next date in each city, captured ${capturedSpan(figures)}. Listed prices, not final totals.`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif"><title id="t">${esc(title)}</title><desc id="d">${esc(note)}</desc><rect width="${width}" height="${height}" fill="#ffffff"/><text x="20" y="32" font-size="18" font-weight="600" fill="#111827">${esc(title)}</text><text x="20" y="54" font-size="12" fill="#4b5563">${esc(note)}</text>${bars}<text x="20" y="${height - 18}" font-size="12" fill="#4b5563">Source: TourTicketCompare, ${SITE.replace("https://", "")}${esc(`/blog/${artistCitySlug(figures.artistSlug)}`)}</text></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif"><title id="t">${esc(title)}</title><desc id="d">${esc(note)}</desc><rect width="${width}" height="${height}" fill="#ffffff"/><text x="20" y="32" font-size="18" font-weight="600" fill="#111827">${esc(title)}</text><text x="20" y="54" font-size="12" fill="#4b5563">${esc(note)}</text>${bars}<text x="20" y="${height - 18}" font-size="12" fill="#4b5563">Source: Tour Ticket Compare, ${SITE.replace("https://", "")}${esc(`/blog/${artistCitySlug(figures.artistSlug)}`)}</text></svg>\n`;
 }
 
 /**
@@ -365,7 +365,7 @@ export function renderArtistCityPrPackage(figures) {
     ...highest3.map(
       (row) => `**${row.city}, high end.** ${fact(row)} was among the three highest-listed. Angle for a desk in ${row.city}: the same show listed at ${(Math.floor((row.price / low.price) * 10) / 10)} times the lowest city's figure. Evidence: the table.`
     ),
-    `**The fan question.** "Is it worth travelling?" The lowest-listed city, ${low.city}, was ${money(high.price - low.price, currency)} below the highest, ${high.city}, before any travel cost. TourTicketCompare holds no travel-cost data, so no saving is claimed.`
+    `**The fan question.** "Is it worth travelling?" The lowest-listed city, ${low.city}, was ${money(high.price - low.price, currency)} below the highest, ${high.city}, before any travel cost. Tour Ticket Compare holds no travel-cost data, so no saving is claimed.`
   ];
 
   return `# ${artist}: ${tourName} — PR package (DRAFT, NOT SENT)
@@ -386,7 +386,7 @@ ${url}
 
 ## Quotable facts (each is in the page's table)
 
-- "Across ${cities.length} cities in ${place(figures)} on ${siteLabel}, the lowest listed price for the next ${artist} date was ${money(low.price, currency)} in ${low.city} and ${money(high.price, currency)} in ${high.city}." (TourTicketCompare, captured ${cap})
+- "Across ${cities.length} cities in ${place(figures)} on ${siteLabel}, the lowest listed price for the next ${artist} date was ${money(low.price, currency)} in ${low.city} and ${money(high.price, currency)} in ${high.city}." (Tour Ticket Compare, captured ${cap})
 - "The median of the ${cities.length} cities was ${money(mid, currency)}."
 - "These are listed resale prices at the time shown, not final totals and not face value."
 
@@ -407,7 +407,7 @@ Shareable chart: \`chart.svg\` in this folder (carries the site, capture dates a
 - ${cities.length} of ${coverage.marketCities} cities in ${place(figures)} priced (${share}%). Unpriced: ${coverage.unpricedCities.join(", ") || "none"}.
 - Dates in ${coverage.otherCountries.map((row) => countryName(row.country)).join(", ") || "other countries"} are not covered.
 - Listed prices at ${cap}; prices move. No forecast, no timing advice, no claim about why a city is priced as it is.
-- The figures cover the dates TourTicketCompare tracks, not every ticket for the tour and not the concert market.
+- The figures cover the dates Tour Ticket Compare tracks, not every ticket for the tour and not the concert market.
 
 ## Target media categories (categories only; no contacts are listed)
 

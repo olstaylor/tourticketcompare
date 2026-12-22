@@ -222,12 +222,12 @@ export function buildDigest({ items, token, postalAddress, weekKey }) {
   const more = items.length - shown.length;
   const names = shown.slice(0, 2).map(({ item }) => item.name);
   const subject = `${items.length} ${items.length === 1 ? "artist" : "artists"} with presales or on-sales this week: ${names.join(", ")}${items.length > names.length ? ` and ${items.length - names.length} more` : ""}`;
-  const intro = `Presale windows and Ticketmaster public on-sales opening in the next seven days, for artists TourTicketCompare tracks. Times are as Ticketmaster lists them.`;
+  const intro = `Presale windows and Ticketmaster public on-sales opening in the next seven days, for artists Tour Ticket Compare tracks. Times are as Ticketmaster lists them.`;
   const calendar = tagged("/on-sale");
   const unsubscribe = unsubscribeUrl(token);
   const sellerNote = "Each ticket link on the site goes to the seller's own page, which shows current prices, fees and availability.";
   const why = `You got this because you ticked "weekly email of presales and on-sales" when signing up on tourticketcompare.com (week ${weekKey}).`;
-  const independence = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
+  const independence = "Tour Ticket Compare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
   const { html, text } = renderEmail({
     subject,
     preheader: `${shown.slice(0, 3).map(({ item }) => item.name).join(", ")}${items.length > 3 ? " and more" : ""}. Times as Ticketmaster lists them.`,
@@ -243,7 +243,7 @@ export function buildDigest({ items, token, postalAddress, weekKey }) {
     footer: {
       why,
       links: [
-        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribe },
+        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all Tour Ticket Compare emails", href: unsubscribe },
         { label: "Delete my data", textLabel: "Delete the information we hold about you", href: `${SITE_URL}/api/my-data?t=${token}` }
       ],
       independence,

@@ -1,10 +1,10 @@
-# TourTicketCompare Content Rules
+# Tour Ticket Compare Content Rules
 
-Rules for what can and cannot be published on TourTicketCompare. These apply to all human and AI contributors. For provider/price-display rights and the inert-catalog-metadata rule, see `SAFE_PUBLISHING_RULES.md` and `docs/PROVIDER_DATA_POLICY.md`.
+Rules for what can and cannot be published on Tour Ticket Compare. These apply to all human and AI contributors. For provider/price-display rights and the inert-catalog-metadata rule, see `SAFE_PUBLISHING_RULES.md` and `docs/PROVIDER_DATA_POLICY.md`.
 
 ---
 
-## What TourTicketCompare Is
+## What Tour Ticket Compare Is
 
 An independent, unofficial fan-facing ticket research site. The site helps fans find verified ticket links, understand buying risks, and read practical guides before leaving for an external ticket provider.
 
@@ -16,8 +16,9 @@ It is not affiliated with any artist, venue, promoter, or ticket platform.
 
 Owner direction, 2026-09-24.
 
-- **No first-person voice.** Public copy never speaks as "we", "us" or "our". Name the site ("TourTicketCompare", "the site", "this site") or use a plain construction ("Prices are checked every few hours"). The reader's own voice is fine: FAQ questions ("How do I…?") and buttons ("Notify me"). Quoted provider wording keeps its own voice.
-- **Bylines credit the site.** Guides, blog posts, artist, city and venue pages carry "By TourTicketCompare", linked to `/about`, and their Article/BlogPosting/HowTo `author` is the Organization node. `/about/ollie-taylor` is the one page carrying the full Person node.
+- **The name is written "Tour Ticket Compare"** wherever a visitor, search engine or email reader sees it (owner decision 2026-12-22). "TourTicketCompare" stays for the domain, repository, code identifiers, user agents and handles, and as the structured-data `alternateName`. "TTC" is internal shorthand.
+- **No first-person voice.** Public copy never speaks as "we", "us" or "our". Name the site ("Tour Ticket Compare", "the site", "this site") or use a plain construction ("Prices are checked every few hours"). The reader's own voice is fine: FAQ questions ("How do I…?") and buttons ("Notify me"). Quoted provider wording keeps its own voice.
+- **Bylines credit the site.** Guides, blog posts, artist, city and venue pages carry "By Tour Ticket Compare", linked to `/about`, and their Article/BlogPosting/HowTo `author` is the Organization node. `/about/ollie-taylor` is the one page carrying the full Person node.
 - **Guides name their reviewer; blog posts name their publisher** (owner direction, 2026-10-23, changed for posts 2026-12-21). A guide's byline adds "Reviewed by Ollie Taylor", linked to `/about/ollie-taylor`, and its Article carries him as `editor` by the creator page's Person `@id`; that is true only because he reads each guide before it publishes. A blog post's byline adds "Published by Ollie Taylor, founder", linked to `/how-it-works`, with no `editor` in its schema, because he has not read every post. Use "Reviewed by" on a post again only once he has read it. Automated pages (artist, artist-city, city, venue, event, price guide, presale) never carry a reviewer, because nobody reviews them by hand.
 - **Blog posts read like a person who checked the listings wrote them** (owner direction, 2026-10-23: "high quality, sourced and human sounding"). Lead with the answer to the reader's buying question in the first two sentences. Use the specific dates, venues, cities and listed sale times from the sources, each linked inline to the page it came from, and say what the site's own data does and does not show. Plain second person, short paragraphs, sentences of mixed length, one idea per heading. No throat-clearing intros, no recap conclusions, no stock phrases ("whether you're", "look no further", "it's worth noting", "navigate", "seamless", "delve", "in today's", "game-changer", "unlock", "embark"), no rhetorical questions as headings, no exclamation marks. A post with nothing specific to say is not written. Claude-drafted posts (`scripts/draft-blog-article.mjs`) are held to this mechanically and then by Ollie's review; they carry the same byline as any post and no AI note (owner decision 2026-10-23).
 - **Enforced.** `scripts/check-site-voice.mjs` fails `test:content` and `test:mvp` on first-person-plural words in `content/guides` and `content/blog`; `scripts/smoke-prelaunch.mjs` applies the same rule to the rendered `<main>` of every public route and artist page.

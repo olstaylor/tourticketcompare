@@ -80,7 +80,7 @@ for (const blanket of [
   "Best price guarantee",
   "Guaranteed lowest price",
   "We find the best deals",
-  "TourTicketCompare finds you the lowest price",
+  "Tour Ticket Compare finds you the lowest price",
   "We price match"
 ]) {
   assert(wording.UNSUPPORTED_CHEAPEST_CLAIM.test(blanket), `"${blanket}" is refused`);

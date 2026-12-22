@@ -21,7 +21,7 @@ sources:
 
 You check a ticket in the morning, come back in the afternoon, and the number has moved. That is normal, and it usually has a concrete cause: a fee that only loads at checkout, a seller who has relisted, a provider that prices certain seats by demand, or simply different stock than was there earlier. None of it means you've done something wrong, and none of it can be reliably predicted for one specific show.
 
-TourTicketCompare shows each ticket site's recent listed price for a date, checked every few hours, which is often why you'll see a figure change between visits. It doesn't track stock or forecast where a price is heading. The price you pay is on the ticket site's checkout page.
+Tour Ticket Compare shows each ticket site's recent listed price for a date, checked every few hours, which is often why you'll see a figure change between visits. It doesn't track stock or forecast where a price is heading. The price you pay is on the ticket site's checkout page.
 
 ## What actually moves a ticket total
 
@@ -53,11 +53,11 @@ Seeing a ticket in your queue or cart is not the same as owning it. The price an
 
 A resale marketplace shows listings from many sellers, each with their own seats, asking price, delivery timing, and terms. Each seller sets and changes their own price; a seller can raise, lower, or pull a listing at any point, and another buyer can take it. [How resale ticket pricing works](/guides/how-resale-ticket-pricing-works) explains what shapes those asking prices.
 
-That is why resale prices do not follow a tidy pattern you can time. Rather than wait for a price you expect to appear, compare the listings actually in front of you: the final total, the seat details, delivery timing, buyer protection, and the refund, transfer, and cancellation terms. TourTicketCompare links to checked destinations but does not vouch for individual sellers or listings. For how the two kinds of ticket differ, see [primary vs resale concert tickets](/guides/primary-vs-resale-concert-tickets).
+That is why resale prices do not follow a tidy pattern you can time. Rather than wait for a price you expect to appear, compare the listings actually in front of you: the final total, the seat details, delivery timing, buyer protection, and the refund, transfer, and cancellation terms. Tour Ticket Compare links to checked destinations but does not vouch for individual sellers or listings. For how the two kinds of ticket differ, see [primary vs resale concert tickets](/guides/primary-vs-resale-concert-tickets).
 
-## What TourTicketCompare's daily price record shows
+## What Tour Ticket Compare's daily price record shows
 
-TourTicketCompare records the lowest listed price each day on Vivid Seats, TicketNetwork and StubHub International. For US shows with at least 30 days of prices between 1 September and 2 November 2026 (1,195, 1,233 and 533 shows on the three sites), the lowest listing was unchanged from one day to the next on 63% to 71% of days. Yet at 47% to 68% of shows it jumped or fell by a fifth or more overnight at least once, so a stable price is the usual day but not a safe assumption. The [full breakdown by site](/blog/how-often-do-resale-ticket-prices-change) lists each table and its limits.
+Tour Ticket Compare records the lowest listed price each day on Vivid Seats, TicketNetwork and StubHub International. For US shows with at least 30 days of prices between 1 September and 2 November 2026 (1,195, 1,233 and 533 shows on the three sites), the lowest listing was unchanged from one day to the next on 63% to 71% of days. Yet at 47% to 68% of shows it jumped or fell by a fifth or more overnight at least once, so a stable price is the usual day but not a safe assumption. The [full breakdown by site](/blog/how-often-do-resale-ticket-prices-change) lists each table and its limits.
 
 Month to month, the [December 2026 US Tour Price Index](/blog/tour-price-index-december-2026) found that the typical date across 2,138 dates on 124 tours had a lowest listed price 3.3% lower than a month earlier, with 1,202 dates lower, 547 higher and 389 about the same. These are listed prices for the cheapest listing on each site, not checkout totals, and not a forecast for any one show.
 

@@ -2,7 +2,7 @@
 title: "Which US tours got cheaper on resale this month? November 2026"
 seo_title: "Tours that got cheaper: Nov 2026"
 description: "Across 1,072 upcoming US concert dates, resale prices fell twice as often as they rose in the month to 5 November 2026. The tours that moved most."
-summary: "TourTicketCompare compared the lowest listed resale price for 1,072 upcoming US concert dates in early October and early November 2026, each site against itself. Falls outnumbered rises 1,201 to 621. Greta Van Fleet and Gracie Abrams dates fell most; John Summit and Don Omar dates rose."
+summary: "Tour Ticket Compare compared the lowest listed resale price for 1,072 upcoming US concert dates in early October and early November 2026, each site against itself. Falls outnumbered rises 1,201 to 621. Greta Van Fleet and Gracie Abrams dates fell most; John Summit and Don Omar dates rose."
 date: 2026-11-06
 status: published
 tags:
@@ -17,7 +17,7 @@ related_artists:
   - harry-styles
 ---
 
-TourTicketCompare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both 5 to 7 October and 3 to 5 November 2026, and compared each one with itself a month earlier. That gave 2,344 comparisons across 1,072 dates by 71 artists. The lowest listed price was lower at 1,201 of them, higher at 621, and within 2% at the rest. The typical move was a fall of about 2%.
+Tour Ticket Compare keeps a daily record of the lowest listed resale price on Vivid Seats, TicketNetwork and StubHub International for the concerts it tracks. For this report it took every upcoming US date that had a price on the same site in both 5 to 7 October and 3 to 5 November 2026, and compared each one with itself a month earlier. That gave 2,344 comparisons across 1,072 dates by 71 artists. The lowest listed price was lower at 1,201 of them, higher at 621, and within 2% at the rest. The typical move was a fall of about 2%.
 
 ## Site by site
 
@@ -80,6 +80,6 @@ Some of the most-searched tours had no clear direction over the month. Olivia Ro
 - **It is US dates only,** in US dollars, and only dates still more than a week away on 6 November 2026.
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 
-Each reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out (80 comparisons), and so were 5 comparisons with a price of $1,000 or more, which are treated as placeholders. TourTicketCompare will repeat this comparison each month.
+Each reading is the median of the last daily check on each of three days. Dates without a price on at least two of the three days at both ends were left out (80 comparisons), and so were 5 comparisons with a price of $1,000 or more, which are treated as placeholders. Tour Ticket Compare will repeat this comparison each month.
 
 For the current listed price of any date, with the time it was captured, open the artist's page. The [guide to why ticket prices change](/guides/why-ticket-prices-change) explains what moves them.

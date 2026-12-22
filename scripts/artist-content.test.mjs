@@ -251,7 +251,7 @@ const authoredFaq = [
   { question: "Where can I find Harry Styles tour dates?", answer: "Check the verified ticket platform links on this page." },
   { question: "How do I know if a ticket link is real?", answer: "Buttons only link directly to checked destinations." },
   { question: "What ticket prices can I see here?", answer: "A timestamped listed-price snapshot may appear." },
-  { question: "Is TourTicketCompare official?", answer: "No. TourTicketCompare is independent and unofficial." }
+  { question: "Is Tour Ticket Compare official?", answer: "No. Tour Ticket Compare is independent and unofficial." }
 ];
 const faq = artistFaqEntries({ name: "Harry Styles", faq: authoredFaq }, bigStatus, options);
 assert(faq[0][0] === "How many Harry Styles dates are listed on this page?", "the FAQ should lead with the data-grounded question");

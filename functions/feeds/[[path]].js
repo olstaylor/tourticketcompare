@@ -57,7 +57,7 @@ async function feedHandler({ request, env }) {
   const xml = renderAtom({
     origin,
     selfPath,
-    title: kind === "last-minute-drops" ? "Last-minute price drops | TourTicketCompare" : kind === "price-drops" ? `${who}Ticket price drops | TourTicketCompare` : `${who}Concert on-sales | TourTicketCompare`,
+    title: kind === "last-minute-drops" ? "Last-minute price drops | Tour Ticket Compare" : kind === "price-drops" ? `${who}Ticket price drops | Tour Ticket Compare` : `${who}Concert on-sales | Tour Ticket Compare`,
     subtitle:
       kind === "last-minute-drops"
         ? "Shows in the next two days where one ticket site's lowest listed price fell over the last few days, with both dated prices. Not a forecast or a checkout total."

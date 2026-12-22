@@ -20,8 +20,8 @@ function page(kind, token = "") {
   const form =
     kind === "confirm"
       ? `<form method="post" action="/api/price-alert-confirm?t=${token}"><button class="button button-primary" type="submit">Confirm price alert</button></form>`
-      : `<div class="action-row"><a class="button button-secondary" href="/">Back to TourTicketCompare</a></div>`;
-  const body = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>${heading} | TourTicketCompare</title><link rel="stylesheet" href="/styles.css?v=20261106a" /></head><body><main id="mainContent"><section class="content-page"><h1>${heading}</h1><p class="lead">${message}</p>${form}</section></main></body></html>`;
+      : `<div class="action-row"><a class="button button-secondary" href="/">Back to Tour Ticket Compare</a></div>`;
+  const body = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>${heading} | Tour Ticket Compare</title><link rel="stylesheet" href="/styles.css?v=20261106a" /></head><body><main id="mainContent"><section class="content-page"><h1>${heading}</h1><p class="lead">${message}</p>${form}</section></main></body></html>`;
   return new Response(body, { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
 }
 

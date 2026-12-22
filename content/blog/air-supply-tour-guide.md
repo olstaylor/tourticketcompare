@@ -64,7 +64,7 @@ All amounts are in USD, including the Canadian dates, because that is the curren
 | Winnipeg | [2027-02-28, Canada Life Centre](https://www.ticketmaster.ca/air-supply-a-matter-of-time-winnipeg-manitoba-02-28-2027/event/11006529C87392ED) | Vivid Seats | USD 90.00 | 2026-11-10 13:05 UTC |
 | Ottawa | [2027-03-03, Hard Rock Hotel & Casino Ottawa](https://www.ticketmaster.ca/air-supply-a-matter-of-time-ottawa-ontario-03-03-2027/event/3100652CC92BB37A) | Vivid Seats | USD 201.00 | 2026-11-10 13:05 UTC |
 
-Ticketmaster's linked event pages supply the dates and venues; those details were rechecked against its official listings on 2026-11-10. The price figures come from TourTicketCompare's checked partner snapshots, each attributed to its own site and capture time above.
+Ticketmaster's linked event pages supply the dates and venues; those details were rechecked against its official listings on 2026-11-10. The price figures come from Tour Ticket Compare's checked partner snapshots, each attributed to its own site and capture time above.
 
 ## Choosing between the cities
 

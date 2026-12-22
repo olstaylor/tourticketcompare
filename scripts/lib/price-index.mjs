@@ -237,7 +237,7 @@ export function renderPriceIndexPost(figures, existing = null, earlier = []) {
   const archive = earlier.length
     ? `\n## Earlier editions\n\nEach edition keeps its own page and is not rewritten after publication.\n\n${earlier.map((e) => `- [${e.issue}](/blog/${e.slug})`).join("\n")}\n`
     : "";
-  const body = `The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours TourTicketCompare follows, and how it moved over the last month. This is the ${issue} issue, with readings from ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}.
+  const body = `The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours Tour Ticket Compare follows, and how it moved over the last month. This is the ${issue} issue, with readings from ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}.
 
 ## Key figures, ${issue}
 
@@ -259,7 +259,7 @@ ${rises.length ? moverTable(rises) : "No tour in the sample had a typical rise t
 
 ## How the Index is built
 
-- **Basis.** For each upcoming US date, the lowest listed resale price among the sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total. The sources do not record whether a listed price already includes some fees, so confirm the full total with the ticket site before buying.
+- **Basis.** For each upcoming US date, the lowest listed resale price among the sites Tour Ticket Compare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total. The sources do not record whether a listed price already includes some fees, so confirm the full total with the ticket site before buying.
 - **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs ${PRICE_INDEX_GATE.minDatesPerTour} or more such dates, and the Index needs ${PRICE_INDEX_GATE.minTours} or more tours.
 - **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within ${band}% either way counts as about the same.
 - **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
@@ -273,7 +273,7 @@ ${sensText}
 ${archive}
 ## Cite this
 
-TourTicketCompare, "US Tour Price Index, ${issue}", readings ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}, https://tourticketcompare.com/blog/${slug}. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
+Tour Ticket Compare, "US Tour Price Index, ${issue}", readings ${longDate(figures.baseNewestReading)} and ${longDate(figures.newestReading)}, https://tourticketcompare.com/blog/${slug}. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
 
 For the current price of one date, with the ticket site and the time it was captured, open the artist's page from the tables above.
 `;

@@ -64,7 +64,7 @@ export async function onRequestGet({ request, env }) {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>TourTicketCompare blog</title>
+    <title>Tour Ticket Compare blog</title>
     <link>${escapeXml(`${origin}/blog`)}</link>
     <atom:link href="${escapeXml(`${origin}/blog/rss.xml`)}" rel="self" type="application/rss+xml" />
     <description>Notes from an independent ticket research site: how links get verified, what a price snapshot means, and what gets published or withheld.</description>

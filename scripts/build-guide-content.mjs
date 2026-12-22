@@ -80,7 +80,7 @@ const SELF_TEST = process.argv.includes("--self-test");
 // of a CI run.
 const TITLE_LENGTH_LIMIT = 60;
 const META_DESCRIPTION_LENGTH_LIMIT = 160;
-const TITLE_SUFFIX = " | TourTicketCompare";
+const TITLE_SUFFIX = " | Tour Ticket Compare";
 
 // scripts/audit-internal-links.mjs fails the build on a guide with fewer than
 // two reviewed sources, no FAQPage schema, or under 700 *rendered* words. The
@@ -934,7 +934,7 @@ function baseContext(overrides = {}) {
 
 function selfTest() {
   // --- title rule --------------------------------------------------------
-  assert(seoTitleFor("How to Compare Event Ticket Prices") === "How to Compare Event Ticket Prices | TourTicketCompare", "a short title takes the site suffix");
+  assert(seoTitleFor("How to Compare Event Ticket Prices") === "How to Compare Event Ticket Prices | Tour Ticket Compare", "a short title takes the site suffix");
   assert(seoTitleFor("SeatGeek vs Ticketmaster: Which Is Cheaper or Better?") === "SeatGeek vs Ticketmaster: Which Is Cheaper or Better?", "a title that would overflow keeps the suffix off");
 
   // --- draft / publication / ledger --------------------------------------

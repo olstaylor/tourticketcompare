@@ -21,7 +21,7 @@ sources:
 
 Ticketmaster and StubHub can turn up in the same ticket search, but they usually mean different buying paths. Ticketmaster handles a lot of official primary ticketing, along with some official resale. StubHub is a resale marketplace, where sellers list tickets under the marketplace's rules. Neither is cheaper or safer every time; the comparison only works for a specific event and seat.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## Ticketmaster: the official seller, most of the time
 
@@ -37,7 +37,7 @@ That changes what you are looking at. Sellers set their own prices within StubHu
 
 ## Which StubHub this site links to
 
-StubHub runs two separately owned businesses. StubHub's support site says stubhub.com and stubhub.ca are StubHub North America, while its UK, Irish and most European sites belong to StubHub International, with separate accounts. Every StubHub button on TourTicketCompare is a StubHub International link that opens a stubhub.ie event page, including for US and Canadian shows. Check the currency and read StubHub International's terms for that order. [StubHub International explained](/guides/stubhub-international-explained) covers what that means at checkout.
+StubHub runs two separately owned businesses. StubHub's support site says stubhub.com and stubhub.ca are StubHub North America, while its UK, Irish and most European sites belong to StubHub International, with separate accounts. Every StubHub button on Tour Ticket Compare is a StubHub International link that opens a stubhub.ie event page, including for US and Canadian shows. Check the currency and read StubHub International's terms for that order. [StubHub International explained](/guides/stubhub-international-explained) covers what that means at checkout.
 
 ## Side by side
 
@@ -80,7 +80,7 @@ On either platform, the basics are the same: stay on the official domain, confir
 
 **Is StubHub safe?**
 
-It is an established resale marketplace, but you should still read its current buyer-protection, delivery, refund, and dispute terms before buying. TourTicketCompare does not verify individual StubHub sellers or listings.
+It is an established resale marketplace, but you should still read its current buyer-protection, delivery, refund, and dispute terms before buying. Tour Ticket Compare does not verify individual StubHub sellers or listings.
 
 **Can I return a Ticketmaster ticket?**
 
@@ -96,7 +96,7 @@ Yes, and it's worth doing. As long as both pages clearly match the same show, co
 
 **What if a total changes after I buy?**
 
-Your order is governed by the terms you accepted at checkout. TourTicketCompare cannot refund orders or make up a difference if another listing moves later.
+Your order is governed by the terms you accepted at checkout. Tour Ticket Compare cannot refund orders or make up a difference if another listing moves later.
 
 ## Related guides
 

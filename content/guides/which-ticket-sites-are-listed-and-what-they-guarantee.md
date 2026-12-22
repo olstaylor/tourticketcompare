@@ -1,7 +1,7 @@
 ---
 title: Which Ticket Sites Are Listed Here and What They Guarantee
 h1: Which ticket sites are linked here, and what each one promises
-description: The ticket sites linked from TourTicketCompare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.
+description: The ticket sites linked from Tour Ticket Compare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.
 status: published
 date_published: 2026-12-14
 sources:
@@ -31,7 +31,7 @@ sources:
     last_checked: 2026-11-27
 ---
 
-**Short answer:** TourTicketCompare links to a small set of ticket sites, and it does not vet their individual sellers or run their guarantees. Each site publishes its own buyer protection. This page lists what each one says, with a link to its own terms, so the promise is read from the source and not from this site. The terms can change, so check the current version before you buy.
+**Short answer:** Tour Ticket Compare links to a small set of ticket sites, and it does not vet their individual sellers or run their guarantees. Each site publishes its own buyer protection. This page lists what each one says, with a link to its own terms, so the promise is read from the source and not from this site. The terms can change, so check the current version before you buy.
 
 ## The ticket sites and what they publish
 
@@ -48,9 +48,9 @@ None of these guarantees covers a change of plans, buying the wrong date, or pay
 
 ## How to choose a seller for your show
 
-The table above covers what each site publishes. These are the checks that decide which site suits one particular show, and what TourTicketCompare can and cannot confirm for each.
+The table above covers what each site publishes. These are the checks that decide which site suits one particular show, and what Tour Ticket Compare can and cannot confirm for each.
 
-| Check | What to look at | What TourTicketCompare confirms |
+| Check | What to look at | What Tour Ticket Compare confirms |
 |---|---|---|
 | Same event | Date, venue and event name match on both sites | The link goes to the page for that artist, date and venue, or the button is withheld |
 | Same seats | Section, row and quantity match | Nothing. Seat-level listings are not compared here |
@@ -72,7 +72,7 @@ Where a price appears, it comes from the ticket site's own approved partner feed
 
 ## How the site earns money
 
-Some ticket links earn TourTicketCompare a commission if you buy, at no extra cost to you. The links that earn commission appear before the unpaid Ticketmaster link, and that order is not a price ranking. A link has to pass the same checks whether or not it earns commission. Read the [affiliate disclosure](/affiliate-disclosure).
+Some ticket links earn Tour Ticket Compare a commission if you buy, at no extra cost to you. The links that earn commission appear before the unpaid Ticketmaster link, and that order is not a price ranking. A link has to pass the same checks whether or not it earns commission. Read the [affiliate disclosure](/affiliate-disclosure).
 
 ## Spotted a mistake?
 
@@ -80,7 +80,7 @@ If a link goes to the wrong show or a price looks wrong, use the [contact page](
 
 ## FAQ
 
-**Does TourTicketCompare check the sellers on these sites?**
+**Does Tour Ticket Compare check the sellers on these sites?**
 
 No. The site checks that a ticket button goes to the right event page. The seller, the order and the guarantee are the ticket site's to handle.
 

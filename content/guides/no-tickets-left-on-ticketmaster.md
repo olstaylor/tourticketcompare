@@ -79,7 +79,7 @@ Avoid buying from strangers on social media or by bank transfer. Payment methods
 3. If transfers are allowed, compare the same seats on one or two resale marketplaces on the checkout total.
 4. Set a ceiling you would pay, and check back near the show if nothing fits it.
 
-TourTicketCompare lists each upcoming date with its checked links to Ticketmaster and resale sites. Ticketmaster links are plain links; resale sites may pay the site a commission, which does not change your price.
+Tour Ticket Compare lists each upcoming date with its checked links to Ticketmaster and resale sites. Ticketmaster links are plain links; resale sites may pay the site a commission, which does not change your price.
 
 ## FAQ
 

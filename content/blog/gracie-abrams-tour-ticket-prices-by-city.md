@@ -1,6 +1,6 @@
 ---
 title: "Gracie Abrams tour tickets: listed prices city by city"
-seo_title: "Gracie Abrams tour ticket prices by city"
+seo_title: "Gracie Abrams ticket prices by city"
 description: "Gracie Abrams' tour in the United States: the lowest listed price for the next date in 10 cities, $36 in Seattle at the low end, $122 in Boston at the high end."
 summary: "Vivid Seats' lowest listed price for the next Gracie Abrams date in each of 10 cities, each figure with the time it was captured. Snapshots 21 December 2026."
 date: 2026-10-23
@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Gracie Abrams' The Look at My Life Tour has 47 dates that TourTicketCompare tracks. In the United States, 10 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $36 at the low end, and the next date in Boston at $122 at the high end, 3.3 times as much. The median city was listed at $71.
+Gracie Abrams' The Look at My Life Tour has 47 dates that Tour Ticket Compare tracks. In the United States, 10 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $36 at the low end, and the next date in Boston at $122 at the high end, 3.3 times as much. The median city was listed at $71.
 
 ## Gracie Abrams ticket prices by city
 
@@ -62,6 +62,6 @@ TicketNetwork also had a recent listed price for the next date in 10 of these ci
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on Vivid Seats, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Gracie Abrams ticket price guide](/artists/gracie-abrams/ticket-prices).

@@ -1,4 +1,4 @@
-// Shared contract for TourTicketCompare emails: artist date alerts and the
+// Shared contract for Tour Ticket Compare emails: artist date alerts and the
 // optional weekly updates digest.
 //
 // Writers: functions/api/signup.js records an updates opt-in (only when the

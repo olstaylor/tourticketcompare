@@ -32,7 +32,7 @@ sources:
 
 **Short answer:** they are not the same kind of seller, so "which is cheaper" is rarely the useful question. Ticketmaster is the official primary ticketing provider for a great many events, and also lists labelled third-party resale. TicketNetwork is a resale marketplace: it does not issue the tickets itself, it hosts listings from professional ticket-selling companies and other trusted sellers.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 That difference decides what you should check, what protects you, and whether the two prices in front of you describe the same ticket at all.
 
@@ -70,7 +70,7 @@ Because listings are seller-set, availability and price on TicketNetwork move in
 
 Not reliably, and not in a way you can settle before checkout. A resale listing can sit above or below a primary price depending on the seat, the quantity, how the show is selling and when you look. Often the two aren't the same ticket at all: a different section, row or delivery method.
 
-On TourTicketCompare, a TicketNetwork button on a date shows TicketNetwork's lowest listed price for that date when its feed supplies one, with how long ago it was checked. The Ticketmaster button is a plain link with no price. That tells you where to look, not which order will cost less.
+On Tour Ticket Compare, a TicketNetwork button on a date shows TicketNetwork's lowest listed price for that date when its feed supplies one, with how long ago it was checked. The Ticketmaster button is a plain link with no price. That tells you where to look, not which order will cost less.
 
 The number that decides it is the complete current total, and neither site's headline figure is that number until you reach the payment step. In the US, both must show mandatory fees in the upfront total, and disclose any taxes, shipping or optional add-ons before you're asked to pay; the [fees guide](/guides/concert-ticket-fees-explained) explains the rule.
 

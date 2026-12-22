@@ -254,9 +254,9 @@ export function artistPageTitle(artist, yearLabel, tourLabel = "", { priced = tr
   const name = String(artist?.name ?? "").trim();
   const authored = String(artist?.seo_title ?? "").trim() || `${name} Tickets | Options & Availability`;
   const houseTemplates = [
-    `${name} Tickets & Tour Dates | TourTicketCompare`,
-    `${name} Tickets & Dates | TourTicketCompare`,
-    `${name} Tickets | TourTicketCompare`,
+    `${name} Tickets & Tour Dates | Tour Ticket Compare`,
+    `${name} Tickets & Dates | Tour Ticket Compare`,
+    `${name} Tickets | Tour Ticket Compare`,
     `${name} Tickets | Options & Availability`
   ];
   if (!name || !yearLabel || !houseTemplates.includes(authored)) return authored;
@@ -293,14 +293,14 @@ export function artistPageTitle(artist, yearLabel, tourLabel = "", { priced = tr
 // after editing any copy below; `--check` runs in CI and fails a stale commit.
 export const TRUST_ROUTES = {
   "/": {
-    title: "Compare Concert Ticket Prices by Artist | TourTicketCompare",
+    title: "Compare Concert Ticket Prices | Tour Ticket Compare",
     description:
       "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.",
     indexable: true,
     lastmod: "2026-12-22"
   },
   "/compare-concert-ticket-prices": {
-    title: "Compare Artist Ticket Prices by Show | TourTicketCompare",
+    title: "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
     description:
       "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total.",
     indexable: true,
@@ -308,7 +308,7 @@ export const TRUST_ROUTES = {
     lastmod: "2026-12-22"
   },
   "/artists": {
-    title: "Artists | TourTicketCompare",
+    title: "Artists | Tour Ticket Compare",
     description:
       "Browse major artist pages with verified ticket links where available and practical buying guidance on what to check before checkout.",
     indexable: true,
@@ -316,7 +316,7 @@ export const TRUST_ROUTES = {
     lastmod: "2026-12-22"
   },
   "/guides": {
-    title: "Concert Ticket Buying Guides | TourTicketCompare",
+    title: "Concert Ticket Buying Guides | Tour Ticket Compare",
     description:
       "Practical concert-ticket guides on matching listings, checking final totals, choosing primary or resale, timing a purchase, and confirming provider terms.",
     indexable: true,
@@ -324,16 +324,16 @@ export const TRUST_ROUTES = {
     lastmod: "2026-10-26"
   },
   "/how-it-works": {
-    title: "How TourTicketCompare Works",
+    title: "How Tour Ticket Compare Works",
     description:
-      "How TourTicketCompare checks official sources, keeps ticket links specific, and gives you clear guidance on what to confirm before checkout.",
+      "How Tour Ticket Compare checks official sources, keeps ticket links specific, and gives you clear guidance on what to confirm before checkout.",
     indexable: true,
     faq: true,
     breadcrumb: [{ name: "How it works", path: "/how-it-works" }],
     lastmod: "2026-11-21"
   },
   "/currency-converter": {
-    title: "Currency Converter for Concert Tickets | TourTicketCompare",
+    title: "Currency Converter for Concert Tickets | Tour Ticket Compare",
     description:
       "Convert a ticket budget between currencies using European Central Bank reference rates, then confirm the checkout currency and card fees with the provider.",
     indexable: true,
@@ -341,20 +341,20 @@ export const TRUST_ROUTES = {
     lastmod: "2026-10-06"
   },
   "/about": {
-    title: "About TourTicketCompare",
+    title: "About Tour Ticket Compare",
     description:
-      "TourTicketCompare is an independent, unofficial ticket research site for major live music tours and verified links where available.",
+      "Tour Ticket Compare is an independent, unofficial ticket research site for major live music tours and verified links where available.",
     indexable: true,
     breadcrumb: [{ name: "About", path: "/about" }],
     lastmod: "2026-10-23"
   },
   // The creator's standalone page, linked from /about only (owner direction
-  // 2026-09-24). Bylines credit TourTicketCompare; this page alone carries the
+  // 2026-09-24). Bylines credit Tour Ticket Compare; this page alone carries the
   // Person node.
   "/about/ollie-taylor": {
-    title: "About Ollie Taylor | TourTicketCompare",
+    title: "About Ollie Taylor | Tour Ticket Compare",
     description:
-      "Ollie Taylor created TourTicketCompare, an independent ticket research site for major live music tours. Based in Brighton, UK.",
+      "Ollie Taylor created Tour Ticket Compare, an independent ticket research site for major live music tours. Based in Brighton, UK.",
     indexable: true,
     breadcrumb: [
       { name: "About", path: "/about" },
@@ -363,48 +363,48 @@ export const TRUST_ROUTES = {
     lastmod: "2026-09-24"
   },
   "/contact": {
-    title: "Contact TourTicketCompare",
-    description: "Contact TourTicketCompare about broken ticket links, incorrect event details, provider-link issues, or general site feedback.",
+    title: "Contact Tour Ticket Compare",
+    description: "Contact Tour Ticket Compare about broken ticket links, incorrect event details, provider-link issues, or general site feedback.",
     indexable: true,
     breadcrumb: [{ name: "Contact", path: "/contact" }],
     lastmod: "2026-10-23"
   },
   "/press": {
-    title: "Press | TourTicketCompare",
+    title: "Press | Tour Ticket Compare",
     description:
-      "Facts, a short description and logos for writing about TourTicketCompare, the independent ticket research site for major live music tours.",
+      "Facts, a short description and logos for writing about Tour Ticket Compare, the independent ticket research site for major live music tours.",
     indexable: true,
     breadcrumb: [{ name: "Press", path: "/press" }],
     lastmod: "2026-12-19"
   },
   "/editorial-policy": {
-    title: "Editorial Policy | TourTicketCompare",
+    title: "Editorial Policy | Tour Ticket Compare",
     description:
-      "The editorial rules TourTicketCompare follows before publishing artist facts, tour pages, provider links, prices, or availability.",
+      "The editorial rules Tour Ticket Compare follows before publishing artist facts, tour pages, provider links, prices, or availability.",
     indexable: true,
     breadcrumb: [{ name: "Editorial policy", path: "/editorial-policy" }],
     lastmod: "2026-09-24"
   },
   "/affiliate-disclosure": {
-    title: "Affiliate Disclosure | TourTicketCompare",
+    title: "Affiliate Disclosure | Tour Ticket Compare",
     description:
-      "How TourTicketCompare uses affiliate links while staying independent, unofficial, and focused on checked ticket destinations.",
+      "How Tour Ticket Compare uses affiliate links while staying independent, unofficial, and focused on checked ticket destinations.",
     indexable: true,
     breadcrumb: [{ name: "Affiliate disclosure", path: "/affiliate-disclosure" }],
     lastmod: "2026-09-24"
   },
   "/privacy": {
-    title: "Privacy Policy | TourTicketCompare",
+    title: "Privacy Policy | Tour Ticket Compare",
     description:
-      "How TourTicketCompare handles analytics, watchlist signups, and information when you browse or follow a ticket link.",
+      "How Tour Ticket Compare handles analytics, watchlist signups, and information when you browse or follow a ticket link.",
     indexable: true,
     breadcrumb: [{ name: "Privacy policy", path: "/privacy" }],
     lastmod: "2026-12-21"
   },
   "/terms": {
-    title: "Terms of Use | TourTicketCompare",
+    title: "Terms of Use | Tour Ticket Compare",
     description:
-      "The ground rules for using TourTicketCompare's independent ticket-research pages and external provider links.",
+      "The ground rules for using Tour Ticket Compare's independent ticket-research pages and external provider links.",
     indexable: true,
     breadcrumb: [{ name: "Terms of use", path: "/terms" }],
     lastmod: "2026-09-24"

@@ -224,7 +224,7 @@ export function renderTourLeaguePost(figures, existing = null) {
     "---"
   ].join("\n");
 
-  const body = `Ticket prices vary a lot from one tour to the next. To show how much, TourTicketCompare took the lowest listed resale price for every upcoming US date it tracks, then found the typical figure for each tour. The tours below are the ${size} with the highest typical price and the ${size} with the lowest, out of ${figures.tourCount} tours with at least ${TOUR_LEAGUE_GATE.minDatesPerTour} priced US dates. Prices were checked up to ${longDate(figures.newestReading)}.
+  const body = `Ticket prices vary a lot from one tour to the next. To show how much, Tour Ticket Compare took the lowest listed resale price for every upcoming US date it tracks, then found the typical figure for each tour. The tours below are the ${size} with the highest typical price and the ${size} with the lowest, out of ${figures.tourCount} tours with at least ${TOUR_LEAGUE_GATE.minDatesPerTour} priced US dates. Prices were checked up to ${longDate(figures.newestReading)}.
 
 ## Tours with the highest typical lowest price
 
@@ -239,7 +239,7 @@ ${low.map(row).join("\n")}
 ## How to read this
 
 - **"Typical lowest price"** is the median, the middle value, of the lowest listed prices across a tour's US dates. "Middle half of dates" runs from the 25th to the 75th percentile, so it shows how much the dates differ within one tour.
-- **Each date's figure** is the lowest listed price among the resale sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). A price far below every other site's price for the same show is treated as a feed error and left out, as is anything under $10.
+- **Each date's figure** is the lowest listed price among the resale sites Tour Ticket Compare checks (Vivid Seats, TicketNetwork and StubHub International). A price far below every other site's price for the same show is treated as a feed error and left out, as is anything under $10.
 - **Included:** United States dates in US dollars, at least a week away, from the newest reading in the last three days. Final-week readings are left out because some feeds show placeholder prices then. ${figures.tourCount} tours and ${figures.totalDates} dates are counted, and no tour is more than ${Math.round(figures.largestTourShare * 100)}% of them.
 - **A listed price is not a checkout total.** Fees and delivery are added at the ticket site, and the cheapest seats differ between a stadium and a theatre, so a bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 - **This is a snapshot, not a forecast.** It says what listings cost when they were checked, not what they will cost later.

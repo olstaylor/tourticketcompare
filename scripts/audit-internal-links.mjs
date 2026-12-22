@@ -280,7 +280,7 @@ for (const city of cities) {
   // Matched against mainHtml, so the byline marker is the anchor itself: "By "
   // and the name are separated by the opening tag in the raw HTML.
   const requiredCopy = [
-    ">TourTicketCompare</a>",
+    ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event in ${city.city}.`,
     "Upcoming dates",
     `Compare tickets for a ${city.city} concert`
@@ -339,7 +339,7 @@ for (const venue of venues) {
 
   // Same contract as the city loop above.
   for (const marker of [
-    ">TourTicketCompare</a>",
+    ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event at ${venue.venue}.`,
     "Upcoming dates",
     `Getting tickets at ${venue.venue}`

@@ -229,7 +229,7 @@ const FILLER_MARKERS = [
   "how the site works",
   "was verified",
   "Expired dates are removed automatically",
-  "selective TourTicketCompare coverage",
+  "selective Tour Ticket Compare coverage",
   "verification and freshness gates",
   "runtime gates"
 ];
@@ -320,7 +320,7 @@ assert(
     cityPage.main.includes('href="/guides/concert-ticket-fees-explained"'),
   "city page links the buying guides rather than restating them"
 );
-assert(cityText.includes("By TourTicketCompare"), "city page carries the site byline");
+assert(cityText.includes("By Tour Ticket Compare"), "city page carries the site byline");
 assert(!cityPage.main.includes('href="/about/ollie-taylor"'), "city page byline does not link the creator page");
 
 for (const marker of FILLER_MARKERS) {
@@ -445,11 +445,11 @@ for (const [label, page] of [["city", cityPage], ["venue", venuePage]]) {
   const moneyAt = page.main.indexOf("About prices, seller order");
   assert(moneyAt > firstCardAt && moneyAt < notesAt, `${label} page states how the site makes money directly under the date list`);
   assert(page.main.includes("Starting prices only. Seats and fees vary") && page.main.indexOf("Starting prices only. Seats and fees vary") < firstCardAt, `${label} page keeps the price caveat above the first date`);
-  assert(page.main.includes("TourTicketCompare may earn a commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
+  assert(page.main.includes("Tour Ticket Compare may earn a commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
   assert(occurrences(page.main, "About prices, seller order") === 1, `${label} page states how the site makes money once`);
   assert(page.main.includes("<h2>Upcoming dates</h2>"), `${label} page's board heading does not repeat the page title`);
 }
-assert(venueText.includes("By TourTicketCompare"), "venue page carries the site byline");
+assert(venueText.includes("By Tour Ticket Compare"), "venue page carries the site byline");
 assert(!venuePage.main.includes('href="/about/ollie-taylor"'), "venue page byline does not link the creator page");
 
 for (const marker of FILLER_MARKERS) {

@@ -54,11 +54,20 @@ export function destinationOf(deepLink) {
 // Pages that sell something other than one seat at one show: multi-day tickets,
 // weekend or festival passes, packages, VIP/hotel/parking bundles. A single
 // performance's record must never lead to one of these (Codex finding, 2026-12-22).
-export const NOT_A_SINGLE_SHOW = /\b(\d+|two|three|multi)[\s-]*(day|days|night|nights|show|shows|date|dates|event|events)\b|\b(weekend|pass|passes|package|packages|bundle|vip|hotel|parking|camping|season|combo|combined|add[- ]?on|upgrade|lounge|suite|hospitality|meet|experience|premium|travel|flight|shuttle|festival)\b/i;
+// An artist's own name can contain these words ("Three Days Grace"), so the broad
+// check runs only on the description left after the event name is removed; the
+// event name itself is checked for unambiguous product words only.
+const COUNTED_DAYS = "(?:\\d+|two|three)[\\s-]*(?:day|days|night|nights)[\\s-]+(?:ticket|tickets|pass|passes|package|packages|admission|access|entry|bundle|combo)";
+export const NOT_A_SINGLE_SHOW = new RegExp(`\\b${COUNTED_DAYS}\\b|\\b(?:\\d+)[\\s-]*(?:day|night)s?\\b|\\b(?:weekend|pass|passes|package|packages|bundle|vip|hotel|parking|camping|season|combo|combined|add[- ]?on|upgrade|lounge|suite|hospitality|meet|experience|premium|travel|flight|shuttle|festival|multi[- ]?day)\\b`, "i");
+const PRODUCT_WORDS_IN_NAME = new RegExp(`\\b${COUNTED_DAYS}\\b|\\b(?:vip|package|packages|bundle|hotel|parking|camping|weekend pass|season (?:ticket|pass)|combo|add[- ]?on|upgrade|hospitality|shuttle|meet\\s*(?:&|and)\\s*greet|multi[- ]?day)\\b`, "i");
 
 export function isSingleShowListing(record) {
-  const slug = String(record?.deep_link || "").replace(/^.*\//, "");
-  return !NOT_A_SINGLE_SHOW.test([record?.event_name, record?.event_full_name, decodeURIComponent(slug).replace(/-/g, " ")].join(" "));
+  const name = String(record?.event_name || "").trim();
+  if (PRODUCT_WORDS_IN_NAME.test(name)) return false;
+  const slug = decodeURIComponent(String(record?.deep_link || "").replace(/^.*\//, "")).replace(/-/g, " ");
+  let rest = [record?.event_full_name, slug].join(" ");
+  if (name) rest = rest.split(new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "[\\s-]+"), "ig")).join(" ");
+  return !NOT_A_SINGLE_SHOW.test(rest);
 }
 
 const REQUIRED_COLUMNS = ["event_id", "event_name", "category", "venue_name", "venue_city", "deep_link", "event_start_date"];
@@ -134,9 +143,12 @@ function selfTest() {
   assert.equal(isSingleShowListing({ event_name: "Metallica", event_full_name: "Metallica: Life Burns Faster 2 Day Ticket", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2Fmetallica-life-burns-faster-2-day-ticket-2702042359" }), false, "multi-day ticket rejected");
   for (const name of ["Taylor Swift VIP Package", "Band Weekend Pass", "Band + Hotel", "Band Parking", "3 Day Pass", "Band Meet & Greet"]) assert.equal(isSingleShowListing({ event_name: name, event_full_name: "", deep_link: "" }), false, `${name} rejected`);
   assert.equal(isSingleShowListing({ event_name: "Kings of Leon", event_full_name: "Kings of Leon with Band of Horses", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2Fkings-of-leon-2705081900" }), true, "ordinary show kept");
+  assert.equal(isSingleShowListing({ event_name: "Three Days Grace", event_full_name: "Three Days Grace with Bad Omens", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2Fthree-days-grace-2705081900" }), true, "an artist called Three Days Grace is a normal show");
+  assert.equal(isSingleShowListing({ event_name: "3 Doors Down", event_full_name: "", deep_link: "x/destination:https%3A%2F%2Fwww.ticombo.com%2Fen%2Fdiscover%2Fevent%2F3-doors-down-2705081900" }), true, "3 Doors Down is a normal show");
+  assert.equal(isSingleShowListing({ event_name: "Three Days Grace 2 Day Pass", event_full_name: "", deep_link: "" }), false, "a pass for that artist is still rejected");
   assert.throws(() => validateFeedRecords(parseCsv("<html>Access denied</html>")), /not the Ticombo product feed/, "an error page is rejected");
   assert.throws(() => validateFeedRecords(parseCsv("event_id,event_name,category,venue_name,venue_city,deep_link,event_start_date\n")), /Nothing was changed/, "an empty feed is rejected");
-  return 17;
+  return 20;
 }
 
 async function main() {

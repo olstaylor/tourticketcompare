@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { eventPublishableLaneSlugs } from '../functions/[[path]].js';
-import { NOT_A_SINGLE_SHOW } from './apply-ticombo-links.mjs';
+import { isSingleShowListing } from './apply-ticombo-links.mjs';
 import { PROVIDER_LANES, providerConfiguredTest } from './lib/event-link-coverage.mjs';
 
 const events = JSON.parse(readFileSync(new URL('../public/data/events.json', import.meta.url), 'utf8'));
@@ -50,8 +50,7 @@ test('unverified provenance or a non-event URL never shows a button', () => {
 
 test('data: no link goes to a multi-day ticket, pass, package or bundle page', () => {
   for (const e of withTicombo) {
-    const slug = e.ticombo_url.split('/').pop().replace(/-/g, ' ');
-    assert.ok(!NOT_A_SINGLE_SHOW.test(slug), `${e.id} links to ${e.ticombo_url}`);
+    assert.ok(isSingleShowListing({ event_name: e.artist_name, event_full_name: '', deep_link: e.ticombo_url }), `${e.id} links to ${e.ticombo_url}`);
   }
 });
 

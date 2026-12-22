@@ -45,7 +45,7 @@ import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
-import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
+import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MIN_PRICED_SELLERS, TICKETS_THIS_WEEK_PANELS_PER_ARTIST, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import {
   WORTH_WAITING_PATH,
   WORTH_WAITING_COMPARE_DAYS,
@@ -910,8 +910,8 @@ async function resolveRoute(pathname, env) {
       type: "this-week-tickets",
       path,
       indexable: TICKETS_THIS_WEEK_INDEXABLE,
-      title: "Concert Tickets This Week: Listed Prices | TourTicketCompare",
-      description: "Concerts in the next 7 days with each ticket site's lowest listed price, when it was checked and where to open each site. Listed prices, not checkout totals.",
+      title: "US Concert Tickets This Week: Listed Prices | TourTicketCompare",
+      description: "US concerts in the next 7 days where at least two ticket sites have a listed price, with each price, when it was checked and where to open each site. Listed prices, not checkout totals.",
       breadcrumb: [{ name: "Tickets this week", path }]
     };
   }
@@ -2807,11 +2807,12 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
   // Venue-local day of each panel, for the "Jump to a day" row: 30 panels run
   // to ~9,000px on a phone, so a visitor going on Saturday can skip ahead.
   const days = [];
+  const perArtist = new Map();
   for (const { slug, show } of onsalePickShows(picks, events)) {
     const artist = bySlug.get(slug);
-    if (!artist) continue;
+    if (!artist || (perArtist.get(slug) || 0) >= TICKETS_THIS_WEEK_PANELS_PER_ARTIST) continue;
     const priced = deriveCityDatePrices([show], { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked }).rows[0];
-    if (!priced?.lowest) continue;
+    if (!priced?.lowest || priced.comparedCount < TICKETS_THIS_WEEK_MIN_PRICED_SELLERS) continue;
     const day = formatShowDateServer(show.dateTimeISO, show.timezone).replace(/, \d{4}$/, "");
     if (day && days[days.length - 1]?.day === day && days[days.length - 1].count >= TICKETS_THIS_WEEK_PANELS_PER_DAY) continue;
     const html = renderArtistNextDatesPriceAnswer(artist, [show], availability, {
@@ -2822,6 +2823,7 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (html) {
+      perArtist.set(slug, (perArtist.get(slug) || 0) + 1);
       // Link the artist's own city page when it is indexable (same gate as the
       // artist page and city boards), so a visitor who wants every date of the
       // run in this city is one tap away. Internal link only.
@@ -2852,11 +2854,11 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
 export function renderThisWeekTicketsBody(route) {
   const body = route.weekTicketsHtml
     ? route.weekTicketsHtml
-    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the concerts in the next 7 days has a checked listed price at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
+    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the US concerts in the next 7 days has two or more checked listed prices at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
   return `<main id="mainContent"><section class="content-page" aria-labelledby="weekTicketsTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="weekTicketsTitle">Concert tickets this week</h1><p class="lead">${escapeHtml(
-    "Concerts in the next 7 days where a ticket site has a listed price, with the site, the price and when it was checked. Open each site and check the seats and the final total before you pay."
+  )}<h1 id="weekTicketsTitle">US concert tickets this week</h1><p class="lead">${escapeHtml(
+    "US concerts in the next 7 days where at least two ticket sites have a listed price, with each site, its price and when it was checked. Open each site and check the seats and the final total before you pay."
   )}</p>${body}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing. The ticket site confirms the final price.</li><li><strong>Each price carries the time it was checked.</strong> Listings change quickly this close to a show and can sell out.</li><li><strong>Only tracked shows are covered.</strong> A show missing here may have no checked price yet, or may not be tracked.</li></ul></section>`
@@ -10911,7 +10913,9 @@ async function renderRequest(context) {
     if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyHtml };
   }
   if (route.type === "this-week-tickets") {
-    renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env)) };
+    const weekTicketsHtml = renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env));
+    // A day with no priced date is a near-empty page: keep it out of the index.
+    renderRoute = { ...renderRoute, weekTicketsHtml, indexable: Boolean(route.indexable && weekTicketsHtml) };
   }
   if (onsalePicks?.length) {
     const onsalePriceHtml = renderOnsalePriceAnswers(onsalePicks, catalog, renderEvents, env);

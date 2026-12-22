@@ -381,6 +381,7 @@
             note.className = "muted";
             note.style.display = "block";
             note.textContent = "Lowest listed: " + amount + " on " + low.provider +
+              (low.before_fees ? " (price before fees)" : "") +
               (low.sites_priced > 1 ? " (of " + low.sites_priced + " sites priced)" : "") +
               " · checked " + age + (sellingSoonPath === "/" ? "" : " · not the final total");
             item.appendChild(note);

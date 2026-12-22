@@ -398,6 +398,8 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   @media (max-width: 380px) {
     .ttc-hd .ttc-brand__mark { display: none; }
     .ttc-hd .ttc-brand__name { font-size: 14px; }
+  }
+}
 
 /* Homepage artist list, phones: each name slides in as it scrolls into view. Entry only (no
    loop), text only (the tap target does not move), and off when the visitor asks for less motion. */

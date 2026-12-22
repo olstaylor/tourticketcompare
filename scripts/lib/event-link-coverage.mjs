@@ -271,6 +271,10 @@ export function providerConfiguredTest(catalog, env = null) {
     if (publicEnabled.has(slug) && publicEnabled.get(slug) === false) return false;
     if (!env) return true;
     if (slug === "ticketmaster") return true;
+    if (slug === "ticombo") {
+      // Mirrors ticomboEnabled in functions/_ticombo-config.js: flag AND camref.
+      return clean(env.TICOMBO_PUBLIC_ENABLED).toLowerCase() === "true" && /^[A-Za-z0-9]{6,30}$/.test(clean(env.TICOMBO_CAMREF));
+    }
     if (slug === "seatgeek") {
       return Boolean(
         clean(env.IMPACT_SEATGEEK_BASE_TRACKING_URL) ||

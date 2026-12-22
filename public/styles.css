@@ -3627,3 +3627,17 @@ code {
     padding: 6px 0;
   }
 }
+
+/* Show page: seller prices line up down the rows on phones (same rule as the
+   phone-navigation work in the shell stylesheet; no change to which sellers
+   or prices appear). */
+@media (max-width: 620px) {
+  .event-page .show-card .provider-cta-value {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .event-page .show-card .provider-cta-group .provider-cta:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: -3px;
+  }
+}

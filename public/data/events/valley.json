@@ -2462,6 +2462,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692522",
+        "url": "https://www.stubhub.ie/valley-tickets-london-o2-forum-kentish-town-14-5-2027/event/107692522",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_3VpsJ3z",
@@ -2472,7 +2479,8 @@
       "ACADEMY MUSIC GROUP (O2 FORUM KENTISH TOWN)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/valley-tickets-london-o2-forum-kentish-town-14-5-2027/event/107692522"
   },
   {
     "id": "tm-valley-2027-leeds-1adfz_3gkihrzjf",

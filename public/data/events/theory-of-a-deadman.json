@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692825",
+        "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-nottingham-rock-city-5-2-2027/event/107692825",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_1U0tVak",
@@ -55,7 +62,8 @@
       "DAYBROOK HOUSE LIMITED"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-nottingham-rock-city-5-2-2027/event/107692825"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-glasgow-17uov0g61uju3tk",
@@ -167,7 +175,7 @@
         "event_id": "107689996",
         "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-manchester-o2-ritz-manchester-9-2-2027/event/107689996",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -229,6 +237,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692835",
+        "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-london-o2-shepherd-s-bush-empire-11-2-2027/event/107692835",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_1TBSEaG",
@@ -239,7 +254,8 @@
       "ACADEMY MUSIC GROUP (O2 SHEPHERD'S BUSH EMPIRE)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-london-o2-shepherd-s-bush-empire-11-2-2027/event/107692835"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-amsterdam-z698xzbpz16vffqn4a",

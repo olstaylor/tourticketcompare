@@ -3192,6 +3192,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666311",
+        "url": "https://www.stubhub.ie/trans-siberian-orchestra-cleveland-tickets-12-22-2026/event/107666311",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvx-d",
@@ -3203,7 +3210,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255116",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255116/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Rocket-Arena",
     "genre": "Classical",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500",
+    "stubhub_international_url": "https://www.stubhub.ie/trans-siberian-orchestra-cleveland-tickets-12-22-2026/event/107666311"
   },
   {
     "id": "tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1",
@@ -3266,6 +3274,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666314",
+        "url": "https://www.stubhub.ie/trans-siberian-orchestra-indianapolis-tickets-12-22-2026/event/107666314",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17fZ_8GkiwQjQ1",
@@ -3277,7 +3292,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255117",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255117/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Gainbridge-Fieldhouse",
     "ticket_limit": 14,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/trans-siberian-orchestra-indianapolis-tickets-12-22-2026/event/107666314"
   },
   {
     "id": "tm-trans-siberian-orchestra-2026-detroit-vv17oz_8gkyvghou",

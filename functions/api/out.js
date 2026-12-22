@@ -93,6 +93,15 @@ const PROVIDERS = {
     urlField: "ticketliquidator_url",
     publicEnabledEnv: "TICKETLIQUIDATOR_PUBLIC_ENABLED"
   },
+  // Ticombo (Partnerize). Event-level only: the stored `ticombo_url` is a plain
+  // ticombo.com event page and the Partnerize link is built at click time from
+  // TICOMBO_CAMREF. Off unless TICOMBO_PUBLIC_ENABLED=true and a camref is set.
+  ticombo: {
+    name: "Ticombo",
+    allowedDestinationHosts: ["ticombo.com"],
+    trustedAffiliateHosts: [],
+    urlField: "ticombo_url"
+  },
   "stubhub-international": {
     name: "StubHub International",
     allowedDestinationHosts: [
@@ -4493,7 +4502,7 @@ function providerEventPublishable(event, provider) {
   // A cancelled or postponed show (stored Ticketmaster status) redirects
   // nowhere, so a hand-built showId URL cannot bypass the hold the page applies.
   if (eventLifecycleHeld(event)) return false;
-  if (["ticketnetwork", "ticket-liquidator", "stubhub-international"].includes(provider)) {
+  if (["ticketnetwork", "ticket-liquidator", "stubhub-international", "ticombo"].includes(provider)) {
     return event?.provider_links?.[provider]?.verified === true;
   }
   if (provider !== "ticketmaster" && event?.provider_links?.[provider]?.verified === true) return true;
@@ -4553,6 +4562,41 @@ function validateVividSeatsEventUrl(vividSeatsUrl, providerConfig) {
 // vary by market, so reject only bare/generic pages here; the sync script is
 // responsible for exact artist/date/city/venue matching before the URL is
 // written to event data.
+// Ticombo event pages are https://www.ticombo.com/<locale>/discover/event/<slug>
+// (shape taken from the Partnerize feed's own destination URLs). Anything else
+// (home, search, category, another host) is rejected.
+function validateTicomboEventUrl(value, providerConfig) {
+  const redirect = validateConfiguredRedirect(providerConfig, value);
+  if (!redirect || redirect.protocol !== "https:") return null;
+  const host = redirect.hostname.toLowerCase();
+  if (host !== "ticombo.com" && host !== "www.ticombo.com") return null;
+  if (redirect.search || redirect.hash) return null;
+  if (!/^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i.test(redirect.pathname)) return null;
+  return redirect;
+}
+
+function ticomboCamref(env) {
+  const value = clean(env?.TICOMBO_CAMREF, 40);
+  return /^[A-Za-z0-9]{6,30}$/.test(value) ? value : "";
+}
+
+// Ticombo is dark by default: both the flag and a camref must be present.
+function ticomboEnabled(env) {
+  return String(env?.TICOMBO_PUBLIC_ENABLED || "").trim().toLowerCase() === "true" && Boolean(ticomboCamref(env));
+}
+
+// Partnerize deep link: /click/camref:<id>/pubref:<click id>/destination:<url>.
+// pubref carries our click id only under the existing Sub ID switch.
+function buildTicomboTrackingRedirect(env, destination, clickId = "") {
+  const camref = ticomboCamref(env);
+  if (!camref) return { ok: false, status: "provider_not_configured" };
+  const destinationUrl = validateTicomboEventUrl(destination, PROVIDERS.ticombo);
+  if (!destinationUrl) return { ok: false, status: "event_ticket_url_unavailable" };
+  const pubref = outboundClickIdParam(env) && isValidClickId(clickId) ? `/pubref:${clickId}` : "";
+  const trackingUrl = `https://ticombo.prf.hn/click/camref:${camref}${pubref}/destination:${encodeURIComponent(destinationUrl.toString())}`;
+  return { ok: true, trackingUrl, reconciliationIdPropagated: Boolean(pubref) };
+}
+
 function validateImpactMarketplaceEventUrl(value, providerConfig) {
   const redirect = validateConfiguredRedirect(providerConfig, value);
   if (!redirect || redirect.protocol !== "https:") return null;
@@ -4651,6 +4695,24 @@ async function resolveShowLink(env, showId, provider) {
       link: {
         artistSlug: slugify(event.artist_slug),
         provider: "seatgeek",
+        linkId: clean(event.id, 255),
+        showId: clean(event.id, 255),
+        redirectUrl: redirect.toString(),
+        verified: true,
+        ...eventFacts(event)
+      },
+      redirect
+    };
+  }
+
+  if (provider === "ticombo") {
+    const redirect = validateTicomboEventUrl(clean(event?.ticombo_url, 2048), PROVIDERS.ticombo);
+    if (!redirect) return { ok: false, legitimate: true, status: "event_ticket_url_unavailable" };
+    return {
+      ok: true,
+      link: {
+        artistSlug: slugify(event.artist_slug),
+        provider: "ticombo",
         linkId: clean(event.id, 255),
         showId: clean(event.id, 255),
         redirectUrl: redirect.toString(),
@@ -5573,6 +5635,43 @@ async function handleOut(request, env, mode) {
         status: "provider_not_configured"
       });
       return json({ ok: false, status: "provider_not_configured" }, 400);
+    }
+
+    if (provider === "ticombo") {
+      // Partnerize, not Impact. Fails closed: dark unless flag + camref are set,
+      // and a tracking failure returns JSON, never an untracked redirect.
+      if (!ticomboEnabled(env)) {
+        await trackBlockedClick({ request, env, link: resolved.link, sourcePath, ctaLocation, clickId, status: "provider_not_configured" });
+        return json({ ok: false, status: "provider_not_configured" }, 400);
+      }
+      const tracking = buildTicomboTrackingRedirect(env, resolved.redirect.toString(), clickId);
+      const outbound = tracking.ok ? safeUrl(tracking.trackingUrl) : null;
+      if (!outbound) {
+        await trackBlockedClick({ request, env, link: resolved.link, sourcePath, ctaLocation, clickId, status: tracking.status || "tracking_url_failed_safety_check" });
+        return json({ ok: false, status: tracking.status || "tracking_url_failed_safety_check" }, 400);
+      }
+      await trackClick({
+        request,
+        env,
+        link: resolved.link,
+        sourcePath,
+        destinationHost: outbound.hostname.toLowerCase(),
+        ctaLocation,
+        clickId,
+        // Recorded as an affiliate-network destination (Partnerize); it is not
+        // an Impact link, so it is never Impact-reconciliation eligible.
+        impactTracked: true,
+        impactReconciliationEligible: false
+      });
+      if (mode === "redirect") return redirectResponse(outbound.toString(), 302);
+      return json({
+        ok: true,
+        status: "redirect_ready",
+        redirectUrl: outbound.toString(),
+        provider,
+        artistSlug: resolved.link.artistSlug,
+        showId: resolved.link.showId
+      });
     }
 
     if (IMPACT_WRAPPED_PROVIDERS.has(provider)) {

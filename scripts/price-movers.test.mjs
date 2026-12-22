@@ -51,12 +51,17 @@ assert(html.includes("Vivid Seats") && html.includes("$200") && html.includes("$
 assert(!/cheapest|save |guarantee/i.test(html), "no cheapest, savings or guarantee wording");
 assert(renderPriceMoversBody({ path: "/price-movers", movers: { movers: [], total: 0 } }).includes("No qualifying drops"), "empty state");
 
-// Last-minute view: shows 0-2 days away, 15%+ and 10+ below the reading 2-3 days earlier, held.
+// Last-minute view: shows 0-2 days away, 15%+ and 15+ below the reading 2-3 days earlier, held.
 const lmNow = Date.parse("2026-11-24T12:00:00Z");
 const lmDays = ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24"];
 const lm = (id, prices, extra = {}) => mk(id, lmDays.map((d, i) => [d, prices[i]]), extra);
 const lmEvents = [ev("lm", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsh", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmhi", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcarry", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmbounce", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmsmall", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmfar", { datetime_iso: "2026-12-05T20:00:00Z" }), ev("lmpast", { datetime_iso: "2026-11-23T20:00:00Z" }), ev("lmdip", { datetime_iso: "2026-11-26T10:00:00Z" }), ev("lmcxl", { datetime_iso: "2026-11-26T10:00:00Z", ticketmaster_status_code: "cancelled" })];
 const lmRows = [...lm("lmsh", [100, 100, 80, 80], { provider: "stubhub-international" }), ...lm("lmhi", [1500, 1500, 1000, 1000]), ...lm("lmcarry", [100, 100, 80, 80], { observations: 0 }),...lm("lm", [100, 100, 80, 80]), ...lm("lmbounce", [100, 110, 80, 80]), ...lm("lmsmall", [100, 100, 95, 95]), ...lm("lmfar", [100, 100, 80, 80]), ...lm("lmpast", [100, 100, 80, 80]), ...lm("lmdip", [100, 100, 100, 80]), ...lm("lmcxl", [100, 100, 80, 80])];
+const heldDrops = (prices) => deriveLastMinuteDrops(lm("lm", prices), lmEvents, catalog, ["amy"], lmNow).movers.length;
+assert(heldDrops([80, 80, 68, 65]) === 0, "both readings must fall by at least 15 units, even when both meet 15%");
+assert(heldDrops([80, 80, 65, 65]) === 1, "a held drop of exactly 15 units qualifies");
+assert(heldDrops([80, 65, 65, 1000]) === 0, "a placeholder cannot count as a held price");
+assert(heldDrops([80, 1000, 65, 65]) === 0, "an invalid intervening reading cannot hide a rebound");
 const lmOut = deriveLastMinuteDrops(lmRows, lmEvents, catalog, ["amy"], lmNow);
 assert(lmOut.movers.map((m) => m.eventId).join() === "lm", `last-minute lists only held 15%+ falls on shows 0-2 days out, got ${lmOut.movers.map((m) => m.eventId)}`);
 assert(lmOut.movers[0].from === 100 && lmOut.movers[0].to === 80 && lmOut.movers[0].fromDate === "2026-11-21", "last-minute keeps both dated prices");

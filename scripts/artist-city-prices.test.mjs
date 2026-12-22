@@ -302,6 +302,13 @@ function fakeDb(rows, historyRows = []) {
   };
 }
 
+// A D1 that rejects every read (overload, timeout): the price cache cannot be read at all.
+function failingDb() {
+  const boom = async () => { throw new Error("D1 overloaded"); };
+  const stmt = { bind: () => stmt, all: boom, first: boom, run: boom, raw: boom };
+  return { prepare: () => stmt, batch: boom };
+}
+
 const ASSET_FILES = [
   "index.html",
   "data/catalog.json",
@@ -314,7 +321,7 @@ const baseAssets = new Map();
 for (const file of ASSET_FILES) baseAssets.set(`/${file}`, await read(`public/${file}`));
 baseAssets.set("/", baseAssets.get("/index.html"));
 
-function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
+function env({ withDb, failDb = false, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
   const assets = new Map(baseAssets);
   assets.set("/data/events.json", JSON.stringify(events));
   if (artists) assets.set("/data/artists.json", JSON.stringify(artists));
@@ -338,7 +345,7 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
     STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true",
     STUBHUB_INTERNATIONAL_PRICE_DISPLAY_ENABLED: "true",
     ...runtime,
-    ...(withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
+    ...(failDb ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
     ASSETS: {
       async fetch(request) {
         const body = assets.get(new URL(request.url).pathname);
@@ -348,15 +355,17 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
   };
 }
 
-async function render(pathname, { withDb = true, priceRows, artists, runtime, events } = {}) {
+async function render(pathname, { withDb = true, failDb = false, priceRows, artists, runtime, events } = {}) {
   const response = await middlewareModule.onRequest({
     request: new Request(`${ORIGIN}${pathname}`),
-    env: env({ withDb, priceRows, artists, runtime, events }),
+    env: env({ withDb, failDb, priceRows, artists, runtime, events }),
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
   return {
     status: response.status,
+    retryAfter: response.headers.get("retry-after") || "",
+    cacheControl: response.headers.get("cache-control") || "",
     location: response.headers.get("location") || "",
     html,
     main: (html.match(/<main id="mainContent">([\s\S]*?)<\/main>/) || [])[1] || "",
@@ -1110,6 +1119,13 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   const none = await render("/concert-tickets-this-week", { events: [] });
   assert(none.status === 200 && none.main.includes("No dates with a listed price"), "no events, honest empty state");
   assert(/noindex/.test(none.robots) && /noindex/.test(unpriced.robots), "a day with no priced date serves noindex");
+  // A price read that FAILS is not "no priced date": 503 with Retry-After, never cached, indexable signal kept,
+  // and no price or ticket link printed.
+  const failed = await render("/concert-tickets-this-week", { events: weekEvents, failDb: true });
+  assert(failed.status === 503 && failed.retryAfter === "120" && /no-store/.test(failed.cacheControl), "a failed price read serves a temporary 503, not cached");
+  assert(!/noindex/.test(failed.robots), "a failed price read does not turn on noindex");
+  assert(!failed.main.includes("/api/out") && !/USD \d/.test(failed.main) && failed.main.includes("could not be loaded"), "a failed price read prints no price and no ticket link, and says it is temporary");
+  assert(page.status === 200 && /index/.test(page.robots) && !/noindex/.test(page.robots), "a normal priced day is still 200 and indexable");
 }
 
 // StubHub before-fees test (2026-12-21): a date whose lowest cannot be named safely is not

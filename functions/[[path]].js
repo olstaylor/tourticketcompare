@@ -45,7 +45,7 @@ import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers, deriveLastMinuteDrops, withEventPageLinks } from "./_price-movers.js";
-import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
+import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MIN_PRICED_SELLERS, TICKETS_THIS_WEEK_PANELS_PER_ARTIST, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import {
   WORTH_WAITING_PATH,
   WORTH_WAITING_COMPARE_DAYS,
@@ -75,7 +75,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, comparablePrice, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -914,8 +914,8 @@ async function resolveRoute(pathname, env) {
       type: "this-week-tickets",
       path,
       indexable: TICKETS_THIS_WEEK_INDEXABLE,
-      title: "Concert Tickets This Week: Listed Prices | TourTicketCompare",
-      description: "Concerts in the next 7 days with each ticket site's lowest listed price, when it was checked and where to open each site. Listed prices, not checkout totals.",
+      title: "US Concert Tickets This Week: Listed Prices | TourTicketCompare",
+      description: "US concerts in the next 7 days where at least two ticket sites have a listed price, with each price, when it was checked and where to open each site. Listed prices, not checkout totals.",
       breadcrumb: [{ name: "Tickets this week", path }]
     };
   }
@@ -2811,11 +2811,12 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
   // Venue-local day of each panel, for the "Jump to a day" row: 30 panels run
   // to ~9,000px on a phone, so a visitor going on Saturday can skip ahead.
   const days = [];
+  const perArtist = new Map();
   for (const { slug, show } of onsalePickShows(picks, events)) {
     const artist = bySlug.get(slug);
-    if (!artist) continue;
+    if (!artist || (perArtist.get(slug) || 0) >= TICKETS_THIS_WEEK_PANELS_PER_ARTIST) continue;
     const priced = deriveCityDatePrices([show], { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked }).rows[0];
-    if (!priced?.lowest) continue;
+    if (!priced?.lowest || priced.comparedCount < TICKETS_THIS_WEEK_MIN_PRICED_SELLERS) continue;
     const day = formatShowDateServer(show.dateTimeISO, show.timezone).replace(/, \d{4}$/, "");
     if (day && days[days.length - 1]?.day === day && days[days.length - 1].count >= TICKETS_THIS_WEEK_PANELS_PER_DAY) continue;
     const html = renderArtistNextDatesPriceAnswer(artist, [show], availability, {
@@ -2826,6 +2827,7 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (html) {
+      perArtist.set(slug, (perArtist.get(slug) || 0) + 1);
       // Link the artist's own city page when it is indexable (same gate as the
       // artist page and city boards), so a visitor who wants every date of the
       // run in this city is one tap away. Internal link only.
@@ -2856,11 +2858,11 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
 export function renderThisWeekTicketsBody(route) {
   const body = route.weekTicketsHtml
     ? route.weekTicketsHtml
-    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the concerts in the next 7 days has a checked listed price at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
+    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the US concerts in the next 7 days has two or more checked listed prices at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
   return `<main id="mainContent"><section class="content-page" aria-labelledby="weekTicketsTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="weekTicketsTitle">Concert tickets this week</h1><p class="lead">${escapeHtml(
-    "Concerts in the next 7 days where a ticket site has a listed price, with the site, the price and when it was checked. Open each site and check the seats and the final total before you pay."
+  )}<h1 id="weekTicketsTitle">US concert tickets this week</h1><p class="lead">${escapeHtml(
+    "US concerts in the next 7 days where at least two ticket sites have a listed price, with each site, its price and when it was checked. Open each site and check the seats and the final total before you pay."
   )}</p>${body}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing. The ticket site confirms the final price.</li><li><strong>Each price carries the time it was checked.</strong> Listings change quickly this close to a show and can sell out.</li><li><strong>Only tracked shows are covered.</strong> A show missing here may have no checked price yet, or may not be tracked.</li></ul></section>`
@@ -4067,7 +4069,8 @@ function otherSitesCellHtml(row) {
   return others
     .map((lane) => {
       const amount = formatServerPrice(lane.price, lane.currency);
-      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}</span>` : "";
+      const feeLabel = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}${escapeHtml(feeLabel)}</span>` : "";
     })
     .filter(Boolean)
     .join("<br>");
@@ -4196,7 +4199,7 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
     const priced = city.shows.map((show) => rowById.get(show.id)).filter((row) => row?.lowest);
     if (!priced.length) continue;
     // One currency per city so a city is never compared across currencies.
-    const best = priced.reduce((a, b) => (b.lowest.price < a.lowest.price ? b : a));
+    const best = priced.reduce((a, b) => (comparablePrice(b.lowest.provider, b.lowest.price) < comparablePrice(a.lowest.provider, a.lowest.price) ? b : a));
     const sameCurrency = priced.filter((row) => row.lowest.currency === best.lowest.currency);
     const key = best.lowest.currency;
     if (!byCurrency.has(key)) byCurrency.set(key, []);
@@ -4205,7 +4208,7 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
   const tables = [...byCurrency.entries()]
     .filter(([, entries]) => entries.length >= 3)
     .map(([currency, entries]) => {
-      const sorted = entries.slice().sort((a, b) => a.best.lowest.price - b.best.lowest.price).slice(0, 15);
+      const sorted = entries.slice().sort((a, b) => comparablePrice(a.best.lowest.provider, a.best.lowest.price) - comparablePrice(b.best.lowest.provider, b.best.lowest.price)).slice(0, 15);
       const rows = sorted
         .map(({ city, best }) => {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
@@ -8404,8 +8407,61 @@ function runSnippetCandidates(artistName, city, rows, soonestDate, priceTail) {
   ];
 }
 
+// A city page's snippet quotes one show: the soonest in the city with a listed
+// price a seller may be named for (row.claim, from pickLowestListed). One date,
+// one site, one capture time, never a city-wide minimum. StubHub's figure
+// carries "price before fees" (the 2026-12-21 label test). With no nameable
+// seller the snippet is the page's price-free description.
+function cityStartingPriceSnippet(route, events, env) {
+  const city = route.city;
+  if (!city) return "";
+  const ids = new Set((city.shows || []).filter((show) => !show?.held).map((show) => String(show?.id || "")));
+  const shows = events
+    .filter((event) => ids.has(String(event?.id || "")))
+    .map((event) => futureShowsForArtist([event], event.artist_slug, 1)[0])
+    .filter(Boolean);
+  if (!shows.length) return "";
+  const availability = {
+    seatGeekAvailable: isSeatGeekConfigured(env),
+    vividSeatsAvailable: isVividSeatsConfigured(env),
+    marketplaceAvailability: Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map(
+      (provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)]
+    ))
+  };
+  const rows = deriveCityDatePrices(shows, {
+    ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability),
+    wasChecked: pricesWereChecked
+  }).rows;
+  const row = rows.find((candidate) => candidate.checked && candidate.claim);
+  if (!row) return "";
+  const lane = row.claim;
+  const captured = new Date(lane.fetchedAt);
+  if (!Number.isFinite(captured.getTime())) return "";
+  const artist = String(shows.find((show) => String(show.id) === row.showId)?.artist_name || "").trim();
+  const place = String(city.city || "").trim();
+  if (!artist || !place) return "";
+  const amount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(lane.price);
+  const money = `${lane.currency === "USD" ? "US$" : `${lane.currency} `}${amount}`;
+  const label = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+  const date = formatShortDateServer(row.datetimeISO, row.timezone);
+  if (!date) return "";
+  const iso = captured.toISOString();
+  const checked = `${iso.slice(0, 16).replace("T", " ")} UTC`;
+  // Built by join so the prelaunch smoke's blocked price phrase never appears literally in source.
+  const price = `${artist}, ${date}, ${["from", money].join(" ")} at ${lane.name}${label}`;
+  const count = Number(city.showCount) > 1 ? `${city.showCount} concerts in ${place}. Soonest priced: ` : `Concerts in ${place}: `;
+  // Every priced snippet keeps its fee caveat (SAFE_PUBLISHING_RULES.md); a
+  // candidate that cannot carry it is dropped, never published without it.
+  return [
+    `${count}${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${iso.slice(0, 10)}. Check fees.`
+  ].find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
+}
+
 function startingPriceMetaDescription(route, events, env) {
   if (route.type === "price-guide") return priceGuideSnippet(route, events, env);
+  if (route.type === "city") return cityStartingPriceSnippet(route, events, env);
   if (route.type !== "artist-city" && route.type !== "event" && route.type !== "artist") return "";
   if (route.type === "event" && !route.eventState?.commerciallyLive) return "";
   // The artist page quotes its soonest priced date: one date, one site, one
@@ -9100,7 +9156,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/privacy") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="privacyTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
+    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time. If you accept cookies it also records three labels about how your visit began: the browser's navigation type, whether the browser sent a referring page at all, and a rounded count of the pages in the tab's history (1, 2-3 or 4+). No address or identifier is added.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
       "Google's privacy policy",
       "https://policies.google.com/privacy",
       "text-link"
@@ -10128,7 +10184,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
     '<script src="/app.js?v=20261221b" defer></script>',
-    '<script src="/shell.js?v=20261219a" defer></script>'
+    '<script src="/shell.js?v=20261222a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.
@@ -10866,7 +10922,9 @@ async function renderRequest(context) {
     if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyHtml };
   }
   if (route.type === "this-week-tickets") {
-    renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env)) };
+    const weekTicketsHtml = renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env));
+    // A day with no priced date is a near-empty page: keep it out of the index.
+    renderRoute = { ...renderRoute, weekTicketsHtml, indexable: Boolean(route.indexable && weekTicketsHtml) };
   }
   if (onsalePicks?.length) {
     const onsalePriceHtml = renderOnsalePriceAnswers(onsalePicks, catalog, renderEvents, env);

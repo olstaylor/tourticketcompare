@@ -97,6 +97,14 @@ export function pickLowestListed(lanes) {
   return winner.provider === STUBHUB_SLUG || FEES_INCLUDED_SLUGS.has(winner.provider) ? winner : null;
 }
 
+/** " (before fees)" after a quoted StubHub price, "" for every other seller.
+ *  For prices printed outside the price cards, where space is tight: meta
+ *  descriptions, titles, the widget. Shorter than STUBHUB_BEFORE_FEES to fit the
+ *  160-character description budget. */
+export function beforeFeesSuffix(providerSlug) {
+  return providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? " (before fees)" : "";
+}
+
 /** Vivid Seats' feed returns USD for every event, including UK and EU dates
  *  (audit 2026-11-30: 17 of 70 priority events, all USD), and gives no fee,
  *  quantity or checkout-currency field. Outside the US and Canada the card says

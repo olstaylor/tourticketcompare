@@ -28,6 +28,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
+import { eventLocalDateIso } from "../functions/_event-local-date.js";
 import { buildD1ReadArgs } from "./lib/d1-read.mjs";
 import { providerConfiguredTest } from "./lib/event-link-coverage.mjs";
 import { coverageGaps, gapArtists, LANE_COMMISSION, rankShows } from "./lib/show-priority.mjs";
@@ -88,7 +89,17 @@ export function rowsToStore(ranked) {
 const gbp = (n) => `£${n.toFixed(2)}`;
 const LANE_NAMES = { "stubhub-international": "StubHub Intl", "vivid-seats": "Vivid Seats", ticketnetwork: "TicketNetwork", "ticket-liquidator": "Ticket Liquidator", seatgeek: "SeatGeek", ticketmaster: "Ticketmaster" };
 
-export function renderMarkdown(ranked, { top = 25, generatedAt } = {}) {
+/**
+ * Venue-local date for each event id. A ranked row's own `date` is the UTC day,
+ * which is the next day for a US evening show, so it is not printed: the reader
+ * would target the wrong night (#3118). The stored rows keep the UTC day.
+ */
+export function localDatesById(events) {
+  return new Map(events.map((event) => [event.id, eventLocalDateIso(event)]));
+}
+
+export function renderMarkdown(ranked, { top = 25, generatedAt, localDates = new Map() } = {}) {
+  const showDate = (row) => localDates.get(row.event_id) || `${row.date} (UTC, venue date unknown)`;
   const counts = tierCounts(ranked);
   const legacy = legacyTotal(ranked);
   const lines = [
@@ -111,7 +122,7 @@ export function renderMarkdown(ranked, { top = 25, generatedAt } = {}) {
   events.slice(0, top).forEach((row, i) => {
     const price = row.price_source === "show" ? `$${row.price_usd}` : "no show price";
     const paying = row.lanes.filter((l) => (LANE_COMMISSION[l] ?? 0) > 0).map((l) => LANE_NAMES[l] || l).join(", ") || "none";
-    lines.push(`| ${i + 1} | ${row.artist_name}, ${row.venue || row.city} (${row.city}) | ${row.date} | ${urgencyBand(row.days_out)} | ${row.event_clickers_14d} | ${TIER_LABEL[evidenceTier(row)]} | ${price} | ${paying} | ${formatRange(weeklyRange(row))} |`);
+    lines.push(`| ${i + 1} | ${row.artist_name}, ${row.venue || row.city} (${row.city}) | ${showDate(row)} | ${urgencyBand(row.days_out)} | ${row.event_clickers_14d} | ${TIER_LABEL[evidenceTier(row)]} | ${price} | ${paying} | ${formatRange(weeklyRange(row))} |`);
   });
   if (!events.length) lines.push("| | No show has a recorded seller click in 14 days | | | | | | | |");
   if (events.length > top) lines.push("", `${events.length - top} more shows have 1+ clicks (full list in the run artifact).`);
@@ -129,7 +140,7 @@ export function renderMarkdown(ranked, { top = 25, generatedAt } = {}) {
   const gaps = reportGaps(ranked, { top: 10 });
   if (gaps.shown.length) {
     lines.push("", "## Coverage gaps on shows people clicked", "", "Shows with clicks where StubHub International or Vivid Seats is not listed. The nightly provider sync still checks gap artists in its stored order.", "", "| Show | Date | Clicker-days | Missing |", "|---|---|---|---|");
-    for (const row of gaps.shown) lines.push(`| ${row.artist_name}, ${row.city} | ${row.date} | ${row.event_clickers_14d} | ${row.missing_high_paying_lanes.map((l) => LANE_NAMES[l]).join(", ")} |`);
+    for (const row of gaps.shown) lines.push(`| ${row.artist_name}, ${row.city} | ${showDate(row)} | ${row.event_clickers_14d} | ${row.missing_high_paying_lanes.map((l) => LANE_NAMES[l]).join(", ")} |`);
     if (gaps.withoutClicks) lines.push("", `${gaps.withoutClicks} more shows miss one of those sellers but have no clicks yet.`);
   }
 
@@ -175,9 +186,10 @@ async function main(argv) {
   const { stdout } = await execFileAsync("npx", buildD1ReadArgs({ database: DATABASE, remote, statements }), { cwd: REPO_ROOT, maxBuffer: 50 * 1024 * 1024 });
   const inputs = inputsFromResults(parseWranglerJson(stdout, statements));
   const readJson = (relative) => JSON.parse(readFileSync(path.join(REPO_ROOT, relative), "utf8"));
-  const ranked = rankShows({ events: readJson("public/data/events.json"), isConfigured: providerConfiguredTest(readJson("public/data/catalog.json")), ...inputs, now: now.getTime() });
+  const events = readJson("public/data/events.json");
+  const ranked = rankShows({ events, isConfigured: providerConfiguredTest(readJson("public/data/catalog.json")), ...inputs, now: now.getTime() });
   const generatedAt = now.toISOString().slice(0, 16).replace("T", " ") + " UTC";
-  const body = renderMarkdown(ranked, { top, generatedAt });
+  const body = renderMarkdown(ranked, { top, generatedAt, localDates: localDatesById(events) });
   console.log(body);
 
   const jsonPath = arg("--json", "");
@@ -206,7 +218,7 @@ function selfTest() {
     ...extra
   });
   const viv = { "vivid-seats": { event_id: 9, url: "https://www.vividseats.com/a-tickets-b/production/9", verified: true } };
-  const base = { artist_name: "Act", city: "Chicago", venue: "United Center", country: "US", ticketmaster_url: "https://www.ticketmaster.com/x/event/1" };
+  const base = { artist_name: "Act", city: "Chicago", venue: "United Center", country: "US", timezone: "America/Chicago", ticketmaster_url: "https://www.ticketmaster.com/x/event/1" };
   const events = [
     { ...base, id: "soon", artist_slug: "act", datetime_iso: "2026-10-14T00:00:00Z", vividseats_url: viv["vivid-seats"].url, provider_links: lanes(viv) },
     { ...base, id: "later", artist_slug: "act", datetime_iso: "2026-12-20T00:00:00Z", vividseats_url: viv["vivid-seats"].url, provider_links: lanes(viv) },
@@ -281,13 +293,30 @@ function selfTest() {
   assert.equal(urgencyBand(31), "31+ days");
   assert.deepEqual(tierCounts(ranked), { observed: 2, thin: 0, artist_only: 1, none: 0 });
 
-  const md = renderMarkdown(ranked, { top: 25, generatedAt: "2026-10-11 12:00 UTC" });
-  assert.ok(md.includes("| 2 | Act, United Center (Chicago) | 2026-10-14 | within 7 days | 10 | Observed | $200 | Vivid Seats | £0.23-£0.75 |"));
+  const md = renderMarkdown(ranked, { top: 25, generatedAt: "2026-10-11 12:00 UTC", localDates: localDatesById(events) });
+  assert.ok(md.includes("| 2 | Act, United Center (Chicago) | 2026-10-13 | within 7 days | 10 | Observed | $200 | Vivid Seats | £0.23-£0.75 |"));
   assert.ok(md.includes("£0 (no paying seller)"));
   assert.ok(md.includes("## Artist traffic (artist-level proxy, last 7 days)"));
   assert.ok(md.includes("## Coverage gaps on shows people clicked"));
   assert.ok(!md.includes("Expected / week"), "no per-show expected pounds from the old model");
-  return 34;
+
+  // Printed dates are the venue's, not the UTC day (#3118). Each case is a
+  // clicked show with no high-paying lane, so it prints in both tables.
+  const night = (id, datetime_iso, timezone) => ({ ...base, id, artist_slug: "act", datetime_iso, timezone, provider_links: lanes() });
+  const nights = [
+    night("dallas-1", "2027-03-06T01:00:00Z", "America/Chicago"),
+    night("dallas-2", "2027-03-07T01:00:00Z", "America/Chicago"),
+    night("london", "2027-03-10T19:00:00Z", "Europe/London"),
+    night("no-zone", "2027-03-12T01:00:00Z", "")
+  ];
+  const nightRows = rankShows({ events: nights, isConfigured: () => true, eventClickers: new Map(nights.map((e, i) => [e.id, 9 - i])), now });
+  const before = JSON.stringify(nightRows);
+  const printed = renderMarkdown(nightRows, { generatedAt: "x", localDates: localDatesById(nights) });
+  const dateCells = (text) => [...text.matchAll(/\| Act, [^|]+ \| ([^|]+) \|/g)].map((m) => m[1]);
+  const expected = ["2027-03-05", "2027-03-06", "2027-03-10", "2027-03-12 (UTC, venue date unknown)"];
+  assert.deepEqual(dateCells(printed), [...expected, ...expected], "US evenings print the venue's night in both tables; an unknown zone says so");
+  assert.equal(JSON.stringify(nightRows), before, "rows, order and stored dates are untouched");
+  return 36;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -4,7 +4,7 @@ seo_title: Why a price disappears
 description: Saw a price on a ticket button earlier and now it's gone? Here's why that happens, and why the button still works.
 summary: A price that was on a ticket button an hour ago can be gone now. That's on purpose. A price only shows while it's fresh and checked, and a blank is better than an old number that looks current.
 date: 2026-08-19
-updated: 2026-10-11
+updated: 2026-12-22
 status: published
 tags:
   - ticket-prices
@@ -37,7 +37,7 @@ A button with no price says nothing about how popular the show is.
 
 ## What doesn't happen when a price comes down
 
-No old price is kept up. No "from" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price: the order is always the same (sites that pay a commission first, Ticketmaster last), and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile.
+No old price is kept up. No "from" price is made up. Nothing is averaged across sites, copied from another date or borrowed from another seat. And no site moves up the list because it still has a price or because it pays this site. The primary ticket site comes first, then the resale sites in alphabetical or reverse-alphabetical order, depending on the date. Ticombo, which never shows a price here, comes last. Commission doesn't decide the order, and it isn't a ranking. A blank beats an old number, and it beats a made-up one by a mile.
 
 ## What you're left with
 

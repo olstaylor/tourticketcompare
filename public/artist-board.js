@@ -455,7 +455,43 @@
       if (position >= (grouped ? GROUP_LIMIT : BOARD_LIMIT)) expanded = true;
     }
     apply();
+    restoreReturnPosition();
   }
+
+  // Back from a date's page: the browser restores its own scroll offset before the board has
+  // filtered, folded and priced itself, so it lands somewhere else. Remember which card the
+  // visitor left and put that card back in view. Filters already survive in the URL.
+  var RETURN_KEY = "ttc-board-return";
+  function restoreReturnPosition() {
+    try {
+      var saved = JSON.parse(window.sessionStorage.getItem(RETURN_KEY) || "null");
+      window.sessionStorage.removeItem(RETURN_KEY);
+      var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
+      if (!saved || !nav || nav.type !== "back_forward" || saved.path !== window.location.pathname + window.location.search) return;
+      var card = saved.id ? document.getElementById(saved.id) : null;
+      if (!card) return;
+      if (card.hidden) {
+        var more = document.querySelector(".show-board-more");
+        if (more) more.click();
+      }
+      if (card.hidden) return;
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      var land = function () { card.scrollIntoView({ block: "center" }); };
+      land();
+      window.addEventListener("load", function () { window.setTimeout(land, 0); });
+    } catch (error) {
+      /* storage blocked: the browser's own restore stands */
+    }
+  }
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest(".show-card a[href]") : null;
+    if (!link || link.target === "_blank" || link.hasAttribute("data-copy-show-link") || /^#/.test(link.getAttribute("href") || "")) return;
+    var card = link.closest(".show-card");
+    if (!card || !card.id) return;
+    try {
+      window.sessionStorage.setItem(RETURN_KEY, JSON.stringify({ id: card.id, path: window.location.pathname + window.location.search }));
+    } catch (error) { /* ignore */ }
+  });
 
   initTileFilter();
   initCountryChooser();

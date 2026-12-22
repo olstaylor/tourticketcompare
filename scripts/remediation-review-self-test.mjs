@@ -65,10 +65,10 @@ assert.doesNotMatch(server, /data-watchlist-signup="\$\{escapeAttr\(artistSlug\)
 const appVersion = shell.match(/\/app\.js\?v=([0-9a-z]+)/)?.[1];
 const smokeVersion = smoke.match(/const APP_ASSET_VERSION = "([0-9a-z]+)"/)?.[1];
 assert.equal(appVersion, smokeVersion);
-assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261222b");
+assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261222d");
 assert.equal(route.match(/\/ttc-home\.css\?v=([0-9a-z]+)/)?.[1], "20261023b");
 assert.equal(route.match(/\/ttc-home\.js\?v=([0-9a-z]+)/)?.[1], "20261127a");
-assert.match(route, /\/artist-board\.js\?v=20261206a/);
+assert.match(route, /\/artist-board\.js\?v=20261222c/);
 assert.match(route, /\/currency-converter\.js\?v=20260821a/);
 
 // PR #727 split the universal application bundle into route modules. These

@@ -302,7 +302,7 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const priced = card(html, PRICED.id);
   assert(/provider-cta-priced/.test(priced), `${pathname}: the priced date shows its snapshot on the button`);
   assert(/USD\s+182/.test(priced), `${pathname}: the Vivid Seats figure is the cached one`);
-  assert(/<time datetime="[^"]+"[^>]*>[^<]+<\/time> \(Vivid Seats\)/.test(priced), `${pathname}: each priced lane keeps its own capture time and provider name`);
+  assert(/provider-cta-lowest-note" title="[^"]*Vivid Seats: [^"]*">Checked /.test(priced) || /Checked <time datetime="[^"]+" title="[^"]*Vivid Seats: [^"]*">[^<]+<\/time>/.test(priced), `${pathname}: each priced lane's capture time and provider name stay on the page (the lowest line's tooltip, or the shared check note when the ages differ)`);
 
   }
 
@@ -405,7 +405,7 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const shNot = text(low(SH_NOT_LOW.id));
   assert(/Lowest listed: USD\s+240 on Vivid Seats/.test(shNot) && !shNot.includes("StubHub"), "StubHub is not named lowest when its price with fees allowed for is above Vivid Seats");
   assert(/From USD\s+200/.test(text(card(html, SH_NOT_LOW.id))) && text(card(html, SH_NOT_LOW.id)).includes("Resale marketplace · price before fees"), "its own button still shows the listed 200, labelled before fees");
-  assert(text(card(html, SH_NOT_LOW.id)).includes("StubHub prices are before fees. StubHub's own page showed about 27% more"), "each card with a StubHub price carries the one fee line");
+  assert(text(card(html, SH_NOT_LOW.id)).includes("StubHub prices are before fees, about 27% more on its site (21 Dec check)."), "each card with a StubHub price carries the one fee line");
   const dec = text(low(DECIMALS.id));
   assert(/Lowest listed: USD\s+99\.50 on TicketNetwork/.test(dec), "decimals keep two places and pick the numerically lower price");
   assert(dec.includes("Checked 3 hours ago"), "the age is the lowest lane's own, not the newest lane's");
@@ -423,6 +423,15 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const appJs = await read("public/app.js");
   const gates = appJs.match(/hasApprovedMarketplacePrice\(pricedShow\) && !hasLastSeenPrice\(pricedShow\)/g) || [];
   assert(gates.length === 2, `both hydration gates let last-seen-only cards through (found ${gates.length})`);
+}
+
+// A phone date row must never answer "lowest" differently from its open card: the row only reads the
+// card's own "Lowest listed" line (the pickLowestListed result) and computes no price of its own.
+{
+  const boardJs = await fs.readFile(path.join(root, "public/artist-board.js"), "utf8");
+  const rows = boardJs.slice(boardJs.indexOf("function setupRows"));
+  assert(rows.includes('card.querySelector(".provider-cta-lowest")') && rows.includes("strong.textContent"), "the date row reads the card's own lowest-listed line");
+  assert(!/pickLowest|lowestListed|Math\.min|\* ?1\.27/.test(rows), "the date row computes no lowest price of its own, so open and closed always agree");
 }
 
 console.log(`price-notes: ${passed} assertions passed`);

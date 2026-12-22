@@ -471,3 +471,29 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .price-chart-figure .price-reading-note { grid-column: 2; }
   .price-chart-range button { min-height: 44px; flex: 1 1 auto; padding-inline: 8px; }
 }
+
+/* City and venue pages (22 Dec 2026): same look as the artist page. One stat strip instead of four uneven tiles, dates grouped under a plain heading rather than a box inside a box, flat date cards, one link style. Layout only: no seller, price wording, link or tracking change. */
+body :is(.city-page,.venue-page) .glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:var(--s4) 0 var(--s5);background:var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+body :is(.city-page,.venue-page) .glance > div{border-radius:0;box-shadow:none;padding:var(--s3) var(--s4)}
+body :is(.city-page,.venue-page) .glance > div:last-child:nth-child(odd){grid-column:1/-1}
+body :is(.city-page,.venue-page) .glance dd{font-size:1.3rem}
+@media(min-width:900px){body :is(.city-page,.venue-page) .glance,body :is(.city-page,.venue-page) .glance:has(> div:nth-child(4):last-child){grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}body :is(.city-page,.venue-page) .glance > div:last-child:nth-child(odd){grid-column:auto}}
+body .city-page .city-presales{padding:0;margin:0 0 var(--s5)}
+body .city-page .city-presales > summary{min-height:48px;padding:var(--s3) var(--s4)}
+body .city-page .city-presales > .page-more__body{padding:0 var(--s4) var(--s3)}
+body :is(.city-page,.venue-page) .nested-panel[data-show-group]{padding:0;background:none;box-shadow:none;border:0;margin:0}
+body :is(.city-page,.venue-page) [data-show-group] > h3{margin:var(--s5) 0 var(--s3);font-size:1.1rem;font-weight:800;line-height:1.3}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a{text-decoration:none}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a:hover{text-decoration:underline}
+body :is(.city-page,.venue-page) .show-group-links{margin:var(--s2) 0 0;font-size:.95rem;font-weight:600}
+body :is(.city-page,.venue-page) .show-card{border-color:transparent;box-shadow:0 1px 2px rgb(33 64 52 / 8%)}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-name{font-weight:700}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-value,body :is(.city-page,.venue-page) .show-card .provider-cta-lowest{font-family:inherit;font-variant-numeric:tabular-nums;letter-spacing:0}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-price{font-size:1.05rem;font-weight:800}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-check{font-size:.92rem;font-weight:700;color:var(--green)}
+body :is(.city-page,.venue-page) .show-card .show-card-actions > .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:.95rem;font-weight:600}
+@media(max-width:620px){
+  body :is(.city-page,.venue-page) .show-card .provider-cta-group{gap:0;border-top:1px solid var(--line)}
+  body :is(.city-page,.venue-page) .show-card .provider-cta{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;min-height:48px;padding:10px 2px}
+  body :is(.city-page,.venue-page) .show-card .provider-cta-primary{background:none}
+}

@@ -515,6 +515,23 @@
       labelRow(card, false);
       if (ROWS_FIRST_OPEN && index === 0) openRowCard(card);
     });
+    // Tapping the date box, city, venue, time or the empty part of a card's header does something:
+    // on phones it opens or closes the row, on wider screens it goes to the date's own page.
+    // Links, buttons and form controls keep their own behaviour.
+    section.addEventListener("click", function (event) {
+      var target = event.target;
+      if (!target || !target.closest || target.closest("a, button, input, select, textarea, label, summary")) return;
+      var header = target.closest(".show-date-badge, .show-card-body");
+      var card = header ? header.closest("article.show-card") : null;
+      if (!card) return;
+      var toggle = card.querySelector(":scope > .show-row-toggle");
+      if (section.classList.contains("rows-on") && toggle) {
+        toggle.click();
+        return;
+      }
+      var link = card.querySelector(".show-card-title-link");
+      if (link) link.click();
+    });
     section.addEventListener("click", function (event) {
       var toggle = event.target && event.target.closest ? event.target.closest(".show-row-toggle") : null;
       if (!toggle) return;

@@ -3843,3 +3843,57 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
 .event-page .event-alert .price-alert-interest-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
 .event-page .event-alert .price-alert-interest-row input[type="email"] { width: 100%; max-width: none; min-width: 0; }
 .event-page .show-board .commission-note { margin: 0; font-size: .85rem; color: var(--muted); }
+/* Desktop artist date cards (22 Dec 2026): sellers in an even grid (3 across, 2 across on narrower screens), flat rows with hairlines, notes lined up with the card text. */
+@media (min-width: 621px) {
+  .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; border-top: 1px solid var(--line); }
+  .artist-page .show-card .provider-cta-primary, .artist-page .show-card .provider-cta-primary:last-child { grid-column: auto; }
+  .artist-page .show-card .provider-cta { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; min-height: 52px; padding: 10px 2px; }
+  .artist-page .show-card .provider-cta-notes { margin: 10px 0 0; padding: 0; }
+  .artist-page .show-card .provider-cta-notes .disclosure-note { padding: 0; }
+  .artist-page .show-card .price-history { margin-top: 12px; }
+}
+@media (min-width: 621px) and (max-width: 900px) {
+  .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.artist-page .show-card .show-date-badge, .artist-page .show-card .show-card-body { cursor: pointer; }
+/* Same look across page types (22 Dec 2026): the round arrow on seller rows, one search box style, one breadcrumb ending. */
+.artist-page .show-card .provider-cta-group a.provider-cta { position: relative; padding-right: 52px; }
+.artist-page .show-card .provider-cta-group a.provider-cta::after {
+  content: "\203A" / ""; position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--green); color: #fff; font-size: 1.3rem; line-height: 1; padding-bottom: 3px;
+}
+.artist-page .show-filter-input, .city-page .show-filter-input, .venue-page .show-filter-input, .artist-city-page .show-filter-input {
+  min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--paper); font-size: 1rem;
+}
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li[aria-current="page"] { display: none; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li:nth-last-child(2)::after { display: none; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs ol { gap: 6px; font-size: 0.85rem; flex-wrap: nowrap; overflow: hidden; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li { white-space: nowrap; }
+/* Artist page on phones (22 Dec 2026): reach the first date sooner. The lead block's children join the page grid so the
+   guide links can sit under the dates; the cheapest panel's regional rows lose their second line; the price fold stays with the dates. */
+@media (max-width: 620px) {
+  .artist-page > [data-artist-lead] { display: contents; }
+  .artist-page > .show-board { order: 1; }
+  .artist-page > [data-artist-lead] > .price-guide-link,
+  .artist-page > [data-artist-lead] > .artist-city-report-link { order: 2; margin: 0; }
+  .artist-page > :not([data-artist-lead]):not(nav):not(.show-board) { order: 3; }
+  .artist-page .price-cheapest .price-row .provider-cta-role { display: none; }
+  .artist-page .price-cheapest .price-row { margin-top: 8px; padding-top: 8px; gap: 6px; }
+  .artist-page .price-cheapest .price-row .provider-cta { min-height: 44px; padding-block: 6px; }
+  .artist-page .price-cheapest .price-hero .price-hero__amount { font-size: 2.4rem; }
+}
+@media (max-width: 620px) {
+  .artist-page .show-board { display: flex; flex-direction: column; }
+  .artist-page .show-board > .section-intro { display: contents; }
+  .artist-page .show-board > .section-intro > .money-disclosure { order: 5; }
+  .artist-page .show-board > .show-board-more { order: 4; }
+  .artist-page .show-board > .section-intro > h2, .artist-page .show-board > .section-intro > .price-disclosure { margin-bottom: 4px; }
+  .artist-page .show-board-jump > :first-child:not(a) { display: none; }
+}
+@media (max-width: 620px) {
+  .artist-page { row-gap: 0; }
+  .artist-page > :not(nav):not([data-artist-lead]) { margin-top: 22px; }
+  .artist-page > [data-artist-lead] > * { margin-top: 14px; }
+  .artist-page > [data-artist-lead] > h1 { margin-top: 24px; }
+}

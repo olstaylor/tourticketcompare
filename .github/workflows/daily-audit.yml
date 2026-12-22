@@ -186,7 +186,7 @@ jobs:
     # branch (~5 minutes warm, capped at 25 in the helper) on top of this job's
     # own work. 75 (from 69, 2026-11-06) leaves the publish step room to
     # validate one rebuilt head; work queue repair's 345-minute queue budget
-    # still covers all three audit job caps plus nightly's.
+    # still covers all three audit job caps plus nightly's, so it cannot grow.
     timeout-minutes: 75
     steps:
       - name: Checkout
@@ -333,14 +333,14 @@ jobs:
           public/data/guides-content.json
           PROJECT_STATUS.md
 
-      # Check every main change, not only workflow files. Old observations must
-      # never be rebased onto changed artist/event data or stale status figures.
-      # The opener checks again after earning the exact-head validation check.
+      # Old observations must never be rebased onto changed artist/event data or
+      # stale status figures: an evidence-path move withholds here. A move
+      # outside the evidence passes, and the opener rebuilds the stamps onto it.
       - name: Check audited revision before publishing
         if: steps.diff.outputs.changed == 'true' && inputs.dry_run != true
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/check-audit-revision.mjs --check-main --withhold-when-stale
+        run: node scripts/check-audit-revision.mjs --check-main --allow-unrelated-moves --withhold-when-stale
 
       - name: Prepare publishing identity
         id: publishing-identity
@@ -362,14 +362,14 @@ jobs:
       # inside this step's cap and the one-hour App token.
       - name: Publish through a validated, auto-merged PR
         if: steps.diff.outputs.changed == 'true' && inputs.dry_run != true
-        timeout-minutes: 55
+        timeout-minutes: 57
         env:
           GITHUB_TOKEN: ${{ steps.publishing-identity.outputs.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           RUN_CANCEL_TOKEN: ${{ github.token }}
           PR_AUDIT_STAMP_FILES: public/data/artists.json data/guide-source-link-checks.json public/data/guides-content.json PROJECT_STATUS.md
-          PR_AUDIT_MAX_REBUILDS: '1'
-          PR_AUDIT_REBUILD_DEADLINE_MINUTES: '52'
+          PR_AUDIT_MAX_REBUILDS: '2'
+          PR_AUDIT_REBUILD_DEADLINE_MINUTES: '56'
         run: |
           set -euo pipefail
           TODAY=$(date -u +%Y-%m-%d)

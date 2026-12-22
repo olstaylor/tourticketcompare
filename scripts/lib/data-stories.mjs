@@ -529,7 +529,7 @@ ${siteSections}
 
 ## What this does and doesn't say
 
-- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and Tour Ticket Compare doesn't have enough history yet to answer it reliably.
+- **It is a record of those 30 days, not a forecast.** A date that went down in that period could go up in the next. Whether prices tend to fall as a show gets closer is a different question, answered in [do concert ticket prices drop in the last week?](/blog/do-concert-ticket-prices-drop-in-the-last-week)
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 - **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.
 

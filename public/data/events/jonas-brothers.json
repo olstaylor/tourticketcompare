@@ -2627,11 +2627,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8214386",
-        "url": "https://www.ticketnetwork.com/en/p/8214386",
-        "verified": true,
-        "last_verified_at": "2026-12-21",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8214386",
@@ -2651,7 +2651,7 @@
     "ticketmaster_discovery_event_id": "vv17FZ_8Gkzo23wg",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8214386",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8214386/Jonas-Brothers-tickets-Mon-Dec-21-2026-Prudential-Center",
     "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-21-2026/event/107482397",
     "organizer_names": [
@@ -2712,7 +2712,7 @@
         "event_id": "8235385",
         "url": "https://www.ticketnetwork.com/en/p/8235385",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

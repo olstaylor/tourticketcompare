@@ -67,6 +67,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2704241630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_3xhd4sR",
@@ -90,7 +97,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2704241630"
   },
   {
     "id": "tm-kenny-chesney-2027-greenville-z7r9jz1aavsad",
@@ -230,6 +238,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2705081630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvsA7",
@@ -238,7 +253,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8265770",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8265770/Kenny-Chesney-tickets-Sat-May-8-2027-ATT-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/kenny-chesney-arlington-tickets-5-8-2027/event/107668526",
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2705081630"
   },
   {
     "id": "tm-kenny-chesney-2027-saint-louis-vv1kvovpfigaupvvy",
@@ -474,6 +490,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2705291630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkfxGkdbuj3L",
@@ -502,7 +525,8 @@
     "organizer_names": [
       "THE MESSINA GROUP (TMG)"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2705291630"
   },
   {
     "id": "tm-kenny-chesney-2027-ames-vv1kbz_3x6g7cusy",
@@ -633,6 +657,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2706121630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfIGkdubjP8",
@@ -667,7 +698,8 @@
       "THE MESSINA GROUP (TMG)"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2706121630"
   },
   {
     "id": "tm-kenny-chesney-2027-orchard-park-vv1adzkfngkd3refj",
@@ -818,6 +850,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2706261630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1F8Z_3ao7xZd2G1",
@@ -839,7 +878,8 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2706261630"
   },
   {
     "id": "tm-kenny-chesney-2027-nashville-z7r9jz1aavsaa",
@@ -1253,6 +1293,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2707311630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_3x03bY9",
@@ -1274,7 +1321,8 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2707311630"
   },
   {
     "id": "tm-kenny-chesney-2027-east-rutherford-k7vgf_3cwtd0z",
@@ -1677,6 +1725,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2708281630",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkfxGkdu8gfO",
@@ -1696,6 +1751,7 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Country"
+    "genre": "Country",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kenny-chesney-2708281630"
   }
 ]

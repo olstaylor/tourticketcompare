@@ -327,6 +327,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/remi-wolf-2703022000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4kGkdrzTKa",
@@ -346,7 +353,8 @@
       }
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/remi-wolf-2703022000"
   },
   {
     "id": "tm-remi-wolf-2027-boston-vv1avzk4kgkdrwrfa",
@@ -1441,6 +1449,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/remi-wolf-2705072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_f9uBUX3",
@@ -1453,7 +1468,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/remi-wolf-2705072000"
   },
   {
     "id": "tm-remi-wolf-2027-irving-vvg1yz_frdgzb6",

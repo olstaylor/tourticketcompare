@@ -38,6 +38,10 @@ export function rowToCandidate(row, allowedHosts = []) {
   return {
     externalId: clean(row?.id, 255),
     normalizedUrl: url,
+    // The row's own structured date (and start, when the feed gives one) is what
+    // matching trusts; a date written inside the name is never allowed to override it.
+    rowDate: /^\d{4}-\d{2}-\d{2}$/.test(clean(row?.date, 10)) ? clean(row.date, 10) : "",
+    rowStart: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(clean(row?.start, 32)) ? clean(row.start, 16) : "",
     name: clean(row?.name, 200),
     searchableText: [row?.name, row?.venue, row?.city, row?.date].map((v) => clean(v, 1000)).filter(Boolean).join(" "),
     localStartTimes: [],
@@ -46,12 +50,24 @@ export function rowToCandidate(row, allowedHosts = []) {
   };
 }
 
+// The show's date and time on the venue's own clock ("YYYY-MM-DD", "HH:MM").
+export function venueLocalParts(event) {
+  const t = Date.parse(event?.datetime_iso);
+  if (!Number.isFinite(t)) return null;
+  try {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", {
+      timeZone: event.timezone || "UTC", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit"
+    }).formatToParts(new Date(t)).map((p) => [p.type, p.value]));
+    return { date: `${parts.year}-${parts.month}-${parts.day}`, time: `${parts.hour}:${parts.minute}` };
+  } catch { return null; }
+}
+
 export function matchFeed({ rows, events, registry, artists, allowedHosts = [], now = new Date() }) {
   const candidates = rows.map((row) => rowToCandidate(row, allowedHosts)).filter((c) => c.externalId && c.normalizedUrl);
   const selected = selectEvents(events, registry, artists, {}, now);
   const byDate = new Map();
   for (const c of candidates) {
-    const d = clean(c.searchableText.match(/\d{4}-\d{2}-\d{2}/)?.[0], 10);
+    const d = c.rowDate || clean(c.searchableText.match(/\d{4}-\d{2}-\d{2}/)?.[0], 10);
     if (!byDate.has(d)) byDate.set(d, []);
     byDate.get(d).push(c);
   }
@@ -63,10 +79,21 @@ export function matchFeed({ rows, events, registry, artists, allowedHosts = [], 
     const pool = Number.isFinite(t)
       ? [-1, 0, 1].flatMap((k) => byDate.get(new Date(t + k * 86400000).toISOString().slice(0, 10)) || [])
       : candidates;
-    const evaluations = pool.map((c) => evaluateCandidate(event, artistName, c, { matchStartTime: false }));
+    const local = venueLocalParts(event);
+    // A row must agree with the show's venue-local date, and with its start time
+    // when the feed gives one, so a matinee and an evening show never share a row.
+    const agrees = (c) => !local || ((!c.rowDate || c.rowDate === local.date) && (!c.rowStart || c.rowStart.slice(11, 16) === local.time));
+    const evaluations = pool.filter(agrees).map((c) => evaluateCandidate(event, artistName, c, { matchStartTime: false }));
     const passing = evaluations.filter((e) => e.ok);
     const { action } = decideOutcome({ storedUrl: "", storedVerified: false, storedCandidate: null, passing, catalogComplete: true });
     outcomes.push({ id: event.id, artist: artistName, city: event.city, venue: event.venue, action, url: passing.length === 1 ? passing[0].url : "" });
+  }
+  // One listing can never stand for two shows: if several events would take the
+  // same URL, none of them is an exact match.
+  const claimed = new Map();
+  for (const o of outcomes) if (o.action === "add" && o.url) claimed.set(o.url, (claimed.get(o.url) || 0) + 1);
+  for (const o of outcomes) {
+    if (o.action === "add" && o.url && claimed.get(o.url) > 1) { o.action = "conflict"; o.url = ""; }
   }
   const count = (a) => outcomes.filter((o) => o.action === a).length;
   return { feedRows: rows.length, usableRows: candidates.length, eventsChecked: selected.length, wouldAdd: count("add"), ambiguous: count("conflict"), none: count("none"), outcomes };
@@ -102,7 +129,21 @@ function selfTest() {
   assert.equal(result.outcomes.find((o) => o.id === "e1").url, "https://seller.example/e/1");
   const wrongHost = matchFeed({ rows, events, registry, artists, allowedHosts: ["other.example"], now: new Date("2099-01-01") });
   assert.equal(wrongHost.wouldAdd, 0, "URLs off the allowed host are dropped");
-  return 5;
+  // Matinee and evening on the same day: a date-only row fits neither, a timed row fits one.
+  const twin = [
+    { id: "m", artist_slug: "demo", city: "London", venue: "O2 Arena", datetime_iso: "2099-03-01T14:00:00Z", timezone: "Europe/London" },
+    { id: "n", artist_slug: "demo", city: "London", venue: "O2 Arena", datetime_iso: "2099-03-01T19:00:00Z", timezone: "Europe/London" }
+  ];
+  const oneRow = [{ id: "9", name: "Demo Band", venue: "O2 Arena", city: "London", date: "2099-03-01", url: "https://seller.example/e/9" }];
+  const shared = matchFeed({ rows: oneRow, events: twin, registry, artists, allowedHosts: ["seller.example"], now: new Date("2099-01-01") });
+  assert.equal(shared.wouldAdd, 0, "one date-only row cannot stand for a matinee and an evening show");
+  const timed = matchFeed({ rows: [{ ...oneRow[0], start: "2099-03-01T19:00" }], events: twin, registry, artists, allowedHosts: ["seller.example"], now: new Date("2099-01-01") });
+  assert.equal(timed.wouldAdd, 1, "a timed row matches only the show at that time");
+  assert.equal(timed.outcomes.find((o) => o.id === "n").url, "https://seller.example/e/9");
+  // A date written in the name never overrides the row's own date.
+  const named = matchFeed({ rows: [{ id: "8", name: "Demo Band 2099-03-01", venue: "O2 Arena", city: "London", date: "2099-03-02", url: "https://seller.example/e/8" }], events, registry, artists, allowedHosts: ["seller.example"], now: new Date("2099-01-01") });
+  assert.equal(named.wouldAdd, 0, "name date does not beat the feed date");
+  return 8;
 }
 
 async function main() {

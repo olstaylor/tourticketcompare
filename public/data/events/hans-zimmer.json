@@ -67,6 +67,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdZZ_3GkmRvUZw",
@@ -86,7 +93,8 @@
     "genre": "Classical",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8270975",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8270975/Hans-Zimmer-tickets-Fri-Feb-19-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/hans-zimmer-elmont-tickets-2-19-2027/event/107668638"
+    "stubhub_international_url": "https://www.stubhub.ie/hans-zimmer-elmont-tickets-2-19-2027/event/107668638",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702191930"
   },
   {
     "id": "tm-hans-zimmer-2027-newark-vv1aezkfygkepjhre",
@@ -156,6 +164,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702211930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfYGkePJHRe",
@@ -175,7 +190,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702211930"
   },
   {
     "id": "tm-hans-zimmer-2027-philadelphia-1kgzvpgaga1lecy",
@@ -245,6 +261,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702231930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kGZvPGaGA1LecY",
@@ -263,7 +286,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702231930"
   },
   {
     "id": "tm-hans-zimmer-2027-boston-vv1avzkftgkdjvzxr",
@@ -333,6 +357,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702241930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkftGkdjVZxR",
@@ -352,7 +383,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702241930"
   },
   {
     "id": "tm-hans-zimmer-2027-kanata-1aszkf0gkdalm2x",
@@ -645,6 +677,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703031930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_3GkY-oWzW",
@@ -664,7 +703,8 @@
       "AEG PRESENTS"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703031930"
   },
   {
     "id": "tm-hans-zimmer-2027-chicago-vv178z_3gkta7u7g",
@@ -734,6 +774,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv178Z_3GkTA7u7G",
@@ -753,7 +800,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703051930"
   },
   {
     "id": "tm-hans-zimmer-2027-cincinnati-1avbz_3gkbx_fb1",
@@ -823,6 +871,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703071930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_3GkBx_fB1",
@@ -841,7 +896,8 @@
     "organizer_names": [
       "AEG PRESENTS"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703071930"
   },
   {
     "id": "tm-hans-zimmer-2027-charlotte-g5evz_3h3lwh3",
@@ -911,6 +967,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_3H3LwH3",
@@ -929,7 +992,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703091930"
   },
   {
     "id": "tm-hans-zimmer-2027-orlando-1axzkfygkexmgrx",
@@ -999,6 +1063,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AxZkfYGkexMgrX",
@@ -1018,7 +1089,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703111930"
   },
   {
     "id": "tm-hans-zimmer-2027-miami-vvg1vz_3gotwd8",
@@ -1088,6 +1160,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703131930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_3GOtwD8",
@@ -1106,7 +1185,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703131930"
   },
   {
     "id": "tm-hans-zimmer-2027-tampa-vvg1vz_3xhwnhj",
@@ -1176,6 +1256,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703141930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_3XHwnHJ",
@@ -1195,7 +1282,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703141930"
   },
   {
     "id": "tm-hans-zimmer-2027-atlanta-vvg1zz_3ebknkc",
@@ -1265,6 +1353,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703161930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_3EbKNKC",
@@ -1284,7 +1379,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703161930"
   },
   {
     "id": "tm-hans-zimmer-2027-nashville-g5viz_3pzfvfc",
@@ -1354,6 +1450,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703171930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_3PZFVFC",
@@ -1373,7 +1476,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703171930"
   },
   {
     "id": "tm-hans-zimmer-2027-fort-worth-vvg1yz_8uydbmt",
@@ -1443,6 +1547,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_8UYDbMt",
@@ -1462,7 +1573,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703221930"
   },
   {
     "id": "tm-hans-zimmer-2027-denver-g5vzz_keile5w",
@@ -1532,6 +1644,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703251930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_KeilE5w",
@@ -1551,7 +1670,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703251930"
   },
   {
     "id": "tm-hans-zimmer-2027-phoenix-1av0z_3gktywjdb",
@@ -1621,6 +1741,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703301930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_3GkTywjdB",
@@ -1633,7 +1760,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703301930"
   },
   {
     "id": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
@@ -1792,6 +1920,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_32UcFLK",
@@ -1821,7 +1956,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704041930"
   },
   {
     "id": "tm-hans-zimmer-2027-sacramento-g5vyz_3nnpqvc",
@@ -1891,6 +2027,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_3nNPQVC",
@@ -1910,7 +2053,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930"
   },
   {
     "id": "tm-hans-zimmer-2027-vancouver-1av7z_3gkxmnqqq",
@@ -2069,6 +2213,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_3ExnTSl",
@@ -2088,7 +2239,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930"
   },
   {
     "id": "tm-hans-zimmer-2027-portland-vvg1hz_3zbqmzv",
@@ -2158,6 +2310,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_3zbQmZV",
@@ -2176,7 +2335,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930"
   },
   {
     "id": "tm-hans-zimmer-2027-hartford-z7r9jz1aavvqk",

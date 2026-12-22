@@ -1149,13 +1149,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701062359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_44GxF5-",
@@ -1163,8 +1156,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343665",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343665/Brandi-Carlile-tickets-Wed-Jan-6-2027-Paramount-Theatre-Seattle",
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701062359"
+    "genre": "Rock"
   },
   {
     "id": "tm-brandi-carlile-2027-seattle-vvg1hz_44gnb5t",
@@ -1297,13 +1289,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701102359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_44G0z5w",
@@ -1311,8 +1296,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343667",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343667/Brandi-Carlile-tickets-Sun-Jan-10-2027-Paramount-Theatre-Seattle",
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701102359"
+    "genre": "Rock"
   },
   {
     "id": "tm-brandi-carlile-2027-dublin-1abzku4gkdpubm4",

@@ -682,21 +682,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2711212000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503",
-    "genre": "World",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2711212000"
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",

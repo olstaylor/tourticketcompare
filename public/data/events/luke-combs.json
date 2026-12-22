@@ -241,13 +241,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-philadelphia-2704241745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_8GklpK2ll",
@@ -259,8 +252,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-philadelphia-2704241745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-foxborough-vv177z_8gkinn93w",
@@ -330,13 +322,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-foxborough-2705011745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_8GkINn93w",
@@ -348,8 +333,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-foxborough-2705011745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-pittsburgh-1avbz_8gkd1oiqd",
@@ -419,13 +403,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-pittsburgh-2705081745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_8GkD1oiqd",
@@ -438,8 +415,7 @@
       "AEG - TICKETING",
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-pittsburgh-2705081745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-kansas-city-vv1akzkf6gkesjbxu",
@@ -502,13 +478,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-kansas-city-2705151745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkf6GkeSjBxu",
@@ -519,8 +488,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-kansas-city-2705151745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-edmonton-1av7z_8gkw3oea5",
@@ -825,13 +793,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-denver-2706191745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_8l39sxz",
@@ -843,8 +804,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-denver-2706191745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-san-diego-vvg1iz_8l9y-6a",
@@ -914,13 +874,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-san-diego-2706261745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_8l9Y-6a",
@@ -932,8 +885,7 @@
     "organizer_names": [
       "AEG PRESENTS"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-san-diego-2706261745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-minneapolis-z7r9jz1aazgx6",
@@ -1003,13 +955,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-minneapolis-2704101745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZgx6",
@@ -1017,7 +962,6 @@
     "status": "on-sale",
     "stubhub_international_url": "https://www.stubhub.ie/luke-combs-minneapolis-tickets-4-10-2027/event/107482402",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8203741",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8203741/Luke-Combs-tickets-Sat-Apr-10-2027-US-Bank-Stadium",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-minneapolis-2704101745-tix"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8203741/Luke-Combs-tickets-Sat-Apr-10-2027-US-Bank-Stadium"
   }
 ]

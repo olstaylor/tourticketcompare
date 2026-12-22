@@ -1202,13 +1202,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/nothing-but-thieves-2704042000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_5bLnVha",
@@ -1228,8 +1221,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/nothing-but-thieves-2704042000"
+    "genre": "Rock"
   },
   {
     "id": "tm-nothing-but-thieves-2027-phoenix-17k8v0g659aif3n",

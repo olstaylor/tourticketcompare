@@ -349,13 +349,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/bon-jovi-2707281900",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk48Gke-15d8",
@@ -380,8 +373,7 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/bon-jovi-2707281900"
+    "genre": "Rock"
   },
   {
     "id": "tm-bon-jovi-2027-toronto-1a8zk48je1zze8k",

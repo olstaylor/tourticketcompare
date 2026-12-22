@@ -967,13 +967,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_pbvG7sogY",
@@ -986,8 +979,7 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803"
   },
   {
     "id": "tm-sam-fender-2027-new-york-g5dyz_pnxxsdo",
@@ -1057,13 +1049,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_pnXxSdo",
@@ -1082,8 +1067,7 @@
         "end": "2027-04-23T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048"
   },
   {
     "id": "tm-sam-fender-2027-toronto-1avzz_pgkl1qlzt",

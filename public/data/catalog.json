@@ -9209,7 +9209,7 @@
         "last_checked_at": "2026-12-21"
       },
       "provider_type": "marketplace",
-      "public_enabled": false,
+      "public_enabled": true,
       "requires_verified_destination": true,
       "credential_type": "partnerize",
       "credential_fields": [

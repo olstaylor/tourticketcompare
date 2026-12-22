@@ -54,8 +54,14 @@ export function destinationOf(deepLink) {
 export function feedRowsToListings(records) {
   return records
     .filter((r) => r.category === "music")
-    .map((r) => ({ id: r.event_id, name: r.event_name, venue: r.venue_name, city: r.venue_city, date: String(r.event_start_date || "").slice(0, 10), url: destinationOf(r.deep_link) }))
-    .filter((r) => r.id && r.url && /^\d{4}-\d{2}-\d{2}$/.test(r.date));
+    .map((r) => ({ id: r.event_id, name: r.event_name, venue: r.venue_name, city: r.venue_city, date: String(r.event_start_date || "").slice(0, 10), start: String(r.event_start_date || "").slice(0, 16), url: destinationOf(r.deep_link) }))
+    .filter((r) => r.id && r.url && /^\d{4}-\d{2}-\d{2}$/.test(r.date))
+    // Ticombo page addresses end in the local start (yymmddHHMM). When that date
+    // disagrees with the feed's own date the listing is ambiguous: drop it.
+    .filter((r) => {
+      const m = r.url.match(/-(\d{2})(\d{2})(\d{2})\d{4}$/);
+      return !m || `20${m[1]}-${m[2]}-${m[3]}` === r.date;
+    });
 }
 
 const isUs = (event) => /^united states/i.test(String(event?.country || ""));

@@ -2853,6 +2853,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2709041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkezIPiZ",
@@ -2872,7 +2879,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400645",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400645/U2-tickets-Sat-Sep-4-2027-Soldier-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2709041930"
   },
   {
     "id": "tm-u2-2027-miami-vvg1vz_9aldoid",

@@ -4458,13 +4458,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702191930",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "timezone": "America/New_York",
@@ -4478,8 +4471,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702191930"
+    "genre": "Pop"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwdwpi",

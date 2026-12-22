@@ -12683,13 +12683,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702191930",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "timezone": "America/New_York",
@@ -12703,8 +12696,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702191930"
+    "genre": "Pop"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwdwpi",
@@ -46218,6 +46210,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702042359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-Gke0ycT0",
@@ -46237,7 +46236,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7785086/Metallica-tickets-Thu-Feb-4-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/metallica-las-vegas-tickets-2-4-2027/event/107133087",
     "ticket_limit": 4,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702042359"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gkepzr6s",
@@ -46307,13 +46307,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702062000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-GkePzr6s",
@@ -46333,8 +46326,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702062000"
+    "genre": "Metal"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gke0ywtn",
@@ -46404,6 +46396,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702182359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-Gke0yWTn",
@@ -46423,7 +46422,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7785088/Metallica-tickets-Thu-Feb-18-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/metallica-las-vegas-tickets-2-18-2027/event/107133091",
     "ticket_limit": 4,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702182359"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gkepzr6g",
@@ -46493,13 +46493,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702202000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-GkePzr6g",
@@ -46519,8 +46512,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702202000"
+    "genre": "Metal"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gke0buti",
@@ -46590,6 +46582,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702252359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-Gke0BuTi",
@@ -46609,7 +46608,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7785090/Metallica-tickets-Thu-Feb-25-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/metallica-las-vegas-tickets-2-25-2027/event/107133093",
     "ticket_limit": 4,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2702252359"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gkepzxff",
@@ -46679,13 +46679,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2703132000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-GkePzXFF",
@@ -46705,8 +46698,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2703132000"
+    "genre": "Metal"
   },
   {
     "id": "tm-my-chemical-romance-2026-minneapolis-vv1kvovngegageom5",
@@ -55400,13 +55392,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802052000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_u1sfm0B",
@@ -55426,8 +55411,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802052000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-seattle-vvg1hz_u4jzxck",
@@ -55497,13 +55481,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802072000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_u4JzxCk",
@@ -55523,8 +55500,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802072000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-san-diego-z7r9jz1a7pggy",
@@ -55594,13 +55570,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802102000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7PgGY",
@@ -55609,8 +55578,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8086304",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8086304/Don-Omar-tickets-Wed-Feb-10-2027-Pechanga-Arena-San-Diego",
     "genre": "World",
-    "stubhub_international_url": "https://www.stubhub.ie/don-omar-san-diego-tickets-2-10-2027/event/107418003",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802102000"
+    "stubhub_international_url": "https://www.stubhub.ie/don-omar-san-diego-tickets-2-10-2027/event/107418003"
   },
   {
     "id": "tm-don-omar-2027-fresno-g5vyz_u5k7ws7",
@@ -55680,13 +55648,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802112000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_u5k7wS7",
@@ -55706,8 +55667,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802112000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-inglewood-vvg10z_u2a3ul3",
@@ -55777,13 +55737,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802122000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_u2a3ul3",
@@ -55803,8 +55756,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802122000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-toronto-177zv0g6u2fwanb",
@@ -56119,13 +56071,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2802282000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17GZv0G6u15uw7e",
@@ -56145,8 +56090,7 @@
     "genre": "Hip-Hop/Rap",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8071963",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8071963/Don-Omar-tickets-Sun-Feb-28-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/don-omar-elmont-tickets-2-28-2027/event/107447676",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2802282000"
+    "stubhub_international_url": "https://www.stubhub.ie/don-omar-elmont-tickets-2-28-2027/event/107447676"
   },
   {
     "id": "tm-don-omar-2027-newark-vvg1fz_u5xkezy",
@@ -56216,13 +56160,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803032000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1FZ_u5XkezY",
@@ -56242,8 +56179,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803032000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-baltimore-17a8v0g6ukar9g1",
@@ -56487,13 +56423,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803072000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_u3MKhZT",
@@ -56518,8 +56447,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803072000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-tampa-vvg1vz_uc-buha",
@@ -56589,13 +56517,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803102000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_uC-BUha",
@@ -56614,8 +56535,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803102000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-miami-vvg1vz_uk8ovtf",
@@ -56685,13 +56605,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803122000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_uk8OVtf",
@@ -56710,8 +56623,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803122000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-don-omar-2027-orlando-17fov0g6u6m7kw6",
@@ -56781,13 +56693,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/don-omar-2803142000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17FOv0G6u6M7kw6",
@@ -56812,8 +56717,7 @@
       "CMN - CARDENAS MARKETING NETWORK"
     ],
     "ticket_limit": 8,
-    "genre": "Hip-Hop/Rap",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/don-omar-2803142000"
+    "genre": "Hip-Hop/Rap"
   },
   {
     "id": "tm-luke-combs-2027-arlington-z7r9jz1aazyf6",
@@ -57057,13 +56961,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-philadelphia-2704241745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_8GklpK2ll",
@@ -57075,8 +56972,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-philadelphia-2704241745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-foxborough-vv177z_8gkinn93w",
@@ -57146,13 +57042,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-foxborough-2705011745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_8GkINn93w",
@@ -57164,8 +57053,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-foxborough-2705011745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-pittsburgh-1avbz_8gkd1oiqd",
@@ -57235,13 +57123,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-pittsburgh-2705081745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_8GkD1oiqd",
@@ -57254,8 +57135,7 @@
       "AEG - TICKETING",
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-pittsburgh-2705081745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-kansas-city-vv1akzkf6gkesjbxu",
@@ -57318,13 +57198,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-kansas-city-2705151745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkf6GkeSjBxu",
@@ -57335,8 +57208,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-kansas-city-2705151745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-edmonton-1av7z_8gkw3oea5",
@@ -57641,13 +57513,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-denver-2706191745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_8l39sxz",
@@ -57659,8 +57524,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-denver-2706191745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-luke-combs-2027-san-diego-vvg1iz_8l9y-6a",
@@ -57730,13 +57594,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-san-diego-2706261745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_8l9Y-6a",
@@ -57748,8 +57605,7 @@
     "organizer_names": [
       "AEG PRESENTS"
     ],
-    "genre": "Country",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-san-diego-2706261745-tix"
+    "genre": "Country"
   },
   {
     "id": "tm-blue-october-2026-abilene-z7r9jz1a7-v0n",
@@ -67908,13 +67764,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/nothing-but-thieves-2704042000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_5bLnVha",
@@ -67934,8 +67783,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/nothing-but-thieves-2704042000"
+    "genre": "Rock"
   },
   {
     "id": "tm-nothing-but-thieves-2027-phoenix-17k8v0g659aif3n",
@@ -74058,13 +73906,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/luke-combs-minneapolis-2704101745-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZgx6",
@@ -74072,8 +73913,7 @@
     "status": "on-sale",
     "stubhub_international_url": "https://www.stubhub.ie/luke-combs-minneapolis-tickets-4-10-2027/event/107482402",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8203741",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8203741/Luke-Combs-tickets-Sat-Apr-10-2027-US-Bank-Stadium",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/luke-combs-minneapolis-2704101745-tix"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8203741/Luke-Combs-tickets-Sat-Apr-10-2027-US-Bank-Stadium"
   },
   {
     "id": "tm-sombr-2027-hamburg-z698xzc2z1k-yjfqj",
@@ -93789,13 +93629,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704231945",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3NPi4Df",
@@ -93808,8 +93641,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704231945"
+    "genre": "Pop"
   },
   {
     "id": "tm-harry-styles-2027-pasadena-vvg1iz_3ntnu7b",
@@ -93879,13 +93711,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704241945",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3NtnU7b",
@@ -93898,8 +93723,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704241945"
+    "genre": "Pop"
   },
   {
     "id": "tm-harry-styles-2027-toronto-1a8zkftgkdpce50",
@@ -101331,13 +101155,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/harry-styles-2704301945",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_3Bgqfli",
@@ -101350,8 +101167,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/harry-styles-2704301945"
+    "genre": "Pop"
   },
   {
     "id": "tm-harry-styles-2027-pasadena-vvg1iz_3bg-0lz",
@@ -107063,6 +106879,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvx-d",
@@ -107073,7 +106896,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255116",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255116/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Rocket-Arena",
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500"
   },
   {
     "id": "tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1",
@@ -112754,13 +112578,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-2703131800",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_3RSxTwD",
@@ -112795,8 +112612,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-2703131800"
+    "genre": "Metal"
   },
   {
     "id": "tm-metallica-2027-el-paso-vvg1yz_3zjrn4d",
@@ -135411,13 +135227,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705012359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_Kko6pz2",
@@ -135436,8 +135245,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705012359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-durham-g5evz_klljeql",
@@ -135500,13 +135308,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705042359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_KLLJEQL",
@@ -135529,8 +135330,7 @@
     ],
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287504/Lizzy-McAlpine-tickets-Tue-May-4-2027-Durham-Performing-Arts-Center",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287504",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705042359"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287504"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-detroit-vv1afzkfmgkdd0jd5",
@@ -135964,13 +135764,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706162359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_KqSM0Og",
@@ -135994,8 +135787,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706162359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-philadelphia-1ayzkfsgkdubyxp",
@@ -136065,13 +135857,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706182359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AYZkfsGkdUbyXp",
@@ -136095,8 +135880,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706182359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-boston-vv1a8vpuzga1bapr",
@@ -143084,13 +142868,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702272000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-GkePzm6y",
@@ -143110,8 +142887,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2702272000"
+    "genre": "Metal"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gke0butu",
@@ -143181,6 +142957,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2703042359",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-Gke0BuTU",
@@ -143200,7 +142983,8 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7785868/Metallica-tickets-Thu-Mar-4-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/metallica-las-vegas-tickets-3-4-2027/event/107133097",
     "ticket_limit": 4,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2-day-ticket-2703042359"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gkepzm6w",
@@ -143270,13 +143054,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2703062000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zko-GkePzm6W",
@@ -143296,8 +143073,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/metallica-life-burns-faster-2703062000"
+    "genre": "Metal"
   },
   {
     "id": "tm-metallica-2027-las-vegas-1a9zko-gke0bqtz",
@@ -175400,21 +175176,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2704302359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAekq3",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287525",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287525/Lizzy-McAlpine-tickets-Fri-Apr-30-2027-The-Bomb-Factory",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2704302359"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287525/Lizzy-McAlpine-tickets-Fri-Apr-30-2027-The-Bomb-Factory"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-atlanta-z7r9jz1aaea-b",
@@ -175769,21 +175537,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705172359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAekqK",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287528",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287528/Lizzy-McAlpine-tickets-Mon-May-17-2027-The-Midland-Theatre-MO",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705172359"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287528/Lizzy-McAlpine-tickets-Mon-May-17-2027-The-Midland-Theatre-MO"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p",
@@ -176015,13 +175775,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2707062359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeAx6",
@@ -176029,8 +175782,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287530",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287530/Lizzy-McAlpine-tickets-Tue-Jul-6-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/lizzy-mcalpine-morrison-tickets-7-6-2027/event/107669216",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2707062359"
+    "stubhub_international_url": "https://www.stubhub.ie/lizzy-mcalpine-morrison-tickets-7-6-2027/event/107669216"
   },
   {
     "id": "tm-dinosaur-jr-2027-philadelphia-z7r9jz1aavk18",
@@ -246760,13 +246512,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/slipknot-2708182359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_ZkfgGkdFOIFq",
@@ -246790,8 +246535,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Metal",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/slipknot-2708182359"
+    "genre": "Metal"
   },
   {
     "id": "tm-noah-kahan-2026-glasgow-1adbz_fgkn7svza",
@@ -248725,13 +248469,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701152359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXRs0",
@@ -248751,8 +248488,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701152359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsj",
@@ -248822,13 +248558,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701162359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXTsJ",
@@ -248848,8 +248577,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701162359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsi",
@@ -248919,13 +248647,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701222359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXTsi",
@@ -248945,8 +248666,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701222359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpt2sm",
@@ -249016,13 +248736,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701232359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpT2sm",
@@ -249042,8 +248755,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701232359"
+    "genre": "Rock"
   },
   {
     "id": "tm-journey-2026-biloxi-g5viz_19l6he3",
@@ -254387,13 +254099,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703022000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_KGkS7LiFe",
@@ -254402,8 +254107,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8307184",
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307184/Rod-Stewart-tickets-Tue-Mar-2-2027-Santander-Arena",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703022000"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8307184/Rod-Stewart-tickets-Tue-Mar-2-2027-Santander-Arena"
   },
   {
     "id": "tm-rod-stewart-2027-niagara-falls-16vzzbmcag7m0q9",
@@ -288734,13 +288438,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701082359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4eGkdcMDNS",
@@ -288760,8 +288457,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332074",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-8-2027/event/107675877",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701082359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk4egkdmahp8",
@@ -288831,13 +288527,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701092359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4eGkdmAhP8",
@@ -288857,8 +288546,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332075",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-9-2027/event/107678064",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701092359"
+    "genre": "Rock"
   },
   {
     "id": "tm-sienna-spiro-2027-new-york-g5dyz_46d6wnd",
@@ -306253,13 +305941,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/bon-jovi-2707281900",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk48Gke-15d8",
@@ -306284,8 +305965,7 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/bon-jovi-2707281900"
+    "genre": "Rock"
   },
   {
     "id": "tm-bon-jovi-2027-toronto-1a8zk48je1zze8k",
@@ -317139,13 +316819,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701062359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_44GxF5-",
@@ -317153,8 +316826,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343665",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343665/Brandi-Carlile-tickets-Wed-Jan-6-2027-Paramount-Theatre-Seattle",
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701062359"
+    "genre": "Rock"
   },
   {
     "id": "tm-brandi-carlile-2027-seattle-vvg1hz_44gnb5t",
@@ -317287,13 +316959,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701102359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_44G0z5w",
@@ -317301,8 +316966,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343667",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343667/Brandi-Carlile-tickets-Sun-Jan-10-2027-Paramount-Theatre-Seattle",
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/brandi-carlile-2701102359"
+    "genre": "Rock"
   },
   {
     "id": "tm-brandi-carlile-2027-dublin-1abzku4gkdpubm4",
@@ -321929,13 +321593,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703061500",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk49GkdDVpRj",
@@ -321947,8 +321604,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2703061500"
+    "genre": "Rock"
   },
   {
     "id": "tm-rod-stewart-2027-lincoln-g5vyz_4ho4bgw",
@@ -322011,13 +321667,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/rod-stewart-2708141300",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_4ho4Bgw",
@@ -322026,8 +321675,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8343679",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8343679/Rod-Stewart-tickets-Sat-Aug-14-2027-The-Venue-At-Thunder-Valley-Casino-Resort",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/rod-stewart-2708141300"
+    "genre": "Rock"
   },
   {
     "id": "tm-weezer-2027-auckland-1fazvp4sz3z7g15d",
@@ -348708,13 +348356,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lord-huron-los-angeles-2701101900-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_2Ug7bzu",
@@ -348738,8 +348379,7 @@
         "end": "2027-01-11T05:00:00Z"
       }
     ],
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lord-huron-los-angeles-2701101900-tix"
+    "genre": "Rock"
   },
   {
     "id": "tm-lord-huron-2027-los-angeles-vvg10z_2ugkfzf",
@@ -348809,13 +348449,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lord-huron-los-angeles-2701111900-tix",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG10Z_2UgkFzf",
@@ -348839,8 +348472,7 @@
         "end": "2027-01-12T05:00:00Z"
       }
     ],
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lord-huron-los-angeles-2701111900-tix"
+    "genre": "Rock"
   },
   {
     "id": "tm-lord-huron-2027-los-angeles-vvg10z_2d_gilx",
@@ -376347,13 +375979,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2705222030",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_fLV5i1R",
@@ -376368,8 +375993,7 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8355710",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8355710/Los-Tigres-del-Norte-tickets-Sat-May-22-2027-Moda-Center-at-the-Rose-Quarter",
-    "genre": "Latin",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2705222030"
+    "genre": "Latin"
   },
   {
     "id": "tm-zac-brown-band-2027-sparks-1avjz_4gkrmjou6",
@@ -388677,13 +388301,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705081530",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kA8vP__GAurfU5",
@@ -388703,8 +388320,7 @@
         "end": "2027-04-11T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bristow-tickets-5-8-2027/event/107680957",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705081530"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-bristow-tickets-5-8-2027/event/107680957"
   },
   {
     "id": "tm-kings-of-leon-2027-philadelphia-vv1aezk4xgkdfbii2",
@@ -388753,13 +388369,6 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705121530",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4xGkdFBII2",
@@ -388776,8 +388385,7 @@
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-04-13T02:00:00Z"
       }
-    ],
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705121530"
+    ]
   },
   {
     "id": "tm-kings-of-leon-2027-cuyahoga-falls-vv16azk4nouzac7agu",
@@ -388847,13 +388455,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705141530",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16AZk4NOUZAC7AGu",
@@ -388883,8 +388484,7 @@
         "end": "2027-05-14T18:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-cuyahoga-falls-tickets-5-14-2027/event/107680913",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705141530"
+    "stubhub_international_url": "https://www.stubhub.ie/kings-of-leon-cuyahoga-falls-tickets-5-14-2027/event/107680913"
   },
   {
     "id": "tm-kings-of-leon-2027-noblesville-vv1aazk4ngkdiu1bn",
@@ -388947,13 +388547,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705151530",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk4NGkdIU1bN",
@@ -388972,8 +388565,7 @@
         "start": "2026-11-13T14:00:00Z",
         "end": "2027-04-16T02:00:00Z"
       }
-    ],
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/kings-of-leon-with-band-of-horses-2705151530"
+    ]
   },
   {
     "id": "tm-kings-of-leon-2027-grand-rapids-vv1afzk4xgkdurf5s",
@@ -396822,13 +396414,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706161730",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_pKn5gmk",
@@ -396848,8 +396433,7 @@
         "end": "2027-07-10T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-atlanta-tickets-7-16-2027/event/107680883",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706161730"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-atlanta-tickets-7-16-2027/event/107680883"
   },
   {
     "id": "tm-fall-out-boy-2027-washington-1avfz_4gkhvu21c",
@@ -396919,13 +396503,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706181730",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_4GkHvU21c",
@@ -396945,8 +396522,7 @@
         "end": "2027-07-12T02:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-washington-tickets-7-18-2027/event/107680890",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2706181730"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-washington-tickets-7-18-2027/event/107680890"
   },
   {
     "id": "tm-fall-out-boy-2027-detroit-vv1afzk4jgkdvw4eb",
@@ -402553,13 +402129,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704291900",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fDKJTUM",
@@ -402589,8 +402158,7 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361884/Marc-Anthony-tickets-Thu-Apr-29-2027-Frost-Bank-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361884",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-san-antonio-tickets-4-29-2027/event/107680732",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704291900"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-san-antonio-tickets-4-29-2027/event/107680732"
   },
   {
     "id": "tm-marc-anthony-2027-anaheim-vv170z_fgkmcohlk",
@@ -406387,13 +405955,6 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/tame-impala-2702102359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZk4JGkeXPfxk",
@@ -406412,8 +405973,7 @@
         "start": "2026-11-20T18:00:00Z",
         "end": "2027-02-10T20:00:00Z"
       }
-    ],
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/tame-impala-2702102359"
+    ]
   },
   {
     "id": "tm-tame-impala-2027-tlajomulco-de-zuniga-g5dvz_pmifp7m",
@@ -409300,13 +408860,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k7Z_pbvG7sogY",
@@ -409319,8 +408872,7 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2706031630"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-boston-tickets-4-20-2027/event/107681803"
   },
   {
     "id": "tm-sam-fender-2027-new-york-g5dyz_pnxxsdo",
@@ -409390,13 +408942,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_pnXxSdo",
@@ -409415,8 +408960,7 @@
         "end": "2027-04-23T01:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/sam-fender-2704221930"
+    "stubhub_international_url": "https://www.stubhub.ie/sam-fender-new-york-tickets-4-22-2027/event/107681048"
   },
   {
     "id": "tm-sam-fender-2027-toronto-1avzz_pgkl1qlzt",
@@ -410603,6 +410147,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706051400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk40GkdLc1YP",
@@ -410631,7 +410182,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369575",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706051400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp",
@@ -410694,6 +410246,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706121400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4PGkd6OQqp",
@@ -410722,7 +410281,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369577",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706121400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbhbjx",
@@ -410892,6 +410452,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706191400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k8Z_pb3G7S3VY",
@@ -410920,7 +410487,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369580",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369580/KPOP-Demon-Hunters-tickets-Sat-Jun-19-2027-United-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369580/KPOP-Demon-Hunters-tickets-Sat-Jun-19-2027-United-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706191400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-indianapolis-vv1aazk40gkes_m63",
@@ -411379,6 +410947,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707031400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZk4PGkeDZz2s",
@@ -411406,7 +410981,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369626",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369626/KPOP-Demon-Hunters-tickets-Sat-Jul-3-2027-PPG-Paints-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369626/KPOP-Demon-Hunters-tickets-Sat-Jul-3-2027-PPG-Paints-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707031400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-charlotte-g5evz_p39bkd-",
@@ -411575,6 +411151,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707101400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_p9Cj0zU",
@@ -411603,7 +411186,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369587",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369587/KPOP-Demon-Hunters-tickets-Sat-Jul-10-2027-State-Farm-Arena-GA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369587/KPOP-Demon-Hunters-tickets-Sat-Jul-10-2027-State-Farm-Arena-GA",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707101400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4",
@@ -411666,6 +411250,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707171300",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AxZk4JGkdj4fT4",
@@ -411694,7 +411285,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369589",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369589/KPOP-Demon-Hunters-tickets-Sat-Jul-17-2027-Kia-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369589/KPOP-Demon-Hunters-tickets-Sat-Jul-17-2027-Kia-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707171300"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-dallas-vvg1yz_pqm-6ap",
@@ -411971,6 +411563,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707241400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16v0Z_pJ9G7lSu3",
@@ -411999,7 +411598,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369596",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369596/KPOP-Demon-Hunters-tickets-Sat-Jul-24-2027-Mortgage-Matchup-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369596/KPOP-Demon-Hunters-tickets-Sat-Jul-24-2027-Mortgage-Matchup-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707241400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih",
@@ -412062,6 +411662,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708141400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_p9CKjIH",
@@ -412090,7 +411697,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369598",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369598/KPOP-Demon-Hunters-tickets-Sat-Aug-14-2027-Tacoma-Dome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369598/KPOP-Demon-Hunters-tickets-Sat-Aug-14-2027-Tacoma-Dome",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708141400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-amsterdam-z698xzbpz16v0ozyff",
@@ -444346,6 +443954,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707311400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAf4V",
@@ -444353,7 +443968,8 @@
     "status": "on-sale",
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369630",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369630/KPOP-Demon-Hunters-tickets-Sat-Jul-31-2027-Cryptocom-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369630/KPOP-Demon-Hunters-tickets-Sat-Jul-31-2027-Cryptocom-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707311400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-las-vegas-z7r9jz1aaa_kp",
@@ -444416,6 +444032,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708071400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA_kp",
@@ -444423,7 +444046,8 @@
     "status": "on-sale",
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369634",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369634/KPOP-Demon-Hunters-tickets-Sat-Aug-7-2027-T-Mobile-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369634/KPOP-Demon-Hunters-tickets-Sat-Aug-7-2027-T-Mobile-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708071400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-oakland-z7r9jz1aaa_ff",
@@ -481975,6 +481599,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/u2-2709041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkezIPiZ",
@@ -481994,7 +481625,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400645",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400645/U2-tickets-Sat-Sep-4-2027-Soldier-Field",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-chicago-tickets-9-4-2027/event/107691184",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/u2-2709041930"
   },
   {
     "id": "tm-dermot-kennedy-2027-halifax-1adfz_pgksgbf1i",
@@ -501202,13 +500834,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707301700",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7M8e",
@@ -501219,8 +500844,7 @@
     ],
     "genre": "Alternative",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362638",
-    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-boston-tickets-7-30-2027/event/107680899",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/fall-out-boy-2707301700"
+    "stubhub_international_url": "https://www.stubhub.ie/fall-out-boy-boston-tickets-7-30-2027/event/107680899"
   },
   {
     "id": "tm-10cc-2027-cork-1avoz_bgklz_igw",
@@ -504372,21 +503996,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2711212000",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503",
-    "genre": "World",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2711212000"
+    "genre": "World"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",

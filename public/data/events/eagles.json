@@ -723,13 +723,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701152359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXRs0",
@@ -749,8 +742,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701152359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsj",
@@ -820,13 +812,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701162359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXTsJ",
@@ -846,8 +831,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701162359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpxtsi",
@@ -917,13 +901,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701222359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpXTsi",
@@ -943,8 +920,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701222359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk3dgkdpt2sm",
@@ -1014,13 +990,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701232359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk3dGkdpT2sm",
@@ -1040,8 +1009,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701232359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk4egkdcmdns",
@@ -1111,13 +1079,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701082359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4eGkdcMDNS",
@@ -1137,8 +1098,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332074",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-8-2027/event/107675877",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701082359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1a9zk4egkdmahp8",
@@ -1208,13 +1168,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/eagles-2701092359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4eGkdmAhP8",
@@ -1234,8 +1187,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332075",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-9-2027/event/107678064",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/eagles-2701092359"
+    "genre": "Rock"
   },
   {
     "id": "tm-eagles-2027-las-vegas-1avjz_fgkwrpbjf",

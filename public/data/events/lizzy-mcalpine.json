@@ -365,13 +365,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705012359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_Kko6pz2",
@@ -390,8 +383,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705012359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-durham-g5evz_klljeql",
@@ -454,13 +446,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705042359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_KLLJEQL",
@@ -483,8 +468,7 @@
     ],
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287504/Lizzy-McAlpine-tickets-Tue-May-4-2027-Durham-Performing-Arts-Center",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287504",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705042359"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287504"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-detroit-vv1afzkfmgkdd0jd5",
@@ -918,13 +902,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706162359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_KqSM0Og",
@@ -948,8 +925,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706162359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-philadelphia-1ayzkfsgkdubyxp",
@@ -1019,13 +995,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706182359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AYZkfsGkdUbyXp",
@@ -1049,8 +1018,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Pop",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2706182359"
+    "genre": "Pop"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-boston-vv1a8vpuzga1bapr",
@@ -2612,21 +2580,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2704302359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAekq3",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287525",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287525/Lizzy-McAlpine-tickets-Fri-Apr-30-2027-The-Bomb-Factory",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2704302359"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287525/Lizzy-McAlpine-tickets-Fri-Apr-30-2027-The-Bomb-Factory"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-atlanta-z7r9jz1aaea-b",
@@ -2981,21 +2941,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705172359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAekqK",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287528",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287528/Lizzy-McAlpine-tickets-Mon-May-17-2027-The-Midland-Theatre-MO",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2705172359"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287528/Lizzy-McAlpine-tickets-Mon-May-17-2027-The-Midland-Theatre-MO"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-oklahoma-city-z7r9jz1aaea-p",
@@ -3227,13 +3179,6 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
-      },
-      "ticombo": {
-        "event_id": null,
-        "url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2707062359",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeAx6",
@@ -3241,8 +3186,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8287530",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8287530/Lizzy-McAlpine-tickets-Tue-Jul-6-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/lizzy-mcalpine-morrison-tickets-7-6-2027/event/107669216",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/lizzy-mcalpine-2707062359"
+    "stubhub_international_url": "https://www.stubhub.ie/lizzy-mcalpine-morrison-tickets-7-6-2027/event/107669216"
   },
   {
     "id": "tm-lizzy-mcalpine-2027-praha-7-z698xzu0z1kufbskd",

@@ -3842,3 +3842,15 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
 .event-page .event-alert .price-alert-interest input, .event-page .event-alert .price-alert-interest button { width: 100%; min-width: 0; }
 .event-page .event-alert .price-alert-interest-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
 .event-page .event-alert .price-alert-interest-row input[type="email"] { width: 100%; max-width: none; min-width: 0; }
+/* Desktop artist date cards (22 Dec 2026): sellers in an even grid (3 across, 2 across on narrower screens), flat rows with hairlines, notes lined up with the card text. */
+@media (min-width: 621px) {
+  .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; border-top: 1px solid var(--line); }
+  .artist-page .show-card .provider-cta-primary, .artist-page .show-card .provider-cta-primary:last-child { grid-column: auto; }
+  .artist-page .show-card .provider-cta { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; min-height: 52px; padding: 10px 2px; }
+  .artist-page .show-card .provider-cta-notes { margin: 10px 0 0; padding: 0; }
+  .artist-page .show-card .provider-cta-notes .disclosure-note { padding: 0; }
+  .artist-page .show-card .price-history { margin-top: 12px; }
+}
+@media (min-width: 621px) and (max-width: 900px) {
+  .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

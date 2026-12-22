@@ -91,11 +91,13 @@ test('code works out the comparisons', () => {
   assert.equal(night.evidence.table.split('\n').length, 10);
   const wait = considerTopic({ question: 'wait-or-buy', artistSlug: 'wait-act', source, rows: waitRows, now, named: true });
   assert(wait.go);
-  assert.match(wait.evidence.findings[0], /2 of 12 lower, 10 higher, 0 about the same; middle change up 40%/);
-  assert.match(wait.evidence.findings[2], /middle saving was \$20 a ticket \(2 shows\).*extra cost was \$40 \(10 shows\)/);
+  assert.match(wait.evidence.findings[0], /2 of 12 lower, 10 higher, 0 about the same; typical change up 40%/);
+  assert.match(wait.evidence.findings[2], /typical saving was \$20 a ticket \(2 shows\).*extra cost was \$40 \(10 shows\)/);
   // Every show rose: no "biggest fall" is offered.
   const rose = considerTopic({ question: 'wait-or-buy', artistSlug: 'wait-act', source, rows: waitRows.map((r) => ({ ...r, price: r.price === 80 ? 140 : r.price })), now, named: true });
   assert.doesNotMatch(rose.evidence.findings.join('\n'), /Biggest fall/);
+  assert.match(wait.evidence.table, /Up 25% or more \| 10 \|/);
+  assert.match(wait.evidence.findings.at(-1), /^The final month before the first of them, in Austin, starts on /);
   assert(evidenceNumbers(wait.evidence).has('$40') && !evidenceNumbers(wait.evidence).has('$41'));
 });
 
@@ -181,6 +183,14 @@ test('one rewrite is allowed, then the article is rejected and kept for reading'
   const twice = await generateArticle({ evidence: night.evidence, documents: [], client: scripted(good(), weak, good(), weak), now });
   assert.equal(twice.outcome, 'rejected');
   assert(twice.markdown && twice.attempts.length === 2);
+  // A pass with changes to make is rewritten once, and the better version kept.
+  const noted = { ...passing(), issues: ['name the exception'] };
+  const polished = await generateArticle({ evidence: night.evidence, documents: [], client: scripted(good(), noted, { ...good(), summary: 'Better.' }, passing()), now });
+  assert(polished.outcome === 'accepted' && polished.markdown.includes('Better.'));
+  const kept = await generateArticle({ evidence: night.evidence, documents: [], client: scripted(good(), noted, { ...good(), summary: 'Worse.' }, weak), now });
+  assert(kept.outcome === 'accepted' && !kept.markdown.includes('Worse.'));
+  const wrong = { ...passing(), hard_fails: ['wrong_or_unsupported_fact'] };
+  assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: scripted(good(), noted, good(), wrong), now })).outcome, 'rejected');
   // A draft that fails a mechanical check is not sent for a paid review.
   const cheap = scripted({ ...good(), body: `${good().body} We like it.` }, good(), passing());
   assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: cheap, now })).outcome, 'accepted');

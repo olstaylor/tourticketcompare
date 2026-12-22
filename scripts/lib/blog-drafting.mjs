@@ -179,8 +179,9 @@ The evidence holds findings already worked out from the site's own price record.
 How to write it:
 - Answer the question in the first two sentences, using the figure that matters most to the buyer.
 - Then say what the findings mean for someone choosing. Use the ones that would change a decision and leave out the rest.
-- Say what to do, and who should ignore that advice.
-- Say once, where it fits, which site the prices are on, the day they were checked, that they are the lowest listing and that the total is set at checkout. State each limit once.
+- Say what to do, and say in a natural sentence who that advice does not suit.
+- A general statement must hold for every date it covers. Before writing that a month, a weekday or a block is dear or cheap, check it against every date in the evidence and name the exception or narrow the claim.
+- Say once, where it fits, which site the prices are on, the day they were checked, that they are the lowest listing and that the total is set at checkout. State each limit once, in your own words, and only if it matters here.
 - Plain second person, short paragraphs, sentences of different lengths, British spelling. Never "we", "us" or "our". Two to four headings, each stating a finding. No question headings, no exclamation marks, no summary at the end.
 - There is no minimum length. Most of these need 250 to 450 words. Remove every sentence that does not help the reader understand or decide.
 
@@ -204,7 +205,9 @@ ${SCORECARD.map((item) => `- ${item.key} (0 to ${item.max}): ${item.asks}`).join
 
 Use the whole range. Full marks mean you could not improve it. About two thirds means ordinary work that you would send back.
 
-hard_fails lists any of these that apply, each with nothing added: ${HARD_FAILS.join(', ')}. Use wrong_or_unsupported_fact for any claim the evidence does not support, including a cause. Use nothing_new_to_say when a reader would lose nothing if the article disappeared.
+hard_fails lists any of these that apply, each with nothing added: ${HARD_FAILS.join(', ')}. Use wrong_or_unsupported_fact for any claim the evidence does not support, including a cause, a heading that overstates, and a general statement that one date in the evidence contradicts. If you would call anything in the article inaccurate, it is a hard fail, not an issue. Use nothing_new_to_say when a reader would lose nothing if the article disappeared.
+
+issues lists only changes to make, most important first, with no praise. Never ask for anything the evidence does not contain.
 
 Return {"scores": {${SCORECARD.map((item) => `"${item.key}": 0`).join(', ')}}, "hard_fails": [], "issues": ["what is wrong and how to fix it"], "cut": ["exact sentences that add nothing"], "reader_takeaway": "what a buyer would do differently after reading"}. Return only JSON, with no code fence.`;
 
@@ -275,6 +278,7 @@ export async function generateArticle({ evidence, documents, client, now = Date.
   const attempts = [];
   let previous = null;
   let stopped = null;
+  let best = null;
   for (let attempt = 1; attempt <= 2; attempt++) try {
     const draft = await client.request(WRITER, { evidence: facts, existing_price_page: PRICE_PAGE, existing_articles: existing,
       ...(previous ? { your_last_draft: previous.draft, editor_said: previous.feedback, task: 'Rewrite the article so that each point is dealt with. Cut before you add.' } : {}) }, OUTPUT_LIMITS.draft);
@@ -290,7 +294,12 @@ export async function generateArticle({ evidence, documents, client, now = Date.
     const complete = keysPresent(draft);
     const markdown = complete ? assembleArticle(draft, evidence, { date, score: verdict.score }) : null;
     attempts.push({ markdown, score: verdict.score, problems: verdict.problems, review });
-    if (verdict.pass) return { outcome: 'accepted', markdown, score: verdict.score, review, attempts };
+    if (verdict.pass) {
+      const accepted = { outcome: 'accepted', markdown, score: verdict.score, review, attempts };
+      if (!best || verdict.score >= best.score) best = accepted;
+      // A pass with changes still to make gets the one rewrite; the better of the two is kept.
+      if (attempt === 2 || !review.issues?.length) return best;
+    }
     // Nothing to fix by rewriting when the topic itself is the problem.
     if ((review?.hard_fails || []).some((f) => ['answered_by_existing_page', 'nothing_new_to_say'].includes(f))) break;
     previous = { draft, feedback: [...verdict.problems, ...(review?.issues || []), ...(review?.cut || []).map((c) => `Cut: ${c}`)] };
@@ -301,6 +310,8 @@ export async function generateArticle({ evidence, documents, client, now = Date.
     break;
   }
   const last = attempts.at(-1);
+  // A serious fault found on the second reading may be in the first draft too.
+  if (best && !last.review?.hard_fails?.length) return best;
   return { outcome: 'rejected', stage: 'editor', markdown: last.markdown, score: last.score, problems: [...last.problems, ...(stopped ? [`rewrite stopped: ${stopped}`] : [])], review: last.review, attempts };
 }
 const keysPresent = (draft) => ['title', 'seo_title', 'description', 'summary', 'new_information', 'body'].every((key) => typeof draft?.[key] === 'string');

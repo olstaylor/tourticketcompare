@@ -576,6 +576,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4kGkdvInob",
@@ -605,7 +612,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703131900"
   },
   {
     "id": "tm-def-leppard-2027-boston-vv1a8vp88ga16tl3",
@@ -675,6 +683,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703171900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vP88GA16Tl3",
@@ -704,7 +719,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703171900"
   },
   {
     "id": "tm-def-leppard-2027-nashville-g5viz_f9p6_vj",
@@ -864,6 +880,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703211900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17A8v0G62pVh_yy",
@@ -893,7 +916,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2703211900"
   },
   {
     "id": "tm-def-leppard-2027-pittsburgh-1apzk4egkdr8ult",
@@ -1243,6 +1267,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2704131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_f1_s12h",
@@ -1272,7 +1303,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2704131900"
   },
   {
     "id": "tm-def-leppard-2027-north-little-rock-g5viz_f5gacpb",
@@ -1997,6 +2029,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705051900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_f5OoF-X",
@@ -2036,7 +2075,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705051900"
   },
   {
     "id": "tm-def-leppard-2027-sacramento-g5vyz_f5hdkto",
@@ -2106,6 +2146,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705071900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_f5hdkto",
@@ -2140,7 +2187,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705071900"
   },
   {
     "id": "tm-def-leppard-2027-seattle-vvg1hz_f1kfpyl",
@@ -2210,6 +2258,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705091900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_f1KfPyL",
@@ -2239,7 +2294,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705091900"
   },
   {
     "id": "tm-def-leppard-2027-vancouver-1aozk4agkddzaes",
@@ -2487,6 +2543,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705291900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fQMCWEZ",
@@ -2517,7 +2580,8 @@
       "COMMUNITY ARENA MANAGEMENT"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2705291900"
   },
   {
     "id": "tm-def-leppard-2027-oklahoma-city-vvg1yz_fkymbmf",
@@ -3047,6 +3111,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fpW01dI",
@@ -3075,7 +3146,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706131900"
   },
   {
     "id": "tm-def-leppard-2027-atlanta-vvg1zz_fpttjci",
@@ -3326,6 +3398,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706231900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_fKxvP6L",
@@ -3359,7 +3438,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706231900"
   },
   {
     "id": "tm-def-leppard-2027-uncasville-g5vvz_fbgzjmo",
@@ -3512,6 +3592,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706271900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AYZk4AGkePRd7Q",
@@ -3540,7 +3627,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/def-leppard-and-goo-goo-dolls-2706271900"
   },
   {
     "id": "tm-def-leppard-2027-charlotte-g5evz_fps2umn",

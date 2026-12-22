@@ -499,6 +499,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrYnKa",
@@ -523,7 +530,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342824",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342824/Foreigner-tickets-Wed-Mar-10-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-10-2027/event/107684008"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-10-2027/event/107684008",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703102000"
   },
   {
     "id": "tm-foreigner-2027-las-vegas-1avjz_kgkursnk8",
@@ -593,6 +601,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703122000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrsnK8",
@@ -617,7 +632,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342825",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342825/Foreigner-tickets-Fri-Mar-12-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-12-2027/event/107684015"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-12-2027/event/107684015",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703122000"
   },
   {
     "id": "tm-foreigner-2027-las-vegas-1avjz_kgkurwnkf",
@@ -687,6 +703,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703132000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrwnKf",
@@ -711,7 +734,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342826",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342826/Foreigner-tickets-Sat-Mar-13-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-13-2027/event/107684002"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-13-2027/event/107684002",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703132000"
   },
   {
     "id": "tm-foreigner-2027-las-vegas-1avjz_kgkursnk_",
@@ -781,6 +805,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703172000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrSnK_",
@@ -805,7 +836,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342827",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342827/Foreigner-tickets-Wed-Mar-17-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-17-2027/event/107683122"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-17-2027/event/107683122",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703172000"
   },
   {
     "id": "tm-foreigner-2027-las-vegas-1avjz_kgkurvnkq",
@@ -875,6 +907,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703192000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrVnKq",
@@ -899,7 +938,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342828",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342828/Foreigner-tickets-Fri-Mar-19-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-19-2027/event/107683994"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-19-2027/event/107683994",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703192000"
   },
   {
     "id": "tm-foreigner-2027-las-vegas-1avjz_kgkurgbki",
@@ -969,6 +1009,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2703202000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_KGkUrgBKI",
@@ -993,7 +1040,8 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342829",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342829/Foreigner-tickets-Sat-Mar-20-2027-Venetian-Theatre-At-the-Venetian-Hotel-Las-Vegas",
-    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-20-2027/event/107683123"
+    "stubhub_international_url": "https://www.stubhub.ie/foreigner-las-vegas-tickets-3-20-2027/event/107683123",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2703202000"
   },
   {
     "id": "tm-foreigner-2027-dublin-1kkzvpv9gacwy1_",
@@ -1202,6 +1250,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/foreigner-2704272000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_ooHwwkW",
@@ -1225,7 +1280,8 @@
         "end": "2027-04-28T00:30:00Z"
       }
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/foreigner-2704272000"
   },
   {
     "id": "tm-foreigner-2027-montclair-vv1aezkf_gkded4lx",

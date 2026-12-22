@@ -783,6 +783,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702202000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_K6cIDVV",
@@ -791,7 +798,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8286352",
     "genre": "Latin",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8286352/Los-Tigres-del-Norte-tickets-Sat-Feb-20-2027-SAP-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-san-jose-tickets-2-20-2027/event/107670439"
+    "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-san-jose-tickets-2-20-2027/event/107670439",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702202000"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-temecula-vvg1iz_km0aey4",
@@ -1008,6 +1016,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702132030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_4Bmn9WE",
@@ -1024,7 +1039,8 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-fort-worth-tickets-2-13-2027/event/107679104",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702132030"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-rosemont-vv1a7zk4kgkdecl8m",
@@ -1176,6 +1192,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2703262000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fxMCHIL",
@@ -1190,7 +1213,8 @@
         "end": "2027-03-25T21:00:00Z"
       }
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2703262000"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-atlantic-city-vv17fz_4gkmu5cz_",
@@ -1253,6 +1277,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704162030",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_4GkMU5CZ_",
@@ -1264,7 +1295,8 @@
       "ZAMORA LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704162030"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-duluth-vvg1zz_fq51ps_",
@@ -1327,6 +1359,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704232000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fQ51pS_",
@@ -1342,7 +1381,8 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704232000"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-charlotte-g5evz_fqspq1u",
@@ -1405,6 +1445,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704242000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fQSpq1u",
@@ -1422,7 +1469,8 @@
         "end": "2027-04-23T21:00:00Z"
       }
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704242000"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-seattle-vvg1hz_4zy3kxo",
@@ -1790,6 +1838,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7MAO",
@@ -1798,7 +1853,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8353670",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8353670/Los-Tigres-del-Norte-tickets-Sat-Apr-10-2027-Cryptocom-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/los-tigres-del-norte-los-angeles-tickets-4-10-2027/event/107679135",
-    "genre": "World"
+    "genre": "World",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2704102000"
   },
   {
     "id": "tm-los-tigres-del-norte-2027-hartford-z7r9jz1aaaz18",
@@ -1931,6 +1987,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_ph5-CBb",
@@ -1939,6 +2002,7 @@
     "ticket_limit": 8,
     "genre": "Latin",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8365425",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365425/Los-Tigres-del-Norte-tickets-Fri-Feb-19-2027-The-Venue-At-Thunder-Valley-Casino-Resort"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365425/Los-Tigres-del-Norte-tickets-Fri-Feb-19-2027-The-Venue-At-Thunder-Valley-Casino-Resort",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/los-tigres-del-norte-2702191930"
   }
 ]

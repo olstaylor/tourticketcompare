@@ -29,7 +29,10 @@ export const EVIDENCE_PATH_PREFIXES = ["public/data/", "data/", "content/"];
 // dates. The audit reads events, artists, guides and guide-source checks only
 // (verify-outbound-links, audit-tm-events, check-guide-source-links,
 // daily-audit-report); keep this list to paths none of them read.
-export const NON_EVIDENCE_PATHS = ["content/blog/", "public/data/blog-content.json"];
+// data/content-provenance.json: page-copy dates, rewritten by most page PRs
+// (2026-12-22, #3114). No audit observation reads it. The stamped guide bundle
+// is built from its guide dates, and a stale bundle fails the required check.
+export const NON_EVIDENCE_PATHS = ["content/blog/", "public/data/blog-content.json", "data/content-provenance.json"];
 
 export function isEvidencePath(file) {
   if (NON_EVIDENCE_PATHS.some((path) => (path.endsWith("/") ? file.startsWith(path) : file === path))) return false;
@@ -343,6 +346,7 @@ async function selfTest() {
     await assert.rejects(rebuildAuditHead({ ...args, files: [], request: fakeRequest({ moved: [] }).request }), /No stamped files/);
     assert.equal(isEvidencePath("content/blog/x.md"), false);
     assert.equal(isEvidencePath("public/data/blog-content.json"), false);
+    assert.equal(isEvidencePath("data/content-provenance.json"), false);
     assert.equal(isEvidencePath("public/data/blog-content.json.bak"), true, "exclusions are exact files or folders, not prefixes of names");
     for (const file of ["public/data/events.json", "public/data/artists.json", "content/guides/x.md", "data/x.json", "public/data/guides-content.json"]) assert.equal(isEvidencePath(file), true, file);
   }
@@ -421,15 +425,15 @@ async function selfTest() {
   const validation = steps.findIndex((s) => s.name === "Validate before commit");
   const publish = steps.findIndex((s) => s.name === "Publish through a validated, auto-merged PR");
   assert(validation < finalCheck && finalCheck < publish);
-  assert.match(steps[finalCheck].run, /check-audit-revision\.mjs --check-main --withhold-when-stale/);
+  assert.match(steps[finalCheck].run, /check-audit-revision\.mjs --check-main --allow-unrelated-moves --withhold-when-stale/);
   assert.equal(steps[finalCheck].env?.GITHUB_TOKEN, "${{ github.token }}");
   assert.match(steps[check].run, /--establish-base/, "only the check before stamping may move the evidence base");
-  assert.doesNotMatch(steps[finalCheck].run, /--establish-base/, "the check before publishing stays exact");
+  assert.doesNotMatch(steps[finalCheck].run, /--establish-base/, "the check before publishing never moves the evidence base");
   assert.match(steps[publish].run, /PR_AUDIT_SOURCE_COMMIT="\$\(cat \.audit\/evidence-base\.txt\)"/);
   assert.match(steps[publish].run, /PR_AUDIT_EVIDENCE_COMMIT="\$\(cat \.audit\/source-commit\.txt\)"/, "rebuilds are judged against the commit the audit observed");
   const allowlist = steps.find((s) => s.name === "Assert the diff contains only allowlisted files");
   assert.deepEqual(steps[publish].env.PR_AUDIT_STAMP_FILES.split(" ").sort(), allowlist.run.split(/\s+/).filter((w) => /\.(json|md)$/.test(w)).sort(), "a rebuild carries exactly the allowlisted stamp files");
-  assert.equal(steps[publish].env.PR_AUDIT_MAX_REBUILDS, "1");
+  assert.equal(steps[publish].env.PR_AUDIT_MAX_REBUILDS, "2");
   assert(Number(steps[publish].env.PR_AUDIT_REBUILD_DEADLINE_MINUTES) < steps[publish]["timeout-minutes"], "a rebuilt head's check ends before the step cap");
   assert.equal(steps[publish].env.RUN_CANCEL_TOKEN, "${{ github.token }}", "a stale merge-time withhold ends neutral");
 
@@ -492,6 +496,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       writeFileSync(".audit/evidence-base.txt", `${audited}\n`);
     } else if (existsSync(".audit/evidence-base.txt")) {
       audited = readFileSync(".audit/evidence-base.txt", "utf8").trim();
+    }
+    // --allow-unrelated-moves (the check before publishing): a main that moved
+    // only outside the evidence while the in-job suite ran does not end the
+    // run. The base is not moved: the opener sees the move and rebuilds the
+    // stamps onto current main before anything is merged (2026-12-21, #3052).
+    if (process.argv.includes("--allow-unrelated-moves") && checkout === audited && main !== audited && evidenceBaseFor({ audited, main, git })) {
+      console.log(`main moved ${audited.slice(0, 7)} -> ${main.slice(0, 7)} outside the audit evidence; the publish step will rebuild the stamps onto it.`);
+      return;
     }
     try {
       assertAuditRevision({ audited, checkout, main });

@@ -7786,7 +7786,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
     })
   );
   const copyLinkHtml = presentation.includeCopyLink !== false && anchorId
-    ? `<a class="text-link copy-show-link" href="#${escapeAttr(anchorId)}" data-copy-show-link="${escapeAttr(anchorId)}">Copy link to this date</a>`
+    ? `<a class="text-link copy-show-link" href="#${escapeAttr(anchorId)}" data-copy-show-link="${escapeAttr(anchorId)}">Copy link</a>`
     : "";
   // Compact card: date badge, then city · venue as the heading (the artist
   // name is already the page heading). The event name renders as a sub-line
@@ -10151,7 +10151,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261221b" defer></script>',
+    '<script src="/app.js?v=20261222a" defer></script>',
     '<script src="/shell.js?v=20261219a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

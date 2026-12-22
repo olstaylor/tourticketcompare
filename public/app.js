@@ -413,7 +413,7 @@ function renderCopyShowLinkAction(article) {
   action.type = "button";
   action.className = "text-link copy-show-link";
   action.dataset.copyShowLink = article.id;
-  action.textContent = "Copy link to this date";
+  action.textContent = "Copy link";
   return action;
 }
 
@@ -4753,7 +4753,7 @@ document.addEventListener("click", async (event) => {
     action.textContent = "Copy failed";
   }
   window.setTimeout(() => {
-    action.textContent = originalLabel || "Copy link to this date";
+    action.textContent = originalLabel || "Copy link";
   }, 1800);
 });
 

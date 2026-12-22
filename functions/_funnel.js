@@ -139,7 +139,8 @@ export const AFFILIATE_PROVIDERS = Object.freeze([
   "vivid-seats",
   "ticketnetwork",
   "ticket-liquidator",
-  "stubhub-international"
+  "stubhub-international",
+  "ticombo" // Partnerize, not Impact; dark unless TICOMBO_PUBLIC_ENABLED + TICOMBO_CAMREF
 ]);
 
 const AFFILIATE_PROVIDER_SET = new Set(AFFILIATE_PROVIDERS);
@@ -209,7 +210,7 @@ export function classifyDestination(destinationHost) {
     "ticketmaster.no", "ticketmaster.fi", "ticketmaster.ch", "ticketmaster.at", "ticketmaster.dk",
     "ticketmaster.co.za", "ticketmaster.ae", "ticketmaster.com.br", "ticketmaster.sg",
     "ticketweb.com", "ticketweb.ca",
-    "seatgeek.com", "vividseats.com", "ticketnetwork.com", "ticketliquidator.com",
+    "seatgeek.com", "vividseats.com", "ticketnetwork.com", "ticketliquidator.com", "ticombo.com",
     "stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it",
     "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr",
     "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"

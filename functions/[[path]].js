@@ -31,6 +31,7 @@ import { canonicalLocationPath, deriveVenues, findVenue, venueSlug } from "./_ve
 import { citySlug, deriveCities, findCity, metroSlugRedirect, normalizeCountry, rawCitySlug } from "./_cities.js";
 import { deriveArtistCities, deriveIndexableArtistCities, findArtistCity, artistCityFootprint } from "./_artist-cities.js";
 import { cheapestAcrossDates, deriveCityDatePrices } from "./_artist-city-prices.js";
+import { beforeFeesSuffix } from "./_price-wording.js";
 import { faceValueLineHtml } from "./_face-values.js";
 import { ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS, PRICE_GUIDE_FOCUS_PATHS } from "./_page-seo-focus.js";
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
@@ -8275,7 +8276,7 @@ function priceGuideSnippet(route, events, env) {
   const checked = captured.toISOString().slice(0, 16).replace("T", " ");
   // Focus pages (functions/_page-seo-focus.js) lead with the question searchers
   // type; the same one date, site and check time follow.
-  const plainHead = `${route.artist.name}${year} ticket prices: soonest ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`;
+  const plainHead = `${route.artist.name}${year} ticket prices: soonest ${date}, ${show.city}, ${price} on ${lane.name}${beforeFeesSuffix(lane.provider)}, checked ${checked} UTC. Check fees.`;
   const focused = PRICE_GUIDE_FOCUS_PATHS.has(route.path);
   // When the cheapest priced date is a different date from the soonest, the
   // title quotes the cheapest and the snippet the soonest, which reads like a
@@ -8291,12 +8292,12 @@ function priceGuideSnippet(route, events, env) {
         const cheapDate = formatShortDateServer(cheapest.row.datetimeISO, cheapest.row.timezone);
         const cheapPrice = formatServerPrice(cheapest.lane.price, cheapest.lane.currency);
         const older = (cheapestCaptured < captured ? cheapestCaptured : captured).toISOString().slice(0, 16).replace("T", " ");
-        const make = (label, soonest) => `${route.artist.name}${label} ticket prices: cheapest ${cheapDate}, ${cheapestShow.city}, ${cheapPrice} on ${cheapest.lane.name}; soonest ${soonest}, ${price}. Checked ${older} UTC. Check fees.`;
+        const make = (label, soonest) => `${route.artist.name}${label} ticket prices: cheapest ${cheapDate}, ${cheapestShow.city}, ${cheapPrice} on ${cheapest.lane.name}${beforeFeesSuffix(cheapest.lane.provider)}; soonest ${soonest}, ${price}${beforeFeesSuffix(lane.provider)}. Checked ${older} UTC. Check fees.`;
         return [make(year, date), make("", date), make("", date.replace(/, \d{4}$/, ""))];
       })()
     : [];
   const head = focused
-    ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`
+    ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}${beforeFeesSuffix(lane.provider)}, checked ${checked} UTC. Check fees.`
     : plainHead;
   // Policy: if the full attribution (provider, currency, capture time, fee
   // caveat) cannot fit, omit the price and keep the price-free description.
@@ -8327,6 +8328,8 @@ function priceGuideCheapestTitle(route, events, env) {
   const captured = new Date(pick.lane.fetchedAt);
   const price = formatServerPrice(pick.lane.price, pick.lane.currency).replace(/\u00a0/g, " ");
   if (!price || !Number.isFinite(captured.getTime())) return "";
+  // StubHub's listed price is before fees: say so in the title too.
+  const pricePhrase = pick.lane.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? `${price} Before Fees` : price;
   // A title is read before the page is, so a stale check date would put
   // searchers off. Only a price captured in the last two days is quoted.
   const ageMs = Date.now() - captured.getTime();
@@ -8339,19 +8342,19 @@ function priceGuideCheapestTitle(route, events, env) {
   return [
     ...(PRICE_GUIDE_FOCUS_PATHS.has(route.path)
       ? [
-          `How Much Are ${name} Tickets? Cheapest ${price}, Checked ${checked}`,
-          `How Much Are ${name} Tickets${year}? Cheapest ${price}`
+          `How Much Are ${name} Tickets? Cheapest ${pricePhrase}, Checked ${checked}`,
+          `How Much Are ${name} Tickets${year}? Cheapest ${pricePhrase}`
         ]
       : []),
-    `${name} Ticket Prices${year}: Cheapest ${price}, Checked ${checked}`,
-    `${name} Ticket Prices: Cheapest Found ${price} (Checked ${checked})`,
-    `${name} Ticket Prices${year}: Cheapest ${price}`,
-    `${name} Ticket Prices: Cheapest ${price}, Checked ${checked}`,
-    `${name} Tickets: Cheapest ${price}, Checked ${checked}`,
+    `${name} Ticket Prices${year}: Cheapest ${pricePhrase}, Checked ${checked}`,
+    `${name} Ticket Prices: Cheapest Found ${pricePhrase} (Checked ${checked})`,
+    `${name} Ticket Prices${year}: Cheapest ${pricePhrase}`,
+    `${name} Ticket Prices: Cheapest ${pricePhrase}, Checked ${checked}`,
+    `${name} Tickets: Cheapest ${pricePhrase}, Checked ${checked}`,
     // Long artist names: the same cheapest figure, without the year or check
     // date, so the guide keeps its priced title (12 of 188 live guides did not).
-    `${name} Ticket Prices: Cheapest ${price}`,
-    `${name} Tickets: Cheapest ${price}`
+    `${name} Ticket Prices: Cheapest ${pricePhrase}`,
+    `${name} Tickets: Cheapest ${pricePhrase}`
   ].find((candidate) => candidate.length <= TITLE_LENGTH_LIMIT) || "";
 }
 
@@ -8495,7 +8498,9 @@ function startingPriceMetaDescription(route, events, env) {
   if (!city) return "";
   const date = formatShortDateServer(row.datetimeISO, row.timezone);
   const startingPrice = ["Starting from", money].join(" ");
-  const tail = `${startingPrice} listed at ${lane.name}; checked ${checked}. Check fees.`;
+  // "(before fees)" already carries the fee caveat, and the budget is tight.
+  const feeSuffix = beforeFeesSuffix(lane.provider);
+  const tail = `${startingPrice} listed at ${lane.name}${feeSuffix}; checked ${checked}.${feeSuffix ? "" : " Check fees."}`;
   const candidates = route.type === "artist"
     ? ARTIST_FOCUS_PATHS.has(route.path) && artistComparisonLive(route, events, env)
       ? [
@@ -8515,7 +8520,7 @@ function startingPriceMetaDescription(route, events, env) {
         // A multi-date city says so: count and venue-local range lead, then the
         // soonest date's own price, still one date, one site, one capture time.
         ...(route.type === "artist-city" && rows.length >= 2 && rows[0] === row
-          ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}; checked ${checked}. Check fees.`)
+          ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}${beforeFeesSuffix(lane.provider)}; checked ${checked}. Check fees.`)
           : []),
         `${route.artist.name} tickets in ${city} on ${date}. ${tail}`,
         `${route.artist.name} ${city} tickets · ${date}. ${tail}`

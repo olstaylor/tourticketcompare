@@ -32,6 +32,7 @@ assert(appJs.includes(`const STUBHUB_FEE_FACTOR = ${wording.STUBHUB_FEE_FACTOR};
   assert(wording.pickLowestListed([L(sh, 100)]).provider === sh && wording.pickLowestListed([]) === null, "single lane and empty set");
   assert(wording.comparablePrice(sh, 100) === 127 && wording.comparablePrice("vivid-seats", 100) === 100, "only StubHub is scaled, and only for comparison");
   assert(wording.lowestFeeNote(sh) === "price before fees", "StubHub note says before fees");
+  assert(wording.beforeFeesSuffix(sh) === " (before fees)" && wording.beforeFeesSuffix("vivid-seats") === "" && wording.beforeFeesSuffix("ticketnetwork") === "", "suffix only for StubHub");
 }
 assert(appJs.includes(JSON.stringify(wording.LAST_SEEN_TAIL)), "public/app.js mirrors LAST_SEEN_TAIL");
 assert(appJs.includes(`const LAST_SEEN_MAX_DAYS = ${wording.LAST_SEEN_MAX_DAYS};`), "public/app.js mirrors LAST_SEEN_MAX_DAYS");

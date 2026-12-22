@@ -137,6 +137,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
@@ -145,7 +152,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330",
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -818,6 +826,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
@@ -828,7 +843,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -965,6 +981,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
@@ -976,7 +999,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -1039,6 +1063,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
@@ -1049,7 +1080,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",

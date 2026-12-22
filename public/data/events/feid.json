@@ -2916,6 +2916,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/feid-2703252000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAd3v",
@@ -2926,7 +2933,8 @@
     "stubhub_international_url": "https://www.stubhub.ie/feid-houston-tickets-3-25-2027/event/107681450",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/feid-2703252000"
   },
   {
     "id": "tm-feid-2027-salt-lake-city-z7r9jz1aaad3e",

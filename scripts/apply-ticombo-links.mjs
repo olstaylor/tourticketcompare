@@ -62,16 +62,27 @@ const isUs = (event) => /^united states/i.test(String(event?.country || ""));
 
 export function applyLinks(events, outcomes, today) {
   const byId = new Map(events.map((e) => [e.id, e]));
+  const keep = new Set();
   let written = 0;
   for (const o of outcomes) {
     if (o.action !== "add" || !o.url) continue;
     const event = byId.get(o.id);
     if (!event || !isUs(event)) continue;
+    keep.add(event.id);
     event.ticombo_url = o.url;
     event.provider_links = { ...(event.provider_links || {}), ticombo: { event_id: o.feedId || null, url: o.url, verified: true, last_verified_at: today, availability_status: "listed" } };
     written += 1;
   }
-  return written;
+  // A refresh drops links the current feed no longer matches exactly (show left
+  // the feed, or became ambiguous), so a stale Ticombo page never stays live.
+  let removed = 0;
+  for (const event of events) {
+    if (keep.has(event.id) || (!event.ticombo_url && !event.provider_links?.ticombo)) continue;
+    delete event.ticombo_url;
+    if (event.provider_links) delete event.provider_links.ticombo;
+    removed += 1;
+  }
+  return { written, removed };
 }
 
 function selfTest() {
@@ -82,12 +93,16 @@ function selfTest() {
   assert.equal(destinationOf(rows[0].deep_link), "https://www.ticombo.com/en/discover/event/a-b-1");
   assert.equal(destinationOf(rows[1].deep_link), "", "off-host destination dropped");
   const events = [{ id: "us1", country: "United States Of America" }, { id: "gb1", country: "Great Britain" }];
-  const n = applyLinks(events, [{ id: "us1", action: "add", url: "https://www.ticombo.com/en/discover/event/x-1" }, { id: "gb1", action: "add", url: "https://www.ticombo.com/en/discover/event/y-1" }, { id: "us1", action: "conflict", url: "" }], "2026-12-22");
+  const { written: n } = applyLinks(events, [{ id: "us1", action: "add", url: "https://www.ticombo.com/en/discover/event/x-1" }, { id: "gb1", action: "add", url: "https://www.ticombo.com/en/discover/event/y-1" }, { id: "us1", action: "conflict", url: "" }], "2026-12-22");
   assert.equal(n, 1, "US only");
   assert.equal(events[0].ticombo_url, "https://www.ticombo.com/en/discover/event/x-1");
   assert.equal(events[0].provider_links.ticombo.verified, true);
   assert.equal(events[1].ticombo_url, undefined);
-  return 7;
+  const stale = [{ id: "us2", country: "United States", ticombo_url: "https://www.ticombo.com/en/discover/event/old-1", provider_links: { ticombo: { verified: true }, seatgeek: { verified: true } } }];
+  assert.deepEqual(applyLinks(stale, [], "2026-12-22"), { written: 0, removed: 1 }, "unmatched link is dropped on refresh");
+  assert.equal(stale[0].ticombo_url, undefined);
+  assert.deepEqual(Object.keys(stale[0].provider_links), ["seatgeek"], "other sellers untouched");
+  return 10;
 }
 
 async function main() {
@@ -105,9 +120,9 @@ async function main() {
   console.log(`${listings.length} music listings; ${result.eventsChecked} events checked; ${result.wouldAdd} exact matches (${usAdds.length} US); ${result.ambiguous} ambiguous skipped.`);
   if (!args.includes("--apply")) return console.log("Dry run. Re-run with --apply to write public/data/events.json.");
   const today = new Date().toISOString().slice(0, 10);
-  const written = applyLinks(events, result.outcomes, today);
+  const { written, removed } = applyLinks(events, result.outcomes, today);
   await fs.writeFile(path.join(ROOT, "public/data/events.json"), JSON.stringify(events, null, 2) + "\n");
-  console.log(`Wrote ticombo_url and provider_links.ticombo on ${written} US events. Now run: npm run events:partition`);
+  console.log(`Wrote ticombo_url and provider_links.ticombo on ${written} US events; removed ${removed} stale. Now run: npm run events:partition`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch((error) => { console.error(error?.message || error); process.exitCode = 1; });

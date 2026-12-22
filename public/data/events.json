@@ -116312,6 +116312,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_3nNPQVC",
@@ -116331,7 +116338,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930"
   },
   {
     "id": "tm-hans-zimmer-2027-vancouver-1av7z_3gkxmnqqq",
@@ -116490,6 +116498,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_3ExnTSl",
@@ -116509,7 +116524,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930"
   },
   {
     "id": "tm-hans-zimmer-2027-portland-vvg1hz_3zbqmzv",
@@ -116579,6 +116595,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_3zbQmZV",
@@ -116597,7 +116620,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930"
   },
   {
     "id": "tm-kenny-chesney-2027-tampa-vvg1vz_3xhd4sr",
@@ -409949,6 +409973,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/feid-2703252000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAd3v",
@@ -409959,7 +409990,8 @@
     "stubhub_international_url": "https://www.stubhub.ie/feid-houston-tickets-3-25-2027/event/107681450",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/feid-2703252000"
   },
   {
     "id": "tm-feid-2027-salt-lake-city-z7r9jz1aaad3e",
@@ -450795,6 +450827,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/chris-tomlin-2705241930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA9vg",
@@ -450806,7 +450845,8 @@
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8379101",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379101/Chris-Tomlin-tickets-Mon-May-24-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389"
+    "stubhub_international_url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/chris-tomlin-2705241930"
   },
   {
     "id": "tm-powderfinger-2027-bowen-hills-1k7yvpomga5tx6s",
@@ -498183,6 +498223,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/earth-wind-and-fire-new-york-2706252000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRSWMw1",
@@ -498210,7 +498257,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419486",
-    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-tickets-new-york-beacon-theatre-25-6-2027/event/107691910"
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-tickets-new-york-beacon-theatre-25-6-2027/event/107691910",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/earth-wind-and-fire-new-york-2706252000"
   },
   {
     "id": "tm-earth-wind-fire-2027-new-york-g5diz_brst9w8",
@@ -498273,6 +498321,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/earth-wind-and-fire-new-york-2706262000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_bRST9w8",
@@ -498300,7 +498355,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419487",
-    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-new-york-tickets-6-26-2027/event/107691911"
+    "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-new-york-tickets-6-26-2027/event/107691911",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/earth-wind-and-fire-new-york-2706262000"
   },
   {
     "id": "tm-earth-wind-fire-2027-uncasville-g5vvz_bn_kj5l",
@@ -503771,6 +503827,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
@@ -503779,7 +503842,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424330",
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -504452,6 +504516,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
@@ -504462,7 +504533,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -504599,6 +504671,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
@@ -504610,7 +504689,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -504673,6 +504753,13 @@
         "verified": true,
         "last_verified_at": "2026-12-21",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
@@ -504683,7 +504770,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",

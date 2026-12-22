@@ -28,6 +28,13 @@ const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
 assert.ok(hrefs.every((h) => h.startsWith("https://tourticketcompare.com/artists/")), "links go to TTC artist page only");
 assert.match(hrefs[0], /utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=fan1/);
 
+// StubHub's listed price is before fees: the widget says so wherever it prints that price.
+const shLane = { ...lane("StubHub International", 100), provider: "stubhub-international" };
+const shHtml = renderEmbedHtml({ artist: { slug: "x-band", name: "X" }, entries: selectEmbedEntries({ ...data, rows: [row("d", "2026-12-04T19:00:00-05:00", [shLane, lane("Vivid Seats", 140)])] }, 5), totalDates: 1, theme: "light", src: "" });
+assert.match(shHtml, /on StubHub International \(before fees\)/, "named lowest StubHub price says before fees");
+assert.match(shHtml, /StubHub International USD 100 \(before fees\)/, "per-seller StubHub price says before fees");
+assert.ok(!/Vivid Seats USD 140 \(before fees\)/.test(shHtml), "other sellers get no before-fees label");
+
 // Nothing priced: dates listed with an honest empty state, never a made-up price.
 const empty = renderEmbedHtml({ artist: { slug: "x-band", name: "X" }, entries: selectEmbedEntries({ ...data, rows: [data.rows[0]] }, 5), totalDates: 1, theme: "dark", src: "" });
 assert.match(empty, /No listed price yet/);

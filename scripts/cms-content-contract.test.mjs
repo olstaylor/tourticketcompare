@@ -39,6 +39,7 @@
 // byte-identity with an unknown build. A future bundle upgrade should re-run
 // this test and re-read `J3`.
 
+import { EDITORIAL_KEYS } from "./lib/editorial-standard.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -78,7 +79,8 @@ const COLLECTIONS = [
       "review",
       "related_guides",
       "related_artists",
-      "sources"
+      "sources",
+      ...EDITORIAL_KEYS
     ],
     // `author` is a parsed front-matter key with no CMS field: the build
     // accepts only the site's own name, so an editor has nothing to set. It is
@@ -99,7 +101,8 @@ const COLLECTIONS = [
       "sources",
       "howto",
       "legacy_article_headline",
-      "legacy_article_description"
+      "legacy_article_description",
+      ...EDITORIAL_KEYS
     ],
     configOptional: []
   }

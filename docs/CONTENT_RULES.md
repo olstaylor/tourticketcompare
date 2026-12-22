@@ -25,6 +25,46 @@ Owner direction, 2026-09-24.
 
 ---
 
+## Is this article worth publishing?
+
+Owner direction, 2026-12-22. This covers every new blog post and guide, whether a
+person, a model or a script wrote it. The test: if the article disappeared tomorrow,
+would a concertgoer lose something useful they could not already get from the
+comparison pages?
+
+Before writing, answer three questions. If any has no good answer, do not write it.
+
+1. What would a ticket buyer ask, in their words?
+2. What will this tell them that no existing page does?
+3. What can they decide after reading it?
+
+Then score the finished article out of 100. It needs 80, and each line has its own minimum.
+
+| Criterion | Points | Minimum |
+|---|---|---|
+| Useful to someone buying a ticket | 20 | 15 |
+| Original evidence or analysis | 15 | 11 |
+| Accurate and dated | 15 | 13 |
+| Relevant to a purchase | 15 | 9 |
+| Natural writing | 10 | 7 |
+| Says what the figures mean | 10 | 7 |
+| Matches what the reader was looking for | 5 | 3 |
+| Different from existing pages | 5 | 4 |
+| No wasted words | 5 | 3 |
+
+It fails whatever it scores if it has a wrong or unsupported fact, a misleading seller
+comparison or a price prediction, if an existing page already answers the question, or if
+it has nothing new to say.
+
+Record the answers and the score in the front matter (`buyer_question`,
+`new_information`, `buyer_decision`, `editorial_score`, `editorial_reviewer`). They are
+never shown on the page. `blog:build` and `guides:build` refuse to publish a new article
+without them, and also refuse template copies of another article, filler, slow openings,
+stacked caveats and full price lists (`scripts/lib/editorial-standard.mjs`). Articles
+live before this date are exempt until each is revised or retired; never add to that list.
+
+---
+
 ## Hard Rules
 
 These rules have no exceptions.

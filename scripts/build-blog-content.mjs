@@ -19,6 +19,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { UNSUPPORTED_CHEAPEST_CLAIM } from "../functions/_price-wording.js";
+import { EDITORIAL_KEYS, editorialProblems } from "./lib/editorial-standard.mjs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 // The generated file is the runtime's input, so the build and the runtime must
@@ -76,7 +77,9 @@ const ALLOWED_KEYS = new Set([
   "review",
   "related_guides",
   "related_artists",
-  "sources"
+  "sources",
+  // Why the article exists and who scored it. Checked here, never shown.
+  ...EDITORIAL_KEYS
 ]);
 const REQUIRED_KEYS = ["title", "description", "summary", "date"];
 const ALLOWED_STATUS = new Set(["published", "draft"]);
@@ -336,6 +339,7 @@ function normalizePost(file, source) {
       .filter((entry) => entry && typeof entry === "object")
       .map((entry) => ({ label: String(entry.label ?? "").trim(), url: String(entry.url ?? "").trim() })),
     sections,
+    body,
     wordCount: countWords(body)
   };
 }
@@ -437,6 +441,11 @@ async function run() {
   };
 
   for (const post of posts) problems.push(...validatePost(post, context));
+  // A new article meets the editorial standard, whoever or whatever wrote it.
+  for (const post of publishedPosts) {
+    const others = publishedPosts.filter((other) => other.slug !== post.slug);
+    problems.push(...editorialProblems(post, others).map((problem) => `${post.file}: ${problem} (docs/CONTENT_RULES.md, "Is this article worth publishing?")`));
+  }
 
   if (problems.length) {
     console.error(`blog content validation failed (${problems.length} problem${problems.length === 1 ? "" : "s"}):`);

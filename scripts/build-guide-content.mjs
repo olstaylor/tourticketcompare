@@ -44,6 +44,7 @@
 // This script never reaches the network and never reads or writes event,
 // artist, catalog, provider, pricing or affiliate data.
 
+import { EDITORIAL_KEYS, STANDARD_DATE, editorialProblems } from "./lib/editorial-standard.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { UNSUPPORTED_CHEAPEST_CLAIM } from "../functions/_price-wording.js";
@@ -127,7 +128,9 @@ const ALLOWED_KEYS = new Set([
   "comparison_providers",
   "howto",
   "legacy_article_headline",
-  "legacy_article_description"
+  "legacy_article_description",
+  // Why the guide exists and who scored it. Checked here, never shown.
+  ...EDITORIAL_KEYS
 ]);
 const REQUIRED_KEYS = ["title", "h1", "description"];
 const ALLOWED_STATUS = new Set(["published", "draft"]);
@@ -285,6 +288,7 @@ export function normalizeGuide(file, source) {
     legacyArticleHeadline: trimmed(frontMatter.legacy_article_headline),
     legacyArticleDescription: trimmed(frontMatter.legacy_article_description),
     sections: bodyToSections(body),
+    body,
     wordCount: countWords(body)
   };
 }
@@ -798,6 +802,13 @@ export async function buildGuideOutputs({ write = true } = {}) {
   };
 
   for (const guide of guides) problems.push(...validateGuide(guide, context));
+  // A guide first published after the standard began meets it, on every build.
+  // The ledger's first-publication date never moves.
+  for (const guide of publishedGuides) {
+    const others = publishedGuides.filter((other) => other.slug !== guide.slug);
+    problems.push(...editorialProblems(guide, others, { exempt: Boolean(context.ledger[guide.path]?.date_published) && context.ledger[guide.path].date_published <= STANDARD_DATE })
+      .map((problem) => `${guide.file}: ${problem} (docs/CONTENT_RULES.md, "Is this article worth publishing?")`));
+  }
   problems.push(...validateWithdrawals(context));
 
   const listedOrder = asList(order.order).map((slug) => trimmed(slug));

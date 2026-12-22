@@ -20,7 +20,7 @@ On 18 December 2026, the lowest price listed on Vivid Seats or TicketNetwork for
 
 ## Cheapest dates on 18 December 2026
 
-TourTicketCompare tracks 22 upcoming Olivia Rodrigo dates. 21 had a recent price on Vivid Seats or TicketNetwork on 18 December 2026. The five with the lowest figure on either site:
+Tour Ticket Compare tracks 22 upcoming Olivia Rodrigo dates. 21 had a recent price on Vivid Seats or TicketNetwork on 18 December 2026. The five with the lowest figure on either site:
 
 | Date | City | Venue | Vivid Seats | TicketNetwork |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Vivid Seats was split almost evenly, 12 lower against 11 higher. TicketNetwork w
 
 ## How this was worked out
 
-- **Current prices:** the lowest listed price for each date on Vivid Seats and TicketNetwork, from TourTicketCompare's stored snapshots, captured as shown above. One currency (US dollars), no conversion.
+- **Current prices:** the lowest listed price for each date on Vivid Seats and TicketNetwork, from Tour Ticket Compare's stored snapshots, captured as shown above. One currency (US dollars), no conversion.
 - **StubHub International:** not used. On North American dates its feed shows placeholder figures at some shows, so this page does not rank on them.
 - **Price history:** a daily record of each site's lowest listed price, 26 August 2026 to 18 November 2026. For each show, the reading closest to 30 days out (within 21 to 40 days) against the reading closest to 2 days out (within 0 to 4 days). A single reading that jumped to under half or over double both its neighbours and reverted was dropped as a feed glitch.
 - **Sample:** 27 shows and 49 site-by-show comparisons. Each site is compared only with itself, and a show appears once for each site that had both readings. Others are left out.

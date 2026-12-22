@@ -12,7 +12,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Ticket prices vary a lot from one tour to the next. To show how much, TourTicketCompare took the lowest listed resale price for every upcoming US date it tracks, then found the typical figure for each tour. The tours below are the 10 with the highest typical price and the 10 with the lowest, out of 149 tours with at least 6 priced US dates. Prices were checked up to 4 December 2026.
+Ticket prices vary a lot from one tour to the next. To show how much, Tour Ticket Compare took the lowest listed resale price for every upcoming US date it tracks, then found the typical figure for each tour. The tours below are the 10 with the highest typical price and the 10 with the lowest, out of 149 tours with at least 6 priced US dates. Prices were checked up to 4 December 2026.
 
 ## Tours with the highest typical lowest price
 
@@ -47,7 +47,7 @@ Ticket prices vary a lot from one tour to the next. To show how much, TourTicket
 ## How to read this
 
 - **"Typical lowest price"** is the median, the middle value, of the lowest listed prices across a tour's US dates. "Middle half of dates" runs from the 25th to the 75th percentile, so it shows how much the dates differ within one tour.
-- **Each date's figure** is the lowest listed price among the resale sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). A price far below every other site's price for the same show is treated as a feed error and left out, as is anything under $10.
+- **Each date's figure** is the lowest listed price among the resale sites Tour Ticket Compare checks (Vivid Seats, TicketNetwork and StubHub International). A price far below every other site's price for the same show is treated as a feed error and left out, as is anything under $10.
 - **Included:** United States dates in US dollars, at least a week away, from the newest reading in the last three days. Final-week readings are left out because some feeds show placeholder prices then. 149 tours and 2648 dates are counted, and no tour is more than 2% of them.
 - **A listed price is not a checkout total.** Fees and delivery are added at the ticket site, and the cheapest seats differ between a stadium and a theatre, so a bigger venue can look cheaper or dearer for reasons that have nothing to do with the artist.
 - **This is a snapshot, not a forecast.** It says what listings cost when they were checked, not what they will cost later.

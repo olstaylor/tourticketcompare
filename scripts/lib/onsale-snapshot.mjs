@@ -86,7 +86,7 @@ export function renderSnapshot({ artistName, onsaleLabel, generatedAt, snapshot 
     lines.push(`| ${s.eventDate} | ${s.city} | ${s.provider} | ${s.currency} ${s.first.price.toFixed(0)} (${s.first.at.slice(0, 16)}Z) | ${s.currency} ${s.last.price.toFixed(0)} (${s.last.at.slice(0, 16)}Z) | ${pct(s.change)} | ${s.readings} |`);
   }
   lines.push("", "## Data basis (copy into any pitch)", "",
-    "- Source: lowest listed starting price per show per ticket site, captured by TourTicketCompare's scheduled price snapshots. Not inventory, not a checkout total, fees may differ.",
+    "- Source: lowest listed starting price per show per ticket site, captured by Tour Ticket Compare's scheduled price snapshots. Not inventory, not a checkout total, fees may differ.",
     "- The 24-hour window starts at our first recorded price for each show and site, which can be later than the on-sale itself. It is not an on-sale-minute measurement.",
     "- Each site is compared only with its own earlier reading. No cross-site comparison, no savings and no forecast is implied.",
     "- Timestamps are UTC. Prices are as shown in the listed currency; provider-converted values are not local prices.",

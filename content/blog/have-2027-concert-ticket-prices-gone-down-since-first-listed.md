@@ -2,7 +2,7 @@
 title: "Have 2027 concert ticket prices gone down since they were listed?"
 seo_title: "Have 2027 ticket prices gone down?"
 description: "For 1,039 shows in 2027, the lowest resale listing was lower in late November than in its first week at 54% of comparisons and higher at 33%."
-summary: "TourTicketCompare compared the lowest listed resale price for 1,039 shows in 2027, each site against itself, between its first week on record and 18 to 24 November 2026. Prices were lower at 54% of comparisons and higher at 33%. Gracie Abrams and Harry Styles dates fell by about a third; Olivia Rodrigo's rose by nearly half."
+summary: "Tour Ticket Compare compared the lowest listed resale price for 1,039 shows in 2027, each site against itself, between its first week on record and 18 to 24 November 2026. Prices were lower at 54% of comparisons and higher at 33%. Gracie Abrams and Harry Styles dates fell by about a third; Olivia Rodrigo's rose by nearly half."
 date: 2026-12-01
 status: published
 review: automated
@@ -18,7 +18,7 @@ related_artists:
   - oasis
 ---
 
-Listed resale prices for 2027 shows mostly drifted down after they first appeared, but it depended on the tour. TourTicketCompare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International. For 1,039 shows in 2027 by 68 artists, it compared each site's average lowest price in its first seven recorded days with 18 to 24 November 2026. That made 2,191 comparisons. The price was lower at 1,179 (54%), higher at 715 (33%) and within 2% at 297. The typical change was a fall of 3.2%.
+Listed resale prices for 2027 shows mostly drifted down after they first appeared, but it depended on the tour. Tour Ticket Compare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International. For 1,039 shows in 2027 by 68 artists, it compared each site's average lowest price in its first seven recorded days with 18 to 24 November 2026. That made 2,191 comparisons. The price was lower at 1,179 (54%), higher at 715 (33%) and within 2% at 297. The typical change was a fall of 3.2%.
 
 First recorded days run from 22 July to 3 October, so the gap between the two readings is about 7 to 17 weeks. This is a record of what happened on these tours, not a forecast.
 
@@ -72,4 +72,4 @@ To see where any single tour stands now, with the time the price was checked, op
 
 The figures in this post are free to download: [by site (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-site.csv) and [by tour (CSV)](https://tourticketcompare.com/downloads/2027-price-index-by-tour.csv). They are the same numbers as above, each site compared only with itself, and not checkout totals.
 
-To cite: TourTicketCompare, "Have 2027 concert ticket prices gone down since they were listed?", tourticketcompare.com/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed.
+To cite: Tour Ticket Compare, "Have 2027 concert ticket prices gone down since they were listed?", tourticketcompare.com/blog/have-2027-concert-ticket-prices-gone-down-since-first-listed.

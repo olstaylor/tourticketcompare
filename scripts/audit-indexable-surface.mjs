@@ -354,7 +354,7 @@ if (SELF_TEST) {
     "a year is a substituted value, not part of the template"
   );
   assert(
-    titlePattern("About TourTicketCompare", sampleTokens) === "About TourTicketCompare",
+    titlePattern("About Tour Ticket Compare", sampleTokens) === "About Tour Ticket Compare",
     "a title with no substituted values is returned unchanged"
   );
 

@@ -55,6 +55,6 @@ Vivid Seats also had a recent listed price for the next date in 5 of these citie
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Trivium ticket price guide](/artists/trivium/ticket-prices).

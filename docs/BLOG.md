@@ -1,6 +1,6 @@
 # Blog and content authoring
 
-How to write, edit, and publish the two editorial collections on TourTicketCompare — **blog posts** and **buying guides** — from a browser, from a text editor, or from GitHub, without touching code.
+How to write, edit, and publish the two editorial collections on Tour Ticket Compare — **blog posts** and **buying guides** — from a browser, from a text editor, or from GitHub, without touching code.
 
 Related: [CONTENT_RULES.md](CONTENT_RULES.md) for what may be published, [../SAFE_PUBLISHING_RULES.md](../SAFE_PUBLISHING_RULES.md) for the non-negotiables, [ROUTE_INDEXABILITY_POLICY.md](ROUTE_INDEXABILITY_POLICY.md) for how the indexability gates work elsewhere on the site.
 
@@ -464,11 +464,11 @@ sources:
 | `description` | yes | Search snippet. 50-160 characters, enforced. |
 | `summary` | yes | Index card text and the page's lead paragraph. |
 | `date` | yes | `YYYY-MM-DD`. Publication date. |
-| `seo_title` | no | Shorter browser-tab and search title. ` \| TourTicketCompare` is appended, so keep this to 40 characters. Defaults to `title`. |
+| `seo_title` | no | Shorter browser-tab and search title. ` \| Tour Ticket Compare` is appended, so keep this to 40 characters. Defaults to `title`. |
 | `updated` | no | `YYYY-MM-DD`, not earlier than `date`. Only move it when a published post's facts or guidance change. Adding or rewording internal links, navigation or a cross-link paragraph is not a revision and leaves it alone (Google treats a date moved without a substantial change as false freshness). |
 | `status` | no | `published` or `draft`. Defaults to `published`; the `/admin` editor and `npm run blog:new` default to `draft`. |
 | `tags` | no | Lowercase hyphenated slugs. |
-| `author` | no | Defaults to `TourTicketCompare`, and the build rejects any other value: bylines credit the site (see `docs/CONTENT_RULES.md` → Voice and Attribution). The BlogPosting `author` is the Organization node, and the page adds "Published by Ollie Taylor, founder" (no `editor`, since he has not read every post). |
+| `author` | no | Defaults to `Tour Ticket Compare`, and the build rejects any other value: bylines credit the site (see `docs/CONTENT_RULES.md` → Voice and Attribution). The BlogPosting `author` is the Organization node, and the page adds "Published by Ollie Taylor, founder" (no `editor`, since he has not read every post). |
 | `related_guides` | no | Guide slugs without the `/guides/` prefix. Must exist. Each guide named here also links back to the post, under "From the blog" (newest three posts per guide). |
 | `related_artists` | no | Artist slugs. Must exist in `public/data/artists.json`. Each artist named here also links back to the post from its artist page (newest three posts per artist). The first three named artists that are indexable and have upcoming shows also get a ticket-routes panel above the post body (date board, price guide when live, next indexable city pages; links only, no prices). |
 | `sources` | no | `label` + https `url` pairs. Rendered as a Sources section and as schema citations. |
@@ -515,7 +515,7 @@ howto:
 
 | Key | Required | Notes |
 |---|---|---|
-| `title` | yes | The search-result headline. ` \| TourTicketCompare` is appended automatically when the two fit in 60 characters, so leave the suffix off. |
+| `title` | yes | The search-result headline. ` \| Tour Ticket Compare` is appended automatically when the two fit in 60 characters, so leave the suffix off. |
 | `h1` | yes | The heading on the page and the link text everywhere the guide is listed. Under 70 characters. |
 | `description` | yes | Search snippet and page lead. 50-160 characters, enforced. |
 | `status` | no | `published` or `draft`. Defaults to `draft`. |
@@ -625,7 +625,7 @@ The token scope is `public_repo` rather than `repo`, so even a leaked token cann
 
 1. **Add the hostname to the Cloudflare Pages project.** Pages → `tourticketcompare` → *Custom domains* → *Set up a custom domain* → `admin.tourticketcompare.com`. Cloudflare adds the DNS record for you when the zone is on Cloudflare. It is the same Pages project — there is nothing extra to deploy.
 2. **Create a GitHub OAuth App** at <https://github.com/settings/developers> → *New OAuth App*.
-   - Application name: anything, e.g. `TourTicketCompare content editor`
+   - Application name: anything, e.g. `Tour Ticket Compare content editor`
    - Homepage URL: `https://admin.tourticketcompare.com`
    - **Authorization callback URL: `https://admin.tourticketcompare.com/api/admin/callback`** — this must match exactly.
 3. **Generate a client secret** and copy both values.

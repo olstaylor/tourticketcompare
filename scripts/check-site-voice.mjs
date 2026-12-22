@@ -2,7 +2,7 @@
 // Refuses to pass while guide or blog copy speaks as "we".
 //
 // Owner direction 2026-09-24: the site does not speak in the first person.
-// Copy names the site ("TourTicketCompare", "the site", "this site") or uses a
+// Copy names the site ("Tour Ticket Compare", "the site", "this site") or uses a
 // plain construction instead. The reader's own voice is fine — "How do I…?",
 // "Notify me" — so only first-person plural is blocked: we, we're, we've,
 // we'll, we'd, our, ours, ourselves, and lowercase "us" ("US" is the country).
@@ -79,7 +79,7 @@ function selfTest() {
     ["Read the [about page](https://example.com/about-us).", 0],
     ["See /blog/tag/how-we-work for more.", 0],
     ["tags:\n  - how-we-work", 0],
-    ["TourTicketCompare checks each link.", 0],
+    ["Tour Ticket Compare checks each link.", 0],
     ["The weekend show is well reviewed.", 0]
   ];
   const failures = cases.filter(([text, expected]) => findFirstPersonPlural(text).length !== expected);
@@ -106,7 +106,7 @@ function main() {
     return 0;
   }
   console.error(
-    `check-site-voice: ${hits.length} first-person-plural word(s). Name the site ("TourTicketCompare", "the site") or rephrase:`
+    `check-site-voice: ${hits.length} first-person-plural word(s). Name the site ("Tour Ticket Compare", "the site") or rephrase:`
   );
   for (const { file, line, word, context } of hits) console.error(`  ${file}:${line}  "${word}"  …${context}…`);
   return 1;

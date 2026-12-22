@@ -12,7 +12,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-TourTicketCompare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
+Tour Ticket Compare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
 
 | Site | Dates | Lower | Higher | About the same |
 |---|---|---|---|---|

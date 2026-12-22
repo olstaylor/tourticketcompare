@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Don Omar's The Last King World Tour has 18 dates that TourTicketCompare tracks. In the United States, 16 cities had a recent listed price on TicketNetwork. The next date in Sacramento was listed at $59.80 at the low end, and the next date in Fort Worth at $140.30 at the high end, 2.3 times as much. The median city was listed at $108.10.
+Don Omar's The Last King World Tour has 18 dates that Tour Ticket Compare tracks. In the United States, 16 cities had a recent listed price on TicketNetwork. The next date in Sacramento was listed at $59.80 at the low end, and the next date in Fort Worth at $140.30 at the high end, 2.3 times as much. The median city was listed at $108.10.
 
 ## Don Omar ticket prices by city
 
@@ -72,6 +72,6 @@ Vivid Seats also had a recent listed price for the next date in 14 of these citi
 
 - **These are listed prices.** Starting prices are recorded separately from each ticket site, in its source currency. Seats, ticket quantities and included fees may differ, so these are not like-for-like totals. Check the full order total, delivery and terms on the ticket site.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy or why a city is priced as it is.
-- **Only the dates TourTicketCompare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
+- **Only the dates Tour Ticket Compare tracks.** The figures describe those dates on TicketNetwork, not every ticket for the tour.
 
 For every date and every site, with the current price, open the [Don Omar ticket price guide](/artists/don-omar/ticket-prices).

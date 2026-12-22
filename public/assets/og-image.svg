@@ -1,4 +1,4 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TourTicketCompare — verified ticket links for major tours">
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tour Ticket Compare — verified ticket links for major tours">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fffaf0"/>
@@ -27,7 +27,7 @@
   <!-- Brand mark -->
   <circle cx="130" cy="140" r="46" fill="url(#mark)"/>
   <text x="130" y="150" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#ffffff" text-anchor="middle">TTC</text>
-  <text x="200" y="151" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#101411">TourTicketCompare</text>
+  <text x="200" y="151" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#101411">Tour Ticket Compare</text>
 
   <!-- Headline -->
   <text x="100" y="330" font-family="DejaVu Serif, Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" letter-spacing="-3" fill="#101411">Verified ticket links</text>

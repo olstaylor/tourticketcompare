@@ -13,7 +13,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours TourTicketCompare follows, and how it moved over the last month. This is the December 2026 issue, with readings from 20 November 2026 and 20 December 2026.
+The US Tour Price Index tracks the typical lowest listed resale price for the biggest US concert tours Tour Ticket Compare follows, and how it moved over the last month. This is the December 2026 issue, with readings from 20 November 2026 and 20 December 2026.
 
 ## Key figures, December 2026
 
@@ -67,7 +67,7 @@ Each date is compared a month apart, so every show is also a month closer. The d
 
 ## How the Index is built
 
-- **Basis.** For each upcoming US date, the lowest listed resale price among the sites TourTicketCompare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total. The sources do not record whether a listed price already includes some fees, so confirm the full total with the ticket site before buying.
+- **Basis.** For each upcoming US date, the lowest listed resale price among the sites Tour Ticket Compare checks (Vivid Seats, TicketNetwork and StubHub International). It is a listed price in US dollars as listed, not converted, and not a checkout total. The sources do not record whether a listed price already includes some fees, so confirm the full total with the ticket site before buying.
 - **Same dates, twice.** A date is included only if it has a reading at both ends of the month, so each date is compared with itself. A tour needs 6 or more such dates, and the Index needs 12 or more tours.
 - **Typical.** The median, the middle value. "Typical change per date" is the middle value of each date's own percentage change; a change within 2% either way counts as about the same.
 - **What is left out.** Dates outside the United States, dates less than a week away (final-week feeds can carry placeholder prices), cancelled or postponed shows, prices under $10, and any price far below the other sites for the same show.
@@ -81,6 +81,6 @@ Prices can move because a site's listings come and go, not only because prices c
 
 ## Cite this
 
-TourTicketCompare, "US Tour Price Index, December 2026", readings 20 November 2026 and 20 December 2026, https://tourticketcompare.com/blog/tour-price-index-december-2026. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
+Tour Ticket Compare, "US Tour Price Index, December 2026", readings 20 November 2026 and 20 December 2026, https://tourticketcompare.com/blog/tour-price-index-december-2026. This page keeps these figures permanently; the next edition has its own page. Quote the sample size and the dates with any figure.
 
 For the current price of one date, with the ticket site and the time it was captured, open the artist's page from the tables above.

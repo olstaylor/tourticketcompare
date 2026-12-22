@@ -33,7 +33,7 @@ sources:
 
 **Short answer:** SeatGeek and StubHub are separate companies, and neither is cheaper or safer for every event. StubHub is a resale marketplace. SeatGeek is also a resale marketplace, and for some leagues and venues it is the primary ticketing platform as well. Both publish a buyer guarantee that covers late, invalid or wrong tickets and events that are cancelled and not rescheduled. The useful comparison is the same ticket, for the same date, at the complete current total on each site.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices TourTicketCompare has checked, shown with the time they were checked.
+**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## SeatGeek vs StubHub at a glance
 
@@ -96,7 +96,7 @@ Check the delivery method and expected timing on the listing before buying, espe
 
 ## StubHub in the US vs StubHub outside North America
 
-StubHub's own support site explains that stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland, much of Europe and Mexico belong to [StubHub International](/guides/stubhub-international-explained), a separately owned business. Accounts do not carry over between the two. If you are buying for a show outside the US or Canada, check which StubHub site you are on and read that site's terms. On TourTicketCompare, every StubHub button is a StubHub International link that opens a stubhub.ie event page, including for US shows, so the StubHub terms that apply to an order placed from this site are StubHub International's.
+StubHub's own support site explains that stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland, much of Europe and Mexico belong to [StubHub International](/guides/stubhub-international-explained), a separately owned business. Accounts do not carry over between the two. If you are buying for a show outside the US or Canada, check which StubHub site you are on and read that site's terms. On Tour Ticket Compare, every StubHub button is a StubHub International link that opens a stubhub.ie event page, including for US shows, so the StubHub terms that apply to an order placed from this site are StubHub International's.
 
 ## Which should you use?
 
@@ -126,7 +126,7 @@ On both sites the ticket normally stays valid for the new date. A postponement i
 
 In the US, mandatory fees must be included in the upfront total price for live-event tickets. Taxes, shipping and optional extras can still be added at checkout, so compare the final order summary.
 
-**Does TourTicketCompare sell SeatGeek or StubHub tickets?**
+**Does Tour Ticket Compare sell SeatGeek or StubHub tickets?**
 
 No. The site links to ticket providers and explains how they differ. The order, its price and its guarantee are between you and the provider.
 

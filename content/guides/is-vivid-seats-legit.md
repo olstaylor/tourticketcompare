@@ -118,7 +118,7 @@ For an event cancelled and not rescheduled, Vivid Seats gives compensation as a 
 
 No. Ticketmaster is the official primary seller for many concerts; Vivid Seats is a resale marketplace. See [Vivid Seats vs Ticketmaster](/guides/vivid-seats-vs-ticketmaster).
 
-**Does TourTicketCompare vet Vivid Seats sellers?**
+**Does Tour Ticket Compare vet Vivid Seats sellers?**
 
 No. The site checks that a link goes to the right event on Vivid Seats. The seller, the order and the guarantee are Vivid Seats' to handle.
 

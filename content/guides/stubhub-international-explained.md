@@ -22,7 +22,7 @@ sources:
     last_checked: 2026-09-21
 ---
 
-**Short answer:** StubHub International is the name TourTicketCompare gives to one of its resale ticket links. Its button opens StubHub's international site, currently on the stubhub.ie domain, even when the show itself is in the United States, Canada or the UK. It is a real StubHub event page for the exact date. It is not the same site as stubhub.com, and TourTicketCompare doesn't link to stubhub.com at all.
+**Short answer:** StubHub International is the name Tour Ticket Compare gives to one of its resale ticket links. Its button opens StubHub's international site, currently on the stubhub.ie domain, even when the show itself is in the United States, Canada or the UK. It is a real StubHub event page for the exact date. It is not the same site as stubhub.com, and Tour Ticket Compare doesn't link to stubhub.com at all.
 
 That surprises people, so this guide covers why the address looks the way it does, what the price on the button means, and what to check before you buy: mainly currency, fees and the order terms.
 
@@ -34,7 +34,7 @@ The address being Irish doesn't mean the tickets are for a different show. Each 
 
 ## StubHub International is not stubhub.com
 
-StubHub's own support site explains that stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland and much of Europe belong to StubHub International, a separately owned business, and accounts don't carry over between the two. TourTicketCompare's StubHub International link and StubHub's US site are separate. The site doesn't link to stubhub.com, and a StubHub International button says nothing about what stubhub.com shows for the same date. Listings, prices and the currency on the two sites can differ.
+StubHub's own support site explains that stubhub.com and stubhub.ca are StubHub North America, while the StubHub sites in the UK, Ireland and much of Europe belong to StubHub International, a separately owned business, and accounts don't carry over between the two. Tour Ticket Compare's StubHub International link and StubHub's US site are separate. The site doesn't link to stubhub.com, and a StubHub International button says nothing about what stubhub.com shows for the same date. Listings, prices and the currency on the two sites can differ.
 
 If you'd rather use a StubHub site in your own country, you can go there directly. Check that you're on StubHub's real domain and compare the same things listed below.
 
@@ -68,7 +68,7 @@ If you're weighing StubHub International against Vivid Seats or TicketNetwork fo
 
 A resale ticket bought on StubHub's international site is usually transferred from the seller, and for a Ticketmaster-issued show it may arrive in a Ticketmaster account. Read the delivery estimate on the listing before you pay.
 
-StubHub publishes its own buyer-protection, delivery, refund and dispute terms for its international site. Read the current version for your order. TourTicketCompare doesn't vet individual StubHub sellers or administer StubHub's terms.
+StubHub publishes its own buyer-protection, delivery, refund and dispute terms for its international site. Read the current version for your order. Tour Ticket Compare doesn't vet individual StubHub sellers or administer StubHub's terms.
 
 ## Staying safe
 
@@ -80,7 +80,7 @@ Because stubhub.ie is an unfamiliar address to many buyers, it's worth being car
 
 The [ticket scams guide](/guides/how-to-avoid-ticket-scams) has the full list of warning signs.
 
-TourTicketCompare earns a commission when you buy through its StubHub International links. That doesn't change StubHub's prices or terms, and it doesn't decide which links appear.
+Tour Ticket Compare earns a commission when you buy through its StubHub International links. That doesn't change StubHub's prices or terms, and it doesn't decide which links appear.
 
 ## FAQ
 
@@ -90,7 +90,7 @@ Yes. It is one of StubHub International's sites, which StubHub's support site de
 
 **Why is a US concert on an Irish website?**
 
-StubHub's international marketplace lists events worldwide, including US and Canadian shows. TourTicketCompare's StubHub International links currently all point to stubhub.ie event pages.
+StubHub's international marketplace lists events worldwide, including US and Canadian shows. Tour Ticket Compare's StubHub International links currently all point to stubhub.ie event pages.
 
 **Is StubHub International the same as StubHub?**
 
@@ -104,7 +104,7 @@ Check the currency shown on the StubHub checkout. It may not match your card's c
 
 The listed price may leave out fees or tax, and it may have changed since it was checked. The ticket site's checkout decides what you pay.
 
-**Does TourTicketCompare link to stubhub.com?**
+**Does Tour Ticket Compare link to stubhub.com?**
 
 No. The only StubHub link on the site is StubHub International.
 

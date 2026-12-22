@@ -35,6 +35,22 @@
     var slot = document.getElementById("ttc-hd-search");
     if (slot) slot.appendChild(makeSearch("ttc-search", "hd"));
     if (navLinks) navLinks.insertBefore(makeSearch("ttc-search ttc-search--menu", "menu"), navLinks.firstChild);
+    // Phones: the search field lives inside the menu, so give search its own button
+    // beside "Menu". It opens the menu and focuses that field (styled in ttc-shell.css).
+    if (navToggle && navLinks) {
+      var searchButton = document.createElement("button");
+      searchButton.type = "button";
+      searchButton.className = "ttc-hd__searchbtn";
+      searchButton.setAttribute("aria-label", "Search artists, cities or venues");
+      searchButton.setAttribute("aria-controls", "primaryNavigation");
+      searchButton.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
+      navToggle.parentNode.insertBefore(searchButton, navToggle);
+      searchButton.addEventListener("click", function () {
+        if (navToggle.getAttribute("aria-expanded") !== "true") navToggle.click();
+        var field = document.getElementById("hd-q-menu");
+        if (field) field.focus();
+      });
+    }
   }
 
   if (navLinks) {

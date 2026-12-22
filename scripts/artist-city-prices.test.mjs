@@ -815,7 +815,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a card");
     const lowLine = html.match(/<p class="provider-cta-lowest">([\s\S]*?)<\/p>/);
     if (lowLine) {
-      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note">Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
+      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note"(?: title="[^"]*")?>Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
       assert(!/best|deal|save|cheapest/i.test(lowLine[1]), "the lowest-listed line makes no savings or best-deal claim");
     }
     assert(html.includes("Primary seller · may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");
@@ -889,53 +889,15 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     const abroad = EVENTS.map((event) => (String(event.id) === cheapestId ? { ...event, country: "United Kingdom" } : event));
     const regionalPanel = panelOf((await render(artistPath, { events: abroad })).main);
     const ids = showIdsOf(regionalPanel);
-    assert(/Cheapest listed price of \d+ priced dates: USD/.test(text(regionalPanel)) && /Cheapest in the US and Canada, \d+ priced dates: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
+    assert(/Cheapest listed price of \d+ priced dates\./.test(text(regionalPanel)) && /Cheapest in the US and Canada: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
     assert(ids.length === 2 && ids[0] === cheapestId && ids[1] !== cheapestId, `each line is its own date's tracked button (got ${ids})`);
     assert(regionalPanel.replace(/&amp;/g, "&").split("ctaLocation=artist_cheapest").length === 3, "both lines keep the artist_cheapest location");
   }
   const mainWithoutCheapest = page.main.replace(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/, "");
-  const lead = (mainWithoutCheapest.match(/<div data-artist-lead>[\s\S]*?<\/section>(?:<p class="artist-embed-link">[\s\S]*?<\/p>)?<\/div>/) || [])[0] || "";
-  assert(lead.includes('id="artistNextDatesTitle"'), "the next-dates table sits inside the transplanted lead");
-  assert(page.main.indexOf("artistNextDatesTitle") < page.main.indexOf(`id="artistShowBoard"`), "the next-dates table renders above the board");
-  const body = text(lead);
-  assert(body.includes(`Next ${ARTIST.name} dates`), "the table names what it lists");
-  assert(!body.includes("(all listed countries)"), "single-country boards need no country-scope qualifier");
-  const international = await render(artistPath, { events: EVENTS.map((event, index) => index === EVENTS.length - 1 ? { ...event, country: "United Kingdom" } : event) });
-  assert(international.main.includes(`Next ${ARTIST.name} dates (all listed countries)`), "multi-country previews state their global scope even when a later country is outside the preview");
-  assert(body.includes("USD 182") && body.includes("USD 240"), "each of the next dates shows its own lowest listed price");
-  assert(!/\bfrom (?:\$|USD\s+)\d/i.test(text(lead.replace(/<a class="provider-cta[^>]*>[\s\S]*?<\/a>/g, ""))) && !/cheapest/i.test(body), "no cross-event 'from' or cheapest claim");
-  const rows = (lead.match(/<tr><th scope="row">/g) || []).length;
-  assert(rows === 3, `the table lists the next three dates only: ${rows}`);
-  const outHrefs = [...lead.matchAll(/href="([^"]+)"/g)].map((m) => m[1]).filter((href) => href.startsWith("/api/out?"));
-  assert(outHrefs.length >= 2 && outHrefs.every((href) => href.includes("ctaLocation=artist_city_answer")), "next-date CTAs report as the answer component");
-  assert(!/href="https?:\/\/(?!tourticketcompare)/.test(lead), "no raw provider URL appears in the table");
+  assert(!page.main.includes("artistNextDatesTitle"), "the artist page no longer repeats the first dates in a preview table above its board (owner decision 2026-12-21)");
+  assert(page.main.includes('id="artistShowBoard"') && page.main.includes('href="#artistShowBoard"'), "the date board and its jump link remain");
+  assert(mainWithoutCheapest.includes("provider-cta"), "the date cards keep their tracked buttons");
   assert(page.main.includes("About prices, seller order"), "the priced artist page keeps the money disclosure");
-  function checkOptionsTargets(page, expectedCounts) {
-    const preview = page.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-    // Each date's "See all" link goes to the date's own page when it has one
-    // (one tap to every seller), else to its card on this page.
-    const links = [...preview.matchAll(/href="(#[^"]+|\/[^"?]+)"[^>]*>(See (?:all \d+ ticket sites|ticket site))<\/a>/g)];
-    assert(links.length === expectedCounts.length, `every eligible preview date links its full ticket options: ${links.length} links, expected ${expectedCounts.length}`);
-    links.forEach(([, href, label], index) => {
-      if (!href.startsWith("#")) {
-        assert(!href.startsWith("/api/out"), "the date link opens its own page, not a seller");
-        assert(/^See (all \d+ ticket sites|ticket site)$/.test(label), "date page link keeps the ticket-site label");
-        return;
-      }
-      const target = href.slice(1);
-      const card = [...page.main.matchAll(/<article\b[^>]*class="[^"]*\bshow-card\b[^>]*>[\s\S]*?<\/article>/g)]
-        .map((match) => match[0]).find((html) => html.includes(`id="${target}"`));
-      assert(Boolean(card), `preview link resolves to an actual date card: ${target}`);
-      const count = [...card.matchAll(/class="provider-cta[ "]/g)].length;
-      assert(count === expectedCounts[index], `preview and card agree on eligible provider count: ${count}`);
-      assert(label === (count === 1 ? "See ticket site" : `See all ${count} ticket sites`), "ticket-site count is not the price-snapshot count");
-      assert(card.includes("/api/out?") && card.includes("provider=ticketmaster"), "options retain the tracked redirects and plain Ticketmaster lane");
-    });
-    return preview;
-  }
-  const pricedPreview = checkOptionsTargets(page, [6, 6, 6]);
-  assert(text(pricedPreview).includes("2 sites priced"), "a price comparison count is separate from the six valid ticket links");
-  assert(text(pricedPreview).includes("Fees not confirmed; the final total is set at checkout."), "the artist next-dates table carries the fee caveat next to its first price");
   const unpriced = await render(artistPath, { withDb: false });
   assert(unpriced.main.includes('href="#artistShowBoard"') && !unpriced.main.includes('provider-cta-priced'), "an outage keeps the date selector without inventing prices");
   assert(!unpriced.main.includes("Fees not confirmed"), "an outage prints no fee caveat for prices it does not show");

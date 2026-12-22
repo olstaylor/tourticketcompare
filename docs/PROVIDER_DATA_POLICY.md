@@ -209,6 +209,14 @@ This grant covers rights only. A claim about price behaviour, such as prices fal
 
 ---
 
+## Ticombo (Partnerize), dark
+
+Joined 2026-12-08 (Partnerize campaigns US, UK, Europe, Germany, Spain, LATAM, Mexico, APAC, Singapore; US is 7% CPA with a 30-day cookie). Source of event pages: the campaign's own Partnerize product feed (a private URL, never committed). `scripts/match-seller-feed.mjs` dry-runs it against our events; exact artist, venue, city and date matches only, ambiguous ones skipped.
+
+- **Link only, no price.** The feed is in EUR for every country, its `min_final_sell_price` is `min_sell_price` x 1.35 while Ticombo's own event page shows `min_sell_price`, and fee basis and the currency a buyer sees are unconfirmed (checked 2026-12-21). Do not display or convert a Ticombo price until Ticombo confirms the basis and supplies a feed in the buyer's currency.
+- **`/api/out` lane (`provider=ticombo`, showId only).** Reads the stored `ticombo_url` (an https `ticombo.com/<locale>/discover/event/<slug>` page, with `provider_links.ticombo.verified`) and builds `https://ticombo.prf.hn/click/camref:<TICOMBO_CAMREF>/pubref:<click id>/destination:<url>` at click time. `pubref` follows the existing `OUT_CLICK_ID_SUBID_ENABLED` switch. Dark unless `TICOMBO_PUBLIC_ENABLED=true` and `TICOMBO_CAMREF` is set; there is no artist-level link and no untracked fallback.
+- **Not active:** no event carries `ticombo_url`, no button renders, and the camref must be confirmed to pay on US sales before US links go live. Tested by `scripts/out-ticombo.test.mjs`.
+
 ## Impact Affiliate Network
 
 **Role:** Affiliate tracking and link generation for approved providers.

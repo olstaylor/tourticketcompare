@@ -201,7 +201,7 @@
         price.className = "muted";
         var parts = [];
         if (r.lowest) {
-          parts.push("Lowest listed now: " + money(r.lowest) + " on " + r.lowest.provider + ", checked " + ageText(r.lowest.checked_at) + ". Not the final total.");
+          parts.push("Lowest listed now: " + money(r.lowest) + " on " + r.lowest.provider + (r.lowest.before_fees ? " (price before fees)" : "") + ", checked " + ageText(r.lowest.checked_at) + ". Not the final total.");
           var was = s.price;
           if (was) {
             var same = was.currency === r.lowest.currency && was.provider === r.lowest.provider;

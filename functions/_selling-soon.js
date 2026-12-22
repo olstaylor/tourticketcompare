@@ -103,6 +103,8 @@ export function sellingSoonCandidates({ rows, eventsById, artistsBySlug, eventsB
  * are compared; with mixed currencies no price is claimed.
  * @param {{provider?: string, price?: number, currency?: string, status?: string, fetchedAt?: string}[]} prices
  */
+const providerSlug = (provider) => String(provider || "").trim().toLowerCase().replace(/\s+/g, "-");
+
 export function lowestListedPrice(prices) {
   const ok = (prices || []).filter((entry) => entry?.status === "ok" && Number.isFinite(entry?.price) && entry.price > 0 && entry.currency);
   if (!ok.length) return null;
@@ -110,16 +112,19 @@ export function lowestListedPrice(prices) {
   if (currencies.size !== 1) return null;
   // StubHub's price is before fees: compared with its uplift allowed for, and a
   // seller whose fees are unknown is not named against it (14-day test, 2026-12-21).
-  const best = pickLowestListed(ok.map((entry) => ({ provider: entry.provider, price: entry.price, entry })))?.entry;
+  // Price entries from attachApprovedMarketplacePrices name the provider by its
+  // display name ("StubHub International"), not its slug, so normalise before
+  // the fee rule looks the seller up (the rule keys on slugs).
+  const best = pickLowestListed(ok.map((entry) => ({ provider: providerSlug(entry.provider), price: entry.price, entry })))?.entry;
   if (!best) return null;
   const fetched = Date.parse(String(best.fetchedAt || ""));
   if (!Number.isFinite(fetched)) return null;
   return {
     amount: best.price,
     currency: [...currencies][0],
-    provider: PROVIDER_NAMES[best.provider] || String(best.provider || "").trim(),
+    provider: PROVIDER_NAMES[providerSlug(best.provider)] || String(best.provider || "").trim(),
     sites_priced: ok.length,
-    ...(best.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? { before_fees: true } : {}),
+    ...(providerSlug(best.provider) === STUBHUB_SLUG && STUBHUB_FEE_TEST ? { before_fees: true } : {}),
     checked_at: new Date(fetched).toISOString()
   };
 }

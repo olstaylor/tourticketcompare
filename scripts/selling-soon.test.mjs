@@ -67,6 +67,14 @@ assert.equal(lowestListedPrice([{ provider: "stubhub-international", price: 200,
   assert.ok(low.provider === "StubHub International" && low.before_fees === true && low.amount === 150, "StubHub still named when lowest with fees allowed for, flagged before_fees");
 }
 assert.equal(lowestListedPrice([{ provider: "vivid-seats", price: 100, currency: "USD", status: "ok", fetchedAt }]).before_fees, undefined, "no flag for other sellers");
+{
+  // The live price entries name the provider by display name, not slug (live case 22 Dec 2026: StubHub 193.35 vs TicketNetwork 196.65).
+  const live = lowestListedPrice([{ provider: "StubHub International", price: 193.35, currency: "USD", status: "ok", fetchedAt }, { provider: "TicketNetwork", price: 196.65, currency: "USD", status: "ok", fetchedAt }, { provider: "Ticket Liquidator", price: 250, currency: "USD", status: "ok", fetchedAt }]);
+  assert.equal(live.provider, "TicketNetwork", "display-name entries follow the same fee rule: TicketNetwork 196.65 beats StubHub 193.35 before fees");
+  const sh = lowestListedPrice([{ provider: "StubHub International", price: 100, currency: "USD", status: "ok", fetchedAt }, { provider: "Vivid Seats", price: 240, currency: "USD", status: "ok", fetchedAt }]);
+  assert.equal(sh.provider, "StubHub International");
+  assert.equal(sh.before_fees, true, "a StubHub winner named by display name carries the before-fees flag");
+}
 assert.deepEqual(sellingSoonLinks(candidates, new Map([["a2", lowestListedPrice([{ provider: "vivid-seats", price: 306, currency: "USD", status: "ok", fetchedAt }])]]), 8, now)[0].lowest.provider, "Vivid Seats");
 
 // Fail-open: no database, a failing database or an empty list gives [].

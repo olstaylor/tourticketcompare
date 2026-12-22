@@ -405,7 +405,10 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
 @media (max-width: 620px) {
   .show-card .price-history { gap: 8px; }
   .show-card .price-history > .price-history-toggle {
-    flex: 1 1 8rem;
+    flex: 1 1 auto;
+    white-space: nowrap;
+    text-align: center;
+    min-height: 44px;
     padding: 6px 8px;
     border: 1px solid var(--line-strong);
     border-radius: 8px;

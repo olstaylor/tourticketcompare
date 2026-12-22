@@ -79838,10 +79838,10 @@
     "country": "Spain",
     "city": "Madrid",
     "venue": "Movistar Arena",
-    "datetime_iso": "2027-07-22T18:00:00Z",
+    "datetime_iso": "2027-07-22T18:30:00Z",
     "timezone": "Europe/Madrid",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-foreigner-2027-ivins-z7r9jz1aaka_3",
@@ -79973,7 +79973,7 @@
     "datetime_iso": "2027-04-03T00:00:00Z",
     "timezone": "America/New_York",
     "tour_name": "",
-    "status": "announced"
+    "status": "on-sale"
   },
   {
     "id": "tm-earth-wind-fire-2027-kansas-city-z7r9jz1aaazr6",

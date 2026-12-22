@@ -1736,7 +1736,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1772,7 +1772,14 @@
     "ticketmaster_discovery_event_id": "G5vzZ_p3wvSzt",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Ballads/Romantic"
+    "genre": "Ballads/Romantic",
+    "presales": [
+      {
+        "name": "Christmas Sale",
+        "start": "2026-12-24T17:00:00Z",
+        "end": "2026-12-27T06:59:00Z"
+      }
+    ]
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",

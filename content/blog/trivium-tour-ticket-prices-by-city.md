@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-All 8 Trivium shows below have now played. This is a record of what was listed on TicketNetwork on 5 December 2026, during the Crown In The Grave World Tour. The lowest listed price was between $39.10 in Denver and $98.90 in Charlotte, 2.5 times as much. The median city was listed at $73.60. For the 2027 dates in the UK and Ireland, see the [Trivium ticket price guide](/artists/trivium/ticket-prices).
+All 8 Trivium shows below have now played. This is a record of what was listed on TicketNetwork on 5 December 2026, during the Crown In The Grave World Tour. The lowest listed price was between $39.10 in Denver and $98.90 in Charlotte. The highest was 2.5 times the lowest. The median city was listed at $73.60. For the 2027 dates in the UK and Ireland, see the [Trivium ticket price guide](/artists/trivium/ticket-prices).
 
 ## Trivium ticket prices by city
 

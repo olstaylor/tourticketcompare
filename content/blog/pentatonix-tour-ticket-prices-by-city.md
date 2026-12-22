@@ -14,7 +14,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Seven of the 8 Pentatonix shows below have played, and the last is in Inglewood on 22 December 2026. This is a record of what was listed on TicketNetwork on 11 and 12 December 2026, during the Christmas in the City Tour. The lowest listed price was between $25.30 in North Little Rock and $117.30 in Lubbock, 4.6 times as much. The median city was listed at $77.63.
+Seven of the 8 Pentatonix shows below have played, and the last is in Inglewood on 22 December 2026. This is a record of what was listed on TicketNetwork on 11 and 12 December 2026, during the Christmas in the City Tour. The lowest listed price was between $25.30 in North Little Rock and $117.30 in Lubbock. The highest was 4.6 times the lowest. The median city was listed at $77.63.
 
 ## Pentatonix ticket prices by city
 

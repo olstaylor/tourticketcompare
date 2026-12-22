@@ -3855,3 +3855,17 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
   .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .artist-page .show-card .show-date-badge, .artist-page .show-card .show-card-body { cursor: pointer; }
+/* Same look across page types (22 Dec 2026): the round arrow on seller rows, one search box style, one breadcrumb ending. */
+.artist-page .show-card .provider-cta-group a.provider-cta { position: relative; padding-right: 52px; }
+.artist-page .show-card .provider-cta-group a.provider-cta::after {
+  content: "\203A" / ""; position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--green); color: #fff; font-size: 1.3rem; line-height: 1; padding-bottom: 3px;
+}
+.artist-page .show-filter-input, .city-page .show-filter-input, .venue-page .show-filter-input, .artist-city-page .show-filter-input {
+  min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--paper); font-size: 1rem;
+}
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li[aria-current="page"] { display: none; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li:nth-last-child(2)::after { display: none; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs ol { gap: 6px; font-size: 0.85rem; flex-wrap: nowrap; overflow: hidden; }
+:is(.artist-page, .city-page, .venue-page, .artist-city-page) .breadcrumbs li { white-space: nowrap; }

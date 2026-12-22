@@ -3854,3 +3854,4 @@ body .content-page.event-page h1 { margin: 0; max-width: none; font-size: clamp(
 @media (min-width: 621px) and (max-width: 900px) {
   .artist-page .show-card .provider-cta-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.artist-page .show-card .show-date-badge, .artist-page .show-card .show-card-body { cursor: pointer; }

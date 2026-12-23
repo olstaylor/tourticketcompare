@@ -1047,6 +1047,31 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(!/Starting from/.test(noDb.description) && noDb.description.length > 0, "a cache outage keeps the price-free artist description");
 }
 
+// ── artist snippet test: a listed page leads with its cheapest listed date ──
+{
+  const { ARTIST_CHEAPEST_SNIPPET_PATHS } = await load("functions/_page-seo-focus.js");
+  const ARTIST_PATH = `/artists/${ARTIST.slug}`;
+  assert(ARTIST_CHEAPEST_SNIPPET_PATHS.has("/artists/u2") && ARTIST_CHEAPEST_SNIPPET_PATHS.size === 1, "only /artists/u2 is in the cheapest-date snippet test");
+  const plain = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === SOLO.id ? { ...row, low_price: 50 } : row) });
+  assert(!plain.description.includes("US$50.00"), "a page outside the test keeps the next-date snippet");
+  ARTIST_CHEAPEST_SNIPPET_PATHS.add(ARTIST_PATH);
+  try {
+    const page = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === SOLO.id ? { ...row, low_price: 50 } : row) });
+    assert(/cheapest/.test(page.description) && page.description.includes("US$50.00"), `a listed page leads with its cheapest listed price (got ${page.description})`);
+    assert(/checked 2026-08-09 09:00 UTC/.test(page.description) && /Check fees\.$|before fees\);/.test(page.description), "the cheapest-date snippet carries its capture time and fee caveat");
+    assert(!/Starting from|from US\$/.test(page.description), "the cheapest-date snippet is never a bare 'from' price");
+    assert(page.description.length <= 160, `the cheapest-date description stays within budget (was ${page.description.length})`);
+    const one = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.filter((row) => row.event_id === RUN_A.id) });
+    assert(!/cheapest/.test(one.description), "one priced date has no cheapest, so the next-date snippet stays");
+    const none = await render(ARTIST_PATH, { priceRows: [] });
+    assert(!/US\$/.test(none.description) && none.description.length > 0, "no prices keeps the price-free description");
+    const schemaBlock = [...page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]).join("");
+    assert(!/US\$50/.test(schemaBlock), "the cheapest-date price never reaches structured data");
+  } finally {
+    ARTIST_CHEAPEST_SNIPPET_PATHS.delete(ARTIST_PATH);
+  }
+}
+
 // ─── /concert-tickets-this-week: priced dates in the next 7 days, noindex ───
 {
   const inDays = (n) => new Date(NOW_MS + n * 86400000).toISOString();

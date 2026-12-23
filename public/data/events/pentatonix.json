@@ -2114,11 +2114,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8184452",
-        "url": "https://www.ticketnetwork.com/en/p/8184452",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8184452",
@@ -2145,7 +2145,7 @@
     "ticketmaster_discovery_event_id": "vv1AaZkf7GkdI1Gsn",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184452",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184452/Pentatonix-tickets-Tue-Dec-22-2026-The-Kia-Forum",
     "stubhub_international_url": "https://www.stubhub.ie/pentatonix-inglewood-tickets-12-22-2026/event/107469569",
     "organizer_names": [

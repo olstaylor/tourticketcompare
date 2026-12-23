@@ -710,7 +710,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "0100658BDFA8B566",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/boston-massachusetts-boch-center-wang-theatre-2027-12-10-8-pm/concert/19080971",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-boston-massachusetts-12-10-2027/event/0100658BDFA8B566",
@@ -726,11 +726,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080971,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/boston-massachusetts-boch-center-wang-theatre-2027-12-10-8-pm/concert/19080971",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -784,7 +784,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "1500658BCBE1AC36",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/fairfax-virginia-eaglebank-arena-2027-12-11-8-pm/concert/19080664",
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-fairfax-eaglebank-arena-12-11-2027--concerts-latin-music/production/8042710",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-fairfax-virginia-12-11-2027/event/1500658BCBE1AC36",
@@ -800,11 +800,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080664,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/fairfax-virginia-eaglebank-arena-2027-12-11-8-pm/concert/19080664",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042710,
@@ -858,7 +858,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "0200658AD9F63CB3",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/newark-new-jersey-prudential-center-2027-12-12-7-pm/concert/19080457",
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-newark-prudential-center-12-12-2027/production/8042696",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-newark-new-jersey-12-12-2027/event/0200658AD9F63CB3",
@@ -874,11 +874,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080457,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/newark-new-jersey-prudential-center-2027-12-12-7-pm/concert/19080457",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042696,
@@ -1095,7 +1095,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "0D006588E4F0BD47",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/estero-florida-hertz-arena-2027-12-19-7-pm/concert/19080468",
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-estero-hertz-arena-12-19-2027/production/8042712",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-estero-florida-12-19-2027/event/0D006588E4F0BD47",
@@ -1111,11 +1111,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080468,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/estero-florida-hertz-arena-2027-12-19-7-pm/concert/19080468",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042712,

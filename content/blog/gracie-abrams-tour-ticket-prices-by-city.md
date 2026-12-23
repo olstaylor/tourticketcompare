@@ -1,10 +1,10 @@
 ---
 title: "Gracie Abrams tour tickets: listed prices city by city"
 seo_title: "Gracie Abrams ticket prices by city"
-description: "Gracie Abrams' tour in the United States: the lowest listed price for the next date in 10 cities, $32 in Seattle at the low end, $122 in Boston at the high end."
-summary: "Vivid Seats' lowest listed price for the next Gracie Abrams date in each of 10 cities, each figure with the time it was captured. Snapshots 22 December 2026."
+description: "Gracie Abrams' tour in the United States: the lowest listed price for the next date in 10 cities, $33 in Seattle at the low end, $158 in Boston at the high end."
+summary: "Vivid Seats' lowest listed price for the next Gracie Abrams date in each of 10 cities, each figure with the time it was captured. Snapshots 23 December 2026."
 date: 2026-10-23
-updated: 2026-12-22
+updated: 2026-12-23
 status: published
 tags:
   - tour-data
@@ -14,22 +14,22 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Gracie Abrams' The Look at My Life Tour has 47 dates that Tour Ticket Compare tracks. In the United States, 10 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $32 at the low end, and the next date in Boston at $122 at the high end, 3.8 times as much. The median city was listed at $69.
+Gracie Abrams' The Look at My Life Tour has 47 dates that Tour Ticket Compare tracks. In the United States, 10 cities had a recent listed price on Vivid Seats. The next date in Seattle was listed at $33 at the low end, and the next date in Boston at $158 at the high end, 4.7 times as much. The median city was listed at $69.
 
 ## Gracie Abrams ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Seattle](/artists/gracie-abrams/tickets/seattle-united-states) | 26 January 2027 | Climate Pledge Arena | $32 | Vivid Seats | 22 December, 19:26 UTC |
-| [Atlanta](/artists/gracie-abrams/tickets/atlanta-united-states) | 23 February 2027 | State Farm Arena | $38 | Vivid Seats | 22 December, 19:26 UTC |
-| [Charlotte](/artists/gracie-abrams/tickets/charlotte-united-states) | 26 February 2027 | Spectrum Center | $58 | Vivid Seats | 22 December, 19:26 UTC |
-| [Nashville](/artists/gracie-abrams/tickets/nashville-united-states) | 14 February 2027 | Bridgestone Arena | $66 | Vivid Seats | 22 December, 19:26 UTC |
-| [Brooklyn](/artists/gracie-abrams/tickets/brooklyn-united-states) | 16 March 2027 | Barclays Center | $67 | Vivid Seats | 22 December, 19:26 UTC |
-| [Portland](/artists/gracie-abrams/tickets/portland-united-states) | 31 January 2027 | Moda Center | $71 | Vivid Seats | 22 December, 19:26 UTC |
-| [Washington](/artists/gracie-abrams/tickets/washington-united-states) | 4 March 2027 | Capital One Arena | $77 | Vivid Seats | 22 December, 19:26 UTC |
-| [Philadelphia](/artists/gracie-abrams/tickets/philadelphia-united-states) | 12 March 2027 | Xfinity Mobile Arena | $89 | Vivid Seats | 22 December, 19:26 UTC |
-| [Chicago](/artists/gracie-abrams/tickets/chicago-united-states) | 11 February 2027 | United Center | $105 | Vivid Seats | 22 December, 19:26 UTC |
-| [Boston](/artists/gracie-abrams/tickets/boston-united-states) | 1 March 2027 | TD Garden | $122 | Vivid Seats | 22 December, 19:26 UTC |
+| [Seattle](/artists/gracie-abrams/tickets/seattle-united-states) | 26 January 2027 | Climate Pledge Arena | $33 | Vivid Seats | 23 December, 18:15 UTC |
+| [Atlanta](/artists/gracie-abrams/tickets/atlanta-united-states) | 23 February 2027 | State Farm Arena | $38 | Vivid Seats | 23 December, 18:15 UTC |
+| [Charlotte](/artists/gracie-abrams/tickets/charlotte-united-states) | 26 February 2027 | Spectrum Center | $58 | Vivid Seats | 23 December, 18:15 UTC |
+| [Nashville](/artists/gracie-abrams/tickets/nashville-united-states) | 14 February 2027 | Bridgestone Arena | $65 | Vivid Seats | 23 December, 18:15 UTC |
+| [Brooklyn](/artists/gracie-abrams/tickets/brooklyn-united-states) | 16 March 2027 | Barclays Center | $67 | Vivid Seats | 23 December, 18:15 UTC |
+| [Portland](/artists/gracie-abrams/tickets/portland-united-states) | 31 January 2027 | Moda Center | $71 | Vivid Seats | 23 December, 18:15 UTC |
+| [Washington](/artists/gracie-abrams/tickets/washington-united-states) | 4 March 2027 | Capital One Arena | $77 | Vivid Seats | 23 December, 18:15 UTC |
+| [Philadelphia](/artists/gracie-abrams/tickets/philadelphia-united-states) | 12 March 2027 | Xfinity Mobile Arena | $89 | Vivid Seats | 23 December, 18:15 UTC |
+| [Chicago](/artists/gracie-abrams/tickets/chicago-united-states) | 11 February 2027 | United Center | $105 | Vivid Seats | 23 December, 18:15 UTC |
+| [Boston](/artists/gracie-abrams/tickets/boston-united-states) | 1 March 2027 | TD Garden | $158 | Vivid Seats | 23 December, 18:15 UTC |
 
 Each figure is the lowest listed price on Vivid Seats for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -39,16 +39,16 @@ TicketNetwork also had a recent listed price for the next date in 10 of these ci
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Seattle](/artists/gracie-abrams/tickets/seattle-united-states) | 26 January 2027 | Climate Pledge Arena | $40.25 | TicketNetwork | 22 December, 19:26 UTC |
-| [Portland](/artists/gracie-abrams/tickets/portland-united-states) | 31 January 2027 | Moda Center | $62.10 | TicketNetwork | 22 December, 19:26 UTC |
-| [Chicago](/artists/gracie-abrams/tickets/chicago-united-states) | 11 February 2027 | United Center | $129.95 | TicketNetwork | 22 December, 19:26 UTC |
-| [Nashville](/artists/gracie-abrams/tickets/nashville-united-states) | 14 February 2027 | Bridgestone Arena | $55.20 | TicketNetwork | 22 December, 19:26 UTC |
-| [Atlanta](/artists/gracie-abrams/tickets/atlanta-united-states) | 23 February 2027 | State Farm Arena | $43.70 | TicketNetwork | 22 December, 19:26 UTC |
-| [Charlotte](/artists/gracie-abrams/tickets/charlotte-united-states) | 26 February 2027 | Spectrum Center | $56.35 | TicketNetwork | 22 December, 19:26 UTC |
-| [Boston](/artists/gracie-abrams/tickets/boston-united-states) | 1 March 2027 | TD Garden | $147.20 | TicketNetwork | 22 December, 19:26 UTC |
-| [Washington](/artists/gracie-abrams/tickets/washington-united-states) | 4 March 2027 | Capital One Arena | $70.15 | TicketNetwork | 22 December, 19:26 UTC |
-| [Philadelphia](/artists/gracie-abrams/tickets/philadelphia-united-states) | 12 March 2027 | Xfinity Mobile Arena | $108.10 | TicketNetwork | 22 December, 19:26 UTC |
-| [Brooklyn](/artists/gracie-abrams/tickets/brooklyn-united-states) | 16 March 2027 | Barclays Center | $70.15 | TicketNetwork | 22 December, 19:26 UTC |
+| [Seattle](/artists/gracie-abrams/tickets/seattle-united-states) | 26 January 2027 | Climate Pledge Arena | $41.40 | TicketNetwork | 23 December, 17:20 UTC |
+| [Portland](/artists/gracie-abrams/tickets/portland-united-states) | 31 January 2027 | Moda Center | $77.05 | TicketNetwork | 23 December, 17:20 UTC |
+| [Chicago](/artists/gracie-abrams/tickets/chicago-united-states) | 11 February 2027 | United Center | $129.95 | TicketNetwork | 23 December, 17:20 UTC |
+| [Nashville](/artists/gracie-abrams/tickets/nashville-united-states) | 14 February 2027 | Bridgestone Arena | $55.20 | TicketNetwork | 23 December, 17:20 UTC |
+| [Atlanta](/artists/gracie-abrams/tickets/atlanta-united-states) | 23 February 2027 | State Farm Arena | $35.65 | TicketNetwork | 23 December, 17:20 UTC |
+| [Charlotte](/artists/gracie-abrams/tickets/charlotte-united-states) | 26 February 2027 | Spectrum Center | $56.35 | TicketNetwork | 23 December, 17:20 UTC |
+| [Boston](/artists/gracie-abrams/tickets/boston-united-states) | 1 March 2027 | TD Garden | $195.50 | TicketNetwork | 23 December, 17:20 UTC |
+| [Washington](/artists/gracie-abrams/tickets/washington-united-states) | 4 March 2027 | Capital One Arena | $79.35 | TicketNetwork | 23 December, 17:20 UTC |
+| [Philadelphia](/artists/gracie-abrams/tickets/philadelphia-united-states) | 12 March 2027 | Xfinity Mobile Arena | $108.10 | TicketNetwork | 23 December, 17:20 UTC |
+| [Brooklyn](/artists/gracie-abrams/tickets/brooklyn-united-states) | 16 March 2027 | Barclays Center | $70.15 | TicketNetwork | 23 December, 17:20 UTC |
 
 ## How this was worked out
 

@@ -180,6 +180,8 @@ test('invented figures, links, predictions, raw markup and missing sources are c
   bad((d) => { d.body = d.body.replace('Vivid Seats', 'one site'); d.description = d.description.replace('Vivid Seats', 'one site'); }, /name the site/);
   bad((d) => { d.title = 'Which night costs least?'; }, /artist/);
   bad((d) => { delete d.summary; }, /missing summary/);
+  bad((d) => { d.body += `\n\n${'A later night suits most people here. '.repeat(50)}`; }, /words without the table; cut it to 300/);
+  bad((d) => { d.body += `\n\n${'It was $110 then. '.repeat(14)}`; }, /17 prices and percentages outside the table/);
   assert(checkDraft({ ...good(), body: good().body.replace('for a fixed date', 'in the US') }, night.evidence).every((p) => !/first person/.test(p)), 'the country is not "us"');
 });
 

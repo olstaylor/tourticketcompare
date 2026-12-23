@@ -204,6 +204,12 @@ test('one rewrite is allowed, then the article is rejected and kept for reading'
   const cheap = scripted({ ...good(), body: `${good().body} We like it.` }, good(), passing());
   assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: cheap, now })).outcome, 'accepted');
   assert.equal(cheap.calls.length, 3);
+  // A banned phrase does not use up the rewrite the review asked for.
+  const phrase = () => ({ ...good(), body: `${good().body} It went from $300 to $110.` });
+  const slip = scripted(good(), weak, phrase(), good(), passing());
+  assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: slip, now })).outcome, 'accepted');
+  assert.equal(slip.calls.length, 5);
+  assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: scripted(phrase(), phrase()), now })).outcome, 'rejected');
   // Rewriting cannot fix a topic with nothing in it.
   const empty = scripted(good(), { ...passing(), hard_fails: ['nothing_new_to_say'] });
   assert.equal((await generateArticle({ evidence: night.evidence, documents: [], client: empty, now })).outcome, 'rejected');
@@ -227,6 +233,19 @@ test('preview is free and reads prices only when a topic needs them', async () =
   assert.equal(reads, 1);
   assert.match(summarise(report), /REFUSE `cheapest-city:run-act`/);
   await draftRun({ ...base, mode: 'preview', topics: parseTopics('cheapest-city:run-act'), client: never, history: never });
+  const broken = await draftRun({ ...base, mode: 'preview', topics: parseTopics('which-night:run-act,wait-or-buy:wait-act'), client: never, history: async (slug) => { if (slug === 'run-act') throw new Error('timed out'); return history(slug); } });
+  assert.deepEqual(broken.decisions.map((d) => d.go), [false, true]);
+  assert.match(broken.decisions[0].reason, /could not be read \(timed out\)/);
+  // An unnamed run asks two questions of each artist: a failed read is not repeated,
+  // and after three failures the database is treated as down.
+  const tried = [];
+  const copies = ['a', 'b', 'c', 'd', 'e'].map((n) => `run-act-${n}`);
+  const source = { ...base.source, artists: copies.map((slug) => ({ ...base.source.artists.find((x) => x.slug === 'run-act'), slug })),
+    events: copies.flatMap((slug) => base.source.events.filter((e) => e.artist_slug === 'run-act').map((e) => ({ ...e, id: `${slug}-${e.id}`, artist_slug: slug }))) };
+  const down = await draftRun({ ...base, source, mode: 'preview', interest: new Map(copies.map((slug) => [slug, 5])), client: never, history: async (slug) => { tried.push(slug); throw new Error('timed out'); } });
+  assert.deepEqual(tried, copies.slice(0, 3));
+  assert.equal(down.decisions.length, 10);
+  assert.ok(down.decisions.every((d) => !d.go));
   assert.throws(() => parseTopics('fun-facts:run-act'), /question:artist/);
   assert.throws(() => parseTopics('which-night:run-act;rm'), /question:artist/);
   assert.throws(() => parseTopics('which-night:a,which-night:b,which-night:c,which-night:d,which-night:e'), /up to 4/);
@@ -330,7 +349,7 @@ test('model requests are bounded, counted and never retried', async () => {
     assert.equal(body.model, MODEL); assert.deepEqual(body.output_config, { effort: EFFORT }); assert.equal(body.tools, undefined);
     return reply();
   } });
-  for (const limit of [OUTPUT_LIMITS.draft, OUTPUT_LIMITS.review, OUTPUT_LIMITS.draft, OUTPUT_LIMITS.review]) await client.request('system', { text: 'x'.repeat(15000) }, limit);
+  for (const limit of [OUTPUT_LIMITS.draft, OUTPUT_LIMITS.review, OUTPUT_LIMITS.draft, OUTPUT_LIMITS.draft, OUTPUT_LIMITS.review]) await client.request('system', { text: 'x'.repeat(15000) }, limit);
   assert(client.usage.reduce((n, u) => n + u.reservedUsd, 0) < MAX_ESTIMATED_USD, 'a normal article with its rewrite fits the reservation');
   await assert.rejects(client.request('s', {}, 100), /call limit/);
   assert.equal(calls, MAX_CALLS);

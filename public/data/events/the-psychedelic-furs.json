@@ -245,7 +245,7 @@
         "event_id": 7558897,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-waukegan-genesee-theatre-4-1-2027--concerts-pop/production/7558897",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -323,7 +323,7 @@
         "event_id": 7565851,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-tallahassee-the-moon---fl-4-7-2027/production/7565851",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -447,7 +447,7 @@
         "event_id": 7558937,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-miami-beach-fillmore-miami-beach-at-jackie-gleason-theater-4-10-2027--concerts-pop/production/7558937",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -528,7 +528,7 @@
         "event_id": 7565248,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-asheville-harrahs-cherokee-center-asheville-4-17-2027/production/7565248",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -605,7 +605,7 @@
         "event_id": 7559237,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-norfolk-the-norva-4-20-2027/production/7559237",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -675,7 +675,7 @@
         "event_id": 7558977,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-baltimore-nevermore-hall-4-23-2027--concerts-pop/production/7558977",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -836,7 +836,7 @@
         "event_id": 7559009,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-red-bank-hackensack-meridian-health-theatre-at-the-count-basie-center-4-27-2027--concerts-pop/production/7559009",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -914,7 +914,7 @@
         "event_id": 7559015,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-huntington-the-paramount-in-concert-with-northwell-4-28-2027--concerts-pop/production/7559015",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1000,7 +1000,7 @@
         "event_id": 7559023,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-northfield-northfield-park-racino---center-stage-5-1-2027--concerts-pop/production/7559023",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1137,7 +1137,7 @@
     "ticketmaster_event_id": "3E006531A1D24130",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-mary-birmingham-26-01-2027/event/3E006531A1D24130",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/psychedelic-furs-tickets-birmingham-o2-academy---birmingham-1-26-2027/production/7855378",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-mary-birmingham-26-01-2027/event/3E006531A1D24130",
     "last_verified_at": "2026-11-07",
@@ -1159,11 +1159,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7855378,
+        "url": "https://www.vividseats.com/psychedelic-furs-tickets-birmingham-o2-academy---birmingham-1-26-2027/production/7855378",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1286,7 +1286,7 @@
         "event_id": 7558924,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-nashville-ryman-auditorium-4-2-2027--concerts-pop/production/7558924",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1864,7 +1864,7 @@
         "event_id": 7880299,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-rancho-mirage-the-show---agua-caliente-casino-3-19-2027/production/7880299",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2371,7 +2371,7 @@
         "event_id": 7567193,
         "url": "https://www.vividseats.com/psychedelic-furs-tickets-jacksonville-florida-theatre-jacksonville-4-14-2027/production/7567193",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {

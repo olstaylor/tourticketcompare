@@ -309,7 +309,7 @@ export function considerTopic({ question, artistSlug, source, rows, now, clicker
     question: ask, decision: spec.decision, artist: artist.name, artistSlug, title: spec.title(artist.name), slug: spec.slug(artistSlug),
     demand: clickers >= GATES.minClickers ? `${clickers} visitors clicked through to a seller for this artist in the last 14 days` : "named by an editor; few or no recent seller clicks on the site for this artist",
     subject: result.subject, checkedOn: dayLabel(isoDay(now)), site: PRICE_SITE.label,
-    measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day. "Typical" is the middle value (the median).`,
+    measure: `Lowest listed price per ticket on ${PRICE_SITE.label}, in US dollars, at the last check of each day. "Typical" is the middle value (the median). The seller sets the total at checkout.`,
     // For checking general claims; the article prints the shorter table.
     findings: result.findings, table: result.table, every_date: result.everyDate,
     limits: [...result.limits, ...(dropped ? [`${dropped} daily readings under a fifth of the show's usual price were left out as placeholders.`] : [])],

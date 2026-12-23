@@ -13,10 +13,10 @@ export const MODEL = 'claude-opus-5-5';
 export const EFFORT = 'medium';
 export const MAX_INPUT_BYTES = 48000;
 // Thinking is always on for this model and is billed as output, so the caps
-// leave room for it. Each article gets a draft and a review, and at most one
-// rewrite with its own review.
+// leave room for it. Each article gets a draft and a review, at most one rewrite
+// with its own review, and one correction of a machine-checked slip.
 export const OUTPUT_LIMITS = { draft: 10000, review: 7000 };
-export const MAX_CALLS = 4;
+export const MAX_CALLS = 5;
 // Claude Opus 5.5 list prices: $4/M input, $20/M output. Review if prices change.
 export const PRICE_PER_TOKEN = { input: 4 / 1e6, output: 20 / 1e6 };
 // Worst-case reservation for one article, every call at its cap. A typical
@@ -181,7 +181,7 @@ How to write it:
 - Then say what the findings mean for someone choosing. Use the ones that would change a decision and leave out the rest.
 - Say what to do, and say in a natural sentence who that advice does not suit.
 - A general statement must hold for every date it covers. Before writing that a month, a weekday or a block is dear or cheap, check it against every date in every_date and name the exception or narrow the claim.
-- Say once, where it fits, which site the prices are on, the day they were checked, that they are the lowest listing and that the total is set at checkout. State each limit once, in your own words, and only if it matters here.
+- Say once, where it fits, which site the prices are on, the day they were checked, and that they are the lowest listing. State each limit once, in your own words, and only if it matters here.
 - Plain second person, short paragraphs, sentences of different lengths, British spelling. Never "we", "us" or "our". Two to four headings, each stating a finding. No question headings, no exclamation marks, no summary at the end.
 - There is no minimum length. Most of these need 250 to 450 words. Remove every sentence that does not help the reader understand or decide.
 
@@ -189,7 +189,7 @@ What not to write:
 - Any figure that is not in the evidence. Do not calculate, convert or round.
 - A prediction, or a cause the evidence does not show. You may say what happened; you may not say why.
 - Anything about seats, sections, set lists, fees, availability or how the site works beyond the evidence.
-- The words "from $". Write "between $A and $B" or "$A".
+- The words "from $", including for a change over time. Write "was $354 a month ago and is now $397", "between $124 and $140" or "$124".
 
 Links: use only the supplied paths, as Markdown links, at the point where the reader would act. Include the artist's price page if it is supplied, otherwise the artist page.
 Table: the supplied table is inserted wherever you put {{TABLE}} on its own line. Use it once if it helps, or leave it out.
@@ -268,7 +268,8 @@ export function checkDraft(draft, evidence, documents = []) {
 }
 
 /**
- * Draft, review, and at most one rewrite. Nothing below the standard comes back
+ * Draft, review, and at most one rewrite after a review. A slip the machine finds,
+ * such as a banned phrase, gets one correction of its own first. Nothing below the standard comes back
  * as an article: the result is `accepted` or `rejected` with the reasons.
  */
 export async function generateArticle({ evidence, documents, client, now = Date.now() }) {
@@ -279,15 +280,18 @@ export async function generateArticle({ evidence, documents, client, now = Date.
   let previous = null;
   let stopped = null;
   let best = null;
-  for (let attempt = 1; attempt <= 2; attempt++) try {
+  let corrected = false;
+  let reviews = 0;
+  while (reviews < 2) try {
     const draft = await client.request(WRITER, { evidence: facts, existing_price_page: PRICE_PAGE, existing_articles: existing,
-      ...(previous ? { your_last_draft: previous.draft, editor_said: previous.feedback, task: 'Rewrite the article so that each point is dealt with. Cut before you add.' } : {}) }, OUTPUT_LIMITS.draft);
+      ...(previous ? { your_last_draft: previous.draft, editor_said: previous.feedback, task: previous.reviewed ? 'Rewrite the article so that each point is dealt with. Cut before you add.' : 'Correct only these points and leave the rest as it is.' } : {}) }, OUTPUT_LIMITS.draft);
     if (typeof draft?.reject === 'string') return { outcome: 'rejected', stage: 'writer', problems: [draft.reject], attempts };
     const problems = checkDraft(draft, evidence, documents);
     let review = null;
     let verdict = { pass: false, score: null, problems };
     // Mechanical problems go straight back to the writer: no point paying to review them.
     if (!problems.length) {
+      reviews += 1;
       review = await client.request(EDITOR, { evidence: facts, existing_price_page: PRICE_PAGE, existing_articles: existing, article: draft }, OUTPUT_LIMITS.review);
       verdict = judgeReview(review);
     }
@@ -298,11 +302,15 @@ export async function generateArticle({ evidence, documents, client, now = Date.
       const accepted = { outcome: 'accepted', markdown, score: verdict.score, review, attempts };
       if (!best || verdict.score >= best.score) best = accepted;
       // A pass with changes still to make gets the one rewrite; the better of the two is kept.
-      if (attempt === 2 || !review.issues?.length) return best;
+      if (reviews === 2 || !review.issues?.length) return best;
     }
     // Nothing to fix by rewriting when the topic itself is the problem.
     if ((review?.hard_fails || []).some((f) => ['answered_by_existing_page', 'nothing_new_to_say'].includes(f))) break;
-    previous = { draft, feedback: [...verdict.problems, ...(review?.issues || []), ...(review?.cut || []).map((c) => `Cut: ${c}`)] };
+    if (!review) {
+      if (corrected) break;
+      corrected = true;
+    }
+    previous = { draft, feedback: [...verdict.problems, ...(review?.issues || []), ...(review?.cut || []).map((c) => `Cut: ${c}`)], reviewed: Boolean(review) };
   } catch (error) {
     // A failed rewrite still leaves the first draft worth keeping in the report.
     if (!attempts.length) throw error;

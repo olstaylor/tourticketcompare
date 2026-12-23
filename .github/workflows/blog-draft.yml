@@ -39,7 +39,7 @@ jobs:
         github.event.workflow_run.head_repository.full_name == github.repository &&
         github.event.workflow_run.run_attempt == 1))
     runs-on: ubuntu-latest
-    # Model requests are capped at 4 minutes each, four per article.
+    # Model requests are capped at 4 minutes each, five per article.
     timeout-minutes: 50
     permissions:
       contents: write

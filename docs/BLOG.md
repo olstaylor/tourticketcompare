@@ -134,7 +134,7 @@ chooses what the model writes. To add a question, add it to `QUESTIONS` with the
 evidence it needs and the page that would already answer it.
 
 Budget: £30 a month (owner decision 2026-11-02). Each article reserves at most
-$1.50 over at most four calls, and a run stops starting articles once it has spent
+$1.50 over at most five calls, and a run stops starting articles once it has spent
 that much. The constants are in `scripts/lib/blog-drafting.mjs` and every run
 reports its real cost. A rejected live draft keeps its branch, so an automatic run
 never pays for that topic twice.

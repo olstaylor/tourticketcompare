@@ -170,6 +170,13 @@ export function anthropicClient({ apiKey, fetchImpl = fetch } = {}) {
 
 export const spentUsd = (usage = []) => Math.round(usage.reduce((sum, u) => sum + (u.estimatedUsd ?? u.reservedUsd ?? 0), 0) * 100) / 100;
 
+// The writer is told the target; the check allows a little over it, so a good
+// draft is not sent back for a few words. Table rows are not counted.
+export const TARGET_WORDS = 300;
+export const TARGET_FIGURES = 12;
+export const MAX_WORDS = 340;
+export const MAX_FIGURES = 15;
+
 const PRICE_PAGE = "The artist's own price page already lists every date with its lowest listed price right now, city by city, and names the single lowest-priced date. An article that only repeats that adds nothing.";
 
 const WRITER = `You are a ticket-market journalist writing for Tour Ticket Compare, an independent site read mostly by people in the United States who are about to buy concert tickets. Write one short article that helps a buyer decide.
@@ -183,7 +190,8 @@ How to write it:
 - A general statement must hold for every date it covers. Before writing that a month, a weekday or a block is dear or cheap, check it against every date in every_date and name the exception or narrow the claim.
 - Say once, where it fits, which site the prices are on, the day they were checked, and that they are the lowest listing. State each limit once, in your own words, and only if it matters here.
 - Plain second person, short paragraphs, sentences of different lengths, British spelling. Never "we", "us" or "our". Two to four headings, each stating a finding. No question headings, no exclamation marks, no summary at the end.
-- There is no minimum length. Most of these need 250 to 450 words. Remove every sentence that does not help the reader understand or decide.
+- Keep it short: at most ${TARGET_WORDS} words outside the table, and less is fine. Make two or three points, not every point the findings allow. Remove every sentence that does not help the reader understand or decide.
+- Go easy on numbers: at most ${TARGET_FIGURES} prices and percentages outside the table, and rarely more than two in a sentence. Give the one figure that proves a point, then say what it means in words. Do not repeat in prose what the table already shows, and do not list examples when one will do.
 
 What not to write:
 - Any figure that is not in the evidence. Do not calculate, convert or round.
@@ -246,6 +254,11 @@ export function checkDraft(draft, evidence, documents = []) {
   const { body } = draft;
   if ((body.match(/\{\{TABLE\}\}/g) || []).length > 1) problems.push('{{TABLE}} may be used once');
   if (/(^|\n)# |```|!\[|<\/?[A-Za-z]|<!--/.test(body) || /^\s*\|/m.test(body)) problems.push('only paragraphs, ## headings, lists and links are allowed; use {{TABLE}} for the table');
+  const text = body.replace('{{TABLE}}', '').replace(/\]\([^)]*\)/g, ']');
+  const length = text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+  if (length > MAX_WORDS) problems.push(`the article is ${length} words without the table; cut it to ${TARGET_WORDS} or fewer`);
+  const figures = (text.match(/\$\d[\d,]*(?:\.\d+)?|\d+(?:\.\d+)?%/g) || []).length;
+  if (figures > MAX_FIGURES) problems.push(`${figures} prices and percentages outside the table; keep the ${TARGET_FIGURES} or fewer that matter most`);
   if (!/^## /m.test(body)) problems.push('the body needs at least one ## heading');
   const links = [...body.matchAll(/\]\(([^)]*)\)/g)].map((m) => m[1]);
   for (const link of links) if (!evidence.links.includes(link)) problems.push(`link not supplied: ${link}`);

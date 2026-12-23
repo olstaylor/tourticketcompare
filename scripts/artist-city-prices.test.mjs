@@ -1143,4 +1143,21 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(pick.row.showId === "b" && pick.lane.provider === "vivid-seats" && pick.pricedDates === 2, "cheapest date skips the unnameable row and compares StubHub with fees allowed for");
 }
 
+// Cross-date fee guard (Codex on #3090): date A names StubHub (before fees) and
+// date B names Ticket Liquidator (fees unknown). 110 < 100 x1.27 = 127 would put
+// B first, but B's fees could reverse that, so no cheapest date is named.
+{
+  const { cheapestAcrossDates, deriveCityDatePrices } = await import(pathToFileURL(path.join(root, "functions/_artist-city-prices.js")).href);
+  const spec = (provider, price) => ({ provider, name: provider, href: `/api/out?p=${provider}`, priceAmount: `$${price}`, priceAsOf: "x", lane: { price, currency: "USD", fetchedAt: "2026-12-21T10:00:00Z" } });
+  const run = (lanes) => {
+    const shows = Object.keys(lanes).map((id, i) => ({ id, dateTimeISO: `2027-03-0${i + 1}T20:00:00Z`, venue: "V" }));
+    return cheapestAcrossDates(deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true }).rows);
+  };
+  assert(run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("ticket-liquidator", 110), spec("vivid-seats", 200)] }).length === 0, "StubHub date vs unknown-fee date: no cheapest date named");
+  const safe = run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 110), spec("ticket-liquidator", 150)] })[0];
+  assert(safe.row.showId === "b" && safe.lane.provider === "vivid-seats", "fees-included seller beating StubHub x1.27 is still named");
+  const noStubhub = run({ a: [spec("ticket-liquidator", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 150), spec("ticket-liquidator", 170)] })[0];
+  assert(noStubhub.row.showId === "a" && noStubhub.lane.provider === "ticket-liquidator", "no StubHub in play: plain minimum, unchanged");
+}
+
 console.log(`artist-city-prices: ${passed} checks passed`);

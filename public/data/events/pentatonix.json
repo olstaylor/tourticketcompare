@@ -2128,11 +2128,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107469569",
-        "url": "https://www.stubhub.ie/pentatonix-inglewood-tickets-12-22-2026/event/107469569",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticombo": {
         "event_id": null,
@@ -2147,7 +2147,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184452/Pentatonix-tickets-Tue-Dec-22-2026-The-Kia-Forum",
-    "stubhub_international_url": "https://www.stubhub.ie/pentatonix-inglewood-tickets-12-22-2026/event/107469569",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

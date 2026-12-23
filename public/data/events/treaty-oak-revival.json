@@ -1382,7 +1382,7 @@
         "event_id": 19007658,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/grand-forks-north-dakota-alerus-center-2027-07-30-7-pm/concert/19007658",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1462,7 +1462,7 @@
         "event_id": 19007661,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/kanata-canada-canadian-tire-centre-2027-08-07-7-pm/concert/19007661",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1527,7 +1527,7 @@
         "event_id": 19007665,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/hartford-connecticut-the-meadows-music-theatre-2027-08-12-8-pm/concert/19007665",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1618,7 +1618,7 @@
         "event_id": 19007675,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/gilford-new-hampshire-banknh-pavilion-2027-08-13-7-pm/concert/19007675",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1709,7 +1709,7 @@
         "event_id": 19007677,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/bangor-maine-maine-savings-amphitheater-2027-08-14-7-pm/concert/19007677",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1796,7 +1796,7 @@
         "event_id": 19007681,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-09-16-7-pm/concert/19007681",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1863,7 +1863,7 @@
     "tour_name": "Best Behavior World Tour",
     "ticketmaster_event_id": "2D006581A4398857",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
-    "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/charleston-south-carolina-credit-one-stadium-2027-09-23-6-30-pm/concert/19007682",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-charleston-credit-one-stadium-9-23-2027/production/7962584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857",
@@ -1879,11 +1879,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 19007682,
-        "url": "https://seatgeek.com/treaty-oak-revival-tickets/charleston-south-carolina-credit-one-stadium-2027-09-23-6-30-pm/concert/19007682",
-        "verified": true,
-        "last_verified_at": "2026-12-17",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7962584,
@@ -1962,7 +1962,7 @@
         "event_id": 19007683,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-10-02-7-pm/concert/19007683",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2480,7 +2480,7 @@
         "event_id": 19007624,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/wilkes-barre-pennsylvania-mohegan-sun-arena-at-casey-plaza-2027-02-18-8-pm/concert/19007624",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2534,7 +2534,7 @@
         "event_id": 19007625,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/charlottesville-virginia-john-paul-jones-arena-2027-02-20-8-pm/concert/19007625",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3327,7 +3327,7 @@
         "event_id": 19089341,
         "url": "https://seatgeek.com/treaty-oak-revival-tickets/savannah-georgia-enmarket-arena-2027-02-25-7-pm/concert/19089341",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {

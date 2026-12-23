@@ -1767,6 +1767,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107693171",
+        "url": "https://www.stubhub.ie/hazlett-tickets-london-o2-shepherd-s-bush-empire-20-3-2027/event/107693171",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_3Nl_fgQ",
@@ -1777,7 +1784,8 @@
       "ACADEMY MUSIC GROUP (O2 SHEPHERD'S BUSH EMPIRE)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/hazlett-tickets-london-o2-shepherd-s-bush-empire-20-3-2027/event/107693171"
   },
   {
     "id": "tm-hazlett-2027-oslo-z698xzb_z16v-jveop",

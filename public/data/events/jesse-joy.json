@@ -93,7 +93,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-12-12",
+    "last_verified_at": "2026-12-23",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -129,7 +129,7 @@
     "ticketmaster_discovery_event_id": "G5dVZ_4dFcDpK",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "genre": "Latin"
+    "genre": "Pop"
   },
   {
     "id": "tm-jesse-joy-2027-stockton-g5vyz_p1aka02",

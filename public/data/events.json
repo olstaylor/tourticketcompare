@@ -283306,7 +283306,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-12-29-2026/production/7721612",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-29-2026/event/170064FFDB078C23",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-23",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -283373,13 +283373,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8330023/Backstreet-Boys-tickets-Tue-Dec-29-2026-Sphere",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Presale",
-        "start": "2026-10-23T19:00:00Z",
-        "end": "2026-12-23T06:00:00Z"
-      }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-29-2026/event/107677322",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8330023",
@@ -422106,7 +422099,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/leon-bridges-presents-the-happiness-anytime-tour-tickets/1619733773",
-    "last_verified_at": "2026-11-20",
+    "last_verified_at": "2026-12-23",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -422159,7 +422152,7 @@
     "organizer_names": [
       "Live Nation"
     ],
-    "genre": "Rock",
+    "genre": "R&B",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397788",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397788/Leon-Bridges-tickets-Wed-Jun-9-2027-Vorst-Nationaal"
   },
@@ -465500,7 +465493,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
-    "last_verified_at": "2026-12-12",
+    "last_verified_at": "2026-12-23",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -465536,7 +465529,7 @@
     "ticketmaster_discovery_event_id": "G5dVZ_4dFcDpK",
     "timezone": "America/Mexico_City",
     "status": "on-sale",
-    "genre": "Latin"
+    "genre": "Pop"
   },
   {
     "id": "tm-jesse-joy-2027-stockton-g5vyz_p1aka02",

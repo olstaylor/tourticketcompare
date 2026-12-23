@@ -2723,11 +2723,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107625116",
-        "url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
-        "verified": true,
-        "last_verified_at": "2026-12-22",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_8Gkzo8xSx",
@@ -2735,7 +2735,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8235385/Jonas-Brothers-tickets-Tue-Dec-22-2026-Prudential-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/jonas-brothers-newark-tickets-12-22-2026/event/107625116",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],

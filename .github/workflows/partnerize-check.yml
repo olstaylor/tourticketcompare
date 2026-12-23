@@ -15,10 +15,10 @@ on:
       until:
         description: 'End, UTC, YYYY-MM-DD HH:MM:SS'
         required: true
-      camref:
-        description: 'Campaign to highlight (default Ticombo US)'
+      campaign:
+        description: 'Partnerize campaign id to highlight (default Ticombo US)'
         required: false
-        default: '1011l6yNFK'
+        default: '1011l6397'
 
 permissions:
   contents: read
@@ -43,7 +43,7 @@ jobs:
           PARTNERIZE_PUBLISHER_ID: ${{ secrets.PARTNERIZE_PUBLISHER_ID }}
           SINCE: ${{ inputs.since }}
           UNTIL: ${{ inputs.until }}
-          CAMREF: ${{ inputs.camref }}
+          CAMPAIGN: ${{ inputs.campaign }}
         run: |
-          node scripts/partnerize-clicks-report.mjs --since "$SINCE" --until "$UNTIL" --camref "$CAMREF" --markdown "$RUNNER_TEMP/partnerize.md"
+          node scripts/partnerize-clicks-report.mjs --since "$SINCE" --until "$UNTIL" --campaign "$CAMPAIGN" --markdown "$RUNNER_TEMP/partnerize.md"
           cat "$RUNNER_TEMP/partnerize.md" >> "$GITHUB_STEP_SUMMARY"

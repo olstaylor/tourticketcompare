@@ -115,7 +115,8 @@ ready or merges anything.
    it uses is rechecked with Ticketmaster; a date that no longer matches is left
    out and the figures are worked out again.
 3. **The model explains them.** It cannot use a figure that is not in the evidence,
-   has no minimum length and may answer "reject".
+   has no minimum length, is held to about 300 words and 12 prices or percentages
+   outside the table, and may answer "reject".
 4. **Checks, then a review.** `checkDraft` catches stray figures, links, filler and
    copied templates. A separate review call scores the article on the scorecard in
    [CONTENT_RULES.md](CONTENT_RULES.md) ("Is this article worth publishing?"). Each

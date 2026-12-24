@@ -2332,7 +2332,7 @@
     "ticketmaster_event_id": "155569929",
     "ticketmaster_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-madrid-movistar-arena---madrid-7-22-2027/production/8074778",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
     "last_verified_at": "2026-12-22",
@@ -2354,11 +2354,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8074778,
+        "url": "https://www.vividseats.com/marc-anthony-tickets-madrid-movistar-arena---madrid-7-22-2027/production/8074778",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

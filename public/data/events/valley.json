@@ -2311,7 +2311,7 @@
     "ticketmaster_event_id": "3E006521D1CE53DD",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/valley-do-you-need-to-be-birmingham-11-05-2027/event/3E006521D1CE53DD",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/valley-the-band-tickets-birmingham-o2-institute-2---birmingham-5-11-2027/production/8013674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/valley-do-you-need-to-be-birmingham-11-05-2027/event/3E006521D1CE53DD",
     "last_verified_at": "2026-11-07",
@@ -2333,11 +2333,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8013674,
+        "url": "https://www.vividseats.com/valley-the-band-tickets-birmingham-o2-institute-2---birmingham-5-11-2027/production/8013674",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2453,7 +2453,7 @@
         "event_id": 7604561,
         "url": "https://www.vividseats.com/valley---pop-band-tickets-london-o2-forum-kentish-town-5-14-2027/production/7604561",
         "verified": true,
-        "last_verified_at": "2026-12-14",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {

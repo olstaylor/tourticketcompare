@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "664115608",
     "ticketmaster_url": "https://www.ticketmaster.es/event/the-warning-everythings-falling-world-tour-tickets/664115608?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-warning-tickets-madrid-palacio-vistalegre-3-9-2027--concerts-pop/production/7560878",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/the-warning-everythings-falling-world-tour-tickets/664115608?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7560878,
+        "url": "https://www.vividseats.com/the-warning-tickets-madrid-palacio-vistalegre-3-9-2027--concerts-pop/production/7560878",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

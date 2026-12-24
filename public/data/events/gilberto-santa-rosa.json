@@ -30,7 +30,7 @@
         "event_id": 19080666,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/atlanta-georgia-cobb-energy-performing-arts-centre-2027-10-28-8-pm/concert/19080666",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -107,7 +107,7 @@
         "event_id": 19081009,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/rosemont-illinois-rosemont-theatre-2027-10-29-8-pm/concert/19081009",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -186,7 +186,7 @@
         "event_id": 19081075,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/charlotte-north-carolina-ovens-auditorium-2027-10-31-7-pm/concert/19081075",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -260,7 +260,7 @@
         "event_id": 19080811,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/hollywood-california-dolby-theatre-2027-11-04-8-pm/concert/19080811",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -330,7 +330,7 @@
         "event_id": 19081157,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/tucson-arizona-centennial-hall-az-2027-11-05-8-pm/concert/19081157",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -392,7 +392,7 @@
         "event_id": 19084378,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-11-06-8-pm/concert/19084378",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -454,7 +454,7 @@
         "event_id": 19080929,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/san-jose-california-san-jose-center-for-the-performing-arts-2027-11-07-7-pm/concert/19080929",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -527,7 +527,7 @@
         "event_id": 19084333,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-11-18-8-pm/concert/19084333",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -589,7 +589,7 @@
         "event_id": 19081986,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/sugar-land-texas-smart-financial-centre-2027-11-19-8-pm/concert/19081986",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -667,7 +667,7 @@
         "event_id": 19081965,
         "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/salt-lake-city-utah-eccles-theater-2027-11-21-7-pm/concert/19081965",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -932,7 +932,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "2200658ADD2C59DC",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/orlando-florida-kia-center-2027-12-16-8-pm/concert/19080449",
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-orlando-kia-center-12-16-2027/production/8042694",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-orlando-florida-12-16-2027/event/2200658ADD2C59DC",
@@ -948,11 +948,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080449,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/orlando-florida-kia-center-2027-12-16-8-pm/concert/19080449",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042694,
@@ -1014,7 +1014,7 @@
     "tour_name": "La Media Vuelta Tour",
     "ticketmaster_event_id": "0D00658BDC4E8E82",
     "ticketmaster_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gilberto-santa-rosa-tickets/miami-florida-kaseya-center-2027-12-17-8-pm/concert/19080483",
     "vividseats_url": "https://www.vividseats.com/gilberto-santa-rosa-tickets-miami-kaseya-center-12-17-2027--concerts-latin-music/production/8042714",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gilberto-santa-rosa-la-media-vuelta-miami-florida-12-17-2027/event/0D00658BDC4E8E82",
@@ -1030,11 +1030,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19080483,
+        "url": "https://seatgeek.com/gilberto-santa-rosa-tickets/miami-florida-kaseya-center-2027-12-17-8-pm/concert/19080483",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8042714,

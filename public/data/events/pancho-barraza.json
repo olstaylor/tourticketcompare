@@ -713,5 +713,58 @@
     "ticket_limit": 10,
     "genre": "Latin",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2706262030"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - Ages 16+ With parent or guardian",
+    "city": "Maplewood",
+    "country": "United States Of America",
+    "venue": "Myth",
+    "datetime_iso": "2027-02-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4GN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4GN",
+        "discovery_event_id": "Z7r9jZ1AAk4GN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4GN",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

@@ -9,7 +9,19 @@ import { venueGate, eventLifecycleHeld, eventPublishable, eventPriceComparable, 
 // The HTML router may also render the existing event CTA component on venue pages;
 // provider/publishability logic stays there and is not duplicated in this module.
 
+// City, venue and artist names repeat thousands of times per render, so each is
+// slugged once per isolate. Capped, because request paths reach this too.
+const SLUGS = new Map();
 export function slugify(value) {
+  let slug = SLUGS.get(value);
+  if (slug === undefined) {
+    slug = computeSlug(value);
+    if (SLUGS.size < 20000) SLUGS.set(value, slug);
+  }
+  return slug;
+}
+
+function computeSlug(value) {
   return String(value || "")
     .toLowerCase()
     .trim()

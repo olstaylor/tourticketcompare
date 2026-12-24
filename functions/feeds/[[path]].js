@@ -43,7 +43,7 @@ async function feedHandler({ request, env }) {
     const indexable = metas
       .filter((a) => a && (!artistSlug || slugOf(a.slug) === artistSlug) && !demoted.has(slugOf(a.slug)) && artistPageIndexable(a, events, slugOf(a.slug)))
       .map((a) => slugOf(a.slug));
-    const rows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB).catch(() => []);
+    const rows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB, Date.now(), artistSlug).catch(() => []);
     entries = priceDropEntries(rows, events, catalog, indexable);
   } else {
     entries = onSaleEntries(events.filter((e) => !demoted.has(slugOf(e?.artist_slug))));

@@ -48,6 +48,7 @@
 //     change only as the calendar passes a stored instant.
 
 import {
+  artistBySlug,
   EVENT_ROUTE_ACTION,
   buildEventKeyIndex,
   eventKey,
@@ -378,10 +379,10 @@ export function eventIndexabilityDecision(events, artists, event, options = {}) 
   const now = Number.isFinite(options.now) ? Number(options.now) : Date.now();
   const list = Array.isArray(events) ? events : [];
   const artistSlug = slugify(event?.artist_slug);
-  const artist = (Array.isArray(artists) ? artists : []).find((record) => slugify(record?.slug) === artistSlug);
+  const artist = artistBySlug(artists, artistSlug);
   const state = eventRouteState(event, { artist, now });
   const path = eventPath(event);
-  const route = path ? resolveEventRoute(list, artists, path, { now }) : { action: EVENT_ROUTE_ACTION.NOT_FOUND, reason: "no_path" };
+  const route = path ? resolveEventRoute(list, artists, path, { now, withLocation: false }) : { action: EVENT_ROUTE_ACTION.NOT_FOUND, reason: "no_path" };
   const served = route.action === EVENT_ROUTE_ACTION.RENDER && route.canonicalPath === path;
   const parentIndexable = Boolean(artist) && artistPageIndexable(artist, list, artistSlug, now);
   const schema = eventPageSchemaDecision(event, { now });

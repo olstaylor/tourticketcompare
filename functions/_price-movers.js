@@ -44,17 +44,23 @@ const trimmed = (v) => String(v ?? "").trim();
 const dayMs = (d) => Date.parse(`${d}T00:00:00Z`);
 const dayDiff = (a, b) => Math.round((dayMs(a) - dayMs(b)) / DAY_MS);
 
-/** Daily rollup rows for the stored top-priority shows, 45 days back. SELECT only. */
-export async function fetchPriceMoverRows(db, now = Date.now()) {
+/**
+ * Daily rollup rows for the stored top-priority shows, 45 days back. SELECT only.
+ * With `artistSlug`, one artist's rows through the (artist_slug, observed_date)
+ * index: the whole-table read is about 700k rows, and each artist's price-drop
+ * feed was paying it (2026-12-24).
+ */
+export async function fetchPriceMoverRows(db, now = Date.now(), artistSlug = "") {
   if (!db || typeof db.prepare !== "function") return [];
   const asOf = new Date(now).toISOString().slice(0, 10);
   const sites = [...PRICE_MOVERS_SITES.keys()];
   const marks = sites.map((_, i) => `?${i + 2}`).join(",");
+  const byArtist = artistSlug ? ` AND d.artist_slug = ?${sites.length + 2}` : "";
   const result = await db
     .prepare(
-      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.last_observed_at, sp.rank priority_rank FROM provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE d.observed_date >= date(?1,'-45 day') AND d.provider IN (${marks}) ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
+      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.last_observed_at, sp.rank priority_rank FROM provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE d.observed_date >= date(?1,'-45 day') AND d.provider IN (${marks})${byArtist} ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
     )
-    .bind(asOf, ...sites)
+    .bind(asOf, ...sites, ...(artistSlug ? [artistSlug] : []))
     .all();
   return Array.isArray(result?.results) ? result.results : [];
 }

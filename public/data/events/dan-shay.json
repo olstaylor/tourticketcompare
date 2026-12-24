@@ -519,6 +519,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692950",
+        "url": "https://www.stubhub.ie/dan-shay-tickets-bristol-o2-academy-bristol-3-5-2027/event/107692950",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_blh_PWm",
@@ -529,7 +536,8 @@
       "ACADEMY MUSIC GROUP (O2 ACADEMY BRISTOL)"
     ],
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "stubhub_international_url": "https://www.stubhub.ie/dan-shay-tickets-bristol-o2-academy-bristol-3-5-2027/event/107692950"
   },
   {
     "id": "tm-dan-shay-2027-birmingham-g5dzz_blriu6o",
@@ -578,6 +586,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692951",
+        "url": "https://www.stubhub.ie/dan-shay-tickets-birmingham-o2-academy-birmingham-4-5-2027/event/107692951",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_blriU6O",
@@ -587,7 +602,8 @@
       "LIVE NATION MUSIC UK LTD",
       "ACADEMY MUSIC GROUP (O2 ACADEMY BIRMINGHAM)"
     ],
-    "genre": "Country"
+    "genre": "Country",
+    "stubhub_international_url": "https://www.stubhub.ie/dan-shay-tickets-birmingham-o2-academy-birmingham-4-5-2027/event/107692951"
   },
   {
     "id": "tm-dan-shay-2027-glasgow-g5dzz_bmalsdo",
@@ -641,7 +657,7 @@
         "event_id": "107693516",
         "url": "https://www.stubhub.ie/dan-shay-tickets-glasgow-o2-academy-glasgow-5-5-2027/event/107693516",
         "verified": true,
-        "last_verified_at": "2026-12-23",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       }
     },
@@ -703,13 +719,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692952",
+        "url": "https://www.stubhub.ie/dan-shay-tickets-manchester-manchester-academy-7-5-2027/event/107692952",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_blMx9lF",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticket_limit": 6,
-    "genre": "Country"
+    "genre": "Country",
+    "stubhub_international_url": "https://www.stubhub.ie/dan-shay-tickets-manchester-manchester-academy-7-5-2027/event/107692952"
   },
   {
     "id": "tm-dan-shay-2027-london-g5vhz_blbs6u9",
@@ -763,7 +787,7 @@
         "event_id": "107692949",
         "url": "https://www.stubhub.ie/dan-shay-tickets-london-the-roundhouse-9-5-2027/event/107692949",
         "verified": true,
-        "last_verified_at": "2026-12-23",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       }
     },

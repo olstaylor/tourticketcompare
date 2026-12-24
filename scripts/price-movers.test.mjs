@@ -87,4 +87,7 @@ const db = { prepare: (sql) => ({ bind: (...v) => ({ all: async () => ({ results
 const fetched = await fetchPriceMoverRows(db, now);
 assert(fetched.length === 8 && fetched.every((r) => r.event_id === "drop"), "reader joins the priority list and keeps approved sites");
 assert(derivePriceMovers(fetched, events, catalog, ["amy"], now).movers.length === 1, "database rows reach the page");
+const slug = rows[0].artist_slug;
+assert((await fetchPriceMoverRows(db, now, slug)).length === 8, "one artist's rows");
+assert((await fetchPriceMoverRows(db, now, "someone-else")).length === 0, "another artist's rows are not read");
 console.log("price-movers: ok");

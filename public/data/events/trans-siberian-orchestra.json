@@ -3173,11 +3173,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255116",
-        "url": "https://www.ticketnetwork.com/en/p/8255116",
-        "verified": true,
-        "last_verified_at": "2026-12-21",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8255116",
@@ -3192,6 +3192,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666311",
+        "url": "https://www.stubhub.ie/trans-siberian-orchestra-cleveland-tickets-12-22-2026/event/107666311",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAvx-d",
@@ -3200,10 +3207,11 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255116",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255116/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Rocket-Arena",
     "genre": "Classical",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/trans-siberian-orchestra-2612221500",
+    "stubhub_international_url": "https://www.stubhub.ie/trans-siberian-orchestra-cleveland-tickets-12-22-2026/event/107666311"
   },
   {
     "id": "tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1",
@@ -3254,17 +3262,24 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255117",
-        "url": "https://www.ticketnetwork.com/en/p/8255117",
-        "verified": true,
-        "last_verified_at": "2026-12-21",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8255117",
         "url": "https://www.ticketliquidator.com/tickets/8255117/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Gainbridge-Fieldhouse",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107666314",
+        "url": "https://www.stubhub.ie/trans-siberian-orchestra-indianapolis-tickets-12-22-2026/event/107666314",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3274,10 +3289,11 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255117",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255117/Trans-Siberian-Orchestra-tickets-Tue-Dec-22-2026-Gainbridge-Fieldhouse",
     "ticket_limit": 14,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/trans-siberian-orchestra-indianapolis-tickets-12-22-2026/event/107666314"
   },
   {
     "id": "tm-trans-siberian-orchestra-2026-detroit-vv17oz_8gkyvghou",
@@ -3331,7 +3347,7 @@
         "event_id": "8255120",
         "url": "https://www.ticketnetwork.com/en/p/8255120",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3404,7 +3420,7 @@
         "event_id": "8255121",
         "url": "https://www.ticketnetwork.com/en/p/8255121",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3485,7 +3501,7 @@
         "event_id": "8255124",
         "url": "https://www.ticketnetwork.com/en/p/8255124",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3555,7 +3571,7 @@
         "event_id": "8255125",
         "url": "https://www.ticketnetwork.com/en/p/8255125",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3630,7 +3646,7 @@
         "event_id": "8255128",
         "url": "https://www.ticketnetwork.com/en/p/8255128",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3711,7 +3727,7 @@
         "event_id": "8255130",
         "url": "https://www.ticketnetwork.com/en/p/8255130",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3999,7 +4015,7 @@
         "event_id": "8255134",
         "url": "https://www.ticketnetwork.com/en/p/8255134",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4058,7 +4074,7 @@
         "event_id": 18573528,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/buffalo-new-york-keybank-center-2026-12-30-3-pm/concert/18573528",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -4079,7 +4095,7 @@
         "event_id": "8255136",
         "url": "https://www.ticketnetwork.com/en/p/8255136",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4129,7 +4145,7 @@
         "event_id": 18573529,
         "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/saint-louis-missouri-enterprise-center-2026-12-30-3-pm/concert/18573529",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -4150,7 +4166,7 @@
         "event_id": "8255139",
         "url": "https://www.ticketnetwork.com/en/p/8255139",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

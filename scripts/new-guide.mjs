@@ -48,6 +48,9 @@ title: ${JSON.stringify(title)}
 h1: ${JSON.stringify(h1)}
 description: One full sentence between 50 and 160 characters, written for the search result snippet.
 status: draft
+buyer_question: TODO the question a ticket buyer would ask
+new_information: TODO what the reader learns here that no existing page tells them
+buyer_decision: TODO what they can decide after reading
 sources:
   - name: Title of the source page
     publisher: Who publishes it

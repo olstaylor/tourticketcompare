@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692825",
+        "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-nottingham-rock-city-5-2-2027/event/107692825",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_1U0tVak",
@@ -55,7 +62,8 @@
       "DAYBROOK HOUSE LIMITED"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-nottingham-rock-city-5-2-2027/event/107692825"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-glasgow-17uov0g61uju3tk",
@@ -167,7 +175,7 @@
         "event_id": "107689996",
         "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-manchester-o2-ritz-manchester-9-2-2027/event/107689996",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       }
     },
@@ -220,7 +228,7 @@
         "event_id": 7052052,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-london-o2-shepherds-bush-empire-2-11-2027--concerts-alternative/production/7052052",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -229,6 +237,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692835",
+        "url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-london-o2-shepherd-s-bush-empire-11-2-2027/event/107692835",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_1TBSEaG",
@@ -239,7 +254,8 @@
       "ACADEMY MUSIC GROUP (O2 SHEPHERD'S BUSH EMPIRE)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/theory-of-a-deadman-tickets-london-o2-shepherd-s-bush-empire-11-2-2027/event/107692835"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-amsterdam-z698xzbpz16vffqn4a",
@@ -325,7 +341,7 @@
         "event_id": 18570534,
         "url": "https://seatgeek.com/theory-of-a-deadman-tickets/halifax-canada-light-house-arts-centre-2027-03-05-8-pm/concert/18570534",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -346,7 +362,7 @@
         "event_id": "8255029",
         "url": "https://www.ticketnetwork.com/en/p/8255029",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -395,14 +411,14 @@
         "event_id": 18570536,
         "url": "https://seatgeek.com/theory-of-a-deadman-tickets/moncton-canada-molson-canadian-centre-at-casino-new-brunswick-2027-03-06-8-pm/concert/18570536",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7532261,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-moncton-molson-canadian-centre-at-casino-new-brunswick-3-6-2027/production/7532261",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -416,7 +432,7 @@
         "event_id": "8254012",
         "url": "https://www.ticketnetwork.com/en/p/8254012",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -484,7 +500,7 @@
         "event_id": 7532222,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-quebec-city-capitole-theatre-3-8-2027/production/7532222",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -498,7 +514,7 @@
         "event_id": "8254013",
         "url": "https://www.ticketnetwork.com/en/p/8254013",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -555,7 +571,7 @@
         "event_id": 7532210,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-montreal-mtelus-3-9-2027/production/7532210",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -569,7 +585,7 @@
         "event_id": "8254014",
         "url": "https://www.ticketnetwork.com/en/p/8254014",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -702,7 +718,7 @@
         "event_id": 7532425,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-rama-casino-rama-3-12-2027/production/7532425",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -825,7 +841,7 @@
         "event_id": 7519353,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-windsor-the-colosseum-at-caesars-windsor-3-17-2027/production/7519353",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -945,7 +961,7 @@
         "event_id": 7532259,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-winnipeg-burton-cummings-theatre-3-20-2027/production/7532259",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -959,7 +975,7 @@
         "event_id": "8254020",
         "url": "https://www.ticketnetwork.com/en/p/8254020",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1043,7 +1059,7 @@
         "event_id": "8255473",
         "url": "https://www.ticketnetwork.com/en/p/8255473",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1099,7 +1115,7 @@
         "event_id": 7534783,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-enoch-river-cree-casino-3-24-2027/production/7534783",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1113,7 +1129,7 @@
         "event_id": "8254021",
         "url": "https://www.ticketnetwork.com/en/p/8254021",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1178,7 +1194,7 @@
         "event_id": 7532257,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-calgary-southern-alberta-jubilee-auditorium-3-25-2027/production/7532257",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1192,7 +1208,7 @@
         "event_id": "8254022",
         "url": "https://www.ticketnetwork.com/en/p/8254022",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1255,7 +1271,7 @@
         "event_id": 7532010,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-dawson-creek-ovintiv-events-centre-3-27-2027/production/7532010",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1309,7 +1325,7 @@
         "event_id": 7532178,
         "url": "https://www.vividseats.com/theory-of-a-deadman-tickets-vancouver-queen-elizabeth-theatre---vancouver-3-31-2027/production/7532178",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1323,7 +1339,7 @@
         "event_id": "8254023",
         "url": "https://www.ticketnetwork.com/en/p/8254023",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

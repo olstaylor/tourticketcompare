@@ -6,10 +6,7 @@ name: New tour detector
 # `automation:new-tour` issue for each act the owner is watching (focus
 # artists, Beyoncé, rumoured watchlist acts). The issue lists what already runs
 # on its own and what still needs a human. Writes no repository file and
-# publishes nothing. For a watched act's first detection (at most 2 a run) it
-# starts one Blog article draft run for that artist, which keeps its own
-# budget, evidence and editorial gates. Paused unless BLOG_DRAFT_ENABLED=true
-# (the blog lane's switch); NEW_TOUR_GUIDE_DRAFT=false also stops it.
+# publishes nothing.
 # Detections are deduplicated by marker, so the 6-hour lookback is safe to overlap.
 
 on:
@@ -26,7 +23,6 @@ on:
 permissions:
   contents: read
   issues: write
-  actions: write
 
 concurrency:
   group: new-tour-detector
@@ -68,9 +64,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          GUIDE_DRAFT_DISPATCH: 'true'
-          BLOG_DRAFT_ENABLED: ${{ vars.BLOG_DRAFT_ENABLED }}
-          NEW_TOUR_GUIDE_DRAFT: ${{ vars.NEW_TOUR_GUIDE_DRAFT }}
         run: node scripts/detect-new-tours.mjs --since "${{ steps.since.outputs.since }}" --issue
 
       - name: Confirm no repository data changed

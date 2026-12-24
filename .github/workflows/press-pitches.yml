@@ -47,7 +47,7 @@ jobs:
       - name: Run sender
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM || 'TourTicketCompare <alerts@tourticketcompare.com>' }}
+          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM || 'Tour Ticket Compare <alerts@tourticketcompare.com>' }}
           ALERT_REPLY_TO: ${{ secrets.ALERT_REPLY_TO }}
           ALERT_POSTAL_ADDRESS: ${{ secrets.ALERT_POSTAL_ADDRESS }}
           QUEUE_JSON: ${{ inputs.queue_json }}

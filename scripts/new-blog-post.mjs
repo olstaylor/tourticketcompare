@@ -60,6 +60,9 @@ description: TODO one full sentence, 50-160 characters, written for the search r
 summary: TODO one or two sentences shown on the blog index and used as the page lead.
 date: ${date}
 status: draft
+buyer_question: TODO the question a ticket buyer would ask
+new_information: TODO what the reader learns here that no existing page tells them
+buyer_decision: TODO what they can decide after reading
 ${tags.length ? `tags:\n${tags.map((tag) => `  - ${tag}`).join("\n")}\n` : "tags:\n  - how-we-work\n"}---
 
 TODO opening paragraph. Everything before the first "## " heading becomes the intro.
@@ -72,11 +75,11 @@ internal link and fails on a dead one.
 
 ## Second section
 
-TODO. Aim for 300+ words: shorter posts publish noindex,follow.
+TODO. No minimum length for its own sake, but posts under 300 words publish noindex,follow.
 `;
 
 await fs.mkdir(path.dirname(target), { recursive: true });
 await fs.writeFile(target, template);
 
 console.log(`Created content/blog/${slug}.md (status: draft).`);
-console.log("Next: write the post, set status: published, then run `npm run blog:build` and commit.");
+console.log("Next: write the post, have it scored (docs/CONTENT_RULES.md), set status: published, then run `npm run blog:build` and commit.");

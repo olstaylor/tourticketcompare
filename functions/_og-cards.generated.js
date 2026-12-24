@@ -784,6 +784,7 @@ export const OG_CARDS = {
   "/cities/glasgow-united-kingdom": {"url":"/og/cities-glasgow-united-kingdom.png","alt":"Concerts in: Glasgow"},
   "/cities/glendale-united-states": {"url":"/og/cities-glendale-united-states.png","alt":"Concerts in: Glendale"},
   "/cities/greenville-united-states": {"url":"/og/cities-greenville-united-states.png","alt":"Concerts in: Greenville"},
+  "/cities/halifax-united-kingdom": {"url":"/og/cities-halifax-united-kingdom.png","alt":"Concerts in: Halifax"},
   "/cities/hollywood-united-states": {"url":"/og/cities-hollywood-united-states.png","alt":"Concerts in: Hollywood"},
   "/cities/houston-united-states": {"url":"/og/cities-houston-united-states.png","alt":"Concerts in: Houston"},
   "/cities/indianapolis-united-states": {"url":"/og/cities-indianapolis-united-states.png","alt":"Concerts in: Indianapolis"},

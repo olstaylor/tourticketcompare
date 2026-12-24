@@ -427,6 +427,19 @@ export const TICKET_NOT_INCLUDED_RE = /\bticket not included\b|\bdoes not includ
  * @returns {string[]}
  */
 export function nonPerformanceMarkers(event) {
+  if (!event || typeof event !== "object") return computeMarkers(event);
+  let hits = MARKERS_BY_EVENT.get(event);
+  if (!hits) {
+    hits = computeMarkers(event);
+    MARKERS_BY_EVENT.set(event, hits);
+  }
+  return hits.slice();
+}
+
+// Stored records are reused across requests, and event pages ask about every one.
+const MARKERS_BY_EVENT = new WeakMap();
+
+function computeMarkers(event) {
   const name = String(event?.event_name || "");
   const haystack = `${name} ${String(event?.ticketmaster_url || "")}`.toLowerCase();
   const hits = RECOGNISER_TRAVEL_PACKAGE_MARKERS.filter((marker) => haystack.includes(marker));
@@ -596,6 +609,23 @@ export function eventParentPath(events, event, artist, now) {
   return `/artists/${artistSlug}`;
 }
 
+// The first record per slug, indexed once per artists array: the indexing
+// decision looks an artist up for every cohort event it weighs.
+const ARTISTS_BY_SLUG = new WeakMap();
+export function artistBySlug(artists, slug) {
+  if (!Array.isArray(artists)) return undefined;
+  let index = ARTISTS_BY_SLUG.get(artists);
+  if (!index) {
+    index = new Map();
+    for (const record of artists) {
+      const key = slugify(record?.slug);
+      if (!index.has(key)) index.set(key, record);
+    }
+    ARTISTS_BY_SLUG.set(artists, index);
+  }
+  return index.get(slug);
+}
+
 /**
  * What the router does with an /events/* path. Pure: no I/O.
  *
@@ -620,7 +650,7 @@ export function eventParentPath(events, event, artist, now) {
  * @param {any[]} events
  * @param {any[]} artists artists.json records.
  * @param {unknown} pathname Normalized request path.
- * @param {{ now?: number }} [options]
+ * @param {{ now?: number, withLocation?: boolean }} [options]
  * @returns {{ action: string, reason: string, location?: string, event?: any, artist?: any, state?: EventRouteState, canonicalPath?: string }}
  */
 export function resolveEventRoute(events, artists, pathname, options = {}) {
@@ -629,17 +659,20 @@ export function resolveEventRoute(events, artists, pathname, options = {}) {
   if (resolved.status !== EVENT_RESOLUTION.OK) return { action: EVENT_ROUTE_ACTION.NOT_FOUND, reason: resolved.status };
   const event = resolved.event;
   const artistSlug = slugify(event?.artist_slug);
-  const artist = (Array.isArray(artists) ? artists : []).find((record) => slugify(record?.slug) === artistSlug);
+  const artist = artistBySlug(artists, artistSlug);
   const state = eventRouteState(event, { artist, now });
+  // Working out the parent page costs a city derivation; a caller that only
+  // needs the action (the indexing decision) asks for no location.
+  const parent = () => (options.withLocation === false ? "" : eventParentPath(events, event, artist, now));
   if (!state.addressable) return { action: EVENT_ROUTE_ACTION.NOT_FOUND, reason: state.addressReasons[0] };
   if (!state.upcoming) {
-    return { action: EVENT_ROUTE_ACTION.REDIRECT, reason: "past_event", location: eventParentPath(events, event, artist, now) };
+    return { action: EVENT_ROUTE_ACTION.REDIRECT, reason: "past_event", location: parent() };
   }
   if (!resolved.isCanonical) {
     return { action: EVENT_ROUTE_ACTION.REDIRECT, reason: "stale_slug", location: resolved.canonicalPath };
   }
   if (!state.held && !state.commerciallyLive && !state.onsalePending) {
-    return { action: EVENT_ROUTE_ACTION.REDIRECT, reason: "no_destination", location: eventParentPath(events, event, artist, now) };
+    return { action: EVENT_ROUTE_ACTION.REDIRECT, reason: "no_destination", location: parent() };
   }
   return { action: EVENT_ROUTE_ACTION.RENDER, reason: "", event, artist, state, canonicalPath: resolved.canonicalPath };
 }

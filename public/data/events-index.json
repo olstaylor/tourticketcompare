@@ -80430,5 +80430,29 @@
     "timezone": "America/Indiana/Indianapolis",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-rehoboth-beach-z7r9jz1aak4go",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "country": "United States Of America",
+    "city": "Rehoboth Beach",
+    "venue": "Bottle & Cork",
+    "datetime_iso": "2027-08-09T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "country": "United States Of America",
+    "city": "Maplewood",
+    "venue": "Myth",
+    "datetime_iso": "2027-02-06T03:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

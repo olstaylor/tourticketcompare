@@ -505211,5 +505211,111 @@
     "status": "on-sale",
     "genre": "Hip-Hop/Rap",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403841"
+  },
+  {
+    "id": "tm-yacht-rock-revue-2027-rehoboth-beach-z7r9jz1aak4go",
+    "artist_slug": "yacht-rock-revue",
+    "artist_name": "Yacht Rock Revue",
+    "event_name": "Yacht Rock Revue - Ages 21+",
+    "city": "Rehoboth Beach",
+    "country": "United States Of America",
+    "venue": "Bottle & Cork",
+    "datetime_iso": "2027-08-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4GO",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GO",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GO",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4GO",
+        "discovery_event_id": "Z7r9jZ1AAk4GO",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GO",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4GO",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - Ages 16+ With parent or guardian",
+    "city": "Maplewood",
+    "country": "United States Of America",
+    "venue": "Myth",
+    "datetime_iso": "2027-02-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4GN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4GN",
+        "discovery_event_id": "Z7r9jZ1AAk4GN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4GN",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

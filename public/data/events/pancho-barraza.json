@@ -104,7 +104,7 @@
         "event_id": "8333165",
         "url": "https://www.ticketnetwork.com/en/p/8333165",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -118,7 +118,7 @@
         "event_id": "107676184",
         "url": "https://www.stubhub.ie/pancho-barraza-ontario-tickets-1-22-2027/event/107676184",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -193,7 +193,7 @@
         "event_id": "8344120",
         "url": "https://www.ticketnetwork.com/en/p/8344120",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -207,7 +207,7 @@
         "event_id": "107679382",
         "url": "https://www.stubhub.ie/pancho-barraza-glendale-tickets-1-23-2027/event/107679382",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -280,7 +280,7 @@
         "event_id": "8349765",
         "url": "https://www.ticketnetwork.com/en/p/8349765",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -357,7 +357,7 @@
         "event_id": "8349808",
         "url": "https://www.ticketnetwork.com/en/p/8349808",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -371,7 +371,7 @@
         "event_id": "107678435",
         "url": "https://www.stubhub.ie/pancho-barraza-houston-tickets-1-30-2027/event/107678435",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       }
     },
@@ -435,7 +435,7 @@
         "event_id": "8349807",
         "url": "https://www.ticketnetwork.com/en/p/8349807",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -449,7 +449,7 @@
         "event_id": "107678447",
         "url": "https://www.stubhub.ie/pancho-barraza-rosemont-tickets-2-6-2027/event/107678447",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       }
     },
@@ -513,7 +513,7 @@
         "event_id": "8366305",
         "url": "https://www.ticketnetwork.com/en/p/8366305",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -527,7 +527,7 @@
         "event_id": "107681737",
         "url": "https://www.stubhub.ie/pancho-barraza-san-jose-tickets-2-14-2027/event/107681737",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -600,7 +600,7 @@
         "event_id": "8361253",
         "url": "https://www.ticketnetwork.com/en/p/8361253",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -679,7 +679,7 @@
         "event_id": "8363074",
         "url": "https://www.ticketnetwork.com/en/p/8363074",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -693,7 +693,7 @@
         "event_id": "107680745",
         "url": "https://www.stubhub.ie/pancho-barraza-sacramento-tickets-6-26-2027/event/107680745",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -713,5 +713,58 @@
     "ticket_limit": 10,
     "genre": "Latin",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/pancho-barraza-2706262030"
+  },
+  {
+    "id": "tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn",
+    "artist_slug": "pancho-barraza",
+    "artist_name": "Pancho Barraza",
+    "event_name": "Pancho Barraza - Ages 16+ With parent or guardian",
+    "city": "Maplewood",
+    "country": "United States Of America",
+    "venue": "Myth",
+    "datetime_iso": "2027-02-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4GN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4GN",
+        "discovery_event_id": "Z7r9jZ1AAk4GN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4GN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4GN",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

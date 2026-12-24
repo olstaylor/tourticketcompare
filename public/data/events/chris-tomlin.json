@@ -922,7 +922,7 @@
         "event_id": "7850295",
         "url": "https://www.ticketnetwork.com/en/p/7850295",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -974,14 +974,14 @@
         "event_id": 18786631,
         "url": "https://seatgeek.com/chris-tomlin-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-24-7-30-pm/concert/18786631",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7896180,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-morrison-red-rocks-amphitheatre-5-24-2027--concerts-adult-contemporary/production/7896180",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -995,7 +995,7 @@
         "event_id": "8379101",
         "url": "https://www.ticketnetwork.com/en/p/8379101",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1009,7 +1009,7 @@
         "event_id": "107686389",
         "url": "https://www.stubhub.ie/chris-tomlin-morrison-tickets-5-24-2027/event/107686389",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -1070,7 +1070,7 @@
         "event_id": 7948409,
         "url": "https://www.vividseats.com/chris-tomlin-tickets-birmingham-alabama-theatre-birmingham-12-2-2027/production/7948409",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1139,7 +1139,7 @@
         "event_id": "8424035",
         "url": "https://www.ticketnetwork.com/en/p/8424035",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       }
     },
@@ -1201,7 +1201,7 @@
         "event_id": "8410729",
         "url": "https://www.ticketnetwork.com/en/p/8410729",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1232,7 +1232,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1600658E7EC11F06",
     "ticketmaster_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/chris-tomlin-tickets/cincinnati-ohio-taft-theatre-2027-12-11-7-pm/concert/19103033",
     "vividseats_url": "https://www.vividseats.com/chris-tomlin-tickets-cincinnati-taft-theatre-12-11-2027/production/8068143",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/christmas-with-chris-tomlin-cincinnati-ohio-12-11-2027/event/1600658E7EC11F06",
@@ -1248,11 +1248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19103033,
+        "url": "https://seatgeek.com/chris-tomlin-tickets/cincinnati-ohio-taft-theatre-2027-12-11-7-pm/concert/19103033",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8068143,
@@ -1272,7 +1272,7 @@
         "event_id": "8431579",
         "url": "https://www.ticketnetwork.com/en/p/8431579",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       }
     },

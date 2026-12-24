@@ -3753,7 +3753,7 @@ function artistCityFaqEntries(artist, artistCity) {
     [
       `How current is this ${artist.name} ${artistCity.city} page?`,
       artistCity.lastmod
-        ? `The most recent check on any of these dates was ${formatVerificationDate(artistCity.lastmod)}. Dates can be checked on different days, and past dates come off the page automatically.`
+        ? `The show dates on this page were last confirmed on ${formatVerificationDate(artistCity.lastmod)}. That is separate from prices, which show when each one was checked. Past dates come off the page automatically.`
         : "Past dates come off the page automatically."
     ]
   ];

@@ -2111,7 +2111,7 @@
     "ticketmaster_event_id": "3700658BB7F15E47",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
     "last_verified_at": "2026-12-14",
@@ -2133,11 +2133,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045557,
+        "url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

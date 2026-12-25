@@ -61504,7 +61504,7 @@
     "ticketmaster_event_id": "110064A5B5FEB876",
     "ticketmaster_url": "https://www.ticketmaster.ca/blue-october-vancouver-british-columbia-02-25-2027/event/110064A5B5FEB876",
     "seatgeek_url": "https://seatgeek.com/blue-october-tickets/vancouver-canada-commodore-ballroom-2027-02-25-7-pm/concert/18238922",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/blue-october-tickets-vancouver-commodore-ballroom-2-25-2027/production/7023454",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/blue-october-vancouver-british-columbia-02-25-2027/event/110064A5B5FEB876",
     "last_verified_at": "2026-11-07",
@@ -61526,11 +61526,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7023454,
+        "url": "https://www.vividseats.com/blue-october-tickets-vancouver-commodore-ballroom-2-25-2027/production/7023454",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -80543,7 +80543,7 @@
     "ticketmaster_event_id": "11006518DA15ED29",
     "ticketmaster_url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-vancouver-british-columbia-05-13-2027/event/11006518DA15ED29",
     "seatgeek_url": "https://seatgeek.com/saint-levant-tickets/vancouver-canada-malkin-bowl-2027-05-13-6-pm/concert/18551642",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/saint-levant-tickets-vancouver-malkin-bowl---stanley-park-5-13-2027--concerts-pop/production/7505910",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-vancouver-british-columbia-05-13-2027/event/11006518DA15ED29",
     "last_verified_at": "2026-11-07",
@@ -80565,11 +80565,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7505910,
+        "url": "https://www.vividseats.com/saint-levant-tickets-vancouver-malkin-bowl---stanley-park-5-13-2027--concerts-pop/production/7505910",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -111000,7 +111000,7 @@
     "ticketmaster_event_id": "3E006529AF643507",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/the-warning-manchester-01-04-2027/event/3E006529AF643507",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-warning-manchester-01-04-2027/event/3E006529AF643507",
     "last_verified_at": "2026-11-07",
@@ -111022,11 +111022,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7557168,
+        "url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -119971,7 +119971,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAeZ3b",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeZ3b",
     "seatgeek_url": "https://seatgeek.com/atmosphere-tickets/eugene-oregon-mcdonald-theatre-2027-01-28-8-pm/concert/18609088",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeZ3b",
     "last_verified_at": "2026-11-07",
@@ -119993,11 +119993,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7588937,
+        "url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -139907,7 +139907,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvK1a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "seatgeek_url": "https://seatgeek.com/dinosaur-jr-tickets/brooklyn-new-york-brooklyn-steel-2027-02-11-8-pm/concert/18540431",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvK1a",
     "last_verified_at": "2026-11-07",
@@ -139929,11 +139929,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7492601,
+        "url": "https://www.vividseats.com/dinosaur-jr-tickets-brooklyn-brooklyn-steel-2-11-2027--concerts-rock/production/7492601",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -352644,7 +352644,7 @@
     "ticketmaster_event_id": "1000652A92247C74",
     "ticketmaster_url": "https://www.ticketmaster.ca/air-supply-with-special-guest-glass-rama-ontario-03-05-2027/event/1000652A92247C74",
     "seatgeek_url": "https://seatgeek.com/air-supply-tickets/rama-canada-casino-rama-resort-2027-03-05-9-pm/concert/18618284",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-with-special-guest-glass-rama-ontario-03-05-2027/event/1000652A92247C74",
     "last_verified_at": "2026-11-07",
@@ -352666,11 +352666,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7594407,
+        "url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -412877,7 +412877,7 @@
     "ticketmaster_event_id": "31006563E6836E33",
     "ticketmaster_url": "https://www.ticketmaster.ca/the-rankin-family-together-again-tour-ottawa-ontario-03-24-2027/event/31006563E6836E33",
     "seatgeek_url": "https://seatgeek.com/the-rankin-family-tickets/ottawa-canada-national-arts-centre-2027-03-24-7-30-pm/concert/18761508",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/the-rankin-family-together-again-tour-ottawa-ontario-03-24-2027/event/31006563E6836E33",
     "last_verified_at": "2026-11-14",
@@ -412899,11 +412899,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7859943,
+        "url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -434989,7 +434989,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7JAO6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JAO6",
     "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/oxford-alabama-oxford-performing-arts-center-2027-04-16-7-30-pm/concert/18758661",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-oxford-oxford-performing-arts-center-4-16-2027--concerts-country-and-folk/production/7270361",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JAO6",
     "last_verified_at": "2026-11-19",
@@ -435011,11 +435011,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7270361,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-oxford-oxford-performing-arts-center-4-16-2027--concerts-country-and-folk/production/7270361",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -436265,7 +436265,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAk__",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk__",
     "seatgeek_url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/rutland-vermont-paramount-theatre-vt-2027-01-14-7-30-pm/concert/18755494",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/grace-potter-tickets-rutland-paramount-theatre-rutland-1-14-2027/production/7849358",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk__",
     "last_verified_at": "2026-11-20",
@@ -436287,11 +436287,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7849358,
+        "url": "https://www.vividseats.com/grace-potter-tickets-rutland-paramount-theatre-rutland-1-14-2027/production/7849358",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -444505,7 +444505,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAK07",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAK07",
     "seatgeek_url": "https://seatgeek.com/intocable-tickets/indio-california-fantasy-springs-resort-casino-2027-03-20-8-pm/concert/18786699",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/intocable-tickets-indio-fantasy-springs-resort-casino-3-20-2027/production/7886905",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAK07",
     "last_verified_at": "2026-11-21",
@@ -444527,11 +444527,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7886905,
+        "url": "https://www.vividseats.com/intocable-tickets-indio-fantasy-springs-resort-casino-3-20-2027/production/7886905",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -488764,7 +488764,7 @@
     "ticketmaster_event_id": "1D006583FEF36F3E",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/uncasville-connecticut-sun-patio-at-mohegan-sun-2027-05-30-7-pm/concert/19043023",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
     "last_verified_at": "2026-12-11",
@@ -488786,11 +488786,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000978,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -497170,7 +497170,7 @@
     "ticketmaster_event_id": "3700658BB7F15E47",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/morat-london-04-07-2027/event/3700658BB7F15E47",
     "last_verified_at": "2026-12-14",
@@ -497192,11 +497192,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8045557,
+        "url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

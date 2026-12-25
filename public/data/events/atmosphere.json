@@ -380,7 +380,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAeZ3b",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeZ3b",
     "seatgeek_url": "https://seatgeek.com/atmosphere-tickets/eugene-oregon-mcdonald-theatre-2027-01-28-8-pm/concert/18609088",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeZ3b",
     "last_verified_at": "2026-11-07",
@@ -402,11 +402,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7588937,
+        "url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

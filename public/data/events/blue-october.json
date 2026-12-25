@@ -3920,7 +3920,7 @@
     "ticketmaster_event_id": "110064A5B5FEB876",
     "ticketmaster_url": "https://www.ticketmaster.ca/blue-october-vancouver-british-columbia-02-25-2027/event/110064A5B5FEB876",
     "seatgeek_url": "https://seatgeek.com/blue-october-tickets/vancouver-canada-commodore-ballroom-2027-02-25-7-pm/concert/18238922",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/blue-october-tickets-vancouver-commodore-ballroom-2-25-2027/production/7023454",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/blue-october-vancouver-british-columbia-02-25-2027/event/110064A5B5FEB876",
     "last_verified_at": "2026-11-07",
@@ -3942,11 +3942,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7023454,
+        "url": "https://www.vividseats.com/blue-october-tickets-vancouver-commodore-ballroom-2-25-2027/production/7023454",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

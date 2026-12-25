@@ -195,7 +195,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-detroit-the-fillmore-detroit-1-21-2027/production/7564207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-detroit-michigan-01-21-2027/event/08006528C301581E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -248,11 +248,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268802",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268802/Dylan-Scott-tickets-Thu-Jan-21-2027-The-Fillmore-Detroit",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T14:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-09-25T14:00:00Z",

@@ -164,7 +164,6 @@ export const OG_CARDS = {
   "/artists/dylan-scott": {"url":"/og/artists-dylan-scott.png","alt":"Tickets & tour dates: Dylan Scott"},
   "/artists/dylan-scott/ticket-prices": {"url":"/og/artists-dylan-scott-ticket-prices.png","alt":"Ticket prices: Dylan Scott"},
   "/artists/eagles": {"url":"/og/artists-eagles.png","alt":"Tickets & tour dates: Eagles"},
-  "/artists/eagles/presale": {"url":"/og/artists-eagles-presale.png","alt":"Presale: Eagles"},
   "/artists/earth-wind-fire": {"url":"/og/artists-earth-wind-fire.png","alt":"Tickets & tour dates: Earth, Wind & Fire"},
   "/artists/earth-wind-fire/presale": {"url":"/og/artists-earth-wind-fire-presale.png","alt":"Presale: Earth, Wind & Fire"},
   "/artists/earth-wind-fire/ticket-prices": {"url":"/og/artists-earth-wind-fire-ticket-prices.png","alt":"Ticket prices: Earth, Wind & Fire"},

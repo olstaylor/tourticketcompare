@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404378",
+        "url": "https://www.ticketnetwork.com/en/p/8404378",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzjf",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404378"
   },
   {
     "id": "tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404379",
+        "url": "https://www.ticketnetwork.com/en/p/8404379",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpkGkdaP_aX",
     "timezone": "America/Detroit",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404379"
   },
   {
     "id": "tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube",
@@ -152,11 +168,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404380",
+        "url": "https://www.ticketnetwork.com/en/p/8404380",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAOvPxaGAG9Ube",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404380"
   },
   {
     "id": "tm-forrest-frank-2027-washington-z7r9jz1aaavqi",
@@ -205,11 +229,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404381",
+        "url": "https://www.ticketnetwork.com/en/p/8404381",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqI",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404381"
   },
   {
     "id": "tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn",
@@ -258,11 +290,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404382",
+        "url": "https://www.ticketnetwork.com/en/p/8404382",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdcL3Nn",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404382"
   },
   {
     "id": "tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2",
@@ -311,11 +351,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404384",
+        "url": "https://www.ticketnetwork.com/en/p/8404384",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpdGkd0Kz_2",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404384"
   },
   {
     "id": "tm-forrest-frank-2027-nashville-z7r9jz1aaavqt",
@@ -364,11 +412,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404385",
+        "url": "https://www.ticketnetwork.com/en/p/8404385",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqt",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404385"
   },
   {
     "id": "tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj",
@@ -417,11 +473,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404386",
+        "url": "https://www.ticketnetwork.com/en/p/8404386",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdmPpoj",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404386"
   },
   {
     "id": "tm-forrest-frank-2027-tampa-vvg1vz_9dxoway",
@@ -470,11 +534,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404387",
+        "url": "https://www.ticketnetwork.com/en/p/8404387",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9DxOWaY",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404387"
   },
   {
     "id": "tm-forrest-frank-2027-miami-vvg1vz_bgl7bw-",
@@ -523,11 +595,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404388",
+        "url": "https://www.ticketnetwork.com/en/p/8404388",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bGl7BW-",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404388"
   },
   {
     "id": "tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y",
@@ -576,11 +656,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404389",
+        "url": "https://www.ticketnetwork.com/en/p/8404389",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_b3n3I8Y",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404389"
   },
   {
     "id": "tm-forrest-frank-2027-norman-z7r9jz1aaavqy",
@@ -629,11 +717,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404390",
+        "url": "https://www.ticketnetwork.com/en/p/8404390",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqY",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404390"
   },
   {
     "id": "tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug",
@@ -682,11 +778,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404391",
+        "url": "https://www.ticketnetwork.com/en/p/8404391",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FbZ_bC9bMZduuG",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404391"
   },
   {
     "id": "tm-forrest-frank-2027-fayetteville-g5viz_b8hn51i",
@@ -735,11 +839,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404392",
+        "url": "https://www.ticketnetwork.com/en/p/8404392",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b8HN51i",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404392"
   },
   {
     "id": "tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg",
@@ -788,11 +900,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404393",
+        "url": "https://www.ticketnetwork.com/en/p/8404393",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdLf5lG",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404393"
   },
   {
     "id": "tm-forrest-frank-2027-chicago-z7r9jz1aaavqs",
@@ -841,11 +961,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404394",
+        "url": "https://www.ticketnetwork.com/en/p/8404394",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqs",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404394"
   },
   {
     "id": "tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr",
@@ -894,11 +1022,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404395",
+        "url": "https://www.ticketnetwork.com/en/p/8404395",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpkGkdzZkNr",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404395"
   },
   {
     "id": "tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc",
@@ -947,11 +1083,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404396",
+        "url": "https://www.ticketnetwork.com/en/p/8404396",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvP-dGAC5vnC",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404396"
   },
   {
     "id": "tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq",
@@ -1000,11 +1144,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404397",
+        "url": "https://www.ticketnetwork.com/en/p/8404397",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpkGkdhQGSq",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404397"
   },
   {
     "id": "tm-forrest-frank-2027-arlington-z7r9jz1aaavqw",
@@ -1053,11 +1205,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404398",
+        "url": "https://www.ticketnetwork.com/en/p/8404398",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqw",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404398"
   },
   {
     "id": "tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw",
@@ -1106,11 +1266,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404399",
+        "url": "https://www.ticketnetwork.com/en/p/8404399",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b5jZFPW",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404399"
   },
   {
     "id": "tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1",
@@ -1159,11 +1327,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404400",
+        "url": "https://www.ticketnetwork.com/en/p/8404400",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FfZ_bua34Zd2F1",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404400"
   },
   {
     "id": "tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i",
@@ -1212,11 +1388,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404401",
+        "url": "https://www.ticketnetwork.com/en/p/8404401",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkeDqa4I",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404401"
   },
   {
     "id": "tm-forrest-frank-2027-denver-g5vzz_bcnsadv",
@@ -1265,11 +1449,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404402",
+        "url": "https://www.ticketnetwork.com/en/p/8404402",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bCNSADv",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404402"
   },
   {
     "id": "tm-forrest-frank-2027-portland-z7r9jz1aaavqs",
@@ -1318,11 +1510,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404403",
+        "url": "https://www.ticketnetwork.com/en/p/8404403",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqS",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404403"
   },
   {
     "id": "tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc",
@@ -1371,11 +1571,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404404",
+        "url": "https://www.ticketnetwork.com/en/p/8404404",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b5cYlkc",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404404"
   },
   {
     "id": "tm-forrest-frank-2027-boise-g5vzz_bg36ztc",
@@ -1424,11 +1632,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404405",
+        "url": "https://www.ticketnetwork.com/en/p/8404405",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bG36ZTc",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404405"
   },
   {
     "id": "tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3",
@@ -1477,11 +1693,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404406",
+        "url": "https://www.ticketnetwork.com/en/p/8404406",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9BS3Ab3",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404406"
   },
   {
     "id": "tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei",
@@ -1530,11 +1754,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404407",
+        "url": "https://www.ticketnetwork.com/en/p/8404407",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bLZGFEI",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404407"
   },
   {
     "id": "tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk",
@@ -1583,11 +1815,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404408",
+        "url": "https://www.ticketnetwork.com/en/p/8404408",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkestbrK",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404408"
   },
   {
     "id": "tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5",
@@ -1636,11 +1876,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404411",
+        "url": "https://www.ticketnetwork.com/en/p/8404411",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vPOIGA5r3O5",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404411"
   },
   {
     "id": "tm-forrest-frank-2027-houston-g5diz_blwobwd",
@@ -1689,10 +1937,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404412",
+        "url": "https://www.ticketnetwork.com/en/p/8404412",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bLWobWD",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404412"
   }
 ]

@@ -2810,7 +2810,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-new-york-madison-square-garden-5-27-2027--concerts-country-and-folk/production/7973582",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2872,11 +2872,6 @@
     ],
     "genre": "Country",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages",
         "start": "2026-12-10T16:00:00Z",
@@ -3143,7 +3138,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-new-york-madison-square-garden-5-28-2027--concerts-country-and-folk/production/7973584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3205,11 +3200,6 @@
     ],
     "genre": "Country",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages",
         "start": "2026-12-10T18:00:00Z",

@@ -114,12 +114,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689957",
+        "url": "https://www.stubhub.ie/forrest-frank-philadelphia-tickets-6-11-2027/event/107689957",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpkGkdaP_aX",
     "timezone": "America/Detroit",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404379"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404379",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-philadelphia-tickets-6-11-2027/event/107689957"
   },
   {
     "id": "tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube",
@@ -236,12 +244,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689952",
+        "url": "https://www.stubhub.ie/forrest-frank-washington-tickets-6-18-2027/event/107689952",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqI",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404381"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404381",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-washington-tickets-6-18-2027/event/107689952"
   },
   {
     "id": "tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn",
@@ -541,12 +557,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691409",
+        "url": "https://www.stubhub.ie/forrest-frank-tampa-tickets-7-9-2027/event/107691409",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9DxOWaY",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404387"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404387",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-tampa-tickets-7-9-2027/event/107691409"
   },
   {
     "id": "tm-forrest-frank-2027-miami-vvg1vz_bgl7bw-",
@@ -602,12 +626,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691405",
+        "url": "https://www.stubhub.ie/forrest-frank-miami-tickets-7-11-2027/event/107691405",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bGl7BW-",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404388"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404388",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-miami-tickets-7-11-2027/event/107691405"
   },
   {
     "id": "tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y",
@@ -663,12 +695,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689935",
+        "url": "https://www.stubhub.ie/forrest-frank-atlanta-tickets-7-14-2027/event/107689935",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_b3n3I8Y",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404389"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404389",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-atlanta-tickets-7-14-2027/event/107689935"
   },
   {
     "id": "tm-forrest-frank-2027-norman-z7r9jz1aaavqy",
@@ -907,12 +947,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691403",
+        "url": "https://www.stubhub.ie/forrest-frank-columbus-tickets-7-25-2027/event/107691403",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdLf5lG",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404393"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404393",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-columbus-tickets-7-25-2027/event/107691403"
   },
   {
     "id": "tm-forrest-frank-2027-chicago-z7r9jz1aaavqs",
@@ -968,12 +1016,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689931",
+        "url": "https://www.stubhub.ie/forrest-frank-chicago-tickets-7-27-2027/event/107689931",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqs",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404394"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404394",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-chicago-tickets-7-27-2027/event/107689931"
   },
   {
     "id": "tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr",
@@ -1212,12 +1268,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689937",
+        "url": "https://www.stubhub.ie/forrest-frank-arlington-tickets-8-6-2027/event/107689937",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqw",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404398"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404398",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-arlington-tickets-8-6-2027/event/107689937"
   },
   {
     "id": "tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw",
@@ -1273,12 +1337,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691413",
+        "url": "https://www.stubhub.ie/forrest-frank-san-antonio-tickets-8-8-2027/event/107691413",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b5jZFPW",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404399"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404399",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-antonio-tickets-8-8-2027/event/107691413"
   },
   {
     "id": "tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1",
@@ -1334,12 +1406,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691406",
+        "url": "https://www.stubhub.ie/forrest-frank-indianapolis-tickets-8-22-2027/event/107691406",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FfZ_bua34Zd2F1",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404400"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404400",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-indianapolis-tickets-8-22-2027/event/107691406"
   },
   {
     "id": "tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i",
@@ -1517,12 +1597,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689958",
+        "url": "https://www.stubhub.ie/forrest-frank-portland-tickets-9-1-2027/event/107689958",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqS",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404403"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404403",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-portland-tickets-9-1-2027/event/107689958"
   },
   {
     "id": "tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc",
@@ -1578,12 +1666,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689960",
+        "url": "https://www.stubhub.ie/forrest-frank-salt-lake-city-tickets-9-3-2027/event/107689960",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b5cYlkc",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404404"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404404",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-salt-lake-city-tickets-9-3-2027/event/107689960"
   },
   {
     "id": "tm-forrest-frank-2027-boise-g5vzz_bg36ztc",
@@ -1761,12 +1857,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689951",
+        "url": "https://www.stubhub.ie/forrest-frank-san-diego-tickets-9-12-2027/event/107689951",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bLZGFEI",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404407"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404407",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-diego-tickets-9-12-2027/event/107689951"
   },
   {
     "id": "tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk",
@@ -1822,12 +1926,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691426",
+        "url": "https://www.stubhub.ie/forrest-frank-anaheim-tickets-9-16-2027/event/107691426",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkestbrK",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404408"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404408",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-anaheim-tickets-9-16-2027/event/107691426"
   },
   {
     "id": "tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5",
@@ -1883,12 +1995,20 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691435",
+        "url": "https://www.stubhub.ie/forrest-frank-phoenix-tickets-9-18-2027/event/107691435",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vPOIGA5r3O5",
     "timezone": "America/Phoenix",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404411"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404411",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-phoenix-tickets-9-18-2027/event/107691435"
   },
   {
     "id": "tm-forrest-frank-2027-houston-g5diz_blwobwd",
@@ -1944,11 +2064,19 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689959",
+        "url": "https://www.stubhub.ie/forrest-frank-houston-tickets-9-24-2027/event/107689959",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bLWobWD",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404412"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404412",
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-houston-tickets-9-24-2027/event/107689959"
   }
 ]

@@ -4338,6 +4338,20 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-luis-miguel",
     redirectUrl: "https://seatgeek.com/luis-miguel-tickets",
     verified: true
+  },
+  "forrest-frank:ticketmaster": {
+    artistSlug: "forrest-frank",
+    provider: "ticketmaster",
+    linkId: "tm-artist-forrest-frank",
+    redirectUrl: "https://www.ticketmaster.com/forrest-frank-tickets/artist/3153717",
+    verified: true
+  },
+  "forrest-frank:seatgeek": {
+    artistSlug: "forrest-frank",
+    provider: "seatgeek",
+    linkId: "sg-artist-forrest-frank",
+    redirectUrl: "https://seatgeek.com/forrest-frank-tickets",
+    verified: true
   }
 };
 

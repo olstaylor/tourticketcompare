@@ -4103,5 +4103,19 @@
     "last_verified_at": "2026-12-20",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-12-19"
+  },
+  {
+    "slug": "forrest-frank",
+    "name": "Forrest Frank",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-25",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-25"
   }
 ]

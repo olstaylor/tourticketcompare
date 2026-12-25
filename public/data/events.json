@@ -153535,7 +153535,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-detroit-the-fillmore-detroit-1-21-2027/production/7564207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-detroit-michigan-01-21-2027/event/08006528C301581E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -153588,11 +153588,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268802",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268802/Dylan-Scott-tickets-Thu-Jan-21-2027-The-Fillmore-Detroit",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T14:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-09-25T14:00:00Z",
@@ -252473,7 +252468,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-31-2026/production/7411798",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-31-2026/event/170064FFDB3C8CA2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -252537,13 +252532,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62Th2Fwx",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-25T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8194445/Backstreet-Boys-tickets-Thu-Dec-31-2026-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-31-2026/event/107484115",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8194445",
@@ -288293,7 +288281,7 @@
     "vividseats_url": "https://www.vividseats.com/tommy-emmanuel-tickets-grand-junction-avalon-theatre---co-2-24-2027/production/7729000",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tommy-emmanuel-cgp-living-in-the-grand-junction-colorado-02-24-2027/event/1E00654ECC8DA4E3",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -288353,11 +288341,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-23T16:00:00Z",
         "end": "2027-02-18T05:00:00Z"
-      },
-      {
-        "name": "Black Friday Offer",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2026-12-25T05:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333067",
@@ -494078,7 +494061,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-new-york-madison-square-garden-5-27-2027--concerts-country-and-folk/production/7973582",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -494140,11 +494123,6 @@
     ],
     "genre": "Country",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-10T16:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages",
         "start": "2026-12-10T16:00:00Z",
@@ -495555,7 +495533,7 @@
     "vividseats_url": "https://www.vividseats.com/ella-langley-tickets-new-york-madison-square-garden-5-28-2027--concerts-country-and-folk/production/7973584",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-25",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -495617,11 +495595,6 @@
     ],
     "genre": "Country",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-10T18:00:00Z",
-        "end": "2026-12-25T03:00:00Z"
-      },
       {
         "name": "VIP Packages",
         "start": "2026-12-10T18:00:00Z",

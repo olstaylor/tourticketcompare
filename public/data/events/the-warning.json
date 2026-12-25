@@ -308,7 +308,7 @@
     "ticketmaster_event_id": "3E006529AF643507",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/the-warning-manchester-01-04-2027/event/3E006529AF643507",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/the-warning-manchester-01-04-2027/event/3E006529AF643507",
     "last_verified_at": "2026-11-07",
@@ -330,11 +330,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7557168,
+        "url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

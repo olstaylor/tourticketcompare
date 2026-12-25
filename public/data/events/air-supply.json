@@ -1795,7 +1795,7 @@
     "ticketmaster_event_id": "1000652A92247C74",
     "ticketmaster_url": "https://www.ticketmaster.ca/air-supply-with-special-guest-glass-rama-ontario-03-05-2027/event/1000652A92247C74",
     "seatgeek_url": "https://seatgeek.com/air-supply-tickets/rama-canada-casino-rama-resort-2027-03-05-9-pm/concert/18618284",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-with-special-guest-glass-rama-ontario-03-05-2027/event/1000652A92247C74",
     "last_verified_at": "2026-11-07",
@@ -1817,11 +1817,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7594407,
+        "url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

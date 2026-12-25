@@ -1696,7 +1696,7 @@
     "ticketmaster_event_id": "1D006583FEF36F3E",
     "ticketmaster_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/uncasville-connecticut-sun-patio-at-mohegan-sun-2027-05-30-7-pm/concert/19043023",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-uncasville-connecticut-05-30-2027/event/1D006583FEF36F3E",
     "last_verified_at": "2026-12-11",
@@ -1718,11 +1718,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8000978,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
+        "verified": true,
+        "last_verified_at": "2026-12-24",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022706,
+        "url": "https://seatgeek.com/forrest-frank-tickets/raleigh-north-carolina-carter-finley-stadium-2027-06-09-7-pm/concert/19022706",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -88,11 +88,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022707,
+        "url": "https://seatgeek.com/forrest-frank-tickets/philadelphia-pennsylvania-citizens-bank-park-2027-06-11-7-pm/concert/19022707",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -157,11 +157,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022703,
+        "url": "https://seatgeek.com/forrest-frank-tickets/pittsburgh-pennsylvania-pnc-park-2027-06-15-7-pm/concert/19022703",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -218,11 +218,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022700,
+        "url": "https://seatgeek.com/forrest-frank-tickets/washington-district-of-columbia-nationals-park-2027-06-18-7-pm/concert/19022700",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -287,11 +287,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022702,
+        "url": "https://seatgeek.com/forrest-frank-tickets/louisville-kentucky-l-n-federal-credit-union-stadium-2027-06-21-7-pm/concert/19022702",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -348,11 +348,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022701,
+        "url": "https://seatgeek.com/forrest-frank-tickets/detroit-michigan-comerica-park-2027-06-23-7-pm/concert/19022701",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -470,11 +470,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022709,
+        "url": "https://seatgeek.com/forrest-frank-tickets/birmingham-alabama-protective-stadium-2027-07-07-7-pm/concert/19022709",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -531,11 +531,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022708,
+        "url": "https://seatgeek.com/forrest-frank-tickets/tampa-florida-raymond-james-stadium-2027-07-09-7-pm/concert/19022708",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -600,11 +600,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022710,
+        "url": "https://seatgeek.com/forrest-frank-tickets/miami-florida-loandepot-park-2027-07-11-7-pm/concert/19022710",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -722,7 +722,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVqY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqY",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/norman-oklahoma-gaylord-family-oklahoma-memorial-stadium-2027-07-16-7-pm/concert/19022704",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqY",
@@ -738,11 +738,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022704,
+        "url": "https://seatgeek.com/forrest-frank-tickets/norman-oklahoma-gaylord-family-oklahoma-memorial-stadium-2027-07-16-7-pm/concert/19022704",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -974,7 +974,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVqs",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqs",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/chicago-illinois-wrigley-field-2027-07-27-7-pm/concert/19022726",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqs",
@@ -990,11 +990,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022726,
+        "url": "https://seatgeek.com/forrest-frank-tickets/chicago-illinois-wrigley-field-2027-07-27-7-pm/concert/19022726",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1226,7 +1226,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVqw",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqw",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/arlington-texas-at-t-stadium-2027-08-06-7-pm/concert/18698008",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqw",
@@ -1242,11 +1242,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18698008,
+        "url": "https://seatgeek.com/forrest-frank-tickets/arlington-texas-at-t-stadium-2027-08-06-7-pm/concert/18698008",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1555,7 +1555,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAVqS",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqS",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/portland-oregon-providence-park-2027-09-01-7-pm/concert/19012570",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqS",
@@ -1571,11 +1571,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19012570,
+        "url": "https://seatgeek.com/forrest-frank-tickets/portland-oregon-providence-park-2027-09-01-7-pm/concert/19012570",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

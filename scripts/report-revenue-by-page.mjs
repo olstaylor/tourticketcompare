@@ -23,6 +23,7 @@ import { promisify } from "node:util";
 import { buildD1ReadArgs } from "./lib/d1-read.mjs";
 import { humanRedirectSql } from "./lib/human-clicks.mjs";
 import { classifyPageType } from "../functions/_funnel.js";
+import { isPublicRun, WITHHELD } from "./lib/public-run.mjs";
 
 const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -470,6 +471,7 @@ function selfTest() {
 async function main() {
   const argv = process.argv.slice(2);
   if (argv.includes("--self-test")) return selfTest();
+  if (isPublicRun()) return console.log(WITHHELD);
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
   // Visitor/click/commission views by page type and source. Opt-in and NOT used by

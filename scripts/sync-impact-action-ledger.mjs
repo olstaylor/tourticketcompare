@@ -40,6 +40,7 @@ import {
   resolveCampaignProviderMap
 } from "./report-affiliate-performance.mjs";
 import { isValidClickId } from "../functions/_funnel.js";
+import { isPublicRun, WITHHELD } from "./lib/public-run.mjs";
 
 const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -168,6 +169,13 @@ export function renderSummary(rows, changes, { dryRun = false, fetched = 0, now 
   return lines.join("\n");
 }
 
+// Publishable form: status and flag names only, no order counts or money.
+export function renderPublicSummary(status, flags, { dryRun = false, now }) {
+  const names = flags.map((f) => String(f).split(":")[0]);
+  return [`### Impact order ledger${dryRun ? " (dry run: nothing written)" : ""}`, "",
+    `Import status: **${status}**${names.length ? ` (${names.join(", ")})` : ""}.`, "", WITHHELD, `Generated ${now}.`].join("\n");
+}
+
 // ── I/O ─────────────────────────────────────────────────────────────────────
 
 async function runD1(statements, local, write) {
@@ -217,8 +225,10 @@ async function main(argv) {
     if (!dryRun) {
       try { await runD1([...MIGRATION_SQL, runLogStatement(nowIso, status, sinceIso.replace(/\.\d+Z$/, "Z"), fetched, written, flags)], local, true); } catch { flags.push("run_log_not_written"); }
     }
-    const body = [renderSummary(summaryRows, changes, { dryRun, fetched, now: nowIso }),
-      "", `Import status: **${status}**${flags.length ? ` (${flags.join(", ")})` : ""}.`].join("\n");
+    const body = isPublicRun()
+      ? renderPublicSummary(status, flags, { dryRun, now: nowIso })
+      : [renderSummary(summaryRows, changes, { dryRun, fetched, now: nowIso }),
+        "", `Import status: **${status}**${flags.length ? ` (${flags.join(", ")})` : ""}.`].join("\n");
     if (arg("--markdown")) writeFileSync(arg("--markdown"), `${body}\n`);
     console.log(body);
     return status === "ok" ? 0 : 1;
@@ -395,6 +405,10 @@ function selfTest() {
     const r = db.prepare("SELECT status, flags, written FROM impact_action_import_runs").all();
     assert.equal(r.length, 1);
     assert.equal(r[0].status, "incomplete");
+  });
+  check("the public summary prints no counts or money", () => {
+    const published = renderPublicSummary("incomplete", ["missing_payout:7"], { now: "2026-10-23T06:40:00Z" });
+    assert.ok(published.includes("missing_payout") && !published.includes("missing_payout:7") && !published.includes("Payout |"));
   });
   if (failed) { console.error(`${failed} self-test(s) failed`); return 1; }
   console.log("Impact ledger self-test passed.");

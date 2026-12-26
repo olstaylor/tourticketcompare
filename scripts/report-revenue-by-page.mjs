@@ -472,25 +472,31 @@ async function main() {
   if (argv.includes("--self-test")) return selfTest();
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
+  // Visitor/click/commission views by page type and source. Opt-in and NOT used by
+  // the scheduled workflow: this repo is public and Actions logs are public, so the
+  // detailed tables are run on demand and shown in private places only.
+  const perf = argv.includes("--performance");
   const cFrom = arg("--click-from"), cTo = arg("--click-to"), campaign = arg("--campaign");
   const review = arg("--review-date") || new Date().toISOString().slice(0, 10);
   assert.match(review, ISO_DAY);
   if ((cFrom || cTo) && !(cFrom && cTo)) throw new Error("--click-from and --click-to go together");
   if (campaign && !cFrom) throw new Error("--campaign needs --click-from and --click-to");
-  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }, { sql: buildDailyVisitorsQuery(since) }] });
+  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }, ...(perf ? [{ sql: buildDailyVisitorsQuery(since) }] : [])] });
   const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
   const parsed = JSON.parse(stdout);
   if (!parsed[0] || parsed[0].success !== true) throw new Error("revenue query failed");
   if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
   if (!parsed[2] || parsed[2].success !== true) throw new Error("human clicks query failed");
-  if (!parsed[3] || parsed[3].success !== true) throw new Error("daily visitors query failed");
-  const excluded = CONFIRMED_BOT_DAYS.filter((d) => d >= since);
-  const busy = spikeDays(parsed[3].results).filter((d) => !excluded.includes(d));
-  const pArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildVisitorsByTypeQuery(since, excluded) }, { sql: buildSourceFunnelQuery(since, excluded) }, { sql: buildHumanClicksQuery(since).replace(" GROUP BY 1", `${excludeSql(excluded)} GROUP BY 1`) }] });
-  const pOut = JSON.parse((await execFileAsync("npx", pArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);
-  if (![0, 1, 2].every((i) => pOut[i] && pOut[i].success === true)) throw new Error("performance views query failed");
-  let md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since)
-    + renderPerformanceViews(pOut[0].results, pOut[2].results, pOut[1].results, parsed[0].results, since, excluded, busy);
+  let md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since);
+  if (perf) {
+    if (!parsed[3] || parsed[3].success !== true) throw new Error("daily visitors query failed");
+    const excluded = CONFIRMED_BOT_DAYS.filter((d) => d >= since);
+    const busy = spikeDays(parsed[3].results).filter((d) => !excluded.includes(d));
+    const pArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildVisitorsByTypeQuery(since, excluded) }, { sql: buildSourceFunnelQuery(since, excluded) }, { sql: buildHumanClicksQuery(since).replace(" GROUP BY 1", `${excludeSql(excluded)} GROUP BY 1`) }] });
+    const pOut = JSON.parse((await execFileAsync("npx", pArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);
+    if (![0, 1, 2].every((i) => pOut[i] && pOut[i].success === true)) throw new Error("performance views query failed");
+    md += renderPerformanceViews(pOut[0].results, pOut[2].results, pOut[1].results, parsed[0].results, since, excluded, busy);
+  }
   if (cFrom) {
     const cArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildCohortTotalsQuery(cFrom, cTo, campaign) }, { sql: buildCohortOrdersQuery(cFrom, cTo, campaign) }, { sql: buildCohortUnmatchedQuery(cFrom, cTo) }] });
     const cOut = JSON.parse((await execFileAsync("npx", cArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);

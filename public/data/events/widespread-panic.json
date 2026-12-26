@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8277126",
+        "url": "https://www.ticketnetwork.com/en/p/8277126",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_K6H0BFs",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277126"
   },
   {
     "id": "tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8277127",
+        "url": "https://www.ticketnetwork.com/en/p/8277127",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_K6HPnaa",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277127"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_plljegq",
@@ -152,11 +168,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8362661",
+        "url": "https://www.ticketnetwork.com/en/p/8362661",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pLLJeGQ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362661"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_pllexuf",
@@ -205,11 +229,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8362663",
+        "url": "https://www.ticketnetwork.com/en/p/8362663",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pLLExuF",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362663"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_pllixui",
@@ -258,11 +290,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8362665",
+        "url": "https://www.ticketnetwork.com/en/p/8362665",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_pLLIxui",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362665"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae",
@@ -311,11 +351,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407682",
+        "url": "https://www.ticketnetwork.com/en/p/8407682",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ae",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407682"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj",
@@ -364,11 +412,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407683",
+        "url": "https://www.ticketnetwork.com/en/p/8407683",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUPJ",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407683"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak",
@@ -417,10 +473,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407684",
+        "url": "https://www.ticketnetwork.com/en/p/8407684",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ak",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407684"
   }
 ]

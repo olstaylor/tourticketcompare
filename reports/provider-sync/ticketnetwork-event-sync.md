@@ -1,6 +1,6 @@
 # TicketNetwork event sync log
 
-Generated: 2026-12-25T18:44:57.062Z
+Generated: 2026-12-26T17:43:39.923Z
 
 Written by `scripts/sync-impact-marketplace-events.mjs`. One Impact catalog
 fetch per registry-verified artist; a link is written only for one
@@ -10,11 +10,11 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 ## Run summary
 
 - Mode: apply
-- Events selected: 4535
-- API calls made: 345
+- Events selected: 4543
+- API calls made: 346
 - Verified provenance written: 0
-- Verified dates refreshed (link re-confirmed against the live listing): 3545
-- URLs added: 32
+- Verified dates refreshed (link re-confirmed against the live listing): 3577
+- URLs added: 8
 - URLs corrected: 0
 - URLs cleared: 0
 - Provenance un-verified: 0
@@ -4529,35 +4529,43 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tobymac-2027-goshen-z7r9jz1aak3_- | TobyMac | refresh (applied) | 8403841 | https://www.ticketnetwork.com/en/p/8403841 | - |
 | tm-yacht-rock-revue-2027-rehoboth-beach-z7r9jz1aak4go | Yacht Rock Revue | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Yacht Rock Revue; text: Yacht Rock Revue Yacht Rock Revue Bottle & Cork 40231 CONCERTS 1807 Highway One Dewey Beach Delaware Yacht Rock Revue Yacht Rock Revue /en/p) |
 | tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn | Pancho Barraza | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Pancho Barraza; text: Pancho Barraza Pancho Barraza Myth Live 3807 CONCERTS 3090 Southlawn Drive Saint Paul Minnesota Pancho Barraza Pancho Barraza /en/p/8439805) |
-| tm-forrest-frank-2027-raleigh-z7r9jz1aaazjf | Forrest Frank | add (applied) | 8404378 | https://www.ticketnetwork.com/en/p/8404378 | - |
-| tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax | Forrest Frank | add (applied) | 8404379 | https://www.ticketnetwork.com/en/p/8404379 | - |
-| tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube | Forrest Frank | add (applied) | 8404380 | https://www.ticketnetwork.com/en/p/8404380 | - |
-| tm-forrest-frank-2027-washington-z7r9jz1aaavqi | Forrest Frank | add (applied) | 8404381 | https://www.ticketnetwork.com/en/p/8404381 | - |
-| tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn | Forrest Frank | add (applied) | 8404382 | https://www.ticketnetwork.com/en/p/8404382 | - |
-| tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2 | Forrest Frank | add (applied) | 8404384 | https://www.ticketnetwork.com/en/p/8404384 | - |
-| tm-forrest-frank-2027-nashville-z7r9jz1aaavqt | Forrest Frank | add (applied) | 8404385 | https://www.ticketnetwork.com/en/p/8404385 | - |
-| tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj | Forrest Frank | add (applied) | 8404386 | https://www.ticketnetwork.com/en/p/8404386 | - |
-| tm-forrest-frank-2027-tampa-vvg1vz_9dxoway | Forrest Frank | add (applied) | 8404387 | https://www.ticketnetwork.com/en/p/8404387 | - |
-| tm-forrest-frank-2027-miami-vvg1vz_bgl7bw- | Forrest Frank | add (applied) | 8404388 | https://www.ticketnetwork.com/en/p/8404388 | - |
-| tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y | Forrest Frank | add (applied) | 8404389 | https://www.ticketnetwork.com/en/p/8404389 | - |
-| tm-forrest-frank-2027-norman-z7r9jz1aaavqy | Forrest Frank | add (applied) | 8404390 | https://www.ticketnetwork.com/en/p/8404390 | - |
-| tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug | Forrest Frank | add (applied) | 8404391 | https://www.ticketnetwork.com/en/p/8404391 | - |
-| tm-forrest-frank-2027-fayetteville-g5viz_b8hn51i | Forrest Frank | add (applied) | 8404392 | https://www.ticketnetwork.com/en/p/8404392 | - |
-| tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg | Forrest Frank | add (applied) | 8404393 | https://www.ticketnetwork.com/en/p/8404393 | - |
-| tm-forrest-frank-2027-chicago-z7r9jz1aaavqs | Forrest Frank | add (applied) | 8404394 | https://www.ticketnetwork.com/en/p/8404394 | - |
-| tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr | Forrest Frank | add (applied) | 8404395 | https://www.ticketnetwork.com/en/p/8404395 | - |
-| tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc | Forrest Frank | add (applied) | 8404396 | https://www.ticketnetwork.com/en/p/8404396 | - |
-| tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq | Forrest Frank | add (applied) | 8404397 | https://www.ticketnetwork.com/en/p/8404397 | - |
-| tm-forrest-frank-2027-arlington-z7r9jz1aaavqw | Forrest Frank | add (applied) | 8404398 | https://www.ticketnetwork.com/en/p/8404398 | - |
-| tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw | Forrest Frank | add (applied) | 8404399 | https://www.ticketnetwork.com/en/p/8404399 | - |
-| tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1 | Forrest Frank | add (applied) | 8404400 | https://www.ticketnetwork.com/en/p/8404400 | - |
-| tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i | Forrest Frank | add (applied) | 8404401 | https://www.ticketnetwork.com/en/p/8404401 | - |
-| tm-forrest-frank-2027-denver-g5vzz_bcnsadv | Forrest Frank | add (applied) | 8404402 | https://www.ticketnetwork.com/en/p/8404402 | - |
-| tm-forrest-frank-2027-portland-z7r9jz1aaavqs | Forrest Frank | add (applied) | 8404403 | https://www.ticketnetwork.com/en/p/8404403 | - |
-| tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc | Forrest Frank | add (applied) | 8404404 | https://www.ticketnetwork.com/en/p/8404404 | - |
-| tm-forrest-frank-2027-boise-g5vzz_bg36ztc | Forrest Frank | add (applied) | 8404405 | https://www.ticketnetwork.com/en/p/8404405 | - |
-| tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3 | Forrest Frank | add (applied) | 8404406 | https://www.ticketnetwork.com/en/p/8404406 | - |
-| tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei | Forrest Frank | add (applied) | 8404407 | https://www.ticketnetwork.com/en/p/8404407 | - |
-| tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk | Forrest Frank | add (applied) | 8404408 | https://www.ticketnetwork.com/en/p/8404408 | - |
-| tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5 | Forrest Frank | add (applied) | 8404411 | https://www.ticketnetwork.com/en/p/8404411 | - |
-| tm-forrest-frank-2027-houston-g5diz_blwobwd | Forrest Frank | add (applied) | 8404412 | https://www.ticketnetwork.com/en/p/8404412 | - |
+| tm-forrest-frank-2027-raleigh-z7r9jz1aaazjf | Forrest Frank | refresh (applied) | 8404378 | https://www.ticketnetwork.com/en/p/8404378 | - |
+| tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax | Forrest Frank | refresh (applied) | 8404379 | https://www.ticketnetwork.com/en/p/8404379 | - |
+| tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube | Forrest Frank | refresh (applied) | 8404380 | https://www.ticketnetwork.com/en/p/8404380 | - |
+| tm-forrest-frank-2027-washington-z7r9jz1aaavqi | Forrest Frank | refresh (applied) | 8404381 | https://www.ticketnetwork.com/en/p/8404381 | - |
+| tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn | Forrest Frank | refresh (applied) | 8404382 | https://www.ticketnetwork.com/en/p/8404382 | - |
+| tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2 | Forrest Frank | refresh (applied) | 8404384 | https://www.ticketnetwork.com/en/p/8404384 | - |
+| tm-forrest-frank-2027-nashville-z7r9jz1aaavqt | Forrest Frank | refresh (applied) | 8404385 | https://www.ticketnetwork.com/en/p/8404385 | - |
+| tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj | Forrest Frank | refresh (applied) | 8404386 | https://www.ticketnetwork.com/en/p/8404386 | - |
+| tm-forrest-frank-2027-tampa-vvg1vz_9dxoway | Forrest Frank | refresh (applied) | 8404387 | https://www.ticketnetwork.com/en/p/8404387 | - |
+| tm-forrest-frank-2027-miami-vvg1vz_bgl7bw- | Forrest Frank | refresh (applied) | 8404388 | https://www.ticketnetwork.com/en/p/8404388 | - |
+| tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y | Forrest Frank | refresh (applied) | 8404389 | https://www.ticketnetwork.com/en/p/8404389 | - |
+| tm-forrest-frank-2027-norman-z7r9jz1aaavqy | Forrest Frank | refresh (applied) | 8404390 | https://www.ticketnetwork.com/en/p/8404390 | - |
+| tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug | Forrest Frank | refresh (applied) | 8404391 | https://www.ticketnetwork.com/en/p/8404391 | - |
+| tm-forrest-frank-2027-fayetteville-g5viz_b8hn51i | Forrest Frank | refresh (applied) | 8404392 | https://www.ticketnetwork.com/en/p/8404392 | - |
+| tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg | Forrest Frank | refresh (applied) | 8404393 | https://www.ticketnetwork.com/en/p/8404393 | - |
+| tm-forrest-frank-2027-chicago-z7r9jz1aaavqs | Forrest Frank | refresh (applied) | 8404394 | https://www.ticketnetwork.com/en/p/8404394 | - |
+| tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr | Forrest Frank | refresh (applied) | 8404395 | https://www.ticketnetwork.com/en/p/8404395 | - |
+| tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc | Forrest Frank | refresh (applied) | 8404396 | https://www.ticketnetwork.com/en/p/8404396 | - |
+| tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq | Forrest Frank | refresh (applied) | 8404397 | https://www.ticketnetwork.com/en/p/8404397 | - |
+| tm-forrest-frank-2027-arlington-z7r9jz1aaavqw | Forrest Frank | refresh (applied) | 8404398 | https://www.ticketnetwork.com/en/p/8404398 | - |
+| tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw | Forrest Frank | refresh (applied) | 8404399 | https://www.ticketnetwork.com/en/p/8404399 | - |
+| tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1 | Forrest Frank | refresh (applied) | 8404400 | https://www.ticketnetwork.com/en/p/8404400 | - |
+| tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i | Forrest Frank | refresh (applied) | 8404401 | https://www.ticketnetwork.com/en/p/8404401 | - |
+| tm-forrest-frank-2027-denver-g5vzz_bcnsadv | Forrest Frank | refresh (applied) | 8404402 | https://www.ticketnetwork.com/en/p/8404402 | - |
+| tm-forrest-frank-2027-portland-z7r9jz1aaavqs | Forrest Frank | refresh (applied) | 8404403 | https://www.ticketnetwork.com/en/p/8404403 | - |
+| tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc | Forrest Frank | refresh (applied) | 8404404 | https://www.ticketnetwork.com/en/p/8404404 | - |
+| tm-forrest-frank-2027-boise-g5vzz_bg36ztc | Forrest Frank | refresh (applied) | 8404405 | https://www.ticketnetwork.com/en/p/8404405 | - |
+| tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3 | Forrest Frank | refresh (applied) | 8404406 | https://www.ticketnetwork.com/en/p/8404406 | - |
+| tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei | Forrest Frank | refresh (applied) | 8404407 | https://www.ticketnetwork.com/en/p/8404407 | - |
+| tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk | Forrest Frank | refresh (applied) | 8404408 | https://www.ticketnetwork.com/en/p/8404408 | - |
+| tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5 | Forrest Frank | refresh (applied) | 8404411 | https://www.ticketnetwork.com/en/p/8404411 | - |
+| tm-forrest-frank-2027-houston-g5diz_blwobwd | Forrest Frank | refresh (applied) | 8404412 | https://www.ticketnetwork.com/en/p/8404412 | - |
+| tm-widespread-panic-2026-charlotte-g5evz_k6h0bfs | Widespread Panic | add (applied) | 8277126 | https://www.ticketnetwork.com/en/p/8277126 | - |
+| tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa | Widespread Panic | add (applied) | 8277127 | https://www.ticketnetwork.com/en/p/8277127 | - |
+| tm-widespread-panic-2027-nashville-g5viz_plljegq | Widespread Panic | add (applied) | 8362661 | https://www.ticketnetwork.com/en/p/8362661 | - |
+| tm-widespread-panic-2027-nashville-g5viz_pllexuf | Widespread Panic | add (applied) | 8362663 | https://www.ticketnetwork.com/en/p/8362663 | - |
+| tm-widespread-panic-2027-nashville-g5viz_pllixui | Widespread Panic | add (applied) | 8362665 | https://www.ticketnetwork.com/en/p/8362665 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae | Widespread Panic | add (applied) | 8407682 | https://www.ticketnetwork.com/en/p/8407682 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj | Widespread Panic | add (applied) | 8407683 | https://www.ticketnetwork.com/en/p/8407683 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak | Widespread Panic | add (applied) | 8407684 | https://www.ticketnetwork.com/en/p/8407684 | - |

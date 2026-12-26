@@ -673,6 +673,8 @@ export const OG_CARDS = {
   "/artists/weezer": {"url":"/og/artists-weezer.png","alt":"Tickets & tour dates: Weezer"},
   "/artists/weezer/ticket-prices": {"url":"/og/artists-weezer-ticket-prices.png","alt":"Ticket prices: Weezer"},
   "/artists/widespread-panic": {"url":"/og/artists-widespread-panic.png","alt":"Tickets & tour dates: Widespread Panic"},
+  "/artists/widespread-panic/tickets/nashville-united-states": {"url":"/og/artists-widespread-panic-tickets-nashville-united-states.png","alt":"Tickets: Widespread Panic in Nashville"},
+  "/artists/widespread-panic/tickets/saint-augustine-united-states": {"url":"/og/artists-widespread-panic-tickets-saint-augustine-united-states.png","alt":"Tickets: Widespread Panic in Saint Augustine"},
   "/artists/yacht-rock-revue": {"url":"/og/artists-yacht-rock-revue.png","alt":"Tickets & tour dates: Yacht Rock Revue"},
   "/artists/yacht-rock-revue/ticket-prices": {"url":"/og/artists-yacht-rock-revue-ticket-prices.png","alt":"Ticket prices: Yacht Rock Revue"},
   "/artists/yacht-rock-revue/tickets/asbury-park-united-states": {"url":"/og/artists-yacht-rock-revue-tickets-asbury-park-united-states.png","alt":"Tickets: Yacht Rock Revue in Asbury Park"},

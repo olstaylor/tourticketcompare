@@ -276,7 +276,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-grand-rapids-glc-live-at-20-monroe-1-22-2027/production/7564976",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-grand-rapids-michigan-01-22-2027/event/08006528AF5E461E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -329,11 +329,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268806",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268806/Dylan-Scott-tickets-Fri-Jan-22-2027-GLC-Live-at-20-Monroe",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T14:00:00Z",
-        "end": "2026-12-26T03:00:00Z"
-      },
       {
         "name": "VIP Package Public Onsale",
         "start": "2026-09-25T14:00:00Z",

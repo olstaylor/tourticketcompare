@@ -9,7 +9,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { createSnapshotSweep, loadSnapshot, makeSnapshotEntry, snapshotFields, usableSnapshotEntry, SNAPSHOT_MAX_AGE_MS, quotaHeaders, safeFetchError } from './lib/tm-event-snapshot.mjs';
 import { compareLocal, discoveryIdFor } from './audit-tm-events.mjs';
-import { planEventSync } from './apply-tm-updates.mjs';
+import { dateAndVenueConfirmed, planEventSync } from './apply-tm-updates.mjs';
 import { skipInSweep, PAST_RECHECK_DAYS } from './lib/tm-sweep-window.mjs';
 
 const run = promisify(execFile);
@@ -26,6 +26,16 @@ const logs = [];
 const clock = () => now;
 const snapshotFile = path.join(tmp, 'snapshot.json');
 try {
+  // An undetermined date survives the projection and is never a confirmation.
+  {
+    const confirmable = { ...local, venue: 'New Hall', city: 'New Town', datetime_iso: data.dates.start.dateTime };
+    const project = async (start) => {
+      const sweep = createSnapshotSweep({ base: 'https://tm-fixture.test', now: clock });
+      return sweep.get(id, async () => ({ ...ok, data: { ...data, dates: { ...data.dates, start: { ...data.dates.start, ...start } } } }));
+    };
+    assert.equal(dateAndVenueConfirmed(confirmable, await project({})), true);
+    for (const flag of ['dateTBD', 'dateTBA']) assert.equal(dateAndVenueConfirmed(confirmable, await project({ [flag]: true })), false, flag);
+  }
   // Batched prefetch: hits cost no single call, misses fall back, a mismatched sample discards the batch.
   {
     const idB = 'Z7r9jZ1A706eq';

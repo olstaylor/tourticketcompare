@@ -4526,9 +4526,15 @@ function renderPriceGuideBody(route, events, env) {
   // The summary sits straight after the lead (owner review, 2026-10-06): a
   // guide with dozens of dates used to make readers scroll every city table
   // before reaching it. No-price dates stay in the tables below.
+  // Most visitors are in the US and Canada (the artist page's rule since
+  // 2026-11-07): when the overall cheapest date is elsewhere, a second line
+  // names the cheapest US or Canada date too. Added beside the overall line,
+  // never replacing it, and omitted when the overall pick is already regional.
+  const northAmericanRows = priceAnswer.rows.filter((row) => isUsOrCanada(guideShowsById.get(row.showId)?.country));
   const cheapestHtml = renderCheapestAcrossDatesHtml(artist, priceAnswer.rows, {
     heading: `Cheapest ${artist.name} tickets`,
     titleId: "priceGuideCheapestTitle",
+    regionals: [{ rows: northAmericanRows, label: "Cheapest in the US and Canada" }],
     placeFor: (row) => {
       const show = guideShowsById.get(row.showId);
       return show?.city ? `${show.city} (${row.venue || show.venue})` : row.venue;

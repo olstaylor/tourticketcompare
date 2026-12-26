@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "2D006531FC93A231",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-30-2026--concerts-rock/production/7588305",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7588305,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-30-2026--concerts-rock/production/7588305",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -73,7 +73,7 @@
     "ticketmaster_event_id": "2D006531FC96A249",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/charlotte-north-carolina-bojangles-coliseum-2026-12-31-8-pm/concert/18609622",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-31-2026--concerts-rock/production/7588307",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
     "last_verified_at": null,
@@ -95,11 +95,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7588307,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-31-2026--concerts-rock/production/7588307",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -134,7 +134,7 @@
     "ticketmaster_event_id": "1B006567DF98231A",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-11-2027--concerts-rock/production/7835659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
     "last_verified_at": null,
@@ -156,11 +156,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835659,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-11-2027--concerts-rock/production/7835659",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -195,7 +195,7 @@
     "ticketmaster_event_id": "1B006567DF9E2348",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-12-8-pm/concert/18754927",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-12-2027--concerts-rock/production/7835661",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
     "last_verified_at": null,
@@ -217,11 +217,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835661,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-12-2027--concerts-rock/production/7835661",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -256,7 +256,7 @@
     "ticketmaster_event_id": "1B006567DFA2236C",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-13-8-pm/concert/18754929",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-13-2027--concerts-rock/production/7835663",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
     "last_verified_at": null,
@@ -278,11 +278,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835663,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-13-2027--concerts-rock/production/7835663",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

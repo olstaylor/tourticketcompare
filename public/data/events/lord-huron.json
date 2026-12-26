@@ -1019,7 +1019,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-sacramento-channel-24-1-1-2027--concerts-country-and-folk/production/7382436",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-sacramento-california-01-01-2027/event/1C0064FCA5ECBFBE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1088,13 +1088,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-26T06:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Rock",

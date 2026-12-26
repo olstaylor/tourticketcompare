@@ -197,6 +197,11 @@ globalThis.fetch = async (url) => {
   assert.equal(report.requests.snapshot_reused, 1);
   assert(report.summary.autoCommitSafe);
   assert.equal(JSON.parse(await fs.readFile(eventsFile))[0].venue, 'New Hall');
+  // The confirmed row is recorded under the day of the response.
+  const checksFile = path.join(tmp, 'event-tm-checks.json');
+  const today = new Date().toISOString().slice(0, 10);
+  assert.equal(report.summary.confirmed, 1);
+  assert.deepEqual(JSON.parse(await fs.readFile(checksFile)).dates, { [today]: [local.id] });
   await prepare(ok, Date.now() - SNAPSHOT_MAX_AGE_MS - 1000);
   await run(process.execPath, args, { cwd: root, env });
   report = JSON.parse(await fs.readFile(reportFile));
@@ -214,14 +219,19 @@ globalThis.fetch = async (url) => {
   }
   const oracle = JSON.parse(await fs.readFile(oracleFile));
   await fs.writeFile(oracleFile, JSON.stringify({ ...oracle, status: 429 }));
+  // A failed fetch neither advances nor drops the day already recorded.
+  const earlier = `${JSON.stringify({ dates: { '2026-01-01': [local.id] } }, null, 2)}\n`;
+  await fs.writeFile(checksFile, earlier);
   await prepare({ status: 429, exists: null, data: null });
   await assert.rejects(run(process.execPath, args, { cwd: root, env }), (err) => err.code === 1);
   report = JSON.parse(await fs.readFile(reportFile));
   assert.equal(report.errors[0].status, 429);
-  assert(!report.summary.autoCommitSafe);
+    assert(!report.summary.autoCommitSafe);
   assert.equal(report.requests.direct_requests, 3);
   assert.equal(report.requests.transient_failures, 3);
   assert.equal(report.requests.snapshot_reused, 0);
+  assert.equal(report.summary.confirmed, 0);
+  assert.deepEqual(JSON.parse(await fs.readFile(checksFile)), JSON.parse(earlier));
   assert.deepEqual(JSON.parse(await fs.readFile(eventsFile)), [local]);
   console.log('PASS sync CLI: snapshot writes factual updates, stale fallback requests fresh data, 404/410 stay review-only, sustained 429 retries and fails with no publish permission');
 } finally {

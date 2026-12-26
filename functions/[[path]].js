@@ -576,6 +576,14 @@ async function loadBlogContent(env) {
   return loadJsonAsset(env, "/data/blog-content.json", (data) => data && typeof data === "object", { posts: [], tags: [] });
 }
 
+// The day the nightly sync last confirmed this event's date and venue against
+// Ticketmaster (scripts/lib/tm-check-record.mjs), or "" when there is none.
+async function loadTmCheckedOn(env, eventId) {
+  const record = await loadJsonAsset(env, "/data/event-tm-checks.json", (data) => Boolean(data?.dates), null);
+  const found = Object.entries(record?.dates || {}).find(([, ids]) => Array.isArray(ids) && ids.includes(eventId));
+  return found ? found[0] : "";
+}
+
 async function loadJsonAsset(env, path, isValid, fallback) {
   const assets = env?.ASSETS;
   if (!assets || typeof assets.fetch !== "function") return fallback;
@@ -9063,7 +9071,12 @@ function renderEventPageBody(route, events, env) {
   const dateLabel = formatShowDateServer(show.dateTimeISO, show.timezone);
   const localTime = showLocalTimeServer(show.dateTimeISO, show.timezone);
   const eventName = displayEventName(show.event_name);
-  const verified = formatVerificationDate(show.last_verified_at);
+  // The later of the nightly Ticketmaster date-and-venue check and the row's
+  // own verification date; the label says which one is shown.
+  const tmChecked = String(route.tmCheckedOn || "") >= String(show.last_verified_at || "").slice(0, 10)
+    ? formatVerificationDate(route.tmCheckedOn)
+    : null;
+  const verified = tmChecked || formatVerificationDate(show.last_verified_at);
   const status = eventStatusFact(show);
   const previousDate = eventPreviousStartDate(show);
   const facts = [
@@ -9081,7 +9094,7 @@ function renderEventPageBody(route, events, env) {
     show.ticket_limit ? ["Ticket limit", escapeHtml(`${show.ticket_limit} per buyer on Ticketmaster`)] : null,
     show.legal_age_enforced ? ["Age rule", "Age-restricted: Ticketmaster lists a legal-age rule for this date. Check the venue's ID policy."] : null,
     previousDate ? ["Previously scheduled", `<time datetime="${escapeAttr(previousDate)}">${escapeHtml(formatShowDateServer(previousDate, show.previous_start_timezone))}</time>`] : null,
-    verified ? ["Details last checked", escapeHtml(verified)] : null
+    verified ? [tmChecked ? "Date and venue checked" : "Details last checked", escapeHtml(tmChecked ? `${verified} with Ticketmaster` : verified)] : null
   ].filter(Boolean);
   const factsHtml = `<section class="nested-panel" aria-labelledby="eventFactsTitle"><h2 id="eventFactsTitle">Event details</h2><dl class="event-facts">${facts
     .map(([term, value]) => `<dt>${escapeHtml(term)}</dt><dd>${value}</dd>`)
@@ -11010,6 +11023,10 @@ async function renderRequest(context) {
   if (priceMoveSeries.size) renderRoute = { ...renderRoute, priceMoveSeries };
   if (priceWeekSeries.size) renderRoute = { ...renderRoute, priceWeekSeries };
   if (eventPriceRange.size) renderRoute = { ...renderRoute, eventPriceRange };
+  if (route.type === "event") {
+    const tmCheckedOn = await loadTmCheckedOn(env, String(route.event?.id || ""));
+    if (tmCheckedOn) renderRoute = { ...renderRoute, tmCheckedOn };
+  }
   if (tourPriceHistory.size) renderRoute = { ...renderRoute, tourPriceHistory };
   if (finalListedPrices.size) renderRoute = { ...renderRoute, finalListedPrices };
   // The event-indexing pilot: an event page renders index,follow only as an

@@ -204,8 +204,9 @@ const baseAssets = new Map();
 for (const file of ASSET_FILES) baseAssets.set(`/${file}`, await read(`public/${file}`));
 baseAssets.set("/", baseAssets.get("/index.html"));
 
-function env(events) {
+function env(events, tmChecks) {
   const assets = new Map(baseAssets);
+  if (tmChecks) assets.set("/data/event-tm-checks.json", JSON.stringify(tmChecks));
   assets.set("/data/events.json", JSON.stringify(events));
   return {
     MOCK_MODE: "false",
@@ -235,10 +236,10 @@ function env(events) {
   };
 }
 
-async function render(pathname, events = EVENTS) {
+async function render(pathname, events = EVENTS, tmChecks) {
   const response = await middlewareModule.onRequest({
     request: new Request(`${ORIGIN}${pathname}`),
-    env: env(events),
+    env: env(events, tmChecks),
     next: () => new Response("static-asset", { status: 200 })
   });
   const location = response.headers.get("location") || "";
@@ -268,6 +269,17 @@ const buttons = (cardHtml) => [...cardHtml.matchAll(/<a\b[^>]*href="(\/api\/out\
 const outLinks = (html, id) => (html.match(new RegExp(`/api/out\\?showId=${id}&`, "g")) || []).length;
 
 // ─── a live, priced date ────────────────────────────────────────────────────
+
+// The check line: the nightly Ticketmaster date-and-venue check is shown, and
+// named, only when it is at least as new as the row's own verification date.
+{
+  const own = mainOf((await render(pathOf(PRICED))).html);
+  assert(/Details last checked/.test(own) && !/Date and venue checked/.test(own), "with no recorded check the row's own date and label stand");
+  const newer = mainOf((await render(pathOf(PRICED), EVENTS, { dates: { "2099-01-02": [PRICED.id] } })).html);
+  assert(/Date and venue checked<\/dt><dd>[^<]*2099 with Ticketmaster</.test(newer) && !/Details last checked/.test(newer), "a newer nightly check is shown under its own label");
+  const older = mainOf((await render(pathOf(PRICED), EVENTS, { dates: { "2001-01-02": [PRICED.id] } })).html);
+  assert(older === own, "an older nightly check never replaces a newer verification date");
+}
 
 const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
 {

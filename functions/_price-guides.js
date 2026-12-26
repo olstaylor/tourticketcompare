@@ -175,7 +175,12 @@ export const PRICE_GUIDE_ARTISTS = Object.freeze([
   // 2026-12-16 (coordinator OK 2026-12-05; 44 seller clicks on the artist page since
   // Sep): 7 upcoming dates in 6 cities, 4 with snapshot-ready prices. Below the
   // indexing gate (no same-date price comparison yet), so it renders noindex.
-  "katseye"
+  "katseye",
+  // 2026-12-26: pinned so guides can link to them (each already passes the guide
+  // gate and shows priced, dated lowest listings; checked against the price cache).
+  "zach-bryan",
+  "morgan-wallen",
+  "ella-langley"
 ]);
 
 export const PRICE_GUIDE_SEGMENT = "ticket-prices";

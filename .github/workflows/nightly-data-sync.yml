@@ -50,7 +50,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    # Cover the bounded writer wait, Discovery sweep, in-job full suite and
+    # Cover the bounded writer wait, Discovery sweep, in-job data checks and
     # the separate exact-head Prelaunch Validation run before publication.
     # A 49-minute cap could cancel a validated data PR while CI was finishing.
     timeout-minutes: 90

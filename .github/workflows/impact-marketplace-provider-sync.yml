@@ -234,5 +234,5 @@ jobs:
           PR_TITLE="${PROVIDER} Impact catalog sync (${TODAY})" \
           PR_LABEL="automation:provider-sync" \
           PR_AUTO_MERGE="$PR_AUTO_MERGE" \
-          PR_BODY="Adds or corrects only unambiguous exact-event links from the owner-confirmed Impact catalog. No guessing, scraping, prices, or availability claims. Incomplete catalogs preserve existing links. A run that changes no links publishes only its refreshed per-event audit log (reports/provider-sync), when its outcomes changed. Scheduled auto-merge occurs only after the full in-job validation suite passes; manual apply runs remain review-only." \
+          PR_BODY="Adds or corrects only unambiguous exact-event links from the owner-confirmed Impact catalog. No guessing, scraping, prices, or availability claims. Incomplete catalogs preserve existing links. A run that changes no links publishes only its refreshed per-event audit log (reports/provider-sync), when its outcomes changed. Scheduled auto-merge occurs only after the in-job data checks and the required test-mvp check on the PR head pass; manual apply runs remain review-only." \
           node scripts/open-automation-pr.mjs

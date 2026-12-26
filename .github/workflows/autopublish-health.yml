@@ -21,7 +21,7 @@ concurrency:
 jobs:
   sense:
     runs-on: ubuntu-latest
-    # The in-job suite runs before the token is minted; publication has its own
+    # The in-job checks run before the token is minted; publication has its own
     # 40-minute cap for the 35-minute exact-head check.
     timeout-minutes: 89
     steps:

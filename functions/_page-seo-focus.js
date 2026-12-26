@@ -42,6 +42,13 @@ export const ARTIST_FOCUS_PATHS = new Set([
   "/artists/sombr"
 ]);
 
+// Artist pages whose search description leads with the cheapest listed date
+// instead of the next one (owner-approved test, 2026-12-22; baseline 9 Bing
+// clicks / 309 impressions; review 2027-01-15; revert = empty this set).
+export const ARTIST_CHEAPEST_SNIPPET_PATHS = new Set([
+  "/artists/u2"
+]);
+
 export const PRESALE_FOCUS_PATHS = new Set([
   "/artists/noah-kahan/presale",
   // Batch 2 (20 Nov 2026): each has a Ticketmaster presale window listed now.

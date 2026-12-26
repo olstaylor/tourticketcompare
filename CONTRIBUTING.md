@@ -282,7 +282,7 @@ npm run test:event-local-date                 # shared venue-local date/instant 
 npm run test:event-pages                      # event identity: stable keys, future event paths (in test:mvp)
 npm run test:event-lifecycle                  # cancelled/postponed holds on every surface and /api/out (in test:mvp)
 npm run test:event-page                       # /events/* routing, noindex, lifecycle and parent-card parity and "Show details" links (in test:mvp)
-npm run test:event-indexability               # event-page indexability policy, duplicates, and the frozen 30-key indexing pilot:
+npm run test:event-indexability               # event-page indexability policy, duplicates, the frozen 30-key indexing pilot and the staged batches:
                                               #   robots, events sitemap, llms.txt, parent MusicEvent identity, the real cohort (in test:mvp)
 npm run report:event-routes                   # read-only event route + indexability diagnostic; --json (not a test)
 npm run test:event-indexing-pilot-report      # pilot report: frozen cohort only, drop-outs kept, URL-safe joins, read-only (in test:mvp)

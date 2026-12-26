@@ -205,20 +205,12 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
-      },
-      "ticket-liquidator": {
-        "event_id": "8364097",
-        "url": "https://www.ticketliquidator.com/tickets/8364097/Hannah-Harper-tickets-Sat-Mar-6-2027-The-Pantheon-at-Caesars-Virginia",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPQoGA2gQoH",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362341",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364097/Hannah-Harper-tickets-Sat-Mar-6-2027-The-Pantheon-at-Caesars-Virginia",
     "ticket_limit": 8,
     "genre": "Country",
     "presales": [

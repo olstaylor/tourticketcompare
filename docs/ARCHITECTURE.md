@@ -46,7 +46,7 @@ functions/
   _route-indexability.js     Shared route-usefulness thresholds, publishability test, reasons
   _event-local-date.js       Strict venue-local date/instant resolver (runtime + provider matchers)
   _event-pages.js            Event identity, stable keys, /events/* routing and event-page schema decision
-  _event-indexability.js     Event-page indexability policy and the frozen 30-key indexing pilot
+  _event-indexability.js     Event-page indexability policy, the frozen 30-key indexing pilot and the staged-batch gate (_event-indexing-batches.js)
   _artist-indexability.js    Artist-page index/noindex gate (≥1 upcoming show)
   _artist-content.js         Data-derived editorial content model for artist pages
   _blog.js                   Blog derivation and indexability gates (posts, tags, related)

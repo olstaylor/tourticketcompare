@@ -21,9 +21,9 @@
     },
     {
       "id": "tm-mico-2027-manchester-g5vhz_flmnkjc",
-      "decided_by": "Claude, on the project coordinator's instruction (confirm with Ollie)",
-      "decided_on": "2026-12-11",
-      "reason": "TM returns 404 for the Manchester Academy listing; TM now lists MICO IN:BETWEEN TOUR on 2027-02-01 at the O2 Ritz Manchester under a different ID, but Vivid Seats and StubHub Ireland still name Manchester Academy, so the venue evidence conflicts and it is unproven to be the same show. Keep live with resale links. Recheck by 2026-12-18; if the resale sites move to the O2 Ritz, switch the venue and TM link."
+      "decided_by": "Claude, under Ollie's standing permission to fix wrong rows",
+      "decided_on": "2026-12-26",
+      "reason": "Show moved from Manchester Academy to O2 Ritz Manchester, same date (venue's own listing academymusicgroup.com/o2ritzmanchester/events/mico-tickets-ae1510560, checked 2026-12-26; original tickets stay valid). Venue and TM link updated. The stored Discovery ID is the old listing, which returns 404, and the new listing's Discovery ID is not known."
     }
   ],
   "accepted_changed": [

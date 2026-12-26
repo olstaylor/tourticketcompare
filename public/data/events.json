@@ -215085,22 +215085,22 @@
     "event_name": "MICO",
     "city": "Manchester",
     "country": "Great Britain",
-    "venue": "Manchester Academy",
+    "venue": "O2 Ritz Manchester",
     "datetime_iso": "2027-02-01T19:00:00Z",
     "tour_name": "",
-    "ticketmaster_event_id": "1F006547F78C69AD",
-    "ticketmaster_url": "https://www.ticketmaster.co.uk/mico-manchester-01-02-2027/event/1F006547F78C69AD",
+    "ticketmaster_event_id": "3E006589B8D23E2C",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/mico-inbetween-tour-manchester-01-02-2027/event/3E006589B8D23E2C",
     "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.co.uk/mico-manchester-01-02-2027/event/1F006547F78C69AD",
-    "last_verified_at": "2026-11-07",
+    "source_url": "https://www.ticketmaster.co.uk/mico-inbetween-tour-manchester-01-02-2027/event/3E006589B8D23E2C",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
-        "event_id": "1F006547F78C69AD",
+        "event_id": "3E006589B8D23E2C",
         "discovery_event_id": "G5vHZ_fLMNkJc",
-        "url": "https://www.ticketmaster.co.uk/mico-manchester-01-02-2027/event/1F006547F78C69AD",
+        "url": "https://www.ticketmaster.co.uk/mico-inbetween-tour-manchester-01-02-2027/event/3E006589B8D23E2C",
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
@@ -440001,20 +440001,12 @@
         "verified": true,
         "last_verified_at": "2026-12-25",
         "availability_status": "listed"
-      },
-      "ticket-liquidator": {
-        "event_id": "8364097",
-        "url": "https://www.ticketliquidator.com/tickets/8364097/Hannah-Harper-tickets-Sat-Mar-6-2027-The-Pantheon-at-Caesars-Virginia",
-        "verified": true,
-        "last_verified_at": "2026-12-10",
-        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPQoGA2gQoH",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362341",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364097/Hannah-Harper-tickets-Sat-Mar-6-2027-The-Pantheon-at-Caesars-Virginia",
     "ticket_limit": 8,
     "genre": "Country",
     "presales": [

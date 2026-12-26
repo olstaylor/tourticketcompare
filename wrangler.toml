@@ -54,9 +54,9 @@ TICKPICK_PUBLIC_ENABLED = "false"
 TICKPICK_PRICE_DISPLAY_ENABLED = "false"
 GAMETIME_PUBLIC_ENABLED = "false"
 GAMETIME_PRICE_DISPLAY_ENABLED = "false"
-# Read-only lookup for AI assistants at /api/mcp (functions/_ai-app.js). Keep
-# "false" until the owner confirms the sellers' permission covers AI apps.
-AI_APP_ENABLED = "false"
+# Read-only lookup for AI assistants at /api/mcp (functions/_ai-app.js). On for
+# a trial (owner approval 2026-12-26); no directory listing. Set "false" to stop.
+AI_APP_ENABLED = "true"
 TICKETMASTER_DISCOVERY_COUNTRY = ""
 # Schema-offers exception (SAFE_PUBLISHING_RULES.md, owner-approved 2026-07-22).
 # Site-wide since the harry-styles pilot was verified live (2026-07-22). To

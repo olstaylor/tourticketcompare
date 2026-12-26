@@ -88,7 +88,7 @@ const call = (args, options) => send({ jsonrpc: "2.0", id: 1, method: "tools/cal
 // Off unless switched on, and the shipped config leaves it off.
 assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" }, { environment: env({ AI_APP_ENABLED: "false" }) })).status, 404);
 assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" }, { environment: env({ AI_APP_ENABLED: undefined }) })).status, 404);
-assert.match(await fs.readFile(new URL("../wrangler.toml", import.meta.url), "utf8"), /^AI_APP_ENABLED = "false"$/m);
+assert.match(await fs.readFile(new URL("../wrangler.toml", import.meta.url), "utf8"), /^AI_APP_ENABLED = "true"$/m);
 
 // Protocol.
 const init = await send({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18" } });

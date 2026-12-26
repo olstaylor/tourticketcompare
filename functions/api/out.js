@@ -4352,6 +4352,20 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-forrest-frank",
     redirectUrl: "https://seatgeek.com/forrest-frank-tickets",
     verified: true
+  },
+  "widespread-panic:ticketmaster": {
+    artistSlug: "widespread-panic",
+    provider: "ticketmaster",
+    linkId: "tm-artist-widespread-panic",
+    redirectUrl: "https://www.ticketmaster.com/widespread-panic-tickets/artist/736451",
+    verified: true
+  },
+  "widespread-panic:seatgeek": {
+    artistSlug: "widespread-panic",
+    provider: "seatgeek",
+    linkId: "sg-artist-widespread-panic",
+    redirectUrl: "https://seatgeek.com/widespread-panic-tickets",
+    verified: true
   }
 };
 

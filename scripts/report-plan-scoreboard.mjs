@@ -29,6 +29,7 @@ import { eventLifecycleHeld } from "../functions/_route-indexability.js";
 import { fetchAllActions, impactCredentials, resolveCampaignProviderMap } from "./report-affiliate-performance.mjs";
 import { summarizeImpact } from "./report-funnel-daily.mjs";
 import { assertNoPersonalColumns, assertReadOnlySql, parseWranglerJson } from "./report-commercial-funnel.mjs";
+import { isPublicRun, WITHHELD } from "./lib/public-run.mjs";
 
 const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -608,14 +609,17 @@ async function main(argv) {
   const eventsFile = readJson("events.json");
   const catalog = { artists: Array.isArray(artistsFile) ? artistsFile : artistsFile.artists, events: Array.isArray(eventsFile) ? eventsFile : eventsFile.events };
   const extras = { impact: await readImpact(range), failures: await readFailures() };
-  const body = renderScoreboard(buildScoreboard(parseWranglerJson(stdout, statements), range, new Date(), catalog, extras));
+  const full = renderScoreboard(buildScoreboard(parseWranglerJson(stdout, statements), range, new Date(), catalog, extras));
+  // The issue is always public; the log and summary are public in Actions.
+  const publicBody = ["# Side hustle scoreboard", "", `Checked ${new Date().toISOString().slice(0, 10)}.`, "", WITHHELD].join("\n");
+  const body = isPublicRun() ? publicBody : full;
   const markdownPath = arg("--markdown", "");
   if (markdownPath) writeFileSync(markdownPath, `${body}\n`);
   console.log(body);
   if (!argv.includes("--issue")) return 0;
   const open = await gh("GET", `/issues?state=open&labels=${encodeURIComponent(LABEL)}`);
-  if (open[0]) await gh("PATCH", `/issues/${open[0].number}`, { body });
-  else await gh("POST", "/issues", { title: "Side hustle scoreboard", body, labels: [LABEL] });
+  if (open[0]) await gh("PATCH", `/issues/${open[0].number}`, { body: publicBody });
+  else await gh("POST", "/issues", { title: "Side hustle scoreboard", body: publicBody, labels: [LABEL] });
   console.log(`Scoreboard issue ${open[0] ? `#${open[0].number} updated` : "created"}.`);
   return 0;
 }

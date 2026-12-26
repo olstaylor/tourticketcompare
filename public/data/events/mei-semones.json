@@ -1350,7 +1350,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAef7K",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAef7K",
     "seatgeek_url": "https://seatgeek.com/mei-semones-tickets/columbus-ohio-ace-of-cups-2027-05-07-7-pm/concert/18863054",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mei-semones-tickets-columbus-ace-of-cups-5-7-2027/production/7635737",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAef7K",
     "last_verified_at": "2026-11-07",
@@ -1372,11 +1372,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7635737,
+        "url": "https://www.vividseats.com/mei-semones-tickets-columbus-ace-of-cups-5-7-2027/production/7635737",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

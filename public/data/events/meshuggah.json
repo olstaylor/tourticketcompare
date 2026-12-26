@@ -2706,7 +2706,7 @@
     "ticketmaster_event_id": "3500655D036AE3B9",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/meshuggah-the-fortyyear-anomaly-manchester-29-10-2027/event/3500655D036AE3B9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/meshuggah-tickets-manchester-the-warehouse-aviva-studios-10-29-2027/production/7801521",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/meshuggah-the-fortyyear-anomaly-manchester-29-10-2027/event/3500655D036AE3B9",
     "last_verified_at": "2026-11-07",
@@ -2728,11 +2728,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7801521,
+        "url": "https://www.vividseats.com/meshuggah-tickets-manchester-the-warehouse-aviva-studios-10-29-2027/production/7801521",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

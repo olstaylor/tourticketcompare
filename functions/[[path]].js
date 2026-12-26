@@ -6616,7 +6616,10 @@ export async function loadEmbedArtistChoices(env) {
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
 }
 
-export async function loadEmbedPrices(env, artistSlug) {
+// `pick` chooses which upcoming dates get a price lookup (default: the first
+// EMBED_PRICE_LOOKUP_SHOWS), so a caller asking about one city reads only that
+// city's rows. It is given every upcoming date and is still capped here.
+export async function loadEmbedPrices(env, artistSlug, { pick = (shows) => shows } = {}) {
   const slug = slugify(artistSlug);
   if (!slug) return null;
   const [catalog, artistsMeta] = await Promise.all([loadCatalog(env), loadArtistsMeta(env)]);
@@ -6628,7 +6631,7 @@ export async function loadEmbedPrices(env, artistSlug) {
   const events = await loadArtistEvents(env, slug);
   const all = futureShowsForArtist(events, slug);
   out.totalDates = all.length;
-  const candidates = all.slice(0, EMBED_PRICE_LOOKUP_SHOWS);
+  const candidates = pick(all).slice(0, EMBED_PRICE_LOOKUP_SHOWS);
   const priced = await attachApprovedMarketplacePrices(candidates, env);
   const availability = {
     seatGeekAvailable: isSeatGeekConfigured(env),
@@ -6642,7 +6645,7 @@ export async function loadEmbedPrices(env, artistSlug) {
     wasChecked: pricesWereChecked
   });
   out.rows = answer.rows;
-  out.shows = priced.map((show) => ({ id: String(show.id || ""), city: String(show.city || ""), venue: String(show.venue || "") }));
+  out.shows = priced.map((show) => ({ id: String(show.id || ""), city: String(show.city || ""), venue: String(show.venue || ""), country: String(show.country || ""), anchor: showAnchorId(show) }));
   return out;
 }
 

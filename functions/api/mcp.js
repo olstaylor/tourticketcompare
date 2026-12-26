@@ -1,0 +1,66 @@
+// POST /api/mcp[?app=chatgpt|claude|gemini]
+//   Model Context Protocol server (Streamable HTTP, stateless, JSON replies)
+//   with one read-only tool: listed prices for a few big tours.
+//
+// Off unless AI_APP_ENABLED = "true" (wrangler.toml): it answers 404, so merging
+// this does not put prices inside any assistant. Before switching it on, the
+// sellers' permission must cover AI apps.
+//
+// No sign-in, cookies or logging: it returns only what the public artist pages
+// show. Prices come through loadEmbedPrices, i.e. the artist page's own gate:
+// one cached-price read and one price-check read per uncached lookup, limited
+// to the dates returned. A good answer is kept for 15 minutes per tour and city.
+
+import { loadEmbedPrices } from "../[[path]].js";
+import { AI_APP_MAX_DATES, handleMessage, showInCity } from "../_ai-app.js";
+
+const MAX_BODY_CHARS = 8192;
+const CACHE_SECONDS = 900;
+const HEADERS = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff" };
+
+const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: HEADERS });
+const off = (env) => String(env?.AI_APP_ENABLED || "").trim().toLowerCase() !== "true";
+
+async function loadTour(context, artist, city) {
+  const cache = globalThis.caches?.default;
+  const key = new Request(`${new URL(context.request.url).origin}/api/mcp/cache/${artist}/${encodeURIComponent(city.toLowerCase())}`);
+  const hit = cache ? await cache.match(key) : null;
+  if (hit) return hit.json();
+
+  let matchedDates = 0;
+  let cities = [];
+  const data = await loadEmbedPrices(context.env, artist, {
+    pick: (shows) => {
+      const matched = city ? shows.filter((show) => showInCity(show, city)) : shows;
+      matchedDates = matched.length;
+      cities = [...new Set(shows.map((show) => String(show.city || "").trim()).filter(Boolean))];
+      return matched.slice(0, AI_APP_MAX_DATES);
+    }
+  });
+  if (!data) return null;
+  const tour = { ...data, matchedDates, cities };
+  // Never keep a failed price read, and do not let made-up city names fill the cache.
+  if (cache && matchedDates && tour.rows.every((row) => row.checked)) {
+    const stored = new Response(JSON.stringify(tour), { headers: { "Content-Type": "application/json", "Cache-Control": `public, max-age=${CACHE_SECONDS}` } });
+    context.waitUntil?.(cache.put(key, stored));
+  }
+  return tour;
+}
+
+export async function onRequest(context) {
+  const { request, env } = context;
+  if (off(env)) return reply({ error: "Not found." }, 404);
+  // No server-initiated stream or session, so only POST is offered.
+  if (request.method !== "POST") return new Response(null, { status: 405, headers: { ...HEADERS, Allow: "POST" } });
+  const body = await request.text();
+  if (body.length > MAX_BODY_CHARS) return reply({ jsonrpc: "2.0", id: null, error: { code: -32600, message: "Request too large." } }, 413);
+  let message;
+  try {
+    message = JSON.parse(body);
+  } catch {
+    return reply({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error." } }, 400);
+  }
+  const app = String(new URL(request.url).searchParams.get("app") || "").toLowerCase();
+  const answer = await handleMessage(message, { app, load: (artist, city) => loadTour(context, artist, city) });
+  return answer ? reply(answer) : new Response(null, { status: 202, headers: HEADERS });
+}

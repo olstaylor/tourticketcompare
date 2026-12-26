@@ -110,6 +110,7 @@ export const STEPS = [
   { id: "test:upcoming-shows",                    lane: "quick",  run: "npm run test:upcoming-shows" },
   { id: "test:selling-soon",                      lane: "quick",  run: "npm run test:selling-soon" },
   { id: "test:embed",                             lane: "quick",  run: "npm run test:embed" },
+  { id: "test:ai-app",                            lane: "quick",  run: "npm run test:ai-app" },
   { id: "artists:requests:check",                 lane: "quick",  run: "npm run artists:requests:check" },
   { id: "artists:watchlist:check",                lane: "quick",  run: "npm run artists:watchlist:check" },
   { id: "test:event-price-low",                   lane: "units",  run: "npm run test:event-price-low" },

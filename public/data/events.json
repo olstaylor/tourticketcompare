@@ -153616,7 +153616,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-grand-rapids-glc-live-at-20-monroe-1-22-2027/production/7564976",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-grand-rapids-michigan-01-22-2027/event/08006528AF5E461E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -153669,11 +153669,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268806",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268806/Dylan-Scott-tickets-Fri-Jan-22-2027-GLC-Live-at-20-Monroe",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T14:00:00Z",
-        "end": "2026-12-26T03:00:00Z"
-      },
       {
         "name": "VIP Package Public Onsale",
         "start": "2026-09-25T14:00:00Z",
@@ -252558,7 +252553,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-1-1-2027/production/7411796",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-01-01-2027/event/170064FFDB468CD7",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -252622,13 +252617,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62ThoIS9",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-26T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8194446/Backstreet-Boys-tickets-Fri-Jan-1-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-1-2027/event/107484116",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8194446",
@@ -347875,7 +347863,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-sacramento-channel-24-1-1-2027--concerts-country-and-folk/production/7382436",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-sacramento-california-01-01-2027/event/1C0064FCA5ECBFBE",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -347944,13 +347932,6 @@
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-26T06:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Rock",
@@ -359402,7 +359383,7 @@
     "vividseats_url": "https://www.vividseats.com/the-avett-brothers-tickets-asheville-harrahs-cherokee-center-asheville-12-31-2026/production/7540521",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-avett-brothers-asheville-north-carolina-12-31-2026/event/2D00652425E3F382",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -359454,13 +359435,6 @@
     "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-26T05:00:00Z"
-      }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8270729",
     "genre": "Folk",
@@ -401521,7 +401495,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-toronto-scotiabank-arena-4-1-2027/production/7833319",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/marc-anthony-the-last-dance-toronto-ontario-04-01-2027/event/1000654ED0A53608",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -401567,11 +401541,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T15:00:00Z",
         "end": "2027-03-25T21:00:00Z"
-      },
-      {
-        "name": "Christmas Promotion",
-        "start": "2026-12-21T04:59:00Z",
-        "end": "2026-12-26T04:58:00Z"
       },
       {
         "name": "New Year’s Promotion",
@@ -402253,7 +402222,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-san-antonio-frost-bank-center-4-29-2027--concerts-latin-music/production/7842721",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/marc-anthony-the-last-dance-san-antonio-texas-04-29-2027/event/3A00654ED39BFDB7",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -402320,11 +402289,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T16:00:00Z",
         "end": "2027-04-22T22:00:00Z"
-      },
-      {
-        "name": "30% Off Christmas Promotion",
-        "start": "2026-12-21T16:00:00Z",
-        "end": "2026-12-26T05:59:00Z"
       },
       {
         "name": "30% Off New Year's Promotion",
@@ -505395,7 +505359,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-raleigh-carter-finley-stadium-6-9-2027--concerts-pop/production/7979513",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzjf",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -505438,7 +505402,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzjf",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404378"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404378",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax",
@@ -505456,7 +505421,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-philadelphia-citizens-bank-park-6-11-2027--concerts-pop/production/7979519",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-philadelphia-pennsylvania-06-11-2027/event/02006586C995927E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505507,7 +505472,19 @@
     "timezone": "America/Detroit",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404379",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-philadelphia-tickets-6-11-2027/event/107689957"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-philadelphia-tickets-6-11-2027/event/107689957",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-06-04T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube",
@@ -505525,7 +505502,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-pittsburgh-pnc-park-6-15-2027--concerts-pop/production/7979523",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-pittsburgh-pennsylvania-06-15-2027/event/160065889C5F6602",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505568,7 +505545,18 @@
     "ticketmaster_discovery_event_id": "1kAOvPxaGAG9Ube",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404380"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404380",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-06-08T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-washington-z7r9jz1aaavqi",
@@ -505586,7 +505574,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-washington-dc-nationals-park-6-18-2027--concerts-pop/production/7979525",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqI",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -505637,7 +505625,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404381",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-washington-tickets-6-18-2027/event/107689952"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-washington-tickets-6-18-2027/event/107689952",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn",
@@ -505655,7 +505644,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-louisville-ln-federal-credit-union-stadium-6-21-2027--concerts-pop/production/7979527",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-louisville-kentucky-06-21-2027/event/16006584ED7D28EA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505698,7 +505687,18 @@
     "ticketmaster_discovery_event_id": "1ApZkp7GkdcL3Nn",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404382"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404382",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-06-14T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2",
@@ -505716,7 +505716,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-detroit-fifth-third-park---mi-6-23-2027/production/7979403",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-detroit-michigan-06-23-2027/event/08006583E44F864F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505759,7 +505759,19 @@
     "ticketmaster_discovery_event_id": "vv1AFZkpdGkd0Kz_2",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404384"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404384",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-06-16T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-nashville-z7r9jz1aaavqt",
@@ -505777,7 +505789,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqt",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -505820,7 +505832,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqt",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404385"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404385",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj",
@@ -505838,7 +505851,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-birmingham-protective-stadium-7-7-2027--concerts-pop/production/7979469",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-birmingham-alabama-07-07-2027/event/20006583EE95645C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505881,7 +505894,39 @@
     "ticketmaster_discovery_event_id": "1AOZkpdGkdmPpoj",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404386"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404386",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "AISLE SEATING",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2027-07-08T02:00:00Z"
+      },
+      {
+        "name": "SIDE VIEW",
+        "start": "2026-12-09T16:00:00Z",
+        "end": "2027-07-08T02:00:00Z"
+      },
+      {
+        "name": "OBSTRUCTED VIEW",
+        "start": "2026-12-10T16:20:00Z",
+        "end": "2027-07-08T02:00:00Z"
+      },
+      {
+        "name": "SINGLE SEAT",
+        "start": "2026-12-10T17:00:00Z",
+        "end": "2027-07-08T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-06-30T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-tampa-vvg1vz_9dxoway",
@@ -505899,7 +505944,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-tampa-raymond-james-stadium-7-9-2027/production/7979437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-tampa-florida-07-09-2027/event/0D00657EE283D270",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -505950,7 +505995,18 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404387",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-tampa-tickets-7-9-2027/event/107691409"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-tampa-tickets-7-9-2027/event/107691409",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-02T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-miami-vvg1vz_bgl7bw-",
@@ -505968,7 +506024,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-miami-loandepot-park-7-11-2027--concerts-pop/production/7979471",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-miami-florida-07-11-2027/event/0D0065832B13AF61",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506019,7 +506075,23 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404388",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-miami-tickets-7-11-2027/event/107691405"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-miami-tickets-7-11-2027/event/107691405",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-06T21:00:00Z"
+      },
+      {
+        "name": "Side View",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-12T01:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y",
@@ -506037,7 +506109,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-atlanta-truist-park-7-14-2027--concerts-pop/production/7979533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-atlanta-georgia-07-14-2027/event/0E006584AA4A8430",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506088,7 +506160,19 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404389",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-atlanta-tickets-7-14-2027/event/107689935"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-atlanta-tickets-7-14-2027/event/107689935",
+    "organizer_names": [
+      "MLB REGULAR SEASON"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-07T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-norman-z7r9jz1aaavqy",
@@ -506106,7 +506190,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-norman-oklahoma-memorial-stadium-7-16-2027--concerts-pop/production/7979535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqY",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -506149,7 +506233,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqY",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404390"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404390",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug",
@@ -506167,7 +506252,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-ames-midamerican-energy-field-at-jack-trice-stadium-7-18-2027/production/7979461",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-ames-iowa-07-18-2027/event/0600658397637CCB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506210,7 +506295,18 @@
     "ticketmaster_discovery_event_id": "vv1FbZ_bC9bMZduuG",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404391"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404391",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsalae",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-07-11T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-fayetteville-g5viz_b8hn51i",
@@ -506228,7 +506324,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-fayetteville-arkansas-07-23-2027/event/1B0065843C8CB2AC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506271,7 +506367,18 @@
     "ticketmaster_discovery_event_id": "G5viZ_b8HN51i",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404392"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404392",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-07-15T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg",
@@ -506289,7 +506396,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-columbus-ohio-stadium-7-25-2027--concerts-pop/production/7979473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-columbus-ohio-07-25-2027/event/05006583DF50BACC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506340,7 +506447,18 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404393",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-columbus-tickets-7-25-2027/event/107691403"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-columbus-tickets-7-25-2027/event/107691403",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-07-18T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-chicago-z7r9jz1aaavqs",
@@ -506358,7 +506476,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-chicago-wrigley-field-7-27-2027--concerts-pop/production/7979539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqs",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -506409,7 +506527,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404394",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-chicago-tickets-7-27-2027/event/107689931"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-chicago-tickets-7-27-2027/event/107689931",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr",
@@ -506427,7 +506546,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-milwaukee-american-family-field-7-29-2027--concerts-pop/production/7979543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-milwaukee-wisconsin-07-29-2027/event/07006586F80068DE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506470,7 +506589,19 @@
     "ticketmaster_discovery_event_id": "vv1A6ZkpkGkdzZkNr",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404395"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404395",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-07-22T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc",
@@ -506488,7 +506619,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-minneapolis-target-field-7-31-2027--concerts-pop/production/7979547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-minneapolis-minnesota-07-31-2027/event/060065843E2C1A8E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506531,7 +506662,18 @@
     "ticketmaster_discovery_event_id": "vv1kvOvP-dGAC5vnC",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404396"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404396",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-07-24T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq",
@@ -506549,7 +506691,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506592,7 +506734,19 @@
     "ticketmaster_discovery_event_id": "vv1AkZkpkGkdhQGSq",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404397"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404397",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-07-26T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-arlington-z7r9jz1aaavqw",
@@ -506610,7 +506764,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqw",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -506661,7 +506815,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404398",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-arlington-tickets-8-6-2027/event/107689937"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-arlington-tickets-8-6-2027/event/107689937",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw",
@@ -506679,7 +506834,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-san-antonio-alamodome-8-8-2027--concerts-pop/production/7979475",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-antonio-texas-08-08-2027/event/3A006582DC00897D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506730,7 +506885,16 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404399",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-antonio-tickets-8-8-2027/event/107691413"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-antonio-tickets-8-8-2027/event/107691413",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-08-02T03:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1",
@@ -506748,7 +506912,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-indianapolis-lucas-oil-stadium-8-22-2027--concerts-pop/production/7979477",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-indianapolis-indiana-08-22-2027/event/0500658349495E79",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506799,7 +506963,16 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404400",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-indianapolis-tickets-8-22-2027/event/107691406"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-indianapolis-tickets-8-22-2027/event/107691406",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-08-15T21:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i",
@@ -506817,7 +506990,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-kansas-city-kauffman-stadium-8-26-2027--concerts-pop/production/7979553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-kansas-city-missouri-08-26-2027/event/06006588BB749568",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506860,7 +507033,18 @@
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkeDqa4I",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404401"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404401",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-08-19T22:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-denver-g5vzz_bcnsadv",
@@ -506878,7 +507062,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-denver-coors-field-8-28-2027--concerts-pop/production/7979479",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-denver-colorado-08-28-2027/event/1E006583A3CC5EC1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -506921,7 +507105,16 @@
     "ticketmaster_discovery_event_id": "G5vzZ_bCNSADv",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404402"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404402",
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-08-21T23:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-portland-z7r9jz1aaavqs",
@@ -506939,7 +507132,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-portland-providence-park-9-1-2027--concerts-pop/production/7979573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqS",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -506990,7 +507183,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404403",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-portland-tickets-9-1-2027/event/107689958"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-portland-tickets-9-1-2027/event/107689958",
+    "genre": "Pop"
   },
   {
     "id": "tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc",
@@ -507008,7 +507202,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-salt-lake-city-rice-eccles-stadium-9-3-2027--concerts-pop/production/7979575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-salt-lake-city-utah-09-03-2027/event/1E006582EDC2B1AD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507059,7 +507253,19 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404404",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-salt-lake-city-tickets-9-3-2027/event/107689960"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-salt-lake-city-tickets-9-3-2027/event/107689960",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-08-27T23:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-boise-g5vzz_bg36ztc",
@@ -507077,7 +507283,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-boise-albertsons-stadium-9-5-2027--concerts-pop/production/7979481",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-boise-idaho-09-05-2027/event/1E006583121C0FED",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507120,7 +507326,18 @@
     "ticketmaster_discovery_event_id": "G5vzZ_bG36ZTc",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404405"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404405",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-08-29T23:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3",
@@ -507138,7 +507355,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-seattle-t-mobile-park-9-8-2027/production/7979491",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-seattle-washington-09-08-2027/event/0F00657EB3485612",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507181,7 +507398,15 @@
     "ticketmaster_discovery_event_id": "vvG1HZ_9BS3Ab3",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404406"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404406",
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-09-02T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei",
@@ -507199,7 +507424,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-san-diego-petco-park-9-12-2027--concerts-pop/production/7979579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-diego-california-09-12-2027/event/0A006587C03089E8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507250,7 +507475,19 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404407",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-diego-tickets-9-12-2027/event/107689951"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-san-diego-tickets-9-12-2027/event/107689951",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-09-06T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk",
@@ -507268,7 +507505,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-anaheim-california-09-16-2027/event/09006588B1A58793",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507319,7 +507556,19 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404408",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-anaheim-tickets-9-16-2027/event/107691426"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-anaheim-tickets-9-16-2027/event/107691426",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T18:00:00Z",
+        "end": "2027-06-16T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5",
@@ -507337,7 +507586,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-phoenix-chase-field-9-18-2027--concerts-pop/production/7979503",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-phoenix-arizona-09-18-2027/event/190065828B79280B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507388,7 +507637,18 @@
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404411",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-phoenix-tickets-9-18-2027/event/107691435"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-phoenix-tickets-9-18-2027/event/107691435",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T17:00:00Z",
+        "end": "2027-09-12T00:00:00Z"
+      }
+    ]
   },
   {
     "id": "tm-forrest-frank-2027-houston-g5diz_blwobwd",
@@ -507406,7 +507666,7 @@
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-houston-daikin-park-9-24-2027--concerts-pop/production/7979585",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-houston-texas-09-24-2027/event/3A006587FD458F7B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507457,6 +507717,17 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404412",
-    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-houston-tickets-9-24-2027/event/107689959"
+    "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-houston-tickets-9-24-2027/event/107689959",
+    "organizer_names": [
+      "TRANSPARENT PRODUCTIONS"
+    ],
+    "genre": "Pop",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-09-17T22:00:00Z"
+      }
+    ]
   }
 ]

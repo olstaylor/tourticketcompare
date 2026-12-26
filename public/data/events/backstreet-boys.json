@@ -285,7 +285,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-1-1-2027/production/7411796",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-01-01-2027/event/170064FFDB468CD7",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -349,13 +349,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62ThoIS9",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-26T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8194446/Backstreet-Boys-tickets-Fri-Jan-1-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-1-2027/event/107484116",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8194446",

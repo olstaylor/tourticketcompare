@@ -79,7 +79,7 @@ Avoid buying from strangers on social media or by bank transfer. Payment methods
 3. If transfers are allowed, compare the same seats on one or two resale marketplaces on the checkout total.
 4. Set a ceiling you would pay, and check back near the show if nothing fits it.
 
-Tour Ticket Compare lists each upcoming date with its checked links to Ticketmaster and resale sites. Ticketmaster links are plain links; resale sites may pay the site a commission, which does not change your price.
+To see resale prices for a show that has sold out, open the price page for [Harry Styles](/artists/harry-styles/ticket-prices), [Gracie Abrams](/artists/gracie-abrams/ticket-prices) or [Lizzy McAlpine](/artists/lizzy-mcalpine/ticket-prices): each lists every date with the lowest price a site has listed for it, and when that was checked. Ticketmaster links are plain links; resale sites may pay the site a commission, which does not change your price.
 
 ## FAQ
 

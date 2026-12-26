@@ -3,8 +3,8 @@
   "note": "Content fingerprints for static routes. content_updated_at advances only when content_hash changes, so a published \"Updated\" date never moves without the copy moving. Do not hand-edit; run `npm run content:provenance`.",
   "routes": {
     "/guides/how-to-compare-concert-ticket-prices": {
-      "content_hash": "8e2706f7bb85d896",
-      "content_updated_at": "2026-12-17",
+      "content_hash": "7006829b2e1e7e84",
+      "content_updated_at": "2026-12-26",
       "fingerprint_scheme": 2
     },
     "/guides/vivid-seats-vs-ticketmaster": {
@@ -128,8 +128,8 @@
       "fingerprint_scheme": 2
     },
     "/guides/no-tickets-left-on-ticketmaster": {
-      "content_hash": "693e555682ad1fb2",
-      "content_updated_at": "2026-11-20",
+      "content_hash": "00c4de7f4a2693c5",
+      "content_updated_at": "2026-12-26",
       "fingerprint_scheme": 2
     },
     "/guides/stubhub-international-explained": {

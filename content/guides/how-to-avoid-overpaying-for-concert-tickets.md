@@ -142,6 +142,8 @@ Nobody can tell you what a particular ticket will cost next week, and this guide
 
 Waiting can turn up different options. It can also leave fewer seats, tighter delivery windows and different prices from sellers.
 
+TourTicketCompare's own record shows why neither waiting nor rushing is a rule. Across 1,177 US concerts tracked between late July and mid-December 2026, the lowest listed resale price the day before the show was lower than a week earlier at 57% of them and higher at 34%. These are listed prices, not checkout totals, and the [final-week study](/blog/do-concert-ticket-prices-drop-in-the-last-week) gives the sample, the sites and the limits.
+
 ## FAQ
 
 **What's the easiest way to find cheap concert tickets?**

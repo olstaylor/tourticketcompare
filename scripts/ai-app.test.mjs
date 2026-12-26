@@ -161,6 +161,21 @@ assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" })).status, 429
 Date.now = () => NOW_MS + 180000;
 assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" })).status, 200);
 
+// A cached answer never outlives its first price, even if the cache still holds it.
+const store = new Map();
+globalThis.caches = { default: {
+  match: async (key) => store.get(key.url)?.clone(),
+  put: async (key, response) => { store.set(key.url, response); }
+} };
+const expiry = Date.parse("2026-08-10T09:00:00Z");
+Date.now = () => expiry - 60000;
+const before = (await call({ artist: SLUG, city: "Boston" })).body.result.structuredContent;
+assert.equal(before.dates[0].prices.length, 1);
+assert.match([...store.values()][0].headers.get("Cache-Control"), /max-age=60$/);
+Date.now = () => expiry + 60000;
+assert.deepEqual((await call({ artist: SLUG, city: "Boston" })).body.result.structuredContent.dates[0].prices, []);
+delete globalThis.caches;
+
 // The privacy page mentions the lookup only when it is on.
 const { onRequest: page } = await import("../functions/_middleware.js");
 assets.set("/index.html", await read("index.html"));

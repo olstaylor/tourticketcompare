@@ -15,7 +15,8 @@
 // per visitor: an assistant's calls arrive from its own few addresses.
 // Database-backed lookups are capped lower than requests. Prices come through loadEmbedPrices, i.e. the artist page's own gate:
 // one cached-price read and one price-check read per uncached lookup, limited
-// to the dates returned. A good answer is kept for 15 minutes per tour and city.
+// to the dates returned. A good answer is kept for up to 15 minutes per tour and city,
+// never past the moment its first price expires.
 
 import { loadEmbedPrices } from "../[[path]].js";
 import { AI_APP_MAX_DATES, handleMessage, showInCity } from "../_ai-app.js";
@@ -47,7 +48,10 @@ async function loadTour(context, artist, city) {
   const cache = globalThis.caches?.default;
   const key = new Request(`${new URL(context.request.url).origin}/api/mcp/cache/${artist}/${encodeURIComponent(city.toLowerCase())}`);
   const hit = cache ? await cache.match(key) : null;
-  if (hit) return hit.json();
+  if (hit) {
+    const kept = await hit.json();
+    if (!(kept.pricesExpireAt <= Date.now())) return kept;
+  }
   // Only answers that are not already cached reach the database.
   if (!allowLookup()) throw new Error("lookup rate limit");
 
@@ -64,8 +68,9 @@ async function loadTour(context, artist, city) {
   if (!data) return null;
   const tour = { ...data, matchedDates, cities };
   // Never keep a failed price read, and do not let made-up city names fill the cache.
-  if (cache && matchedDates && tour.rows.every((row) => row.checked)) {
-    const stored = new Response(JSON.stringify(tour), { headers: { "Content-Type": "application/json", "Cache-Control": `public, max-age=${CACHE_SECONDS}` } });
+  const seconds = Math.min(CACHE_SECONDS, Math.floor(((tour.pricesExpireAt ?? Infinity) - Date.now()) / 1000));
+  if (cache && matchedDates && seconds > 0 && tour.rows.every((row) => row.checked)) {
+    const stored = new Response(JSON.stringify(tour), { headers: { "Content-Type": "application/json", "Cache-Control": `public, max-age=${seconds}` } });
     context.waitUntil?.(cache.put(key, stored));
   }
   return tour;

@@ -6645,6 +6645,9 @@ export async function loadEmbedPrices(env, artistSlug, { pick = (shows) => shows
     wasChecked: pricesWereChecked
   });
   out.rows = answer.rows;
+  // When the first of these prices stops being current, so a cache can stop there.
+  const expiries = priced.flatMap((show) => (show.prices || []).filter((p) => p?.status === "ok").map((p) => Date.parse(p.expiresAt))).filter(Number.isFinite);
+  if (expiries.length) out.pricesExpireAt = Math.min(...expiries);
   out.shows = priced.map((show) => ({ id: String(show.id || ""), city: String(show.city || ""), venue: String(show.venue || ""), country: String(show.country || ""), anchor: showAnchorId(show) }));
   return out;
 }

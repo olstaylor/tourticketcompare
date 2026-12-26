@@ -43,7 +43,7 @@ async function feedHandler({ request, env }) {
     const indexable = metas
       .filter((a) => a && (!artistSlug || slugOf(a.slug) === artistSlug) && !demoted.has(slugOf(a.slug)) && artistPageIndexable(a, events, slugOf(a.slug)))
       .map((a) => slugOf(a.slug));
-    const rows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB).catch(() => []);
+    const rows = await fetchPriceMoverRows(env?.DEMAND_DB || env?.DB, Date.now(), artistSlug).catch(() => []);
     entries = priceDropEntries(rows, events, catalog, indexable);
   } else {
     entries = onSaleEntries(events.filter((e) => !demoted.has(slugOf(e?.artist_slug))));
@@ -55,7 +55,7 @@ async function feedHandler({ request, env }) {
   const xml = renderAtom({
     origin,
     selfPath,
-    title: kind === "price-drops" ? `${who}Ticket price drops | TourTicketCompare` : `${who}Concert on-sales | TourTicketCompare`,
+    title: kind === "price-drops" ? `${who}Ticket price drops | Tour Ticket Compare` : `${who}Concert on-sales | Tour Ticket Compare`,
     subtitle:
       kind === "price-drops"
         ? "Shows where one ticket site's lowest listed price fell over the last week, with both dated prices. Not a forecast or a checkout total."

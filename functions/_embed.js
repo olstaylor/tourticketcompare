@@ -4,10 +4,12 @@
 // (functions/[[path]].js), which reuse the artist page's own price gate.
 //
 // Rules this widget keeps, deliberately:
-//   * Links go to TourTicketCompare pages only. Never /api/out or any seller URL.
+//   * Links go to Tour Ticket Compare pages only. Never /api/out or any seller URL.
 //   * Every price is a cached, per-seller snapshot for one date, printed with its
 //     seller, currency and check time. Dates are never compared with each other.
 //   * No price -> the row says so. Nothing is estimated or filled in.
+
+import { beforeFeesSuffix } from "./_price-wording.js";
 
 const CANONICAL_ORIGIN = "https://tourticketcompare.com";
 export const EMBED_DEFAULT_LIMIT = 5;
@@ -95,21 +97,21 @@ export function renderEmbedHtml({ artist, entries, totalDates, theme, src }) {
   const items = entries.map(({ row, place }) => {
     const when = dateLabel(row.datetimeISO, row.timezone);
     if (!row.lowest) {
-      return `<li><div class="d">${escapeEmbed(when)}</div><div class="p">${escapeEmbed(place)}</div><div class="s">No listed price yet. Check the dates on TourTicketCompare.</div></li>`;
+      return `<li><div class="d">${escapeEmbed(when)}</div><div class="p">${escapeEmbed(place)}</div><div class="s">No listed price yet. Check the dates on Tour Ticket Compare.</div></li>`;
     }
     for (const lane of row.lanes) latest = Math.max(latest, Date.parse(lane.fetchedAt) || 0);
     const low = row.lowest;
     const sellers = row.lanes
-      .map((lane) => `${escapeEmbed(lane.name)} ${escapeEmbed(money(lane.price, lane.currency))}`)
+      .map((lane) => `${escapeEmbed(lane.name)} ${escapeEmbed(money(lane.price, lane.currency))}${escapeEmbed(beforeFeesSuffix(lane.provider))}`)
       .join(" · ");
-    return `<li><div class="d">${escapeEmbed(when)} <span class="p">· ${escapeEmbed(place)}</span></div><div class="lo">Lowest listed: ${escapeEmbed(money(low.price, low.currency))} <span class="p">on ${escapeEmbed(low.name)}</span></div><div class="s">${sellers}</div></li>`;
+    return `<li><div class="d">${escapeEmbed(when)} <span class="p">· ${escapeEmbed(place)}</span></div><div class="lo">Lowest listed: ${escapeEmbed(money(low.price, low.currency))} <span class="p">on ${escapeEmbed(low.name)}${escapeEmbed(beforeFeesSuffix(low.provider))}</span></div><div class="s">${sellers}</div></li>`;
   }).join("");
   const checked = latest ? `Prices checked ${escapeEmbed(checkedLabel(new Date(latest).toISOString()))}.` : "";
   const body = items
     ? `<ul>${items}</ul>`
     : `<p class="p">No upcoming dates are listed right now.</p>`;
   const more = totalDates > entries.length ? `See all ${totalDates} dates` : "See every date and ticket site";
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${escapeEmbed(artist.name)} ticket prices</title><style>${STYLE}</style></head><body class="${theme === "dark" ? "dark" : ""}"><h1>${escapeEmbed(artist.name)} ticket prices</h1>${body}<a class="cta" href="${escapeEmbed(href)}" target="_blank" rel="noopener">${escapeEmbed(more)} on TourTicketCompare</a><p class="f">${checked} Cached resale listings per date, not face value; fees may be added at checkout. Each price is for one date and is never compared with another date.</p></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${escapeEmbed(artist.name)} ticket prices</title><style>${STYLE}</style></head><body class="${theme === "dark" ? "dark" : ""}"><h1>${escapeEmbed(artist.name)} ticket prices</h1>${body}<a class="cta" href="${escapeEmbed(href)}" target="_blank" rel="noopener">${escapeEmbed(more)} on Tour Ticket Compare</a><p class="f">${checked} Cached resale listings per date, not face value; fees may be added at checkout. Each price is for one date and is never compared with another date.</p></body></html>`;
 }
 
 /**
@@ -120,7 +122,7 @@ export function embedSnippet({ artist, limit, theme, src }) {
   const q = `artist=${encodeURIComponent(artist.slug)}&limit=${limit}&theme=${theme}${src ? `&src=${encodeURIComponent(src)}` : ""}`;
   const height = 170 + ROW_PX * limit;
   return `<iframe src="${CANONICAL_ORIGIN}/api/embed?${q}" title="${escapeEmbed(artist.name)} ticket prices" width="100%" height="${height}" style="border:0;max-width:480px" loading="lazy"></iframe>
-<p style="font-size:12px">Prices by <a href="${escapeEmbed(artistLink(artist.slug, src))}">TourTicketCompare</a></p>`;
+<p style="font-size:12px">Prices by <a href="${escapeEmbed(artistLink(artist.slug, src))}">Tour Ticket Compare</a></p>`;
 }
 
 /**
@@ -144,7 +146,7 @@ const BUILDER_STYLE = `${STYLE}body{max-width:720px;margin:0 auto;padding:20px}t
  * @param {{slug:string,name:string}[]} choices
  */
 export function renderPickerHtml(choices) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Free ticket price widget for your site</title><style>${BUILDER_STYLE}</style></head><body><h1>Free ticket price widget for fan sites, blogs and Discords</h1><p>Show an artist's next tour dates with the lowest listed price on each ticket site and the time it was checked. Pick an artist, copy the code and paste it into your page. It updates itself, has no script and is free to use. Please keep the credit link under it.</p>${settingsForm(choices, { limit: EMBED_DEFAULT_LIMIT, theme: "light", src: "" })}<p class="f">Prices are cached resale listings, not face value, and are not a checkout total. Widget links go to TourTicketCompare. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Free ticket price widget for your site</title><style>${BUILDER_STYLE}</style></head><body><h1>Free ticket price widget for fan sites, blogs and Discords</h1><p>Show an artist's next tour dates with the lowest listed price on each ticket site and the time it was checked. Pick an artist, copy the code and paste it into your page. It updates itself, has no script and is free to use. Please keep the credit link under it.</p>${settingsForm(choices, { limit: EMBED_DEFAULT_LIMIT, theme: "light", src: "" })}<p class="f">Prices are cached resale listings, not face value, and are not a checkout total. Widget links go to Tour Ticket Compare. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p></body></html>`;
 }
 
 /**
@@ -154,5 +156,5 @@ export function renderPickerHtml(choices) {
 export function renderBuilderHtml({ artist, limit, theme, src, nonce, choices = [] }) {
   const snippet = embedSnippet({ artist, limit, theme, src });
   const previewSrc = `/api/embed?artist=${encodeURIComponent(artist.slug)}&limit=${limit}&theme=${theme}${src ? `&src=${encodeURIComponent(src)}` : ""}`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Embed ${escapeEmbed(artist.name)} ticket prices</title><style>${BUILDER_STYLE}</style></head><body><h1>Embed ${escapeEmbed(artist.name)} ticket prices on your site</h1>${choices.length ? settingsForm(choices, { artist: artist.slug, limit, theme, src }) : ""}<p>Paste this into your page or blog post. It shows the lowest listed price per ticket site for the next dates, with the time each price was checked. It updates itself and is free to use. Please keep the credit link under it.</p><textarea id="code" readonly>${escapeEmbed(snippet)}</textarea><br><button id="copy" type="button">Copy code</button> <span id="done" class="p"></span><p class="p">Options: add <code>&amp;limit=3</code> (1 to ${EMBED_MAX_LIMIT} dates), <code>&amp;theme=dark</code>, and <code>&amp;src=yourname</code> so we can tell which site sent visitors.</p><h2>Sharing in Discord, Slack or a group chat?</h2><p>Paste this link instead. Chat apps show it as a preview card with the artist and dates.</p><textarea id="chat" readonly rows="2" style="min-height:0">${escapeEmbed(artistLink(artist.slug, src ? `chat-${src}`.slice(0, 32) : "chat"))}</textarea><h2>Preview</h2><iframe src="${escapeEmbed(previewSrc)}" title="Preview" height="${170 + ROW_PX * limit}" loading="lazy"></iframe><p class="f">Prices are cached resale listings, not face value, and are not a checkout total. Widget links go to TourTicketCompare. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p><script nonce="${escapeEmbed(nonce)}">document.getElementById("copy").addEventListener("click",function(){var t=document.getElementById("code");t.select();var d=document.getElementById("done");(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){d.textContent="Copied"},function(){document.execCommand("copy");d.textContent="Copied"})})</script></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Embed ${escapeEmbed(artist.name)} ticket prices</title><style>${BUILDER_STYLE}</style></head><body><h1>Embed ${escapeEmbed(artist.name)} ticket prices on your site</h1>${choices.length ? settingsForm(choices, { artist: artist.slug, limit, theme, src }) : ""}<p>Paste this into your page or blog post. It shows the lowest listed price per ticket site for the next dates, with the time each price was checked. It updates itself and is free to use. Please keep the credit link under it.</p><textarea id="code" readonly>${escapeEmbed(snippet)}</textarea><br><button id="copy" type="button">Copy code</button> <span id="done" class="p"></span><p class="p">Options: add <code>&amp;limit=3</code> (1 to ${EMBED_MAX_LIMIT} dates), <code>&amp;theme=dark</code>, and <code>&amp;src=yourname</code> so we can tell which site sent visitors.</p><h2>Sharing in Discord, Slack or a group chat?</h2><p>Paste this link instead. Chat apps show it as a preview card with the artist and dates.</p><textarea id="chat" readonly rows="2" style="min-height:0">${escapeEmbed(artistLink(artist.slug, src ? `chat-${src}`.slice(0, 32) : "chat"))}</textarea><h2>Preview</h2><iframe src="${escapeEmbed(previewSrc)}" title="Preview" height="${170 + ROW_PX * limit}" loading="lazy"></iframe><p class="f">Prices are cached resale listings, not face value, and are not a checkout total. Widget links go to Tour Ticket Compare. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p><script nonce="${escapeEmbed(nonce)}">document.getElementById("copy").addEventListener("click",function(){var t=document.getElementById("code");t.select();var d=document.getElementById("done");(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){d.textContent="Copied"},function(){document.execCommand("copy");d.textContent="Copied"})})</script></body></html>`;
 }

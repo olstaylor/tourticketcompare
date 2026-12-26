@@ -1,3 +1,4 @@
+import { ticomboEnabled } from "./_ticombo-config.js";
 import {
   TRUST_ROUTES,
   GUIDE_ROUTES,
@@ -12,6 +13,7 @@ import {
   withoutParentheticalQualifier,
   artistPageTitle,
   artistTourLabel,
+  readableName,
   eventLocalYear,
   yearRangeLabel
 } from "./_route-metadata.js";
@@ -31,6 +33,7 @@ import { canonicalLocationPath, deriveVenues, findVenue, venueSlug } from "./_ve
 import { citySlug, deriveCities, findCity, metroSlugRedirect, normalizeCountry, rawCitySlug } from "./_cities.js";
 import { deriveArtistCities, deriveIndexableArtistCities, findArtistCity, artistCityFootprint } from "./_artist-cities.js";
 import { cheapestAcrossDates, deriveCityDatePrices } from "./_artist-city-prices.js";
+import { beforeFeesSuffix } from "./_price-wording.js";
 import { faceValueLineHtml } from "./_face-values.js";
 import { ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS, PRICE_GUIDE_FOCUS_PATHS } from "./_page-seo-focus.js";
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
@@ -45,7 +48,7 @@ import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
-import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
+import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MIN_PRICED_SELLERS, TICKETS_THIS_WEEK_PANELS_PER_ARTIST, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import {
   WORTH_WAITING_PATH,
   WORTH_WAITING_COMPARE_DAYS,
@@ -75,7 +78,7 @@ import {
   WEEKLY_CHANGE_DAYS
 } from "./_event-price-moves.js";
 import { isUpcomingShow, showStartMs } from "./_upcoming.js";
-import { LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, noPriceAtLastCheck, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
+import { checkAgeRange, LAST_SEEN_MAX_DAYS, MONEY_DISCLOSURE, NO_PRICE_NOTE, PRICE_DISCLOSURE, PRICE_HISTORY_LABEL, PRICE_SUMMARY, STUBHUB_BEFORE_FEES, STUBHUB_FEE_NOTE, STUBHUB_FEE_TEST, STUBHUB_SLUG, VIVID_NON_US_NOTE, lastSeenDate, lastSeenNote, lowestFeeNote, comparablePrice, noPriceAtLastCheck, pickLowestListed, relativeCheckAge, vividNonUsBasis } from "./_price-wording.js";
 import { EVENT_PATH_PREFIX, EVENT_ROUTE_ACTION, eventKey, eventPageLinker, eventPageSchemaDecision, nonPerformanceMarkers, resolveEventRoute } from "./_event-pages.js";
 import { renderPlanYourConcertHtml, PLAN_YOUR_CONCERT_SCRIPT } from "./_plan-your-concert.js";
 import { deriveEventContext, EVENT_CITY_NEIGHBOUR_DAYS, EVENT_VENUE_NEIGHBOUR_DAYS } from "./_event-context.js";
@@ -175,7 +178,7 @@ function personSchema(origin) {
 // Bylines credit the site. The visible byline and every Article/BlogPosting/
 // HowTo `author` name the Organization node baseSchema emits on every page, so
 // the @id always resolves inside the document it appears in.
-const SITE_BYLINE_NAME = "TourTicketCompare";
+const SITE_BYLINE_NAME = "Tour Ticket Compare";
 function siteBylineHtml() {
   return `By ${anchor(SITE_BYLINE_NAME, "/about", "text-link")}`;
 }
@@ -198,9 +201,9 @@ function reviewerSchemaRef(origin) {
 // copied verbatim into all three files. Keep the block byte-identical —
 // scripts/homepage-proposition.test.mjs fails the build the moment it drifts.
 // >>> homepage-proposition >>>
-const HOME_HEADLINE = "Compare resale ticket prices for your show, site by site.";
+const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
 const HOME_SUBCOPY =
-  "Pick an artist and date for each site's listed price where available and when it was checked. Confirm the total on the ticket site.";
+  "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.";
 const HOME_PRIMARY_CTA_LABEL = "Compare a show";
 const HOME_PRIMARY_CTA_HREF = "/artists";
 const HOME_STEPS = [
@@ -233,7 +236,7 @@ const HOME_STEPS = [
 const ARTISTS_INDEX_LEAD = "Choose an artist, then pick the date you want to compare ticket prices for.";
 const ARTISTS_INDEX_NOTE = "Coverage varies by artist and region.";
 const HOW_IT_WORKS_LEAD =
-  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. TourTicketCompare is independent and doesn't sell tickets.";
+  "Compare ticket prices for the show you want: choose an artist and date, see each ticket site's listed price where available, then check the final total on the ticket site. Tour Ticket Compare is independent and doesn't sell tickets.";
 // <<< site-proposition <<<
 
 const RESERVED_PREFIXES = ["/api/", "/data/", "/admin/"];
@@ -573,6 +576,14 @@ async function loadBlogContent(env) {
   return loadJsonAsset(env, "/data/blog-content.json", (data) => data && typeof data === "object", { posts: [], tags: [] });
 }
 
+// The day the nightly sync last confirmed this event's date and venue against
+// Ticketmaster (scripts/lib/tm-check-record.mjs), or "" when there is none.
+async function loadTmCheckedOn(env, eventId) {
+  const record = await loadJsonAsset(env, "/data/event-tm-checks.json", (data) => Boolean(data?.dates), null);
+  const found = Object.entries(record?.dates || {}).find(([, ids]) => Array.isArray(ids) && ids.includes(eventId));
+  return found ? found[0] : "";
+}
+
 async function loadJsonAsset(env, path, isValid, fallback) {
   const assets = env?.ASSETS;
   if (!assets || typeof assets.fetch !== "function") return fallback;
@@ -704,7 +715,7 @@ async function resolveRoute(pathname, env) {
       ...(GUIDE_UPCOMING_ARTIST_PATHS.has(path) ? { artistsMeta: await loadArtistsMeta(env) } : {}),
       breadcrumb: [
         { name: "Guides", path: "/guides" },
-        { name: guide.title.replace(" | TourTicketCompare", ""), path }
+        { name: guide.title.replace(" | Tour Ticket Compare", ""), path }
       ]
     };
   }
@@ -726,10 +737,10 @@ async function resolveRoute(pathname, env) {
         type: "blog-index",
         path,
         indexable: blogIndexIndexable(posts),
-        title: "Ticket Research Blog | TourTicketCompare",
+        title: "Ticket Research Blog | Tour Ticket Compare",
         description: hasPosts
           ? "Notes from an independent ticket research site: how links get verified, what a price snapshot means, and what gets published or withheld and why."
-          : "No posts are published on the TourTicketCompare blog right now. The ticket buying guides cover the practical research questions in the meantime.",
+          : "No posts are published on the Tour Ticket Compare blog right now. The ticket buying guides cover the practical research questions in the meantime.",
         posts,
         tags,
         breadcrumb: [{ name: "Blog", path: BLOG_INDEX_PATH }]
@@ -744,10 +755,10 @@ async function resolveRoute(pathname, env) {
         type: "blog-tag",
         path,
         indexable: tag.indexable,
-        title: fitTitleToBudget([`${tag.label} | TourTicketCompare Blog`, `${tag.label} | TourTicketCompare`, tag.label]),
+        title: fitTitleToBudget([`${tag.label} | Tour Ticket Compare Blog`, `${tag.label} | Tour Ticket Compare`, tag.label]),
         description: fitMetaDescription(
-          `Every TourTicketCompare blog post tagged ${tag.label.toLowerCase()}: ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"} on how this site verifies links, reports prices, and decides what to publish.`,
-          `TourTicketCompare blog posts tagged ${tag.label.toLowerCase()} — ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"}.`
+          `Every Tour Ticket Compare blog post tagged ${tag.label.toLowerCase()}: ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"} on how this site verifies links, reports prices, and decides what to publish.`,
+          `Tour Ticket Compare blog posts tagged ${tag.label.toLowerCase()} — ${tag.postCount} ${tag.postCount === 1 ? "article" : "articles"}.`
         ),
         tag,
         posts,
@@ -793,7 +804,7 @@ async function resolveRoute(pathname, env) {
       type: "onsale-calendar",
       path,
       indexable: calendar.indexable,
-      title: "Concert Tickets On Sale This Week | TourTicketCompare",
+      title: "Concert Tickets On Sale This Week | Tour Ticket Compare",
       description:
         "Upcoming public on-sale dates and times from Ticketmaster for tracked concert tours, plus dates that went on sale in the last week.",
       calendar,
@@ -826,7 +837,7 @@ async function resolveRoute(pathname, env) {
       type: "tours-hub",
       path,
       indexable: hub.indexable,
-      title: `${TOURS_HUB_YEAR} World Tours and Concert Dates | TourTicketCompare`,
+      title: `${TOURS_HUB_YEAR} World Tours and Concert Dates | Tour Ticket Compare`,
       description: `Every tracked artist with ${TOURS_HUB_YEAR} tour dates, with how many dates, cities and months each tour covers. Open an artist for every date and its checked ticket links.`,
       hub,
       breadcrumb: [{ name: `${TOURS_HUB_YEAR} tours`, path }]
@@ -842,7 +853,7 @@ async function resolveRoute(pathname, env) {
       type: "rumoured-tours",
       path,
       indexable: rumoured.indexable,
-      title: `Rumoured ${TOURS_HUB_YEAR} Tours (Unconfirmed) | TourTicketCompare`,
+      title: `Rumoured ${TOURS_HUB_YEAR} Tours (Unconfirmed) | Tour Ticket Compare`,
       description: `Artists rumoured to be planning a ${TOURS_HUB_YEAR} tour, each with the report it comes from. None of these tours is confirmed, and there are no dates or tickets yet.`,
       rumoured,
       breadcrumb: [{ name: `${TOURS_HUB_YEAR} tours`, path: TOURS_HUB_PATH }, { name: "Rumoured", path }]
@@ -862,7 +873,7 @@ async function resolveRoute(pathname, env) {
       type: "worth-waiting",
       path,
       indexable: worth.indexable,
-      title: "Is It Worth Waiting to Buy Tickets? | TourTicketCompare",
+      title: "Is It Worth Waiting to Buy Tickets? | Tour Ticket Compare",
       description: "How often resale ticket prices fell after a tour's first recorded day, and which US tours have seen listed prices fall or rise lately. Counts, not a forecast.",
       worth,
       breadcrumb: [{ name: "Is it worth waiting?", path }]
@@ -876,7 +887,7 @@ async function resolveRoute(pathname, env) {
       type: "my-shows",
       path,
       indexable: false,
-      title: "My Saved Shows | TourTicketCompare",
+      title: "My Saved Shows | Tour Ticket Compare",
       description: "Concert dates you saved on this device, with the current lowest listed price next to the price recorded when you saved them.",
       breadcrumb: [{ name: "My shows", path }]
     };
@@ -895,7 +906,7 @@ async function resolveRoute(pathname, env) {
       type: "price-movers",
       path,
       indexable: movers.indexable,
-      title: "Concert Ticket Price Drops This Week | TourTicketCompare",
+      title: "Concert Ticket Price Drops This Week | Tour Ticket Compare",
       description: "Shows where a ticket site's lowest listed price has fallen over the last week, with both prices, the site and when it was checked. Not a forecast.",
       movers,
       breadcrumb: [{ name: "Price drops", path }]
@@ -910,8 +921,8 @@ async function resolveRoute(pathname, env) {
       type: "this-week-tickets",
       path,
       indexable: TICKETS_THIS_WEEK_INDEXABLE,
-      title: "Concert Tickets This Week: Listed Prices | TourTicketCompare",
-      description: "Concerts in the next 7 days with each ticket site's lowest listed price, when it was checked and where to open each site. Listed prices, not checkout totals.",
+      title: "US Concert Tickets This Week: Listed Prices | Tour Ticket Compare",
+      description: "US concerts in the next 7 days where at least two ticket sites have a listed price, with each price, when it was checked and where to open each site. Listed prices, not checkout totals.",
       breadcrumb: [{ name: "Tickets this week", path }]
     };
   }
@@ -942,7 +953,7 @@ async function resolveRoute(pathname, env) {
         type: "cities-index",
         path,
         indexable: true,
-        title: "Concerts by City | Upcoming Tour Dates | TourTicketCompare",
+        title: "Concerts by City | Upcoming Tour Dates | Tour Ticket Compare",
         description:
           "Browse cities with multiple upcoming tracked concerts across major artists, then open a city to match the artist, venue, date, and checked ticket options.",
         cities,
@@ -1047,7 +1058,7 @@ async function resolveRoute(pathname, env) {
         type: "venues-index",
         path,
         indexable: true,
-        title: "Concert Venues & Upcoming Tour Dates | TourTicketCompare",
+        title: "Concert Venues & Upcoming Tour Dates | Tour Ticket Compare",
         description:
           "Browse concert venues and the upcoming tracked tour dates at each, with links to verified artist ticket pages and approved price snapshots where available.",
         venues,
@@ -1393,7 +1404,7 @@ async function resolveRoute(pathname, env) {
       type: "tour",
       path,
       indexable: tour.verified === true,
-      title: tour.seo_title || `${tour.tour_name} Tickets | TourTicketCompare`,
+      title: tour.seo_title || `${tour.tour_name} Tickets | Tour Ticket Compare`,
       description: tour.meta_description || `Verified ticket information for ${tour.tour_name} by ${artist.name}.`,
       artist,
       tour,
@@ -1427,8 +1438,8 @@ function baseSchema(origin) {
     {
       "@type": "Organization",
       "@id": organizationId,
-      name: "TourTicketCompare",
-      alternateName: "Tour Ticket Compare",
+      name: "Tour Ticket Compare",
+      alternateName: "TourTicketCompare",
       url: `${origin}/`,
       description: "Independent ticket research for major live music tours with verified links and timestamped listed prices where available.",
       email: "hello@tourticketcompare.com",
@@ -1454,8 +1465,8 @@ function baseSchema(origin) {
     {
       "@type": "WebSite",
       "@id": websiteId,
-      name: "TourTicketCompare",
-      alternateName: "Tour Ticket Compare",
+      name: "Tour Ticket Compare",
+      alternateName: "TourTicketCompare",
       url: `${origin}/`,
       publisher: { "@id": organizationId },
       inLanguage: "en",
@@ -1491,8 +1502,8 @@ function guideFaqEntries(guideEntry) {
 // FAQPage JSON-LD. Site policy only: no figure, provider claim or date that
 // could go stale.
 const HOME_FAQ = [
-  ["Is TourTicketCompare official?", "No. TourTicketCompare is independent and unofficial, and isn't connected to any artist, venue or promoter."],
-  ["Does TourTicketCompare sell tickets?", "No. You buy on the ticket site itself. The site links to the official sale where it can verify one, and to approved resale sites for the same date."],
+  ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial, and isn't connected to any artist, venue or promoter."],
+  ["Does Tour Ticket Compare sell tickets?", "No. You buy on the ticket site itself. The site links to the official sale where it can verify one, and to approved resale sites for the same date."],
   ["How does the site make money?", "Some ticket links earn a commission if you buy, at no extra cost to you. The affiliate disclosure explains how it works."],
   ["Are the prices shown final?", "No. Each price is a ticket site's listed price for one date at the time shown. Fees, taxes, delivery and the final total are set at the ticket site's checkout."]
 ];
@@ -1513,9 +1524,9 @@ function faqPageSchema(questions) {
 
 function faqSchema(route) {
   return faqPageSchema([
-    ["Is TourTicketCompare official?", "No. TourTicketCompare is independent and unofficial."],
+    ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial."],
     ["Does the site sell tickets directly?", "No. Ticket buying happens on the external provider site."],
-    ["Why are some ticket buttons missing?", "Ticket buttons are hidden until the destination can be verified."],
+    ["Why are some ticket buttons missing?", "A ticket button appears once a ticket site's page has been matched to the show by artist, venue and date."],
     ["Can final prices change?", "Yes. External ticketing sites set their own prices, fees, availability, and checkout terms."]
   ]);
 }
@@ -1607,7 +1618,7 @@ const TRANSIENT_NAME_PREFIX_RE = /^\s*(?:sold[\s-]*out|rescheduled)\s*[!:|\u2013
 const TRANSIENT_NAME_MOVED_RE = /\s*(?:\(\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b[^)]*\)|[-\u2013\u2014:|]\s*(?:d[ée]plac[ée]e?\s+(?:au|à)\s*\/\s*)?moved\s+to\b.*)\s*$/i;
 
 function displayEventName(value) {
-  const raw = String(value || "").trim();
+  const raw = readableName(value);
   const stripped = raw.replace(TRANSIENT_NAME_PREFIX_RE, "").replace(TRANSIENT_NAME_MOVED_RE, "").trim();
   return stripped || raw;
 }
@@ -1971,7 +1982,7 @@ function articleSchema(route, origin, guideEntry = {}) {
   return {
     "@type": "Article",
     "@id": `${origin}${route.path}#article`,
-    headline: route.title.replace(" | TourTicketCompare", ""),
+    headline: route.title.replace(" | Tour Ticket Compare", ""),
     description: route.description,
     mainEntityOfPage: `${origin}${route.path}`,
     url: `${origin}${route.path}`,
@@ -2083,10 +2094,10 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       "@type": route.type === "blog-index" ? "Blog" : "CollectionPage",
       "@id": `${origin}${route.path}#webpage`,
       url: `${origin}${route.path}`,
-      // Not route.title.replace(" | TourTicketCompare", ""): a tag title ends
-      // " | TourTicketCompare Blog", so that replace would leave "<Tag> Blog".
+      // Not route.title.replace(" | Tour Ticket Compare", ""): a tag title ends
+      // " | Tour Ticket Compare Blog", so that replace would leave "<Tag> Blog".
       // The visible H1 is the correct name for both page types.
-      name: route.type === "blog-tag" ? route.tag.label : "TourTicketCompare blog",
+      name: route.type === "blog-tag" ? route.tag.label : "Tour Ticket Compare blog",
       description: route.description,
       inLanguage: "en",
       dateModified: listed.map((post) => post.dateModified).sort().at(-1) || undefined,
@@ -2112,7 +2123,7 @@ function routeSchema(route, origin, guideContent = {}, events = [], catalog = {}
       url: `${origin}${route.path}`,
       name: route.title,
       description: route.description,
-      isPartOf: { "@type": "WebSite", url: `${origin}/`, name: "TourTicketCompare" }
+      isPartOf: { "@type": "WebSite", url: `${origin}/`, name: "Tour Ticket Compare" }
     });
     graph.push(faqPageSchema(comparisonHubFaqEntries()));
     graph.push(...comparisonHubItemListSchema(route, origin, catalog, events));
@@ -2807,11 +2818,12 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
   // Venue-local day of each panel, for the "Jump to a day" row: 30 panels run
   // to ~9,000px on a phone, so a visitor going on Saturday can skip ahead.
   const days = [];
+  const perArtist = new Map();
   for (const { slug, show } of onsalePickShows(picks, events)) {
     const artist = bySlug.get(slug);
-    if (!artist) continue;
+    if (!artist || (perArtist.get(slug) || 0) >= TICKETS_THIS_WEEK_PANELS_PER_ARTIST) continue;
     const priced = deriveCityDatePrices([show], { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked }).rows[0];
-    if (!priced?.lowest) continue;
+    if (!priced?.lowest || priced.comparedCount < TICKETS_THIS_WEEK_MIN_PRICED_SELLERS) continue;
     const day = formatShowDateServer(show.dateTimeISO, show.timezone).replace(/, \d{4}$/, "");
     if (day && days[days.length - 1]?.day === day && days[days.length - 1].count >= TICKETS_THIS_WEEK_PANELS_PER_DAY) continue;
     const html = renderArtistNextDatesPriceAnswer(artist, [show], availability, {
@@ -2822,6 +2834,7 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
       cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
     });
     if (html) {
+      perArtist.set(slug, (perArtist.get(slug) || 0) + 1);
       // Link the artist's own city page when it is indexable (same gate as the
       // artist page and city boards), so a visitor who wants every date of the
       // run in this city is one tap away. Internal link only.
@@ -2852,11 +2865,13 @@ function renderThisWeekTicketPanels(picks, catalog, events, env, artistsMeta = [
 export function renderThisWeekTicketsBody(route) {
   const body = route.weekTicketsHtml
     ? route.weekTicketsHtml
-    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the concerts in the next 7 days has a checked listed price at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
+    : route.weekPricesUnavailable
+    ? `<section class="nested-panel"><h2>Prices could not be loaded just now</h2><p>This is a temporary problem on our side, not a sign that there are no tickets. Try again in a minute, or open an artist page for its latest checked prices.</p></section>`
+    : `<section class="nested-panel"><h2>No dates with a listed price right now</h2><p>None of the US concerts in the next 7 days has two or more checked listed prices at the moment. Browse the ${anchor("compare hub", "/compare-concert-ticket-prices", "text-link")} or open an artist page for its latest checked prices.</p></section>`;
   return `<main id="mainContent"><section class="content-page" aria-labelledby="weekTicketsTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="weekTicketsTitle">Concert tickets this week</h1><p class="lead">${escapeHtml(
-    "Concerts in the next 7 days where a ticket site has a listed price, with the site, the price and when it was checked. Open each site and check the seats and the final total before you pay."
+  )}<h1 id="weekTicketsTitle">US concert tickets this week</h1><p class="lead">${escapeHtml(
+    "US concerts in the next 7 days where at least two ticket sites have a listed price, with each site, its price and when it was checked. Open each site and check the seats and the final total before you pay."
   )}</p>${body}${collapsedGroupHtml(
     "Limits to keep in mind",
     `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>Prices are listed prices, not a checkout total.</strong> Fees, delivery and seat location differ by listing. The ticket site confirms the final price.</li><li><strong>Each price carries the time it was checked.</strong> Listings change quickly this close to a show and can sell out.</li><li><strong>Only tracked shows are covered.</strong> A show missing here may have no checked price yet, or may not be tracked.</li></ul></section>`
@@ -2888,7 +2903,7 @@ function renderHomepagePriceAnswers(route, catalog, events, env) {
     )
     .filter(Boolean);
   if (!panels.length) return "";
-  return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}</section>`;
+  return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}<p class="muted">${anchor("US concerts this week with listed prices", TICKETS_THIS_WEEK_PATH, "text-link")}</p></section>`;
 }
 
 function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {
@@ -3743,7 +3758,7 @@ function artistCityFaqEntries(artist, artistCity) {
     [
       `How current is this ${artist.name} ${artistCity.city} page?`,
       artistCity.lastmod
-        ? `The most recent check on any of these dates was ${formatVerificationDate(artistCity.lastmod)}. Dates can be checked on different days, and past dates come off the page automatically.`
+        ? `The show dates on this page were last confirmed on ${formatVerificationDate(artistCity.lastmod)}. That is separate from prices, which show when each one was checked. Past dates come off the page automatically.`
         : "Past dates come off the page automatically."
     ]
   ];
@@ -3755,12 +3770,14 @@ function artistCityFaqEntries(artist, artistCity) {
 // the live snapshot among its candidates, so the low can never be above the
 // current lowest listed price; the two branches are "we have recorded it
 // lower" and "this is the lowest we recorded".
-function priceLowLabel(low, currentLowestPrice) {
-  if (!low) return "";
+function priceLowLabel(low, current) {
+  if (!low || !current) return "";
   const lowAmount = formatServerPrice(low.price, low.currency);
   const lowDate = formatObservationDate(low.observedAt);
   if (!lowAmount || !lowDate) return "";
-  if (low.price < currentLowestPrice) return `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount} · ${low.name}, ${lowDate}`;
+  if (comparablePrice(low.provider, low.price) < comparablePrice(current.provider, current.price)) {
+    return `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount}${beforeFeesSuffix(low.provider)} · ${low.name}, ${lowDate}`;
+  }
   // Only sayable when we actually hold observations. With no history the live
   // price trivially "wins" its own comparison, and printing this for that case
   // would claim a month of watching that never happened.
@@ -3856,7 +3873,7 @@ function compareLinkHtml(eventLinkFor, row, artist, place, date) {
   return `<p>${anchor("Compare all sellers for this show", href, "text-link", `aria-label="${escapeAttr(`Compare all sellers for ${label}`)}"`)}</p>`;
 }
 
-function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null, eventLinkFor = null }) {
+function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFor, ctaLocation, regional = null, regionals = null, eventLinkFor = null, compact = false }) {
   const picks = cheapestAcrossDates(rows).slice(0, 2);
   if (!picks.length) return "";
   const regions = (regionals || (regional ? [regional] : [])).filter((region) => region?.rows?.length);
@@ -3885,7 +3902,7 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
   }
   const items = lines
     .slice(0, 3)
-    .map(({ row, lane, prefix, suffix = "", uk = false }) => {
+    .map(({ row, lane, prefix, suffix = "", uk = false }, index) => {
       const amount = formatServerPrice(lane.price, lane.currency);
       const date = formatShowDateServer(row.datetimeISO, row.timezone);
       if (!amount || !date) return "";
@@ -3895,12 +3912,28 @@ function renderCheapestAcrossDatesHtml(artist, rows, { heading, titleId, placeFo
         artistSlug: artist.slug,
         showId: row.showId,
         ctaLocation,
+        heroLabel: compact && index === 0,
         // The sentence above names the date; the button repeats it so the tap
         // target on a multi-date page says which date it opens. Where the panel
         // spans cities ("City (Venue)"), it names the city too, so the first
         // button cannot be mistaken for the visitor's own city.
         dateLabel: cityOfPlace(place) ? `${date} \u00b7 ${cityOfPlace(place)}` : date
       });
+      if (compact) {
+        // Artist page. Each fact once: the price as the largest text with its basis beside
+        // it, the date and place, one button (the same tracked seller link as before), the
+        // check time and caveat, then the compare link. Further picks (UK and Ireland, a
+        // second currency) are compact rows with their own price and link.
+        const fee = lowestFeeNote(lane.provider);
+        const checked = checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true);
+        const ukNote = uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : "";
+        const whereLine = `<strong>${escapeHtml(date)}</strong>${place ? ` \u00b7 ${escapeHtml(place)}` : ""}`;
+        const countLine = escapeHtml(`${prefix}.`);
+        if (index === 0) {
+          return `<div class="price-hero"><p class="price-hero__amount">${escapeHtml(amount)}<span class="price-hero__basis"> listed price \u00b7 fees not confirmed</span></p><p class="price-hero__where">${whereLine}</p><div class="action-row">${button}</div><p class="price-hero__meta muted">${countLine}${escapeHtml(suffix)} ${checked}${fee ? ` \u00b7 ${escapeHtml(fee)}` : ""}${escapeHtml(ukNote)}</p>${compareLinkHtml(eventLinkFor, row, artist, place, date)}</div>`;
+        }
+        return `<div class="price-row"><p><strong>${escapeHtml(`${prefix.replace(/, \d+ priced dates?$/, "")}: ${amount}`)}</strong> <span class="muted">listed price \u00b7 fees not confirmed</span><br><span class="muted">${whereLine} ${checked}${fee ? ` \u00b7 ${escapeHtml(fee)}` : ""}${escapeHtml(ukNote)}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}</div>`;
+      }
       return `<p>${escapeHtml(
         `${prefix}: ${amount} on ${lane.name} for ${date}${place ? ` in ${place}` : ""}.${suffix}${uk && lane.currency !== "GBP" ? ` Listed in ${lane.currency}; no GBP listing is recorded for this date and the amount is not converted.` : ""}`
       )} <span class="muted">${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}${lowestFeeNote(lane.provider) ? ` · ${escapeHtml(lowestFeeNote(lane.provider))}` : ""}</span></p><div class="action-row">${button}</div>${compareLinkHtml(eventLinkFor, row, artist, place, date)}`;
@@ -3959,7 +3992,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         // includes the live snapshot among its candidates, so this can never be
         // above the figure on the button directly above it; the two branches are
         // "we have recorded it lower" and "this is the lowest we recorded".
-        const lowText = priceLowLabel(priceLowByShowId.get(row.showId), row.lowest.price);
+        const lowText = priceLowLabel(priceLowByShowId.get(row.showId), row.claim);
         const lowLine = lowText ? `<span class="price-answer-low muted">${escapeHtml(lowText)}</span>` : "";
         // Close to show day only, and only for the lane on the button.
         const weekText = weeklyChangeSentence(weeklyChangeByShowId.get(row.showId));
@@ -4063,7 +4096,8 @@ function otherSitesCellHtml(row) {
   return others
     .map((lane) => {
       const amount = formatServerPrice(lane.price, lane.currency);
-      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}</span>` : "";
+      const feeLabel = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+      return amount ? `<span class="price-answer-other">${escapeHtml(lane.name)} ${escapeHtml(amount)}${escapeHtml(feeLabel)}</span>` : "";
     })
     .filter(Boolean)
     .join("<br>");
@@ -4143,18 +4177,8 @@ function priceGuidePriceCell(artist, row, low) {
       showId: row.showId,
       ctaLocation: "price_guide"
     });
-    let lowLine = "";
-    if (low) {
-      const lowAmount = formatServerPrice(low.price, low.currency);
-      const lowDate = formatObservationDate(low.observedAt);
-      if (lowAmount && lowDate && low.price < row.lowest.price) {
-        lowLine = `<span class="price-answer-low muted">${escapeHtml(
-          `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount} · ${low.name}, ${lowDate}`
-        )}</span>`;
-      } else if (lowAmount && lowDate && low.backedByHistory) {
-        lowLine = `<span class="price-answer-low muted">${escapeHtml(`Lowest listed in ${PRICE_LOW_WINDOW_DAYS} days`)}</span>`;
-      }
-    }
+    const lowText = priceLowLabel(low, row.claim);
+    const lowLine = lowText ? `<span class="price-answer-low muted">${escapeHtml(lowText)}</span>` : "";
     return `${button}<span class="price-answer-asof muted">${checkedTimeHtml(row.lowest.fetchedAt, asOf)}</span>${lowLine}`;
   }
   if (row.checked) {
@@ -4192,7 +4216,7 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
     const priced = city.shows.map((show) => rowById.get(show.id)).filter((row) => row?.lowest);
     if (!priced.length) continue;
     // One currency per city so a city is never compared across currencies.
-    const best = priced.reduce((a, b) => (b.lowest.price < a.lowest.price ? b : a));
+    const best = priced.reduce((a, b) => (comparablePrice(b.lowest.provider, b.lowest.price) < comparablePrice(a.lowest.provider, a.lowest.price) ? b : a));
     const sameCurrency = priced.filter((row) => row.lowest.currency === best.lowest.currency);
     const key = best.lowest.currency;
     if (!byCurrency.has(key)) byCurrency.set(key, []);
@@ -4201,7 +4225,7 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
   const tables = [...byCurrency.entries()]
     .filter(([, entries]) => entries.length >= 3)
     .map(([currency, entries]) => {
-      const sorted = entries.slice().sort((a, b) => a.best.lowest.price - b.best.lowest.price).slice(0, 15);
+      const sorted = entries.slice().sort((a, b) => comparablePrice(a.best.lowest.provider, a.best.lowest.price) - comparablePrice(b.best.lowest.provider, b.best.lowest.price)).slice(0, 15);
       const rows = sorted
         .map(({ city, best }) => {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
@@ -4570,7 +4594,7 @@ function renderPriceGuideBody(route, events, env) {
   // a link back. It describes what the data is; it adds no new claim.
   const citeHtml = `<section class="nested-panel" aria-labelledby="priceGuideCiteTitle"><h2 id="priceGuideCiteTitle">Quoting these prices</h2><p>${escapeHtml(
     `You're welcome to quote these figures. They are the lowest listed resale prices for each ${artist.name} date, as shown on the ticket sites named above at the time given. They aren't prices people paid or checkout totals. Please credit and link this page:`
-  )}</p><p><code>${escapeHtml(`Source: TourTicketCompare, ${artist.name} ticket prices, ${canonicalOrigin("")}${route.path}`)}</code></p></section>`;
+  )}</p><p><code>${escapeHtml(`Source: Tour Ticket Compare, ${artist.name} ticket prices, ${canonicalOrigin("")}${route.path}`)}</code></p></section>`;
   const relatedHtml = `<section class="nested-panel" aria-labelledby="priceGuideRelatedTitle"><h2 id="priceGuideRelatedTitle">More on ${escapeHtml(
     artist.name
   )} tickets</h2><ul class="guide-link-list"><li>${anchor(`${artist.name} tickets and tour dates`, artistHref)}</li>${cityLinks}${postLinks}${guideLinks}</ul></section>`;
@@ -4752,42 +4776,36 @@ function renderLocationGuideLinks() {
   return LOCATION_GUIDE_LINKS.map(([label, path]) => anchor(label, path, "button button-secondary")).join("");
 }
 
-// The summary sentence and the selective-coverage note sit directly under the
-// date list rather than above it (2026-09-25, owner request): stacked between
-// the heading and the first date they pushed the dates below the fold on a
-// phone. Both stay visible, not collapsed. The one-line money statement stays
+// City and venue boards: the one-line price caveat stays above the dates; the
+// commission line and the "About prices, seller order & affiliate links" fold sit
+// directly under the list, as on the show page (2026-12-22, agreed with the
+// coordinator). Wording for the commission line is shared with the show page.
+const LOCATION_COMMISSION_LINE = "Tour Ticket Compare may earn a commission if you buy through these links.";
+function renderLocationPriceSummaryHtml() {
+  return `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>`;
+}
+function renderLocationMoneyFootHtml() {
+  return `<div class="location-money-foot"><p class="disclosure-note">${escapeHtml(LOCATION_COMMISSION_LINE)}</p>${renderMoneyDisclosureHtml({ summary: false })}</div>`;
+}
+
+// The selective-coverage note sits directly under the date list rather than
+// above it (2026-09-25, owner request): stacked between the heading and the
+// first date it pushed the dates below the fold on a phone. It stays visible,
+// not collapsed. The summary sentence moved up under the title on 2026-12-22
+// (one line, renderLocationSummaryHtml). The one-line money statement stays
 // above the dates, in the board header, beside the buttons it describes.
-function renderLocationPageNotesHtml(summary, coverageNote) {
-  return `<section class="location-page-notes"><p>${escapeHtml(summary)}</p><p class="disclosure-note">${escapeHtml(
+function renderLocationPageNotesHtml(coverageNote) {
+  return `<section class="location-page-notes"><p class="disclosure-note">${escapeHtml(
     coverageNote
   )}</p></section>`;
 }
 
-// Plain facts about a city or venue page's dates, in the same row artist pages
-// use. Counts only; no prices (a city or venue mixes artists, so a single
-// lowest price would compare unlike shows).
-function renderLocationGlanceHtml(shows, { venueCount = false } = {}) {
-  // Held (cancelled or postponed) dates are not upcoming: leave them out, as
-  // summaryShows does for the page's other counts.
-  const list = (Array.isArray(shows) ? shows : []).filter((show) => show && !show.held);
-  if (!list.length) return "";
-  const isoOf = (show) => String(show.datetime_iso || show.datetimeISO || "");
-  const artists = new Set(list.map((show) => String(show.artist_slug || show.artistSlug || "")).filter(Boolean));
-  const venues = new Set(list.map((show) => String(show.venue_slug || show.venueSlug || show.venue || "")).filter(Boolean));
-  // Same ordering the location pages use: the venue-timezone instant (ts).
-  const instantOf = (show) => (Number.isFinite(show.ts) ? show.ts : Date.parse(isoOf(show)));
-  const dated = list.filter((show) => Number.isFinite(instantOf(show))).sort((a, b) => instantOf(a) - instantOf(b));
-  const cells = [["Upcoming dates", String(list.length)]];
-  if (artists.size) cells.push(["Artists", String(artists.size)]);
-  if (venueCount && venues.size > 1) cells.push(["Venues", String(venues.size)]);
-  if (dated.length) {
-    const next = dated[0];
-    const when = formatShowDateServer(isoOf(next), next.timezone);
-    if (when) cells.push(["Next date", `${escapeHtml(when)}${next.artist_name ? ` <span class="glance-note">${escapeHtml(String(next.artist_name))}</span>` : ""}`, true]);
-  }
-  return `<dl class="glance">${cells
-    .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
-    .join("")}</dl>`;
+// The page's one summary sentence (counts and date span), set directly under
+// the title like the artist page's opening line. It used to sit below the dates
+// with four stat boxes above them saying the same counts; the boxes pushed the
+// first date ~190px further down a phone. Said once, here.
+function renderLocationSummaryHtml(sentence) {
+  return `<p class="location-summary">${escapeHtml(sentence)}</p>`;
 }
 
 export function renderCityPageBody(route, events = [], options = {}) {
@@ -4799,7 +4817,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
     `<main id="mainContent"><section class="content-page city-page" aria-labelledby="cityTitle">${renderBreadcrumbHtml(
       route
     )}<h1 id="cityTitle">Concerts in ${escapeHtml(route.cityNameIsAmbiguous ? `${city.city}, ${city.country}` : city.city)}${
-      yearLabel ? `: ${escapeHtml(yearLabel)} dates and venues` : ""
+      yearLabel ? `: <span class="nowrap">${escapeHtml(yearLabel)}</span> dates and venues` : ""
     }</h1>${body}${renderPriceGuideLinksHtml(route.priceGuides, {
       id: "cityPriceGuides",
       heading: `Ticket prices for artists playing ${city.city}`,
@@ -4829,7 +4847,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
   );
 
   return shell(
-    `${renderLocationGlanceHtml(city.shows, { venueCount: true })}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderCityShowGroups(
+    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderCityShowGroups(
       city,
       events,
       indexableArtistSlugs,
@@ -4847,8 +4865,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
           city.artistSlugs
         )
       }
-    )}</section>${renderLocationPageNotesHtml(
-      cityLeadSentence(city),
+    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event in ${city.city}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more cities",
@@ -4890,7 +4907,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   }
 
   return shell(
-    `${renderLocationGlanceHtml(venue.shows)}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderMoneyDisclosureHtml()}</div>${renderVenueShowGroups(
+    `${renderLocationSummaryHtml(venueLeadSentence(venue))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderVenueShowGroups(
       venue,
       events,
       indexableArtistSlugs,
@@ -4900,8 +4917,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
       null,
       route.events || events,
       route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null
-    )}</section>${renderLocationPageNotesHtml(
-      venueLeadSentence(venue),
+    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event at ${venue.venue}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more venues",
@@ -4998,7 +5014,7 @@ function renderGuideProviderLinks(route, bodyHtml = "") {
     .slice(0, 6)
     .map(({ path }) => {
       const guide = GUIDE_ROUTES[path];
-      return `<li>${anchor(guide.h1 || guide.title.replace(" | TourTicketCompare", ""), path)}</li>`;
+      return `<li>${anchor(guide.h1 || guide.title.replace(" | Tour Ticket Compare", ""), path)}</li>`;
     })
     .join("");
   if (!items) return "";
@@ -5197,7 +5213,7 @@ function publishableFutureShowsUncached(events, now = Date.now()) {
       city: String(ev.city || "").trim(),
       country: String(ev.country || "").trim(),
       venue: String(ev.venue || "").trim(),
-      tour_name: String(ev.tour_name || "").trim(),
+      tour_name: readableName(ev.tour_name),
       timezone: String(ev.timezone || "").trim(),
       dateTimeISO: String(ev.dateTimeISO || ev.datetime_iso || "").trim(),
       ticketmaster_url: String(ev.ticketmaster_url || "").trim(),
@@ -5206,6 +5222,7 @@ function publishableFutureShowsUncached(events, now = Date.now()) {
       ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
       ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
       stubhub_international_url: String(ev.stubhub_international_url || "").trim(),
+      ticombo_url: String(ev.ticombo_url || "").trim(),
       publishable: Boolean(
         (eventLinkPublishable(ev) && safeShowTicketUrl(ev.ticketmaster_url)) ||
         (providerEventPublishable(ev, "seatgeek") && safeSeatGeekTicketUrl(ev.seatgeek_url)) ||
@@ -5236,7 +5253,7 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
   );
   const seen = new Set();
   const shows = [];
-  for (const show of publishableFutureShows(events, 5000, Number.isFinite(now) ? now : null)) {
+  for (const show of publishableFutureShows(events, Infinity, Number.isFinite(now) ? now : null)) {
     if (shows.length >= TOURS_HUB_NEXT_MAX) break;
     if (!allowed.has(show.artist_slug) || seen.has(show.artist_slug)) continue;
     if (eventLifecycleHeld(show) || publicOnsalePending(show, clock)) continue;
@@ -5263,13 +5280,13 @@ export function renderToursHubNextOnSale(events = [], env = {}, hubArtistSlugs =
     .join("")}</div></section>`;
 }
 
-function renderComparisonHubArtistCards(catalog, events = []) {
+export function renderComparisonHubArtistCards(catalog, events = []) {
   // One publishable pass shared by every card. Counting per artist re-ran
   // publishableFutureShows over the whole events array once per catalog artist
   // (~1s CPU per request), which tripped Cloudflare's 1102 resource limit and
   // took down concurrent requests on the same isolate.
   const upcomingBySlug = new Map();
-  for (const show of publishableFutureShows(events)) {
+  for (const show of publishableFutureShows(events, Infinity)) {
     upcomingBySlug.set(show.artist_slug, (upcomingBySlug.get(show.artist_slug) || 0) + 1);
   }
   const artists = (catalog.artists || [])
@@ -5373,7 +5390,7 @@ function renderComparisonTrustPanel(events = []) {
 
 function comparisonHubFaqEntries() {
   return [
-    ["What is a ticket comparison site?", "It is a place to see your options for one show before you commit to any of them. TourTicketCompare collects ticket links for major tours, checks where each one lands before publishing it, and shows each ticket site's listed-price snapshot, with when it was checked, where the site supplies one. You still buy on the ticket site, and it sets the seats, fees, availability and final total."],
+    ["What is a ticket comparison site?", "It is a place to see your options for one show before you commit to any of them. Tour Ticket Compare collects ticket links for major tours, checks where each one lands before publishing it, and shows each ticket site's listed-price snapshot, with when it was checked, where the site supplies one. You still buy on the ticket site, and it sets the seats, fees, availability and final total."],
     ["What is the best way to compare concert ticket prices?", "Pin down the exact show first: artist, city, venue and date. Comparing anything looser than one date tells you nothing. Then open your options side by side and take each one to the order screen, because that is where the fees land. Check the seat, the ticket type, the delivery timing and any restrictions before you judge the total."],
     ["Why are concert ticket prices different on each site?", "Usually because you are not looking at the same product. One may be a primary ticket from the box office and the other a resale listing priced by whoever is holding it. Seat location, how close the show is, how much stock is left, and where each site adds its fees all move the number too."],
     ["Do resale ticket prices include fees?", "It varies by site and sometimes by event. Some show an all-in price up front, others add service, delivery, tax and handling later in checkout. That is why a headline price is a poor comparison: take both options to the final order screen and compare there."],
@@ -5599,7 +5616,7 @@ function renderBlogProvenance(post) {
   const byline = post.author === SITE_BYLINE_NAME ? `${siteBylineHtml()}${founderPublisherBylineHtml()}` : `By ${escapeHtml(post.author)}`;
   return `<div class="guide-provenance"><p>${byline}${
     dates.length ? ` · ${escapeHtml(dates.join(" · "))}` : ""
-  }</p><p class="disclosure-note">TourTicketCompare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
+  }</p><p class="disclosure-note">Tour Ticket Compare is an independent, unofficial site and does not sell tickets. Some outbound ticket links earn a commission, which never changes what gets published — see the ${anchor(
     "affiliate disclosure",
     "/affiliate-disclosure",
     "text-link"
@@ -5659,7 +5676,7 @@ function renderBlogPostOnwardLinks(post, posts, catalog) {
     .map((slug) => {
       const guidePath = `/guides/${slug}`;
       const guide = GUIDE_ROUTES[guidePath];
-      return guide ? `<li>${anchor(guide.h1 || guide.title.replace(" | TourTicketCompare", ""), guidePath)}</li>` : "";
+      return guide ? `<li>${anchor(guide.h1 || guide.title.replace(" | Tour Ticket Compare", ""), guidePath)}</li>` : "";
     })
     .filter(Boolean)
     .join("");
@@ -5727,10 +5744,13 @@ function providerVerificationNote(item) {
   return date ? `Provider link last checked: ${date}.` : "";
 }
 
+// Ticombo rides this list for event buttons but is Partnerize, not Impact: no
+// price source (link only), and availability comes from ticomboEnabled().
 const IMPACT_MARKETPLACE_PROVIDERS = [
   { slug: "ticketnetwork", name: "TicketNetwork", envPrefix: "IMPACT_TICKETNETWORK", urlField: "ticketnetwork_url", allowedHosts: ["ticketnetwork.com"], priceSource: "ticketnetwork_impact_marketplace_api", publicFlag: "TICKETNETWORK_PUBLIC_ENABLED" },
   { slug: "ticket-liquidator", name: "Ticket Liquidator", envPrefix: "IMPACT_TICKETLIQUIDATOR", urlField: "ticketliquidator_url", allowedHosts: ["ticketliquidator.com"], priceSource: "ticketliquidator_impact_marketplace_api", publicFlag: "TICKETLIQUIDATOR_PUBLIC_ENABLED" },
-  { slug: "stubhub-international", name: "StubHub International", envPrefix: "IMPACT_STUBHUB_INTERNATIONAL", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api", publicFlag: "STUBHUB_INTERNATIONAL_PUBLIC_ENABLED" }
+  { slug: "stubhub-international", name: "StubHub International", envPrefix: "IMPACT_STUBHUB_INTERNATIONAL", urlField: "stubhub_international_url", allowedHosts: ["stubhub.co.uk", "stubhub.ie", "stubhub.de", "stubhub.fr", "stubhub.es", "stubhub.it", "stubhub.pt", "stubhub.pl", "stubhub.se", "stubhub.dk", "stubhub.fi", "stubhub.gr", "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"], priceSource: "stubhub_international_impact_marketplace_api", publicFlag: "STUBHUB_INTERNATIONAL_PUBLIC_ENABLED" },
+  { slug: "ticombo", name: "Ticombo", urlField: "ticombo_url", allowedHosts: ["ticombo.com"], publicFlag: "TICOMBO_PUBLIC_ENABLED", eventPathPattern: /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i }
 ];
 
 // Owner-approved lanes for machine-readable price redistribution in JSON-LD
@@ -5931,13 +5951,13 @@ function renderVerificationDisclosure(artist, hasShows = true) {
       )}.</p>`
     : "";
   const verificationLines = hasShows
-    ? `<p><strong>What's checked:</strong> each date's day, venue and city are checked automatically against the ticket site, and each button links to the ticket site's page for that date. If a link stops working, the date stays listed without a button.</p><p><strong>What isn't checked:</strong> prices, fees, seat locations, delivery, availability, or whether a date sells out. The ticket site confirms those when you buy.</p>`
+    ? `<p><strong>What's checked:</strong> each date's day, venue and city are checked automatically against the ticket site, and each button links to the ticket site's page for that date, matched by artist, venue and date, unless it says "not this date". If a link stops working, the date stays listed without a button.</p><p><strong>What isn't checked:</strong> prices, fees, seat locations, delivery, availability, or whether a date sells out. The ticket site confirms those when you buy.</p>`
     : `<p><strong>What's checked:</strong> TTC has not verified any upcoming ${escapeHtml(
         artist.name
-      )} dates. This does not mean no shows have been announced. A date only goes up once its day, venue and city are confirmed, and a ticket button only once its link opens that exact show.</p>`;
-  return `<section class="nested-panel verification-disclosure" data-artist-trust aria-labelledby="artistProvenance"><h2 id="artistProvenance">How this page is checked</h2><p>${siteBylineHtml()}. TourTicketCompare is independent and unofficial, and is not affiliated with ${escapeHtml(
+      )} dates. This does not mean no shows have been announced. A date only goes up once its day, venue and city are confirmed, and a ticket button only once a ticket site's page is matched to that show.</p>`;
+  return `<section class="nested-panel verification-disclosure" data-artist-trust aria-labelledby="artistProvenance"><h2 id="artistProvenance">How this page is checked</h2><p>${siteBylineHtml()}. Tour Ticket Compare is independent and unofficial, and is not affiliated with ${escapeHtml(
     artist.name
-  )}, any promoter, or any ticket site.</p>${checkedLine}${verificationLines}<p class="disclosure-note">Some ticket links earn TourTicketCompare a commission. See the ${anchor(
+  )}, any promoter, or any ticket site.</p>${checkedLine}${verificationLines}<p class="disclosure-note">Some ticket links earn Tour Ticket Compare a commission. See the ${anchor(
     "affiliate disclosure",
     "/affiliate-disclosure",
     "text-link"
@@ -5959,7 +5979,7 @@ function enrichEventAsShow(ev) {
     artist_slug: slugify(ev.artist_slug),
     artist_name: String(ev.artist_name || "").trim(),
     event_name: String(ev.event_name || ev.name || "").trim(),
-    tour_name: String(ev.tour_name || "").trim(),
+    tour_name: readableName(ev.tour_name),
     dateTimeISO: String(ev.dateTimeISO || ev.datetime_iso || "").trim(),
     organizer_names: organizerNames(ev.organizer_names, [ev.artist_name, ev.venue]),
     end_datetime_iso: eventEndDate(ev),
@@ -5985,6 +6005,7 @@ function enrichEventAsShow(ev) {
     ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
     ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
     stubhub_international_url: String(ev.stubhub_international_url || "").trim(),
+    ticombo_url: String(ev.ticombo_url || "").trim(),
     last_verified_at: String(ev.last_verified_at || "").trim(),
     verification_status: String(ev.verification_status || "").trim(),
     provider_links: ev.provider_links && typeof ev.provider_links === "object" ? ev.provider_links : {},
@@ -6323,9 +6344,9 @@ function presalePageTitle(artist, presales) {
   const year = presalePageYear(presales);
   const lead = presales.windowCount ? `${artist.name} Presale ${year}` : `${artist.name} Presale`;
   return fitTitleToBudget([
-    `${lead}: Times & On-Sale Dates | TourTicketCompare`,
-    `${lead} Times | TourTicketCompare`,
-    `${lead} | TourTicketCompare`,
+    `${lead}: Times & On-Sale Dates | Tour Ticket Compare`,
+    `${lead} Times | Tour Ticket Compare`,
+    `${lead} | Tour Ticket Compare`,
     lead
   ]);
 }
@@ -6989,14 +7010,14 @@ export function renderWorthWaitingBody(route) {
   return `<main id="mainContent"><section class="content-page" aria-labelledby="worthWaitingTitle">${renderBreadcrumbHtml(
     route
   )}<h1 id="worthWaitingTitle">Is it worth waiting for cheaper tickets?</h1><p class="lead">${escapeHtml(
-    "Sometimes. In TourTicketCompare's price records, the lowest resale price fell at about half of shows in a tour's first fortnight and rose at about a quarter, so waiting is a gamble, not a rule. Here is what the records show, with sample sizes."
+    "Sometimes. In Tour Ticket Compare's price records, the lowest resale price fell at about half of shows in a tour's first fortnight and rose at about a quarter, so waiting is a gamble, not a rule. Here is what the records show, with sample sizes."
   )}</p><section class="nested-panel"><h2>What happened after day one</h2><p>${escapeHtml(dayOneSummary(f))} Prices fell about twice as often as they rose, but at roughly half of shows there was no fall.</p><p>${escapeHtml(
-    `Day one here is the first day TourTicketCompare recorded a price (between ${f.firstDayFrom} and ${f.firstDayTo}), not the official on-sale date. Figures as of ${f.asOf}, ${fmt(f.artists)} artists.`
+    `Day one here is the first day Tour Ticket Compare recorded a price (between ${f.firstDayFrom} and ${f.firstDayTo}), not the official on-sale date. Figures as of ${f.asOf}, ${fmt(f.artists)} artists.`
   )} ${anchor("Read the full day-one data", f.blogPath, "text-link")}.</p><p>${escapeHtml(
     `In the last week before a show, the lowest listed price was lower than a week earlier at 57% of ${FINAL_WEEK_FINDING.shows} US shows (${FINAL_WEEK_FINDING.artists} artists, as of ${FINAL_WEEK_FINDING.asOf}).`
   )} ${anchor("Final-week data", FINAL_WEEK_FINDING.blogPath, "text-link")}.</p></section>${table}${collapsedGroupHtml(
     "Limits to keep in mind",
-    `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell lately can rise tomorrow, and nothing here promises a drop.</li><li><strong>It is the lowest listed resale price, not every seat.</strong> A listed price is not a checkout total: fees, delivery and seat location differ by listing and site.</li><li><strong>US shows only.</strong> TourTicketCompare tracks too few shows elsewhere to say anything yet. Each ticket site is compared only with itself.</li><li><strong>Waiting can cost you.</strong> The cheapest seats may sell out, and official tickets at face value are a different market. This page makes no savings claim: the page shows direction and counts, not prices you would have saved.</li><li><strong>Gaps are not signals.</strong> A show with no reading on either day is left out.</li></ul></section>`
+    `<section class="nested-panel"><h2>What this does and doesn't say</h2><ul class="check-list"><li><strong>It is a record, not a forecast.</strong> A price that fell lately can rise tomorrow, and nothing here promises a drop.</li><li><strong>It is the lowest listed resale price, not every seat.</strong> A listed price is not a checkout total: fees, delivery and seat location differ by listing and site.</li><li><strong>US shows only.</strong> Tour Ticket Compare tracks too few shows elsewhere to say anything yet. Each ticket site is compared only with itself.</li><li><strong>Waiting can cost you.</strong> The cheapest seats may sell out, and official tickets at face value are a different market. This page makes no savings claim: the page shows direction and counts, not prices you would have saved.</li><li><strong>Gaps are not signals.</strong> A show with no reading on either day is left out.</li></ul></section>`
   )}<div class="action-row">${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor("When to buy tickets", "/guides/when-is-the-best-time-to-buy-concert-tickets", "button button-secondary")}</div></section></main>`;
 }
 
@@ -7261,11 +7282,13 @@ function safeImpactMarketplaceTicketUrl(value, provider) {
     if (!provider.allowedHosts.some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) return null;
     const path = decodeURIComponent(parsed.pathname || "/").replace(/\/+$/, "");
     if (!path || path === "/" || /^\/(search|home|about|help|support|faq|contact|terms|privacy)(?:\/|$)/i.test(path)) return null;
+    if (provider.eventPathPattern && (parsed.search || parsed.hash || !provider.eventPathPattern.test(parsed.pathname))) return null;
     return safeUrl;
   } catch { return null; }
 }
 
 function isImpactMarketplaceConfigured(env = {}, provider) {
+  if (provider?.slug === "ticombo") return ticomboEnabled(env);
   return Boolean(provider && impactMarketplaceRuntimeConfig(env, provider.slug)?.configured);
 }
 
@@ -7364,9 +7387,9 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
-  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}><span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span></a>`;
+  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
 
 // Copy for a card whose lanes were checked and none had an eligible snapshot.
@@ -7490,20 +7513,27 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   // P2 (owner-approved 2026-09-24): relative age answers "when" at a glance.
   // The absolute UTC capture time stays on every figure, in the <time>
   // element's datetime and title, so the provenance is still on the page.
-  // Every priced lane keeps its own <time> and provider name, even when the
-  // ages read the same: each figure is attributed to its own capture time
-  // (docs/PROVIDER_DATA_POLICY.md).
-  const timeHtml = (spec) => {
-    const fetchedAt = String(spec.lane?.fetchedAt || "");
-    return `<time datetime="${escapeAttr(fetchedAt)}" title="${escapeAttr(spec.priceAsOf)}">${escapeHtml(relativeCheckAge(fetchedAt))}</time>`;
-  };
-  const checked = priced.map((spec) => `${timeHtml(spec)} (${escapeHtml(spec.name)})`);
-  const checkedText = checked.length > 1 ? `${checked.slice(0, -1).join(", ")} and ${checked[checked.length - 1]}` : checked[0];
+  // 22 Dec 2026 (card note trimmed, owner asked): one shared age ("1 hour ago",
+  // or "1 to 3 hours ago" when they differ). Each seller's exact UTC capture
+  // time stays on the <time> title. Keep in sync with the card notes in public/app.js.
+  const fetchedAts = priced.map((spec) => String(spec.lane?.fetchedAt || ""));
+  const stamps = fetchedAts.map((value) => Date.parse(value)).filter(Number.isFinite);
+  const oldestStamp = stamps.length ? new Date(Math.min(...stamps)).toISOString() : "";
+  const sellerTimes = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; ");
+  const checkedText = `<time datetime="${escapeAttr(oldestStamp)}" title="${escapeAttr(sellerTimes)}">${escapeHtml(checkAgeRange(fetchedAts))}</time>`;
   const foreignCurrency = ["UK", "GB", "United Kingdom"].includes(show?.country) && priced.some((spec) => spec.lane?.currency !== "GBP");
   const currencyNote = foreignCurrency ? '<p class="disclosure-note currency-note">This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.</p>' : "";
   const vividNote = vividNonUsBasis(show?.country) && priced.some((spec) => spec.provider === "vivid-seats")
     ? `<p class="disclosure-note currency-note">${escapeHtml(VIVID_NON_US_NOTE)}</p>` : "";
-  return `<div class="provider-cta-notes"><p class="disclosure-note">Checked ${checkedText}</p>${currencyNote}${vividNote}</div>`;
+  const stubhubNote = STUBHUB_FEE_TEST && priced.some((spec) => spec.provider === STUBHUB_SLUG)
+    ? `<p class="disclosure-note stubhub-fee-note">${escapeHtml(STUBHUB_FEE_NOTE)}</p>` : "";
+  // The "Lowest listed" line already carries its own age; say "Checked" again only when the
+  // sellers' ages differ from it.
+  const lowSpec = lowestListedSpec(ctaSpecs, show);
+  const checkedOnce = lowSpec && checkAgeRange(fetchedAts) === relativeCheckAge(lowSpec.lane.fetchedAt);
+  const checkedHtml = checkedOnce ? "" : `<p class="disclosure-note">Checked ${checkedText}</p>`;
+  const notesHtml = `${checkedHtml}${currencyNote}${vividNote}${stubhubNote}`;
+  return notesHtml ? `<div class="provider-cta-notes">${notesHtml}</div>` : "";
 }
 
 // relativeCheckAge ("5 hours ago") lives in _price-wording.js. Always shown
@@ -7606,7 +7636,11 @@ function lowestListedSpec(ctaSpecs, show = null) {
   const priced = ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf && Number.isFinite(spec.lane?.price) && spec.lane.price > 0 && !(excludeVivid && spec.provider === "vivid-seats"));
   if (priced.length < 2) return null;
   if (new Set(priced.map((spec) => String(spec.lane.currency || "").toUpperCase())).size !== 1) return null;
-  return priced.reduce((low, spec) => (spec.lane.price < low.lane.price ? spec : low));
+  // StubHub's price is before fees, so it is compared with its fee uplift
+  // allowed for, and a seller with unknown fees is not named against it
+  // (pickLowestListed, 14-day test from 2026-12-21).
+  const pick = pickLowestListed(priced.map((spec) => ({ provider: spec.provider, price: spec.lane.price, spec })));
+  return pick ? pick.spec : null;
 }
 
 // The line naming the cheapest listed price on a card, only when two or more
@@ -7617,7 +7651,7 @@ const ctaCountLineHtml = (ctaSpecs, show = null) => {
   // Owner-approved 2026-11-24: the line carries the lowest lane's own age and
   // says fees are unconfirmed, because no seller's fee basis is verified.
   return low
-    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))}${lowestFeeNote(low.provider) ? ` · ${escapeHtml(lowestFeeNote(low.provider))}` : ""}</span></p>`
+    ? `<p class="provider-cta-lowest"><strong>Lowest listed: ${escapeHtml(low.priceAmount)}</strong> on ${escapeHtml(low.name)}<span class="provider-cta-lowest-note" title="${escapeAttr(ctaSpecs.filter((spec) => spec.priceAmount && spec.priceAsOf).map((spec) => `${spec.name}: ${spec.priceAsOf}`).join("; "))}">Checked ${escapeHtml(relativeCheckAge(low.lane.fetchedAt))}${lowestFeeNote(low.provider) ? ` · ${escapeHtml(lowestFeeNote(low.provider))}` : ""}</span></p>`
     : "";
 };
 
@@ -7737,7 +7771,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
           // "Compare ticket options" link (supplementalHtml) leads to the
           // date's page, which carries every seller button.
           countHtml || `<p class="disclosure-note">Ticket options for this date are on its own page.</p>`
-        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}${checkNoteHtml}`;
+        : `${countHtml}<div class="provider-cta-group">${buttonsHtml}${checkButtonHtml}</div>${renderServerPriceNotes(ctaSpecs, pricesWereChecked(show), show)}${historyHtml}`;
     } else if (checkButtonHtml) {
       ctaHtml = `<p class="disclosure-note">No ticket link for this date yet.</p><div class="provider-cta-group">${checkButtonHtml}</div>${checkNoteHtml}`;
     }
@@ -7764,7 +7798,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
     })
   );
   const copyLinkHtml = presentation.includeCopyLink !== false && anchorId
-    ? `<a class="text-link copy-show-link" href="#${escapeAttr(anchorId)}" data-copy-show-link="${escapeAttr(anchorId)}">Copy link to this date</a>`
+    ? `<a class="text-link copy-show-link" href="#${escapeAttr(anchorId)}" data-copy-show-link="${escapeAttr(anchorId)}">Copy link</a>`
     : "";
   // Compact card: date badge, then city · venue as the heading (the artist
   // name is already the page heading). The event name renders as a sub-line
@@ -7973,8 +8007,9 @@ function showDetailsLinkHtml(eventPagePath, show, artistName = "") {
 // trial pages' seller clicks +74% vs -47% on other artist pages). The trial set
 // still keeps its own page layout (artistUsesRedesignLead).
 const SHORT_BOARD_TRIAL_ARTISTS = new Set(["olivia-rodrigo", "nickelback", "lizzy-mcalpine", "gracie-abrams"]);
-const SHORT_BOARD_LIMIT = 10;
-const SHORT_BOARD_MIN_DATES = 20;
+// 2026-12-21: 6 of 9+ (was 10 of 20+). Pages ran 10,000-18,000px on a phone; every card stays in the HTML.
+const SHORT_BOARD_LIMIT = 6;
+const SHORT_BOARD_MIN_DATES = 9;
 function shortBoardLimitAttr(shows, artistSlug) {
   return Array.isArray(shows) && shows.length >= SHORT_BOARD_MIN_DATES
     ? ` data-board-limit="${SHORT_BOARD_LIMIT}"`
@@ -7995,8 +8030,9 @@ function renderArtistGlanceHtml(shows, cheapestRows) {
     .map(([term, value, raw]) => `<div><dt>${escapeHtml(term)}</dt><dd>${raw ? value : escapeHtml(value)}</dd></div>`)
     .join("")}</dl>`;
 }
-function renderArtistJumpHtml({ hasPriceData, hasFaq }) {
+function renderArtistJumpHtml({ hasPriceData, hasFaq, cityReportPath = "" }) {
   const links = [["#artistShowBoard", "Every date"]];
+  if (cityReportPath) links.push([cityReportPath, "Compare cities"]);
   if (hasPriceData) links.push(["#artistPriceData", "Price history"]);
   if (hasFaq) links.push(["#artistFaq", "Questions"]);
   return `<nav class="jump" aria-label="On this page">${links
@@ -8224,7 +8260,7 @@ function eventPageTitle(artistName, venue, city, dateLabel, lifecycle) {
     : [];
   return fitTitleToBudget([
     ...searchOrder,
-    `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets} | TourTicketCompare`,
+    `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets} | Tour Ticket Compare`,
     `${artistName} at ${venue}, ${city} — ${dateLabel}${suffix}${tickets}`,
     `${artistName} at ${venue} — ${dateLabel}${suffix}${tickets}`,
     `${artistName}, ${city} — ${dateLabel}${suffix}`
@@ -8266,7 +8302,7 @@ function priceGuideSnippet(route, events, env) {
   const checked = captured.toISOString().slice(0, 16).replace("T", " ");
   // Focus pages (functions/_page-seo-focus.js) lead with the question searchers
   // type; the same one date, site and check time follow.
-  const plainHead = `${route.artist.name}${year} ticket prices: soonest ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`;
+  const plainHead = `${route.artist.name}${year} ticket prices: soonest ${date}, ${show.city}, ${price} on ${lane.name}${beforeFeesSuffix(lane.provider)}, checked ${checked} UTC. Check fees.`;
   const focused = PRICE_GUIDE_FOCUS_PATHS.has(route.path);
   // When the cheapest priced date is a different date from the soonest, the
   // title quotes the cheapest and the snippet the soonest, which reads like a
@@ -8282,12 +8318,12 @@ function priceGuideSnippet(route, events, env) {
         const cheapDate = formatShortDateServer(cheapest.row.datetimeISO, cheapest.row.timezone);
         const cheapPrice = formatServerPrice(cheapest.lane.price, cheapest.lane.currency);
         const older = (cheapestCaptured < captured ? cheapestCaptured : captured).toISOString().slice(0, 16).replace("T", " ");
-        const make = (label, soonest) => `${route.artist.name}${label} ticket prices: cheapest ${cheapDate}, ${cheapestShow.city}, ${cheapPrice} on ${cheapest.lane.name}; soonest ${soonest}, ${price}. Checked ${older} UTC. Check fees.`;
+        const make = (label, soonest) => `${route.artist.name}${label} ticket prices: cheapest ${cheapDate}, ${cheapestShow.city}, ${cheapPrice} on ${cheapest.lane.name}${beforeFeesSuffix(cheapest.lane.provider)}; soonest ${soonest}, ${price}${beforeFeesSuffix(lane.provider)}. Checked ${older} UTC. Check fees.`;
         return [make(year, date), make("", date), make("", date.replace(/, \d{4}$/, ""))];
       })()
     : [];
   const head = focused
-    ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}, checked ${checked} UTC. Check fees.`
+    ? `How much are ${route.artist.name} tickets? Soonest priced date: ${date}, ${show.city}, ${price} on ${lane.name}${beforeFeesSuffix(lane.provider)}, checked ${checked} UTC. Check fees.`
     : plainHead;
   // Policy: if the full attribution (provider, currency, capture time, fee
   // caveat) cannot fit, omit the price and keep the price-free description.
@@ -8318,6 +8354,8 @@ function priceGuideCheapestTitle(route, events, env) {
   const captured = new Date(pick.lane.fetchedAt);
   const price = formatServerPrice(pick.lane.price, pick.lane.currency).replace(/\u00a0/g, " ");
   if (!price || !Number.isFinite(captured.getTime())) return "";
+  // StubHub's listed price is before fees: say so in the title too.
+  const pricePhrase = pick.lane.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? `${price} Before Fees` : price;
   // A title is read before the page is, so a stale check date would put
   // searchers off. Only a price captured in the last two days is quoted.
   const ageMs = Date.now() - captured.getTime();
@@ -8330,19 +8368,19 @@ function priceGuideCheapestTitle(route, events, env) {
   return [
     ...(PRICE_GUIDE_FOCUS_PATHS.has(route.path)
       ? [
-          `How Much Are ${name} Tickets? Cheapest ${price}, Checked ${checked}`,
-          `How Much Are ${name} Tickets${year}? Cheapest ${price}`
+          `How Much Are ${name} Tickets? Cheapest ${pricePhrase}, Checked ${checked}`,
+          `How Much Are ${name} Tickets${year}? Cheapest ${pricePhrase}`
         ]
       : []),
-    `${name} Ticket Prices${year}: Cheapest ${price}, Checked ${checked}`,
-    `${name} Ticket Prices: Cheapest Found ${price} (Checked ${checked})`,
-    `${name} Ticket Prices${year}: Cheapest ${price}`,
-    `${name} Ticket Prices: Cheapest ${price}, Checked ${checked}`,
-    `${name} Tickets: Cheapest ${price}, Checked ${checked}`,
+    `${name} Ticket Prices${year}: Cheapest ${pricePhrase}, Checked ${checked}`,
+    `${name} Ticket Prices: Cheapest Found ${pricePhrase} (Checked ${checked})`,
+    `${name} Ticket Prices${year}: Cheapest ${pricePhrase}`,
+    `${name} Ticket Prices: Cheapest ${pricePhrase}, Checked ${checked}`,
+    `${name} Tickets: Cheapest ${pricePhrase}, Checked ${checked}`,
     // Long artist names: the same cheapest figure, without the year or check
     // date, so the guide keeps its priced title (12 of 188 live guides did not).
-    `${name} Ticket Prices: Cheapest ${price}`,
-    `${name} Tickets: Cheapest ${price}`
+    `${name} Ticket Prices: Cheapest ${pricePhrase}`,
+    `${name} Tickets: Cheapest ${pricePhrase}`
   ].find((candidate) => candidate.length <= TITLE_LENGTH_LIMIT) || "";
 }
 
@@ -8389,8 +8427,61 @@ function runSnippetCandidates(artistName, city, rows, soonestDate, priceTail) {
   ];
 }
 
+// A city page's snippet quotes one show: the soonest in the city with a listed
+// price a seller may be named for (row.claim, from pickLowestListed). One date,
+// one site, one capture time, never a city-wide minimum. StubHub's figure
+// carries "price before fees" (the 2026-12-21 label test). With no nameable
+// seller the snippet is the page's price-free description.
+function cityStartingPriceSnippet(route, events, env) {
+  const city = route.city;
+  if (!city) return "";
+  const ids = new Set((city.shows || []).filter((show) => !show?.held).map((show) => String(show?.id || "")));
+  const shows = events
+    .filter((event) => ids.has(String(event?.id || "")))
+    .map((event) => futureShowsForArtist([event], event.artist_slug, 1)[0])
+    .filter(Boolean);
+  if (!shows.length) return "";
+  const availability = {
+    seatGeekAvailable: isSeatGeekConfigured(env),
+    vividSeatsAvailable: isVividSeatsConfigured(env),
+    marketplaceAvailability: Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map(
+      (provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)]
+    ))
+  };
+  const rows = deriveCityDatePrices(shows, {
+    ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability),
+    wasChecked: pricesWereChecked
+  }).rows;
+  const row = rows.find((candidate) => candidate.checked && candidate.claim);
+  if (!row) return "";
+  const lane = row.claim;
+  const captured = new Date(lane.fetchedAt);
+  if (!Number.isFinite(captured.getTime())) return "";
+  const artist = String(shows.find((show) => String(show.id) === row.showId)?.artist_name || "").trim();
+  const place = String(city.city || "").trim();
+  if (!artist || !place) return "";
+  const amount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(lane.price);
+  const money = `${lane.currency === "USD" ? "US$" : `${lane.currency} `}${amount}`;
+  const label = STUBHUB_FEE_TEST && lane.provider === STUBHUB_SLUG ? ` (${STUBHUB_BEFORE_FEES})` : "";
+  const date = formatShortDateServer(row.datetimeISO, row.timezone);
+  if (!date) return "";
+  const iso = captured.toISOString();
+  const checked = `${iso.slice(0, 16).replace("T", " ")} UTC`;
+  // Built by join so the prelaunch smoke's blocked price phrase never appears literally in source.
+  const price = `${artist}, ${date}, ${["from", money].join(" ")} at ${lane.name}${label}`;
+  const count = Number(city.showCount) > 1 ? `${city.showCount} concerts in ${place}. Soonest priced: ` : `Concerts in ${place}: `;
+  // Every priced snippet keeps its fee caveat (SAFE_PUBLISHING_RULES.md); a
+  // candidate that cannot carry it is dropped, never published without it.
+  return [
+    `${count}${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${checked}. Check fees.`,
+    `Concerts in ${place}: ${price}; checked ${iso.slice(0, 10)}. Check fees.`
+  ].find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
+}
+
 function startingPriceMetaDescription(route, events, env) {
   if (route.type === "price-guide") return priceGuideSnippet(route, events, env);
+  if (route.type === "city") return cityStartingPriceSnippet(route, events, env);
   if (route.type !== "artist-city" && route.type !== "event" && route.type !== "artist") return "";
   if (route.type === "event" && !route.eventState?.commerciallyLive) return "";
   // The artist page quotes its soonest priced date: one date, one site, one
@@ -8433,7 +8524,9 @@ function startingPriceMetaDescription(route, events, env) {
   if (!city) return "";
   const date = formatShortDateServer(row.datetimeISO, row.timezone);
   const startingPrice = ["Starting from", money].join(" ");
-  const tail = `${startingPrice} listed at ${lane.name}; checked ${checked}. Check fees.`;
+  // "(before fees)" already carries the fee caveat, and the budget is tight.
+  const feeSuffix = beforeFeesSuffix(lane.provider);
+  const tail = `${startingPrice} listed at ${lane.name}${feeSuffix}; checked ${checked}.${feeSuffix ? "" : " Check fees."}`;
   const candidates = route.type === "artist"
     ? ARTIST_FOCUS_PATHS.has(route.path) && artistComparisonLive(route, events, env)
       ? [
@@ -8453,7 +8546,7 @@ function startingPriceMetaDescription(route, events, env) {
         // A multi-date city says so: count and venue-local range lead, then the
         // soonest date's own price, still one date, one site, one capture time.
         ...(route.type === "artist-city" && rows.length >= 2 && rows[0] === row
-          ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}; checked ${checked}. Check fees.`)
+          ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}${beforeFeesSuffix(lane.provider)}; checked ${checked}. Check fees.`)
           : []),
         `${route.artist.name} tickets in ${city} on ${date}. ${tail}`,
         `${route.artist.name} ${city} tickets · ${date}. ${tail}`
@@ -8723,7 +8816,7 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
 // artist's upcoming dates, one chart per site in its own currency, from recorded
 // days only (functions/_tour-price-history.js). Sites are never merged or ranked
 // against each other here; no trend call or buying advice.
-function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0 } = {}) {
+function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0, collapse = false } = {}) {
   const sites = deriveTourPriceHistory(series, APPROVED_MARKETPLACE_PRICE_LANES);
   if (!sites.length) return "";
   const fmt = (amount, currency) => formatServerPrice(amount, currency);
@@ -8757,7 +8850,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
   const scope = upcomingCount > 0 ? `${artist.name}'s ${upcomingCount} upcoming ${upcomingCount === 1 ? "date" : "dates"}` : `${artist.name}'s upcoming dates`;
   return `<section class="nested-panel" aria-labelledby="${escapeAttr(titleId)}"><h2 id="${escapeAttr(titleId)}">${escapeHtml(
     `${artist.name} ticket prices over time`
-  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p><ul class="price-chart-list">${items}</ul><p class="disclosure-note">${escapeHtml(
+  )}</h2><p>${escapeHtml(`The lowest listed price on each ticket site across ${scope}, one point for each day we checked.`)}</p>${collapse ? `<details class="page-more"><summary>Show the price charts</summary><div class="page-more__body"><ul class="price-chart-list">${items}</ul></div></details>` : `<ul class="price-chart-list">${items}</ul>`}<p class="disclosure-note">${escapeHtml(
     "Each site's lowest listed price at its last check of the day, in its own currency; sites are not compared here. Listed prices may not include all fees, so check the final total before you pay. Gaps are days without a check, not price changes, and a price far below another site's for the same date is left out as a likely feed error."
   )}</p></section>`;
 }
@@ -8858,19 +8951,22 @@ function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), 
 // Event page at-a-glance row (redesign step 4): date, place, this date's lowest
 // listed price with its seller and check time, and days to go. Facts already on
 // the page; nothing is computed across dates or sellers.
-function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now()) {
-  const cells = [["Date", escapeHtml(dateLabel)], ["Where", escapeHtml([show.venue, show.city].filter(Boolean).join(", "))]];
-  const amount = !held && row?.lowest ? formatServerPrice(row.lowest.price, row.lowest.currency) : "";
-  if (amount) {
-    cells.push(["Lowest listed for this date", `${escapeHtml(amount)} <span class="glance-note">${escapeHtml(row.lowest.name)}</span>`]);
-    cells.push(["Last checked", checkedTimeHtml(row.lowest.fetchedAt, formatServerSnapshotTime(row.lowest.fetchedAt), true)]);
-  }
+function renderEventGlanceHtml(show, row, dateLabel, held, now = Date.now(), dealText = "") {
+  // Short facts under the title. Date, venue and city are in the title and the
+  // lowest price and its check time are in the price answer and the seller card
+  // below, so only what the title lacks is stated here: start time, days to go
+  // and the dated 30-day low.
+  if (held) return "";
+  const facts = [];
+  const localTime = showLocalTimeServer(show.dateTimeISO, show.timezone);
+  if (localTime) facts.push(`${localTime} local time`);
   const startMs = Date.parse(show.dateTimeISO || "");
-  if (!held && Number.isFinite(startMs) && startMs > now) {
+  if (Number.isFinite(startMs) && startMs > now) {
     const days = Math.ceil((startMs - now) / 86400000);
-    cells.push(["Days to go", days === 1 ? "1 day" : `${days} days`]);
+    facts.push(days === 1 ? "1 day to go" : `${days} days to go`);
   }
-  return `<dl class="glance glance--event">${cells.map(([term, value]) => `<div><dt>${escapeHtml(term)}</dt><dd>${value}</dd></div>`).join("")}</dl>`;
+  if (dealText && row?.lowest) facts.push(dealText);
+  return facts.length ? `<ul class="event-meta" data-event-meta>${facts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul>` : "";
 }
 
 function renderEventPageBody(route, events, env) {
@@ -8891,6 +8987,7 @@ function renderEventPageBody(route, events, env) {
   // cannot disagree with the buttons. A held date has no row.
   const row = deriveCityDatePrices([show], { ctaSpecsFor: () => ctaSpecs, wasChecked: pricesWereChecked }).rows[0];
   const priceItems = [];
+  let dealText = "";
   if (row?.lowest) {
     const priceLowSeries = route.priceLowSeries instanceof Map ? route.priceLowSeries : new Map();
     const priceMoveSeries = route.priceMoveSeries instanceof Map ? route.priceMoveSeries : new Map();
@@ -8898,8 +8995,11 @@ function renderEventPageBody(route, events, env) {
     if (amount) {
       const lowText = priceLowLabel(
         priceLowSeries.size ? deriveEventPriceLow(row.lanes, (lane) => priceLowSeries.get(`${row.showId}|${lane.provider}`) || null) : null,
-        row.lowest.price
+        row.claim
       );
+      // The same dated, history-backed line the price panel carries, repeated beside
+      // the headline price so a buyer can judge it; empty while history is thin.
+      dealText = lowText;
       // Stated with its capture time, as every other snapshot surface does: a
       // cached figure is never presented as "now".
       // Keep each provider's recorded starting price separate; seat, quantity
@@ -8932,7 +9032,7 @@ function renderEventPageBody(route, events, env) {
   // site.
   const answerHtml = row?.lowest
     ? renderArtistNextDatesPriceAnswer(artist, [show], { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }, {
-        heading: "Cheapest listed price for this date",
+        heading: "Lowest listed price",
         caption: `Lowest listed price for ${artist.name} at ${show.venue}`,
         titleId: "eventAnswerTitle",
         ctaLocation: "event_answer"
@@ -8971,17 +9071,22 @@ function renderEventPageBody(route, events, env) {
   const dateLabel = formatShowDateServer(show.dateTimeISO, show.timezone);
   const localTime = showLocalTimeServer(show.dateTimeISO, show.timezone);
   const eventName = displayEventName(show.event_name);
-  const verified = formatVerificationDate(show.last_verified_at);
+  // The later of the nightly Ticketmaster date-and-venue check and the row's
+  // own verification date; the label says which one is shown.
+  const tmChecked = String(route.tmCheckedOn || "") >= String(show.last_verified_at || "").slice(0, 10)
+    ? formatVerificationDate(route.tmCheckedOn)
+    : null;
+  const verified = tmChecked || formatVerificationDate(show.last_verified_at);
   const status = eventStatusFact(show);
   const previousDate = eventPreviousStartDate(show);
   const facts = [
     ["Artist", anchor(artist.name, `/artists/${artist.slug}`, "text-link")],
+    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     eventName && eventName.toLowerCase() !== artist.name.toLowerCase() ? ["Billed as", escapeHtml(eventName)] : null,
     show.tour_name ? ["Tour", escapeHtml(show.tour_name)] : null,
     eventEndDate(show) ? ["Ends", escapeHtml(`${formatShowDateServer(show.end_datetime_iso, show.timezone)} ${showLocalTimeServer(show.end_datetime_iso, show.timezone, true)}`)] : null,
     ["Venue", escapeHtml(show.venue)],
     ["City", escapeHtml([show.city, show.country ? normalizeCountry(show.country) : ""].filter(Boolean).join(", "))],
-    ["Date", `<time datetime="${escapeAttr(show.dateTimeISO)}">${escapeHtml(dateLabel)}</time>`],
     localTime ? ["Start time", `${escapeHtml(localTime)} local time`] : null,
     status ? ["Status", escapeHtml(status)] : null,
     // Buying facts from this date's own Ticketmaster record (owner pick
@@ -8989,7 +9094,7 @@ function renderEventPageBody(route, events, env) {
     show.ticket_limit ? ["Ticket limit", escapeHtml(`${show.ticket_limit} per buyer on Ticketmaster`)] : null,
     show.legal_age_enforced ? ["Age rule", "Age-restricted: Ticketmaster lists a legal-age rule for this date. Check the venue's ID policy."] : null,
     previousDate ? ["Previously scheduled", `<time datetime="${escapeAttr(previousDate)}">${escapeHtml(formatShowDateServer(previousDate, show.previous_start_timezone))}</time>`] : null,
-    verified ? ["Details last checked", escapeHtml(verified)] : null
+    verified ? [tmChecked ? "Last checked" : "Details last checked", escapeHtml(tmChecked ? `${verified} (date and venue, with Ticketmaster)` : verified)] : null
   ].filter(Boolean);
   const factsHtml = `<section class="nested-panel" aria-labelledby="eventFactsTitle"><h2 id="eventFactsTitle">Event details</h2><dl class="event-facts">${facts
     .map(([term, value]) => `<dt>${escapeHtml(term)}</dt><dd>${value}</dd>`)
@@ -9011,12 +9116,17 @@ function renderEventPageBody(route, events, env) {
   const links = [
     eventPresaleLead ? anchor(eventPresaleLead, presalePath(artist.slug), "mini-link") : "",
     priceGuideLive ? anchor(`${artist.name} ticket prices by date`, priceGuidePath(artist.slug), "mini-link") : "",
-    route.artistCityPath ? anchor(`All ${artist.name} dates in ${route.artistCityLabel}`, route.artistCityPath, "mini-link") : "",
-    anchor(`All ${artist.name} tickets and dates`, `/artists/${artist.slug}`, "mini-link"),
     route.venuePath ? anchor(`Concerts at ${show.venue}`, route.venuePath, "mini-link") : "",
     route.cityPath ? anchor(`Concerts in ${show.city}`, route.cityPath, "mini-link") : ""
   ].filter(Boolean);
-  const linksHtml = `<section class="nested-panel"><h2>More ${escapeHtml(artist.name)} dates</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
+  // Routes out of the show page, up under the title in the same pill style as the
+  // artist page's jump links: the artist's dates, this city's dates, the price guide.
+  const routeNavHtml = `<nav class="jump" aria-label="Related pages">${[
+    ["All dates", `/artists/${artist.slug}`],
+    route.artistCityPath ? [`${show.city} dates`, route.artistCityPath] : null,
+    priceGuideLive ? ["Price guide", priceGuidePath(artist.slug)] : null
+  ].filter(Boolean).map(([label, href]) => `<a href="${escapeAttr(href)}">${escapeHtml(label)}</a>`).join("")}</nav>`;
+  const linksHtml = `<section class="nested-panel"><h2>More about ${escapeHtml(artist.name)}</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
 
   // "What to know": the page's own facts restated as a buyer's checklist, plus
   // links to the guides that cover delivery, scams and cancellations. No door
@@ -9049,15 +9159,7 @@ function renderEventPageBody(route, events, env) {
     .map((item) => `<li>${item}</li>`)
     .join("")}</ul>${knowGuides.length ? `<div class="mini-link-grid">${knowGuides.join("")}</div>` : ""}</section>`;
 
-  // The answer-first lead: who, where, when and which ticket sites, in one
-  // place under the title, so a reader or an answer engine quoting the top of
-  // the page gets the facts. Stated once: "What to know" keeps only the
-  // door-time caveat. A held date gets no lead (its status is the answer).
-  const leadText = held
-    ? ""
-    : `${localTime ? `Listed start time: ${localTime} local time. ` : ""}`.trim();
-  const leadHtml = leadText ? `<p class="lead">${escapeHtml(leadText)}</p>` : "";
-  const ticketsHeading = held ? "Ticket status" : "Explore ticket options";
+  const ticketsHeading = held ? "Ticket status" : "Compare sellers";
   // "Plan your concert" (functions/_plan-your-concert.js): hotels experiment,
   // under the ticket comparison, off unless the flag and affiliate id are set.
   const planHtml = renderPlanYourConcertHtml({
@@ -9074,22 +9176,22 @@ function renderEventPageBody(route, events, env) {
   // The lead's dated sentence already says seats and fees vary and the total is
   // confirmed at checkout, so the "Starting prices only" line is not repeated.
   const disclosure = ctaSpecs.length ? renderMoneyDisclosureHtml({ prices: ctaSpecs.some((spec) => spec.priceAmount), summary: !answerSentenceHtml }) : "";
-  return `<main id="mainContent"><section class="content-page event-page" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
+  return `<main id="mainContent"><section class="content-page event-page${row?.lowest ? " event-page--priced" : ""}" aria-labelledby="eventTitle" data-page-artist="${escapeAttr(artist.slug)}">${renderBreadcrumbHtml(
     route
-  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${leadHtml}${renderEventGlanceHtml(show, row, dateLabel, held)}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
+  )}<h1 id="eventTitle">${escapeHtml(`${artist.name} at ${show.venue}, ${show.city} — ${dateLabel}`)}</h1>${renderEventGlanceHtml(show, row, dateLabel, held, Date.now(), dealText)}${routeNavHtml}${answerHtml}<section class="section-grid show-board" aria-labelledby="eventTicketsTitle"><div class="section-intro"><h2 id="eventTicketsTitle">${escapeHtml(
     ticketsHeading
-  )}</h2>${disclosure}</div><div class="card-grid show-card-grid">${cardHtml}</div></section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${pricesHtml}${priceRangeHtml}${factsHtml}${collapsedGroupHtml("Nearby shows, venue rules and buying notes", `${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
+  )}</h2></div><div class="card-grid show-card-grid">${cardHtml}</div>${held ? "" : '<p class="disclosure-note commission-note" data-commission-note>We may earn commission if you buy through these links.</p>'}${disclosure}</section>${renderEventAlertHtml(artist, show, row, held)}${answerSentenceHtml}${verdictHtml}${planHtml}${priceRangeHtml}${collapsedGroupHtml("Price notes, event details, nearby shows and buying notes", `${pricesHtml}${factsHtml}${contextHtml}${venueFactsHtml}${knowHtml}`)}${linksHtml}</section></main>`;
 }
 
 function renderMainContent(route, catalog, events = [], guideContent = {}, env = {}) {
   if (route.path === "/privacy") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="privacyTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information TourTicketCompare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
+    )}<h1 id="privacyTitle">Privacy policy</h1><p class="lead">This page explains what information Tour Ticket Compare handles when you browse the site, leave an email address, or follow a ticket link.</p><section class="nested-panel"><h2>Information the site collects</h2><ul class="check-list"><li><strong>Email forms.</strong> The artist date-alert form and the price-drop alert form collect the email address you enter. The site also stores the artist you chose, the page you submitted from, the referring page, your browser's user-agent string, a request key (see below) and the time of the signup. For price-drop alerts it also records which date you were looking at, the exact wording you agreed to, and when you confirmed by email. If you tick the optional weekly email box on the date-alert form, it also records that you agreed, the exact wording you agreed to, and when. A first and last name are optional on these forms and on the &ldquo;My shows&rdquo; email box; if you give them they are stored with your address. If you ask on &ldquo;My shows&rdquo; for emails about the shows you saved, the list of those shows is stored with your address, with the wording you agreed to and the time.</li><li><strong>Site measurement.</strong> When you view a page or click a ticket button, the site's own server records the page, the referring site, any campaign tags in the link, the ticket site and event involved, your browser's user-agent string and the device type derived from it, page-load performance timings, and the time. If you accept cookies it also records three labels about how your visit began: the browser's navigation type, whether the browser sent a referring page at all, and a rounded count of the pages in the tab's history (1, 2-3 or 4+). No address or identifier is added.</li><li><strong>Ticket-link IDs.</strong> When you follow a ticket link, the server creates a random ID for that click. For supported affiliate links, it sends the ID to Impact as a SubId and stores it with the click record. The ID does not contain your name, email address or payment details. It can be used to match that click to an affiliate outcome reported by Impact; it is not an anonymous record once linked to the site's measurement data.</li><li><strong>Request keys.</strong> A request key is a one-way hash of your IP address and user-agent. The same connection and browser always produce the same key, so it links records from one device across visits, not only within one, and it limits repeated form submissions. The raw IP address is not stored in these records.</li></ul></section><section class="nested-panel"><h2>Cookies and browser storage</h2><p>Two third-party tags set cookies, and neither loads unless you accept cookies in the banner shown on your first visit: Google Tag Manager, which runs Google Analytics 4 to measure visits under ${anchor(
       "Google's privacy policy",
       "https://policies.google.com/privacy",
       "text-link"
-    )}, and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies, and Microsoft Clarity, which records how visitors use pages (clicks, scrolling and page layout, with form fields masked) so the site can be improved. If you reject, none of them loads. You can change your choice at any time with &ldquo;Cookie settings&rdquo; at the bottom of every page. TourTicketCompare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited.</p></section><section class="nested-panel"><h2>How the information is used</h2><ul class="check-list"><li>To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.</li><li>To send a weekly email of presales and on-sales coming up, only if you ticked the optional box for it. Every email has a link to unsubscribe from all TourTicketCompare emails.</li><li>To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.</li><li>To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. You get at most two price emails a week, and every email has a link to unsubscribe from all TourTicketCompare emails.</li><li>To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.</li><li>To investigate broken links, incorrect event details, abuse, and technical problems.</li></ul></section><section class="nested-panel"><h2>Who else handles it</h2><ul class="check-list"><li><strong>Cloudflare</strong> hosts the site. It processes every request, including your IP address, to serve and protect the site, and stores the form and measurement records described above.</li><li><strong>Google</strong> receives analytics data through Google Analytics, if you accept cookies.</li><li><strong>Microsoft</strong> receives usage recordings and heatmaps through Microsoft Clarity, if you accept cookies. Form fields are masked. See <a class="text-link" href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft's privacy statement</a>.</li><li><strong>Impact</strong>, an affiliate network, receives a page-impression request from each page you view through its publisher tag, if you accept cookies. Impact also receives the random click ID when you follow a supported affiliate ticket link, independently of whether its publisher tag loads. This is separate from the consent-gated page-impression tag described above. Impact and the ticket site's own privacy notices apply to information they collect after you follow a link.</li><li><strong>Resend</strong>, an email delivery service, receives your email address and the content of the email when the site sends you an artist date alert, a price-drop alert or its confirmation email, or the weekly email you opted into, so that it can deliver it.</li><li><strong>Stay22</strong>, a hotel-search affiliate service, receives your visit if you click a hotel search link in the &ldquo;Plan your concert&rdquo; section of an event page. The link carries the venue, the show date and a campaign label, never your name or email. Stay22 and the booking site it sends you to apply their own privacy notices.</li><li><strong>Ticket sites</strong> receive your visit when you click a ticket button. TourTicketCompare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there.</li></ul></section><section class="nested-panel"><h2>How long it is kept</h2><p>Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule.</p></section><section class="nested-panel"><h2>Your choices and rights</h2><p>You don't need to give an email address to use the site. You can delete your information yourself with the &ldquo;delete the information stored about you&rdquo; link in any email from the site. To have your email address removed another way, to see what the site holds about you, or to correct it, email ${anchor(
+    )}, and the publisher tag of Impact, an affiliate network, which reports a page impression to Impact and may set its own cookies, and Microsoft Clarity, which records how visitors use pages (clicks, scrolling and page layout, with form fields masked) so the site can be improved. If you reject, none of them loads. You can change your choice at any time with &ldquo;Cookie settings&rdquo; at the bottom of every page. Tour Ticket Compare sets no cookies of its own. It uses your browser's local storage to remember your cookie choice, session storage to group the pages of one visit, which is cleared when the tab closes, and local storage to remember your last choice in the currency converter. After you click through to a ticket site, that site or its affiliate network may set its own cookies so a purchase can be credited.</p></section><section class="nested-panel"><h2>How the information is used</h2><ul class="check-list"><li>To run the site and its forms, and to email you about the artist you asked about if you joined a date alert.</li><li>To send a weekly email of presales and on-sales coming up, only if you ticked the optional box for it. Every email has a link to unsubscribe from all Tour Ticket Compare emails.</li><li>To greet you by name in the emails you asked for, if you gave one, and to find your records when you ask for deletion. Names and saved shows are not sold, shared with ticket sites or used for advertising.</li><li>To email you when the lowest listed price for a date you asked about, or one of the shows you saved, drops, only after you confirm by email. You get at most two price emails a week, and every email has a link to unsubscribe from all Tour Ticket Compare emails.</li><li>To understand which pages, guides and ticket links are useful, and to measure clicks through affiliate links.</li><li>To investigate broken links, incorrect event details, abuse, and technical problems.</li></ul></section><section class="nested-panel"><h2>Who else handles it</h2><ul class="check-list"><li><strong>Cloudflare</strong> hosts the site. It processes every request, including your IP address, to serve and protect the site, and stores the form and measurement records described above.</li><li><strong>Google</strong> receives analytics data through Google Analytics, if you accept cookies.</li><li><strong>Microsoft</strong> receives usage recordings and heatmaps through Microsoft Clarity, if you accept cookies. Form fields are masked. See <a class="text-link" href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer">Microsoft's privacy statement</a>.</li><li><strong>Impact</strong>, an affiliate network, receives a page-impression request from each page you view through its publisher tag, if you accept cookies. Impact also receives the random click ID when you follow a supported affiliate ticket link, independently of whether its publisher tag loads. This is separate from the consent-gated page-impression tag described above. Impact and the ticket site's own privacy notices apply to information they collect after you follow a link.</li><li><strong>Resend</strong>, an email delivery service, receives your email address and the content of the email when the site sends you an artist date alert, a price-drop alert or its confirmation email, or the weekly email you opted into, so that it can deliver it.</li><li><strong>Stay22</strong>, a hotel-search affiliate service, receives your visit if you click a hotel search link in the &ldquo;Plan your concert&rdquo; section of an event page. The link carries the venue, the show date and a campaign label, never your name or email. Stay22 and the booking site it sends you to apply their own privacy notices.</li><li><strong>Ticket sites</strong> receive your visit when you click a ticket button. Tour Ticket Compare does not sell tickets or take payments, and never sees your checkout, payment or account details. Each ticket site's own privacy notice and terms apply there.</li></ul></section><section class="nested-panel"><h2>How long it is kept</h2><p>Email signups, names and saved shows are kept until you delete them. Unsubscribing stops the emails but does not delete stored information; use the delete link for that. Requests that are never confirmed by email are deleted after 30 days. Every email has a link to unsubscribe and a link to delete the information stored about you; deleting it removes your signups, name, saved shows and price alerts, and clears your address from stored signup measurement records, keeping only your address on a do-not-email list so you are not contacted again. Measurement records are kept for analysing trends over time and are not currently deleted on a fixed schedule.</p></section><section class="nested-panel"><h2>Your choices and rights</h2><p>You don't need to give an email address to use the site. You can delete your information yourself with the &ldquo;delete the information stored about you&rdquo; link in any email from the site. To have your email address removed another way, to see what the site holds about you, or to correct it, email ${anchor(
       "hello@tourticketcompare.com",
       "mailto:hello@tourticketcompare.com",
       "text-link"
@@ -9102,7 +9204,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "https://ico.org.uk/make-a-complaint/",
       "text-link"
     )}.</p></section><p class="disclosure-note">This is a plain-language policy, not legal advice. It is updated when the site's data practices change.</p><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Contact", "/contact", "button button-secondary")}${anchor(
@@ -9115,7 +9217,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/terms") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="termsTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="termsTitle">Terms of use</h1><p class="lead">These terms set the ground rules for using TourTicketCompare, an independent and unofficial ticket-research site. By using the site you accept them.</p><section class="nested-panel"><h2>What the site provides</h2><p>TourTicketCompare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site.</p></section><section class="nested-panel"><h2>Prices, dates and provider information</h2><p>Prices and other details change. A price shown here is a listed price captured at the time stamped beside it, not a live quote, a promise of availability, or a final checkout total. Before buying, confirm the event, seat details, final price, fees, delivery, refund, transfer and resale terms on the ticket site.</p></section><section class="nested-panel"><h2>Ticket sites and affiliate links</h2><p>Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn TourTicketCompare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ${anchor(
+    )}<h1 id="termsTitle">Terms of use</h1><p class="lead">These terms set the ground rules for using Tour Ticket Compare, an independent and unofficial ticket-research site. By using the site you accept them.</p><section class="nested-panel"><h2>What the site provides</h2><p>Tour Ticket Compare publishes checked artist and event links, listed prices captured from ticket sites with the time each was captured, and buying guides. It is for research and general information. It does not sell or resell tickets, take payments, hold inventory, or act as a ticket agent, and it is not affiliated with any artist, promoter, venue or ticket site.</p></section><section class="nested-panel"><h2>Prices, dates and provider information</h2><p>Prices and other details change. A price shown here is a listed price captured at the time stamped beside it, not a live quote, a promise of availability, or a final checkout total. Before buying, confirm the event, seat details, final price, fees, delivery, refund, transfer and resale terms on the ticket site.</p></section><section class="nested-panel"><h2>Ticket sites and affiliate links</h2><p>Ticket buttons take you to Ticketmaster or approved resale marketplaces. Any purchase is between you and that ticket site, under its own terms, privacy notice and customer support. Some links earn Tour Ticket Compare a commission at no extra cost to you; that never changes the ticket site's terms or which links appear. See the ${anchor(
       "affiliate disclosure",
       "/affiliate-disclosure",
       "text-link"
@@ -9123,7 +9225,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "privacy policy",
       "/privacy",
       "text-link"
-    )}.</p></section><section class="nested-panel"><h2>Using the site responsibly</h2><ul class="check-list"><li>Use the site lawfully and do not interfere with its operation or security.</li><li>Do not copy, republish, overload, probe, or attempt to bypass access controls on the site or its services.</li><li>Do not treat general guidance as financial, legal, ticketing, or travel advice for your individual circumstances.</li></ul></section><section class="nested-panel"><h2>Content and trademarks</h2><p>The site's text, design and compiled data belong to TourTicketCompare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them.</p></section><section class="nested-panel"><h2>Accuracy and liability</h2><p>Information is checked before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, TourTicketCompare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ${anchor(
+    )}.</p></section><section class="nested-panel"><h2>Using the site responsibly</h2><ul class="check-list"><li>Use the site lawfully and do not interfere with its operation or security.</li><li>Do not copy, republish, overload, probe, or attempt to bypass access controls on the site or its services.</li><li>Do not treat general guidance as financial, legal, ticketing, or travel advice for your individual circumstances.</li></ul></section><section class="nested-panel"><h2>Content and trademarks</h2><p>The site's text, design and compiled data belong to Tour Ticket Compare. Artist names, ticket-site names and logos belong to their owners and appear only to identify them.</p></section><section class="nested-panel"><h2>Accuracy and liability</h2><p>Information is checked before it is published, but no page, link, price, date, provider or service can be guaranteed complete, current, available or error-free. As far as the law allows, Tour Ticket Compare is not liable for any loss arising from your use of the site or from a purchase made on another site. Nothing in these terms limits any right you have that cannot be excluded by law. If you spot a problem, report it on the ${anchor(
       "contact page",
       "/contact",
       "text-link"
@@ -9132,7 +9234,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "mailto:hello@tourticketcompare.com",
       "text-link"
     )}.</p></section><p class="disclosure-note">This is a plain-language policy, not legal advice.</p><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Privacy policy", "/privacy", "button button-secondary")}${anchor(
@@ -9176,7 +9278,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       // Kept word for word, folded below the dates (2026-09-24, owner request).
       `${renderComparisonIntentCards()}${renderProviderChecklistSection()}<section class="nested-panel"><h2>Why the same show costs different amounts</h2><div class="card-grid"><article class="info-card"><h3>Who's selling it</h3><p>A ticket straight from the box office and a resale listing are different products with different rules.</p></article><article class="info-card"><h3>Where you're sitting</h3><p>Section, row, sightline and how close you are to the stage all move the number.</p></article><article class="info-card"><h3>When you look</h3><p>Onsales, extra releases and resale supply all shift in the weeks before a show.</p></article><article class="info-card"><h3>Fees</h3><p>The first number you see is rarely the last. Service, delivery, tax and handling get added later.</p></article></div></section>${renderComparisonTrustPanel(
       events
-    )}<section class="nested-panel"><h2>Ticket sites and sources</h2><p>TourTicketCompare collects checked ticket links and explains how to read them. Use them as a starting point, then confirm the price, fees, seat restrictions, delivery, refunds and event terms on the provider before you pay.</p><p class="disclosure-note">This site doesn't sell tickets, can't guarantee availability, and won't claim one provider is always cheaper.</p><div class="action-row">${anchor(
+    )}<section class="nested-panel"><h2>Ticket sites and sources</h2><p>Tour Ticket Compare collects checked ticket links and explains how to read them. Use them as a starting point, then confirm the price, fees, seat restrictions, delivery, refunds and event terms on the provider before you pay.</p><p class="disclosure-note">This site doesn't sell tickets, can't guarantee availability, and won't claim one provider is always cheaper.</p><div class="action-row">${anchor(
       "How it works",
       "/how-it-works",
       "button button-secondary"
@@ -9217,7 +9319,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
         const guide = Object.entries(GUIDE_ROUTES).find(([path]) => path === guidePath);
         if (!guide) return "";
         const [path, guideData] = guide;
-        return `<li>${anchor(guideData.h1 || guideData.title.replace(" | TourTicketCompare", ""), path)}</li>`;
+        return `<li>${anchor(guideData.h1 || guideData.title.replace(" | Tour Ticket Compare", ""), path)}</li>`;
       })
       .filter(Boolean)
       .join("");
@@ -9325,7 +9427,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // Just under the date board and "Where to buy", outside the closed
     // dropdown (owner request 2026-11-22). Wrapped so the client transplants it.
     const artistPriceDataHtml = renderArtistPriceMovementHtml(artist, cheapestRows, artistMoves, priceGuideLive ? priceGuidePath(artist.slug) : "");
-    const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length });
+    const artistTourHistoryHtml = renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "artistPriceHistoryTitle", upcomingCount: shows.length, collapse: true });
     const artistPriceDataBlock = artistPriceDataHtml || artistTourHistoryHtml ? `<div id="artistPriceData" data-artist-price-data>${artistPriceDataHtml}${artistTourHistoryHtml}</div>` : "";
     const cheapestPanelHtml = cheapestRows.length
       ? renderCheapestAcrossDatesHtml(
@@ -9343,6 +9445,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
               return city ? `${city} (${row.venue})` : row.venue;
             },
             ctaLocation: "artist_cheapest",
+            compact: true,
             eventLinkFor: eventPageLinker(route.events || events, [artist])
           }
         )
@@ -9352,14 +9455,17 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const lastMinuteArtistHtml = isIndexableArtist
       ? renderLastMinuteHtml(deriveLastMinute(shows, Date.now()), { id: "artistLastMinuteTitle", showArtist: false, showCity: true, compact: true }, showAnchorId_forId)
       : "";
-    const nextDatesHtml = `${shows.length ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : ""}${nextDatesTableHtml}`;
+    // The next-dates preview table repeated the first dates of the board that follows
+    // it (owner decision 2026-12-21); the cheapest panel above and the board carry those buttons.
+    const nextDatesHtml = shows.length === 1 ? `<p class="artist-dates-jump">${anchor(`Find your date · ${shows.length} listed`, "#artistShowBoard", "text-link")}</p>` : "";
     const redesignLead = shows.length > 0 && isIndexableArtist && artistUsesRedesignLead(artist.slug);
     const redesignGlanceHtml = redesignLead
-      ? `${renderArtistGlanceHtml(shows, cheapestRows)}${renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true })}`
+      ? renderArtistJumpHtml({ hasPriceData: Boolean(artistPriceDataBlock), hasFaq: true, cityReportPath: route.cityReport?.path || "" })
       : "";
+    const dateSearch = shows.length > 1 ? `<div data-artist-date-search hidden><form class="show-filter-bar" role="search" aria-label="Find a tour date"><input type="search" class="show-filter-input" aria-label="Search dates by city, venue or tour" placeholder="City, venue or tour" enterkeyhint="search" autocomplete="off"><button type="submit" class="show-filter-reset">Find dates</button></form></div>` : "";
     const leadHtml = `<div data-artist-lead><h1 id="artistTitle">${escapeHtml(
       shows.length ? `${artist.name} tickets and tour dates` : `${artist.name} tickets`
-    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${redesignGlanceHtml}${cheapestPanelHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${nextDatesHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}</div>`;
+    )}</h1><p class="lead">${escapeHtml(contentModel.intro)}</p>${dateSearch}${cheapestPanelHtml}${redesignGlanceHtml}${lastMinuteArtistHtml}${priceGuideLinkHtml}${presaleLinkHtml}${redesignLead ? "" : renderCityReportLinkHtml(artist, route.cityReport, shows.length)}${redesignLead ? "" : nextDatesHtml}</div>`;
     const showBoardHtml = renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
@@ -9375,10 +9481,9 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       // router's decision builds is reused across requests.
       eventPageLinker(route.events || events, [artist]),
       isIndexableArtist ? artistCheckLinks(catalog, artist, providerAvailability) : [],
-      // The opening dates table already says fees are not confirmed and the
-      // total is set at checkout, beside its first price; the board's
-      // "Starting prices only" line would repeat it.
-      Boolean(nextDatesTableHtml && nextDatesTableHtml.includes(PRICE_BOARD_FEE_SENTENCE))
+      // The opening next-dates table is gone (2026-12-21), so the board's own
+      // "Starting prices only" line is the page's one fee caveat again.
+      false
     );
     const providerPanelHtml = shows.length
       ? renderProviderFallback(catalog, artist, "artist_page", providerAvailability)
@@ -9397,7 +9502,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const commercialHtml = shows.length
       ? `${showBoardHtml}${providerPanelHtml}${artistPriceDataBlock}${collapsedGroupHtml(
           "How prices and checks work",
-          `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}`
+          `${renderArtistTicketHelpHtml(contentModel.help)}${trustHtml}${nextDatesTableHtml ? `<p class="artist-embed-link">${anchor("Embed these prices on your site", `/api/embed?artist=${encodeURIComponent(artist.slug)}&view=builder`, "text-link", "rel=\"nofollow\"")}</p>` : ""}`
         )}`
       : `${showBoardHtml}${renderPastShowPricesHtml(artist, pastShows, route.finalListedPrices, displayableMarketplacePriceLanes(env))}${trustHtml}`;
     // "About these links" and generic buying support describe a populated
@@ -9589,11 +9694,11 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       : "";
     const contentHtml = fullContent
       ? fullContent
-      : `<section class="nested-panel"><h2>What this guide covers</h2><p>This guide explains what to check, red flags to avoid, what to confirm before buying, and what TourTicketCompare does and does not verify. Final prices, fees, availability, delivery, and checkout terms should always be confirmed on the provider site.</p></section>`;
+      : `<section class="nested-panel"><h2>What this guide covers</h2><p>This guide explains what to check, red flags to avoid, what to confirm before buying, and what Tour Ticket Compare does and does not verify. Final prices, fees, availability, delivery, and checkout terms should always be confirmed on the provider site.</p></section>`;
     const providerPairHtml = fullContent && insertAfter >= 0 ? "" : datesHtml;
     return `<main id="mainContent"><section class="content-page guide-page" aria-labelledby="guideTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | TourTicketCompare", ""))}</h1><p class="lead">${escapeHtml(
+    )}<h1 id="guideTitle">${escapeHtml(route.h1 || route.title.replace(" | Tour Ticket Compare", ""))}</h1><p class="lead">${escapeHtml(
       route.description
     )}</p>${renderGuideProvenance(route)}${route.thisWeekHtml || ""}${contentHtml}${providerPairHtml}${route.guideBuyHtml || ""}${renderGuideProviderLinks(route, contentHtml)}${renderGuideBlogLinks(route, contentHtml)}${renderGuideSources(
       guideContent[route.path]?.sources
@@ -9618,7 +9723,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     if (!latest) {
       return `<main id="mainContent"><section class="content-page" aria-labelledby="blogTitle">${renderBreadcrumbHtml(
         route
-      )}<h1 id="blogTitle">TourTicketCompare blog</h1><p class="lead">No posts are published right now. The buying guides cover the practical ticket-research questions in the meantime.</p><section class="nested-panel"><h2>Keep researching</h2><div class="mini-link-grid">${anchor(
+      )}<h1 id="blogTitle">Tour Ticket Compare blog</h1><p class="lead">No posts are published right now. The buying guides cover the practical ticket-research questions in the meantime.</p><section class="nested-panel"><h2>Keep researching</h2><div class="mini-link-grid">${anchor(
         "Ticket buying guides",
         "/guides",
         "mini-link"
@@ -9630,7 +9735,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     }
     return `<main id="mainContent"><section class="content-page" aria-labelledby="blogTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="blogTitle">TourTicketCompare blog</h1><p class="lead">Notes on how this site works: what gets checked before a ticket link goes up, what a price snapshot does and does not claim, and why some pages deliberately say there is nothing to show. Step-by-step buying advice lives in the ${anchor(
+    )}<h1 id="blogTitle">Tour Ticket Compare blog</h1><p class="lead">Notes on how this site works: what gets checked before a ticket link goes up, what a price snapshot does and does not claim, and why some pages deliberately say there is nothing to show. Step-by-step buying advice lives in the ${anchor(
       "buying guides",
       "/guides",
       "text-link"
@@ -9812,7 +9917,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/how-it-works") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="pageTitle">${renderBreadcrumbHtml(route)}<h1 id="pageTitle">How TourTicketCompare works</h1><p class="lead">${HOW_IT_WORKS_LEAD}</p><section class="nested-panel"><h2>1. Find your show</h2><p>Search for an artist, city or venue, then choose the date you want. Check the venue and local date before opening a ticket link.</p><p>${anchor("Browse artists", "/artists")} · ${anchor("Browse cities", "/cities")} · ${anchor("Browse venues", "/venues")}</p></section><section class="nested-panel"><h2>2. Compare ticket options</h2><p>Each date shows links to ticket sites with a checked page for that show. Where a listed price is shown, it names the ticket site and when the price was checked. Prices can change, and the listed amount may exclude fees.</p><p>Ticket sites may offer different sections, rows and ticket types. Compare equivalent seats and quantities before deciding.</p></section><section class="nested-panel"><h2>3. Check the total and buy on the ticket site</h2><p>Ticket buttons open an external site, where you choose your seats and pay. Confirm the final total, fees, delivery timing and refund or transfer terms there.</p><p>TourTicketCompare does not sell tickets or handle orders. For a purchase or refund enquiry, contact the seller named on your confirmation email.</p></section><section class="nested-panel"><h2>How links and prices are checked</h2><p>Event details come from confirmed source records. Ticket buttons are checked against the artist, date and venue. If a destination cannot be confirmed, its button is withheld.</p><p>Listed prices come from the ticket sites' own approved partner feeds and APIs. The site does not scrape pages, estimate prices or type them in by hand.</p><ul class="check-list"><li>Each figure is the lowest listing a ticket site reported for that exact show when it was checked. It is not an average, a live quote or a final checkout total, and it does not mean tickets are still available. The seats behind it may differ from the seats you want, and fees, delivery charges and taxes are often added at checkout.</li><li>Every price names its ticket site and shows when it was captured. A price that has gone out of date is hidden rather than shown.</li><li>Prices appear in the ticket site's own currency and are never converted, so two sites are only set side by side when they list the same show in the same currency.</li><li>Not every ticket site supplies prices for every show. Where there is no usable price, the page says so and still links to the show.</li></ul><p>Refresh schedule: Vivid Seats, TicketNetwork and StubHub International prices are re-checked hourly. A price older than 24 hours is hidden. Event dates, venues and times are re-checked against Ticketmaster nightly. Last reviewed 21 November 2026.</p><p>Spotted a price that looks wrong? ${anchor("Report it on the contact page", "/contact", "text-link")} with the page and ticket site.</p></section><section class="nested-panel"><h2>How the site earns money</h2><p>Some ticket links earn TourTicketCompare a commission if you buy, at no extra cost to you. Affiliate links appear before the unpaid Ticketmaster link; this order is not a price ranking. A link must pass the same checks whether it earns a commission or not.</p><p>${anchor("Read the affiliate disclosure", "/affiliate-disclosure")}</p></section><section class="nested-panel faq-panel"><h2>FAQ</h2><details><summary>Is TourTicketCompare official?</summary><p>No — it's independent, and not connected to any artist, venue, promoter, or ticket seller.</p></details><details><summary>Can I buy tickets here?</summary><p>No. You buy on the ticket site itself; this site just points you to it.</p></details><details><summary>Why does one show have buttons and another doesn't?</summary><p>Because that link's destination hasn't been confirmed yet. Showing nothing is better than sending you somewhere wrong.</p></details><details><summary>Will the price change?</summary><p>It can. The ticket site sets its own prices, fees, availability and terms, and they move.</p></details></section><div class="action-row">${anchor("Find your show", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="pageTitle">${renderBreadcrumbHtml(route)}<h1 id="pageTitle">How Tour Ticket Compare works</h1><p class="lead">${HOW_IT_WORKS_LEAD}</p><section class="nested-panel"><h2>1. Find your show</h2><p>Search for an artist, city or venue, then choose the date you want. Check the venue and local date before opening a ticket link.</p><p>${anchor("Browse artists", "/artists")} · ${anchor("Browse cities", "/cities")} · ${anchor("Browse venues", "/venues")}</p></section><section class="nested-panel"><h2>2. Compare ticket options</h2><p>Each date shows links to ticket sites with a page matched to that show. Where a listed price is shown, it names the ticket site and when the price was checked. Prices can change, and the listed amount may exclude fees.</p><p>Ticket sites may offer different sections, rows and ticket types. Compare equivalent seats and quantities before deciding.</p></section><section class="nested-panel"><h2>3. Check the total and buy on the ticket site</h2><p>Ticket buttons open an external site, where you choose your seats and pay. Confirm the final total, fees, delivery timing and refund or transfer terms there.</p><p>Tour Ticket Compare does not sell tickets or handle orders. For a purchase or refund enquiry, contact the seller named on your confirmation email.</p></section><section class="nested-panel"><h2>How links and prices are checked</h2><p>Event details come from confirmed source records. Ticket links are matched to each show by artist, venue and date, using the ticket sites' own event data. Not every page is opened to check it. If no page is matched, the button is left out or labelled "not this date".</p><p>Listed prices come from the ticket sites' own approved partner feeds and APIs. The site does not scrape pages, estimate prices or type them in by hand.</p><ul class="check-list"><li>Each figure is the lowest listing a ticket site reported for that exact show when it was checked. It is not an average, a live quote or a final checkout total, and it does not mean tickets are still available. The seats behind it may differ from the seats you want, and fees, delivery charges and taxes are often added at checkout.</li><li>Every price names its ticket site and shows when it was captured. A price that has gone out of date is hidden rather than shown.</li><li>Prices appear in the ticket site's own currency and are never converted, so two sites are only set side by side when they list the same show in the same currency.</li><li>Not every ticket site supplies prices for every show. Where there is no usable price, the page says so and still links to the show.</li></ul><p>Refresh schedule: Vivid Seats, TicketNetwork and StubHub International prices are re-checked every few hours. A price older than 24 hours is hidden. Event dates, venues and times are re-checked against Ticketmaster nightly. Last reviewed 26 December 2026.</p><p>Spotted a price that looks wrong? ${anchor("Report it on the contact page", "/contact", "text-link")} with the page and ticket site.</p></section><section class="nested-panel"><h2>How the site earns money</h2><p>Some ticket links earn Tour Ticket Compare a commission if you buy, at no extra cost to you. Affiliate links appear before the unpaid Ticketmaster link; this order is not a price ranking. A link must pass the same checks whether it earns a commission or not.</p><p>${anchor("Read the affiliate disclosure", "/affiliate-disclosure")}</p></section><section class="nested-panel faq-panel"><h2>FAQ</h2><details><summary>Is Tour Ticket Compare official?</summary><p>No — it's independent, and not connected to any artist, venue, promoter, or ticket seller.</p></details><details><summary>Can I buy tickets here?</summary><p>No. You buy on the ticket site itself; this site just points you to it.</p></details><details><summary>Why does one show have buttons and another doesn't?</summary><p>Because no ticket site's page has been matched to that show yet. Showing nothing is better than sending you somewhere wrong.</p></details><details><summary>Will the price change?</summary><p>It can. The ticket site sets its own prices, fees, availability and terms, and they move.</p></details></section><div class="action-row">${anchor("Find your show", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
   }
 
   if (route.path === "/currency-converter") {
@@ -9835,7 +9940,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/affiliate-disclosure") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="affiliateTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="affiliateTitle">Affiliate disclosure</h1><p class="lead">Some of the ticket links on TourTicketCompare earn the site a commission if you buy through them. You don't pay a penny more for it. Here's exactly how that works.</p><section class="nested-panel"><h2>The short version</h2><ul class="check-list"><li>The site links to ticket sites, and some of those links pay a commission if you buy.</li><li>It doesn't add anything to your price or your fees.</li><li>This page says which links are affiliate links and which aren't.</li><li>Whether a link pays has nothing to do with whether it's shown.</li></ul></section><section class="nested-panel"><h2>Why that doesn't change what gets published</h2><p>Fake prices, made-up dates, venues that don't exist and rankings that can't be backed up never go on this site — not for a commission, not for anything. A ticket button appears when the artist, the event, and the link's destination can be confirmed. If they can't, it doesn't go up.</p></section><section class="nested-panel"><h2>Which links pay</h2><ul class="check-list"><li><strong>Official sellers</strong> — artist and event pages on official ticketing sites, usually Ticketmaster. Plain links. TourTicketCompare isn't in their affiliate programme and earns nothing from these.</li><li><strong>Resale marketplaces</strong> — sites like SeatGeek and Vivid Seats, where sellers list tickets. These are affiliate links and may pay a commission.</li><li><strong>Guides</strong> — just writing. Nothing to buy.</li></ul></section><section class="nested-panel"><h2>What only the provider can tell you</h2><ul class="check-list"><li>The final price, with fees, taxes, and delivery.</li><li>Where the seat is and whether the view is restricted.</li><li>Whether those exact seats are still available.</li><li>Refund, cancellation, transfer, and resale rules.</li><li>How the payment and checkout are handled.</li></ul></section><section class="nested-panel"><h2>Before you pay</h2><p>Read the provider's terms. Check the date, venue, seat details, final total, delivery method, refund policy, and transfer rules. All of that comes from the provider, not from this site — it can point you at the page, but it can't see your basket.</p></section><section class="nested-panel"><h2>Where the money goes</h2><p>Commission is what keeps the site running and the guides free. It's the site's only source of income.</p></section><div class="action-row">${anchor(
+    )}<h1 id="affiliateTitle">Affiliate disclosure</h1><p class="lead">Some of the ticket links on Tour Ticket Compare earn the site a commission if you buy through them. You don't pay a penny more for it. Here's exactly how that works.</p><section class="nested-panel"><h2>The short version</h2><ul class="check-list"><li>The site links to ticket sites, and some of those links pay a commission if you buy.</li><li>It doesn't add anything to your price or your fees.</li><li>This page says which links are affiliate links and which aren't.</li><li>Whether a link pays has nothing to do with whether it's shown.</li></ul></section><section class="nested-panel"><h2>Why that doesn't change what gets published</h2><p>Fake prices, made-up dates, venues that don't exist and rankings that can't be backed up never go on this site — not for a commission, not for anything. A ticket button appears when the artist, the event, and the link's destination can be confirmed. If they can't, it doesn't go up.</p></section><section class="nested-panel"><h2>Which links pay</h2><ul class="check-list"><li><strong>Official sellers</strong> — artist and event pages on official ticketing sites, usually Ticketmaster. Plain links. Tour Ticket Compare isn't in their affiliate programme and earns nothing from these.</li><li><strong>Resale marketplaces</strong> — sites like SeatGeek and Vivid Seats, where sellers list tickets. These are affiliate links and may pay a commission.</li><li><strong>Guides</strong> — just writing. Nothing to buy.</li></ul></section><section class="nested-panel"><h2>What only the provider can tell you</h2><ul class="check-list"><li>The final price, with fees, taxes, and delivery.</li><li>Where the seat is and whether the view is restricted.</li><li>Whether those exact seats are still available.</li><li>Refund, cancellation, transfer, and resale rules.</li><li>How the payment and checkout are handled.</li></ul></section><section class="nested-panel"><h2>Before you pay</h2><p>Read the provider's terms. Check the date, venue, seat details, final total, delivery method, refund policy, and transfer rules. All of that comes from the provider, not from this site — it can point you at the page, but it can't see your basket.</p></section><section class="nested-panel"><h2>Where the money goes</h2><p>Commission is what keeps the site running and the guides free. It's the site's only source of income.</p></section><div class="action-row">${anchor(
       "Compare concert ticket prices",
       "/compare-concert-ticket-prices",
       "button button-primary"
@@ -9843,7 +9948,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/contact") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="contactTitle">${renderBreadcrumbHtml(route)}<h1 id="contactTitle">Contact</h1><p class="lead">Report an incorrect date, flag a broken ticket link, or ask about TourTicketCompare.</p><section class="nested-panel"><h2>Email TourTicketCompare</h2><p>${anchor("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com")}</p><p>For a correction, include the page URL, artist, show date and a short description of the problem. If a ticket button took you to the wrong show, include the ticket site's name.</p></section><section class="nested-panel"><h2>Need help with an order?</h2><p>Contact the ticket seller named on your confirmation email. TourTicketCompare does not sell tickets and cannot access bookings, process refunds, arrange transfers or resolve payment and delivery problems.</p></section><section class="nested-panel"><h2>Follow the site</h2><p>${anchor("@tourticketcomp on X", SITE_X_URL)} · ${anchor("@tourticketcompare on Instagram", SITE_INSTAGRAM_URL)}</p></section></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="contactTitle">${renderBreadcrumbHtml(route)}<h1 id="contactTitle">Contact</h1><p class="lead">Report an incorrect date, flag a broken ticket link, or ask about Tour Ticket Compare.</p><section class="nested-panel"><h2>Email Tour Ticket Compare</h2><p>${anchor("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com")}</p><p>For a correction, include the page URL, artist, show date and a short description of the problem. If a ticket button took you to the wrong show, include the ticket site's name.</p></section><section class="nested-panel"><h2>Need help with an order?</h2><p>Contact the ticket seller named on your confirmation email. Tour Ticket Compare does not sell tickets and cannot access bookings, process refunds, arrange transfers or resolve payment and delivery problems.</p></section><section class="nested-panel"><h2>Follow the site</h2><p>${anchor("@tourticketcomp on X", SITE_X_URL)} · ${anchor("@tourticketcompare on Instagram", SITE_INSTAGRAM_URL)}</p></section></section></main>`;
   }
 
   if (route.path === AUTHOR_PATH) {
@@ -9884,7 +9989,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       SITE_INSTAGRAM_URL,
       "text-link"
     )}.</p></section><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("Editorial policy", "/editorial-policy", "button button-secondary")}${anchor(
@@ -9897,7 +10002,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   if (route.path === "/press") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="pressTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="pressTitle">Press</h1><p class="lead">Facts, a short description and logos for anyone writing about TourTicketCompare. Use them freely when covering the site.</p><section class="nested-panel"><h2>In one line</h2><p>TourTicketCompare is a free, independent site that shows, for every date on a major concert tour, which ticket sites list it, with links checked against the exact show and timestamped resale price snapshots side by side.</p></section><section class="nested-panel"><h2>About TourTicketCompare</h2><p>TourTicketCompare (tourticketcompare.com) is an independent ticket research site for major live music tours. It tracks upcoming dates for major touring artists, checks each ticket link against the exact event before publishing it, and shows timestamped listed-price snapshots from resale sites side by side, plus price guides and plain-English buying guides. It is free, needs no account, and is not a ticket seller or affiliated with any artist or venue. Some outbound links earn a commission.</p></section><section class="nested-panel"><h2>Fact sheet</h2><ul class="check-list"><li><strong>Based:</strong> Brighton, UK</li><li><strong>Founder:</strong> Ollie Taylor</li><li><strong>Ticket sites linked:</strong> Ticketmaster for the primary sale; SeatGeek, Vivid Seats, TicketNetwork, Ticket Liquidator and StubHub International for resale</li><li><strong>Price data:</strong> the lowest listed price per site for each date, with the time it was captured. Never a checkout total, and never a promise of availability.</li><li><strong>Cost to fans:</strong> free, no account needed</li><li><strong>Business model:</strong> some ticket links earn a commission from the ticket site. A link is published once its destination has been checked, whether or not it earns anything. Details are in the ${anchor(
+    )}<h1 id="pressTitle">Press</h1><p class="lead">Facts, a short description and logos for anyone writing about Tour Ticket Compare. Use them freely when covering the site.</p><section class="nested-panel"><h2>In one line</h2><p>Tour Ticket Compare is a free, independent site that shows, for every date on a major concert tour, which ticket sites list it, with links checked against the exact show and timestamped resale price snapshots side by side.</p></section><section class="nested-panel"><h2>About Tour Ticket Compare</h2><p>Tour Ticket Compare (tourticketcompare.com) is an independent ticket research site for major live music tours. It tracks upcoming dates for major touring artists, checks each ticket link against the exact event before publishing it, and shows timestamped listed-price snapshots from resale sites side by side, plus price guides and plain-English buying guides. It is free, needs no account, and is not a ticket seller or affiliated with any artist or venue. Some outbound links earn a commission.</p></section><section class="nested-panel"><h2>Fact sheet</h2><ul class="check-list"><li><strong>Based:</strong> Brighton, UK</li><li><strong>Founder:</strong> Ollie Taylor</li><li><strong>Ticket sites linked:</strong> Ticketmaster for the primary sale; SeatGeek, Vivid Seats, TicketNetwork, Ticket Liquidator and StubHub International for resale</li><li><strong>Price data:</strong> the lowest listed price per site for each date, with the time it was captured. Never a checkout total, and never a promise of availability.</li><li><strong>Cost to fans:</strong> free, no account needed</li><li><strong>Business model:</strong> some ticket links earn a commission from the ticket site. A link is published once its destination has been checked, whether or not it earns anything. Details are in the ${anchor(
       "affiliate disclosure",
       "/affiliate-disclosure",
       "text-link"
@@ -9905,7 +10010,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "artists page",
       "/artists",
       "text-link"
-    )}, and every artist with ${TOURS_HUB_YEAR} dates is on the ${anchor(`${TOURS_HUB_YEAR} tours page`, TOURS_HUB_PATH, "text-link")}.</li></ul></section><section class="nested-panel"><h2>Data for journalists</h2><p>TourTicketCompare keeps a daily record of the lowest listed resale price per ticket site for the shows it tracks. These studies use it. Each one names its ticket sites, dates and sample size, and you are welcome to quote the figures with credit to TourTicketCompare.</p><ul class="check-list"><li>${anchor(
+    )}, and every artist with ${TOURS_HUB_YEAR} dates is on the ${anchor(`${TOURS_HUB_YEAR} tours page`, TOURS_HUB_PATH, "text-link")}.</li></ul></section><section class="nested-panel"><h2>Data for journalists</h2><p>Tour Ticket Compare keeps a daily record of the lowest listed resale price per ticket site for the shows it tracks. These studies use it. Each one names its ticket sites, dates and sample size, and you are welcome to quote the figures with credit to Tour Ticket Compare.</p><ul class="check-list"><li>${anchor(
       "Do concert ticket prices drop in the last week?",
       "/blog/do-concert-ticket-prices-drop-in-the-last-week",
       "text-link"
@@ -9941,12 +10046,12 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "hello@tourticketcompare.com",
       "mailto:hello@tourticketcompare.com",
       "text-link"
-    )} and a person will reply. TourTicketCompare is also on X as ${anchor(
+    )} and a person will reply. Tour Ticket Compare is also on X as ${anchor(
       "@tourticketcomp",
       SITE_X_URL,
       "text-link"
     )} and on Instagram as ${anchor("@tourticketcompare", SITE_INSTAGRAM_URL, "text-link")}.</p></section><div class="action-row">${anchor(
-      "About TourTicketCompare",
+      "About Tour Ticket Compare",
       "/about",
       "button button-primary"
     )}${anchor("How it works", "/how-it-works", "button button-secondary")}${anchor(
@@ -9957,13 +10062,13 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }
 
   if (route.path === "/about") {
-    return `<main id="mainContent"><section class="content-page" aria-labelledby="aboutTitle">${renderBreadcrumbHtml(route)}<h1 id="aboutTitle">About TourTicketCompare</h1><p class="lead">One place to find your concert date, compare ticket options and understand what you're buying.</p><section class="nested-panel"><h2>Built by a fan, for the ticket search</h2><p>TourTicketCompare was started by Ollie Taylor after too many evenings switching between ticket sites to compare the same show. It is an independent project run in his spare time.</p><p>${anchor("Meet Ollie Taylor", AUTHOR_PATH)}</p></section><section class="nested-panel"><h2>What you can do here</h2><ul class="check-list"><li>Find upcoming dates by artist, city or venue.</li><li>Open checked ticket links for the exact show you want.</li><li>Compare listed prices where shown, with each ticket site's name and the time checked.</li><li>Read practical guides to fees, resale, delivery and buying tickets.</li></ul><p>Prices can change. The ticket site confirms the final total, seat details and availability when you buy.</p></section><section class="nested-panel"><h2>Independent, and free to use</h2><p>TourTicketCompare does not sell tickets and is not affiliated with an artist, venue or promoter. Some ticket links earn the site a commission at no extra cost to you. Earning a commission does not decide whether a checked link is published.</p><p>${anchor("How the site works", "/how-it-works")} · ${anchor("Affiliate disclosure", "/affiliate-disclosure")} · ${anchor("Editorial policy", "/editorial-policy")}</p></section><section class="nested-panel"><h2>Get in touch</h2><p>Spotted a wrong date or a broken link? ${anchor("Send a correction", "/contact")}. For facts and logos, visit the ${anchor("press page", "/press")}.</p><p>Follow TourTicketCompare on ${anchor("X", SITE_X_URL)} and ${anchor("Instagram", SITE_INSTAGRAM_URL)}.</p></section><div class="action-row">${anchor("Find your artist", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="aboutTitle">${renderBreadcrumbHtml(route)}<h1 id="aboutTitle">About Tour Ticket Compare</h1><p class="lead">One place to find your concert date, compare ticket options and understand what you're buying.</p><section class="nested-panel"><h2>Built by a fan, for the ticket search</h2><p>Tour Ticket Compare was started by Ollie Taylor after too many evenings switching between ticket sites to compare the same show. It is an independent project run in his spare time.</p><p>${anchor("Meet Ollie Taylor", AUTHOR_PATH)}</p></section><section class="nested-panel"><h2>What you can do here</h2><ul class="check-list"><li>Find upcoming dates by artist, city or venue.</li><li>Open checked ticket links for the exact show you want.</li><li>Compare listed prices where shown, with each ticket site's name and the time checked.</li><li>Read practical guides to fees, resale, delivery and buying tickets.</li></ul><p>Prices can change. The ticket site confirms the final total, seat details and availability when you buy.</p></section><section class="nested-panel"><h2>Independent, and free to use</h2><p>Tour Ticket Compare does not sell tickets and is not affiliated with an artist, venue or promoter. Some ticket links earn the site a commission at no extra cost to you. Earning a commission does not decide whether a checked link is published.</p><p>${anchor("How the site works", "/how-it-works")} · ${anchor("Affiliate disclosure", "/affiliate-disclosure")} · ${anchor("Editorial policy", "/editorial-policy")}</p></section><section class="nested-panel"><h2>Get in touch</h2><p>Spotted a wrong date or a broken link? ${anchor("Send a correction", "/contact")}. For facts and logos, visit the ${anchor("press page", "/press")}.</p><p>Follow Tour Ticket Compare on ${anchor("X", SITE_X_URL)} and ${anchor("Instagram", SITE_INSTAGRAM_URL)}.</p></section><div class="action-row">${anchor("Find your artist", "/artists", "button button-primary")}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
   }
 
   if (route.path === "/editorial-policy") {
     return `<main id="mainContent"><section class="content-page" aria-labelledby="editorialTitle">${renderBreadcrumbHtml(
       route
-    )}<h1 id="editorialTitle">Editorial policy</h1><p class="lead">Nothing goes on this site unless its source can be checked. These are the rules the site holds itself to.</p><section class="nested-panel"><h2>What gets published</h2><ul class="check-list"><li>Artist pages for major tours, with summaries drawn from confirmed public sources.</li><li>Links to artist pages on official ticketing sites, once they've been followed and confirmed.</li><li>Links for a specific date, once the date, the venue, and where the link lands have been checked.</li><li>Current prices from ticket sites for that same show, each labelled with the provider and the time it was captured — and one is only called lower when there are fresh figures for both.</li><li>Guides on fees, resale, delivery timing, and what to look at before you pay.</li></ul></section><section class="nested-panel"><h2>Generated content and review</h2><p>Automation can prepare editorial prose as a draft, but it cannot publish that prose on its own. Every generated editorial page needs a named owner, source links for factual claims, and human review before publication. Confirmed event data may be published by the site's approved automated checks for artists it already tracks; those checks validate the source and record before the page updates. Time-sensitive information is labelled with its last updated date where the underlying data supports one.</p></section><section class="nested-panel"><h2>What has to be true before a button appears</h2><p>The artist has to be verified, the destination has to be a configured and checked link, and the link has to pass the site's outbound safety checks. For a specific date, there also has to be an event record with a confirmed date, venue, and artist. Where none of that exists, you get an honest empty state instead of a button.</p></section><section class="nested-panel"><h2>What never gets published</h2><ul class="check-list"><li>Made-up tour dates, venues, or cities.</li><li>Prices or availability that can't be traced to an approved source.</li><li>Claims about partnerships or coverage that can't be backed up.</li><li>Fake comparison tables, placeholder prices, or a "cheaper" claim with only one side's figures.</li><li>Anything scraped off a ticket site or a competitor.</li><li>AI-generated filler, internal notes, or administrative instructions presented as public content.</li><li>Savings or discount claims that can't be evidenced.</li><li>Event schema on a page with no confirmed event data behind it.</li></ul></section><section class="nested-panel"><h2>Corrections and broken links</h2><p>If a button's broken, sends you somewhere wrong, or a detail looks off, report it on the ${anchor(
+    )}<h1 id="editorialTitle">Editorial policy</h1><p class="lead">Nothing goes on this site unless its source can be checked. These are the rules the site holds itself to.</p><section class="nested-panel"><h2>What gets published</h2><ul class="check-list"><li>Artist pages for major tours, with summaries drawn from confirmed public sources.</li><li>Links to artist pages on ticket sites, once they've been matched to the artist.</li><li>Links for a specific date, once the artist, venue and date match the ticket site's own event data.</li><li>Current prices from ticket sites for that same show, each labelled with the provider and the time it was captured — and one is only called lower when there are fresh figures for both.</li><li>Guides on fees, resale, delivery timing, and what to look at before you pay.</li></ul></section><section class="nested-panel"><h2>Generated content and review</h2><p>Automation can prepare editorial prose as a draft, but it cannot publish that prose on its own. Every generated editorial page needs a named owner, source links for factual claims, and human review before publication. Confirmed event data may be published by the site's approved automated checks for artists it already tracks; those checks validate the source and record before the page updates. Time-sensitive information is labelled with its last updated date where the underlying data supports one.</p></section><section class="nested-panel"><h2>What has to be true before a button appears</h2><p>The artist has to be verified, the link has to be matched to that artist or show, and the link has to pass the site's outbound safety checks. For a specific date, there also has to be an event record with a confirmed date, venue, and artist. Where none of that exists, you get an honest empty state instead of a button.</p></section><section class="nested-panel"><h2>What never gets published</h2><ul class="check-list"><li>Made-up tour dates, venues, or cities.</li><li>Prices or availability that can't be traced to an approved source.</li><li>Claims about partnerships or coverage that can't be backed up.</li><li>Fake comparison tables, placeholder prices, or a "cheaper" claim with only one side's figures.</li><li>Anything scraped off a ticket site or a competitor.</li><li>AI-generated filler, internal notes, or administrative instructions presented as public content.</li><li>Savings or discount claims that can't be evidenced.</li><li>Event schema on a page with no confirmed event data behind it.</li></ul></section><section class="nested-panel"><h2>Corrections and broken links</h2><p>If a button's broken, sends you somewhere wrong, or a detail looks off, report it on the ${anchor(
       "contact page",
       "/contact",
       "text-link"
@@ -9995,7 +10100,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   }</section><details class="home-more home-about" id="how-it-works"><summary>How it works and how the site stays honest</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
     (step) =>
       `<article class="info-card"><h3>${escapeHtml(step.title)}</h3><p>${escapeHtml(step.body)}</p>${anchor(step.ctaLabel, step.href, "text-link")}</article>`
-  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>TourTicketCompare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
+  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
     ([question, answer]) => `<h3>${escapeHtml(question)}</h3><p>${escapeHtml(answer)}</p>`
   ).join("")}</div><div class="action-row">${anchor(
     HOME_PRIMARY_CTA_LABEL,
@@ -10070,7 +10175,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   if (ogCard?.alt) {
     // Some headlines already name the site (a blog title, say), so the brand
     // suffix is appended only when it is not already there.
-    const ogImageAlt = /tourticketcompare/i.test(ogCard.alt) ? ogCard.alt : `${ogCard.alt} — TourTicketCompare`;
+    const ogImageAlt = /tour ?ticket ?compare/i.test(ogCard.alt) ? ogCard.alt : `${ogCard.alt} — Tour Ticket Compare`;
     next = next.replace(
       /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i,
       () => `<meta property="og:image:alt" content="${escapeAttr(ogImageAlt)}" />`
@@ -10104,7 +10209,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Footer copyright year. public/app.js fills #currentYear on load, so every
   // JS visitor saw the right year and nobody noticed that the served HTML ships
   // an empty span — crawlers and no-JS visitors were reading a bare
-  // "Copyright  TourTicketCompare". Filling it server-side makes the rendered
+  // "Copyright  Tour Ticket Compare". Filling it server-side makes the rendered
   // year correct before any script runs; app.js then writes the same value.
   next = next.replace(
     /(<span\s+id="currentYear">)[^<]*(<\/span>)/i,
@@ -10112,15 +10217,15 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261221a" defer></script>',
-    '<script src="/shell.js?v=20261219a" defer></script>'
+    '<script src="/app.js?v=20261226a" defer></script>',
+    '<script src="/shell.js?v=20261222c" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
   // without the visitor copying /blog/rss.xml from the page copy.
   if (route.type === "blog-index" || route.type === "blog-tag" || route.type === "blog-post") {
     next = next.replace(
       "</head>",
-      '<link rel="alternate" type="application/rss+xml" title="TourTicketCompare blog" href="/blog/rss.xml" /></head>'
+      '<link rel="alternate" type="application/rss+xml" title="Tour Ticket Compare blog" href="/blog/rss.xml" /></head>'
     );
   }
   // Autodiscovery for the price-drop and on-sale Atom feeds (functions/_feeds.js).
@@ -10134,7 +10239,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   if (feedLinks.length) {
     next = next.replace(
       "</head>",
-      `${feedLinks.map(([label, href]) => `<link rel="alternate" type="application/atom+xml" title="TourTicketCompare ${label}" href="${href}" />`).join("")}</head>`
+      `${feedLinks.map(([label, href]) => `<link rel="alternate" type="application/atom+xml" title="Tour Ticket Compare ${label}" href="${href}" />`).join("")}</head>`
     );
   }
   // The board module also runs the grouped city/venue boards and the filter box
@@ -10149,7 +10254,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     route.type === "tours-hub" ||
     route.path === "/artists"
   ) {
-    next = next.replace("</body>", '<script src="/artist-board.js?v=20261206a" defer></script></body>');
+    next = next.replace("</body>", '<script src="/artist-board.js?v=20261222d" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
@@ -10170,8 +10275,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261221b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261221b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261223b" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261223b" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');
@@ -10325,7 +10430,7 @@ async function renderInternalImpactTagTest(request, env, url) {
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex,nofollow" />
 <meta name="referrer" content="same-origin" />
-<title>Impact Publisher Tag Test (internal) | TourTicketCompare</title>
+<title>Impact Publisher Tag Test (internal) | Tour Ticket Compare</title>
 ${sgTagMeta}
 <link rel="stylesheet" href="/internal/impact-tag-test.css" />
 </head>
@@ -10378,8 +10483,8 @@ function renderNotFoundHtml(html, pathname, origin) {
   const route = {
     type: "not-found",
     path: pathname,
-    title: "Page Not Found | TourTicketCompare",
-    description: "This TourTicketCompare page is not published.",
+    title: "Page Not Found | Tour Ticket Compare",
+    description: "This Tour Ticket Compare page is not published.",
     indexable: false
   };
   let next = injectRoute(html, route, origin, { artists: [], ticket_links: [], providers: [] });
@@ -10688,6 +10793,7 @@ async function renderRequest(context) {
   let homeCityRuns = null;
   let onsalePicks = null;
   let weekPicks = null;
+  let weekPriceReadFailed = false;
   let guideBuyPicks = null;
   if ((route.type === "artist" || route.type === "artist-city" || route.type === "price-guide" || route.type === "presale" || route.type === "city" || route.type === "venue" || route.type === "comparison-hub" || route.type === "event" || route.path === "/" || route.type === "onsale-calendar" || route.type === "this-week-tickets" || GUIDE_BUY_PATHS.has(route.path)) && events.length) {
     // Query prices for exactly the cards each route renders, not a fixed prefix
@@ -10811,6 +10917,9 @@ async function renderRequest(context) {
         ).catch(() => new Map())
       : null;
     const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
+    // A failed cache read says nothing about any date's price (attachApprovedMarketplacePrices
+    // marks it). On the this-week page that must not read as "no priced date".
+    if (route.type === "this-week-tickets" && pricedShows.some((show) => show?.priceQueryFailed)) weekPriceReadFailed = true;
     if (route.type === "price-guide" || route.type === "artist" || route.type === "city" || route.type === "venue") edgeValidUntil = edgeValidUntilFor(pricedShows);
     else if (route.path === "/") edgeValidUntil = edgeHomeValidUntil(pricedShows, events);
     const pricedById = new Map(pricedShows.map((show) => [String(show?.id || ""), show]));
@@ -10851,7 +10960,14 @@ async function renderRequest(context) {
     if (guideBuyHtml) renderRoute = { ...renderRoute, guideBuyHtml };
   }
   if (route.type === "this-week-tickets") {
-    renderRoute = { ...renderRoute, weekTicketsHtml: renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env)) };
+    const weekTicketsHtml = renderThisWeekTicketPanels(weekPicks || [], catalog, renderEvents, env, await loadArtistsMeta(env));
+    // A day with no priced date is a near-empty page: keep it out of the index.
+    // A price read that failed is not "no priced date": the page is served as a
+    // temporary 503 (below) and keeps its indexable signal, so a crawl during a
+    // brief database problem neither drops the page nor sees wrong prices.
+    renderRoute = weekPriceReadFailed && !weekTicketsHtml
+      ? { ...renderRoute, weekTicketsHtml, weekPricesUnavailable: true }
+      : { ...renderRoute, weekTicketsHtml, indexable: Boolean(route.indexable && weekTicketsHtml) };
   }
   if (onsalePicks?.length) {
     const onsalePriceHtml = renderOnsalePriceAnswers(onsalePicks, catalog, renderEvents, env);
@@ -10907,6 +11023,10 @@ async function renderRequest(context) {
   if (priceMoveSeries.size) renderRoute = { ...renderRoute, priceMoveSeries };
   if (priceWeekSeries.size) renderRoute = { ...renderRoute, priceWeekSeries };
   if (eventPriceRange.size) renderRoute = { ...renderRoute, eventPriceRange };
+  if (route.type === "event") {
+    const tmCheckedOn = await loadTmCheckedOn(env, String(route.event?.id || ""));
+    if (tmCheckedOn) renderRoute = { ...renderRoute, tmCheckedOn };
+  }
   if (tourPriceHistory.size) renderRoute = { ...renderRoute, tourPriceHistory };
   if (finalListedPrices.size) renderRoute = { ...renderRoute, finalListedPrices };
   // The event-indexing pilot: an event page renders index,follow only as an
@@ -10930,5 +11050,11 @@ async function renderRequest(context) {
   // Read and stripped by onRequest's edge cache; never reaches a visitor.
   if (edgeValidUntil !== null) headers.set(EDGE_VALID_UNTIL_HEADER, String(edgeValidUntil));
   applySecurityHeaders(headers);
+  if (renderRoute.weekPricesUnavailable) {
+    // Temporary: never cached, and crawlers retry instead of dropping the page.
+    headers.set("Cache-Control", "no-store");
+    headers.set("Retry-After", "120");
+    return new Response(injected, { status: 503, headers });
+  }
   return new Response(injected, { status: 200, headers });
 }

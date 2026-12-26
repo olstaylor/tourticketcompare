@@ -1,4 +1,5 @@
 import { fetchAllEvents } from "../_events-assets.js";
+import { ticomboEnabled } from "../_ticombo-config.js";
 import { organizerNames, eventEndDate } from "../_event-metadata.js";
 import { implausiblyLowAmongSites } from "../_price-outliers.js";
 import { isUpcomingShow, showStartMs } from "../_upcoming.js";
@@ -130,6 +131,7 @@ export function mapEventsToShows(events) {
         ticketnetwork_url: event.ticketnetwork_url,
         ticketliquidator_url: event.ticketliquidator_url,
         stubhub_international_url: event.stubhub_international_url,
+        ticombo_url: event.ticombo_url,
         ticketmaster_url: event.ticketmaster_url,
         // Publishability state consumed by eventLinkPublishable /
         // providerEventPublishable in public/app.js — without it, hydrated
@@ -289,7 +291,8 @@ const PROVIDER_URL_FIELDS = {
   "vivid-seats": "vividseats_url",
   ticketnetwork: "ticketnetwork_url",
   "ticket-liquidator": "ticketliquidator_url",
-  "stubhub-international": "stubhub_international_url"
+  "stubhub-international": "stubhub_international_url",
+  ticombo: "ticombo_url"
 };
 
 function normalizeProviderLinks(rawLinks) {
@@ -644,6 +647,18 @@ function hasImpactMarketplaceProviderConfig(env = {}, provider) {
   return Boolean(config && impactMarketplaceRuntimeConfig(env, config.slug)?.configured);
 }
 
+// Same shape /api/out accepts: https ticombo.com/<locale>/discover/event/<slug>.
+function validTicomboEventUrl(value) {
+  if (typeof value !== "string") return null;
+  try {
+    const parsed = new URL(value.trim());
+    const host = parsed.hostname.toLowerCase();
+    if (parsed.protocol !== "https:" || (host !== "ticombo.com" && host !== "www.ticombo.com")) return null;
+    if (parsed.search || parsed.hash) return null;
+    return /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i.test(parsed.pathname) ? parsed.toString() : null;
+  } catch { return null; }
+}
+
 function validImpactMarketplaceEventUrl(value, provider) {
   const config = typeof provider === "string" ? IMPACT_MARKETPLACE_BY_SLUG[providerKey(provider)] : provider;
   if (!config || typeof value !== "string" || isLikelyPlaceholderUrl(value)) return null;
@@ -729,7 +744,7 @@ function eventLinkPublishable(event) {
 
 function providerEventPublishable(event, provider) {
   if (eventLifecycleHeld(event)) return false;
-  if (IMPACT_MARKETPLACE_BY_SLUG[provider]) {
+  if (IMPACT_MARKETPLACE_BY_SLUG[provider] || provider === "ticombo") {
     return event?.provider_links?.[provider]?.verified === true;
   }
   if (provider !== "ticketmaster" && event?.provider_links?.[provider]?.verified === true) return true;
@@ -769,7 +784,12 @@ function withResolvableProviderCtas(shows, env = {}) {
         hasImpactMarketplaceProviderConfig(env, provider) &&
         providerEventPublishable(show, provider.slug) &&
         validImpactMarketplaceEventUrl(show?.[provider.urlField], provider)
-      )]))
+      )])),
+      ticombo: Boolean(
+        ticomboEnabled(env) &&
+        providerEventPublishable(show, "ticombo") &&
+        validTicomboEventUrl(show?.ticombo_url)
+      )
     }
   }));
 }
@@ -1128,6 +1148,27 @@ async function fetchApprovedMarketplaceCachedRows(db, showIds) {
   return rowsByKey;
 }
 
+// D1 can refuse a read for a moment while it is busy or restarting. The read
+// changes nothing, so it is tried once more before the page goes without prices.
+// Both failures are logged: until 2026-12-26 they were swallowed, which hid why
+// /concert-tickets-this-week was answering 503.
+const PRICE_READ_RETRY_DELAY_MS = 300;
+
+async function fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds) {
+  try {
+    return await fetchApprovedMarketplaceCachedRows(db, showIds);
+  } catch (err) {
+    console.warn("price cache read failed, retrying once", String(err?.message || err));
+  }
+  await new Promise((resolve) => setTimeout(resolve, PRICE_READ_RETRY_DELAY_MS));
+  try {
+    return await fetchApprovedMarketplaceCachedRows(db, showIds);
+  } catch (err) {
+    console.error("price cache read failed twice", String(err?.message || err));
+    throw err;
+  }
+}
+
 // When each approved price lane last looked for a listed price on an event and
 // found none (outcome 'no_price'), from the rows the snapshot writers record
 // for every event they query (scripts/lib/price-checks.mjs). A 'priced' check
@@ -1195,7 +1236,7 @@ export async function attachApprovedMarketplacePrices(shows, env) {
       // degrades to an empty map), so only the cache read can fail the board.
       const checksPromise = fetchProviderPriceChecks(db, showIds);
       try {
-        rowsByKey = await fetchApprovedMarketplaceCachedRows(db, showIds);
+        rowsByKey = await fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds);
       } catch (err) {
         // A failed read establishes nothing about any card. Returning the
         // shows with no lanes keeps them in the "never queried" state, so no
@@ -1956,7 +1997,8 @@ export async function onRequestGet({ request, env }) {
         providerAvailability: {
           seatgeek: hasSeatGeekProviderConfig(env),
           vividseats: hasVividSeatsProviderConfig(env),
-          ...Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, hasImpactMarketplaceProviderConfig(env, provider)]))
+          ...Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, hasImpactMarketplaceProviderConfig(env, provider)])),
+          ticombo: ticomboEnabled(env)
         },
         pagination: {
           offset,
@@ -2006,7 +2048,8 @@ export async function onRequestGet({ request, env }) {
       providerAvailability: {
         seatgeek: hasSeatGeekProviderConfig(env),
         vividseats: hasVividSeatsProviderConfig(env),
-        ...Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, hasImpactMarketplaceProviderConfig(env, provider)]))
+        ...Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, hasImpactMarketplaceProviderConfig(env, provider)])),
+        ticombo: ticomboEnabled(env)
       },
       pagination: {
         offset,

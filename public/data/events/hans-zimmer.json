@@ -30,14 +30,14 @@
         "event_id": 18601921,
         "url": "https://seatgeek.com/hans-zimmer-tickets/elmont-new-york-ubs-arena-2027-02-19-7-30-pm/concert/18601921",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569925,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-elmont-ubs-arena-2-19-2027--concerts-classical/production/7569925",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,7 +51,7 @@
         "event_id": "8270975",
         "url": "https://www.ticketnetwork.com/en/p/8270975",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -65,7 +65,14 @@
         "event_id": "107668638",
         "url": "https://www.stubhub.ie/hans-zimmer-elmont-tickets-2-19-2027/event/107668638",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702191930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -86,7 +93,8 @@
     "genre": "Classical",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8270975",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8270975/Hans-Zimmer-tickets-Fri-Feb-19-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/hans-zimmer-elmont-tickets-2-19-2027/event/107668638"
+    "stubhub_international_url": "https://www.stubhub.ie/hans-zimmer-elmont-tickets-2-19-2027/event/107668638",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702191930"
   },
   {
     "id": "tm-hans-zimmer-2027-newark-vv1aezkfygkepjhre",
@@ -119,14 +127,14 @@
         "event_id": 18601919,
         "url": "https://seatgeek.com/hans-zimmer-tickets/newark-new-jersey-prudential-center-2027-02-21-7-30-pm/concert/18601919",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569927,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-newark-prudential-center-2-21-2027--concerts-classical/production/7569927",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -140,7 +148,7 @@
         "event_id": "8270976",
         "url": "https://www.ticketnetwork.com/en/p/8270976",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -154,7 +162,14 @@
         "event_id": "107669465",
         "url": "https://www.stubhub.ie/hans-zimmer-newark-tickets-2-21-2027/event/107669465",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702211930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -175,7 +190,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702211930"
   },
   {
     "id": "tm-hans-zimmer-2027-philadelphia-1kgzvpgaga1lecy",
@@ -208,14 +224,14 @@
         "event_id": 18601920,
         "url": "https://seatgeek.com/hans-zimmer-tickets/philadelphia-pennsylvania-xfinity-mobile-arena-2027-02-23-7-30-pm/concert/18601920",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569931,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-philadelphia-xfinity-mobile-arena-2-23-2027--concerts-classical/production/7569931",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -229,7 +245,7 @@
         "event_id": "8270977",
         "url": "https://www.ticketnetwork.com/en/p/8270977",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -243,7 +259,14 @@
         "event_id": "107669466",
         "url": "https://www.stubhub.ie/hans-zimmer-philadelphia-tickets-2-23-2027/event/107669466",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702231930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -263,7 +286,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702231930"
   },
   {
     "id": "tm-hans-zimmer-2027-boston-vv1avzkftgkdjvzxr",
@@ -296,14 +320,14 @@
         "event_id": 18601922,
         "url": "https://seatgeek.com/hans-zimmer-tickets/boston-massachusetts-td-garden-2027-02-24-7-30-pm/concert/18601922",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569936,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-boston-td-garden-2-24-2027--concerts-classical/production/7569936",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -317,7 +341,7 @@
         "event_id": "8270978",
         "url": "https://www.ticketnetwork.com/en/p/8270978",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -331,7 +355,14 @@
         "event_id": "107668647",
         "url": "https://www.stubhub.ie/hans-zimmer-boston-tickets-2-24-2027/event/107668647",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702241930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -352,7 +383,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2702241930"
   },
   {
     "id": "tm-hans-zimmer-2027-kanata-1aszkf0gkdalm2x",
@@ -385,7 +417,7 @@
         "event_id": 18601956,
         "url": "https://seatgeek.com/hans-zimmer-tickets/kanata-canada-canadian-tire-centre-2027-02-26-7-30-pm/concert/18601956",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -450,7 +482,7 @@
         "event_id": 18601958,
         "url": "https://seatgeek.com/hans-zimmer-tickets/quebec-canada-videotron-centre-2027-02-28-7-30-pm/concert/18601958",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -471,7 +503,7 @@
         "event_id": "8271005",
         "url": "https://www.ticketnetwork.com/en/p/8271005",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -485,7 +517,7 @@
         "event_id": "107669535",
         "url": "https://www.stubhub.ie/hans-zimmer-quebec-tickets-videotron-centre-2-28-2027/event/107669535",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -538,14 +570,14 @@
         "event_id": 18601959,
         "url": "https://seatgeek.com/hans-zimmer-tickets/hamilton-canada-td-coliseum-2027-03-02-7-30-pm/concert/18601959",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570059,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-hamilton-td-coliseum-3-2-2027--concerts-classical/production/7570059",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -608,14 +640,14 @@
         "event_id": 18601918,
         "url": "https://seatgeek.com/hans-zimmer-tickets/detroit-michigan-little-caesars-arena-2027-03-03-7-30-pm/concert/18601918",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569940,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-detroit-little-caesars-arena-3-3-2027--concerts-classical/production/7569940",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -629,7 +661,7 @@
         "event_id": "8270979",
         "url": "https://www.ticketnetwork.com/en/p/8270979",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -643,7 +675,14 @@
         "event_id": "107669517",
         "url": "https://www.stubhub.ie/hans-zimmer-detroit-tickets-3-3-2027/event/107669517",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703031930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -664,7 +703,8 @@
       "AEG PRESENTS"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703031930"
   },
   {
     "id": "tm-hans-zimmer-2027-chicago-vv178z_3gkta7u7g",
@@ -697,14 +737,14 @@
         "event_id": 18601929,
         "url": "https://seatgeek.com/hans-zimmer-tickets/chicago-illinois-united-center-2027-03-05-7-30-pm/concert/18601929",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569946,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-chicago-united-center-3-5-2027--concerts-classical/production/7569946",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -718,7 +758,7 @@
         "event_id": "8270980",
         "url": "https://www.ticketnetwork.com/en/p/8270980",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -732,7 +772,14 @@
         "event_id": "107669467",
         "url": "https://www.stubhub.ie/hans-zimmer-chicago-tickets-3-5-2027/event/107669467",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -753,7 +800,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703051930"
   },
   {
     "id": "tm-hans-zimmer-2027-cincinnati-1avbz_3gkbx_fb1",
@@ -786,7 +834,7 @@
         "event_id": 18601930,
         "url": "https://seatgeek.com/hans-zimmer-tickets/cincinnati-ohio-heritage-bank-center-2027-03-07-7-30-pm/concert/18601930",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -807,7 +855,7 @@
         "event_id": "8270981",
         "url": "https://www.ticketnetwork.com/en/p/8270981",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -821,7 +869,14 @@
         "event_id": "107669524",
         "url": "https://www.stubhub.ie/hans-zimmer-cincinnati-tickets-3-7-2027/event/107669524",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703071930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -841,7 +896,8 @@
     "organizer_names": [
       "AEG PRESENTS"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703071930"
   },
   {
     "id": "tm-hans-zimmer-2027-charlotte-g5evz_3h3lwh3",
@@ -874,14 +930,14 @@
         "event_id": 18601932,
         "url": "https://seatgeek.com/hans-zimmer-tickets/charlotte-north-carolina-spectrum-center-charlotte-2027-03-09-7-30-pm/concert/18601932",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569976,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-charlotte-spectrum-center-3-9-2027--concerts-classical/production/7569976",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -895,7 +951,7 @@
         "event_id": "8270982",
         "url": "https://www.ticketnetwork.com/en/p/8270982",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -909,7 +965,14 @@
         "event_id": "107669525",
         "url": "https://www.stubhub.ie/hans-zimmer-charlotte-tickets-3-9-2027/event/107669525",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -929,7 +992,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703091930"
   },
   {
     "id": "tm-hans-zimmer-2027-orlando-1axzkfygkexmgrx",
@@ -962,14 +1026,14 @@
         "event_id": 18601931,
         "url": "https://seatgeek.com/hans-zimmer-tickets/orlando-florida-kia-center-2027-03-11-7-30-pm/concert/18601931",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569985,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-orlando-kia-center-3-11-2027--concerts-classical/production/7569985",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -983,7 +1047,7 @@
         "event_id": "8270983",
         "url": "https://www.ticketnetwork.com/en/p/8270983",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -997,7 +1061,14 @@
         "event_id": "107669468",
         "url": "https://www.stubhub.ie/hans-zimmer-orlando-tickets-3-11-2027/event/107669468",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1018,7 +1089,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703111930"
   },
   {
     "id": "tm-hans-zimmer-2027-miami-vvg1vz_3gotwd8",
@@ -1051,14 +1123,14 @@
         "event_id": 18601933,
         "url": "https://seatgeek.com/hans-zimmer-tickets/miami-florida-kaseya-center-2027-03-13-8-pm/concert/18601933",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569997,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-miami-kaseya-center-3-13-2027--concerts-classical/production/7569997",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1072,7 +1144,7 @@
         "event_id": "8270985",
         "url": "https://www.ticketnetwork.com/en/p/8270985",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1086,7 +1158,14 @@
         "event_id": "107668651",
         "url": "https://www.stubhub.ie/hans-zimmer-miami-tickets-3-13-2027/event/107668651",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703131930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1106,7 +1185,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703131930"
   },
   {
     "id": "tm-hans-zimmer-2027-tampa-vvg1vz_3xhwnhj",
@@ -1139,14 +1219,14 @@
         "event_id": 18601934,
         "url": "https://seatgeek.com/hans-zimmer-tickets/tampa-florida-benchmark-international-arena-2027-03-14-7-30-pm/concert/18601934",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7569999,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-tampa-benchmark-international-arena-3-14-2027--concerts-classical/production/7569999",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1160,7 +1240,7 @@
         "event_id": "8270987",
         "url": "https://www.ticketnetwork.com/en/p/8270987",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1174,7 +1254,14 @@
         "event_id": "107669539",
         "url": "https://www.stubhub.ie/hans-zimmer-tampa-tickets-3-14-2027/event/107669539",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703141930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1195,7 +1282,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703141930"
   },
   {
     "id": "tm-hans-zimmer-2027-atlanta-vvg1zz_3ebknkc",
@@ -1228,14 +1316,14 @@
         "event_id": 18601941,
         "url": "https://seatgeek.com/hans-zimmer-tickets/atlanta-georgia-state-farm-arena-1-2027-03-16-7-30-pm/concert/18601941",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570003,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-atlanta-state-farm-arena-3-16-2027--concerts-classical/production/7570003",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1249,7 +1337,7 @@
         "event_id": "8270989",
         "url": "https://www.ticketnetwork.com/en/p/8270989",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1263,7 +1351,14 @@
         "event_id": "107669533",
         "url": "https://www.stubhub.ie/hans-zimmer-atlanta-tickets-3-16-2027/event/107669533",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703161930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1284,7 +1379,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703161930"
   },
   {
     "id": "tm-hans-zimmer-2027-nashville-g5viz_3pzfvfc",
@@ -1317,14 +1413,14 @@
         "event_id": 18601967,
         "url": "https://seatgeek.com/hans-zimmer-tickets/nashville-tennessee-bridgestone-arena-2027-03-17-7-30-pm/concert/18601967",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570410,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-nashville-bridgestone-arena-3-17-2027--concerts-classical/production/7570410",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1338,7 +1434,7 @@
         "event_id": "8270990",
         "url": "https://www.ticketnetwork.com/en/p/8270990",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1352,7 +1448,14 @@
         "event_id": "107668746",
         "url": "https://www.stubhub.ie/hans-zimmer-nashville-tickets-3-17-2027/event/107668746",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703171930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1373,7 +1476,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703171930"
   },
   {
     "id": "tm-hans-zimmer-2027-fort-worth-vvg1yz_8uydbmt",
@@ -1406,7 +1510,7 @@
         "event_id": 18601942,
         "url": "https://seatgeek.com/hans-zimmer-tickets/fort-worth-texas-dickies-arena-2027-03-22-7-30-pm/concert/18601942",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1427,7 +1531,7 @@
         "event_id": "8270991",
         "url": "https://www.ticketnetwork.com/en/p/8270991",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1441,7 +1545,14 @@
         "event_id": "107669471",
         "url": "https://www.stubhub.ie/hans-zimmer-fort-worth-tickets-3-22-2027/event/107669471",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703221930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1462,7 +1573,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703221930"
   },
   {
     "id": "tm-hans-zimmer-2027-denver-g5vzz_keile5w",
@@ -1495,14 +1607,14 @@
         "event_id": 18601943,
         "url": "https://seatgeek.com/hans-zimmer-tickets/denver-colorado-ball-arena-2027-03-25-7-30-pm/concert/18601943",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570007,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-denver-ball-arena-3-25-2027--concerts-classical/production/7570007",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1516,7 +1628,7 @@
         "event_id": "8270993",
         "url": "https://www.ticketnetwork.com/en/p/8270993",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1530,7 +1642,14 @@
         "event_id": "107669532",
         "url": "https://www.stubhub.ie/hans-zimmer-denver-tickets-3-25-2027/event/107669532",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703251930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1551,7 +1670,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703251930"
   },
   {
     "id": "tm-hans-zimmer-2027-phoenix-1av0z_3gktywjdb",
@@ -1584,14 +1704,14 @@
         "event_id": 18601944,
         "url": "https://seatgeek.com/hans-zimmer-tickets/phoenix-arizona-mortgage-matchup-center-2027-03-30-7-30-pm/concert/18601944",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570011,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-phoenix-mortgage-matchup-center-3-30-2027--concerts-classical/production/7570011",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1605,7 +1725,7 @@
         "event_id": "8270994",
         "url": "https://www.ticketnetwork.com/en/p/8270994",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1619,7 +1739,14 @@
         "event_id": "107669528",
         "url": "https://www.stubhub.ie/hans-zimmer-phoenix-tickets-3-30-2027/event/107669528",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703301930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1633,7 +1760,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2703301930"
   },
   {
     "id": "tm-hans-zimmer-2027-anaheim-vv170z_3gkwtdbyn",
@@ -1666,14 +1794,14 @@
         "event_id": 18601946,
         "url": "https://seatgeek.com/hans-zimmer-tickets/anaheim-california-honda-center-2027-04-02-7-30-pm/concert/18601946",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570013,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-anaheim-honda-center-4-2-2027--concerts-classical/production/7570013",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1687,7 +1815,7 @@
         "event_id": "8270996",
         "url": "https://www.ticketnetwork.com/en/p/8270996",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1701,7 +1829,7 @@
         "event_id": "107668652",
         "url": "https://www.stubhub.ie/hans-zimmer-anaheim-tickets-4-2-2027/event/107668652",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1755,14 +1883,14 @@
         "event_id": 18601947,
         "url": "https://seatgeek.com/hans-zimmer-tickets/san-francisco-california-chase-center-2027-04-04-7-30-pm/concert/18601947",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570017,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-san-francisco-chase-center-4-4-2027--concerts-classical/production/7570017",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1776,7 +1904,7 @@
         "event_id": "8270997",
         "url": "https://www.ticketnetwork.com/en/p/8270997",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1790,7 +1918,14 @@
         "event_id": "107669477",
         "url": "https://www.stubhub.ie/hans-zimmer-san-francisco-tickets-4-4-2027/event/107669477",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1821,7 +1956,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704041930"
   },
   {
     "id": "tm-hans-zimmer-2027-sacramento-g5vyz_3nnpqvc",
@@ -1854,14 +1990,14 @@
         "event_id": 18601953,
         "url": "https://seatgeek.com/hans-zimmer-tickets/sacramento-california-golden-1-center-2027-04-05-7-30-pm/concert/18601953",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570019,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-sacramento-golden-1-center-4-5-2027--concerts-classical/production/7570019",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1875,7 +2011,7 @@
         "event_id": "8270998",
         "url": "https://www.ticketnetwork.com/en/p/8270998",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1889,7 +2025,14 @@
         "event_id": "107669478",
         "url": "https://www.stubhub.ie/hans-zimmer-sacramento-tickets-4-5-2027/event/107669478",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1910,7 +2053,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704051930"
   },
   {
     "id": "tm-hans-zimmer-2027-vancouver-1av7z_3gkxmnqqq",
@@ -1943,14 +2087,14 @@
         "event_id": 18601965,
         "url": "https://seatgeek.com/hans-zimmer-tickets/vancouver-canada-rogers-arena-2027-04-08-7-30-pm/concert/18601965",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570061,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-vancouver-rogers-arena-4-8-2027--concerts-classical/production/7570061",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1964,7 +2108,7 @@
         "event_id": "8271008",
         "url": "https://www.ticketnetwork.com/en/p/8271008",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1978,7 +2122,7 @@
         "event_id": "107669530",
         "url": "https://www.stubhub.ie/hans-zimmer-vancouver-tickets-rogers-arena-4-8-2027/event/107669530",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -2032,14 +2176,14 @@
         "event_id": 18601954,
         "url": "https://seatgeek.com/hans-zimmer-tickets/seattle-washington-climate-pledge-arena-2027-04-09-7-30-pm/concert/18601954",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570021,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-seattle-climate-pledge-arena-4-9-2027--concerts-classical/production/7570021",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2053,7 +2197,7 @@
         "event_id": "8271000",
         "url": "https://www.ticketnetwork.com/en/p/8271000",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2067,7 +2211,14 @@
         "event_id": "107669479",
         "url": "https://www.stubhub.ie/hans-zimmer-seattle-tickets-4-9-2027/event/107669479",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2088,7 +2239,8 @@
       "AEG LIVE"
     ],
     "ticket_limit": 8,
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704091930"
   },
   {
     "id": "tm-hans-zimmer-2027-portland-vvg1hz_3zbqmzv",
@@ -2121,14 +2273,14 @@
         "event_id": 18601957,
         "url": "https://seatgeek.com/hans-zimmer-tickets/portland-oregon-moda-center-2027-04-11-7-30-pm/concert/18601957",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570035,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-portland-moda-center-4-11-2027--concerts-classical/production/7570035",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2142,7 +2294,7 @@
         "event_id": "8271002",
         "url": "https://www.ticketnetwork.com/en/p/8271002",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2156,7 +2308,14 @@
         "event_id": "107668737",
         "url": "https://www.stubhub.ie/hans-zimmer-portland-tickets-4-11-2027/event/107668737",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2176,7 +2335,8 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Classical"
+    "genre": "Classical",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/hans-zimmer-2704111930"
   },
   {
     "id": "tm-hans-zimmer-2027-hartford-z7r9jz1aavvqk",
@@ -2209,14 +2369,14 @@
         "event_id": 18601917,
         "url": "https://seatgeek.com/hans-zimmer-tickets/hartford-connecticut-peoplesbank-arena-2027-02-17-7-30-pm/concert/18601917",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570116,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-hartford-peoplesbank-arena-2-17-2027--concerts-classical/production/7570116",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2230,7 +2390,7 @@
         "event_id": "8271018",
         "url": "https://www.ticketnetwork.com/en/p/8271018",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2279,14 +2439,14 @@
         "event_id": 18601968,
         "url": "https://seatgeek.com/hans-zimmer-tickets/kansas-city-missouri-t-mobile-center-2027-03-19-8-pm/concert/18601968",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570732,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-kansas-city-t-mobile-center-3-19-2027--concerts-classical/production/7570732",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2300,7 +2460,7 @@
         "event_id": "8271016",
         "url": "https://www.ticketnetwork.com/en/p/8271016",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2349,14 +2509,14 @@
         "event_id": 18601969,
         "url": "https://seatgeek.com/hans-zimmer-tickets/oklahoma-city-oklahoma-paycom-center-2027-03-21-7-30-pm/concert/18601969",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570730,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-oklahoma-city-paycom-center-3-21-2027--concerts-classical/production/7570730",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2370,7 +2530,7 @@
         "event_id": "8271014",
         "url": "https://www.ticketnetwork.com/en/p/8271014",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2419,14 +2579,14 @@
         "event_id": 18415275,
         "url": "https://seatgeek.com/hans-zimmer-tickets/salt-lake-city-utah-delta-center-1-2027-03-27-7-30-pm/concert/18415275",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7570726,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-salt-lake-city-delta-center-3-27-2027--concerts-classical/production/7570726",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2440,7 +2600,7 @@
         "event_id": "8285031",
         "url": "https://www.ticketnetwork.com/en/p/8285031",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2489,7 +2649,7 @@
         "event_id": 18601970,
         "url": "https://seatgeek.com/hans-zimmer-tickets/los-angeles-california-crypto-com-arena-2027-04-01-7-30-pm/concert/18601970",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2510,7 +2670,7 @@
         "event_id": "8271012",
         "url": "https://www.ticketnetwork.com/en/p/8271012",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2524,7 +2684,7 @@
         "event_id": "107669476",
         "url": "https://www.stubhub.ie/hans-zimmer-los-angeles-tickets-4-1-2027/event/107669476",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -2623,14 +2783,14 @@
         "event_id": 19037626,
         "url": "https://seatgeek.com/hans-zimmer-tickets/vancouver-canada-rogers-arena-2027-04-07-7-30-pm/concert/19037626",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002538,
         "url": "https://www.vividseats.com/hans-zimmer-tickets-vancouver-rogers-arena-4-7-2027/production/8002538",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2644,7 +2804,7 @@
         "event_id": "8410262",
         "url": "https://www.ticketnetwork.com/en/p/8410262",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

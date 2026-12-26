@@ -37,7 +37,7 @@
         "event_id": 7870477,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-baltimore-cfg-bank-arena-6-5-2027--theater-family/production/7870477",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,7 +51,7 @@
         "event_id": "8369575",
         "url": "https://www.ticketnetwork.com/en/p/8369575",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -59,6 +59,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706051400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -88,7 +95,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369575",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369575/KPOP-Demon-Hunters-tickets-Sat-Jun-5-2027-CFG-Bank-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706051400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp",
@@ -142,7 +150,7 @@
         "event_id": "8369577",
         "url": "https://www.ticketnetwork.com/en/p/8369577",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -150,6 +158,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706121400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -179,7 +194,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369577",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369577/KPOP-Demon-Hunters-tickets-Sat-Jun-12-2027-Prudential-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706121400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbhbjx",
@@ -212,14 +228,14 @@
         "event_id": 18772671,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/columbus-ohio-value-city-arena-at-schottenstein-center-2027-06-16-7-30-pm/concert/18772671",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870459,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-columbus-value-city-arena-at-schottenstein-center-6-16-2027/production/7870459",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -240,14 +256,21 @@
         "event_id": "8369579",
         "url": "https://www.ticketnetwork.com/en/p/8369579",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107682240",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-columbus-tickets-6-16-2027/event/107682240",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706161930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -278,7 +301,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369579",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-columbus-tickets-6-16-2027/event/107682240"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-columbus-tickets-6-16-2027/event/107682240",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706161930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy",
@@ -318,7 +342,7 @@
         "event_id": 7870475,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-19-2027/production/7870475",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -332,7 +356,7 @@
         "event_id": "8369580",
         "url": "https://www.ticketnetwork.com/en/p/8369580",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -340,6 +364,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369580/KPOP-Demon-Hunters-tickets-Sat-Jun-19-2027-United-Center",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706191400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -369,7 +400,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369580",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369580/KPOP-Demon-Hunters-tickets-Sat-Jun-19-2027-United-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369580/KPOP-Demon-Hunters-tickets-Sat-Jun-19-2027-United-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706191400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-indianapolis-vv1aazk40gkes_m63",
@@ -402,14 +434,14 @@
         "event_id": 18772668,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/indianapolis-indiana-gainbridge-fieldhouse-2027-06-23-7-30-pm/concert/18772668",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870485,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-indianapolis-gainbridge-fieldhouse-6-23-2027--theater-family/production/7870485",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -430,14 +462,21 @@
         "event_id": "8369582",
         "url": "https://www.ticketnetwork.com/en/p/8369582",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681023",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-indianapolis-tickets-6-23-2027/event/107681023",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706231930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -468,7 +507,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369582",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-indianapolis-tickets-6-23-2027/event/107681023"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-indianapolis-tickets-6-23-2027/event/107681023",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706231930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-hamilton-1avzz_pgknnsz0d",
@@ -508,7 +548,7 @@
         "event_id": 7870445,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-hamilton-td-coliseum-6-26-2027/production/7870445",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -576,14 +616,14 @@
         "event_id": 18772683,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/elmont-new-york-ubs-arena-2027-06-29-7-30-pm/concert/18772683",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870441,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-elmont-ubs-arena-6-29-2027/production/7870441",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -597,7 +637,7 @@
         "event_id": "8369583",
         "url": "https://www.ticketnetwork.com/en/p/8369583",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -611,7 +651,14 @@
         "event_id": "107681006",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-29-2027/event/107681006",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706291930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -642,7 +689,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369583",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369583/KPOP-Demon-Hunters-tickets-Tue-Jun-29-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-29-2027/event/107681006"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-29-2027/event/107681006",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706291930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-belmont-park-1kgzvpbsgag7qt4",
@@ -675,14 +723,14 @@
         "event_id": 18772726,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/elmont-new-york-ubs-arena-2027-06-30-7-30-pm/concert/18772726",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870471,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-elmont-ubs-arena-6-30-2027/production/7870471",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -696,7 +744,7 @@
         "event_id": "8369584",
         "url": "https://www.ticketnetwork.com/en/p/8369584",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -710,7 +758,14 @@
         "event_id": "107681007",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-30-2027/event/107681007",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706301930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -741,7 +796,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369584",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369584/KPOP-Demon-Hunters-tickets-Wed-Jun-30-2027-UBS-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-30-2027/event/107681007"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-30-2027/event/107681007",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706301930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-pittsburgh-1apzk4pgkedzz2s",
@@ -781,7 +837,7 @@
         "event_id": 7870490,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-pittsburgh-ppg-paints-arena-7-3-2027--theater-family/production/7870490",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -795,7 +851,7 @@
         "event_id": "8369626",
         "url": "https://www.ticketnetwork.com/en/p/8369626",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -803,6 +859,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369626/KPOP-Demon-Hunters-tickets-Sat-Jul-3-2027-PPG-Paints-Arena",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707031400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -831,7 +894,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369626",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369626/KPOP-Demon-Hunters-tickets-Sat-Jul-3-2027-PPG-Paints-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369626/KPOP-Demon-Hunters-tickets-Sat-Jul-3-2027-PPG-Paints-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707031400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-charlotte-g5evz_p39bkd-",
@@ -864,14 +928,14 @@
         "event_id": 18772689,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/charlotte-north-carolina-spectrum-center-charlotte-2027-07-07-7-30-pm/concert/18772689",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870457,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-charlotte-spectrum-center-7-7-2027/production/7870457",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -892,14 +956,21 @@
         "event_id": "8369586",
         "url": "https://www.ticketnetwork.com/en/p/8369586",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681027",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-charlotte-tickets-7-7-2027/event/107681027",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707071930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -929,7 +1000,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369586",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-charlotte-tickets-7-7-2027/event/107681027"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-charlotte-tickets-7-7-2027/event/107681027",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707071930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu",
@@ -969,7 +1041,7 @@
         "event_id": 7870491,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-atlanta-state-farm-arena-7-10-2027--theater-family/production/7870491",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -983,7 +1055,7 @@
         "event_id": "8369587",
         "url": "https://www.ticketnetwork.com/en/p/8369587",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -991,6 +1063,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369587/KPOP-Demon-Hunters-tickets-Sat-Jul-10-2027-State-Farm-Arena-GA",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707101400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1020,7 +1099,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369587",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369587/KPOP-Demon-Hunters-tickets-Sat-Jul-10-2027-State-Farm-Arena-GA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369587/KPOP-Demon-Hunters-tickets-Sat-Jul-10-2027-State-Farm-Arena-GA",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707101400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4",
@@ -1060,7 +1140,7 @@
         "event_id": 7870495,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-orlando-kia-center-7-17-2027--theater-family/production/7870495",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1074,7 +1154,7 @@
         "event_id": "8369589",
         "url": "https://www.ticketnetwork.com/en/p/8369589",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1082,6 +1162,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369589/KPOP-Demon-Hunters-tickets-Sat-Jul-17-2027-Kia-Center",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707171300",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1111,7 +1198,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369589",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369589/KPOP-Demon-Hunters-tickets-Sat-Jul-17-2027-Kia-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369589/KPOP-Demon-Hunters-tickets-Sat-Jul-17-2027-Kia-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707171300"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-dallas-vvg1yz_pqm-6ap",
@@ -1144,14 +1232,14 @@
         "event_id": 18772702,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/dallas-texas-american-airlines-center-2027-07-20-7-30-pm/concert/18772702",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870467,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-dallas-american-airlines-center---tx-7-20-2027/production/7870467",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1172,14 +1260,21 @@
         "event_id": "107681010",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-20-2027/event/107681010",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369592",
         "url": "https://www.ticketnetwork.com/en/p/8369592",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707201930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1210,7 +1305,8 @@
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-20-2027/event/107681010",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369592"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369592",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707201930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-dallas-vvg1yz_pqmd65i",
@@ -1243,14 +1339,14 @@
         "event_id": 18772728,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/dallas-texas-american-airlines-center-2027-07-21-7-30-pm/concert/18772728",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870455,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-dallas-american-airlines-center---tx-7-21-2027/production/7870455",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1271,14 +1367,21 @@
         "event_id": "107682216",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-21-2027/event/107682216",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369593",
         "url": "https://www.ticketnetwork.com/en/p/8369593",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707211930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1309,7 +1412,8 @@
       }
     ],
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-21-2027/event/107682216",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369593"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369593",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707211930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-phoenix-16v0z_pj9g7lsu3",
@@ -1349,7 +1453,7 @@
         "event_id": 7870497,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-phoenix-mortgage-matchup-center-7-24-2027--theater-family/production/7870497",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1363,7 +1467,7 @@
         "event_id": "8369596",
         "url": "https://www.ticketnetwork.com/en/p/8369596",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1371,6 +1475,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369596/KPOP-Demon-Hunters-tickets-Sat-Jul-24-2027-Mortgage-Matchup-Center",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707241400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1400,7 +1511,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369596",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369596/KPOP-Demon-Hunters-tickets-Sat-Jul-24-2027-Mortgage-Matchup-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369596/KPOP-Demon-Hunters-tickets-Sat-Jul-24-2027-Mortgage-Matchup-Center",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707241400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih",
@@ -1440,7 +1552,7 @@
         "event_id": 7870453,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-tacoma-tacoma-dome-8-14-2027/production/7870453",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1454,7 +1566,7 @@
         "event_id": "8369598",
         "url": "https://www.ticketnetwork.com/en/p/8369598",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1462,6 +1574,13 @@
         "url": "https://www.ticketliquidator.com/tickets/8369598/KPOP-Demon-Hunters-tickets-Sat-Aug-14-2027-Tacoma-Dome",
         "verified": true,
         "last_verified_at": "2026-12-10",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708141400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1491,7 +1610,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369598",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369598/KPOP-Demon-Hunters-tickets-Sat-Aug-14-2027-Tacoma-Dome"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369598/KPOP-Demon-Hunters-tickets-Sat-Aug-14-2027-Tacoma-Dome",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708141400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-amsterdam-z698xzbpz16v0ozyff",
@@ -1552,14 +1672,14 @@
         "event_id": "8369607",
         "url": "https://www.ticketnetwork.com/en/p/8369607",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107682223",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-tickets-amsterdam-ziggo-dome-8-9-2027/event/107682223",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1633,14 +1753,14 @@
         "event_id": "8369608",
         "url": "https://www.ticketnetwork.com/en/p/8369608",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107682224",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-tickets-amsterdam-ziggo-dome-9-9-2027/event/107682224",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1707,7 +1827,7 @@
         "event_id": "8369611",
         "url": "https://www.ticketnetwork.com/en/p/8369611",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1780,7 +1900,7 @@
         "event_id": "8369614",
         "url": "https://www.ticketnetwork.com/en/p/8369614",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1853,7 +1973,7 @@
         "event_id": "8369617",
         "url": "https://www.ticketnetwork.com/en/p/8369617",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1914,7 +2034,7 @@
         "event_id": 7871143,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-glasgow-ovo-hydro-10-12-2027/production/7871143",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1935,14 +2055,14 @@
         "event_id": "8369645",
         "url": "https://www.ticketnetwork.com/en/p/8369645",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107683580",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-tickets-glasgow-ovo-hydro-arena-glasgow-12-10-2027/event/107683580",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1997,7 +2117,7 @@
         "event_id": 7870502,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-birmingham-utilita-arena-birmingham-10-16-2027--theater-family/production/7870502",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2055,7 +2175,7 @@
         "event_id": 7870503,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-london-the-o2---london-10-22-2027--theater-family/production/7870503",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2069,14 +2189,14 @@
         "event_id": "107682215",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-tickets-london-the-o2-arena-22-10-2027/event/107682215",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369622",
         "url": "https://www.ticketnetwork.com/en/p/8369622",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2137,7 +2257,7 @@
         "event_id": 7870505,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-london-the-o2---london-10-23-2027--theater-family/production/7870505",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2151,7 +2271,7 @@
         "event_id": "8369623",
         "url": "https://www.ticketnetwork.com/en/p/8369623",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2211,7 +2331,7 @@
         "event_id": 7871142,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-manchester-ao-arena-10-19-2027/production/7871142",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2225,7 +2345,7 @@
         "event_id": "8369646",
         "url": "https://www.ticketnetwork.com/en/p/8369646",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2239,7 +2359,7 @@
         "event_id": "107681001",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-tickets-manchester-manchester-ao-arena-19-10-2027/event/107681001",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -2287,14 +2407,14 @@
         "event_id": 18839590,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/newark-new-jersey-prudential-center-2027-06-13-2-pm/concert/18839590",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7907856,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-newark-prudential-center-6-13-2027/production/7907856",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2308,7 +2428,7 @@
         "event_id": "8382021",
         "url": "https://www.ticketnetwork.com/en/p/8382021",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2322,7 +2442,14 @@
         "event_id": "107684247",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-newark-tickets-6-13-2027/event/107684247",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706131400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2353,7 +2480,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8382021",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8382021/KPOP-Demon-Hunters-tickets-Sun-Jun-13-2027-Prudential-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-newark-tickets-6-13-2027/event/107684247"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-newark-tickets-6-13-2027/event/107684247",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706131400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbznja",
@@ -2386,14 +2514,14 @@
         "event_id": 18838896,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/columbus-ohio-value-city-arena-at-schottenstein-center-2027-06-15-7-30-pm/concert/18838896",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7907072,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-columbus-value-city-arena-at-schottenstein-center-6-15-2027/production/7907072",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2407,7 +2535,7 @@
         "event_id": "107684354",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-columbus-tickets-6-15-2027/event/107684354",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2421,7 +2549,7 @@
         "event_id": "8383620",
         "url": "https://www.ticketnetwork.com/en/p/8383620",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -2485,14 +2613,14 @@
         "event_id": 18838894,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/chicago-illinois-united-center-2027-06-20-2-pm/concert/18838894",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7906857,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-20-2027--theater-family/production/7906857",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2506,7 +2634,7 @@
         "event_id": "8381708",
         "url": "https://www.ticketnetwork.com/en/p/8381708",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2520,7 +2648,14 @@
         "event_id": "107684222",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-chicago-tickets-6-20-2027/event/107684222",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706201400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2550,7 +2685,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381708",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381708/KPOP-Demon-Hunters-tickets-Sun-Jun-20-2027-United-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-chicago-tickets-6-20-2027/event/107684222"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-chicago-tickets-6-20-2027/event/107684222",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2706201400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-ontario-z7r9jz1aaa_zm",
@@ -2583,14 +2719,14 @@
         "event_id": 18772709,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/ontario-california-toyota-arena-ontario-2027-08-04-7-30-pm/concert/18772709",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870541,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-ontario-toyota-arena---ca-8-4-2027--theater-family/production/7870541",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2604,7 +2740,7 @@
         "event_id": "8369633",
         "url": "https://www.ticketnetwork.com/en/p/8369633",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2618,7 +2754,14 @@
         "event_id": "107682218",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-ontario-tickets-8-4-2027/event/107682218",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708041930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2628,7 +2771,8 @@
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369633",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369633/KPOP-Demon-Hunters-tickets-Wed-Aug-4-2027-Toyota-Arena-Ontario",
-    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-ontario-tickets-8-4-2027/event/107682218"
+    "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-ontario-tickets-8-4-2027/event/107682218",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708041930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-sunrise-z7r9jz1aaa4-e",
@@ -2661,14 +2805,14 @@
         "event_id": 18744717,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/sunrise-florida-amerant-bank-arena-2027-07-14-7-30-pm/concert/18744717",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870538,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-sunrise-amerant-bank-arena-7-14-2027--theater-family/production/7870538",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2689,14 +2833,21 @@
         "event_id": "107683570",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-sunrise-tickets-7-14-2027/event/107683570",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369628",
         "url": "https://www.ticketnetwork.com/en/p/8369628",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707141930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2706,7 +2857,8 @@
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369628/KPOP-Demon-Hunters-tickets-Wed-Jul-14-2027-Amerant-Bank-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-sunrise-tickets-7-14-2027/event/107683570",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369628"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369628",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707141930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-los-angeles-z7r9jz1aaaf4w",
@@ -2739,7 +2891,7 @@
         "event_id": 18772706,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/los-angeles-california-crypto-com-arena-2027-07-30-7-30-pm/concert/18772706",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2767,14 +2919,21 @@
         "event_id": "107681011",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-los-angeles-tickets-7-30-2027/event/107681011",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369629",
         "url": "https://www.ticketnetwork.com/en/p/8369629",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707301930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2784,7 +2943,8 @@
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369629/KPOP-Demon-Hunters-tickets-Fri-Jul-30-2027-Cryptocom-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-los-angeles-tickets-7-30-2027/event/107681011",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369629"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369629",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707301930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-los-angeles-z7r9jz1aaaf4v",
@@ -2817,7 +2977,7 @@
         "event_id": 18772708,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/los-angeles-california-crypto-com-arena-2027-07-31-2-pm/concert/18772708",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2838,7 +2998,7 @@
         "event_id": "8369630",
         "url": "https://www.ticketnetwork.com/en/p/8369630",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2847,6 +3007,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707311400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAf4V",
@@ -2854,7 +3021,8 @@
     "status": "on-sale",
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369630",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369630/KPOP-Demon-Hunters-tickets-Sat-Jul-31-2027-Cryptocom-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369630/KPOP-Demon-Hunters-tickets-Sat-Jul-31-2027-Cryptocom-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2707311400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-las-vegas-z7r9jz1aaa_kp",
@@ -2887,14 +3055,14 @@
         "event_id": 18772710,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/las-vegas-nevada-t-mobile-arena-2027-08-07-2-pm/concert/18772710",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870543,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-las-vegas-t-mobile-arena-8-7-2027--theater-family/production/7870543",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2908,7 +3076,7 @@
         "event_id": "8369634",
         "url": "https://www.ticketnetwork.com/en/p/8369634",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2917,6 +3085,13 @@
         "verified": true,
         "last_verified_at": "2026-12-10",
         "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708071400",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA_kp",
@@ -2924,7 +3099,8 @@
     "status": "on-sale",
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8369634",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369634/KPOP-Demon-Hunters-tickets-Sat-Aug-7-2027-T-Mobile-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369634/KPOP-Demon-Hunters-tickets-Sat-Aug-7-2027-T-Mobile-Arena",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708071400"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-oakland-z7r9jz1aaa_ff",
@@ -2957,14 +3133,14 @@
         "event_id": 18772716,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/oakland-california-oakland-arena-2027-08-10-7-30-pm/concert/18772716",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870544,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-oakland-oakland-arena-8-10-2027--theater-family/production/7870544",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2985,14 +3161,21 @@
         "event_id": "107681013",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-10-2027/event/107681013",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8370359",
         "url": "https://www.ticketnetwork.com/en/p/8370359",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708101930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3002,7 +3185,8 @@
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8370359/KPOP-Demon-Hunters-tickets-Tue-Aug-10-2027-Oakland-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-10-2027/event/107681013",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370359"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370359",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708101930"
   },
   {
     "id": "tm-kpop-demon-hunters-2027-oakland-z7r9jz1aaa_fa",
@@ -3035,14 +3219,14 @@
         "event_id": 18772717,
         "url": "https://seatgeek.com/kpop-demon-hunters-tickets/oakland-california-oakland-arena-2027-08-11-7-30-pm/concert/18772717",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870545,
         "url": "https://www.vividseats.com/kpop-demon-hunters-tickets-oakland-oakland-arena-8-11-2027--theater-family/production/7870545",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3063,14 +3247,21 @@
         "event_id": "107681014",
         "url": "https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-11-2027/event/107681014",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8370360",
         "url": "https://www.ticketnetwork.com/en/p/8370360",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708111930",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3080,6 +3271,7 @@
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8370360/KPOP-Demon-Hunters-tickets-Wed-Aug-11-2027-Oakland-Arena",
     "stubhub_international_url": "https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-11-2027/event/107681014",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370360"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8370360",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/kpop-demon-hunters-2708111930"
   }
 ]

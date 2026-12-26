@@ -53,6 +53,8 @@ export const PROVIDER_LANES = Object.freeze([
       "stubhub.nl", "stubhub.lu", "stubhub.cz", "stubhub.be", "stubhub.co.at"
     ])
   }),
+  // Ticombo (Partnerize): link only, no price, renders after the other resale lanes.
+  Object.freeze({ slug: "ticombo", name: "Ticombo", urlField: "ticombo_url", kind: "ticombo" }),
   // Ticketmaster renders last on the card and is a plain, unmonetized link.
   Object.freeze({ slug: "ticketmaster", name: "Ticketmaster", urlField: "ticketmaster_url", kind: "ticketmaster" })
 ]);
@@ -84,7 +86,7 @@ export function providerEventPublishable(event, provider, now = Date.now()) {
   // Before the public on-sale only a resale lane verified for this exact event
   // publishes; Ticketmaster and the unverified fallbacks wait for the on-sale.
   if (publicOnsalePending(event, now)) return provider !== "ticketmaster" && event?.provider_links?.[provider]?.verified === true;
-  if (IMPACT_MARKETPLACE_SLUGS.includes(provider)) {
+  if (IMPACT_MARKETPLACE_SLUGS.includes(provider) || provider === "ticombo") {
     return event?.provider_links?.[provider]?.verified === true;
   }
   if (provider !== "ticketmaster" && event?.provider_links?.[provider]?.verified === true) return true;
@@ -160,6 +162,21 @@ export function safeImpactMarketplaceEventUrl(value, lane) {
   }
 }
 
+// Mirrors validTicomboEventUrl / safeImpactMarketplaceTicketUrl for the ticombo lane.
+export function safeTicomboEventUrl(value) {
+  const safeUrl = safeShowTicketUrl(value);
+  if (!safeUrl) return null;
+  try {
+    const parsed = new URL(safeUrl);
+    if (parsed.protocol !== "https:" || parsed.search || parsed.hash) return null;
+    const host = parsed.hostname.toLowerCase();
+    if (host !== "ticombo.com" && host !== "www.ticombo.com") return null;
+    return /^\/[a-z]{2}(?:-[a-z]{2})?\/discover\/event\/[a-z0-9][a-z0-9-]*$/i.test(parsed.pathname) ? safeUrl : null;
+  } catch {
+    return null;
+  }
+}
+
 /** The URL-shape validator for one lane, applied to that lane's stored field. */
 export function safeLaneUrl(event, lane) {
   const value = event?.[lane.urlField];
@@ -167,6 +184,7 @@ export function safeLaneUrl(event, lane) {
     case "seatgeek": return safeSeatGeekEventUrl(value);
     case "vividseats": return safeVividSeatsEventUrl(value);
     case "impact-marketplace": return safeImpactMarketplaceEventUrl(value, lane);
+    case "ticombo": return safeTicomboEventUrl(value);
     case "ticketmaster": return safeShowTicketUrl(value);
     default: return null;
   }
@@ -253,6 +271,10 @@ export function providerConfiguredTest(catalog, env = null) {
     if (publicEnabled.has(slug) && publicEnabled.get(slug) === false) return false;
     if (!env) return true;
     if (slug === "ticketmaster") return true;
+    if (slug === "ticombo") {
+      // Mirrors ticomboEnabled in functions/_ticombo-config.js: flag AND camref.
+      return clean(env.TICOMBO_PUBLIC_ENABLED).toLowerCase() === "true" && /^[A-Za-z0-9]{6,30}$/.test(clean(env.TICOMBO_CAMREF));
+    }
     if (slug === "seatgeek") {
       return Boolean(
         clean(env.IMPACT_SEATGEEK_BASE_TRACKING_URL) ||

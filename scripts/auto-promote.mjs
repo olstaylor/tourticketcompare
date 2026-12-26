@@ -43,6 +43,10 @@ export const isPaused = (today) => AUTO_PROMOTE_PAUSED || today < RESUME_FROM;
 export const SLOW_FROM = "2026-12-20";
 export const SLOW_PER_DAY = 1;
 export const SLOW_PER_WEEK = 3;
+// One-off (coordinator, 2026-12-26): the single slot on 27 Dec goes to the request pool so the
+// requested Alanis Morissette page is live before her 1 Jan show. Same caps and screens; the
+// alternation applies unchanged on every other day, and this date check expires by itself.
+export const ONE_OFF_REQUEST_TURN = "2026-12-27";
 const caps = (today) => (today >= SLOW_FROM ? [SLOW_PER_DAY, SLOW_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
@@ -78,7 +82,7 @@ export function shellRecords(row, seoTitle) {
       meta_description: descriptions.find((d) => d.length <= MAX_DESCRIPTION) || "",
       faq: [
         { question: `Where can I find ${name} tour dates?`, answer: "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing." },
-        { question: "Is TourTicketCompare official?", answer: "No. TourTicketCompare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider." },
+        { question: "Is Tour Ticket Compare official?", answer: "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider." },
       ],
       related_guides: GUIDES,
     },
@@ -243,7 +247,7 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
   const { commercial, requests } = pools(rows);
   // With one slot a day the pools alternate across runs: an even count of past auto
   // promotions starts with the commercial pool, an odd count with the request pool.
-  let turn = data.artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at).length % 2;
+  let turn = today === ONE_OFF_REQUEST_TURN ? 1 : data.artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at).length % 2;
   while (quota > 0 && (commercial.length || requests.length)) {
     const queue = [commercial, requests][turn].length ? [commercial, requests][turn] : [commercial, requests][1 - turn];
     if (tryPromote(queue.shift())) { quota -= 1; turn = 1 - turn; }
@@ -319,7 +323,7 @@ async function selfTest() {
     name: slug.toUpperCase(), slug,
     seatgeek: { performer_id: 7, url: `https://seatgeek.com/${slug}-tickets` },
     ticketmaster: { attraction_id: "K1", url: `https://www.ticketmaster.com/${slug}-tickets/artist/1`, genre: "Country" },
-    screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | TourTicketCompare` },
+    screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | Tour Ticket Compare` },
     ...extra,
   });
   const data = () => ({
@@ -366,7 +370,7 @@ async function selfTest() {
   const week = Array.from({ length: MAX_PER_WEEK }, (_, i) => ({ slug: `w${i}`, promotion_source: "auto", auto_promoted_at: `2026-09-${25 + (i % 5)}` }));
   check(remainingQuota(week, "2026-10-01") === 0 && remainingQuota(week, "2026-10-06") === MAX_PER_DAY, `${MAX_PER_WEEK} per rolling week`);
   check(isPaused("2026-12-16") && !isPaused("2026-12-17") && !isPaused("2027-01-15"), "promotion resumes on 17 Dec, not before");
-  const scored = (slug, stats, extra = {}) => row(slug, { screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | TourTicketCompare`, stats }, ...extra });
+  const scored = (slug, stats, extra = {}) => row(slug, { screen: { eligible: true, seo_title: `${slug.toUpperCase()} Tickets & Tour Dates | Tour Ticket Compare`, stats }, ...extra });
   const big = scored("big", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 10 });
   const euro = scored("euro", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   const small = scored("small", { priced_listings: 2, median_price: 60, qualifying: 4, us_uk: 4 });
@@ -389,6 +393,11 @@ async function selfTest() {
   oddData.artists.push({ slug: "earlier", promotion_source: "auto", auto_promoted_at: "2026-12-20" });
   const nextDay = planRun({ artists: [asked, small, big] }, oddData, "2026-12-21", recap(asked, small, big));
   check(nextDay.promoted.map((p) => p.slug).join() === "asked", "after a commercial pick, the next run's slot goes to the oldest request");
+  const evenData = data();
+  evenData.artists.push({ slug: "e1", promotion_source: "auto", auto_promoted_at: "2026-12-25" }, { slug: "e2", promotion_source: "auto", auto_promoted_at: "2026-12-26" });
+  const oneOff = planRun({ artists: [asked, small, big] }, evenData, "2026-12-27", recap(asked, small, big));
+  const noOneOff = planRun({ artists: [asked, small, big] }, evenData, "2026-12-28", recap(asked, small, big));
+  check(oneOff.promoted.map((p) => p.slug).join() === "asked" && noOneOff.promoted.map((p) => p.slug).join() !== "asked", "27 Dec only: the slot goes to the oldest request; other days keep the alternation");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");

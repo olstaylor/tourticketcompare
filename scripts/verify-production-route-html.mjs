@@ -23,13 +23,13 @@ const baseUrlRaw = process.env.PRODUCTION_BASE_URL || DEFAULT_BASE_URL;
 // <h1> each route renders. Every path listed here must also exist in
 // TRUST_ROUTES (asserted by --self-test).
 const ROUTE_H1 = {
-  '/': 'Compare resale ticket prices for your show, site by site.',
+  '/': 'Find your show. Compare ticket prices side by side.',
   '/artists': 'Tracked artists',
   '/guides': 'Ticket buying guides',
-  '/how-it-works': 'How TourTicketCompare works',
+  '/how-it-works': 'How Tour Ticket Compare works',
   '/editorial-policy': 'Editorial policy',
   '/affiliate-disclosure': 'Affiliate disclosure',
-  '/about': 'About TourTicketCompare',
+  '/about': 'About Tour Ticket Compare',
   '/contact': 'Contact',
   '/privacy': 'Privacy policy',
   '/terms': 'Terms of use'
@@ -189,7 +189,7 @@ function selfTest() {
   // HTML, so a raw substring match would miss it. The homepage title carries an
   // ampersand — this is exactly the case the pre-refactor verifier failed on.
   check(() => {
-    const rawTitle = 'A & B | TourTicketCompare';
+    const rawTitle = 'A & B | Tour Ticket Compare';
     const renderedHtml = `<title>${escapeAttr(rawTitle)}</title>`;
     assert(renderedHtml.includes('&amp;'), 'fixture should contain an escaped ampersand');
     assert(containsTitle(renderedHtml, rawTitle), 'containsTitle should match an ampersand title against escaped HTML');

@@ -2,7 +2,7 @@
 title: "Weeknight or weekend: which night of a multi-night run lists cheaper?"
 seo_title: "Weeknight or weekend concert nights"
 description: "In 108 US multi-night runs, Friday and Saturday nights listed 7.5 points higher on average than the run's other nights."
-summary: "For 281 shows in 108 multi-night US concert runs, TourTicketCompare compared each night's lowest listed resale price with the rest of the same run. Friday and Saturday nights listed 7.5 points higher on average, on all three sites."
+summary: "For 281 shows in 108 multi-night US concert runs, Tour Ticket Compare compared each night's lowest listed resale price with the rest of the same run. Friday and Saturday nights listed 7.5 points higher on average, on all three sites."
 date: 2026-11-29
 status: published
 review: automated
@@ -14,7 +14,7 @@ related_guides:
   - how-to-compare-concert-ticket-prices
 ---
 
-When an artist plays several nights at one venue, the Friday and Saturday shows list higher. TourTicketCompare compared each night's lowest listed resale price with the other nights of the same run, on the same site and day. Across 281 US shows in 108 runs by 62 artists, Friday and Saturday nights averaged 7.5 percentage points higher than the run's other nights. On the average listed price in this sample, $191, that is roughly $14. It is a record of autumn 2026 listings, not a forecast for any show.
+When an artist plays several nights at one venue, the Friday and Saturday shows list higher. Tour Ticket Compare compared each night's lowest listed resale price with the other nights of the same run, on the same site and day. Across 281 US shows in 108 runs by 62 artists, Friday and Saturday nights averaged 7.5 percentage points higher than the run's other nights. On the average listed price in this sample, $191, that is roughly $14. It is a record of autumn 2026 listings, not a forecast for any show.
 
 ## How it was tested
 

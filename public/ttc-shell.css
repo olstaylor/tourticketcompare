@@ -285,3 +285,279 @@ body .event-page .show-card .provider-cta-group .provider-cta-price{color:var(--
   .ttc-ft__legal { gap: 0 20px; }
   .guide-card-link { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Phone homepage only. Keep search stacked when the label needs more room. */
+@media (max-width: 620px) {
+  .ttc-home > .hero-panel { padding: 20px 16px; }
+  .ttc-home .hero-panel .hero-copy-block { grid-template-columns: minmax(0, 1fr); }
+  .ttc-home .hero-panel .hero-title {
+    font-size: clamp(1.875rem, 8vw, 2.375rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+  .ttc-home .hero-panel .hero-subcopy { margin-top: 10px; line-height: 1.5; }
+  .ttc-home .hero-panel .hero-search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .ttc-home .hero-panel .hero-search-input { flex: 1 1 12.5rem; padding-inline: 10px; }
+  #ttc-main.ttc-home .hero-search-submit {
+    flex: 1 0 auto;
+    width: auto;
+    padding-inline: 14px;
+  }
+
+  /* Both lists also occur on other routes. Leave their shared markup intact. */
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul {
+    display: grid;
+    gap: 0;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ttc-home :is(.selling-soon, .this-week-onsale) > ul > li {
+    border-top: 1px solid var(--line);
+    padding-block: 10px;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+  }
+  .ttc-home .selling-soon li > .muted,
+  .ttc-home .this-week-onsale li > a > span {
+    display: block;
+    margin-top: 4px;
+    font-size: .9375rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .ttc-home .this-week-onsale li > a { display: block; min-height: 44px; }
+  .ttc-home .selling-soon li > a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+}
+
+/* Phone header: a Search button beside Menu opens a small search box (native popover, no JS).
+   Same GET search as the menu field. Browsers without popover keep the menu search alone. */
+.ttc-mobile-search, #mobileSearch { display: none; }
+@supports selector(:popover-open) {
+  #mobileSearch:popover-open {
+    display: block;
+    position: fixed;
+    inset: 8px 0 auto;
+    margin: 0 auto;
+    width: min(94vw, 30rem);
+    max-height: 90dvh;
+    padding: 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  #mobileSearch::backdrop { background: rgb(0 0 0 / 25%); }
+  #mobileSearch form { display: flex; flex-wrap: wrap; gap: 8px; }
+  #mobileSearch label { flex-basis: 100%; padding-right: 60px; font-weight: 700; }
+  #mobileSearch input {
+    min-width: 0;
+    flex: 1 1 11rem;
+    font-size: max(1rem, 16px);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 8px;
+    min-height: 44px;
+  }
+  #mobileSearch button { min-height: 44px; }
+  #mobileSearch .button { flex: 1 0 auto; }
+  #mobileSearch > button {
+    position: absolute;
+    right: 8px;
+    top: 2px;
+    background: transparent;
+    color: var(--green);
+    border: 0;
+    min-width: 48px;
+    font-weight: 700;
+  }
+  @media (max-width: 920px) {
+    body .ttc-hd .ttc-hd__in { gap: 8px; flex-wrap: nowrap; }
+    .ttc-hd .ttc-hd__right { display: none; }
+    .ttc-hd .ttc-mobile-search {
+      display: grid;
+      place-items: center;
+      flex: none;
+      margin-left: auto;
+      width: 44px;
+      height: 44px;
+      color: var(--green);
+      border: 1px solid var(--line-strong);
+      border-radius: 9px;
+      background: var(--paper);
+      cursor: pointer;
+    }
+    body .ttc-hd .ttc-hamb { margin-left: 0; padding-inline: 10px; }
+    .ttc-hd .ttc-nav[data-open] { max-height: calc(100dvh - 74px); overflow-y: auto; }
+    .ttc-hd .ttc-search--menu input { min-width: 0; font-size: max(1rem, 16px); }
+  }
+  @media (max-width: 380px) {
+    .ttc-hd .ttc-brand__mark { display: none; }
+    .ttc-hd .ttc-brand__name { font-size: 14px; }
+  }
+}
+
+/* Homepage artist list, phones: each name slides in as it scrolls into view. Entry only (no
+   loop), text only (the tap target does not move), and off when the visitor asks for less motion. */
+@media (max-width: 620px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .ttc-home #featured-artists > .home-artist-list .home-artist__name,
+    .ttc-home #featured-artists > .home-artist-list .home-artist__meta {
+      animation: ttc-artist-entry linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes ttc-artist-entry { from { opacity: 0.25; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+  }
+}
+
+/* Homepage "Next <artist> date" panels hold one row, so the Date / Starting price / Ticket links header row is
+   hidden from view (still read by screen readers); the row labels itself. */
+.ttc-home .home-next-dates .price-answer-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Phone price history, chart and email-alert layout (from PR 3095): boxed toggles, one-column panel, full-width 44px alert fields. Layout only; no wording, sellers or prices change. */
+@media (max-width: 620px) {
+  .show-card .price-history { gap: 8px; }
+  .show-card .price-history > .price-history-toggle {
+    flex: 1 1 auto;
+    white-space: nowrap;
+    text-align: center;
+    min-height: 44px;
+    padding: 6px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    text-decoration: none;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  .show-card .price-history > .price-history-toggle[aria-expanded="true"] {
+    background: var(--green);
+    color: white;
+  }
+  .show-card .price-history-panel {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+    overflow-wrap: anywhere;
+  }
+  .price-history-panel .price-history-provider + .price-history-provider {
+    border-top: 1px solid var(--line-strong);
+    padding-top: 12px;
+  }
+  .price-history-panel .price-history-caption { font: .875rem/1.5 var(--body); }
+  .price-history-panel .price-alert-interest:not([hidden]) {
+    background: var(--paper);
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .price-history-panel .price-alert-interest-row,
+  .event-alert .price-alert-interest-row { display: grid; grid-template-columns: minmax(0, 1fr); }
+  :is(.price-history-panel, .event-alert) .price-alert-interest :is(input[type=email], input[type=number], .name-fields input, button[type=submit]) {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-size: max(1rem, 16px);
+    border-radius: 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .price-history-panel .price-alert-target:not([hidden]) {
+    display: grid;
+    gap: 6px;
+    margin-block: 10px;
+  }
+  .price-history-panel .price-alert-target input {
+    border: 1px solid var(--line-strong);
+    padding-inline: 12px;
+  }
+  .price-chart-figure .price-chart-head, .price-chart-range { flex-wrap: wrap; }
+  .price-chart-figure .price-chart-head strong,
+  .price-chart-figure .price-readings dd { white-space: normal; overflow-wrap: anywhere; }
+  .price-chart-figure .price-readings { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .price-chart-figure .price-readings > div {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: 8px;
+    padding: 6px 8px;
+    overflow-wrap: anywhere;
+  }
+  .price-chart-figure .price-reading-note { grid-column: 2; }
+  .price-chart-range button { min-height: 44px; flex: 1 1 auto; padding-inline: 8px; }
+}
+
+/* City and venue pages (22 Dec 2026): same look as the artist page. One stat strip instead of four uneven tiles, dates grouped under a plain heading rather than a box inside a box, flat date cards, one link style. Layout only: no seller, price wording, link or tracking change. */
+body :is(.city-page,.venue-page) .nested-panel[data-show-group]{padding:0;background:none;box-shadow:none;border:0;margin:0}
+body :is(.city-page,.venue-page) [data-show-group] > h3{margin:var(--s5) 0 var(--s3);font-size:1.1rem;font-weight:800;line-height:1.3}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a{text-decoration:none}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a:hover{text-decoration:underline}
+body :is(.city-page,.venue-page) .show-group-links{margin:var(--s2) 0 0;font-size:.95rem;font-weight:600}
+body :is(.city-page,.venue-page) .show-card{border-color:transparent;box-shadow:0 1px 2px rgb(33 64 52 / 8%)}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-name{font-weight:700}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-value,body :is(.city-page,.venue-page) .show-card .provider-cta-lowest{font-family:inherit;font-variant-numeric:tabular-nums;letter-spacing:0}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-price{font-size:1.05rem;font-weight:800}
+body :is(.city-page,.venue-page) .show-card .provider-cta .provider-cta-check{font-size:.92rem;font-weight:700;color:var(--green)}
+body :is(.city-page,.venue-page) .show-card .show-card-actions > .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:.95rem;font-weight:600}
+@media(max-width:620px){
+  body :is(.city-page,.venue-page) .show-card .provider-cta-group{gap:0;border-top:1px solid var(--line)}
+  body :is(.city-page,.venue-page) .show-card .provider-cta{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;min-height:48px;padding:10px 2px}
+  body :is(.city-page,.venue-page) .show-card .provider-cta-primary{background:none}
+}
+
+/* Round 2 (22 Dec 2026): first date on the first phone screen. One summary line, a thin presales row, a tight "Upcoming dates" header, the artist page's headline size, one heading style. */
+body :is(.city-page,.venue-page) h1{max-width:30ch;font-size:clamp(1.7rem,3vw,2.55rem);line-height:1.12;letter-spacing:-.035em}
+body :is(.city-page,.venue-page) .location-summary{margin:var(--s3) 0 var(--s3);font-size:1rem;line-height:1.45;color:var(--ink-soft,var(--muted))}
+body .city-page .city-presales{margin:0 0 var(--s3);padding:0;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:none}
+body .city-page .city-presales > summary{min-height:44px;padding:var(--s2) 0;font-size:.95rem;font-weight:700}
+body .city-page .city-presales > .page-more__body{padding:0 0 var(--s3)}
+body :is(.city-page,.venue-page) [data-show-list]{gap:var(--s2)}
+body :is(.city-page,.venue-page) .section-intro{gap:var(--s1,4px);margin:0}
+body :is(.city-page,.venue-page) .section-intro h2{margin:var(--s3) 0 0;font-size:clamp(1.3rem,2.2vw,1.75rem)}
+body :is(.city-page,.venue-page) .section-intro .price-disclosure{margin:0;font-size:.85rem;line-height:1.4;border:0}
+body :is(.city-page,.venue-page) .section-intro .money-disclosure summary{padding:var(--s1,4px) 0;min-height:0}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:3px}
+body :is(.city-page,.venue-page) [data-show-group] > h3 a:hover{text-decoration-color:currentColor}
+body :is(.city-page,.venue-page) [data-show-list]{padding-block:var(--s2) 0}
+body :is(.city-page,.venue-page) .location-summary{margin:var(--s2) 0}
+body .city-page .city-presales{display:block;box-shadow:none;margin:0 0 var(--s2)}
+body .city-page .city-presales > summary{min-height:44px;padding:0;display:flex;align-items:center}
+body :is(.city-page,.venue-page) .section-intro .money-disclosure{padding:0}
+body :is(.city-page,.venue-page) .section-intro .money-disclosure > summary{padding:var(--s2) 0}
+body :is(.city-page,.venue-page) .show-filter-bar{margin:0}
+body :is(.city-page,.venue-page) .show-filter-count{margin:0;font-size:.9rem}
+body :is(.city-page,.venue-page) [data-show-group]:first-of-type > h3{margin-top:var(--s3)}
+body section:is(.city-page,.venue-page){gap:var(--s2)}
+body :is(.city-page,.venue-page) > section[data-show-list]{padding-block:0}
+body :is(.city-page,.venue-page) .location-summary{margin:0}
+body .content-page:is(.city-page,.venue-page) > .section-grid[data-show-list]{padding:0}
+body :is(.city-page,.venue-page) .section-intro h2{margin:var(--s4) 0 var(--s1,4px)}
+@media(max-width:620px){body :is(.city-page,.venue-page) .section-intro h2{margin-top:var(--s3)}}
+/* Round 3 (22 Dec 2026): header spacing, full-width search, year range kept whole, same round arrow as the show page. */
+.nowrap{white-space:nowrap}
+@media(min-width:900px){body :is(.city-page,.venue-page) h1{max-width:none}}
+body :is(.city-page,.venue-page) .section-intro,body :is(.city-page,.venue-page) .section-intro > *{border:0}
+body :is(.city-page,.venue-page) .section-intro{gap:var(--s2)}
+body :is(.city-page,.venue-page) .section-intro h2{margin:var(--s5) 0 0}
+body :is(.city-page,.venue-page) .section-intro .money-disclosure{margin-top:0}
+body :is(.city-page,.venue-page) .show-filter-bar,body :is(.city-page,.venue-page) .show-filter-input{width:100%;max-width:none;box-sizing:border-box}
+body :is(.city-page,.venue-page) .show-card .provider-cta-group .provider-cta{position:relative;padding-right:52px}
+body :is(.city-page,.venue-page) .show-card .provider-cta-group .provider-cta::after{content:"\203A" / "";position:absolute;right:10px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-size:1.3rem;line-height:1;padding-bottom:3px}
+body :is(.city-page,.venue-page) .show-card .provider-cta-check{color:var(--ink);font-weight:700}
+body :is(.city-page,.venue-page) .show-filter-input{margin:0;width:100%}
+body :is(.city-page,.venue-page) .show-filter-bar{grid-template-columns:minmax(0,1fr)}
+body :is(.city-page,.venue-page) .location-money-foot{margin-top:var(--s5);display:grid;gap:var(--s2)}
+body :is(.city-page,.venue-page) .location-money-foot > p{margin:0;font-size:.85rem}

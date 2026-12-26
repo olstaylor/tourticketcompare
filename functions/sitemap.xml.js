@@ -12,6 +12,7 @@ import { isUpcomingShow } from "./_upcoming.js";
 import { deriveToursHub, TOURS_HUB_PATH } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { WORTH_WAITING_PATH, WORTH_WAITING_INDEXABLE } from "./_worth-waiting.js";
+import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import { eventIndexingPilotFor } from "./[[path]].js";
 import { withEdgeCache } from "./_edge-cache.js";
 
@@ -282,6 +283,15 @@ async function buildSegments(env, only = SITEMAP_SEGMENTS, origin = "") {
     }
     if (WORTH_WAITING_INDEXABLE) {
       staticEntries.push({ path: WORTH_WAITING_PATH, lastmod: newestArtistLastmod });
+    }
+    // Concert tickets this week (14-day test from 2026-12-22): listed only while
+    // an indexable artist has a US show in the next 7 days, the same picks the
+    // router derives. It cannot see D1 prices here, so on a day when no date has
+    // two priced sellers the page serves noindex but is still listed; accepted
+    // for the test. The page changes daily, so lastmod is today (UTC).
+    if (TICKETS_THIS_WEEK_INDEXABLE && Array.isArray(events)
+      && deriveThisWeekPicks(events, indexableArtists.map((artist) => artist.slug)).length) {
+      staticEntries.push({ path: TICKETS_THIS_WEEK_PATH, lastmod: new Date().toISOString().slice(0, 10) });
     }
   }
   const artistEntries = indexableArtists.map(({ slug, lastmod }) => ({

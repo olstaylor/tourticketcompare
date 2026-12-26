@@ -178,14 +178,14 @@
         "event_id": 18608820,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-12-9-pm/concert/18608820",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587483,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-2-12-2027--concerts-latin-music/production/7587483",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -199,7 +199,7 @@
         "event_id": "8281218",
         "url": "https://www.ticketnetwork.com/en/p/8281218",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -213,7 +213,7 @@
         "event_id": "107672019",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-12-2027/event/107672019",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -267,14 +267,14 @@
         "event_id": 18608822,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-13-9-pm/concert/18608822",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587485,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-2-13-2027--concerts-latin-music/production/7587485",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -288,7 +288,7 @@
         "event_id": "8281219",
         "url": "https://www.ticketnetwork.com/en/p/8281219",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -302,7 +302,14 @@
         "event_id": "107672473",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-13-2027/event/107672473",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702132100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -323,7 +330,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-13-2027/event/107672473"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-13-2027/event/107672473",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702132100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcslvq",
@@ -356,14 +364,14 @@
         "event_id": 18608838,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-17-9-pm/concert/18608838",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587487,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-2-17-2027--concerts-latin-music/production/7587487",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -377,7 +385,7 @@
         "event_id": "8281222",
         "url": "https://www.ticketnetwork.com/en/p/8281222",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -391,7 +399,14 @@
         "event_id": "107672472",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-17-2027/event/107672472",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702172100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -412,7 +427,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-17-2027/event/107672472"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-17-2027/event/107672472",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702172100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcglvg",
@@ -445,14 +461,14 @@
         "event_id": 18608821,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-19-9-pm/concert/18608821",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587489,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-2-19-2027--concerts-latin-music/production/7587489",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -466,7 +482,7 @@
         "event_id": "8281225",
         "url": "https://www.ticketnetwork.com/en/p/8281225",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -480,7 +496,14 @@
         "event_id": "107672014",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-19-2027/event/107672014",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702192100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -501,7 +524,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-19-2027/event/107672014"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-19-2027/event/107672014",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702192100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcmlvw",
@@ -534,14 +558,14 @@
         "event_id": 18608827,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-20-9-pm/concert/18608827",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587493,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-2-20-2027--concerts-latin-music/production/7587493",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -555,7 +579,7 @@
         "event_id": "8281226",
         "url": "https://www.ticketnetwork.com/en/p/8281226",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -569,7 +593,14 @@
         "event_id": "107672018",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-20-2027/event/107672018",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702202100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -590,7 +621,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-20-2027/event/107672018"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-2-20-2027/event/107672018",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2702202100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcylvt",
@@ -623,14 +655,14 @@
         "event_id": 18608826,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-09-10-9-pm/concert/18608826",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587499,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-9-10-2027--concerts-latin-music/production/7587499",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -644,7 +676,7 @@
         "event_id": "8281233",
         "url": "https://www.ticketnetwork.com/en/p/8281233",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -658,7 +690,14 @@
         "event_id": "107672013",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-10-2027/event/107672013",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709102100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -679,7 +718,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-10-2027/event/107672013"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-10-2027/event/107672013",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709102100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcdlga",
@@ -712,14 +752,14 @@
         "event_id": 18608828,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-09-11-9-pm/concert/18608828",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587503,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-9-11-2027--concerts-latin-music/production/7587503",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -733,7 +773,7 @@
         "event_id": "8281234",
         "url": "https://www.ticketnetwork.com/en/p/8281234",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -747,7 +787,14 @@
         "event_id": "107672468",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-11-2027/event/107672468",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709112100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -768,7 +815,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-11-2027/event/107672468"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-11-2027/event/107672468",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709112100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmcwlg2",
@@ -801,14 +849,14 @@
         "event_id": 18608829,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-09-17-9-pm/concert/18608829",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587505,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-9-17-2027--concerts-latin-music/production/7587505",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -822,7 +870,7 @@
         "event_id": "8281237",
         "url": "https://www.ticketnetwork.com/en/p/8281237",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -836,7 +884,14 @@
         "event_id": "107672471",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-17-2027/event/107672471",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709172100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -857,7 +912,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-17-2027/event/107672471"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-17-2027/event/107672471",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709172100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmctlgh",
@@ -890,14 +946,14 @@
         "event_id": 18608830,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-09-18-9-pm/concert/18608830",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587507,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-9-18-2027--concerts-latin-music/production/7587507",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -911,7 +967,7 @@
         "event_id": "8281238",
         "url": "https://www.ticketnetwork.com/en/p/8281238",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -925,7 +981,14 @@
         "event_id": "107672463",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-18-2027/event/107672463",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709182100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -946,7 +1009,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-18-2027/event/107672463"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-18-2027/event/107672463",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709182100"
   },
   {
     "id": "tm-marc-anthony-2027-las-vegas-1avjz_3gkmmv2gl",
@@ -979,14 +1043,14 @@
         "event_id": 18608836,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-09-19-9-pm/concert/18608836",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7587509,
         "url": "https://www.vividseats.com/marc-anthony-tickets-las-vegas-fontainebleau-las-vegas-9-19-2027--concerts-latin-music/production/7587509",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1000,7 +1064,7 @@
         "event_id": "8281239",
         "url": "https://www.ticketnetwork.com/en/p/8281239",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1014,7 +1078,14 @@
         "event_id": "107672020",
         "url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-19-2027/event/107672020",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709192100",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1035,7 +1106,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-19-2027/event/107672020"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-19-2027/event/107672020",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2709192100"
   },
   {
     "id": "tm-marc-anthony-2027-toronto-1avzz_fgkd8tkbf",
@@ -1053,7 +1125,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-toronto-scotiabank-arena-4-1-2027/production/7833319",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/marc-anthony-the-last-dance-toronto-ontario-04-01-2027/event/1000654ED0A53608",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1068,14 +1140,14 @@
         "event_id": 18753475,
         "url": "https://seatgeek.com/marc-anthony-tickets/toronto-canada-scotiabank-arena-2027-04-01-8-pm/concert/18753475",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833319,
         "url": "https://www.vividseats.com/marc-anthony-tickets-toronto-scotiabank-arena-4-1-2027/production/7833319",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1099,11 +1171,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T15:00:00Z",
         "end": "2027-03-25T21:00:00Z"
-      },
-      {
-        "name": "Christmas Promotion",
-        "start": "2026-12-21T04:59:00Z",
-        "end": "2026-12-26T04:58:00Z"
       },
       {
         "name": "New Year’s Promotion",
@@ -1143,14 +1210,14 @@
         "event_id": 18753477,
         "url": "https://seatgeek.com/marc-anthony-tickets/montreal-canada-centre-bell-2027-04-04-8-pm/concert/18753477",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833537,
         "url": "https://www.vividseats.com/marc-anthony-tickets-montreal-bell-centre-4-4-2027/production/7833537",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1171,7 +1238,7 @@
         "event_id": "8361889",
         "url": "https://www.ticketnetwork.com/en/p/8361889",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1224,14 +1291,14 @@
         "event_id": 18753476,
         "url": "https://seatgeek.com/marc-anthony-tickets/brooklyn-new-york-barclays-center-2027-04-08-8-pm/concert/18753476",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833135,
         "url": "https://www.vividseats.com/marc-anthony-tickets-brooklyn-barclays-center-4-8-2027/production/7833135",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1252,14 +1319,21 @@
         "event_id": "8361877",
         "url": "https://www.ticketnetwork.com/en/p/8361877",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680298",
         "url": "https://www.stubhub.ie/marc-anthony-brooklyn-tickets-4-8-2027/event/107680298",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704082000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1280,7 +1354,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361877/Marc-Anthony-tickets-Thu-Apr-8-2027-Barclays-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361877",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-brooklyn-tickets-4-8-2027/event/107680298"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-brooklyn-tickets-4-8-2027/event/107680298",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704082000"
   },
   {
     "id": "tm-marc-anthony-2027-reading-vv17fz_fgkxhnllx",
@@ -1313,7 +1388,7 @@
         "event_id": 18753478,
         "url": "https://seatgeek.com/marc-anthony-tickets/reading-pennsylvania-santander-arena-2027-04-10-8-pm/concert/18753478",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1341,7 +1416,14 @@
         "event_id": "8361878",
         "url": "https://www.ticketnetwork.com/en/p/8361878",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704102000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1361,7 +1443,8 @@
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361878/Marc-Anthony-tickets-Sat-Apr-10-2027-Santander-Arena",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361878"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361878",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704102000"
   },
   {
     "id": "tm-marc-anthony-2027-newark-vv1aezk44gkdq27w-",
@@ -1394,14 +1477,14 @@
         "event_id": 18753479,
         "url": "https://seatgeek.com/marc-anthony-tickets/newark-new-jersey-prudential-center-2027-04-15-8-pm/concert/18753479",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833191,
         "url": "https://www.vividseats.com/marc-anthony-tickets-newark-prudential-center-4-15-2027/production/7833191",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1422,14 +1505,21 @@
         "event_id": "8361879",
         "url": "https://www.ticketnetwork.com/en/p/8361879",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680728",
         "url": "https://www.stubhub.ie/marc-anthony-newark-tickets-4-15-2027/event/107680728",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-with-eddie-santiago-2704152000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1450,7 +1540,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361879/Marc-Anthony-tickets-Thu-Apr-15-2027-Prudential-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361879",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-newark-tickets-4-15-2027/event/107680728"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-newark-tickets-4-15-2027/event/107680728",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-with-eddie-santiago-2704152000"
   },
   {
     "id": "tm-marc-anthony-2027-chicago-vv1a7zk48gkervqur",
@@ -1483,14 +1574,14 @@
         "event_id": 18753480,
         "url": "https://seatgeek.com/marc-anthony-tickets/chicago-illinois-united-center-2027-04-17-8-pm/concert/18753480",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833243,
         "url": "https://www.vividseats.com/marc-anthony-tickets-chicago-united-center-4-17-2027/production/7833243",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1511,14 +1602,21 @@
         "event_id": "8361880",
         "url": "https://www.ticketnetwork.com/en/p/8361880",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680731",
         "url": "https://www.stubhub.ie/marc-anthony-chicago-tickets-4-17-2027/event/107680731",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-with-eddie-santiago",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1543,7 +1641,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361880/Marc-Anthony-tickets-Sat-Apr-17-2027-United-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361880",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-chicago-tickets-4-17-2027/event/107680731"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-chicago-tickets-4-17-2027/event/107680731",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-with-eddie-santiago"
   },
   {
     "id": "tm-marc-anthony-2027-charlotte-g5evz_flstq5b",
@@ -1576,14 +1675,14 @@
         "event_id": 18753487,
         "url": "https://seatgeek.com/marc-anthony-tickets/charlotte-north-carolina-spectrum-center-charlotte-2027-04-23-8-pm/concert/18753487",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833245,
         "url": "https://www.vividseats.com/marc-anthony-tickets-charlotte-spectrum-center-4-23-2027/production/7833245",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1604,14 +1703,21 @@
         "event_id": "8361881",
         "url": "https://www.ticketnetwork.com/en/p/8361881",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680309",
         "url": "https://www.stubhub.ie/marc-anthony-charlotte-tickets-4-23-2027/event/107680309",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704232000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1631,7 +1737,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361881/Marc-Anthony-tickets-Fri-Apr-23-2027-Spectrum-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361881",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-charlotte-tickets-4-23-2027/event/107680309"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-charlotte-tickets-4-23-2027/event/107680309",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704232000"
   },
   {
     "id": "tm-marc-anthony-2027-tampa-vvg1vz_fqozpda",
@@ -1664,14 +1771,14 @@
         "event_id": 18753486,
         "url": "https://seatgeek.com/marc-anthony-tickets/tampa-florida-benchmark-international-arena-2027-04-25-8-pm/concert/18753486",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833247,
         "url": "https://www.vividseats.com/marc-anthony-tickets-tampa-benchmark-international-arena-4-25-2027/production/7833247",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1692,14 +1799,21 @@
         "event_id": "8361882",
         "url": "https://www.ticketnetwork.com/en/p/8361882",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680757",
         "url": "https://www.stubhub.ie/marc-anthony-tampa-tickets-4-25-2027/event/107680757",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704252000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1719,7 +1833,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361882/Marc-Anthony-tickets-Sun-Apr-25-2027-Benchmark-International-Arena",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361882",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-tampa-tickets-4-25-2027/event/107680757"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-tampa-tickets-4-25-2027/event/107680757",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2704252000"
   },
   {
     "id": "tm-marc-anthony-2027-san-antonio-g5diz_fdkjtum",
@@ -1737,7 +1852,7 @@
     "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-san-antonio-frost-bank-center-4-29-2027--concerts-latin-music/production/7842721",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/marc-anthony-the-last-dance-san-antonio-texas-04-29-2027/event/3A00654ED39BFDB7",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1752,14 +1867,14 @@
         "event_id": 18753491,
         "url": "https://seatgeek.com/marc-anthony-tickets/san-antonio-texas-frost-bank-center-2027-04-29-7-pm/concert/18753491",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7842721,
         "url": "https://www.vividseats.com/marc-anthony-tickets-san-antonio-frost-bank-center-4-29-2027--concerts-latin-music/production/7842721",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1780,14 +1895,14 @@
         "event_id": "8361884",
         "url": "https://www.ticketnetwork.com/en/p/8361884",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680732",
         "url": "https://www.stubhub.ie/marc-anthony-san-antonio-tickets-4-29-2027/event/107680732",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1804,11 +1919,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-13T16:00:00Z",
         "end": "2027-04-22T22:00:00Z"
-      },
-      {
-        "name": "30% Off Christmas Promotion",
-        "start": "2026-12-21T16:00:00Z",
-        "end": "2026-12-26T05:59:00Z"
       },
       {
         "name": "30% Off New Year's Promotion",
@@ -1851,14 +1961,14 @@
         "event_id": 18753494,
         "url": "https://seatgeek.com/marc-anthony-tickets/anaheim-california-honda-center-2027-05-09-8-pm/concert/18753494",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833255,
         "url": "https://www.vividseats.com/marc-anthony-tickets-anaheim-honda-center-5-9-2027/production/7833255",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1879,14 +1989,21 @@
         "event_id": "8361885",
         "url": "https://www.ticketnetwork.com/en/p/8361885",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680735",
         "url": "https://www.stubhub.ie/marc-anthony-anaheim-tickets-5-9-2027/event/107680735",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705092000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1907,7 +2024,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361885/Marc-Anthony-tickets-Sun-May-9-2027-Honda-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361885",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-anaheim-tickets-5-9-2027/event/107680735"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-anaheim-tickets-5-9-2027/event/107680735",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705092000"
   },
   {
     "id": "tm-marc-anthony-2027-denver-g5vzz_fdioiid",
@@ -1940,14 +2058,14 @@
         "event_id": 18753497,
         "url": "https://seatgeek.com/marc-anthony-tickets/denver-colorado-ball-arena-2027-05-13-8-pm/concert/18753497",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833291,
         "url": "https://www.vividseats.com/marc-anthony-tickets-denver-ball-arena-5-13-2027/production/7833291",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1968,14 +2086,21 @@
         "event_id": "8361886",
         "url": "https://www.ticketnetwork.com/en/p/8361886",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680310",
         "url": "https://www.stubhub.ie/marc-anthony-denver-tickets-5-13-2027/event/107680310",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705132000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -1996,7 +2121,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361886/Marc-Anthony-tickets-Thu-May-13-2027-Ball-Arena",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361886",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-denver-tickets-5-13-2027/event/107680310"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-denver-tickets-5-13-2027/event/107680310",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705132000"
   },
   {
     "id": "tm-marc-anthony-2027-san-francisco-g5vyz_4uwqlns",
@@ -2029,14 +2155,14 @@
         "event_id": 18753501,
         "url": "https://seatgeek.com/marc-anthony-tickets/san-francisco-california-chase-center-2027-05-16-8-pm/concert/18753501",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833293,
         "url": "https://www.vividseats.com/marc-anthony-tickets-san-francisco-chase-center-5-16-2027/production/7833293",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2057,14 +2183,21 @@
         "event_id": "8361887",
         "url": "https://www.ticketnetwork.com/en/p/8361887",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107680738",
         "url": "https://www.stubhub.ie/marc-anthony-san-francisco-tickets-5-16-2027/event/107680738",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705162000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2087,7 +2220,8 @@
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8361887/Marc-Anthony-tickets-Sun-May-16-2027-Chase-Center",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8361887",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-san-francisco-tickets-5-16-2027/event/107680738"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-san-francisco-tickets-5-16-2027/event/107680738",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705162000"
   },
   {
     "id": "tm-marc-anthony-2027-glendale-z7r9jz1aaakad",
@@ -2120,14 +2254,14 @@
         "event_id": 18753495,
         "url": "https://seatgeek.com/marc-anthony-tickets/glendale-arizona-desert-diamond-arena-2027-05-07-8-pm/concert/18753495",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7839655,
         "url": "https://www.vividseats.com/marc-anthony-tickets-glendale-desert-diamond-arena-5-7-2027/production/7839655",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2148,14 +2282,21 @@
         "event_id": "8366923",
         "url": "https://www.ticketnetwork.com/en/p/8366923",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107685147",
         "url": "https://www.stubhub.ie/marc-anthony-glendale-tickets-5-7-2027/event/107685147",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705072000",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -2165,7 +2306,8 @@
     "genre": "Pop",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8366923/Marc-Anthony-tickets-Fri-May-7-2027-Desert-Diamond-Arena",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8366923",
-    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-glendale-tickets-5-7-2027/event/107685147"
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-glendale-tickets-5-7-2027/event/107685147",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/marc-anthony-2705072000"
   },
   {
     "id": "tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t",
@@ -2175,15 +2317,15 @@
     "city": "Madrid",
     "country": "Spain",
     "venue": "Movistar Arena",
-    "datetime_iso": "2027-07-22T18:00:00Z",
+    "datetime_iso": "2027-07-22T18:30:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "155569929",
     "ticketmaster_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/marc-anthony-tickets-madrid-movistar-arena---madrid-7-22-2027/production/8074778",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.es/event/marc-anthony-tickets/155569929?language=en-us",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-22",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2202,11 +2344,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8074778,
+        "url": "https://www.vividseats.com/marc-anthony-tickets-madrid-movistar-arena---madrid-7-22-2027/production/8074778",
+        "verified": true,
+        "last_verified_at": "2026-12-23",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2214,15 +2356,22 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107693091",
+        "url": "https://www.stubhub.ie/marc-anthony-tickets-madrid-movistar-arena-palacio-de-los-deportes-22-7-2027/event/107693091",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZ2qZ1kA44t0t",
     "timezone": "Europe/Madrid",
-    "status": "announced",
-    "public_onsale_at": "2026-12-21T11:00:00Z",
+    "status": "on-sale",
     "organizer_names": [
       "Éxito en Vena, A.I.E"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-tickets-madrid-movistar-arena-palacio-de-los-deportes-22-7-2027/event/107693091"
   }
 ]

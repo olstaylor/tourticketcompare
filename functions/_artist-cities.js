@@ -55,6 +55,31 @@ function verifiedProvidersForEvent(event) {
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
+// One artist's records, in file order. An event page asks for its artist-city
+// group once per cohort member it decides, so re-reading every record each time
+// cost hundreds of milliseconds of CPU on every board that shows cohort events
+// (2026-12-22). The index is built once per events array, which callers treat
+// as read-only (the same rule deriveCities and deriveVenues rely on).
+const RECORDS_BY_ARTIST = new WeakMap();
+const NO_RECORDS = Object.freeze([]);
+
+function artistRecords(events, target) {
+  if (!Array.isArray(events)) return NO_RECORDS;
+  let index = RECORDS_BY_ARTIST.get(events);
+  if (!index) {
+    index = new Map();
+    for (const event of events) {
+      if (!event || typeof event !== "object") continue;
+      const slug = slugify(event.artist_slug);
+      const records = index.get(slug);
+      if (records) records.push(event);
+      else index.set(slug, [event]);
+    }
+    RECORDS_BY_ARTIST.set(events, index);
+  }
+  return index.get(target) || NO_RECORDS;
+}
+
 /**
  * @typedef {Object} ArtistCityShow
  * @property {string} id
@@ -106,9 +131,7 @@ export function deriveArtistCities(events, artistSlug, options = {}) {
   if (!target) return [];
 
   const groups = new Map();
-  for (const event of Array.isArray(events) ? events : []) {
-    if (!event || typeof event !== "object") continue;
-    if (slugify(event.artist_slug) !== target) continue;
+  for (const event of artistRecords(events, target)) {
     const rawCity = canonicalCity(event.city);
     const country = normalizeCountry(event.country);
     const city = metroCity(rawCity, country);
@@ -234,9 +257,7 @@ export function artistCityFootprint(events, artistSlug) {
   const target = slugify(artistSlug);
   const slugs = new Set();
   if (!target) return slugs;
-  for (const event of Array.isArray(events) ? events : []) {
-    if (!event || typeof event !== "object") continue;
-    if (slugify(event.artist_slug) !== target) continue;
+  for (const event of artistRecords(events, target)) {
     const city = String(event.city || "").trim();
     const country = normalizeCountry(event.country);
     if (!city || !country) continue;

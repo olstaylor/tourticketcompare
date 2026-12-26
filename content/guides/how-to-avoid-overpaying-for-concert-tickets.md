@@ -21,27 +21,27 @@ legacy_article_headline: How to Avoid Overpaying for Concert Tickets
 legacy_article_description: Practical guidance on understanding concert ticket pricing, comparing final checkout totals, avoiding pressure decisions, and confirming provider terms before you buy.
 ---
 
-The simplest way to find cheap concert tickets is to compare ticket sites before you buy, and that's what TourTicketCompare is for. [Find your artist](/artists), pick the date, and you'll see each ticket site's lowest listed price for that show side by side, with when each was checked. Open the lowest one first, then take it to the final checkout screen and confirm the total for your ticket quantity, seats and delivery.
+The simplest way to find cheap concert tickets is to compare ticket sites before you buy, and that's what Tour Ticket Compare is for. [Find your artist](/artists), pick the date, and you'll see each ticket site's lowest listed price for that show side by side, with when each was checked. Open the lowest one first, then take it to the final checkout screen and confirm the total for your ticket quantity, seats and delivery.
 
-Prices on TourTicketCompare are snapshots, not live stock or what you'll pay. The ticket site sets the final price at checkout: mandatory fees may already be included in the listed price, while taxes, selected delivery and optional extras can still change it. The rest of this guide covers what to check on that screen.
+Prices on Tour Ticket Compare are snapshots, not live stock or what you'll pay. The ticket site sets the final price at checkout: mandatory fees may already be included in the listed price, while taxes, selected delivery and optional extras can still change it. The rest of this guide covers what to check on that screen.
 
 ## Where can I find cheap tickets for a sold-out tour?
 
 Start with the official ticket page for the exact date, then compare checked resale links for that same show. If the primary seller has no suitable tickets, that does not establish which resale site is cheapest or whether the whole tour is sold out. Availability must be checked on each seller's page.
 
-Use [TourTicketCompare's comparison page](/compare-concert-ticket-prices) to find the artist and date. Where prices are supplied, it shows each site's listed starting price and check time; where no usable price is supplied, it can still provide a checked ticket link. Open more than one seller and compare the final totals for similar seats and the same quantity before choosing.
+Use [Tour Ticket Compare's comparison page](/compare-concert-ticket-prices) to find the artist and date. Where prices are supplied, it shows each site's listed starting price and check time; where no usable price is supplied, it can still provide a checked ticket link. Open more than one seller and compare the final totals for similar seats and the same quantity before choosing.
 
 If you can travel or change nights, compare dates on the artist's price page too. Include travel and accommodation in the budget: the lowest ticket price alone does not identify the cheapest trip. The [guide to comparing concert prices](/guides/how-to-compare-concert-ticket-prices) explains those checks, and [no tickets left on Ticketmaster](/guides/no-tickets-left-on-ticketmaster) covers the next steps when the primary sale has no suitable listing.
 
-## Compare ticket sites on TourTicketCompare first
+## Compare ticket sites on Tour Ticket Compare first
 
-Checking one ticket site and buying there is the easiest way to pay more than you needed to for a cheap seat. TourTicketCompare puts the sites side by side so you don't have to open each one to find a starting point.
+Checking one ticket site and buying there is the easiest way to pay more than you needed to for a cheap seat. Tour Ticket Compare puts the sites side by side so you don't have to open each one to find a starting point.
 
 1. **Find the show.** Search or [browse artists](/artists). Each artist page lists the upcoming dates, with buttons to ticket sites whose event page has been matched to that exact date. When there are no dates for an artist, the page says so, so you can tell "no tour" from "no coverage".
 2. **Compare the listed prices.** Where a ticket site supplies prices, its button shows that site's lowest listed price for the date and how long ago it was checked. Prices are checked every few hours. The [comparison page](/compare-concert-ticket-prices) explains how the prices are collected.
 3. **Open the lowest listing first, then check the total.** Click through and take the order to the final screen. Once you're there, the ticket site sets the price, fees, availability, delivery options and refund terms. If that total is higher than you expected, go back and check the next site for the same seats.
 
-TourTicketCompare doesn't sell tickets or confirm availability. A listed price is a starting point for comparison, not your checkout total.
+Tour Ticket Compare doesn't sell tickets or confirm availability. A listed price is a starting point for comparison, not your checkout total.
 
 ## What concert ticket pricing actually looks like
 
@@ -148,7 +148,7 @@ TourTicketCompare's own record shows why neither waiting nor rushing is a rule. 
 
 **What's the easiest way to find cheap concert tickets?**
 
-Compare ticket sites before you buy. Look the show up on TourTicketCompare to see each site's lowest listed price for that date side by side, open the lowest one first, and check the final total at checkout before you pay.
+Compare ticket sites before you buy. Look the show up on Tour Ticket Compare to see each site's lowest listed price for that date side by side, open the lowest one first, and check the final total at checkout before you pay.
 
 **Is dynamic pricing the same as a scam?**
 
@@ -166,7 +166,7 @@ No. Primary and resale listings can have different prices, ticket types and term
 
 Not automatically. Refund, transfer and cancellation terms vary by ticket site, event and ticket type. Read the terms for your event before buying, rather than assuming the site's general policy applies.
 
-**Does TourTicketCompare tell me whether one site is cheaper?**
+**Does Tour Ticket Compare tell me whether one site is cheaper?**
 
 For a single date, you can see each site's lowest listed price side by side, with when each was checked. That shows which listing is worth opening first, not which order will cost less: seats, fees and delivery differ. The site never says one ticket site is cheaper in general.
 

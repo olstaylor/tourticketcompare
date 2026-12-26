@@ -69,7 +69,7 @@ Options:
 
 Environment (test and send modes):
   RESEND_API_KEY        Resend API key
-  ALERT_EMAIL_FROM      From header, e.g. "TourTicketCompare <alerts@tourticketcompare.com>"
+  ALERT_EMAIL_FROM      From header, e.g. "Tour Ticket Compare <alerts@tourticketcompare.com>"
   ALERT_POSTAL_ADDRESS  Sender postal address printed in every email (optional for date alerts)
   ALERT_REPLY_TO        Optional Reply-To address
 
@@ -217,10 +217,10 @@ export function buildEmail({ artist, dates, token, postalAddress, now = Date.now
   const link = artistUrl(artist.slug);
   const unsubscribe = unsubscribeUrl(token);
   const subject = `${name}: ${count} ${count === 1 ? "date" : "dates"} now listed`;
-  const intro = `You asked TourTicketCompare to email you when confirmed ${name} dates were listed. ${count} upcoming ${count === 1 ? "date is" : "dates are"} on the site now.`;
+  const intro = `You asked Tour Ticket Compare to email you when confirmed ${name} dates were listed. ${count} upcoming ${count === 1 ? "date is" : "dates are"} on the site now.`;
   const sellerNote = "Each ticket link goes to the seller's own page, which shows current prices, fees and availability.";
   const why = `This is a one-off alert: you won't get another email about ${name}. You got it because this address was entered in the date-alert form on tourticketcompare.com.`;
-  const independence = "TourTicketCompare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
+  const independence = "Tour Ticket Compare is an independent fan site, not affiliated with any artist, venue or ticket seller.";
   const { html, text } = renderEmail({
     subject,
     preheader: `${items[0]?.textLine || "Dates are listed"}. Tap to see every date and ticket link.`,
@@ -235,7 +235,7 @@ export function buildEmail({ artist, dates, token, postalAddress, now = Date.now
     footer: {
       why,
       links: [
-        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all TourTicketCompare emails", href: unsubscribe },
+        { label: "Unsubscribe from all emails", textLabel: "Unsubscribe from all Tour Ticket Compare emails", href: unsubscribe },
         { label: "Delete my data", textLabel: "Delete the information we hold about you", href: `${SITE_URL}/api/my-data?t=${token}` }
       ],
       independence,

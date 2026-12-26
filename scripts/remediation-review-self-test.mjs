@@ -65,10 +65,16 @@ assert.doesNotMatch(server, /data-watchlist-signup="\$\{escapeAttr\(artistSlug\)
 const appVersion = shell.match(/\/app\.js\?v=([0-9a-z]+)/)?.[1];
 const smokeVersion = smoke.match(/const APP_ASSET_VERSION = "([0-9a-z]+)"/)?.[1];
 assert.equal(appVersion, smokeVersion);
-assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261215f");
+// An unclosed rule in a shared stylesheet silently turns later rules into
+// nested ones that only apply inside a media query (22 Dec 2026, ttc-shell.css).
+for (const sheet of ["public/ttc-shell.css", "public/styles.css"]) {
+  const css = (await readFile(new URL(`../${sheet}`, import.meta.url), "utf8")).replace(/\/\*[\s\S]*?\*\//g, "");
+  assert.equal(css.split("{").length, css.split("}").length, `${sheet} has unbalanced braces`);
+}
+assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261223k");
 assert.equal(route.match(/\/ttc-home\.css\?v=([0-9a-z]+)/)?.[1], "20261023b");
 assert.equal(route.match(/\/ttc-home\.js\?v=([0-9a-z]+)/)?.[1], "20261127a");
-assert.match(route, /\/artist-board\.js\?v=20261206a/);
+assert.match(route, /\/artist-board\.js\?v=20261222d/);
 assert.match(route, /\/currency-converter\.js\?v=20260821a/);
 
 // PR #727 split the universal application bundle into route modules. These

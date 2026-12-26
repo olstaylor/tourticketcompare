@@ -15,7 +15,7 @@
 
 export const GUIDE_ROUTES = {
   "/guides/how-to-compare-concert-ticket-prices": {
-    title: "How to Compare Concert Ticket Prices | TourTicketCompare",
+    title: "How to Compare Concert Ticket Prices | Tour Ticket Compare",
     h1: "How to Compare Concert Ticket Prices Safely",
     description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     fullContent: true,
@@ -64,10 +64,10 @@ export const GUIDE_ROUTES = {
     description: "Compare ticket sites side by side to find cheap concert tickets, then check final fees, seat location, seller terms and delivery timing before you buy.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-12-21"
+    lastmod: "2026-12-26"
   },
   "/guides/when-is-the-best-time-to-buy-concert-tickets": {
-    title: "When to Buy Concert Tickets | TourTicketCompare",
+    title: "When to Buy Concert Tickets | Tour Ticket Compare",
     h1: "When should I buy concert tickets?",
     description: "Learn how to choose when to buy concert tickets by weighing certainty, seat choice, group seating, budget, delivery timing, provider terms, and risk tolerance.",
     fullContent: true,
@@ -83,7 +83,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-29"
   },
   "/guides/how-to-avoid-ticket-scams": {
-    title: "How to Avoid Ticket Scams | TourTicketCompare",
+    title: "How to Avoid Ticket Scams | Tour Ticket Compare",
     h1: "How do I avoid ticket scams and fake listings?",
     description: "Learn how to spot fraudulent ticket sellers, fake platforms, counterfeit tickets, and scam tactics. Use verified platforms and protect yourself at checkout.",
     fullContent: true,
@@ -91,7 +91,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/why-ticket-prices-change": {
-    title: "Why Do Concert Ticket Prices Change? | TourTicketCompare",
+    title: "Why Do Concert Ticket Prices Change? | Tour Ticket Compare",
     h1: "Why do concert ticket prices change?",
     description: "Learn why concert ticket totals can change because of onsale demand, provider pricing methods, resale seller decisions, fees, seat details, delivery, and terms.",
     fullContent: true,
@@ -99,7 +99,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-12-21"
   },
   "/guides/ticketmaster-vs-stubhub": {
-    title: "Ticketmaster vs StubHub: Compare Safely | TourTicketCompare",
+    title: "Ticketmaster vs StubHub: Compare Safely",
     h1: "How should I compare Ticketmaster and StubHub?",
     description: "Compare Ticketmaster and StubHub by checking event source, ticket type, final totals, delivery timing, and provider terms before checkout.",
     fullContent: true,
@@ -107,7 +107,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-12-21"
   },
   "/guides/seatgeek-promo-code-guide": {
-    title: "SeatGeek Promo Code Guide: Verify Safely | TourTicketCompare",
+    title: "SeatGeek Promo Code Guide: Verify Safely",
     h1: "How should I verify a SeatGeek promo code safely?",
     description: "Does a SeatGeek promo code work? Only checkout can say. How codes usually work, why they fail and how to test one safely before you pay.",
     fullContent: true,
@@ -124,7 +124,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-12-18"
   },
   "/guides/ticket-delivery-and-transfer-timing": {
-    title: "Ticket Delivery & Transfer Timing | TourTicketCompare",
+    title: "Ticket Delivery & Transfer Timing | Tour Ticket Compare",
     h1: "How do ticket delivery and transfer timing affect risk?",
     description: "Learn how to check ticket delivery methods and transfer timing so checkout terms match your travel and event plans.",
     fullContent: true,
@@ -140,7 +140,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-12-21"
   },
   "/guides/how-to-prepare-for-a-ticket-onsale": {
-    title: "How to Prepare for a Concert Onsale | TourTicketCompare",
+    title: "How to Prepare for a Concert Onsale | Tour Ticket Compare",
     h1: "How do I prepare for a concert ticket onsale?",
     description: "Practical pre-onsale and onsale-day routine for major concert tickets, covering presales, account setup, queues, listing checks, and what to do if you miss out.",
     fullContent: true,
@@ -148,7 +148,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/how-to-read-a-ticket-listing": {
-    title: "How to Read a Concert Ticket Listing | TourTicketCompare",
+    title: "How to Read a Concert Ticket Listing | Tour Ticket Compare",
     h1: "How do I read a concert ticket listing?",
     description: "Learn how to read concert ticket listings by checking section, row, seat, listing notes, ticket type, delivery method, and cross-checks before checkout.",
     fullContent: true,
@@ -156,7 +156,7 @@ export const GUIDE_ROUTES = {
     lastmod: "2026-11-20"
   },
   "/guides/what-to-do-if-a-concert-is-postponed-or-cancelled": {
-    title: "Concert Postponed or Cancelled | TourTicketCompare",
+    title: "Concert Postponed or Cancelled | Tour Ticket Compare",
     h1: "What should I do if a concert is postponed or cancelled?",
     description: "Learn what to check if a concert is postponed, rescheduled, or cancelled, including provider updates, refunds, transfers, resale rules, and ticket delivery.",
     fullContent: true,
@@ -254,7 +254,7 @@ export const GUIDE_ROUTES = {
   "/guides/which-ticket-sites-are-listed-and-what-they-guarantee": {
     title: "Which Ticket Sites Are Listed Here and What They Guarantee",
     h1: "Which ticket sites are linked here, and what each one promises",
-    description: "The ticket sites linked from TourTicketCompare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.",
+    description: "The ticket sites linked from Tour Ticket Compare, what each publishes about buyer protection, how the site checks links and prices, and how it earns commission.",
     fullContent: true,
     datePublished: "2026-12-14",
     lastmod: "2026-12-16"
@@ -274,7 +274,7 @@ export const GUIDE_ROUTES = {
 export const PRICE_GUIDE_FALLBACK_PATH = "/guides/how-to-compare-concert-ticket-prices";
 
 export const PRICE_GUIDE_FALLBACK = {
-  title: "How to Compare Concert Ticket Prices | TourTicketCompare",
+  title: "How to Compare Concert Ticket Prices | Tour Ticket Compare",
   h1: "How to Compare Concert Ticket Prices Safely",
   description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
   fullContent: true,

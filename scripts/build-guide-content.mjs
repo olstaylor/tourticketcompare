@@ -44,6 +44,7 @@
 // This script never reaches the network and never reads or writes event,
 // artist, catalog, provider, pricing or affiliate data.
 
+import { EDITORIAL_KEYS, STANDARD_DATE, editorialProblems } from "./lib/editorial-standard.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { UNSUPPORTED_CHEAPEST_CLAIM } from "../functions/_price-wording.js";
@@ -80,7 +81,7 @@ const SELF_TEST = process.argv.includes("--self-test");
 // of a CI run.
 const TITLE_LENGTH_LIMIT = 60;
 const META_DESCRIPTION_LENGTH_LIMIT = 160;
-const TITLE_SUFFIX = " | TourTicketCompare";
+const TITLE_SUFFIX = " | Tour Ticket Compare";
 
 // scripts/audit-internal-links.mjs fails the build on a guide with fewer than
 // two reviewed sources, no FAQPage schema, or under 700 *rendered* words. The
@@ -127,7 +128,9 @@ const ALLOWED_KEYS = new Set([
   "comparison_providers",
   "howto",
   "legacy_article_headline",
-  "legacy_article_description"
+  "legacy_article_description",
+  // Why the guide exists and who scored it. Checked here, never shown.
+  ...EDITORIAL_KEYS
 ]);
 const REQUIRED_KEYS = ["title", "h1", "description"];
 const ALLOWED_STATUS = new Set(["published", "draft"]);
@@ -285,6 +288,7 @@ export function normalizeGuide(file, source) {
     legacyArticleHeadline: trimmed(frontMatter.legacy_article_headline),
     legacyArticleDescription: trimmed(frontMatter.legacy_article_description),
     sections: bodyToSections(body),
+    body,
     wordCount: countWords(body)
   };
 }
@@ -798,6 +802,13 @@ export async function buildGuideOutputs({ write = true } = {}) {
   };
 
   for (const guide of guides) problems.push(...validateGuide(guide, context));
+  // A guide first published after the standard began meets it, on every build.
+  // The ledger's first-publication date never moves.
+  for (const guide of publishedGuides) {
+    const others = publishedGuides.filter((other) => other.slug !== guide.slug);
+    problems.push(...editorialProblems(guide, others, { exempt: Boolean(context.ledger[guide.path]?.date_published) && context.ledger[guide.path].date_published <= STANDARD_DATE })
+      .map((problem) => `${guide.file}: ${problem} (docs/CONTENT_RULES.md, "Is this article worth publishing?")`));
+  }
   problems.push(...validateWithdrawals(context));
 
   const listedOrder = asList(order.order).map((slug) => trimmed(slug));
@@ -934,7 +945,7 @@ function baseContext(overrides = {}) {
 
 function selfTest() {
   // --- title rule --------------------------------------------------------
-  assert(seoTitleFor("How to Compare Event Ticket Prices") === "How to Compare Event Ticket Prices | TourTicketCompare", "a short title takes the site suffix");
+  assert(seoTitleFor("How to Compare Event Ticket Prices") === "How to Compare Event Ticket Prices | Tour Ticket Compare", "a short title takes the site suffix");
   assert(seoTitleFor("SeatGeek vs Ticketmaster: Which Is Cheaper or Better?") === "SeatGeek vs Ticketmaster: Which Is Cheaper or Better?", "a title that would overflow keeps the suffix off");
 
   // --- draft / publication / ledger --------------------------------------

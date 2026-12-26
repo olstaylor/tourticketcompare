@@ -61,11 +61,15 @@
 
 import { MIN_PLAUSIBLE_LISTED_PRICE } from "./api/shows.js";
 import { keepNonSpikeSql } from "./_price-outliers.js";
+import { pickLowestListed } from "./_price-wording.js";
 
 // The trailing window. Kept well inside the 90-day retention that
 // scripts/prune-provider-pricing-history.mjs enforces, so the carry-in row for
 // a 30-day window is still present rather than pruned out from under it.
 export const PRICE_LOW_WINDOW_DAYS = 30;
+
+// Dates per statement. Each names every price lane for its dates in one JSON list.
+const IDS_PER_CHUNK = 50;
 
 /**
  * @typedef {Object} PriceLowObservation
@@ -154,7 +158,7 @@ export function deriveEventPriceLow(lanes, seriesFor) {
   if (currencies.length !== 1 || !/^[A-Z]{3}$/.test(currencies[0])) return null;
   const currency = currencies[0];
 
-  let best = null;
+  const laneLows = [];
   // Whether any recorded observation took part, anywhere on this event. Without
   // it a caller cannot tell "the current price is the cheapest we have seen in
   // 30 days" from "we have never recorded this event", because the live price
@@ -189,16 +193,17 @@ export function deriveEventPriceLow(lanes, seriesFor) {
     ]);
     if (!laneLow) continue;
 
-    if (!best || laneLow.price < best.price) {
-      best = {
-        ...laneLow,
-        currency,
-        provider: String(lane.provider || "").trim(),
-        name: String(lane.name || "").trim()
-      };
-    }
+    laneLows.push({
+      ...laneLow,
+      currency,
+      provider: String(lane.provider || "").trim(),
+      name: String(lane.name || "").trim()
+    });
   }
 
+  // The same rule that names today's lowest seller: StubHub's before-fee price
+  // is allowed for, and no low is stated when unseen fees could change it.
+  const best = pickLowestListed(laneLows);
   return best ? { ...best, backedByHistory } : null;
 }
 
@@ -212,12 +217,14 @@ export function deriveEventPriceLow(lanes, seriesFor) {
  * particular, arbitrarily many adjacent glitches before the window cannot
  * turn an unvalidated boundary row into the carry-in.
  *
- * Each event/provider/source series is an independent indexed lookup.
- * The former two queries each scanned the whole retained series. These read
- * it once between them, plus at most two boundary context rows per series.
- * Numbered parameters reuse event/lane/boundary bindings across branches, so
- * the same batching budget does not add round trips. Two chunks run together
- * (at most four queries), leaving D1 connections for the caller's other reads.
+ * Each event/provider/source series is an independent indexed lookup, driven
+ * from one JSON list of the wanted series. D1 allows at most five terms in a
+ * compound SELECT. The earlier version joined two per series with UNION ALL, so
+ * five price lanes made ten terms for a single date and every read was refused;
+ * callers swallowed the error and the recorded low never showed (found
+ * 2026-12-26). Node's SQLite allows 500, which is why tests did not catch it.
+ * Two chunks run together (at most four queries), leaving D1 connections for
+ * the caller's other reads.
  *
  * @param {any} db D1 binding.
  * @param {string[]} eventIds
@@ -235,39 +242,40 @@ export async function fetchEventPriceLowSeries(db, eventIds, lanes, options = {}
   const windowDays = Number.isFinite(options.windowDays) ? Number(options.windowDays) : PRICE_LOW_WINDOW_DAYS;
   const windowStart = new Date(now - windowDays * 24 * 60 * 60 * 1000).toISOString();
 
-  const idsPerChunk = Math.max(1, Math.floor(50 / laneList.length));
-
   const readChunk = async (chunk) => {
-    const bindings = [...chunk, ...laneList.flatMap((lane) => [lane.dbKey, lane.approvedSource]), windowStart];
-    const boundary = `?${bindings.length}`;
-    const ranges = (inWindow) => chunk.flatMap((eventId, eventIndex) => laneList.map((lane, laneIndex) => {
-      const pairIndex = chunk.length + laneIndex * 2 + 1;
-      const exact = `event_id = ?${eventIndex + 1} AND provider = ?${pairIndex} AND source = ?${pairIndex + 1}`;
-      const columns = "event_id, provider, source, currency, low_price, observed_at";
-      return `SELECT ${columns} FROM provider_pricing_history
-              WHERE ${exact} AND low_price >= ${MIN_PLAUSIBLE_LISTED_PRICE}
-                AND observed_at ${inWindow ? ">=" : "<"} ${boundary}
-              UNION ALL SELECT ${columns} FROM (
-                SELECT ${columns} FROM provider_pricing_history
-                WHERE ${exact} AND low_price >= ${MIN_PLAUSIBLE_LISTED_PRICE}
-                  AND observed_at ${inWindow ? "<" : ">="} ${boundary}
-                ORDER BY observed_at ${inWindow ? "DESC" : "ASC"} LIMIT 1
-              )`;
-    })).join(" UNION ALL ");
+    const wanted = chunk.flatMap((eventId) => laneList.map((lane) => [eventId, lane.dbKey, lane.approvedSource]));
+    const bindings = [JSON.stringify(wanted), windowStart];
+    const exact = (row) =>
+      `${row}.event_id = w.event_id AND ${row}.provider = w.provider AND ${row}.source = w.source AND ${row}.low_price >= ${MIN_PLAUSIBLE_LISTED_PRICE}`;
+    const columns = "h.event_id, h.provider, h.source, h.currency, h.low_price, h.observed_at";
     const guardedSeries = (inWindow) =>
       `SELECT event_id, provider, currency, low_price, observed_at FROM (
          SELECT event_id, provider, source, currency, low_price, observed_at,
                 LAG(low_price) OVER s AS prev_price, LEAD(low_price) OVER s AS next_price
-         FROM (${ranges(inWindow)})
+         FROM (
+           SELECT ${columns} FROM wanted w
+           CROSS JOIN provider_pricing_history h ON ${exact("h")} AND h.observed_at ${inWindow ? ">=" : "<"} ?2
+           UNION ALL
+           SELECT ${columns} FROM wanted w
+           CROSS JOIN provider_pricing_history h ON h.rowid = (
+             SELECT n.rowid FROM provider_pricing_history n
+             WHERE ${exact("n")} AND n.observed_at ${inWindow ? "<" : ">="} ?2
+             ORDER BY n.observed_at ${inWindow ? "DESC" : "ASC"} LIMIT 1
+           )
+         )
          WINDOW s AS (PARTITION BY event_id, provider, source ORDER BY observed_at)
        ) WHERE ${keepNonSpikeSql("low_price", "prev_price", "next_price")}`;
+    const wantedSql = `WITH wanted AS (
+                         SELECT json_extract(value, '$[0]') AS event_id, json_extract(value, '$[1]') AS provider, json_extract(value, '$[2]') AS source
+                         FROM json_each(?1)
+                       )`;
     // Each outer query has exactly one min()/max(): SQLite's bare-column
     // guarantee keeps the price/time from the row producing that extreme.
-    const windowSql = `SELECT event_id, provider, currency, MIN(low_price) AS low_price, observed_at
-                       FROM (${guardedSeries(true)}) WHERE observed_at >= ${boundary}
+    const windowSql = `${wantedSql} SELECT event_id, provider, currency, MIN(low_price) AS low_price, observed_at
+                       FROM (${guardedSeries(true)}) WHERE observed_at >= ?2
                        GROUP BY event_id, provider, currency`;
-    const carrySql = `SELECT event_id, provider, currency, low_price, MAX(observed_at) AS observed_at
-                      FROM (${guardedSeries(false)}) WHERE observed_at < ${boundary}
+    const carrySql = `${wantedSql} SELECT event_id, provider, currency, low_price, MAX(observed_at) AS observed_at
+                      FROM (${guardedSeries(false)}) WHERE observed_at < ?2
                       GROUP BY event_id, provider, currency`;
     const results = await Promise.all([
       db.prepare(windowSql).bind(...bindings).all(),
@@ -297,10 +305,10 @@ export async function fetchEventPriceLowSeries(db, eventIds, lanes, options = {}
     }
   };
 
-  for (let offset = 0; offset < ids.length; offset += idsPerChunk * 2) {
+  for (let offset = 0; offset < ids.length; offset += IDS_PER_CHUNK * 2) {
     await Promise.all([0, 1].map((part) => {
-      const start = offset + part * idsPerChunk;
-      const chunk = ids.slice(start, start + idsPerChunk);
+      const start = offset + part * IDS_PER_CHUNK;
+      const chunk = ids.slice(start, start + IDS_PER_CHUNK);
       return chunk.length ? readChunk(chunk) : undefined;
     }));
   }

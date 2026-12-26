@@ -31,17 +31,17 @@ const EDGE_CACHEABLE_ROUTES = new Set([
   "/terms"
 ]);
 const expectedH1 = new Map([
-  ["/", "Compare resale ticket prices for your show, site by site."],
+  ["/", "Find your show. Compare ticket prices side by side."],
   ["/artists", "Tracked artists"],
   ["/cities", "Concerts by city"],
   ["/on-sale", "Concert tickets going on sale"],
   ["/guides", "Ticket buying guides"],
   ["/guides/vivid-seats-vs-ticketmaster", "Vivid Seats vs Ticketmaster: Which Is Better?"],
-  ["/blog", "TourTicketCompare blog"],
+  ["/blog", "Tour Ticket Compare blog"],
   ["/compare-concert-ticket-prices", "Compare concert ticket prices by site"],
-  ["/how-it-works", "How TourTicketCompare works"],
+  ["/how-it-works", "How Tour Ticket Compare works"],
   ["/currency-converter", "Currency converter"],
-  ["/about", "About TourTicketCompare"],
+  ["/about", "About Tour Ticket Compare"],
   ["/contact", "Contact"],
   ["/editorial-policy", "Editorial policy"],
   ["/affiliate-disclosure", "Affiliate disclosure"],
@@ -49,29 +49,29 @@ const expectedH1 = new Map([
   ["/terms", "Terms of use"]
 ]);
 const expectedTitle = new Map([
-  ["/", "Compare Concert Ticket Prices by Artist | TourTicketCompare"],
-  ["/artists", "Artists | TourTicketCompare"],
-  ["/cities", "Concerts by City | Upcoming Tour Dates | TourTicketCompare"],
-  ["/on-sale", "Concert Tickets On Sale This Week | TourTicketCompare"],
-  ["/guides", "Concert Ticket Buying Guides | TourTicketCompare"],
+  ["/", "Compare Concert Ticket Prices | Tour Ticket Compare"],
+  ["/artists", "Artists | Tour Ticket Compare"],
+  ["/cities", "Concerts by City | Upcoming Tour Dates | Tour Ticket Compare"],
+  ["/on-sale", "Concert Tickets On Sale This Week | Tour Ticket Compare"],
+  ["/guides", "Concert Ticket Buying Guides | Tour Ticket Compare"],
   ["/guides/vivid-seats-vs-ticketmaster", "Vivid Seats vs Ticketmaster 2026: Fees and Which Is Better"],
-  ["/blog", "Ticket Research Blog | TourTicketCompare"],
-  ["/compare-concert-ticket-prices", "Compare Artist Ticket Prices by Show | TourTicketCompare"],
-  ["/how-it-works", "How TourTicketCompare Works"],
-  ["/currency-converter", "Currency Converter for Concert Tickets | TourTicketCompare"],
-  ["/about", "About TourTicketCompare"],
-  ["/contact", "Contact TourTicketCompare"],
-  ["/editorial-policy", "Editorial Policy | TourTicketCompare"],
-  ["/affiliate-disclosure", "Affiliate Disclosure | TourTicketCompare"],
-  ["/privacy", "Privacy Policy | TourTicketCompare"],
-  ["/terms", "Terms of Use | TourTicketCompare"]
+  ["/blog", "Ticket Research Blog | Tour Ticket Compare"],
+  ["/compare-concert-ticket-prices", "Compare Artist Ticket Prices by Show | Tour Ticket Compare"],
+  ["/how-it-works", "How Tour Ticket Compare Works"],
+  ["/currency-converter", "Currency Converter for Concert Tickets | Tour Ticket Compare"],
+  ["/about", "About Tour Ticket Compare"],
+  ["/contact", "Contact Tour Ticket Compare"],
+  ["/editorial-policy", "Editorial Policy | Tour Ticket Compare"],
+  ["/affiliate-disclosure", "Affiliate Disclosure | Tour Ticket Compare"],
+  ["/privacy", "Privacy Policy | Tour Ticket Compare"],
+  ["/terms", "Terms of Use | Tour Ticket Compare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261221a";
+const APP_ASSET_VERSION = "20261226a";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
-const TTC_SHELL_ASSET_VERSION = "20261215f";
-const SHELL_SCRIPT_ASSET_VERSION = "20261219a";
+const TTC_SHELL_ASSET_VERSION = "20261223k";
+const SHELL_SCRIPT_ASSET_VERSION = "20261222c";
 const EXPECTED_CSP = "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' 'sha256-hiafP48B+IbaRS4eV8ZCLKMYQrIQfcpz4poJ/k9QCwk=' https://*.googletagmanager.com https://utt.impactcdn.com https://emrldtp.cc https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://emrldtp.cc https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'";
 const CONTROLLED_SEATGEEK_SHOW_ID = "tm-morgan-wallen-2026-gainesville-2200635d19f97a46";
 const CONTROLLED_SEATGEEK_URL = "https://seatgeek.com/morgan-wallen-tickets/gainesville-florida-ben-hill-griffin-stadium-2026-05-15-5-30-pm/concert/17873112";
@@ -102,8 +102,8 @@ const routeMarkers = new Map([
   ["/affiliate-disclosure", "Whether a link pays has nothing to do with whether it's shown"],
   ["/about", "Earning a commission does not decide whether a checked link is published"],
   ["/contact", "hello@tourticketcompare.com"],
-  ["/privacy", "TourTicketCompare sets no cookies of its own"],
-  ["/terms", "TourTicketCompare publishes checked artist and event links"]
+  ["/privacy", "Tour Ticket Compare sets no cookies of its own"],
+  ["/terms", "Tour Ticket Compare publishes checked artist and event links"]
 ]);
 
 function assert(condition, message) {
@@ -341,7 +341,7 @@ async function assertNoStaticSeatGeekPriceClaims(files) {
     },
     {
       label: "unconditional SeatGeek price-availability claim",
-      pattern: /\b(?:we|this\s+(?:site|page)|TTC|TourTicketCompare)\s+(?:(?:always|now|currently)\s+)*(?:display|show|displays|shows)\s+SeatGeek\s+prices?\b/i
+      pattern: /\b(?:we|this\s+(?:site|page)|TTC|Tour Ticket Compare)\s+(?:(?:always|now|currently)\s+)*(?:display|show|displays|shows)\s+SeatGeek\s+prices?\b/i
     }
   ];
 
@@ -567,11 +567,11 @@ assert(
   "index.html must not advertise the retired sitelinks SearchAction or create a crawlable template-query URL"
 );
 const expectedClientMetadata = [
-  "Compare Concert Ticket Prices by Artist | TourTicketCompare",
+  "Compare Concert Ticket Prices | Tour Ticket Compare",
   homepageDescription,
-  "Compare Artist Ticket Prices by Show | TourTicketCompare",
+  "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
   "Pick an artist and date to compare each site's listed price for the same show, with when it was checked. Then check seats, fees and the final total.",
-  "How to Compare Concert Ticket Prices | TourTicketCompare"
+  "How to Compare Concert Ticket Prices | Tour Ticket Compare"
   // Guide title/h1/description parity is asserted field-by-field against
   // GUIDE_ROUTES further down — see "guide client metadata parity".
 ];
@@ -579,7 +579,7 @@ for (const value of expectedClientMetadata) {
   assert(clientApp.includes(value), `public/app.js should preserve client metadata parity for "${value}"`);
 }
 assert(
-  clientIndexHtml.includes("<title>Compare Concert Ticket Prices by Artist | TourTicketCompare</title>"),
+  clientIndexHtml.includes("<title>Compare Concert Ticket Prices | Tour Ticket Compare</title>"),
   "public/index.html fallback title should match the homepage metadata source of truth"
 );
 assert(
@@ -587,11 +587,11 @@ assert(
   "public/index.html fallback description should match the homepage metadata source of truth"
 );
 for (const staleTitle of [
-  "Compare Concert Ticket Prices & Find Tour Dates | TourTicketCompare",
-  "Find Tour Dates and Compare Ticket Prices | TourTicketCompare",
+  "Compare Concert Ticket Prices & Find Tour Dates | Tour Ticket Compare",
+  "Find Tour Dates and Compare Ticket Prices | Tour Ticket Compare",
   "Compare Concert Ticket Prices Across Trusted Sites | Tour Ticket Compare",
-  "How to Compare Concert Ticket Prices Safely | TourTicketCompare",
-  "Why Ticket Prices Vary Between Sites | TourTicketCompare"
+  "How to Compare Concert Ticket Prices Safely | Tour Ticket Compare",
+  "Why Ticket Prices Vary Between Sites | Tour Ticket Compare"
 ]) {
   assert(!clientApp.includes(staleTitle), `public/app.js should not restore stale title "${staleTitle}" after hydration`);
 }
@@ -665,7 +665,7 @@ for (const slug of artistSlugs) {
   assert(catalog.artists.some((artist) => artist.slug === slug), `catalog missing artist ${slug}`);
 }
 const harryStylesArtist = catalog.artists.find((artist) => artist.slug === "harry-styles");
-assert(harryStylesArtist?.seo_title === "Harry Styles Tickets & Tour Dates | TourTicketCompare", "Harry Styles metadata should target the observed tickets-and-tour-dates search intent");
+assert(harryStylesArtist?.seo_title === "Harry Styles Tickets & Tour Dates | Tour Ticket Compare", "Harry Styles metadata should target the observed tickets-and-tour-dates search intent");
 assert(harryStylesArtist?.meta_description?.includes("available price snapshots"), "Harry Styles search copy should explain the page's distinctive comparison value");
 
 // The generated per-page Open Graph card manifest, so the social assertions
@@ -1009,7 +1009,7 @@ assert(!/<script[^>]*type="text\/javascript"/.test(indexHtml), "index.html must 
 assert(!indexHtml.includes("googletagmanager.com/gtm.js"), "index.html must not load Google Tag Manager before consent");
 assert(!indexHtml.includes("googletagmanager.com/ns.html"), "index.html must not include the no-JavaScript GTM frame, which would load without consent");
 assert(!indexHtml.includes("/impact-publisher-tag.js"), "index.html must not load the Impact publisher tag before consent");
-assert(indexHtml.includes('<script src="/consent.js?v=20261216a" defer></script>'), "index.html must load the consent manager");
+assert(indexHtml.includes('<script src="/consent.js?v=20261221d" defer></script>'), "index.html must load the consent manager");
 assert(
   indexHtml.indexOf("/consent.js?v=") < indexHtml.indexOf("/app.js?v="),
   "the consent manager must run before the app bundle"
@@ -1032,7 +1032,7 @@ assert(/<button[^>]*data-consent-open[^>]*>Cookie settings<\/button>/.test(index
     (consentJs.match(/button button-secondary cookie-consent__button/g) || []).length === 1,
     "Reject and Accept share one button style, so rejecting is as easy as accepting"
   );
-  const bannerCopy = consentJs.match(/"Allow Google Analytics[^"]*"/)?.[0] || "";
+  const bannerCopy = consentJs.match(/"Allow analytics[^"]*"/)?.[0] || "";
   assert(bannerCopy && findFirstPersonPlural(bannerCopy).length === 0, "the banner copy follows the site voice");
 }
 assert(
@@ -1067,7 +1067,7 @@ for (const pathname of publicRoutes.concat(artistSlugs.map((slug) => `/artists/$
   assert(!csp.includes("'unsafe-inline'"), `${pathname} CSP must not contain 'unsafe-inline'`);
   assert(csp.includes("https://utt.impactcdn.com"), `${pathname} CSP must allow the account Publisher Tag loader`);
   assert(!text.includes("emrldtp.cc"), `${pathname} must not load Travelpayouts Drive before consent`);
-  assert(text.includes('<script src="/consent.js?v=20261216a" defer></script>'), `${pathname} must load the consent manager`);
+  assert(text.includes('<script src="/consent.js?v=20261221d" defer></script>'), `${pathname} must load the consent manager`);
   assert(!text.includes("/impact-publisher-tag.js"), `${pathname} must not load the Impact publisher tag before consent`);
   assert(!text.includes("googletagmanager.com/gtm.js"), `${pathname} must not load Google Tag Manager before consent`);
   // Every rendered route keeps the browser revalidating, so a deploy that bumps
@@ -1286,7 +1286,7 @@ for (const { pathname, expectTypes, noTypes } of jsonLdRoutes) {
 
 const seoGuide = await routeResponse("/guides/how-to-compare-concert-ticket-prices");
 assert(
-  seoGuide.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a> · Reviewed by <a class="text-link" href="/about/ollie-taylor">Ollie Taylor</a>`),
+  seoGuide.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a> · Reviewed by <a class="text-link" href="/about/ollie-taylor">Ollie Taylor</a>`),
   "guide raw HTML should expose the site byline and the reviewer, linked to the creator page"
 );
 assert(/<h2\b[^>]*>Sources<\/h2>/.test(seoGuide.text), "guide raw HTML should expose primary sources");
@@ -1631,7 +1631,7 @@ assert(
   "homepage search order must not depend on the order events-index.json happens to be in",
 );
 assert(!ttcHomeJs.includes("main.replaceChildren") && !ttcHomeJs.includes('getElementById("ttc-main").innerHTML'), "homepage enhancement must not replace the server-rendered visual DOM");
-assert(ttcHomeJs.includes("Compare resale ticket prices for your show, site by site."), "homepage should lead with the comparison intent");
+assert(ttcHomeJs.includes("Find your show. Compare ticket prices side by side."), "homepage should lead with the comparison intent");
 assert(ttcHomeJs.includes("Confirm the total on the ticket site."), "homepage should tell fans where the final total is confirmed");
 assert(!ttcHomeJs.includes("human-checked") && !ttcHomeJs.includes("reviewed by a human"), "homepage should not claim every automated verification is performed by a human");
 assert(!ttcHomeJs.includes("statsSection(DATA)"), "homepage should not render the stale statistics strip");
@@ -1657,7 +1657,7 @@ assert(appJs.includes("Some links earn TTC a commission at no extra cost to you.
 assert(!appJs.includes("Event last checked:"), "hydration should rely on the consolidated verification panel instead of repeating check dates on every show card");
 assert(!appJs.includes("SeatGeek controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every SeatGeek card");
 assert(!appJs.includes("Vivid Seats controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every Vivid Seats card");
-assert(appJs.includes('note.append("Checked ");') && appJs.includes("const PRICE_DISCLOSURE ="), "hydration should include the per-card check age and the page-level price disclosure (P2)");
+assert(appJs.includes('note.append("Checked ", time);') && appJs.includes("const PRICE_DISCLOSURE ="), "hydration should include the per-card check age and the page-level price disclosure (P2)");
 assert(appJs.includes('const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";'), "hydration should state the price-unavailable case");
 assert(appJs.includes("renderShowCardPriceNotes(ctaSpecs, pricesWereChecked(show), show)"), "hydration must only claim a snapshot is unavailable for a card whose lanes were actually queried");
 assert(appJs.includes("Array.isArray(show?.prices) && show.prices.length > 0"), "the hydrated priced-lane check must treat an empty lane array as unchecked, not as a confirmed absence");
@@ -1670,7 +1670,7 @@ assert(appJs.includes('item?.provider === "Vivid Seats"'), "hydrated Vivid Seats
 assert(appJs.includes("source !== \"vividseats_impact_marketplace_api\""), "hydrated Vivid Seats price snapshots should require the approved source attribution");
 assert(appJs.includes("isValidIsoDateTime(lane.fetchedAt) || !isValidIsoDateTime(lane.expiresAt)"), "hydrated Vivid Seats price snapshots should require ISO timestamps before checking freshness");
 assert(appJs.includes("lane: approvedVividSeatsPriceLane(show)"), "hydration should attach Vivid Seats snapshots only through the approved lane helper");
-assert(appJs.includes("time.title = spec.priceAsOf;") && appJs.includes("time.dateTime = String(spec.lane?.fetchedAt"), "hydration should keep each provider's absolute capture time on the relative-age disclosure");
+assert(appJs.includes("time.title = priced.map((spec) => `${spec.name}: ${spec.priceAsOf}`)") && appJs.includes("time.dateTime = stamps.length"), "hydration should keep each provider's absolute capture time on the shared check age");
 assert(appJs.includes('show?.provider_links?.["vivid-seats"]?.verified !== true'), "hydrated Vivid Seats price snapshots should require explicit provider verification");
 assert(!appJs.includes("More providers — no current price snapshot"), "hydration should keep priced and unpriced providers in one list");
 assert(appJs.includes('priceProviders: "approved-marketplaces"'), "comparison hydration should request only approved marketplace price lanes");
@@ -1758,7 +1758,7 @@ assert(
   "server-rendered trust copy should state both what is and is not verified"
 );
 assert(
-  pathSource.includes("Some ticket links earn TourTicketCompare a commission. See the"),
+  pathSource.includes("Some ticket links earn Tour Ticket Compare a commission. See the"),
   "server-rendered trust copy should keep the affiliate-commission disclosure"
 );
 assert(
@@ -1965,19 +1965,19 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261206a"), "artist routes must load only the artist-board route module");
+assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261222d"), "artist routes must load only the artist-board route module");
 // Shorter board (trial 2026-12-06, rolled out 2026-12-20): artists with 20+ dates
 // open at 10 dates. Every card stays in the HTML.
 {
   const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
   const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    olivia.text.includes('data-board-limit="10"') === (oliviaCards >= 20),
+    olivia.text.includes('data-board-limit="6"') === (oliviaCards >= 9),
     "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
   );
   const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
   assert(
-    serverMorganWithSeatGeek.text.includes('data-board-limit="10"') === (morganCards >= 20),
+    serverMorganWithSeatGeek.text.includes('data-board-limit="6"') === (morganCards >= 9),
     "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
   );
 }
@@ -3851,7 +3851,7 @@ for (const [label, page] of [["many", manyBoard.html]]) {
   assert(page.includes('href="/affiliate-disclosure"'), `artist page (${label}) provenance should link the affiliate disclosure`);
   assert(page.includes('href="/contact"'), `artist page (${label}) provenance should link a corrections route`);
   assert(
-    page.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`) && !page.includes('href="/about/ollie-taylor"'),
+    page.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`) && !page.includes('href="/about/ollie-taylor"'),
     `artist page (${label}) should carry the site byline`
   );
   // Automated verification must never be presented as a human editorial review.
@@ -3867,7 +3867,7 @@ assert(
   "empty artist pages should still carry the provenance block"
 );
 assert(
-  beyonceEmptyStatePage.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`),
+  beyonceEmptyStatePage.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`),
   "empty artist pages should carry the site byline"
 );
 assert(
@@ -3919,8 +3919,8 @@ assert(!beyonceEmptyStatePage.text.includes("event records"), "empty-board artis
 // Artist-level provider buttons land on the artist's page, not on one date, so
 // neither the provenance block nor the shared help may claim otherwise.
 assert(
-  manyBoard.html.includes("each button links to the ticket site's page for that date"),
-  "the provenance block should scope the exact-event claim to date-card buttons"
+  manyBoard.html.includes("each button links to the ticket site's page for that date, matched by artist, venue and date, unless it says \"not this date\""),
+  "the provenance block should scope the exact-event claim to date-card buttons and exempt the general ones"
 );
 assert(
   !/every ticket button we publish resolves to that exact event/.test(manyBoard.html),
@@ -4137,7 +4137,7 @@ assert(venueDetail.text.includes('"@type":"MusicVenue"'), "venue detail page sho
 assert(!venueDetail.text.includes('"@type":"FAQPage"'), "venue detail page should not emit FAQPage structured data without a visible FAQ");
 assert(!venueDetail.text.includes("<details>"), "venue detail page should not render a templated FAQ");
 assert(
-  venueDetail.text.includes(`By <a class="text-link" href="/about">TourTicketCompare</a>`),
+  venueDetail.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`),
   "venue detail page should show the site byline"
 );
 assert(/href="\/artists\/[a-z0-9-]+"/.test(venueDetail.text), "venue detail page should link out to artist pages");

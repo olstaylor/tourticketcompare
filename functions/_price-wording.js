@@ -39,16 +39,70 @@ export const MONEY_DISCLOSURE =
 export const LOWEST_FEE_NOTE = "";
 
 /** StubHub International's own event pages state their price with fees
- *  included (JSON-LD priceWithFees:true) and showed 26-31% more than the
- *  starting price we record on 5 of 5 US events checked on 2026-11-27
- *  (analysis/click-no-sale-2026-11-27/findings.md). So when it is the lowest
- *  listed seller the note says the seller's page may show a higher price. No
- *  fee amount is stated or estimated; no ordering or link changes. */
-export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "StubHub's own page may show a higher price";
+ *  included (JSON-LD priceWithFees:true). The starting price we record is the
+ *  seller's list price BEFORE fees: on 2026-12-21 the page default was 1.264 to
+ *  1.287 times its own before-fee minimum on 17 of 17 US events checked
+ *  (analysis/seller-landing-2026-12-21/report.md). 14-day test approved by the
+ *  owner on 2026-12-21: say "before fees" beside every StubHub price, and only
+ *  name StubHub the lowest when it still is with that uplift allowed for. The
+ *  uplift is used for that comparison only; it is never displayed as a price.
+ *  No ordering or link changes. Easy way back: set STUBHUB_FEE_TEST to false. */
+export const STUBHUB_FEE_TEST = true;
+export const STUBHUB_SLUG = "stubhub-international";
+export const STUBHUB_FEE_FACTOR = 1.27;
+export const STUBHUB_BEFORE_FEES = "price before fees";
+export const LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL = "price before fees";
+export const STUBHUB_FEE_NOTE =
+  "StubHub prices are before fees, about 27% more on its site (21 Dec check).";
 
 /** The note under a card's "Lowest listed" line for the seller named there. */
 export function lowestFeeNote(providerSlug) {
-  return providerSlug === "stubhub-international" ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE;
+  return providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? LOWEST_FEE_NOTE_STUBHUB_INTERNATIONAL : LOWEST_FEE_NOTE;
+}
+
+/** The price used only to compare StubHub with sellers that show fees included. */
+export function comparablePrice(providerSlug, price) {
+  return providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? price * STUBHUB_FEE_FACTOR : price;
+}
+
+/** Sellers whose displayed price is treated as including fees. Vivid Seats states
+ *  "All prices are in USD and include fees" on its event pages (2026-12-21).
+ *  TicketNetwork: owner checked one page by eye on 2026-12-21 (Pentatonix Inglewood
+ *  $67.85, "includes all fees"; sample of one), plus 99% of stored prices being a
+ *  whole-dollar figure x1.15 and averaging 1.01x Vivid. Not Ticket Liquidator or
+ *  SeatGeek. No "includes fees" wording is shown for TicketNetwork. */
+const FEES_INCLUDED_SLUGS = new Set(["vivid-seats", "ticketnetwork"]);
+
+/**
+ * The lane that may be called the lowest listed, or null when no seller can be
+ * named safely. With no StubHub lane in the set this is the plain minimum. With
+ * one, StubHub is compared with its before-fee price scaled up, and a seller
+ * whose fee treatment is unknown (TicketNetwork and others) is never named
+ * against it, because the claim would depend on fees we cannot see. A StubHub
+ * win is safe either way: unknown fees can only raise the others.
+ * @template {{ provider: string, price: number }} L
+ * @param {L[]} lanes one currency only
+ * @returns {L | null}
+ */
+export function pickLowestListed(lanes) {
+  const list = Array.isArray(lanes) ? lanes.filter((lane) => Number.isFinite(lane?.price) && lane.price > 0) : [];
+  if (!list.length) return null;
+  const plain = list.reduce((low, lane) => (lane.price < low.price ? lane : low));
+  if (!STUBHUB_FEE_TEST || !list.some((lane) => lane.provider === STUBHUB_SLUG) || list.length < 2) return plain;
+  const winner = list.reduce((low, lane) => {
+    const a = comparablePrice(lane.provider, lane.price);
+    const b = comparablePrice(low.provider, low.price);
+    return a < b || (a === b && low.provider === STUBHUB_SLUG) ? lane : low;
+  });
+  return winner.provider === STUBHUB_SLUG || FEES_INCLUDED_SLUGS.has(winner.provider) ? winner : null;
+}
+
+/** " (before fees)" after a quoted StubHub price, "" for every other seller.
+ *  For prices printed outside the price cards, where space is tight: meta
+ *  descriptions, titles, the widget. Shorter than STUBHUB_BEFORE_FEES to fit the
+ *  160-character description budget. */
+export function beforeFeesSuffix(providerSlug) {
+  return providerSlug === STUBHUB_SLUG && STUBHUB_FEE_TEST ? " (before fees)" : "";
 }
 
 /** Vivid Seats' feed returns USD for every event, including UK and EU dates
@@ -105,8 +159,8 @@ export const UNSUPPORTED_CHEAPEST_CLAIM = new RegExp(
     String.raw`\b${CHEAP_WORD}\b(?:\s+[\w'-]+){0,3}?\s+(?:anywhere|online|guaranteed|on\s+the\s+(?:web|internet|market)|in\s+the\s+(?:market|world))\b`,
     // "best price guarantee", "lowest price promise", "price match"
     String.raw`\b(?:best|lowest)\s+price\s+(?:guarantee|promise)|\bprice[\s-]+match(?:ing|ed)?\b`,
-    // "we find the cheapest", "TourTicketCompare finds you the best price"
-    String.raw`\b(?:we|tourticketcompare|this\s+site|the\s+site)\s+(?:always\s+|will\s+)?(?:finds?|gets?|shows?|has|have|offers?|sells?)\s+(?:you\s+)?(?:the\s+)?${CHEAP_WORD}\b`
+    // "we find the cheapest", "Tour Ticket Compare finds you the best price"
+    String.raw`\b(?:we|tour\s*ticket\s*compare|this\s+site|the\s+site)\s+(?:always\s+|will\s+)?(?:finds?|gets?|shows?|has|have|offers?|sells?)\s+(?:you\s+)?(?:the\s+)?${CHEAP_WORD}\b`
   ].join("|"),
   "i"
 );
@@ -121,6 +175,20 @@ export function relativeCheckAge(fetchedAt, now = Date.now()) {
   if (hours < 48) return `${hours} hour${hours === 1 ? "" : "s"} ago`;
   const days = Math.round(hours / 24);
   return `${days} day${days === 1 ? "" : "s"} ago`;
+}
+
+/** One shared check age for a card's priced lanes: "1 hour ago", or "1 to 3 hours ago" when
+ *  they differ. Keep in sync with checkAgeRange in public/app.js. */
+export function checkAgeRange(fetchedAts, now = Date.now()) {
+  const times = fetchedAts.map((value) => Date.parse(String(value || ""))).filter(Number.isFinite);
+  if (!times.length) return "recently";
+  const newest = relativeCheckAge(new Date(Math.max(...times)).toISOString(), now);
+  const oldest = relativeCheckAge(new Date(Math.min(...times)).toISOString(), now);
+  if (newest === oldest) return oldest;
+  const a = /^(\d+) (hours?|days?) ago$/.exec(newest);
+  const b = /^(\d+) (hours?|days?) ago$/.exec(oldest);
+  if (a && b && a[2].replace(/s$/, "") === b[2].replace(/s$/, "")) return `${a[1]} to ${oldest}`;
+  return `${newest.replace(/ ago$/, "")} to ${oldest}`;
 }
 
 /** How old a lane's expired snapshot may be and still show as "last seen".

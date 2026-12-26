@@ -156,6 +156,25 @@ function upcomingEvents(events, now) {
   });
 }
 
+// slug -> that artist's records, built once per events array: city pages and
+// /on-sale ask for many artists' presales in one render.
+const RECORDS_BY_SLUG = new WeakMap();
+function recordsForArtist(events, slug) {
+  if (!Array.isArray(events)) return [];
+  let index = RECORDS_BY_SLUG.get(events);
+  if (!index) {
+    index = new Map();
+    for (const event of events) {
+      const key = trimmed(event?.artist_slug).toLowerCase();
+      if (!key) continue;
+      if (!index.has(key)) index.set(key, []);
+      index.get(key).push(event);
+    }
+    RECORDS_BY_SLUG.set(events, index);
+  }
+  return index.get(slug) || [];
+}
+
 function groupWindows(events, now, lookaheadDays) {
   const groups = new Map();
   for (const event of events) {
@@ -184,7 +203,7 @@ function groupWindows(events, now, lookaheadDays) {
  */
 export function deriveArtistPresales(events, artistSlug, now = Date.now()) {
   const slug = trimmed(artistSlug).toLowerCase();
-  const own = upcomingEvents(events, now).filter((event) => trimmed(event.artist_slug).toLowerCase() === slug);
+  const own = upcomingEvents(recordsForArtist(events, slug), now);
   const windows = groupWindows(own, now, null);
   const publicOnsales = own
     .map((event) => ({ ...showEntry(event), onsaleAt: trimmed(event.public_onsale_at), onsaleMs: Date.parse(trimmed(event.public_onsale_at)) }))

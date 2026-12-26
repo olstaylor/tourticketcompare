@@ -30,6 +30,7 @@ import { eventLifecycleHeld, eventPublishable } from "./_route-indexability.js";
 import { artistPageIndexable } from "./_artist-indexability.js";
 import { attachApprovedMarketplacePrices } from "./api/shows.js";
 import { relativeShowDay } from "./_relative-day.js";
+import { STUBHUB_FEE_TEST, STUBHUB_SLUG, pickLowestListed } from "./_price-wording.js";
 
 const PROVIDER_NAMES = {
   "stubhub-international": "StubHub International",
@@ -102,19 +103,28 @@ export function sellingSoonCandidates({ rows, eventsById, artistsBySlug, eventsB
  * are compared; with mixed currencies no price is claimed.
  * @param {{provider?: string, price?: number, currency?: string, status?: string, fetchedAt?: string}[]} prices
  */
+const providerSlug = (provider) => String(provider || "").trim().toLowerCase().replace(/\s+/g, "-");
+
 export function lowestListedPrice(prices) {
   const ok = (prices || []).filter((entry) => entry?.status === "ok" && Number.isFinite(entry?.price) && entry.price > 0 && entry.currency);
   if (!ok.length) return null;
   const currencies = new Set(ok.map((entry) => String(entry.currency).toUpperCase()));
   if (currencies.size !== 1) return null;
-  const best = ok.reduce((low, entry) => (entry.price < low.price ? entry : low));
+  // StubHub's price is before fees: compared with its uplift allowed for, and a
+  // seller whose fees are unknown is not named against it (14-day test, 2026-12-21).
+  // Price entries from attachApprovedMarketplacePrices name the provider by its
+  // display name ("StubHub International"), not its slug, so normalise before
+  // the fee rule looks the seller up (the rule keys on slugs).
+  const best = pickLowestListed(ok.map((entry) => ({ provider: providerSlug(entry.provider), price: entry.price, entry })))?.entry;
+  if (!best) return null;
   const fetched = Date.parse(String(best.fetchedAt || ""));
   if (!Number.isFinite(fetched)) return null;
   return {
     amount: best.price,
     currency: [...currencies][0],
-    provider: PROVIDER_NAMES[best.provider] || String(best.provider || "").trim(),
+    provider: PROVIDER_NAMES[providerSlug(best.provider)] || String(best.provider || "").trim(),
     sites_priced: ok.length,
+    ...(providerSlug(best.provider) === STUBHUB_SLUG && STUBHUB_FEE_TEST ? { before_fees: true } : {}),
     checked_at: new Date(fetched).toISOString()
   };
 }

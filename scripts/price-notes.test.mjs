@@ -153,7 +153,9 @@ const MIXED_CCY = fixtureEvent("fixture-mixed-ccy", "2026-09-24T01:00:00Z", { la
 const ONE_STALE = fixtureEvent("fixture-one-stale", "2026-09-25T01:00:00Z", { lanes: ["vivid-seats", "ticketnetwork"] });
 const DECIMALS = fixtureEvent("fixture-decimals", "2026-09-26T01:00:00Z", { lanes: ["vivid-seats", "ticketnetwork"] });
 const SH_LOW = fixtureEvent("fixture-stubhub-low", "2026-09-12T01:00:00Z", { lanes: ["vivid-seats", "stubhub-international"] });
-const EVENTS = [SH_LOW, MIXED_CCY, ONE_STALE, DECIMALS, PRICED, CHECKED, UNMAPPED, UNCHECKED, STALE_CHECK, PENDING_RESALE, PENDING_BARE, UK_USD, UK_GBP, LAST_SEEN, TOO_OLD, SUPERSEDED, OUTLIER];
+// StubHub before-fees test (2026-12-21): 200 before fees is ~254 with fees, above Vivid's 240.
+const SH_NOT_LOW = fixtureEvent("fixture-stubhub-not-low", "2026-09-12T03:00:00Z", { lanes: ["vivid-seats", "stubhub-international"] });
+const EVENTS = [SH_NOT_LOW, SH_LOW, MIXED_CCY, ONE_STALE, DECIMALS, PRICED, CHECKED, UNMAPPED, UNCHECKED, STALE_CHECK, PENDING_RESALE, PENDING_BARE, UK_USD, UK_GBP, LAST_SEEN, TOO_OLD, SUPERSEDED, OUTLIER];
 
 const PRICE_ROWS = [
   { event_id: MIXED_CCY.id, provider: "vivid-seats", low_price: 100, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" },
@@ -164,7 +166,9 @@ const PRICE_ROWS = [
   { event_id: DECIMALS.id, provider: "ticketnetwork", low_price: 99.5, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "ticketnetwork_impact_marketplace_api" },
   ...[UK_USD, UK_GBP].map((event, index) => ({ event_id: event.id, provider: "vivid-seats", low_price: 125, currency: index ? "GBP" : "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" })),
   { event_id: SH_LOW.id, provider: "vivid-seats", low_price: 240, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" },
-  { event_id: SH_LOW.id, provider: "stubhub-international", low_price: 200, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "stubhub_international_impact_marketplace_api" },
+  { event_id: SH_NOT_LOW.id, provider: "vivid-seats", low_price: 240, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" },
+  { event_id: SH_NOT_LOW.id, provider: "stubhub-international", low_price: 200, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "stubhub_international_impact_marketplace_api" },
+  { event_id: SH_LOW.id, provider: "stubhub-international", low_price: 150, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "stubhub_international_impact_marketplace_api" },
   { event_id: PRICED.id, provider: "vivid-seats", low_price: 182, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" },
   { event_id: PENDING_RESALE.id, provider: "vivid-seats", low_price: 240, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" },
   { event_id: PRICED.id, provider: "ticketnetwork", low_price: 190, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "ticketnetwork_impact_marketplace_api" },
@@ -298,7 +302,7 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const priced = card(html, PRICED.id);
   assert(/provider-cta-priced/.test(priced), `${pathname}: the priced date shows its snapshot on the button`);
   assert(/USD\s+182/.test(priced), `${pathname}: the Vivid Seats figure is the cached one`);
-  assert(/<time datetime="[^"]+"[^>]*>[^<]+<\/time> \(Vivid Seats\)/.test(priced), `${pathname}: each priced lane keeps its own capture time and provider name`);
+  assert(/provider-cta-lowest-note" title="[^"]*Vivid Seats: [^"]*">Checked /.test(priced) || /Checked <time datetime="[^"]+" title="[^"]*Vivid Seats: [^"]*">[^<]+<\/time>/.test(priced), `${pathname}: each priced lane's capture time and provider name stay on the page (the lowest line's tooltip, or the shared check note when the ages differ)`);
 
   }
 
@@ -395,9 +399,13 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   assert(priced.includes("Checked 3 hours ago") && !priced.includes("fees not confirmed"), "the line carries its own check age; the fee caveat is stated once on the page");
   assert(!priced.includes("StubHub"), "a card whose lowest seller is not StubHub International keeps the plain fee note");
   const shLow = text(low(SH_LOW.id));
-  assert(/Lowest listed: USD\s+200 on StubHub International/.test(shLow), "StubHub International can be the named lowest seller");
-  assert(shLow.includes("Checked") && shLow.includes("StubHub's own page may show a higher price"), "when StubHub International is the lowest listed seller the note says its page may show a higher price");
-  assert(!/\d+%|\$\s?\d|USD\s+2[1-9]\d/.test(shLow.replace(/Lowest listed: USD\s+200/, "")), "the note states no fee amount or estimate");
+  assert(/Lowest listed: USD\s+150 on StubHub International/.test(shLow), "StubHub International can be the named lowest seller when it is still lowest with fees allowed for");
+  assert(shLow.includes("Checked") && shLow.includes("price before fees"), "when StubHub International is the lowest listed seller the note says the price is before fees");
+  assert(!/\d+%|\$\s?\d|USD\s+1[6-9]\d|USD\s+2\d\d/.test(shLow.replace(/Lowest listed: USD\s+150/, "")), "the note states no fee amount or estimate");
+  const shNot = text(low(SH_NOT_LOW.id));
+  assert(/Lowest listed: USD\s+240 on Vivid Seats/.test(shNot) && !shNot.includes("StubHub"), "StubHub is not named lowest when its price with fees allowed for is above Vivid Seats");
+  assert(/From USD\s+200/.test(text(card(html, SH_NOT_LOW.id))) && text(card(html, SH_NOT_LOW.id)).includes("Resale marketplace · price before fees"), "its own button still shows the listed 200, labelled before fees");
+  assert(text(card(html, SH_NOT_LOW.id)).includes("StubHub prices are before fees, about 27% more on its site (21 Dec check)."), "each card with a StubHub price carries the one fee line");
   const dec = text(low(DECIMALS.id));
   assert(/Lowest listed: USD\s+99\.50 on TicketNetwork/.test(dec), "decimals keep two places and pick the numerically lower price");
   assert(dec.includes("Checked 3 hours ago"), "the age is the lowest lane's own, not the newest lane's");
@@ -415,6 +423,15 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   const appJs = await read("public/app.js");
   const gates = appJs.match(/hasApprovedMarketplacePrice\(pricedShow\) && !hasLastSeenPrice\(pricedShow\)/g) || [];
   assert(gates.length === 2, `both hydration gates let last-seen-only cards through (found ${gates.length})`);
+}
+
+// A phone date row must never answer "lowest" differently from its open card: the row only reads the
+// card's own "Lowest listed" line (the pickLowestListed result) and computes no price of its own.
+{
+  const boardJs = await fs.readFile(path.join(root, "public/artist-board.js"), "utf8");
+  const rows = boardJs.slice(boardJs.indexOf("function setupRows"));
+  assert(rows.includes('card.querySelector(".provider-cta-lowest")') && rows.includes("strong.textContent"), "the date row reads the card's own lowest-listed line");
+  assert(!/pickLowest|lowestListed|Math\.min|\* ?1\.27/.test(rows), "the date row computes no lowest price of its own, so open and closed always agree");
 }
 
 console.log(`price-notes: ${passed} assertions passed`);

@@ -242,8 +242,6 @@ const HISTORY_ROWS = [
 ];
 
 function fakeDb(rows, historyRows = []) {
-  const knownIds = new Set(historyRows.map((row) => String(row.event_id)));
-  const knownProviders = new Set(historyRows.map((row) => String(row.provider)));
   return {
     prepare(sql) {
       return {
@@ -269,13 +267,11 @@ function fakeDb(rows, historyRows = []) {
               // with exactly one min()/max() aggregate, bare columns come from
               // the row that produced the extreme.
               const windowStart = String(bindings.at(-1));
-              const ids = new Set(bindings.filter((b) => knownIds.has(String(b))).map(String));
-              const providers = new Set(bindings.filter((b) => knownProviders.has(String(b))).map(String));
+              const wantedSeries = new Set(JSON.parse(bindings[0]).map(([id, provider]) => `${id}|${provider}`));
               const inWindow = /MIN\(low_price\)/.test(sql);
               const scoped = historyRows.filter(
                 (row) =>
-                  ids.has(String(row.event_id)) &&
-                  providers.has(String(row.provider)) &&
+                  wantedSeries.has(`${row.event_id}|${row.provider}`) &&
                   (inWindow
                     ? String(row.observed_at) >= windowStart
                     : String(row.observed_at) < windowStart)
@@ -302,6 +298,13 @@ function fakeDb(rows, historyRows = []) {
   };
 }
 
+// A D1 that rejects every read (overload, timeout): the price cache cannot be read at all.
+function failingDb() {
+  const boom = async () => { throw new Error("D1 overloaded"); };
+  const stmt = { bind: () => stmt, all: boom, first: boom, run: boom, raw: boom };
+  return { prepare: () => stmt, batch: boom };
+}
+
 const ASSET_FILES = [
   "index.html",
   "data/catalog.json",
@@ -314,7 +317,7 @@ const baseAssets = new Map();
 for (const file of ASSET_FILES) baseAssets.set(`/${file}`, await read(`public/${file}`));
 baseAssets.set("/", baseAssets.get("/index.html"));
 
-function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
+function env({ withDb, failDb = false, db = null, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
   const assets = new Map(baseAssets);
   assets.set("/data/events.json", JSON.stringify(events));
   if (artists) assets.set("/data/artists.json", JSON.stringify(artists));
@@ -338,7 +341,7 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
     STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true",
     STUBHUB_INTERNATIONAL_PRICE_DISPLAY_ENABLED: "true",
     ...runtime,
-    ...(withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
+    ...(db ? { DEMAND_DB: db } : failDb ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
     ASSETS: {
       async fetch(request) {
         const body = assets.get(new URL(request.url).pathname);
@@ -348,15 +351,17 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
   };
 }
 
-async function render(pathname, { withDb = true, priceRows, artists, runtime, events } = {}) {
+async function render(pathname, { withDb = true, failDb = false, db, priceRows, artists, runtime, events } = {}) {
   const response = await middlewareModule.onRequest({
     request: new Request(`${ORIGIN}${pathname}`),
-    env: env({ withDb, priceRows, artists, runtime, events }),
+    env: env({ withDb, failDb, db, priceRows, artists, runtime, events }),
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
   return {
     status: response.status,
+    retryAfter: response.headers.get("retry-after") || "",
+    cacheControl: response.headers.get("cache-control") || "",
     location: response.headers.get("location") || "",
     html,
     main: (html.match(/<main id="mainContent">([\s\S]*?)<\/main>/) || [])[1] || "",
@@ -411,6 +416,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   );
   assert(body.includes("Other sites"), 'the table column reads "Other sites"');
   assert(/class="price-answer-other"/.test(page.main), "a date priced by two sites lists the other site's own starting price");
+  assert(!/price-answer-other">StubHub[^<]*\d(?![^<]*price before fees)[^<]*</.test(page.main), "a StubHub price listed under Other sites carries the before-fees label");
   {
     // Other-site prices are text; each such row links in-page to its own card.
     const tableHtml = page.main.slice(page.main.indexOf("price-answer-table"), page.main.indexOf("</table>"));
@@ -814,7 +820,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a card");
     const lowLine = html.match(/<p class="provider-cta-lowest">([\s\S]*?)<\/p>/);
     if (lowLine) {
-      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note">Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
+      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note"(?: title="[^"]*")?>Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
       assert(!/best|deal|save|cheapest/i.test(lowLine[1]), "the lowest-listed line makes no savings or best-deal claim");
     }
     assert(html.includes("Primary seller · may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");
@@ -888,53 +894,15 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     const abroad = EVENTS.map((event) => (String(event.id) === cheapestId ? { ...event, country: "United Kingdom" } : event));
     const regionalPanel = panelOf((await render(artistPath, { events: abroad })).main);
     const ids = showIdsOf(regionalPanel);
-    assert(/Cheapest listed price of \d+ priced dates: USD/.test(text(regionalPanel)) && /Cheapest in the US and Canada, \d+ priced dates: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
+    assert(/Cheapest listed price of \d+ priced dates\./.test(text(regionalPanel)) && /Cheapest in the US and Canada: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
     assert(ids.length === 2 && ids[0] === cheapestId && ids[1] !== cheapestId, `each line is its own date's tracked button (got ${ids})`);
     assert(regionalPanel.replace(/&amp;/g, "&").split("ctaLocation=artist_cheapest").length === 3, "both lines keep the artist_cheapest location");
   }
   const mainWithoutCheapest = page.main.replace(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/, "");
-  const lead = (mainWithoutCheapest.match(/<div data-artist-lead>[\s\S]*?<\/section>(?:<p class="artist-embed-link">[\s\S]*?<\/p>)?<\/div>/) || [])[0] || "";
-  assert(lead.includes('id="artistNextDatesTitle"'), "the next-dates table sits inside the transplanted lead");
-  assert(page.main.indexOf("artistNextDatesTitle") < page.main.indexOf(`id="artistShowBoard"`), "the next-dates table renders above the board");
-  const body = text(lead);
-  assert(body.includes(`Next ${ARTIST.name} dates`), "the table names what it lists");
-  assert(!body.includes("(all listed countries)"), "single-country boards need no country-scope qualifier");
-  const international = await render(artistPath, { events: EVENTS.map((event, index) => index === EVENTS.length - 1 ? { ...event, country: "United Kingdom" } : event) });
-  assert(international.main.includes(`Next ${ARTIST.name} dates (all listed countries)`), "multi-country previews state their global scope even when a later country is outside the preview");
-  assert(body.includes("USD 182") && body.includes("USD 240"), "each of the next dates shows its own lowest listed price");
-  assert(!/\bfrom (?:\$|USD\s+)\d/i.test(text(lead.replace(/<a class="provider-cta[^>]*>[\s\S]*?<\/a>/g, ""))) && !/cheapest/i.test(body), "no cross-event 'from' or cheapest claim");
-  const rows = (lead.match(/<tr><th scope="row">/g) || []).length;
-  assert(rows === 3, `the table lists the next three dates only: ${rows}`);
-  const outHrefs = [...lead.matchAll(/href="([^"]+)"/g)].map((m) => m[1]).filter((href) => href.startsWith("/api/out?"));
-  assert(outHrefs.length >= 2 && outHrefs.every((href) => href.includes("ctaLocation=artist_city_answer")), "next-date CTAs report as the answer component");
-  assert(!/href="https?:\/\/(?!tourticketcompare)/.test(lead), "no raw provider URL appears in the table");
+  assert(!page.main.includes("artistNextDatesTitle"), "the artist page no longer repeats the first dates in a preview table above its board (owner decision 2026-12-21)");
+  assert(page.main.includes('id="artistShowBoard"') && page.main.includes('href="#artistShowBoard"'), "the date board and its jump link remain");
+  assert(mainWithoutCheapest.includes("provider-cta"), "the date cards keep their tracked buttons");
   assert(page.main.includes("About prices, seller order"), "the priced artist page keeps the money disclosure");
-  function checkOptionsTargets(page, expectedCounts) {
-    const preview = page.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-    // Each date's "See all" link goes to the date's own page when it has one
-    // (one tap to every seller), else to its card on this page.
-    const links = [...preview.matchAll(/href="(#[^"]+|\/[^"?]+)"[^>]*>(See (?:all \d+ ticket sites|ticket site))<\/a>/g)];
-    assert(links.length === expectedCounts.length, `every eligible preview date links its full ticket options: ${links.length} links, expected ${expectedCounts.length}`);
-    links.forEach(([, href, label], index) => {
-      if (!href.startsWith("#")) {
-        assert(!href.startsWith("/api/out"), "the date link opens its own page, not a seller");
-        assert(/^See (all \d+ ticket sites|ticket site)$/.test(label), "date page link keeps the ticket-site label");
-        return;
-      }
-      const target = href.slice(1);
-      const card = [...page.main.matchAll(/<article\b[^>]*class="[^"]*\bshow-card\b[^>]*>[\s\S]*?<\/article>/g)]
-        .map((match) => match[0]).find((html) => html.includes(`id="${target}"`));
-      assert(Boolean(card), `preview link resolves to an actual date card: ${target}`);
-      const count = [...card.matchAll(/class="provider-cta[ "]/g)].length;
-      assert(count === expectedCounts[index], `preview and card agree on eligible provider count: ${count}`);
-      assert(label === (count === 1 ? "See ticket site" : `See all ${count} ticket sites`), "ticket-site count is not the price-snapshot count");
-      assert(card.includes("/api/out?") && card.includes("provider=ticketmaster"), "options retain the tracked redirects and plain Ticketmaster lane");
-    });
-    return preview;
-  }
-  const pricedPreview = checkOptionsTargets(page, [6, 6, 6]);
-  assert(text(pricedPreview).includes("2 sites priced"), "a price comparison count is separate from the six valid ticket links");
-  assert(text(pricedPreview).includes("Fees not confirmed; the final total is set at checkout."), "the artist next-dates table carries the fee caveat next to its first price");
   const unpriced = await render(artistPath, { withDb: false });
   assert(unpriced.main.includes('href="#artistShowBoard"') && !unpriced.main.includes('provider-cta-priced'), "an outage keeps the date selector without inventing prices");
   assert(!unpriced.main.includes("Fees not confirmed"), "an outage prints no fee caveat for prices it does not show");
@@ -1010,11 +978,51 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(!compares(ld(noDb.html)) && !compares(noDb.description), "no price read drops the compare wording");
 }
 
+// ── a city page snippet quotes one show: soonest priced, nameable seller ───
+{
+  const cityPath = `/cities/${RUN_CITY_SLUG}`;
+  const page = await render(cityPath);
+  assert(page.status === 200, "the city page renders");
+  // Vivid (182) is below TicketNetwork (210) on the soonest date, so Vivid is named.
+  assert(/from US\$182\.00 at Vivid Seats; checked 2026-08-09 09:00 UTC\./.test(page.description), `the city snippet quotes the soonest priced show, one seller, one capture time (got ${page.description})`);
+  assert(page.description.includes(ARTIST.name) && /Sep 10, 2026/.test(page.description), "the city snippet names the artist and the date its price belongs to");
+  assert(page.description.endsWith("Check fees."), "every priced city snippet keeps its fee caveat");
+  assert(page.description.length <= 160, `the city description stays within budget (was ${page.description.length})`);
+  assert(page.html.match(/<meta property="og:description" content="([^"]*)"/)?.[1] === page.description, "search and social descriptions agree on city pages");
+  const noDb = await render(cityPath, { withDb: false });
+  assert(!/from (US\$|[A-Z]{3} )\d/.test(noDb.description), "a cache outage keeps the price-free city description");
+  const expired = await render(cityPath, { priceRows: PRICE_ROWS.map((row) => ({ ...row, expires_at: "2026-08-01T00:00:00Z" })) });
+  assert(!/from (US\$|[A-Z]{3} )\d/.test(expired.description), "expired snapshots never reach the city description");
+  // StubHub named lowest (the Vivid price is above StubHub x1.27) carries the label.
+  const stubhub = await render(cityPath, {
+    priceRows: PRICE_ROWS.filter((row) => row.event_id === RUN_A.id && row.provider === "vivid-seats")
+      .map((row) => ({ ...row, provider: "stubhub-international", source: "stubhub_international_impact_marketplace_api" }))
+  });
+  assert(/from US\$182\.00 at StubHub International \(price before fees\)/.test(stubhub.description), `a StubHub price in a city snippet says it is before fees (got ${stubhub.description})`);
+}
+
+// ── city page: one summary line, and closed phone rows can show the lowest price ──
+{
+  const page = await render(`/cities/${RUN_CITY_SLUG}`);
+  assert(/<p class="location-summary">3 upcoming shows in Springfield, United States: 1 artist at 1 venue, [^<]+\.<\/p>/.test(page.main), "the city page opens with its one summary sentence under the title, not stat boxes");
+  assert(text(page.main).split("3 upcoming shows").length === 2, "the summary sentence is said once, not again below the dates");
+  assert(!/class="glance"/.test(page.main), "the city page no longer renders stat boxes");
+  const groupCards = page.main.slice(page.main.indexOf("data-show-group"));
+  assert(/<p class="provider-cta-lowest"><strong>Lowest listed: USD\s[\d.,]+<\/strong>/.test(groupCards), "a city date priced by two sellers carries the shared lowest-listed line that the phone row reads");
+  assert(/\/artist-board\.js/.test(page.html), "the city page loads the board script that builds the closed rows");
+  assert(!/class="glance"/.test((await render(`/cities/${RUN_CITY_SLUG}`, { withDb: false })).main), "the summary line does not depend on prices");
+}
+
 // ── the artist page snippet quotes its next date, never a tour-wide minimum ──
 {
   const ARTIST_PATH = `/artists/${ARTIST.slug}`;
   const page = await render(ARTIST_PATH);
   assert(page.description.includes("Starting from US$182.00 listed at Vivid Seats"), `the artist snippet answers with the next date's listed price (got ${page.description})`);
+  const stubhubArtist = await render(ARTIST_PATH, {
+    priceRows: PRICE_ROWS.filter((row) => row.event_id === RUN_A.id && row.provider === "vivid-seats")
+      .map((row) => ({ ...row, provider: "stubhub-international", source: "stubhub_international_impact_marketplace_api" }))
+  });
+  assert(stubhubArtist.description.includes("listed at StubHub International (before fees);"), `a StubHub price in the artist snippet says it is before fees (got ${stubhubArtist.description})`);
   assert(/next (date )?.*Sep 10, 2026|Sep 10, 2026/.test(page.description) && page.description.includes(RUN_CITY), "the artist snippet names the next date and its city");
   assert(page.description.includes("checked 2026-08-09 09:00 UTC. Check fees."), "the artist snippet carries capture time and a fee caveat");
   assert(page.description.length <= 160, `the artist description stays within budget (was ${page.description.length})`);
@@ -1052,7 +1060,13 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   // A third Runville date, outside the 7-day window, so the run clears the
   // three-show threshold for new artist-city pages (2026-12-21).
   const WEEK_RUN3 = fixtureEvent({ id: "fixture-week-run3", city: "Runville", venue: VENUE, iso: inDays(20) });
-  const weekEvents = [WEEK_A, WEEK_FAR, WEEK_NOPRICE, WEEK_HELD, WEEK_ONE, WEEK_RUN1, WEEK_RUN2, WEEK_RUN3];
+  const WEEK_ONEPRICE = fixtureEvent({ id: "fixture-week-oneprice", city: "Onepriceville", venue: VENUE, iso: inDays(5) });
+  const WEEK_UK = { ...fixtureEvent({ id: "fixture-week-uk", city: "Ukville", venue: VENUE, iso: inDays(3) }), country: "United Kingdom" };
+  // Newark pair as events.json files it: country "United States Of America"; one StubHub price far below the rest.
+  const WEEK_NJ1 = { ...fixtureEvent({ id: "fixture-week-nj1", city: "Newarkville", venue: VENUE, iso: inDays(1.2) }), country: "United States Of America" };
+  const WEEK_NJ2 = { ...fixtureEvent({ id: "fixture-week-nj2", city: "Newarkville", venue: VENUE, iso: inDays(2.2) }), country: "United States Of America" };
+  const WEEK_TOUR = [3.1, 4.1, 5.1].map((d, i) => fixtureEvent({ id: `fixture-week-tour${i}`, city: `Tourcity${"abcdefg"[i]}`, venue: VENUE, iso: inDays(d) }));
+  const weekEvents = [WEEK_NJ1, WEEK_NJ2, ...WEEK_TOUR, WEEK_A, WEEK_FAR, WEEK_NOPRICE, WEEK_HELD, WEEK_ONE, WEEK_RUN1, WEEK_RUN2, WEEK_ONEPRICE, WEEK_UK, WEEK_RUN3];
   const row = (id, provider, low, source) => ({ event_id: id, provider, low_price: low, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source });
   const weekRows = [
     row(WEEK_A.id, "vivid-seats", 150, "vividseats_impact_marketplace_api"),
@@ -1061,17 +1075,32 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     row(WEEK_HELD.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
     row(WEEK_ONE.id, "vivid-seats", 99, "vividseats_impact_marketplace_api"),
     row(WEEK_RUN1.id, "vivid-seats", 120, "vividseats_impact_marketplace_api"),
-    row(WEEK_RUN1.id, "ticketnetwork", 130, "ticketnetwork_impact_marketplace_api")
+    row(WEEK_RUN1.id, "ticketnetwork", 130, "ticketnetwork_impact_marketplace_api"),
+    row(WEEK_ONEPRICE.id, "vivid-seats", 88, "vividseats_impact_marketplace_api"),
+    row(WEEK_UK.id, "vivid-seats", 77, "vividseats_impact_marketplace_api"),
+    row(WEEK_UK.id, "ticketnetwork", 78, "ticketnetwork_impact_marketplace_api"),
+    row(WEEK_NJ1.id, "vivid-seats", 81, "vividseats_impact_marketplace_api"),
+    row(WEEK_NJ1.id, "stubhub-international", 64.95, "stubhub_international_impact_marketplace_api"),
+    row(WEEK_NJ1.id, "ticketnetwork", 62.1, "ticketnetwork_impact_marketplace_api"),
+    row(WEEK_NJ2.id, "vivid-seats", 95, "vividseats_impact_marketplace_api"),
+    row(WEEK_NJ2.id, "stubhub-international", 31, "stubhub_international_impact_marketplace_api"),
+    row(WEEK_NJ2.id, "ticketnetwork", 94.3, "ticketnetwork_impact_marketplace_api"),
+    ...WEEK_TOUR.flatMap((e) => [row(e.id, "vivid-seats", 120, "vividseats_impact_marketplace_api"), row(e.id, "ticketnetwork", 125, "ticketnetwork_impact_marketplace_api")])
   ];
   const page = await render("/concert-tickets-this-week", { events: weekEvents, priceRows: weekRows });
   assert(page.status === 200, "the this-week page renders");
-  assert(/noindex/.test(page.robots), "the this-week page launches noindex");
+  assert(!/noindex/.test(page.robots), "the this-week page is indexable while it has priced dates (14-day test from 2026-12-21)");
   const body = text(page.main);
   assert(body.includes("Weekville") && /150/.test(body), "a priced date in the next 7 days is listed with its price");
   assert(!body.includes("Farville"), "a date more than 7 days away is not listed");
   assert(!body.includes("Nopriceville"), "a date with no listed price is left out, not shown blank");
   assert(!body.includes("Heldville"), "a cancelled date is never listed");
   assert(!body.includes("Oneville"), "a date with fewer than two verified sellers is not listed");
+  assert(!body.includes("Onepriceville"), "a date where only one seller has a dated price is not listed");
+  assert(!body.includes("Ukville"), "a non-US date is not listed");
+  assert(body.includes("Newarkville") && /Newarkville[\s\S]*Newarkville/.test(body), "both dates of a show filed as United States Of America are listed");
+  assert(body.includes("94.30") && !/USD 31\b/.test(body), "a StubHub price under half the other sellers (the existing North America guard) is hidden but the date stays listed with the other prices");
+  assert(["a", "b", "c"].every((c) => body.includes(`Tourcity${c}`)), "a touring artist's dates beyond the old three-per-artist limit are listed (eight priced dates for the fixture artist)");
   const outHrefs = [...page.main.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
   assert(outHrefs.length >= 1 && outHrefs.every((href) => href.includes("ctaLocation=this_week_answer")), "buttons report this_week_answer");
   assert(CTA_LOCATIONS.includes("this_week_answer"), "this_week_answer is in the allowlist, or /api/out discards it");
@@ -1085,6 +1114,60 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(unpriced.status === 200 && !unpriced.main.includes("/api/out") && unpriced.main.includes("No dates with a listed price"), "with no price on record the page links to no ticket site");
   const none = await render("/concert-tickets-this-week", { events: [] });
   assert(none.status === 200 && none.main.includes("No dates with a listed price"), "no events, honest empty state");
+  assert(/noindex/.test(none.robots) && /noindex/.test(unpriced.robots), "a day with no priced date serves noindex");
+  // A price read that FAILS is not "no priced date": 503 with Retry-After, never cached, indexable signal kept,
+  // and no price or ticket link printed.
+  const failed = await render("/concert-tickets-this-week", { events: weekEvents, failDb: true });
+  assert(failed.status === 503 && failed.retryAfter === "120" && /no-store/.test(failed.cacheControl), "a failed price read serves a temporary 503, not cached");
+  assert(!/noindex/.test(failed.robots), "a failed price read does not turn on noindex");
+  assert(!failed.main.includes("/api/out") && !/USD \d/.test(failed.main) && failed.main.includes("could not be loaded"), "a failed price read prints no price and no ticket link, and says it is temporary");
+  // A read that fails once and then works is retried, so the visitor still gets the prices.
+  let refusals = 0;
+  const flakyDb = () => {
+    const db = fakeDb(weekRows, HISTORY_ROWS);
+    return { ...db, prepare: (sql) => {
+      if (/FROM provider_pricing_cache/.test(sql) && refusals === 0) {
+        refusals += 1;
+        throw new Error("D1_ERROR: simulated overload");
+      }
+      return db.prepare(sql);
+    } };
+  };
+  const recovered = await render("/concert-tickets-this-week", { events: weekEvents, db: flakyDb() });
+  assert(refusals === 1 && recovered.status === 200 && recovered.main === page.main, "a price read that fails once is retried and the page renders as normal");
+  assert(page.status === 200 && /index/.test(page.robots) && !/noindex/.test(page.robots), "a normal priced day is still 200 and indexable");
+}
+
+// StubHub before-fees test (2026-12-21): a date whose lowest cannot be named safely is not
+// the cheapest date, and StubHub is compared with its fee uplift allowed for.
+{
+  const { cheapestAcrossDates, deriveCityDatePrices } = await import(pathToFileURL(path.join(root, "functions/_artist-city-prices.js")).href);
+  const spec = (provider, price) => ({ provider, name: provider, href: `/api/out?p=${provider}`, priceAmount: `$${price}`, priceAsOf: "x", lane: { price, currency: "USD", fetchedAt: "2026-12-21T10:00:00Z" } });
+  const shows = ["a", "b", "c"].map((id, i) => ({ id, dateTimeISO: `2027-02-0${i + 1}T20:00:00Z`, venue: "V" }));
+  const lanes = { a: [spec("stubhub-international", 100), spec("vivid-seats", 120)], b: [spec("vivid-seats", 118)], c: [spec("stubhub-international", 90), spec("ticket-liquidator", 100)] };
+  const { rows } = deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true });
+  const byId = Object.fromEntries(rows.map((r) => [r.showId, r]));
+  assert(byId.a.claim.provider === "vivid-seats" && byId.a.lowest.provider === "vivid-seats" && byId.a.lanes.length === 2, "row a: StubHub 100 x1.27 is above Vivid 120, so Vivid is the lowest named (price cell, meta and tables read row.lowest); both lanes stay listed");
+  assert(byId.c.claim === null, "row c: Ticket Liquidator fee basis unknown, nobody named");
+  const pick = cheapestAcrossDates(rows)[0];
+  assert(pick.row.showId === "b" && pick.lane.provider === "vivid-seats" && pick.pricedDates === 2, "cheapest date skips the unnameable row and compares StubHub with fees allowed for");
+}
+
+// Cross-date fee guard (Codex on #3090): date A names StubHub (before fees) and
+// date B names Ticket Liquidator (fees unknown). 110 < 100 x1.27 = 127 would put
+// B first, but B's fees could reverse that, so no cheapest date is named.
+{
+  const { cheapestAcrossDates, deriveCityDatePrices } = await import(pathToFileURL(path.join(root, "functions/_artist-city-prices.js")).href);
+  const spec = (provider, price) => ({ provider, name: provider, href: `/api/out?p=${provider}`, priceAmount: `$${price}`, priceAsOf: "x", lane: { price, currency: "USD", fetchedAt: "2026-12-21T10:00:00Z" } });
+  const run = (lanes) => {
+    const shows = Object.keys(lanes).map((id, i) => ({ id, dateTimeISO: `2027-03-0${i + 1}T20:00:00Z`, venue: "V" }));
+    return cheapestAcrossDates(deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true }).rows);
+  };
+  assert(run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("ticket-liquidator", 110), spec("vivid-seats", 200)] }).length === 0, "StubHub date vs unknown-fee date: no cheapest date named");
+  const safe = run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 110), spec("ticket-liquidator", 150)] })[0];
+  assert(safe.row.showId === "b" && safe.lane.provider === "vivid-seats", "fees-included seller beating StubHub x1.27 is still named");
+  const noStubhub = run({ a: [spec("ticket-liquidator", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 150), spec("ticket-liquidator", 170)] })[0];
+  assert(noStubhub.row.showId === "a" && noStubhub.lane.provider === "ticket-liquidator", "no StubHub in play: plain minimum, unchanged");
 }
 
 console.log(`artist-city-prices: ${passed} checks passed`);

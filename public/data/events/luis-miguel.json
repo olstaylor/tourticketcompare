@@ -51,14 +51,14 @@
         "event_id": "8415075",
         "url": "https://www.ticketnetwork.com/en/p/8415075",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107691458",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-3-6-2027/event/107691458",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -124,7 +124,7 @@
         "event_id": "107691459",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-5-6-2027/event/107691459",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -189,7 +189,14 @@
         "event_id": "107691536",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-6-6-2027/event/107691536",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8439247",
+        "url": "https://www.ticketnetwork.com/en/p/8439247",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -200,7 +207,8 @@
       "OCESA"
     ],
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-6-6-2027/event/107691536"
+    "stubhub_international_url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-6-6-2027/event/107691536",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8439247"
   },
   {
     "id": "tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexra9u",
@@ -254,7 +262,7 @@
         "event_id": "107690113",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-9-6-2027/event/107690113",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -319,7 +327,7 @@
         "event_id": "107690114",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-11-6-2027/event/107690114",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -384,7 +392,7 @@
         "event_id": "107690115",
         "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-12-6-2027/event/107690115",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -444,6 +452,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107693481",
+        "url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-14-6-2027/event/107693481",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av8Z_bGkXk23XR",
@@ -452,6 +467,7 @@
     "organizer_names": [
       "OCESA"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "stubhub_international_url": "https://www.stubhub.ie/luis-miguel-tickets-mexico-city-estadio-gnp-seguros-14-6-2027/event/107693481"
   }
 ]

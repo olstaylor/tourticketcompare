@@ -47,7 +47,7 @@ What that means in practice:
 
 Vivid Seats' help page states the pricing side directly: every price on its marketplace is set independently by the reseller, based on supply and demand for the event and the seat location, and can be higher or lower than the face value printed on the ticket.
 
-TourTicketCompare links to checked destinations but does not certify individual sellers or listings.
+Tour Ticket Compare links to checked destinations but does not certify individual sellers or listings.
 
 ## Working out which one you're looking at
 

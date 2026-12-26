@@ -1,0 +1,49 @@
+name: Partnerize check
+
+# Manual only, read-only. Runs scripts/partnerize-clicks-report.mjs to count the
+# clicks and conversions Partnerize recorded for our publisher account in a
+# window, grouped by campaign (used to confirm Ticombo US clicks are attributed
+# to us). Reads Partnerize only; writes nothing and prints no keys, click ids or
+# buyer data. No schedule.
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: 'Start, UTC, YYYY-MM-DD HH:MM:SS'
+        required: true
+      until:
+        description: 'End, UTC, YYYY-MM-DD HH:MM:SS'
+        required: true
+      campaign:
+        description: 'Partnerize campaign id to highlight (default Ticombo US)'
+        required: false
+        default: '1011l6397'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: partnerize-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Read Partnerize
+        env:
+          PARTNERIZE_APPLICATION_KEY: ${{ secrets.PARTNERIZE_APPLICATION_KEY }}
+          PARTNERIZE_USER_API_KEY: ${{ secrets.PARTNERIZE_USER_API_KEY }}
+          PARTNERIZE_PUBLISHER_ID: ${{ secrets.PARTNERIZE_PUBLISHER_ID }}
+          SINCE: ${{ inputs.since }}
+          UNTIL: ${{ inputs.until }}
+          CAMPAIGN: ${{ inputs.campaign }}
+        run: |
+          node scripts/partnerize-clicks-report.mjs --since "$SINCE" --until "$UNTIL" --campaign "$CAMPAIGN" --markdown "$RUNNER_TEMP/partnerize.md"
+          cat "$RUNNER_TEMP/partnerize.md" >> "$GITHUB_STEP_SUMMARY"

@@ -22,6 +22,8 @@
 
 export const STEPS = [
   { id: "report:scorecard:self-test", lane: "units", run: "node scripts/report-scorecard.mjs --self-test" },
+  { id: "seller-feed:self-test", lane: "units", run: "node scripts/match-seller-feed.mjs --self-test" },
+  { id: "partnerize-report:self-test", lane: "units", run: "node scripts/partnerize-clicks-report.mjs --self-test" },
   { id: "report:recovery:self-test", lane: "units", run: "node scripts/search-recovery-tracker.mjs --self-test" },
   { id: "test:reading-layout", lane: "quick", run: "node scripts/reading-layout.test.mjs" },
   { id: "test:plan-your-concert", lane: "units", run: "node scripts/plan-your-concert.test.mjs" },
@@ -161,6 +163,9 @@ export const STEPS = [
   { id: "report:seo-opportunities:self-test",    lane: "units",  run: "npm run report:seo-opportunities:self-test" },
   { id: "test:affiliate-attribution", lane: "units", run: "npm run test:affiliate-attribution" },
   { id: "test:out-show-lookup", lane: "units", run: "npm run test:out-show-lookup" },
+  { id: "test:out-ticombo", lane: "units", run: "node --test scripts/out-ticombo.test.mjs" },
+  { id: "test:ticombo-lane", lane: "units", run: "node --test scripts/ticombo-lane.test.mjs" },
+  { id: "ticombo-links:self-test", lane: "units", run: "node scripts/apply-ticombo-links.mjs --self-test" },
   { id: "test:events-assets", lane: "units", run: "node scripts/events-assets.test.mjs" },
   { id: "test:bot-traffic", lane: "units", run: "npm run test:bot-traffic" },
   { id: "report:affiliate-performance:self-test", lane: "units",  run: "npm run report:affiliate-performance:self-test" },

@@ -640,7 +640,7 @@
         "event_id": 7387539,
         "url": "https://www.vividseats.com/weezer-tickets-newcastle-upon-tyne-utilita-arena-newcastle-5-14-2027--concerts-alternative/production/7387539",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -649,6 +649,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107692818",
+        "url": "https://www.stubhub.ie/weezer-tickets-newcastle-upon-tyne-utilita-arena-14-5-2027/event/107692818",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_8KKSpwo",
@@ -658,7 +665,8 @@
       "SJM LIMITED (NEW)"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/weezer-tickets-newcastle-upon-tyne-utilita-arena-14-5-2027/event/107692818"
   },
   {
     "id": "tm-weezer-2027-manchester-1amzkf7gkderotz",
@@ -698,7 +706,7 @@
         "event_id": 7387541,
         "url": "https://www.vividseats.com/weezer-tickets-manchester-co-op-live-5-15-2027--concerts-alternative/production/7387541",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -712,7 +720,7 @@
         "event_id": "8182169",
         "url": "https://www.ticketnetwork.com/en/p/8182169",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -726,7 +734,7 @@
         "event_id": "107472139",
         "url": "https://www.stubhub.ie/weezer-tickets-manchester-co-op-live-15-5-2027/event/107472139",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -780,7 +788,7 @@
         "event_id": 7387543,
         "url": "https://www.vividseats.com/weezer-tickets-leeds-first-direct-arena---leeds-5-17-2027--concerts-alternative/production/7387543",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -838,7 +846,7 @@
         "event_id": 7387545,
         "url": "https://www.vividseats.com/weezer-tickets-glasgow-ovo-hydro-5-19-2027--concerts-alternative/production/7387545",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -852,7 +860,7 @@
         "event_id": "8307719",
         "url": "https://www.ticketnetwork.com/en/p/8307719",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -913,7 +921,7 @@
         "event_id": 7387549,
         "url": "https://www.vividseats.com/weezer-tickets-birmingham-utilita-arena-birmingham-5-21-2027--concerts-alternative/production/7387549",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -927,7 +935,7 @@
         "event_id": "107472140",
         "url": "https://www.stubhub.ie/weezer-tickets-birmingham-utilita-arena-birmingham-21-5-2027/event/107472140",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -954,7 +962,7 @@
     "ticketmaster_event_id": "1F006504BDA453B8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/weezer-london-22-05-2027/event/1F006504BDA453B8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/weezer-london-22-05-2027/event/1F006504BDA453B8",
     "last_verified_at": "2026-11-07",
@@ -976,11 +984,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7387551,
+        "url": "https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -993,7 +1001,7 @@
         "event_id": "8195680",
         "url": "https://www.ticketnetwork.com/en/p/8195680",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1007,7 +1015,7 @@
         "event_id": "107469448",
         "url": "https://www.stubhub.ie/weezer-tickets-london-alexandra-palace-22-5-2027/event/107469448",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1061,7 +1069,7 @@
         "event_id": 7387553,
         "url": "https://www.vividseats.com/weezer-tickets-cardiff-utilita-arena-cardiff-5-23-2027--concerts-alternative/production/7387553",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1075,7 +1083,7 @@
         "event_id": "107472142",
         "url": "https://www.stubhub.ie/weezer-tickets-cardiff-utilita-arena-cardiff-23-5-2027/event/107472142",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1142,14 +1150,14 @@
         "event_id": "107477080",
         "url": "https://www.stubhub.ie/weezer-tickets-oslo-oslo-spektrum-29-5-2027/event/107477080",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8398013",
         "url": "https://www.ticketnetwork.com/en/p/8398013",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1223,7 +1231,7 @@
         "event_id": "107477081",
         "url": "https://www.stubhub.ie/weezer-tickets-helsinki-veikkaus-arena-1-6-2027/event/107477081",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

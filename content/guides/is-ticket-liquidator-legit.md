@@ -71,7 +71,7 @@ Delivery depends on the seller. Some tickets are not printed or issued until a f
 - Take the order to the final review screen and compare that total with the same section on the primary seller and on TicketNetwork.
 - Pay by card, keep the confirmation email, and save the support details: (860) 768-9263 or customersupport@ticketliquidator.com, per its FAQ.
 
-On TourTicketCompare, a Ticket Liquidator button appears on a date only after its link has been matched to that exact event. No Ticket Liquidator price is shown on the site; open the listing to see one.
+On Tour Ticket Compare, a Ticket Liquidator button appears on a date only after its link has been matched to that exact event. No Ticket Liquidator price is shown on the site; open the listing to see one.
 
 ## FAQ
 

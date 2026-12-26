@@ -188,7 +188,7 @@
         "event_id": 18507208,
         "url": "https://seatgeek.com/yuri-tickets/san-jose-california-sap-center-at-san-jose-2027-04-15-8-pm/concert/18507208",
         "verified": true,
-        "last_verified_at": "2026-12-17",
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -209,7 +209,7 @@
         "event_id": "8214683",
         "url": "https://www.ticketnetwork.com/en/p/8214683",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -223,7 +223,14 @@
         "event_id": "107490088",
         "url": "https://www.stubhub.ie/yuri-san-jose-tickets-4-15-2027/event/107490088",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-san-jose-2704152000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -251,7 +258,8 @@
         "start": "2026-12-31T18:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-san-jose-2704152000-tix"
   },
   {
     "id": "tm-yuri-2027-san-diego-vvg1iz_8yfewn5",
@@ -284,14 +292,14 @@
         "event_id": 18507877,
         "url": "https://seatgeek.com/yuri-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-04-18-8-pm/concert/18507877",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7448717,
         "url": "https://www.vividseats.com/yuri-tickets-san-diego-the-rady-shell-at-jacobs-park-4-18-2027/production/7448717",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -305,7 +313,7 @@
         "event_id": "8214684",
         "url": "https://www.ticketnetwork.com/en/p/8214684",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -319,7 +327,14 @@
         "event_id": "107482425",
         "url": "https://www.stubhub.ie/yuri-san-diego-tickets-4-18-2027/event/107482425",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-san-diego-2704182000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -345,7 +360,8 @@
         "start": "2026-12-31T18:00:00Z",
         "end": "2027-01-04T06:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-san-diego-2704182000-tix"
   },
   {
     "id": "tm-yuri-2027-ontario-vv170z_8gkdfgunc",
@@ -378,14 +394,14 @@
         "event_id": 18507366,
         "url": "https://seatgeek.com/yuri-tickets/ontario-california-toyota-arena-ontario-2027-04-23-8-pm/concert/18507366",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447781,
         "url": "https://www.vividseats.com/yuri-tickets-ontario-toyota-arena---ca-4-23-2027/production/7447781",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -399,7 +415,7 @@
         "event_id": "8214686",
         "url": "https://www.ticketnetwork.com/en/p/8214686",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -413,7 +429,14 @@
         "event_id": "107490089",
         "url": "https://www.stubhub.ie/yuri-ontario-tickets-4-23-2027/event/107490089",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-ontario-2704232000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -434,7 +457,8 @@
         "start": "2026-08-21T17:00:00Z",
         "end": "2027-04-17T05:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-ontario-2704232000-tix"
   },
   {
     "id": "tm-yuri-2027-glendale-1av0z_8gkby51ny",
@@ -467,14 +491,14 @@
         "event_id": 18507217,
         "url": "https://seatgeek.com/yuri-tickets/glendale-arizona-desert-diamond-arena-2027-04-24-8-pm/concert/18507217",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447791,
         "url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -488,7 +512,7 @@
         "event_id": "8214687",
         "url": "https://www.ticketnetwork.com/en/p/8214687",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -502,7 +526,7 @@
         "event_id": "107482976",
         "url": "https://www.stubhub.ie/yuri-glendale-tickets-4-24-2027/event/107482976",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -566,14 +590,14 @@
         "event_id": 18507236,
         "url": "https://seatgeek.com/yuri-tickets/el-paso-texas-don-haskins-center-2027-04-25-8-pm/concert/18507236",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447789,
         "url": "https://www.vividseats.com/yuri-tickets-el-paso-don-haskins-center-4-25-2027/production/7447789",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -587,7 +611,7 @@
         "event_id": "8214688",
         "url": "https://www.ticketnetwork.com/en/p/8214688",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -601,7 +625,14 @@
         "event_id": "107482426",
         "url": "https://www.stubhub.ie/yuri-el-paso-tickets-4-25-2027/event/107482426",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-el-paso-2704252000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -621,7 +652,8 @@
         "start": "2026-08-21T16:00:00Z",
         "end": "2027-04-19T04:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-el-paso-2704252000-tix"
   },
   {
     "id": "tm-yuri-2027-rosemont-vv1a7zkfkgkebchia",
@@ -654,14 +686,14 @@
         "event_id": 18507454,
         "url": "https://seatgeek.com/yuri-tickets/rosemont-illinois-rosemont-theatre-2027-05-01-8-pm/concert/18507454",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447793,
         "url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -675,7 +707,7 @@
         "event_id": "8214689",
         "url": "https://www.ticketnetwork.com/en/p/8214689",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -689,7 +721,14 @@
         "event_id": "107482427",
         "url": "https://www.stubhub.ie/yuri-rosemont-tickets-5-1-2027/event/107482427",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/yuri-rosemont-2705012000-tix",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -716,7 +755,8 @@
         "start": "2026-12-31T16:00:00Z",
         "end": "2027-01-04T04:00:00Z"
       }
-    ]
+    ],
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/yuri-rosemont-2705012000-tix"
   },
   {
     "id": "tm-yuri-2027-fairfax-1avfz_8gksqrgxk",
@@ -749,14 +789,14 @@
         "event_id": 18507332,
         "url": "https://seatgeek.com/yuri-tickets/fairfax-virginia-eaglebank-arena-2027-05-08-8-pm/concert/18507332",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447785,
         "url": "https://www.vividseats.com/yuri-tickets-fairfax-eaglebank-arena-5-8-2027/production/7447785",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -770,7 +810,7 @@
         "event_id": "8214690",
         "url": "https://www.ticketnetwork.com/en/p/8214690",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -826,14 +866,14 @@
         "event_id": 18507223,
         "url": "https://seatgeek.com/yuri-tickets/newark-new-jersey-prudential-center-2027-05-09-8-pm/concert/18507223",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7447787,
         "url": "https://www.vividseats.com/yuri-tickets-newark-prudential-center-5-9-2027/production/7447787",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -847,7 +887,7 @@
         "event_id": "8214691",
         "url": "https://www.ticketnetwork.com/en/p/8214691",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -861,7 +901,7 @@
         "event_id": "107482862",
         "url": "https://www.stubhub.ie/yuri-newark-tickets-5-9-2027/event/107482862",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

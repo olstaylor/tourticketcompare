@@ -280,7 +280,7 @@ for (const city of cities) {
   // Matched against mainHtml, so the byline marker is the anchor itself: "By "
   // and the name are separated by the opening tag in the raw HTML.
   const requiredCopy = [
-    ">TourTicketCompare</a>",
+    ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event in ${city.city}.`,
     "Upcoming dates",
     `Compare tickets for a ${city.city} concert`
@@ -339,7 +339,7 @@ for (const venue of venues) {
 
   // Same contract as the city loop above.
   for (const marker of [
-    ">TourTicketCompare</a>",
+    ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event at ${venue.venue}.`,
     "Upcoming dates",
     `Getting tickets at ${venue.venue}`
@@ -478,7 +478,10 @@ for (const sitemapPath of sitemapPaths) {
   const page = pages.get(sitemapPath);
   if (!page) problems.push(`sitemap: ${sitemapPath} is in the sitemap but not in the crawled route inventory`);
   else if (page.status !== 200) problems.push(`sitemap: ${sitemapPath} is in the sitemap but returns ${page.status}`);
-  else if (!page.indexable) problems.push(`sitemap: ${sitemapPath} is in the sitemap but renders noindex`);
+  // /concert-tickets-this-week is indexable only on a day when D1 has a date with two priced
+  // sellers. This offline crawl has no prices, so it renders the noindex empty state; the sitemap
+  // lists it while an indexable artist has a US show in the next 7 days (14-day test from 2026-12-22).
+  else if (!page.indexable && sitemapPath !== "/concert-tickets-this-week") problems.push(`sitemap: ${sitemapPath} is in the sitemap but renders noindex`);
 }
 for (const page of indexablePages) {
   if (!sitemapPaths.has(page.path)) {

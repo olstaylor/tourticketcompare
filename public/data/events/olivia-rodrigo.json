@@ -3039,7 +3039,7 @@
         "event_id": "107162474",
         "url": "https://www.stubhub.ie/olivia-rodrigo-las-vegas-tickets-12-20-2026/event/107162474",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-21",
         "availability_status": "listed"
       }
     },
@@ -3081,14 +3081,14 @@
         "event_id": 18211724,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-12-7-pm/concert/18211724",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969312,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-12-2027--concerts-pop/production/6969312",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3102,7 +3102,7 @@
         "event_id": "7921679",
         "url": "https://www.ticketnetwork.com/en/p/7921679",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3116,7 +3116,14 @@
         "event_id": "107165394",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-12-2027/event/107165394",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701121900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3138,7 +3145,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701121900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vv170z_agkmetj8b",
@@ -3170,14 +3178,14 @@
         "event_id": 18211726,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-13-7-pm/concert/18211726",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969314,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-13-2027--concerts-pop/production/6969314",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3191,7 +3199,7 @@
         "event_id": "7921680",
         "url": "https://www.ticketnetwork.com/en/p/7921680",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3205,7 +3213,14 @@
         "event_id": "107162475",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-13-2027/event/107162475",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701131900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3227,7 +3242,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701131900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vv170z_agkmikkku",
@@ -3259,14 +3275,14 @@
         "event_id": 18214730,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-16-7-pm/concert/18214730",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969316,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-16-2027--concerts-pop/production/6969316",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3280,7 +3296,7 @@
         "event_id": "7921681",
         "url": "https://www.ticketnetwork.com/en/p/7921681",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3294,7 +3310,14 @@
         "event_id": "107165395",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-16-2027/event/107165395",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701161900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3316,7 +3339,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701161900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vv170z_agkmijp45",
@@ -3348,14 +3372,14 @@
         "event_id": 18211731,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-17-7-pm/concert/18211731",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969318,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-17-2027--concerts-pop/production/6969318",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3369,7 +3393,7 @@
         "event_id": "7921682",
         "url": "https://www.ticketnetwork.com/en/p/7921682",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3383,7 +3407,14 @@
         "event_id": "107164280",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-17-2027/event/107164280",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701171900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3405,7 +3436,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701171900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mjrpr",
@@ -3437,14 +3469,14 @@
         "event_id": 18224991,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-20-7-pm/concert/18224991",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6998734,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-20-2027/production/6998734",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3458,7 +3490,7 @@
         "event_id": "7939456",
         "url": "https://www.ticketnetwork.com/en/p/7939456",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3472,7 +3504,14 @@
         "event_id": "107164682",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-20-2027/event/107164682",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3494,7 +3533,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701201900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mtrph",
@@ -3526,14 +3566,14 @@
         "event_id": 18224990,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-21-7-pm/concert/18224990",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6999304,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-21-2027/production/6999304",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3547,7 +3587,7 @@
         "event_id": "7940735",
         "url": "https://www.ticketnetwork.com/en/p/7940735",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3561,7 +3601,14 @@
         "event_id": "107162642",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-21-2027/event/107162642",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701211900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3583,7 +3630,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701211900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mirjo",
@@ -3615,14 +3663,14 @@
         "event_id": 18225825,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-24-7-pm/concert/18225825",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7000059,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-24-2027/production/7000059",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3636,7 +3684,7 @@
         "event_id": "7940980",
         "url": "https://www.ticketnetwork.com/en/p/7940980",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3650,7 +3698,14 @@
         "event_id": "107162643",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-24-2027/event/107162643",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3672,7 +3727,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701241900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mrtjd",
@@ -3704,14 +3760,14 @@
         "event_id": 18227093,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-25-7-pm/concert/18227093",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7003825,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-25-2027/production/7003825",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3725,7 +3781,7 @@
         "event_id": "7943084",
         "url": "https://www.ticketnetwork.com/en/p/7943084",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3739,7 +3795,14 @@
         "event_id": "107162644",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-25-2027/event/107162644",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701251900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3761,7 +3824,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701251900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mwte-",
@@ -3793,14 +3857,14 @@
         "event_id": 18230500,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-28-7-pm/concert/18230500",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7004868,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-28-2027--concerts-pop/production/7004868",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3814,7 +3878,7 @@
         "event_id": "7946756",
         "url": "https://www.ticketnetwork.com/en/p/7946756",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3828,7 +3892,14 @@
         "event_id": "107162645",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-28-2027/event/107162645",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3855,7 +3926,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701281900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-inglewood-vvg10z_13mzliq",
@@ -3887,14 +3959,14 @@
         "event_id": 18230501,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/inglewood-california-intuit-dome-2027-01-29-7-pm/concert/18230501",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7008068,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-inglewood-intuit-dome-1-29-2027/production/7008068",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3908,7 +3980,7 @@
         "event_id": "7946757",
         "url": "https://www.ticketnetwork.com/en/p/7946757",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3922,7 +3994,14 @@
         "event_id": "107165566",
         "url": "https://www.stubhub.ie/olivia-rodrigo-inglewood-tickets-1-29-2027/event/107165566",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701291900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -3949,7 +4028,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2701291900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1ayzk39gkdwvwfq",
@@ -3981,14 +4061,14 @@
         "event_id": 18211656,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-11-7-pm/concert/18211656",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969320,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-11-2027--concerts-pop/production/6969320",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4002,7 +4082,7 @@
         "event_id": "7921683",
         "url": "https://www.ticketnetwork.com/en/p/7921683",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4016,7 +4096,14 @@
         "event_id": "107164286",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-11-2027/event/107164286",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702111900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4031,7 +4118,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702111900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkv43gjn",
@@ -4063,14 +4151,14 @@
         "event_id": 18211659,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-12-7-pm/concert/18211659",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969322,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-12-2027--concerts-pop/production/6969322",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4084,7 +4172,7 @@
         "event_id": "7921684",
         "url": "https://www.ticketnetwork.com/en/p/7921684",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4098,7 +4186,14 @@
         "event_id": "107162482",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-12-2027/event/107162482",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702121900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4113,7 +4208,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702121900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkv44jjl",
@@ -4145,14 +4241,14 @@
         "event_id": 18211660,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-15-7-pm/concert/18211660",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969324,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-15-2027--concerts-pop/production/6969324",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4166,7 +4262,7 @@
         "event_id": "7921685",
         "url": "https://www.ticketnetwork.com/en/p/7921685",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4180,7 +4276,14 @@
         "event_id": "107164287",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-15-2027/event/107164287",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702151900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4195,7 +4298,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702151900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkv49hjs",
@@ -4227,14 +4331,14 @@
         "event_id": 18211657,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-16-7-pm/concert/18211657",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6969326,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-16-2027--concerts-pop/production/6969326",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4248,7 +4352,7 @@
         "event_id": "7921686",
         "url": "https://www.ticketnetwork.com/en/p/7921686",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4262,7 +4366,14 @@
         "event_id": "107162483",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-16-2027/event/107162483",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702161900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4277,7 +4388,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-the-unraveled-tour-2702161900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwvwpx",
@@ -4309,14 +4421,14 @@
         "event_id": 18224685,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-19-7-pm/concert/18224685",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6995575,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-19-2027/production/6995575",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4330,7 +4442,7 @@
         "event_id": "7939015",
         "url": "https://www.ticketnetwork.com/en/p/7939015",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4344,7 +4456,7 @@
         "event_id": "107164683",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-19-2027/event/107164683",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -4391,14 +4503,14 @@
         "event_id": 18224992,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-20-7-pm/concert/18224992",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6999663,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-20-2027/production/6999663",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4412,7 +4524,7 @@
         "event_id": "7940856",
         "url": "https://www.ticketnetwork.com/en/p/7940856",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4426,7 +4538,14 @@
         "event_id": "107164684",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-20-2027/event/107164684",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702201900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4441,7 +4560,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702201900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwkupi",
@@ -4473,14 +4593,14 @@
         "event_id": 18226585,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-23-7-pm/concert/18226585",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7002913,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-23-2027/production/7002913",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4494,7 +4614,7 @@
         "event_id": "7942121",
         "url": "https://www.ticketnetwork.com/en/p/7942121",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4508,7 +4628,14 @@
         "event_id": "107162646",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-23-2027/event/107162646",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702231900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4523,7 +4650,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702231900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwfupw",
@@ -4555,14 +4683,14 @@
         "event_id": 18226587,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-24-7-pm/concert/18226587",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7003286,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-24-2027/production/7003286",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4576,7 +4704,7 @@
         "event_id": "7942272",
         "url": "https://www.ticketnetwork.com/en/p/7942272",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4590,7 +4718,14 @@
         "event_id": "107162647",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-24-2027/event/107162647",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702241900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4605,7 +4740,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702241900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvw1wpg",
@@ -4637,14 +4773,14 @@
         "event_id": 18227138,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-27-7-pm/concert/18227138",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7004406,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-27-2027/production/7004406",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4658,7 +4794,7 @@
         "event_id": "7944931",
         "url": "https://www.ticketnetwork.com/en/p/7944931",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4672,7 +4808,14 @@
         "event_id": "107165567",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-27-2027/event/107165567",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702271900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4694,7 +4837,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702271900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-brooklyn-1adzz_agkvwuqpx",
@@ -4726,14 +4870,14 @@
         "event_id": 18229435,
         "url": "https://seatgeek.com/olivia-rodrigo-tickets/brooklyn-new-york-barclays-center-2027-02-28-7-pm/concert/18229435",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7007371,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-brooklyn-barclays-center-2-28-2027/production/7007371",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4747,7 +4891,7 @@
         "event_id": "7945595",
         "url": "https://www.ticketnetwork.com/en/p/7945595",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4761,7 +4905,14 @@
         "event_id": "107162648",
         "url": "https://www.stubhub.ie/olivia-rodrigo-brooklyn-tickets-2-28-2027/event/107162648",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
+      },
+      "ticombo": {
+        "event_id": null,
+        "url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702281900",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
         "availability_status": "listed"
       }
     },
@@ -4783,7 +4934,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 4,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/olivia-rodrigo-2702281900"
   },
   {
     "id": "tm-olivia-rodrigo-2027-amsterdam-z698xzbpz16vawas-e",
@@ -4836,7 +4988,7 @@
         "event_id": "7921730",
         "url": "https://www.ticketnetwork.com/en/p/7921730",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4850,7 +5002,7 @@
         "event_id": "107164337",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-amsterdam-ziggo-dome-23-3-2027/event/107164337",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -4917,7 +5069,7 @@
         "event_id": "7921731",
         "url": "https://www.ticketnetwork.com/en/p/7921731",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4931,7 +5083,7 @@
         "event_id": "107164338",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-amsterdam-ziggo-dome-24-3-2027/event/107164338",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -4998,7 +5150,7 @@
         "event_id": "7938168",
         "url": "https://www.ticketnetwork.com/en/p/7938168",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5012,7 +5164,7 @@
         "event_id": "107164440",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-amsterdam-ziggo-dome-27-3-2027/event/107164440",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -5079,7 +5231,7 @@
         "event_id": "7938169",
         "url": "https://www.ticketnetwork.com/en/p/7938169",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5093,7 +5245,7 @@
         "event_id": "107164441",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-amsterdam-ziggo-dome-28-3-2027/event/107164441",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -5160,7 +5312,7 @@
         "event_id": "7921732",
         "url": "https://www.ticketnetwork.com/en/p/7921732",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5174,7 +5326,7 @@
         "event_id": "107164313",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-munich-olympiahalle-munich-1-4-2027/event/107164313",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -5241,7 +5393,7 @@
         "event_id": "7921733",
         "url": "https://www.ticketnetwork.com/en/p/7921733",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5255,7 +5407,7 @@
         "event_id": "107164314",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-munich-olympiahalle-munich-2-4-2027/event/107164314",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -5308,7 +5460,7 @@
         "event_id": 6969351,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-5-2027--concerts-pop/production/6969351",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5322,14 +5474,14 @@
         "event_id": "107164278",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-5-4-2027/event/107164278",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7921734",
         "url": "https://www.ticketnetwork.com/en/p/7921734",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5392,7 +5544,7 @@
         "event_id": 6969354,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-6-2027--concerts-pop/production/6969354",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5406,14 +5558,14 @@
         "event_id": "107165391",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-6-4-2027/event/107165391",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7921735",
         "url": "https://www.ticketnetwork.com/en/p/7921735",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5476,7 +5628,7 @@
         "event_id": 6969356,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-8-2027--concerts-pop/production/6969356",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5490,14 +5642,14 @@
         "event_id": "107162472",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-8-4-2027/event/107162472",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7921736",
         "url": "https://www.ticketnetwork.com/en/p/7921736",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5560,7 +5712,7 @@
         "event_id": 6969358,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-9-2027--concerts-pop/production/6969358",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5574,14 +5726,14 @@
         "event_id": "107165392",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-9-4-2027/event/107165392",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7921737",
         "url": "https://www.ticketnetwork.com/en/p/7921737",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5644,7 +5796,7 @@
         "event_id": 6985270,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-12-2027--concerts-pop/production/6985270",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5658,14 +5810,14 @@
         "event_id": "107164439",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-12-4-2027/event/107164439",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7938197",
         "url": "https://www.ticketnetwork.com/en/p/7938197",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5728,7 +5880,7 @@
         "event_id": 6985274,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-14-2027--concerts-pop/production/6985274",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5742,14 +5894,14 @@
         "event_id": "107165474",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-14-4-2027/event/107165474",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7938198",
         "url": "https://www.ticketnetwork.com/en/p/7938198",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5812,7 +5964,7 @@
         "event_id": 6985497,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-15-2027--concerts-pop/production/6985497",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5826,14 +5978,14 @@
         "event_id": "107164448",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-15-4-2027/event/107164448",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7938199",
         "url": "https://www.ticketnetwork.com/en/p/7938199",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5896,7 +6048,7 @@
         "event_id": 6985492,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-19-2027--concerts-pop/production/6985492",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5910,14 +6062,14 @@
         "event_id": "107162545",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-19-4-2027/event/107162545",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7938200",
         "url": "https://www.ticketnetwork.com/en/p/7938200",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -5980,7 +6132,7 @@
         "event_id": 7003083,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-4-20-2027/production/7003083",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -5994,14 +6146,14 @@
         "event_id": "107164518",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-20-4-2027/event/107164518",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7942129",
         "url": "https://www.ticketnetwork.com/en/p/7942129",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6064,7 +6216,7 @@
         "event_id": 6969376,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-1-2027--concerts-pop/production/6969376",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6078,7 +6230,7 @@
         "event_id": "7921741",
         "url": "https://www.ticketnetwork.com/en/p/7921741",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6092,7 +6244,7 @@
         "event_id": "107165386",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-1-5-2027/event/107165386",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -6145,7 +6297,7 @@
         "event_id": 6969378,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-2-2027--concerts-pop/production/6969378",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6159,7 +6311,7 @@
         "event_id": "7921742",
         "url": "https://www.ticketnetwork.com/en/p/7921742",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6173,7 +6325,7 @@
         "event_id": "107164275",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-2-5-2027/event/107164275",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -6226,7 +6378,7 @@
         "event_id": 6985439,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-5-2027--concerts-pop/production/6985439",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6240,7 +6392,7 @@
         "event_id": "7938204",
         "url": "https://www.ticketnetwork.com/en/p/7938204",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6254,7 +6406,7 @@
         "event_id": "107164442",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-5-2027/event/107164442",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -6307,7 +6459,7 @@
         "event_id": 7001032,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-5-6-2027--concerts-pop/production/7001032",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6321,14 +6473,14 @@
         "event_id": "107165538",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-barcelona-palau-sant-jordi-6-5-2027/event/107165538",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8127307",
         "url": "https://www.ticketnetwork.com/en/p/8127307",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6388,7 +6540,7 @@
         "event_id": 7005996,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-5-9-2027/production/7005996",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6402,14 +6554,14 @@
         "event_id": "107165539",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-9-5-2027/event/107165539",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7944496",
         "url": "https://www.ticketnetwork.com/en/p/7944496",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -6472,7 +6624,7 @@
         "event_id": 7006033,
         "url": "https://www.vividseats.com/olivia-rodrigo-tickets-london-the-o2---london-5-10-2027/production/7006033",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -6486,14 +6638,14 @@
         "event_id": "107164542",
         "url": "https://www.stubhub.ie/olivia-rodrigo-tickets-london-the-o2-arena-10-5-2027/event/107164542",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "7944497",
         "url": "https://www.ticketnetwork.com/en/p/7944497",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

@@ -152,7 +152,7 @@ if (autoMerge) {
   let rebuilds = 0;
   let lastCheckMs = 0;
   const rebuildFits = () =>
-    !auditRebuildDeadlineMs || Date.now() - startedAt + lastCheckMs * 1.25 + 120_000 <= auditRebuildDeadlineMs;
+    !auditRebuildDeadlineMs || Date.now() - startedAt + lastCheckMs * 1.1 + 120_000 <= auditRebuildDeadlineMs;
   const rebuildOrWithhold = async (err) => {
     if (err.code !== "STALE_AUDIT" || rebuilds >= auditMaxRebuilds || !auditStampFiles.length) await withholdAudit(err);
     if (!rebuildFits()) {

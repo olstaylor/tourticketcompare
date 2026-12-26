@@ -101,6 +101,110 @@ export function renderAi(row, since) {
     `Sample sizes are small (${v} visitors, ${row.orders || 0} orders): treat as observed, not a rate or forecast. A visitor is one request key, not a person. Source capture began 14 Dec, so earlier AI visits may be undercounted.`, ""].join("\n");
 }
 
+// ---- Visitors, seller clicks and orders by page type and by source -----------
+// Existing data only. Visitors are visitor-days (one request key per UTC day) with
+// a page_view. Known crawlers are dropped at ingest, but the report may not read
+// user_agent, so unflagged automation can remain in visitor counts. Clicks are
+// page-backed redirects (bot redirects with no page view never enter).
+const SOURCE_BUCKETS = "'ai_assistant','organic_search','social','referral','paid','email'";
+const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", paid: "Paid", email: "Email", none: "Direct or unattributed", unknown: "No recorded visit (orders only)" };
+
+// Days confirmed as bot traffic are left out of the visitor and click tables.
+// Add a day only after checking it (the report cannot read user_agent).
+//   2026-12-22: 441 visitor-days against ~100 normally, mostly old or fake
+//   browsers (confirmed 23 Dec, see #2972).
+// Any other day above 3x the window median is only FLAGGED, never removed: a
+// press story or a big on-sale is a real surge we want to see.
+export const CONFIRMED_BOT_DAYS = ["2026-12-22"];
+export function buildDailyVisitorsQuery(since) {
+  assert.match(since, ISO_DAY);
+  return `SELECT substr(created_at, 1, 10) day, COUNT(DISTINCT request_key) visitor_days
+FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}' GROUP BY 1`;
+}
+
+export function spikeDays(rows, factor = 3) {
+  const v = rows.map((r) => Number(r.visitor_days || 0)).sort((a, b) => a - b);
+  if (v.length < 5) return [];
+  const mid = v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2;
+  return rows.filter((r) => Number(r.visitor_days || 0) > factor * mid).map((r) => r.day).sort();
+}
+
+const excludeSql = (days, col = "created_at") => {
+  for (const d of days) assert.match(d, ISO_DAY);
+  return days.length ? ` AND substr(${col}, 1, 10) NOT IN (${days.map((d) => `'${d}'`).join(", ")})` : "";
+};
+
+// Human clicks per visitor-day, the same page-backed filter as the funnel report.
+function clickDaysCte(since, exclude) {
+  return `clk AS (
+  SELECT request_key rk, substr(created_at, 1, 10) d, COUNT(*) clicks
+  FROM analytics_events WHERE ${humanRedirectSql().replace('AND seen.request_key IS NOT NULL)', `AND seen.request_key IS NOT NULL AND seen.created_at >= '${since}')`)} AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2)`;
+}
+
+// Visitor-days per page type with the clickers taken from the SAME visitor-days
+// (a visitor-day that viewed the type and clicked a seller that day), so a rate
+// can never exceed 100%. Seller clicks by the clicked button's page type come
+// from buildHumanClicksQuery and are shown beside it, not divided.
+export function buildVisitorsByTypeQuery(since, exclude = []) {
+  assert.match(since, ISO_DAY);
+  return `WITH vd AS (
+  SELECT COALESCE(page_type, 'other') pt, request_key rk, substr(created_at, 1, 10) d
+  FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2, 3),
+${clickDaysCte(since, exclude)}
+SELECT vd.pt page_type, COUNT(*) visitor_days, COUNT(clk.rk) clickers
+FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
+}
+
+// Source of a visitor-day = its FIRST labelled page view that day (a later visit
+// from another source cannot take over an earlier click).
+export function buildSourceFunnelQuery(since, exclude = []) {
+  assert.match(since, ISO_DAY);
+  return `WITH vd AS (
+  SELECT request_key rk, substr(created_at, 1, 10) d,
+    MIN(CASE WHEN acquisition_source IN (${SOURCE_BUCKETS}) THEN created_at || '|' || acquisition_source END) first_src
+  FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2),
+${clickDaysCte(since, exclude)}
+SELECT COALESCE(substr(vd.first_src, instr(vd.first_src, '|') + 1), 'none') src, COUNT(*) visitor_days, COUNT(clk.rk) clickers, COALESCE(SUM(clk.clicks), 0) clicks
+FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
+}
+
+// Bucket an order the same way as the visit sources above, from sourceOf() so
+// the paid/email campaign channels and the exact-hostname matching are shared.
+export function bucketOf(row) {
+  const label = sourceOf(row);
+  if (label === "paid" || label === "email" || label === "social" || label.startsWith("social ")) return label.split(" ")[0];
+  if (label === "unknown") return "unknown";
+  if (label === "direct or unattributed") return "none";
+  if (label.startsWith("AI assistant") || ["ChatGPT", "Perplexity", "Gemini", "Copilot", "Claude"].includes(label)) return "ai_assistant";
+  if (label.startsWith("search") || ["DuckDuckGo", "Bing", "Google", "Yahoo", "Ecosia"].includes(label)) return "organic_search";
+  return "referral";
+}
+
+const pct = (n, d) => (d ? `${((100 * n) / d).toFixed(1)}%` : "n/a");
+
+export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders, since, excluded = [], busy = []) {
+  const ok = orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED" && (!r.currency || r.currency === "GBP"));
+  const types = new Map();
+  const t = (k) => { if (!types.has(k)) types.set(k, { v: 0, cl: 0, c: 0, o: 0, g: 0 }); return types.get(k); };
+  for (const r of typeVisitors) { const x = t(r.page_type); x.v += Number(r.visitor_days || 0); x.cl += Number(r.clickers || 0); }
+  for (const r of typeClicks) t(r.page_type).c += Number(r.clicks || 0);
+  for (const o of ok) { const x = t(o.source_path ? classifyPageType(o.source_path) : "unknown"); x.o += 1; x.g += Number(o.payout || 0); }
+  const lines = ["", `### Performance by page type (from ${since}, observed only)`, "",
+    "| Page type | Visitor-days | Visitor-days that clicked a seller | Click rate | Seller clicks | Matched orders | Commission |", "|---|---|---|---|---|---|---|"];
+  for (const [k, x] of [...types.entries()].sort((a, b) => b[1].v - a[1].v)) lines.push(`| ${k} | ${x.v} | ${x.cl} | ${pct(x.cl, x.v)} | ${x.c} | ${x.o} | ${money(x.g)} |`);
+  const src = new Map();
+  const s = (k) => { if (!src.has(k)) src.set(k, { v: 0, cl: 0, c: 0, o: 0, g: 0 }); return src.get(k); };
+  for (const r of srcRows) { const x = s(r.src); x.v += Number(r.visitor_days || 0); x.cl += Number(r.clickers || 0); x.c += Number(r.clicks || 0); }
+  for (const o of ok) { const x = s(bucketOf(o)); x.o += 1; x.g += Number(o.payout || 0); }
+  lines.push("", `### Performance by traffic source (from ${since}, observed only)`, "",
+    "| Source | Visitor-days | Visitor-days that clicked a seller | Click rate | Seller clicks | Matched orders | Commission |", "|---|---|---|---|---|---|---|");
+  for (const [k, x] of [...src.entries()].sort((a, b) => b[1].v - a[1].v)) lines.push(`| ${SOURCE_LABEL[k] || k} | ${x.v} | ${x.cl} | ${pct(x.cl, x.v)} | ${x.c} | ${x.o} | ${money(x.g)} |`);
+  if (excluded.length) lines.push("", `Left out of the visitor and click columns above: ${excluded.join(", ")} (confirmed bot traffic). Commission columns still include every matched order.`);
+  if (busy.length) lines.push("", `Unusually busy days, still counted: ${busy.join(", ")} (more than 3x the window median visitor-days). Check whether this is a real surge or automation before reading the rates.`);
+  lines.push("", "A visitor-day is one anonymous visitor key on one UTC day, not a person. Known crawlers are dropped at ingest, but unflagged automation can remain in visitor counts, so click rates are a floor. Clicks are page-backed redirects only. Visitor-days are counted once per page type they viewed, so page-type rows add to more than the total; the click rate counts visitor-days of that page type that clicked a seller the same day, while seller clicks count the clicked button's own page type. A visitor-day takes the first labelled source it showed that day; orders take the source of the visit just before their click. Orders with no recorded visit sit in their own row. Source labels exist only from 14 Dec and many phone visitors carry no referrer, so \"Direct or unattributed\" is a catch-all. Commission is matched Impact orders (pending + approved); Ticombo sales are paid through Partnerize and are not included. Small samples: compare as observed, not as rates or forecasts.", "");
+  return lines.join("\n");
+}
+
 // ---- Fixed click-date cohort (--click-from / --click-to) -------------------
 // Membership is decided by the CLICK time only: human seller redirects (the same
 // page-backed filter as the funnel report) inside [from, to] UTC days. Orders are
@@ -311,6 +415,32 @@ function selfTest() {
     [{ attribution: "matched", state: "PENDING", payout: 5, source_path: "/artists/x" }, { attribution: "matched", state: "REVERSED", payout: 9, source_path: "/artists/x" }], "2026-12-01");
   assert.match(pt, /\| artist \| 10 \| 6 \| 1 \| £5\.00 \| £0\.50 \|/);
   assert.match(pt, /\| guide \| 4 \| 3 \| 0 \| £0\.00 \| £0\.00 \|/);
+  assert.throws(() => buildVisitorsByTypeQuery("x'; DROP"));
+  assert.throws(() => buildSourceFunnelQuery("x'; DROP"));
+  assert.match(buildSourceFunnelQuery("2026-12-01"), /seen\.created_at >= '2026-12-01'/);
+  assert.deepEqual(spikeDays([100, 95, 117, 98, 441, 99].map((n, i) => ({ day: `2026-12-${17 + i}`, visitor_days: n }))), ["2026-12-21"]);
+  assert.deepEqual(spikeDays([{ day: "a", visitor_days: 1 }]), []);
+  assert.match(buildVisitorsByTypeQuery("2026-12-01", ["2026-12-22"]), /NOT IN \('2026-12-22'\)/);
+  assert.match(buildSourceFunnelQuery("2026-12-01", ["2026-12-22"]), /NOT IN \('2026-12-22'\)[\s\S]*NOT IN \('2026-12-22'\)/);
+  assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", ["2026-12-22"]), /Left out of the visitor and click columns above: 2026-12-22 \(confirmed bot traffic\)/);
+  assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", [], ["2027-01-05"]), /Unusually busy days, still counted: 2027-01-05/);
+  assert.deepEqual(CONFIRMED_BOT_DAYS, ["2026-12-22"]);
+  assert.equal(bucketOf({ referrer: "https://chatgpt.com" }), "ai_assistant");
+  assert.equal(bucketOf({ referrer: "https://www.bing.com/" }), "organic_search");
+  assert.equal(bucketOf({ referrer: "https://notchatgpt.com" }), "referral");
+  assert.equal(bucketOf({ acquisition_source: "paid", referrer: "https://www.google.com" }), "paid");
+  assert.equal(bucketOf({ acquisition_source: "email" }), "email");
+  assert.equal(bucketOf({ acquisition_source: "social" }), "social");
+  assert.equal(bucketOf({}), "unknown");
+  assert.equal(bucketOf({ visit_landing: "/x" }), "none");
+  assert.match(buildVisitorsByTypeQuery("2026-12-01"), /vd\.rk AND clk\.d = vd\.d GROUP BY 1/);
+  assert.match(buildSourceFunnelQuery("2026-12-01"), /MIN\(CASE WHEN/);
+  assert.equal(bucketOf({ referrer: null, landing: "/x", visit_landing: null }), "unknown");
+  const pv = renderPerformanceViews([{ page_type: "artist", visitor_days: 200, clickers: 20 }], [{ page_type: "artist", clicks: 30, clickers: 25 }],
+    [{ src: "none", visitor_days: 150, clickers: 12, clicks: 18 }, { src: "ai_assistant", visitor_days: 50, clickers: 8, clicks: 12 }],
+    [{ attribution: "matched", state: "PENDING", payout: 5, source_path: "/artists/x", referrer: "https://chatgpt.com" }], "2026-12-01");
+  assert.match(pv, /\| artist \| 200 \| 20 \| 10\.0% \| 30 \| 1 \| £5\.00 \|/);
+  assert.match(pv, /\| AI assistant \| 50 \| 8 \| 16\.0% \| 12 \| 1 \| £5\.00 \|/);
   assert.throws(() => buildCohortTotalsQuery("2026-12-18", "2026-12-01"));
   assert.throws(() => buildCohortOrdersQuery("2026-12-01", "2026-12-17", "x'; DROP"));
   assert.match(buildCohortOrdersQuery("2026-12-01", "2026-12-17"), /created_at < date\('2026-12-17', '\+1 day'\)/);
@@ -342,18 +472,31 @@ async function main() {
   if (argv.includes("--self-test")) return selfTest();
   const arg = (n) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : null);
   const since = arg("--since") || "2026-12-01";
+  // Visitor/click/commission views by page type and source. Opt-in and NOT used by
+  // the scheduled workflow: this repo is public and Actions logs are public, so the
+  // detailed tables are run on demand and shown in private places only.
+  const perf = argv.includes("--performance");
   const cFrom = arg("--click-from"), cTo = arg("--click-to"), campaign = arg("--campaign");
   const review = arg("--review-date") || new Date().toISOString().slice(0, 10);
   assert.match(review, ISO_DAY);
   if ((cFrom || cTo) && !(cFrom && cTo)) throw new Error("--click-from and --click-to go together");
   if (campaign && !cFrom) throw new Error("--campaign needs --click-from and --click-to");
-  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }] });
+  const args = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildQuery(since) }, { sql: buildAiQuery(since) }, { sql: buildHumanClicksQuery(since) }, ...(perf ? [{ sql: buildDailyVisitorsQuery(since) }] : [])] });
   const { stdout } = await execFileAsync("npx", args, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 });
   const parsed = JSON.parse(stdout);
   if (!parsed[0] || parsed[0].success !== true) throw new Error("revenue query failed");
   if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
   if (!parsed[2] || parsed[2].success !== true) throw new Error("human clicks query failed");
   let md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since);
+  if (perf) {
+    if (!parsed[3] || parsed[3].success !== true) throw new Error("daily visitors query failed");
+    const excluded = CONFIRMED_BOT_DAYS.filter((d) => d >= since);
+    const busy = spikeDays(parsed[3].results).filter((d) => !excluded.includes(d));
+    const pArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildVisitorsByTypeQuery(since, excluded) }, { sql: buildSourceFunnelQuery(since, excluded) }, { sql: buildHumanClicksQuery(since).replace(" GROUP BY 1", `${excludeSql(excluded)} GROUP BY 1`) }] });
+    const pOut = JSON.parse((await execFileAsync("npx", pArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);
+    if (![0, 1, 2].every((i) => pOut[i] && pOut[i].success === true)) throw new Error("performance views query failed");
+    md += renderPerformanceViews(pOut[0].results, pOut[2].results, pOut[1].results, parsed[0].results, since, excluded, busy);
+  }
   if (cFrom) {
     const cArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildCohortTotalsQuery(cFrom, cTo, campaign) }, { sql: buildCohortOrdersQuery(cFrom, cTo, campaign) }, { sql: buildCohortUnmatchedQuery(cFrom, cTo) }] });
     const cOut = JSON.parse((await execFileAsync("npx", cArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);

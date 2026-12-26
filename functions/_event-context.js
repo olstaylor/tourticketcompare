@@ -14,6 +14,7 @@ import { venueSlug } from "./_venues.js";
 import { eventLifecycleHeld, eventPublishable, publicOnsalePending } from "./_route-indexability.js";
 import { normalizePresaleWindows } from "./_presales.js";
 import { ONSALE_MAX_HORIZON_DAYS } from "./_onsale-calendar.js";
+import { readableName } from "./_route-metadata.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 // Other artists at the same venue: dates within this many days either side.
@@ -46,8 +47,8 @@ function listableDate(event, now, nonPerformance) {
 }
 
 function sameTour(a, b) {
-  const left = trimmed(a?.tour_name).toLowerCase();
-  return Boolean(left) && left === trimmed(b?.tour_name).toLowerCase();
+  const left = readableName(a?.tour_name).toLowerCase();
+  return Boolean(left) && left === readableName(b?.tour_name).toLowerCase();
 }
 
 function byStart(a, b) {
@@ -72,7 +73,7 @@ export function deriveEventContext(events, event, options = {}) {
 
   // ── the artist's schedule ────────────────────────────────────────────────
   const artistDates = list.filter((candidate) => slugify(candidate?.artist_slug) === artistSlug && listableDate(candidate, now, nonPerformance)).sort(byStart);
-  const tourDates = trimmed(event?.tour_name) ? artistDates.filter((candidate) => sameTour(candidate, event)) : [];
+  const tourDates = readableName(event?.tour_name) ? artistDates.filter((candidate) => sameTour(candidate, event)) : [];
   // Name the tour only when this record carries it and at least one other
   // tracked date shares it; otherwise count the artist's whole schedule.
   const scope = tourDates.length >= 2 && tourDates.some((candidate) => trimmed(candidate.id) === id) ? tourDates : artistDates;

@@ -1,6 +1,6 @@
 import { fetchAllEvents } from "./_events-assets.js";
 import { showStartMs } from "./_upcoming.js";
-import { TRUST_ROUTES, GUIDE_ROUTES, canonicalOrigin } from "./_route-metadata.js";
+import { TRUST_ROUTES, GUIDE_ROUTES, canonicalOrigin, tourNameSpellings } from "./_route-metadata.js";
 import { deriveCities, citySlug } from "./_cities.js";
 import { deriveVenues } from "./_venues.js";
 import { deriveIndexableArtistCities } from "./_artist-cities.js";
@@ -182,7 +182,7 @@ export function artistFactsBySlug(events, now = Date.now()) {
     // day; otherwise an unresolved first or last show would shorten it.
     const localDates = rows.map(({ event }) => resolveEventLocalDate(event).iso);
     const allDatesResolved = localDates.every(Boolean);
-    const tours = [...new Set(rows.map(({ event }) => String(event.tour_name || "").trim()).filter(Boolean))];
+    const tours = [...tourNameSpellings(rows.map(({ event }) => event.tour_name)).values()];
     const nextOnsaleMs = rows
       .map(({ event }) => Date.parse(String(event.public_onsale_at || "").trim()))
       .filter((ms) => Number.isFinite(ms) && ms > now && ms - now <= ONSALE_LOOKAHEAD_DAYS * DAY_MS)

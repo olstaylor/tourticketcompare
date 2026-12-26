@@ -194,9 +194,51 @@ export function yearRangeLabel(years) {
 }
 
 /**
+ * A source name fit to show, or "" when letters were lost on the way: some
+ * Ticketmaster titles arrive as "Man??" or "Norte??a". The stored record keeps
+ * the source's text and the right spelling is never guessed.
+ *
+ * @param {unknown} value
+ * @returns {string}
+ */
+export function readableName(value) {
+  const name = String(value ?? "").trim();
+  return name.includes("??") ? "" : name;
+}
+
+/**
+ * Tour names that differ only in capitals or spacing are one tour ("AFANDI
+ * World Tour", "AFANDI WORLD TOUR"). Maps each to the spelling to show: one
+ * that is not all capitals where a source has it, then the most used.
+ *
+ * @param {Array<unknown>} tourNames
+ * @returns {Map<string, string>} tourNameKey -> spelling.
+ */
+export function tourNameSpellings(tourNames) {
+  const counts = new Map();
+  for (const value of tourNames) {
+    const name = readableName(value);
+    if (name) counts.set(name, (counts.get(name) || 0) + 1);
+  }
+  const shouted = (name) => name === name.toUpperCase();
+  const ranked = [...counts].sort(([a, x], [b, y]) => Number(shouted(a)) - Number(shouted(b)) || y - x);
+  const spellings = new Map();
+  for (const [name] of ranked) {
+    const key = tourNameKey(name);
+    if (!spellings.has(key)) spellings.set(key, name);
+  }
+  return spellings;
+}
+
+/** @param {unknown} value */
+export function tourNameKey(value) {
+  return readableName(value).toLowerCase().replace(/\s+/g, " ");
+}
+
+/**
  * The one tour name an artist's upcoming dates share, or "" when there is no
  * single answer. A name counts only when it is the sole distinct non-empty
- * `tour_name` on the board and covers at least half of the upcoming dates, so
+ * `tour_name` on the board (capitals and spacing aside) and covers at least half of the upcoming dates, so
  * a title never names a tour most of the listed dates are not part of, and a
  * board mixing two tours names neither. Never inferred: `tour_name` is blank
  * unless a verified source set it.
@@ -205,11 +247,11 @@ export function yearRangeLabel(years) {
  * @returns {string}
  */
 export function artistTourLabel(tourNames) {
-  const names = (Array.isArray(tourNames) ? tourNames : []).map((name) => String(name ?? "").trim());
+  const names = (Array.isArray(tourNames) ? tourNames : []).map(readableName);
   const named = names.filter(Boolean);
-  const distinct = [...new Set(named)];
-  if (distinct.length !== 1 || named.length * 2 < names.length) return "";
-  return distinct[0];
+  const spellings = tourNameSpellings(named);
+  if (spellings.size !== 1 || named.length * 2 < names.length) return "";
+  return [...spellings.values()][0];
 }
 
 /**
@@ -297,7 +339,7 @@ export const TRUST_ROUTES = {
     description:
       "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.",
     indexable: true,
-    lastmod: "2026-12-22"
+    lastmod: "2026-12-26"
   },
   "/compare-concert-ticket-prices": {
     title: "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
@@ -313,7 +355,7 @@ export const TRUST_ROUTES = {
       "Browse major artist pages with verified ticket links where available and practical buying guidance on what to check before checkout.",
     indexable: true,
     breadcrumb: [{ name: "Artists", path: "/artists" }],
-    lastmod: "2026-12-22"
+    lastmod: "2026-12-26"
   },
   "/guides": {
     title: "Concert Ticket Buying Guides | Tour Ticket Compare",
@@ -330,7 +372,7 @@ export const TRUST_ROUTES = {
     indexable: true,
     faq: true,
     breadcrumb: [{ name: "How it works", path: "/how-it-works" }],
-    lastmod: "2026-11-21"
+    lastmod: "2026-12-26"
   },
   "/currency-converter": {
     title: "Currency Converter for Concert Tickets | Tour Ticket Compare",
@@ -383,7 +425,7 @@ export const TRUST_ROUTES = {
       "The editorial rules Tour Ticket Compare follows before publishing artist facts, tour pages, provider links, prices, or availability.",
     indexable: true,
     breadcrumb: [{ name: "Editorial policy", path: "/editorial-policy" }],
-    lastmod: "2026-09-24"
+    lastmod: "2026-12-26"
   },
   "/affiliate-disclosure": {
     title: "Affiliate Disclosure | Tour Ticket Compare",

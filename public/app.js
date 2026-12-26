@@ -1150,7 +1150,7 @@ function renderSearchResultItem(type, data) {
     const place = [data.city, data.country].filter(Boolean).join(", ");
     const loc = [place, data.venue].filter(Boolean).join(" · ");
     nameEl.textContent = displayEventName(data.event_name) || data.artist_name || "Show";
-    desc.textContent = [dateStr, loc, data.tour_name].filter(Boolean).join(" — ");
+    desc.textContent = [dateStr, loc, readableName(data.tour_name)].filter(Boolean).join(" — ");
     const eventCtaCandidates = [
       {
         provider: "seatgeek",
@@ -1721,9 +1721,16 @@ function renderShowDateBadge(show) {
   return badge;
 }
 
+// Display-only: a name whose letters arrived as "??" is not shown (readableName
+// in functions/_route-metadata.js).
+function readableName(value) {
+  const name = String(value || "").trim();
+  return name.includes("??") ? "" : name;
+}
+
 // Display-only: drop a leading "SOLD OUT!"/"Rescheduled" label from the source title.
 function displayEventName(value) {
-  const raw = String(value || "").trim();
+  const raw = readableName(value);
   return raw.replace(/^\s*(?:sold[\s-]*out|rescheduled)\s*[!:|\u2013\u2014-]+\s*/i, "").trim() || raw;
 }
 
@@ -4026,7 +4033,7 @@ function renderGeneralFaq() {
   [
     ["Is Tour Ticket Compare official?", "No. Tour Ticket Compare is independent and unofficial."],
     ["Does the site sell tickets directly?", "No. Ticket buying happens on the external provider site."],
-    ["Why are some ticket buttons missing?", "Ticket buttons are hidden until the destination can be verified."],
+    ["Why are some ticket buttons missing?", "A ticket button appears once a ticket site's page has been matched to the show by artist, venue and date."],
     ["Can final prices change?", "Yes. External ticketing sites set their own prices, fees, availability, and checkout terms."]
   ].forEach(([question, answer]) => {
     const details = document.createElement("details");
@@ -4370,8 +4377,8 @@ function renderSimplePage(type) {
       createList(
         [
           "Artist pages for major tours, with summaries drawn from confirmed public sources.",
-          "Links to artist pages on official ticketing sites, once they've been followed and confirmed.",
-          "Links for a specific date, once the date, the venue, and where the link lands have been checked.",
+          "Links to artist pages on ticket sites, once they've been matched to the artist.",
+          "Links for a specific date, once the artist, venue and date match the ticket site's own event data.",
           "Current prices from ticket sites for that same show, each labelled with the provider and the time it was captured — and one is only called lower when there are fresh figures for both.",
           "Guides on fees, resale, delivery timing, and what to look at before you pay."
         ],
@@ -4385,7 +4392,7 @@ function renderSimplePage(type) {
     text(
       whatWeVerify,
       "p",
-      "The artist has to be verified, the destination has to be a configured and checked link, and the link has to pass the site's outbound safety checks. For a specific date, there also has to be an event record with a confirmed date, venue, and artist. Where none of that exists, you get an honest empty state instead of a button."
+      "The artist has to be verified, the link has to be matched to that artist or show, and the link has to pass the site's outbound safety checks. For a specific date, there also has to be an event record with a confirmed date, venue, and artist. Where none of that exists, you get an honest empty state instead of a button."
     );
 
     const whatWeDont = document.createElement("section");

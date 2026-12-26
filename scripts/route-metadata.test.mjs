@@ -18,6 +18,8 @@ import {
   withoutParentheticalQualifier,
   artistPageTitle,
   artistTourLabel,
+  readableName,
+  tourNameSpellings,
   eventLocalYear,
   yearRangeLabel
 } from "../functions/_route-metadata.js";
@@ -202,6 +204,12 @@ assert(artistTourLabel(["The Romantic Tour", "", ""]) === "", "a name on under h
 assert(artistTourLabel(["The Romantic Tour", ""]) === "The Romantic Tour", "exactly half the dates is enough");
 assert(artistTourLabel(["Tour A", "Tour B"]) === "", "two tours on one board name neither");
 assert(artistTourLabel([" Tour A ", "Tour A", null]) === "Tour A", "names are trimmed before comparing");
+assert(artistTourLabel(["AFANDI WORLD TOUR", "AFANDI WORLD TOUR", "AFANDI World Tour"]) === "AFANDI World Tour", "capitals alone do not make two tours, and the all-capitals spelling gives way");
+assert(artistTourLabel(["The Ugly Tour", "The Ugly Tour", "The UGLY  Tour"]) === "The Ugly Tour", "the most used spelling is shown");
+assert(artistTourLabel(["3.0 TOUR"]) === "3.0 TOUR", "an all-capitals name is kept when it is the only spelling");
+assert(tourNameSpellings(["Tour A", "TOUR A", "Tour B", ""]).size === 2, "different tours stay separate");
+assert(readableName("Norte??a US Tour 2027") === "" && readableName(" Radio!! Radio!! Tour ") === "Radio!! Radio!! Tour" && readableName("Ready?") === "Ready?", "a name that lost its letters is not shown; ordinary punctuation is");
+assert(artistTourLabel(["Norte??a US Tour 2027"]) === "", "a garbled tour name never reaches a title");
 assert(artistTourLabel([]) === "" && artistTourLabel(undefined) === "", "no dates, no tour");
 
 const olivia = { name: "Olivia Rodrigo", seo_title: "Olivia Rodrigo Tickets & Tour Dates | Tour Ticket Compare" };

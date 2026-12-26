@@ -204,6 +204,17 @@ const lane = (overrides = {}) => ({
   check(otherCurrency.backedByHistory === false, "rows in another currency do not count as history");
 }
 
+// ── fees: StubHub's recorded price is before fees, the others' include them ──
+{
+  const stubhub = lane({ provider: "stubhub-international", name: "StubHub International", price: 130 });
+  const seen = (rows) => (l) => ({ carryIn: null, windowMin: rows[l.provider] ? { price: rows[l.provider], currency: "USD", observedAt: daysAgo(5) } : null });
+  const vivid = lane({ price: 120 });
+  check(deriveEventPriceLow([vivid, stubhub], seen({ "vivid-seats": 110, "stubhub-international": 100 })).provider === "vivid-seats", "a StubHub low that is higher once fees are allowed for is not the low");
+  check(deriveEventPriceLow([vivid, stubhub], seen({ "vivid-seats": 110, "stubhub-international": 80 })).provider === "stubhub-international", "a StubHub low that is lower even with fees still counts");
+  const unknown = lane({ provider: "ticket-liquidator", name: "Ticket Liquidator", price: 120 });
+  check(deriveEventPriceLow([unknown, stubhub], seen({ "ticket-liquidator": 100, "stubhub-international": 100 })) === null, "no low is stated when it would depend on a seller's unknown fees");
+}
+
 // ── the reader: window boundary, pairing and batching ────────────────────────
 {
   const calls = [];
@@ -242,24 +253,18 @@ const lane = (overrides = {}) => ({
   const boundaries = boundedCall.bindings.filter((value) => value === expected);
   check(boundaries.length === 1 && carryCall.bindings.at(-1) === expected, `both ranges reuse the ${PRICE_LOW_WINDOW_DAYS}-day boundary`);
 
-  // Provider and source are bound as pairs in independent event/lane branches:
-  // this keeps every history lookup exact and never admits another source for
-  // the same provider. The predecessor arm must stop at two rows; a full
-  // retained-history scan would defeat the purpose of this reader.
+  // Provider and source travel as pairs in one list of wanted series, so a
+  // lookup never admits another source for the same provider.
   check(
-    (boundedCall.sql.match(/event_id = \?\d+ AND provider = \?\d+ AND source = \?\d+/g) || []).length === lanes.length * 2 * 2,
-    "each event/lane arm constrains event, provider and source together"
+    /h\.event_id = w\.event_id AND h\.provider = w\.provider AND h\.source = w\.source/.test(boundedCall.sql),
+    "each lookup constrains event, provider and source together"
   );
-  check((boundedCall.sql.match(/DESC LIMIT 1/g) || []).length === lanes.length * 2, "each window series reads one predecessor for context");
-  check((carryCall.sql.match(/ASC LIMIT 1/g) || []).length === lanes.length * 2, "each carry-in series reads one successor for context");
-  check(
-    boundedCall.bindings.includes("vividseats_impact_marketplace_api") &&
-      boundedCall.bindings.includes("ticketnetwork_impact_marketplace_api"),
-    "the approved source of each lane is bound"
-  );
-  check(
-    boundedCall.bindings.filter((value) => value === "e1").length === 1,
-    "each event binding is reused across all its range and neighbour lookups"
+  check((boundedCall.sql.match(/DESC LIMIT 1/g) || []).length === 1, "each window series reads one predecessor for context");
+  check((carryCall.sql.match(/ASC LIMIT 1/g) || []).length === 1, "each carry-in series reads one successor for context");
+  assert.deepEqual(
+    JSON.parse(boundedCall.bindings[0]),
+    ["e1", "e2"].flatMap((id) => lanes.map((lane) => [id, lane.dbKey, lane.approvedSource])),
+    "every event is paired with every lane and its approved source"
   );
   check(/LAG\(low_price\)/.test(boundedCall.sql) && /LEAD\(low_price\)/.test(boundedCall.sql), "the spike guard still sees both neighbours");
 }
@@ -277,8 +282,9 @@ const lane = (overrides = {}) => ({
   check(statements === 6, `120 ids cost six bounded statements (was ${statements})`);
 }
 {
-  // Reused numbered bindings keep the established five-lane batching budget,
-  // despite the extra boundary context arm for every exact event/lane series.
+  // D1 refuses a compound SELECT of more than five terms; Node's SQLite allows
+  // 500, so only this check catches it. The recorded low was missing from every
+  // page because five lanes made ten terms for a single date.
   const calls = [];
   const db = {
     prepare(sql) {
@@ -291,9 +297,9 @@ const lane = (overrides = {}) => ({
   };
   const lanes = Array.from({ length: 5 }, (_, i) => ({ dbKey: `lane-${i}`, approvedSource: `source-${i}` }));
   await fetchEventPriceLowSeries(db, Array.from({ length: 50 }, (_, i) => `e${i}`), lanes, { now: NOW });
-  check(calls.length === 10, `five lanes split 50 ids into five chunks (was ${calls.length / 2})`);
-  check(calls.every((call) => call.bindings.length <= 61), "multi-lane statements stay within the established binding budget");
-  check(calls.every((call) => Buffer.byteLength(call.sql) < 100000), "all statements fit D1's SQL length limit");
+  check(calls.length === 2, `five lanes and 50 ids fit one chunk (was ${calls.length / 2})`);
+  check(calls.every((call) => (call.sql.match(/\bUNION\b/g) || []).length + 1 <= 5), "statements stay within D1's five-term compound SELECT limit");
+  check(calls.every((call) => call.bindings.length === 2 && Buffer.byteLength(call.sql) < 100000), "statements fit D1's binding and SQL length limits");
 }
 {
   let active = 0;
@@ -306,7 +312,7 @@ const lane = (overrides = {}) => ({
     return { results: [] };
   } }; } };
   const lanes = Array.from({ length: 5 }, (_, i) => ({ dbKey: `lane-${i}`, approvedSource: `source-${i}` }));
-  await fetchEventPriceLowSeries(db, Array.from({ length: 50 }, (_, i) => `e${i}`), lanes, { now: NOW });
+  await fetchEventPriceLowSeries(db, Array.from({ length: 100 }, (_, i) => `e${i}`), lanes, { now: NOW });
   check(maximum === 4, "bounded concurrency runs two chunks together and leaves two D1 connections for other reads");
 }
 {

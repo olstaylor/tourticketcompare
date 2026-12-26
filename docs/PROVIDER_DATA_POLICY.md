@@ -160,7 +160,7 @@ No inventory/scarcity claim, final-price claim, scraping, cross-provider event g
 
 ## AI assistant lookup (on for a trial)
 
-`/api/mcp` (`functions/_ai-app.js`, `functions/api/mcp.js`) is a read-only lookup for AI assistants: a few big tours, each date's listed price from StubHub International, TicketNetwork and Vivid Seats, and links to our own pages. It is on for a trial from 2026-12-26 (owner approval); set `AI_APP_ENABLED` to `"false"` and it answers 404.
+`/api/mcp` (`functions/_ai-app.js`, `functions/api/mcp.js`) is a read-only lookup for AI assistants: any artist with a live artist page, each date's listed price from StubHub International, TicketNetwork and Vivid Seats, and links to our own pages. It is on for a trial from 2026-12-26 (owner approval); set `AI_APP_ENABLED` to `"false"` and it answers 404.
 
 **Permission, owner-confirmed 2026-12-26.**
 

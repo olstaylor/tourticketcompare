@@ -107,7 +107,7 @@ export function renderAi(row, since) {
 // user_agent, so unflagged automation can remain in visitor counts. Clicks are
 // page-backed redirects (bot redirects with no page view never enter).
 const SOURCE_BUCKETS = "'ai_assistant','organic_search','social','referral','paid','email'";
-const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", paid: "Paid", email: "Email", none: "Direct or unattributed" };
+const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", paid: "Paid", email: "Email", none: "Direct or unattributed", unknown: "No recorded visit (orders only)" };
 
 // Days confirmed as bot traffic are left out of the visitor and click tables.
 // Add a day only after checking it (the report cannot read user_agent).
@@ -134,21 +134,37 @@ const excludeSql = (days, col = "created_at") => {
   return days.length ? ` AND substr(${col}, 1, 10) NOT IN (${days.map((d) => `'${d}'`).join(", ")})` : "";
 };
 
-export function buildVisitorsByTypeQuery(since, exclude = []) {
-  assert.match(since, ISO_DAY);
-  return `SELECT COALESCE(page_type, 'other') page_type, COUNT(DISTINCT request_key || '|' || substr(created_at, 1, 10)) visitor_days
-FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1`;
+// Human clicks per visitor-day, the same page-backed filter as the funnel report.
+function clickDaysCte(since, exclude) {
+  return `clk AS (
+  SELECT request_key rk, substr(created_at, 1, 10) d, COUNT(*) clicks
+  FROM analytics_events WHERE ${humanRedirectSql().replace('AND seen.request_key IS NOT NULL)', `AND seen.request_key IS NOT NULL AND seen.created_at >= '${since}')`)} AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2)`;
 }
 
+// Visitor-days per page type with the clickers taken from the SAME visitor-days
+// (a visitor-day that viewed the type and clicked a seller that day), so a rate
+// can never exceed 100%. Seller clicks by the clicked button's page type come
+// from buildHumanClicksQuery and are shown beside it, not divided.
+export function buildVisitorsByTypeQuery(since, exclude = []) {
+  assert.match(since, ISO_DAY);
+  return `WITH vd AS (
+  SELECT COALESCE(page_type, 'other') pt, request_key rk, substr(created_at, 1, 10) d
+  FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2, 3),
+${clickDaysCte(since, exclude)}
+SELECT vd.pt page_type, COUNT(*) visitor_days, COUNT(clk.rk) clickers
+FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
+}
+
+// Source of a visitor-day = its FIRST labelled page view that day (a later visit
+// from another source cannot take over an earlier click).
 export function buildSourceFunnelQuery(since, exclude = []) {
   assert.match(since, ISO_DAY);
   return `WITH vd AS (
-  SELECT request_key rk, substr(created_at, 1, 10) d, MAX(CASE WHEN acquisition_source IN (${SOURCE_BUCKETS}) THEN acquisition_source END) src
+  SELECT request_key rk, substr(created_at, 1, 10) d,
+    MIN(CASE WHEN acquisition_source IN (${SOURCE_BUCKETS}) THEN created_at || '|' || acquisition_source END) first_src
   FROM analytics_events WHERE event_name = 'page_view' AND request_key IS NOT NULL AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2),
-clk AS (
-  SELECT request_key rk, substr(created_at, 1, 10) d, COUNT(*) clicks
-  FROM analytics_events WHERE ${humanRedirectSql().replace('AND seen.request_key IS NOT NULL)', `AND seen.request_key IS NOT NULL AND seen.created_at >= '${since}')`)} AND created_at >= '${since}'${excludeSql(exclude)} GROUP BY 1, 2)
-SELECT COALESCE(vd.src, 'none') src, COUNT(*) visitor_days, COUNT(clk.rk) clickers, COALESCE(SUM(clk.clicks), 0) clicks
+${clickDaysCte(since, exclude)}
+SELECT COALESCE(substr(vd.first_src, instr(vd.first_src, '|') + 1), 'none') src, COUNT(*) visitor_days, COUNT(clk.rk) clickers, COALESCE(SUM(clk.clicks), 0) clicks
 FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
 }
 
@@ -157,7 +173,8 @@ FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
 export function bucketOf(row) {
   const label = sourceOf(row);
   if (label === "paid" || label === "email" || label === "social" || label.startsWith("social ")) return label.split(" ")[0];
-  if (label === "unknown" || label === "direct or unattributed") return "none";
+  if (label === "unknown") return "unknown";
+  if (label === "direct or unattributed") return "none";
   if (label.startsWith("AI assistant") || ["ChatGPT", "Perplexity", "Gemini", "Copilot", "Claude"].includes(label)) return "ai_assistant";
   if (label.startsWith("search") || ["DuckDuckGo", "Bing", "Google", "Yahoo", "Ecosia"].includes(label)) return "organic_search";
   return "referral";
@@ -169,8 +186,8 @@ export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders
   const ok = orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED" && (!r.currency || r.currency === "GBP"));
   const types = new Map();
   const t = (k) => { if (!types.has(k)) types.set(k, { v: 0, cl: 0, c: 0, o: 0, g: 0 }); return types.get(k); };
-  for (const r of typeVisitors) t(r.page_type).v += Number(r.visitor_days || 0);
-  for (const r of typeClicks) { const x = t(r.page_type); x.cl += Number(r.clickers || 0); x.c += Number(r.clicks || 0); }
+  for (const r of typeVisitors) { const x = t(r.page_type); x.v += Number(r.visitor_days || 0); x.cl += Number(r.clickers || 0); }
+  for (const r of typeClicks) t(r.page_type).c += Number(r.clicks || 0);
   for (const o of ok) { const x = t(o.source_path ? classifyPageType(o.source_path) : "unknown"); x.o += 1; x.g += Number(o.payout || 0); }
   const lines = ["", `### Performance by page type (from ${since}, observed only)`, "",
     "| Page type | Visitor-days | Visitor-days that clicked a seller | Click rate | Seller clicks | Matched orders | Commission |", "|---|---|---|---|---|---|---|"];
@@ -184,7 +201,7 @@ export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders
   for (const [k, x] of [...src.entries()].sort((a, b) => b[1].v - a[1].v)) lines.push(`| ${SOURCE_LABEL[k] || k} | ${x.v} | ${x.cl} | ${pct(x.cl, x.v)} | ${x.c} | ${x.o} | ${money(x.g)} |`);
   if (excluded.length) lines.push("", `Left out of the visitor and click columns above: ${excluded.join(", ")} (confirmed bot traffic). Commission columns still include every matched order.`);
   if (busy.length) lines.push("", `Unusually busy days, still counted: ${busy.join(", ")} (more than 3x the window median visitor-days). Check whether this is a real surge or automation before reading the rates.`);
-  lines.push("", "A visitor-day is one anonymous visitor key on one UTC day, not a person. Known crawlers are dropped at ingest, but unflagged automation can remain in visitor counts, so click rates are a floor. Clicks are page-backed redirects only. Visitor-days are counted once per page type they viewed, so page-type rows add to more than the total. Source labels exist only from 14 Dec and many phone visitors carry no referrer, so \"Direct or unattributed\" is a catch-all. Commission is matched Impact orders (pending + approved); Ticombo sales are paid through Partnerize and are not included. Small samples: compare as observed, not as rates or forecasts.", "");
+  lines.push("", "A visitor-day is one anonymous visitor key on one UTC day, not a person. Known crawlers are dropped at ingest, but unflagged automation can remain in visitor counts, so click rates are a floor. Clicks are page-backed redirects only. Visitor-days are counted once per page type they viewed, so page-type rows add to more than the total; the click rate counts visitor-days of that page type that clicked a seller the same day, while seller clicks count the clicked button's own page type. A visitor-day takes the first labelled source it showed that day; orders take the source of the visit just before their click. Orders with no recorded visit sit in their own row. Source labels exist only from 14 Dec and many phone visitors carry no referrer, so \"Direct or unattributed\" is a catch-all. Commission is matched Impact orders (pending + approved); Ticombo sales are paid through Partnerize and are not included. Small samples: compare as observed, not as rates or forecasts.", "");
   return lines.join("\n");
 }
 
@@ -414,8 +431,12 @@ function selfTest() {
   assert.equal(bucketOf({ acquisition_source: "paid", referrer: "https://www.google.com" }), "paid");
   assert.equal(bucketOf({ acquisition_source: "email" }), "email");
   assert.equal(bucketOf({ acquisition_source: "social" }), "social");
-  assert.equal(bucketOf({}), "none");
-  const pv = renderPerformanceViews([{ page_type: "artist", visitor_days: 200 }], [{ page_type: "artist", clicks: 30, clickers: 20 }],
+  assert.equal(bucketOf({}), "unknown");
+  assert.equal(bucketOf({ visit_landing: "/x" }), "none");
+  assert.match(buildVisitorsByTypeQuery("2026-12-01"), /vd\.rk AND clk\.d = vd\.d GROUP BY 1/);
+  assert.match(buildSourceFunnelQuery("2026-12-01"), /MIN\(CASE WHEN/);
+  assert.equal(bucketOf({ referrer: null, landing: "/x", visit_landing: null }), "unknown");
+  const pv = renderPerformanceViews([{ page_type: "artist", visitor_days: 200, clickers: 20 }], [{ page_type: "artist", clicks: 30, clickers: 25 }],
     [{ src: "none", visitor_days: 150, clickers: 12, clicks: 18 }, { src: "ai_assistant", visitor_days: 50, clickers: 8, clicks: 12 }],
     [{ attribution: "matched", state: "PENDING", payout: 5, source_path: "/artists/x", referrer: "https://chatgpt.com" }], "2026-12-01");
   assert.match(pv, /\| artist \| 200 \| 20 \| 10\.0% \| 30 \| 1 \| £5\.00 \|/);

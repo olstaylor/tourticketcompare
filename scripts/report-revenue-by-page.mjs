@@ -109,9 +109,13 @@ export function renderAi(row, since) {
 const SOURCE_BUCKETS = "'ai_assistant','organic_search','social','referral'";
 const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", none: "Direct or unattributed" };
 
-// Spike days: a day whose visitor-days exceed 3x the window median is mostly
-// automation (22 Dec 2026: 441 against ~100). The report cannot read user_agent,
-// so such days are left out of the visitor/click tables and named in the footnote.
+// Days confirmed as bot traffic are left out of the visitor and click tables.
+// Add a day only after checking it (the report cannot read user_agent).
+//   2026-12-22: 441 visitor-days against ~100 normally, mostly old or fake
+//   browsers (confirmed 23 Dec, see #2972).
+// Any other day above 3x the window median is only FLAGGED, never removed: a
+// press story or a big on-sale is a real surge we want to see.
+export const CONFIRMED_BOT_DAYS = ["2026-12-22"];
 export function buildDailyVisitorsQuery(since) {
   assert.match(since, ISO_DAY);
   return `SELECT substr(created_at, 1, 10) day, COUNT(DISTINCT request_key) visitor_days
@@ -159,7 +163,7 @@ export function bucketOf(row) {
 
 const pct = (n, d) => (d ? `${((100 * n) / d).toFixed(1)}%` : "n/a");
 
-export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders, since, excluded = []) {
+export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders, since, excluded = [], busy = []) {
   const ok = orders.filter((r) => r.attribution === "matched" && r.state !== "REVERSED" && (!r.currency || r.currency === "GBP"));
   const types = new Map();
   const t = (k) => { if (!types.has(k)) types.set(k, { v: 0, cl: 0, c: 0, o: 0, g: 0 }); return types.get(k); };
@@ -176,7 +180,8 @@ export function renderPerformanceViews(typeVisitors, typeClicks, srcRows, orders
   lines.push("", `### Performance by traffic source (from ${since}, observed only)`, "",
     "| Source | Visitor-days | Visitor-days that clicked a seller | Click rate | Seller clicks | Matched orders | Commission |", "|---|---|---|---|---|---|---|");
   for (const [k, x] of [...src.entries()].sort((a, b) => b[1].v - a[1].v)) lines.push(`| ${SOURCE_LABEL[k] || k} | ${x.v} | ${x.cl} | ${pct(x.cl, x.v)} | ${x.c} | ${x.o} | ${money(x.g)} |`);
-  if (excluded.length) lines.push("", `Left out of the visitor and click columns above: ${excluded.join(", ")} (visitor-days more than 3x the window median, mostly automation). Commission columns still include every matched order.`);
+  if (excluded.length) lines.push("", `Left out of the visitor and click columns above: ${excluded.join(", ")} (confirmed bot traffic). Commission columns still include every matched order.`);
+  if (busy.length) lines.push("", `Unusually busy days, still counted: ${busy.join(", ")} (more than 3x the window median visitor-days). Check whether this is a real surge or automation before reading the rates.`);
   lines.push("", "A visitor-day is one anonymous visitor key on one UTC day, not a person. Known crawlers are dropped at ingest, but unflagged automation can remain in visitor counts, so click rates are a floor. Clicks are page-backed redirects only. Visitor-days are counted once per page type they viewed, so page-type rows add to more than the total. Source labels exist only from 14 Dec and many phone visitors carry no referrer, so \"Direct or unattributed\" is a catch-all. Commission is matched Impact orders (pending + approved); Ticombo sales are paid through Partnerize and are not included. Small samples: compare as observed, not as rates or forecasts.", "");
   return lines.join("\n");
 }
@@ -364,7 +369,9 @@ function selfTest() {
   assert.deepEqual(spikeDays([{ day: "a", visitor_days: 1 }]), []);
   assert.match(buildVisitorsByTypeQuery("2026-12-01", ["2026-12-22"]), /NOT IN \('2026-12-22'\)/);
   assert.match(buildSourceFunnelQuery("2026-12-01", ["2026-12-22"]), /NOT IN \('2026-12-22'\)[\s\S]*NOT IN \('2026-12-22'\)/);
-  assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", ["2026-12-22"]), /Left out of the visitor and click columns above: 2026-12-22/);
+  assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", ["2026-12-22"]), /Left out of the visitor and click columns above: 2026-12-22 \(confirmed bot traffic\)/);
+  assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", [], ["2027-01-05"]), /Unusually busy days, still counted: 2027-01-05/);
+  assert.deepEqual(CONFIRMED_BOT_DAYS, ["2026-12-22"]);
   assert.equal(bucketOf({ referrer: "https://chatgpt.com" }), "ai_assistant");
   assert.equal(bucketOf({ referrer: "https://www.bing.com/" }), "organic_search");
   assert.equal(bucketOf({ acquisition_source: "social" }), "social");
@@ -417,12 +424,13 @@ async function main() {
   if (!parsed[1] || parsed[1].success !== true) throw new Error("AI referral query failed");
   if (!parsed[2] || parsed[2].success !== true) throw new Error("human clicks query failed");
   if (!parsed[3] || parsed[3].success !== true) throw new Error("daily visitors query failed");
-  const excluded = spikeDays(parsed[3].results);
+  const excluded = CONFIRMED_BOT_DAYS.filter((d) => d >= since);
+  const busy = spikeDays(parsed[3].results).filter((d) => !excluded.includes(d));
   const pArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildVisitorsByTypeQuery(since, excluded) }, { sql: buildSourceFunnelQuery(since, excluded) }, { sql: buildHumanClicksQuery(since).replace(" GROUP BY 1", `${excludeSql(excluded)} GROUP BY 1`) }] });
   const pOut = JSON.parse((await execFileAsync("npx", pArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);
   if (![0, 1, 2].every((i) => pOut[i] && pOut[i].success === true)) throw new Error("performance views query failed");
   let md = renderMarkdown(parsed[0].results, since) + renderAi(parsed[1].results[0] || {}, since) + renderPageTypes(parsed[2].results, parsed[0].results, since)
-    + renderPerformanceViews(pOut[0].results, pOut[2].results, pOut[1].results, parsed[0].results, since, excluded);
+    + renderPerformanceViews(pOut[0].results, pOut[2].results, pOut[1].results, parsed[0].results, since, excluded, busy);
   if (cFrom) {
     const cArgs = buildD1ReadArgs({ database: DATABASE, remote: !argv.includes("--local"), statements: [{ sql: buildCohortTotalsQuery(cFrom, cTo, campaign) }, { sql: buildCohortOrdersQuery(cFrom, cTo, campaign) }, { sql: buildCohortUnmatchedQuery(cFrom, cTo) }] });
     const cOut = JSON.parse((await execFileAsync("npx", cArgs, { cwd: REPO_ROOT, maxBuffer: 1024 * 1024 * 10 })).stdout);

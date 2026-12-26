@@ -42,7 +42,7 @@ LEFT JOIN (
       (SELECT p.id FROM analytics_events p WHERE p.request_key = c0.request_key AND p.created_at >= date('${since}', '-30 days') AND p.created_at <= c0.created_at AND p.event_name = 'page_view' ORDER BY (p.acquisition_source IS NULL), p.created_at DESC LIMIT 1) pid
     FROM analytics_events c0 WHERE c0.event_name = 'outbound_click' AND c0.click_id IS NOT NULL AND c0.created_at >= date('${since}', '-30 days') AND c0.click_id IN (SELECT click_id FROM impact_action_ledger WHERE event_date >= '${since}') GROUP BY c0.click_id
   ) c
-  LEFT JOIN (SELECT id, COALESCE(landing_path, source_path) lp, referrer ref, CASE WHEN acquisition_source IN ('ai_assistant','organic_search','social','referral') THEN acquisition_source END src FROM analytics_events) pv ON pv.id = c.pid
+  LEFT JOIN (SELECT id, COALESCE(landing_path, source_path) lp, referrer ref, acquisition_source src FROM analytics_events) pv ON pv.id = c.pid
 ) v ON v.click_id = l.click_id
 WHERE l.event_date >= '${since}'
 ORDER BY l.event_date, l.action_id`;
@@ -195,24 +195,46 @@ export function renderCohort({ totals, orders, unmatched = [], from, to, review,
   return lines.join("\n") + "\n";
 }
 
-const HOSTS = [
-  [/chatgpt\.com|openai\.com/, "ChatGPT"], [/perplexity/, "Perplexity"], [/gemini\.google|bard\./, "Gemini"],
-  [/copilot\.microsoft/, "Copilot"], [/claude\.ai/, "Claude"], [/duckduckgo/, "DuckDuckGo"],
-  [/bing\.com/, "Bing"], [/google\./, "Google"], [/yahoo\./, "Yahoo"], [/ecosia/, "Ecosia"]
+// Match stored origins on DNS label boundaries. Unknown regional domains
+// keep their channel without guessing the engine from a substring.
+const AI_HOSTS = [
+  ["chatgpt.com", "ChatGPT"], ["openai.com", "ChatGPT"], ["perplexity.ai", "Perplexity"],
+  ["gemini.google.com", "Gemini"], ["bard.google.com", "Gemini"],
+  ["copilot.microsoft.com", "Copilot"], ["copilot.com", "Copilot"], ["claude.ai", "Claude"]
+];
+const SEARCH_HOSTS = [
+  ["duckduckgo.com", "DuckDuckGo"], ["bing.com", "Bing"], ["ecosia.org", "Ecosia"],
+  ["google.com", "Google"], ["google.co.uk", "Google"], ["google.ca", "Google"],
+  ["google.com.au", "Google"], ["yahoo.com", "Yahoo"], ["yahoo.co.jp", "Yahoo"]
 ];
 
-// Source label for one order. No visit recorded -> "unknown", never a guess.
-export function sourceOf(row) {
-  const ref = String(row.referrer || "").toLowerCase();
-  if (ref) {
-    for (const [re, name] of HOSTS) if (re.test(ref)) return name;
-    return "other referral";
+function originHost(ref) {
+  if (!ref) return "";
+  try {
+    const url = new URL(ref);
+    if (url.protocol === "http:" || url.protocol === "https:") return url.hostname.replace(/\.$/, "");
+  } catch {
+    // Malformed historical values cannot identify a provider.
   }
-  if (row.acquisition_source === "ai_assistant") return "AI assistant (unnamed)";
-  // A source recorded without a referrer host is that source, not direct.
-  if (row.acquisition_source === "referral") return "referral (host not recorded)";
-  if (row.acquisition_source === "organic_search") return "search (engine not recorded)";
-  if (row.acquisition_source === "social") return "social (network not recorded)";
+  return "";
+}
+
+export function sourceOf(row) {
+  const source = row.acquisition_source;
+  // Respect explicit campaign classifications from _funnel.js even when
+  // the originating site is also a known search engine or assistant.
+  if (source === "paid" || source === "email") return source;
+  if (source === "social") return row.referrer ? "social" : "social (network not recorded)";
+  const host = originHost(row.referrer);
+  const matches = ([domain]) => host === domain || host.endsWith(`.${domain}`);
+  const assistant = AI_HOSTS.find(matches);
+  if (assistant) return assistant[1];
+  if (source === "ai_assistant") return "AI assistant (unnamed)";
+  const search = SEARCH_HOSTS.find(matches);
+  if (search) return search[1];
+  if (source === "organic_search") return "search (engine not recorded)";
+  if (host) return "other referral";
+  if (source === "referral" || row.referrer) return "referral (host not recorded)";
   // A recorded visit with no referrer and no source may be direct or unattributed
   // (privacy-stripped referrers look the same); no recorded visit is unknown.
   return row.visit_landing ? "direct or unattributed" : "unknown";
@@ -255,6 +277,18 @@ export function renderMarkdown(rows, since) {
 function selfTest() {
   assert.equal(sourceOf({ referrer: "https://chatgpt.com", landing: "/x" }), "ChatGPT");
   assert.equal(sourceOf({ referrer: "https://duckduckgo.com", landing: "/x" }), "DuckDuckGo");
+  assert.match(buildQuery("2026-12-01"), /referrer ref, acquisition_source src/);
+  for (const acquisition_source of ["email", "paid"]) {
+    assert.equal(sourceOf({ acquisition_source, visit_landing: "/x" }), acquisition_source);
+    assert.equal(sourceOf({ acquisition_source, referrer: "https://www.google.com" }), acquisition_source);
+  }
+  for (const referrer of ["https://notchatgpt.com", "https://notbing.com", "https://bing.com.example.org", "https://example.org/?via=chatgpt.com"]) {
+    assert.equal(sourceOf({ referrer }), "other referral");
+  }
+  assert.equal(sourceOf({ referrer: "https://www.google.co.uk" }), "Google");
+  assert.equal(sourceOf({ referrer: "https://gemini.google.com" }), "Gemini");
+  assert.equal(sourceOf({ referrer: "https://www.google.de", acquisition_source: "organic_search" }), "search (engine not recorded)");
+  assert.equal(sourceOf({ referrer: "https://www.bing.com", acquisition_source: "ai_assistant" }), "AI assistant (unnamed)");
   assert.equal(sourceOf({ referrer: null, visit_landing: "/x" }), "direct or unattributed");
   assert.equal(sourceOf({ referrer: null, acquisition_source: "referral", visit_landing: "/x" }), "referral (host not recorded)");
   assert.equal(sourceOf({ referrer: null, landing: "/x", visit_landing: null }), "unknown");

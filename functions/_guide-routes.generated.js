@@ -20,7 +20,7 @@ export const GUIDE_ROUTES = {
     description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
     fullContent: true,
     datePublished: "2026-06-11",
-    lastmod: "2026-12-17"
+    lastmod: "2026-12-26"
   },
   "/guides/vivid-seats-vs-ticketmaster": {
     title: "Vivid Seats vs Ticketmaster 2026: Fees and Which Is Better",
@@ -231,7 +231,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["seatgeek","vivid-seats"],
     datePublished: "2026-10-02",
-    lastmod: "2026-11-20"
+    lastmod: "2026-12-26"
   },
   "/guides/stubhub-international-explained": {
     title: "StubHub International: Why a US Show Opens stubhub.ie",
@@ -279,5 +279,5 @@ export const PRICE_GUIDE_FALLBACK = {
   description: "Six steps to compare the same concert across ticket sites: match the listing, shortlist with listed prices, compare seats, then decide at the order summary.",
   fullContent: true,
   datePublished: "2026-06-11",
-  lastmod: "2026-12-17"
+  lastmod: "2026-12-26"
 };

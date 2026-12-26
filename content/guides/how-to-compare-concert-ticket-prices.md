@@ -45,7 +45,7 @@ howto:
 
 Pin down the show first: artist, local date and venue. Then compare each ticket site's listed price for that date, open the ones worth a look, and decide on the total at each site's order screen. Two prices for "the same show" often turn out to be a different night, a different section, or resale against primary.
 
-Where a ticket site supplies one, Tour Ticket Compare shows its listed price for a date, with when it was checked. To see it on a real show, open the [event comparison hub](/compare-concert-ticket-prices), or go to an [artist page](/artists) and pick a date.
+Where a ticket site supplies one, Tour Ticket Compare shows its listed price for a date, with when it was checked. To see it on a real show, open the [event comparison hub](/compare-concert-ticket-prices), or a price page such as [Harry Styles](/artists/harry-styles/ticket-prices), [Gracie Abrams](/artists/gracie-abrams/ticket-prices) or [Lizzy McAlpine](/artists/lizzy-mcalpine/ticket-prices), and pick a date.
 
 ## Which is cheapest: TicketNetwork, Vivid Seats or StubHub?
 

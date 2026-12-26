@@ -5,9 +5,8 @@
 // those PR runs to execute normally:
 // https://docs.github.com/en/actions/concepts/security/github_token
 //
-// Keep this explicit dispatch during the App-identity rollout. It supplies a
-// real check on the exact pushed head, independently of the rollout flag; it
-// never fabricates a check or replaces the mandatory in-job validation.
+// The explicit dispatch is the fallback for a head that raises no usable PR run
+// (identity rollout off, or a dropped event). It never fabricates a check.
 // GitHub's ruleset remains a separate gate, including merge-commit validation.
 //
 // Pure except for the injected `request`, so the polling logic is provable
@@ -21,6 +20,15 @@ export const DEFAULT_CHECK_NAME = "test-mvp";
 // queue and stays bounded so a lane cannot idle for an hour.
 export const DEFAULT_TIMEOUT_MS = 35 * 60 * 1000;
 export const DEFAULT_POLL_MS = 15000;
+// How long to wait for the `pull_request` run to register its check before
+// dispatching one. It normally appears within seconds of the PR opening.
+export const DEFAULT_GRACE_MS = 90 * 1000;
+
+// True when the SHA already has a run that will, or did, give a usable verdict.
+// A lone red or cancelled run is not reused, so a retry validates again.
+export function hasUsableCheck(runs) {
+  return (runs || []).some((run) => run && (run.status !== "completed" || run.conclusion === "success"));
+}
 
 // Classifies one poll of the check runs on a SHA. Kept separate from the loop
 // so every branch of it is testable without a clock or a network.
@@ -98,8 +106,9 @@ export function classifyCheck(runs, { elapsedMs = 0, timeoutMs = DEFAULT_TIMEOUT
   return { state: "pending", detail: `${DEFAULT_CHECK_NAME} is ${all[0]?.status || "not registered yet"}`, url: "" };
 }
 
-// Dispatches the validation workflow against `branch`, then polls the check
-// runs on `sha` until the required check reaches a verdict.
+// Waits for the required check on `sha` to reach a verdict. The `pull_request`
+// run normally supplies it; the validation workflow is dispatched against
+// `branch` only if no usable run appears, so one head is not tested twice.
 //
 // `request(method, path, body)` performs one GitHub API call and resolves to
 // the parsed body; `sleep(ms)` and `now()` are injected for the self-test.
@@ -114,6 +123,7 @@ export async function earnRequiredCheck({
   checkName = DEFAULT_CHECK_NAME,
   timeoutMs = DEFAULT_TIMEOUT_MS,
   pollMs = DEFAULT_POLL_MS,
+  graceMs = DEFAULT_GRACE_MS,
   sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
   now = () => Date.now(),
   log = console.log,
@@ -122,31 +132,50 @@ export async function earnRequiredCheck({
     throw new Error("earnRequiredCheck requires request, repo, branch and sha.");
   }
 
-  // The dispatch runs the workflow as it exists on the branch, against the
-  // branch, so the check lands on this SHA. `ref` is left empty: the workflow's
-  // own checkout default is the dispatched ref, which is what we want.
-  try {
-    await request("POST", `/repos/${repo}/actions/workflows/${workflowFile}/dispatches`, { ref: branch });
-    log(`Dispatched ${workflowFile} against ${branch} (${sha.slice(0, 7)}); waiting for ${checkName}.`);
-  } catch (err) {
-    return {
-      ok: false,
-      state: "dispatch-failed",
-      detail: `could not dispatch ${workflowFile} against ${branch}: ${err.message}`,
-      url: "",
-    };
+  const startedAt = now();
+  const readRuns = async () => {
+    const body = await request(
+      "GET",
+      `/repos/${repo}/commits/${sha}/check-runs?check_name=${encodeURIComponent(checkName)}&per_page=100`
+    );
+    return body?.check_runs || [];
+  };
+
+  let found = false;
+  for (;;) {
+    try {
+      found = hasUsableCheck(await readRuns());
+    } catch (err) {
+      log(`Could not read check runs for ${sha.slice(0, 7)}: ${err.message}`);
+    }
+    if (found || now() - startedAt >= Math.min(graceMs, timeoutMs / 2)) break;
+    await sleep(pollMs);
   }
 
-  const startedAt = now();
+  if (found) {
+    log(`${checkName} is already on ${sha.slice(0, 7)}; not dispatching a second run.`);
+  } else {
+    // The dispatch runs the workflow as it exists on the branch, against the
+    // branch, so the check lands on this SHA. `ref` is left empty: the
+    // workflow's own checkout default is the dispatched ref.
+    try {
+      await request("POST", `/repos/${repo}/actions/workflows/${workflowFile}/dispatches`, { ref: branch });
+      log(`Dispatched ${workflowFile} against ${branch} (${sha.slice(0, 7)}); waiting for ${checkName}.`);
+    } catch (err) {
+      return {
+        ok: false,
+        state: "dispatch-failed",
+        detail: `could not dispatch ${workflowFile} against ${branch}: ${err.message}`,
+        url: "",
+      };
+    }
+  }
+
   for (;;) {
     await sleep(pollMs);
     let runs = [];
     try {
-      const body = await request(
-        "GET",
-        `/repos/${repo}/commits/${sha}/check-runs?check_name=${encodeURIComponent(checkName)}&per_page=100`
-      );
-      runs = body?.check_runs || [];
+      runs = await readRuns();
     } catch (err) {
       // A transient read failure is not a verdict. Keep polling until the
       // deadline; the timeout below is what ends an unanswerable wait.

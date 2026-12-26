@@ -974,8 +974,8 @@ async function main() {
   // Card every page these events made indexable, so it never ships on the
   // shared /og-image.png (scripts/build-og-cards.mjs).
   run("npm", ["run", "og:build"]);
-  run("npm", ["run", "test:mvp"]);
-  run("git", ["diff", "--check"]);
+  // Data checks only; the full suite is the required test-mvp check on the PR head.
+  run("npm", ["run", "validate:pre-publish"]);
 
   const slugs = [...new Set(usedArtists.filter((a) => a.proposed > 0).map((a) => a.slug))];
   const slugLabel = slugs.length === 1 ? slugs[0] : `batch-${slugs.length}`;

@@ -17,6 +17,7 @@ import {
   isStrandedValidationRun,
   earnRequiredCheck,
   classifyCheck,
+  hasUsableCheck,
   DEFAULT_TIMEOUT_MS,
   DEFAULT_POLL_MS,
 } from "./lib/required-check.mjs";
@@ -128,6 +129,7 @@ if (process.argv.includes("--self-test")) {
   const quiet = () => {};
   const green = await earnRequiredCheck({
     request: scripted([
+      { check_runs: [] },
       null,
       { check_runs: [] },
       { check_runs: [{ status: "in_progress" }] },
@@ -137,18 +139,20 @@ if (process.argv.includes("--self-test")) {
     branch: "automation/x",
     sha: "0123456789abcdef",
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {},
     log: quiet,
   });
   check("green run is ok", green.ok, true);
   check("green run reports the check url", green.url, "https://example.test/run");
   check("dispatch is raised once", calls.filter((c) => c.startsWith("POST")).length, 1);
-  check("dispatch names the branch", calls[0].includes('{"ref":"automation/x"}'), true);
+  check("dispatch names the branch", calls.some((c) => c.includes('{"ref":"automation/x"}')), true);
 
   // End to end through the poll loop: the second `test-mvp` must be waited out,
   // not raced.
   const twoChecks = await earnRequiredCheck({
     request: scripted([
+      { check_runs: [] },
       null,
       { check_runs: [{ status: "in_progress" }, { status: "queued" }] },
       { check_runs: [{ status: "completed", conclusion: "success" }, { status: "in_progress" }] },
@@ -163,6 +167,7 @@ if (process.argv.includes("--self-test")) {
     branch: "automation/x",
     sha: "0123456789abcdef",
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {},
     log: quiet,
   });
@@ -170,11 +175,12 @@ if (process.argv.includes("--self-test")) {
   check("waiting out both ends in a verdict", twoChecks.state, "passed");
 
   const red = await earnRequiredCheck({
-    request: scripted([null, { check_runs: [{ status: "completed", conclusion: "failure" }] }]),
+    request: scripted([{ check_runs: [] }, null, { check_runs: [{ status: "completed", conclusion: "failure" }] }]),
     repo: "o/r",
     branch: "automation/x",
     sha: "0123456789abcdef",
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {},
     log: quiet,
   });
@@ -185,6 +191,7 @@ if (process.argv.includes("--self-test")) {
   // real answer when it arrives.
   const flaky = await earnRequiredCheck({
     request: scripted([
+      { check_runs: [] },
       null,
       new Error("502 bad gateway"),
       { check_runs: [{ status: "completed", conclusion: "success" }] },
@@ -193,17 +200,19 @@ if (process.argv.includes("--self-test")) {
     branch: "automation/x",
     sha: "0123456789abcdef",
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {},
     log: quiet,
   });
   check("a transient read error does not decide the verdict", flaky.ok, true);
 
   const undispatchable = await earnRequiredCheck({
-    request: scripted([new Error("403 Resource not accessible by integration")]),
+    request: scripted([{ check_runs: [] }, new Error("403 Resource not accessible by integration")]),
     repo: "o/r",
     branch: "automation/x",
     sha: "0123456789abcdef",
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {},
     log: quiet,
   });
@@ -219,6 +228,7 @@ if (process.argv.includes("--self-test")) {
     sha: "0123456789abcdef",
     timeoutMs: 30,
     pollMs: 0,
+    graceMs: 0,
     sleep: async () => {
       ticks += 1;
     },
@@ -227,6 +237,27 @@ if (process.argv.includes("--self-test")) {
   });
   check("a stalled check times out", stalled.state, "timeout");
   check("a stalled check is not ok", stalled.ok, false);
+
+  // A head that already has its pull_request run is not validated twice.
+  calls.length = 0;
+  const reused = await earnRequiredCheck({
+    request: scripted([
+      { check_runs: [{ status: "queued" }] },
+      { check_runs: [{ status: "completed", conclusion: "success" }] },
+    ]),
+    repo: "o/r",
+    branch: "automation/x",
+    sha: "0123456789abcdef",
+    pollMs: 0,
+    sleep: async () => {},
+    log: quiet,
+  });
+  check("an existing run is used", reused.ok, true);
+  check("no second run is dispatched", calls.filter((c) => c.startsWith("POST")).length, 0);
+  check("a queued run is usable", hasUsableCheck([{ status: "queued" }]), true);
+  check("a passed run is usable", hasUsableCheck([{ status: "completed", conclusion: "success" }]), true);
+  check("a lone red run is validated again", hasUsableCheck([{ status: "completed", conclusion: "failure" }]), false);
+  check("no run means dispatch", hasUsableCheck([]), false);
 
   // reportStrandedPrValidation: it must recognise exactly the runs GitHub
   // stranded, reading the CONCLUSION rather than the status.

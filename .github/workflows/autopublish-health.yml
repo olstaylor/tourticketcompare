@@ -58,8 +58,7 @@ jobs:
             node -e 'for (const f of JSON.parse(require("fs").readFileSync("findings.json","utf8"))) console.log(`${f.slug}\t${f.reason}`)' |
               while IFS=$'\t' read -r SLUG REASON; do node scripts/demote-artist.mjs --slug "$SLUG" --reason "$REASON" --write; done
             npm run events:partition
-            npm run test:mvp
-            git diff --check
+            npm run validate:pre-publish
           fi
 
       - name: Prepare publishing identity

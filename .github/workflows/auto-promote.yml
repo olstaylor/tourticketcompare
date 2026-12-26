@@ -153,10 +153,7 @@ jobs:
           # Card every page this promotion made indexable (scripts/build-og-cards.mjs).
           npm run og:build
           node scripts/auto-promote.mjs --check-out-against artifacts/auto/out.base.js
-          npm run test:mvp
-          npm run test:providers
-          npm run schema:validate
-          git diff --check
+          npm run validate:pre-publish
 
       - name: Configure git identity
         if: steps.switch.outputs.on == 'true' && steps.promote.outputs.count != '0'

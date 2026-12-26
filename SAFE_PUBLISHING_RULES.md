@@ -28,9 +28,12 @@ the `test-mvp` status check on whatever commit is published, which a commit
 built on a runner carries none of. Ruleset `20115269` is active again, with
 `test-mvp` required and no bypass actors (connected read 2026-10-14). The
 PR shape makes the merge conditional on a verdict GitHub can read (see [DEPLOYMENT.md → Repository write capability](docs/DEPLOYMENT.md#repository-write-capability)).
-What every path shares is `test:mvp` passing in the same job on exactly the
-content it is about to publish, and then again as a `test-mvp` check earned on
-that exact PR head before the merge. **Both are mandatory regardless of what
+What every path shares is two gates: data checks in the same job on exactly the
+content it is about to publish (`npm run validate:pre-publish`: production
+events, partitions, provider rules and patch whitespace; `content-build.yml` runs
+`test:content` and its own schema and surface checks), and then the full
+`test:mvp` suite as a `test-mvp` check earned on that exact PR head before the
+merge. **Both are mandatory regardless of what
 the branch itself enforces.** A lane may not publish on the strength of branch
 enforcement, and may not skip either gate because enforcement is off. The rest of each path's gate differs — event and
 partition validation, `git diff --check`, an apply-with-rollback — so read the
@@ -48,7 +51,7 @@ the PR open for a human, fails the run, and is never forced.
 
 **B. Machine-owned generated writes.** Not event data and not a discovery path.
 Each asserts its own diff allowlist before committing and earns `test-mvp` on
-the exact PR head after the in-job validation. (The status-figures job writes
+the exact PR head after the in-job checks. (The status-figures job writes
 `PROJECT_STATUS.md` alone, so its in-job gate is `docs:check`, `status:validate:strict`
 and `git diff --check`; its full `test:mvp` runs as the required PR check — owner decision pending 2026-11-22.) Status figures and generated
 content squash-merge that PR. Verification dates integrate the validated PR
@@ -93,8 +96,8 @@ fact. The record is marked `promotion_source: "auto"` and is indexable only
 while it has 3 or more upcoming dates. The job ingests the new artists' dates
 before it ends, may change `functions/api/out.js` only by appending
 `VERIFIED_TICKET_LINKS` entries (any other change withholds the merge), and
-merges only after `test:mvp`, `test:providers` and `git diff --check` pass
-in-job. The rollback sensor (`autopublish-health.yml`) demotes on denylist, a
+merges only after `validate:pre-publish` passes in-job and `test-mvp` passes on
+the PR head. The rollback sensor (`autopublish-health.yml`) demotes on denylist, a
 dead link or a duplicate title; the owner reviews every merge in the daily
 `automation:autopublish-digest` issue. None of the non-negotiables loosen:
 never invent data, never scrape, no client-side credentials, the `/api/out`

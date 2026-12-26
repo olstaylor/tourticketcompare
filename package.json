@@ -8,6 +8,7 @@
     "build": "npm run test:mvp",
     "deploy:pages": "wrangler pages deploy public",
     "deploy:pages:safe": "npm run test:mvp && wrangler pages deploy public",
+    "validate:pre-publish": "npm run events:validate:prod && npm run events:validate:partitions && npm run test:providers && git diff --check",
     "test:mvp": "npm run test:lanes && node scripts/run-test-lane.mjs mvp",
     "test:lanes": "node scripts/validate-test-lanes.mjs",
     "test:quick": "npm run test:lanes && node scripts/run-test-lane.mjs quick",

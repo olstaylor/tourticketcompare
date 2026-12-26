@@ -307,8 +307,8 @@ jobs:
       - name: Validate before commit
         if: steps.diff.outputs.changed == 'true'
         run: |
-          npm run test:mvp
-          git diff --check
+          npm run validate:pre-publish
+          npm run test:content
 
       # A link check proves a URL resolved. It must not be able to prove
       # anything else. The generated route module carries every guide's

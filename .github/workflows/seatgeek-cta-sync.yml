@@ -141,10 +141,7 @@ jobs:
 
       - name: Validate
         run: |
-          npm run events:validate:prod
-          npm run events:validate:partitions
-          npm run test:mvp
-          git diff --check
+          npm run validate:pre-publish
 
       - name: Detect data changes
         id: diff

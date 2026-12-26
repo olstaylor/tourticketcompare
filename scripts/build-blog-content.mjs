@@ -402,7 +402,10 @@ async function loadContext() {
   const { PRICE_GUIDE_ARTISTS } = await import(pathToFileURL(path.join(root, "functions/_price-guides.js")));
   return {
     guidePaths: new Set(Object.keys(metadata.GUIDE_ROUTES)),
-    priceGuideArtists: new Set(PRICE_GUIDE_ARTISTS),
+    // An artist outside the registry still has a price guide when its own page is
+    // indexable; between tours it redirects to that page (priceGuideRouteDecision).
+    priceGuideArtists: new Set([...PRICE_GUIDE_ARTISTS,
+      ...artists.filter((artist) => artist?.indexing_status === "indexable_with_substantial_content").map((artist) => String(artist.slug).trim())]),
     artistSlugs: new Set(artists.map((artist) => String(artist?.slug || "").trim()).filter(Boolean))
   };
 }

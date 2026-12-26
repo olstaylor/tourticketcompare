@@ -5,7 +5,8 @@ name: Nightly funnel check
 # orders by state joined to TTC click IDs, for the last eight complete UTC days.
 # Flags redirect leaks, lost Sub IDs, providers with no redirect receipts,
 # beacon gaps and no-sales streaks. Rewrites the rolling `automation:funnel-daily`
-# issue and comments only when a new red flag appears.
+# issue and comments only when a new red flag appears. The repository is public,
+# so the issue, log and summary carry flag names only, never figures.
 #
 # The report is read-only on D1 (SELECTs only), on Impact (GET Actions only) and
 # on the repository; its only write is that issue. The separate ledger step
@@ -87,17 +88,6 @@ jobs:
           code=$?
           [ -s "$RUNNER_TEMP/ledger.md" ] && cat "$RUNNER_TEMP/ledger.md" >> "$GITHUB_STEP_SUMMARY"
           exit $code
-
-      - name: Revenue by source and page
-        # Read-only (one D1 SELECT over the ledger just written). Step summary only.
-        if: always()
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          node scripts/report-revenue-by-page.mjs --self-test
-          node scripts/report-revenue-by-page.mjs --since 2026-12-01 --markdown "$RUNNER_TEMP/revenue.md" >/dev/null
-          cat "$RUNNER_TEMP/revenue.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Summarise
         if: always()

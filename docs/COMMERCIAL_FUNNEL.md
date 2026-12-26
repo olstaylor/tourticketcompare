@@ -664,6 +664,11 @@ from recorded receipts (a provider with button clicks but no receipts), never by
 firing test redirects, because Impact would count those as clicks. Thresholds
 live in `THRESHOLDS` in the script.
 
+The repository is public, so nothing published from GitHub Actions carries
+sales, commission or visitor figures: the rolling issue, job log and summary
+show red and amber flag names and the ledger import status only. The tables
+below describe the full report, printed when the script runs outside Actions.
+
 The issue also carries a per-provider reconciliation table over the whole window:
 button clicks, page-backed redirects, their ratio, and the share of button clicks
 that carried the consent token (`browserIntentId`). It is descriptive only: no

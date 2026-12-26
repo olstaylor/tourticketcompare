@@ -17,8 +17,6 @@ import { STUBHUB_BEFORE_FEES, STUBHUB_FEE_TEST, STUBHUB_SLUG, vividNonUsBasis } 
 
 const ORIGIN = "https://tourticketcompare.com";
 
-/** The first few big tours. Widening this list is a deliberate, reviewed edit. */
-export const AI_APP_ARTISTS = Object.freeze(["bruno-mars", "harry-styles", "metallica", "noah-kahan", "olivia-rodrigo"]);
 export const AI_APP_SELLERS = Object.freeze(["stubhub-international", "ticketnetwork", "vivid-seats"]);
 export const AI_APP_MAX_DATES = 10;
 export const AI_APP_TOOL = "get_tour_ticket_prices";
@@ -29,11 +27,11 @@ const APPS = new Set(["chatgpt", "claude", "gemini"]);
 const TOOL = {
   name: AI_APP_TOOL,
   title: "Tour ticket listed prices",
-  description: `Upcoming concert dates for a supported tour (${AI_APP_ARTISTS.join(", ")}), with each ticket site's recorded starting price for each date, when it was checked, and a link to the date on Tour Ticket Compare. Up to ${AI_APP_MAX_DATES} dates per call; give a city to narrow. Prices are cached starting prices, not checkout totals.`,
+  description: `Upcoming concert dates for an artist listed on Tour Ticket Compare, with each ticket site's recorded starting price for each date, when it was checked, and a link to the date on Tour Ticket Compare. Up to ${AI_APP_MAX_DATES} dates per call; give a city to narrow. Prices are cached starting prices, not checkout totals.`,
   inputSchema: {
     type: "object",
     properties: {
-      artist: { type: "string", enum: [...AI_APP_ARTISTS], description: "Which tour." },
+      artist: { type: "string", maxLength: 80, description: "Artist or band name, for example \"Olivia Rodrigo\"." },
       city: { type: "string", maxLength: 80, description: "Optional city, for example \"Chicago\"." }
     },
     required: ["artist"],
@@ -41,6 +39,18 @@ const TOOL = {
   },
   annotations: { title: "Tour ticket listed prices", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }
 };
+
+/**
+ * The listed artist a name or slug refers to, or null. Exact matches only, so
+ * one act is never answered with another's prices.
+ * @param {{slug:string,name:string}[]} artists @param {string} asked
+ */
+export function findListedArtist(artists, asked) {
+  const key = (value) => fold(value).replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  const wanted = key(asked);
+  if (!wanted) return null;
+  return artists.find((artist) => key(artist.slug) === wanted) || artists.find((artist) => key(artist.name) === wanted) || null;
+}
 
 /** @param {unknown} value */
 const fold = (value) => String(value || "").normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase();
@@ -101,7 +111,8 @@ export function buildAnswer(data, { city, app }) {
     artist: data.artist.name,
     ...(city ? { city } : {}),
     upcomingDates: data.totalDates,
-    ...(city && !data.matchedDates ? { message: `No upcoming ${data.artist.name} date is listed in ${city}.`, citiesWithDates: data.cities } : {}),
+    ...(!data.totalDates ? { message: `No upcoming ${data.artist.name} date is listed.` } : {}),
+    ...(city && data.totalDates && !data.matchedDates ? { message: `No upcoming ${data.artist.name} date is listed in ${city}.`, citiesWithDates: data.cities } : {}),
     ...(data.matchedDates > AI_APP_MAX_DATES ? { message: `Showing ${dates.length} of ${data.matchedDates} dates. Ask with a city to narrow.`, citiesWithDates: data.cities } : {}),
     dates,
     allDates: page,
@@ -139,15 +150,14 @@ export async function handleMessage(message, { app, load }) {
   if (method === "tools/list") return ok(id, { tools: [TOOL] });
   if (method !== "tools/call") return fail(id, -32601, "Method not found.");
   if (params?.name !== AI_APP_TOOL) return fail(id, -32602, "Unknown tool.");
-  const artist = String(params?.arguments?.artist || "").trim().toLowerCase();
+  const artist = String(params?.arguments?.artist || "").trim().slice(0, 80);
   const city = String(params?.arguments?.city || "").replace(/[^\p{L}\p{M}\p{N} .,'-]/gu, "").trim().slice(0, 80);
-  if (!AI_APP_ARTISTS.includes(artist)) return ok(id, toolError(`Unsupported tour. Choose one of: ${AI_APP_ARTISTS.join(", ")}.`));
   try {
     const data = await load(artist, city);
-    if (!data) return ok(id, toolError("That tour is not available right now."));
+    if (!data) return ok(id, toolError(`That artist is not listed. See ${ORIGIN}/artists`));
     const answer = buildAnswer(data, { city, app });
     return ok(id, { content: [{ type: "text", text: JSON.stringify(answer) }], structuredContent: answer });
   } catch {
-    return ok(id, toolError(`Prices are temporarily unavailable. See ${ORIGIN}/artists/${artist}`));
+    return ok(id, toolError(`Prices are temporarily unavailable. See ${ORIGIN}/artists`));
   }
 }

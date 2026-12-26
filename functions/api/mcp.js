@@ -1,6 +1,7 @@
 // POST /api/mcp[?app=chatgpt|claude|gemini]
 //   Model Context Protocol server (Streamable HTTP, stateless, JSON replies)
-//   with one read-only tool: listed prices for a few big tours.
+//   with one read-only tool: listed prices for the tour of any artist with a
+//   live artist page.
 //
 // Off unless AI_APP_ENABLED = "true" (wrangler.toml): it answers 404, so merging
 // this does not put prices inside any assistant. Before switching it on, the
@@ -18,8 +19,8 @@
 // to the dates returned. A good answer is kept for up to 15 minutes per tour and city,
 // never past the moment its first price expires.
 
-import { loadEmbedPrices } from "../[[path]].js";
-import { AI_APP_MAX_DATES, handleMessage, showInCity } from "../_ai-app.js";
+import { loadEmbedArtistChoices, loadEmbedPrices } from "../[[path]].js";
+import { AI_APP_MAX_DATES, findListedArtist, handleMessage, showInCity } from "../_ai-app.js";
 
 const MAX_BODY_CHARS = 8192;
 const CACHE_SECONDS = 900;
@@ -44,7 +45,10 @@ const allowLookup = limiter(LOOKUPS_PER_MINUTE);
 
 const off = (env) => String(env?.AI_APP_ENABLED || "").trim().toLowerCase() !== "true";
 
-async function loadTour(context, artist, city) {
+async function loadTour(context, asked, city) {
+  // An unlisted name stops here: no cache entry, lookup allowance or price read.
+  const artist = findListedArtist(await loadEmbedArtistChoices(context.env), asked)?.slug;
+  if (!artist) return null;
   const cache = globalThis.caches?.default;
   const key = new Request(`${new URL(context.request.url).origin}/api/mcp/cache/${artist}/${encodeURIComponent(city.toLowerCase())}`);
   const hit = cache ? await cache.match(key) : null;

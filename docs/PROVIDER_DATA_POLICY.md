@@ -158,6 +158,23 @@ No inventory/scarcity claim, final-price claim, scraping, cross-provider event g
 
 ---
 
+## AI assistant lookup (built, switched off)
+
+`/api/mcp` (`functions/_ai-app.js`, `functions/api/mcp.js`) is a read-only lookup for AI assistants: a few big tours, each date's listed price from StubHub International, TicketNetwork and Vivid Seats, and links to our own pages. It answers 404 while `AI_APP_ENABLED` is `"false"`.
+
+**Permission, owner-confirmed 2026-12-26.**
+
+- StubHub International, TicketNetwork and Vivid Seats said yes to their listed prices being shown inside AI assistant apps. This covers this lookup; it does not change the off-site conditions below (no ranking of sites as cheapest), which the lookup also follows.
+- The owner confirmed Ticketmaster's show dates and venues can be used there. Ticketmaster prices and links stay out. For reference, its published [general API terms](https://developer.ticketmaster.com/support/terms-of-use/) (last updated 2023-06-27, read 2026-12-26) do not mention AI, but do bar deriving revenue from use of the API. That line concerns every commercial use of the data, not only this lookup.
+
+The privacy page wording shows only while the flag is on. Switching it on, and submitting it to any directory, each need the owner's approval.
+
+The lookup limits itself to 30 uncached lookups and 120 requests a minute in each running copy of the function. A site-wide limit would be a Cloudflare WAF rule.
+
+SeatGeek is excluded: its API terms bar making its materials available to AI applications (read 2026-12-26 from a stored copy of seatgeek.ca/api-terms; SeatGeek blocks automated reads). Ticket Liquidator has no price feed and Ticketmaster is link-only. No seller, date or city is ranked.
+
+---
+
 ## Off-site use: social posts and press
 
 **Owner-confirmed 2026-10-17** for **Vivid Seats, TicketNetwork and StubHub International**: each programme replied yes to the request in which the owner asked to use their listed-price snapshots off the site, in two ways:

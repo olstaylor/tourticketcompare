@@ -1,0 +1,426 @@
+[
+  {
+    "id": "tm-widespread-panic-2026-charlotte-g5evz_k6h0bfs",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Bojangles Coliseum",
+    "datetime_iso": "2026-12-31T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D006531FC93A231",
+    "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006531FC93A231",
+        "discovery_event_id": "G5eVZ_K6H0BFs",
+        "url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_K6H0BFs",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Bojangles Coliseum",
+    "datetime_iso": "2027-01-01T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D006531FC96A249",
+    "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/charlotte-north-carolina-bojangles-coliseum-2026-12-31-8-pm/concert/18609622",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006531FC96A249",
+        "discovery_event_id": "G5eVZ_K6HPnaa",
+        "url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_K6HPnaa",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-nashville-g5viz_plljegq",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "The Truth",
+    "datetime_iso": "2027-02-12T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006567DF98231A",
+    "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006567DF98231A",
+        "discovery_event_id": "G5viZ_pLLJeGQ",
+        "url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_pLLJeGQ",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-nashville-g5viz_pllexuf",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "The Truth",
+    "datetime_iso": "2027-02-13T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006567DF9E2348",
+    "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-12-8-pm/concert/18754927",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006567DF9E2348",
+        "discovery_event_id": "G5viZ_pLLExuF",
+        "url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_pLLExuF",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-nashville-g5viz_pllixui",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "The Truth",
+    "datetime_iso": "2027-02-14T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006567DFA2236C",
+    "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-13-8-pm/concert/18754929",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006567DFA2236C",
+        "discovery_event_id": "G5viZ_pLLIxui",
+        "url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_pLLIxui",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Saint Augustine",
+    "country": "United States Of America",
+    "venue": "St Augustine Amphitheatre",
+    "datetime_iso": "2027-03-19T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk7Ae",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk7Ae",
+        "discovery_event_id": "Z7r9jZ1AAk7Ae",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ae",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Saint Augustine",
+    "country": "United States Of America",
+    "venue": "St Augustine Amphitheatre",
+    "datetime_iso": "2027-03-20T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAUPJ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-20-7-pm/concert/19031858",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAUPJ",
+        "discovery_event_id": "Z7r9jZ1AAAUPJ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUPJ",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak",
+    "artist_slug": "widespread-panic",
+    "artist_name": "Widespread Panic",
+    "event_name": "Widespread Panic",
+    "city": "Saint Augustine",
+    "country": "United States Of America",
+    "venue": "St Augustine Amphitheatre",
+    "datetime_iso": "2027-03-21T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk7Ak",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-21-6-30-pm/concert/19031857",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk7Ak",
+        "discovery_event_id": "Z7r9jZ1AAk7Ak",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ak",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  }
+]

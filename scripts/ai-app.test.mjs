@@ -9,7 +9,7 @@ const NOW_MS = Date.parse(NOW_ISO);
 Date.now = () => NOW_MS;
 
 const { onRequest } = await import("../functions/api/mcp.js");
-const { AI_APP_ARTISTS, AI_APP_MAX_DATES, showInCity } = await import("../functions/_ai-app.js");
+const { AI_APP_MAX_DATES, findListedArtist, showInCity } = await import("../functions/_ai-app.js");
 const { UNSUPPORTED_CHEAPEST_CLAIM } = await import("../functions/_price-wording.js");
 
 const read = (file) => fs.readFile(new URL(`../public/${file}`, import.meta.url), "utf8");
@@ -131,8 +131,7 @@ assert.equal(queries.length, 0);
 assert.deepEqual(nowhere.dates, []);
 assert.deepEqual(nowhere.citiesWithDates, ["Chicago", "Boston"]);
 
-// Unsupported tour, and a database that fails: no invented price.
-assert.equal((await call({ artist: "coldplay" })).body.result.isError, true);
+// A database that fails: no invented price.
 const broken = { prepare: () => ({ bind: () => ({ all: async () => { throw new Error("D1 overloaded"); } }) }) };
 const failed = (await call({ artist: SLUG, city: "Boston" }, { environment: env({ DEMAND_DB: broken }) })).body.result.structuredContent;
 assert.deepEqual(failed.dates[0].prices, []);
@@ -140,13 +139,24 @@ assert.equal(failed.dates[0].priceStatus, "Prices could not be read just now.");
 
 assert.ok(showInCity({ city: "Docklands", country: "Australia" }, "melbourne"), "suburbs count as their metro");
 
-// Every supported tour is a real, indexable artist.
+// Any live artist page can be asked for, by name or slug; nothing else can.
+const listedNames = [{ slug: "beyonce", name: "Beyonc\u00e9" }, { slug: "mumford-and-sons", name: "Mumford & Sons" }];
+assert.equal(findListedArtist(listedNames, "Beyonc\u00e9").slug, "beyonce");
+assert.equal(findListedArtist(listedNames, "mumford and sons").slug, "mumford-and-sons");
+assert.equal(findListedArtist(listedNames, "Mumford"), null, "no partial matches");
+assert.equal(findListedArtist(listedNames, ""), null);
+const catalog = JSON.parse(assets.get("/data/catalog.json"));
 const artists = JSON.parse(assets.get("/data/artists.json"));
-const list = Array.isArray(artists) ? artists : artists.artists;
-for (const slug of AI_APP_ARTISTS) {
-  const meta = list.find((a) => a.slug === slug);
-  assert.ok(meta && !meta.demoted && meta.indexing_status === "indexable_with_substantial_content", `${slug} must be a live artist page`);
-}
+const live = artists.filter((a) => !a.demoted && a.indexing_status === "indexable_with_substantial_content");
+assert.ok(live.every((a) => catalog.artists.some((c) => c.slug === a.slug)), "every live artist can be loaded");
+const byName = live.find((a) => a.slug === SLUG).name;
+assert.equal((await call({ artist: byName })).body.result.structuredContent.artist, byName);
+const hidden = artists.find((a) => a.demoted || a.indexing_status !== "indexable_with_substantial_content");
+queries.length = 0;
+for (const name of ["No Such Band", ...(hidden ? [hidden.slug] : [])]) assert.equal((await call({ artist: name })).body.result.isError, true);
+assert.equal(queries.length, 0, "an unlisted artist reads nothing");
+const empty = live.find((a) => a.slug !== SLUG);
+assert.match((await call({ artist: empty.slug })).body.result.structuredContent.message, /No upcoming .* date is listed\./);
 
 // Rate limit: database-backed lookups stop first, then all requests; both reopen a minute later.
 const { LOOKUPS_PER_MINUTE, REQUESTS_PER_MINUTE } = await import("../functions/api/mcp.js");

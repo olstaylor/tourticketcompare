@@ -321,7 +321,7 @@ const baseAssets = new Map();
 for (const file of ASSET_FILES) baseAssets.set(`/${file}`, await read(`public/${file}`));
 baseAssets.set("/", baseAssets.get("/index.html"));
 
-function env({ withDb, failDb = false, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
+function env({ withDb, failDb = false, db = null, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
   const assets = new Map(baseAssets);
   assets.set("/data/events.json", JSON.stringify(events));
   if (artists) assets.set("/data/artists.json", JSON.stringify(artists));
@@ -345,7 +345,7 @@ function env({ withDb, failDb = false, priceRows = PRICE_ROWS, artists = null, r
     STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true",
     STUBHUB_INTERNATIONAL_PRICE_DISPLAY_ENABLED: "true",
     ...runtime,
-    ...(failDb ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
+    ...(db ? { DEMAND_DB: db } : failDb ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
     ASSETS: {
       async fetch(request) {
         const body = assets.get(new URL(request.url).pathname);
@@ -355,10 +355,10 @@ function env({ withDb, failDb = false, priceRows = PRICE_ROWS, artists = null, r
   };
 }
 
-async function render(pathname, { withDb = true, failDb = false, priceRows, artists, runtime, events } = {}) {
+async function render(pathname, { withDb = true, failDb = false, db, priceRows, artists, runtime, events } = {}) {
   const response = await middlewareModule.onRequest({
     request: new Request(`${ORIGIN}${pathname}`),
-    env: env({ withDb, failDb, priceRows, artists, runtime, events }),
+    env: env({ withDb, failDb, db, priceRows, artists, runtime, events }),
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
@@ -1125,6 +1125,20 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(failed.status === 503 && failed.retryAfter === "120" && /no-store/.test(failed.cacheControl), "a failed price read serves a temporary 503, not cached");
   assert(!/noindex/.test(failed.robots), "a failed price read does not turn on noindex");
   assert(!failed.main.includes("/api/out") && !/USD \d/.test(failed.main) && failed.main.includes("could not be loaded"), "a failed price read prints no price and no ticket link, and says it is temporary");
+  // A read that fails once and then works is retried, so the visitor still gets the prices.
+  let refusals = 0;
+  const flakyDb = () => {
+    const db = fakeDb(weekRows, HISTORY_ROWS);
+    return { ...db, prepare: (sql) => {
+      if (/FROM provider_pricing_cache/.test(sql) && refusals === 0) {
+        refusals += 1;
+        throw new Error("D1_ERROR: simulated overload");
+      }
+      return db.prepare(sql);
+    } };
+  };
+  const recovered = await render("/concert-tickets-this-week", { events: weekEvents, db: flakyDb() });
+  assert(refusals === 1 && recovered.status === 200 && recovered.main === page.main, "a price read that fails once is retried and the page renders as normal");
   assert(page.status === 200 && /index/.test(page.robots) && !/noindex/.test(page.robots), "a normal priced day is still 200 and indexable");
 }
 

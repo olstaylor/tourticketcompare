@@ -1148,6 +1148,27 @@ async function fetchApprovedMarketplaceCachedRows(db, showIds) {
   return rowsByKey;
 }
 
+// D1 can refuse a read for a moment while it is busy or restarting. The read
+// changes nothing, so it is tried once more before the page goes without prices.
+// Both failures are logged: until 2026-12-26 they were swallowed, which hid why
+// /concert-tickets-this-week was answering 503.
+const PRICE_READ_RETRY_DELAY_MS = 300;
+
+async function fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds) {
+  try {
+    return await fetchApprovedMarketplaceCachedRows(db, showIds);
+  } catch (err) {
+    console.warn("price cache read failed, retrying once", String(err?.message || err));
+  }
+  await new Promise((resolve) => setTimeout(resolve, PRICE_READ_RETRY_DELAY_MS));
+  try {
+    return await fetchApprovedMarketplaceCachedRows(db, showIds);
+  } catch (err) {
+    console.error("price cache read failed twice", String(err?.message || err));
+    throw err;
+  }
+}
+
 // When each approved price lane last looked for a listed price on an event and
 // found none (outcome 'no_price'), from the rows the snapshot writers record
 // for every event they query (scripts/lib/price-checks.mjs). A 'priced' check
@@ -1215,7 +1236,7 @@ export async function attachApprovedMarketplacePrices(shows, env) {
       // degrades to an empty map), so only the cache read can fail the board.
       const checksPromise = fetchProviderPriceChecks(db, showIds);
       try {
-        rowsByKey = await fetchApprovedMarketplaceCachedRows(db, showIds);
+        rowsByKey = await fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds);
       } catch (err) {
         // A failed read establishes nothing about any card. Returning the
         // shows with no lanes keeps them in the "never queried" state, so no

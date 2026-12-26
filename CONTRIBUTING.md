@@ -155,7 +155,7 @@ For verified event/provider data only, run production event validation,
 partition validation, `test:providers`, and a field/file scope guard, then rely
 on the required full CI run for the final head. For documentation/instructions
 only, run `docs:check` and `git diff --check`. Neither case calls for a duplicate
-local full-site suite. Automated writers still require their full in-job gates.
+local full-site suite. Automated writers still require their in-job data checks.
 Reuse passing checks for an unchanged head; rerun affected checks after relevant
 changes or failures. Prefer a blocking CI watch to frequent model-driven polls
 and repeated unchanged updates.
@@ -193,7 +193,7 @@ Two things the lanes do **not** cover, because they are not in `test:mvp` at all
   (`functions/_event-indexability.js`) sit there for the same reason. `test:mvp` itself must stay the complete suite: the sanctioned
 auto-publish paths in
 [SAFE_PUBLISHING_RULES.md](SAFE_PUBLISHING_RULES.md) are gated on it passing
-in-job on exactly the proposed content.
+as the required check on the exact PR head.
 
 ### Route / provider / artist validators (run the ones relevant to your change)
 

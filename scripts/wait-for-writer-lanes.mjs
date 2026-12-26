@@ -382,7 +382,7 @@ async function selfTest() {
   // Replay the worst legal predecessor lifetimes with all jobs starting
   // together. The first uses its full wait/work cap, then the second uses
   // its full cap. Later providers must retain time for their own work.
-  const schedules = ["0 12 * * *", "30 12 * * *", "0 13 * * *"];
+  const schedules = ["0 12 * * *", "45 12 * * *", "30 13 * * *"];
   for (let index = 0; index < schedules.length; index++) {
     const { wait, limit } = budgetFor("impact-marketplace-provider-sync.yml", impact, schedules[index]);
     assert(limit <= 360, "Impact must fit the hosted-job maximum");

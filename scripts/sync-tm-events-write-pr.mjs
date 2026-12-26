@@ -6,8 +6,8 @@
 // docs/PROVIDER_SYNC.md). This is the explicitly-gated, PR-based write step
 // that sits on top of the dry-run recogniser. It NEVER writes to events.json
 // directly and NEVER commits to main directly (with --auto-merge, main only
-// changes through a squash-merged PR whose content passed the full in-run
-// validation suite):
+// changes through a squash-merged PR whose content passed the required test-mvp
+// check):
 //
 //   1. Reads the dry-run recogniser report (scripts/sync-ticketmaster-events.py
 //      --json) — either a pre-generated --report file, or by running the
@@ -27,7 +27,7 @@
 //      ingestion-summary.md (the capped Markdown summary reused for the GitHub
 //      job summary and the PR body). Diagnostics only: they are derived from
 //      the run and change nothing about what is published.
-//   4. Runs the full validation suite, then opens a branch + PR.
+//   4. Runs the data checks, then opens a branch + PR.
 //      With --auto-merge the PR is squash-merged once the `test-mvp` required
 //      status check has been earned on its head (owner-approved 2026-07-07 for
 //      the merge itself): validation already ran in-process on exactly this
@@ -735,11 +735,11 @@ function selfTest() {
 // Split out of main() so a scheduled run can open the PR in one workflow step
 // and finish it in the next with a freshly minted App token (--defer-merge /
 // --finish-pr): the validation wait alone outlasts what is left of the first
-// token's hour once the in-job suite has run. Returns the process exit code.
+// token's hour once the in-job checks have run. Returns the process exit code.
 async function finishAutoMerge({ owner, name, branch, pr, prTitle, coverage, coveragePath }) {
   // Owner-approved narrow auto-publish exception (2026-07-07, see
   // SAFE_PUBLISHING_RULES.md): new shows of registry-verified, sync-enabled
-  // artists may merge without a human once the full validation suite has
+  // artists may merge without a human once the required checks have
   // passed in this same process on exactly this content.
   // Withheld rows were never written.
   //
@@ -753,7 +753,7 @@ async function finishAutoMerge({ owner, name, branch, pr, prTitle, coverage, cov
     console.error(`PR #${pr.number} was not merged: ${reason}`);
     await githubApi(`/repos/${owner}/${name}/issues/${pr.number}/comments`, {
       method: "POST",
-      body: { body: `Auto-merge withheld (\`${String(reason).slice(0, 300)}\`). The in-run validation suite passed, but this PR now needs a human to resolve and merge it.` },
+      body: { body: `Auto-merge withheld (\`${String(reason).slice(0, 300)}\`). The required checks passed, but this PR now needs a human to resolve and merge it.` },
     }).catch((commentErr) => {
       console.warn(`Could not comment on PR #${pr.number}: ${commentErr.message}`);
     });
@@ -974,8 +974,8 @@ async function main() {
   // Card every page these events made indexable, so it never ships on the
   // shared /og-image.png (scripts/build-og-cards.mjs).
   run("npm", ["run", "og:build"]);
-  run("npm", ["run", "test:mvp"]);
-  run("git", ["diff", "--check"]);
+  // Data checks only; the full suite is the required test-mvp check on the PR head.
+  run("npm", ["run", "validate:pre-publish"]);
 
   const slugs = [...new Set(usedArtists.filter((a) => a.proposed > 0).map((a) => a.slug))];
   const slugLabel = slugs.length === 1 ? slugs[0] : `batch-${slugs.length}`;
@@ -1039,12 +1039,13 @@ async function main() {
     "- No changes to `functions/api/out.js`, `VERIFIED_TICKET_LINKS`, or affiliate logic.",
     "- No prices or availability claims.",
     options.autoMerge
-      ? "- Auto-merged after the in-run validation suite passed (owner-approved 2026-07-07). Withheld rows still require a human."
+      ? "- Auto-merged after the required test-mvp check passed (owner-approved 2026-07-07). Withheld rows still require a human."
       : "- No auto-merge.",
     "",
     "## Validation run before this PR",
     "- `apply-artists.mjs --write` (validate → partition → sync → validate, with rollback on failure)",
-    "- `npm run test:mvp`",
+    "- `npm run validate:pre-publish`",
+    "- Full suite: required `test-mvp` check on this PR head",
     "- `git diff --check`",
     "",
     "## Human review checklist" + (options.autoMerge ? " (post-merge spot check)" : ""),

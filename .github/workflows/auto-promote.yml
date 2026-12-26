@@ -6,7 +6,7 @@ name: Auto-promote artists
 # job re-captures identities, screens (D1–D5), writes shell + promotion through
 # the existing promote writer (max 12/day, 84/week), ingests the new artists'
 # dates (amendment 5), gates out.js to VERIFIED_TICKET_LINKS additions only
-# (amendment 4), runs test:mvp and opens an auto-merged PR of publish class
+# (amendment 4), runs the data checks and opens an auto-merged PR of publish class
 # `autopromote`, whose merge re-reads both switches.
 
 on:
@@ -28,7 +28,7 @@ jobs:
   promote:
     runs-on: ubuntu-latest
     # Measured 2026-10-12..16: ~4 min screening, ~28-32 min ingest and the
-    # in-job suite, then up to 35 min for exact-head validation and the merge.
+    # in-job data checks, then up to 35 min for exact-head validation and the merge.
     # At 59 the 16 Oct run was cancelled mid-merge with its PR (#1618) green.
     # Publishing keeps its own sub-60 cap below (fresh App token lifetime).
     # Wait budget 110 (the audit's own 110-minute cap) plus 100 of work. 40 was too
@@ -153,10 +153,7 @@ jobs:
           # Card every page this promotion made indexable (scripts/build-og-cards.mjs).
           npm run og:build
           node scripts/auto-promote.mjs --check-out-against artifacts/auto/out.base.js
-          npm run test:mvp
-          npm run test:providers
-          npm run schema:validate
-          git diff --check
+          npm run validate:pre-publish
 
       - name: Configure git identity
         if: steps.switch.outputs.on == 'true' && steps.promote.outputs.count != '0'

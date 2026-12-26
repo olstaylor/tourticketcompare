@@ -50,7 +50,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    # Cover the bounded writer wait, Discovery sweep, in-job full suite and
+    # Cover the bounded writer wait, Discovery sweep, in-job data checks and
     # the separate exact-head Prelaunch Validation run before publication.
     # A 49-minute cap could cancel a validated data PR while CI was finishing.
     timeout-minutes: 90
@@ -193,15 +193,17 @@ jobs:
           # Card every page this sync made indexable (scripts/build-og-cards.mjs).
           npm run og:build
 
-      - name: Run smoke tests before push
+      # Data checks only. The full suite runs once, as the required test-mvp check
+      # on the PR head, before anything merges.
+      - name: Check the data before push
         if: steps.diff.outputs.changed == 'true' && steps.gate.outputs.commit_allowed == 'true'
-        run: npm run test:mvp
+        run: npm run validate:pre-publish
 
       # Published as an auto-merged PR, not a direct push: since 2026-09-11 `main`
       # requires the `test-mvp` status check on the commit being published, and a
       # commit built on this runner carries none. The helper dispatches the real
       # validation workflow against the pushed branch, waits for its verdict, and
-      # merges only on green — the in-job suite above stays the pre-push gate.
+      # merges only on green — the in-job data checks above stay the pre-push gate.
       - name: Prepare publishing identity
         id: publishing-identity
         if: steps.diff.outputs.changed == 'true' && steps.gate.outputs.commit_allowed == 'true' && inputs.dry_run != true
@@ -234,7 +236,7 @@ jobs:
           PR_TITLE="Nightly data sync: refresh tracked event dates/venues (${TODAY})" \
           PR_LABEL="automation:data-sync" \
           PR_AUTO_MERGE=true \
-          PR_BODY=$'## What this PR does\n- Applies lossless date/time and venue/city corrections and named presale windows (name and times only, never a code) from the Ticketmaster Discovery API to events that are already tracked in `public/data/events.json`, then regenerates the partitions and the homepage fallback.\n- Only events with zero review blockers of their own are updated; blocked and review-only rows are surfaced in the rolling `automation:data-sync` issue and left untouched here.\n- Records in `public/data/event-tm-checks.json` the day Ticketmaster last confirmed each event\'s date and venue (shown on event pages).\n- Upgrades `verification_status` from `needs_recheck` to `machine_high_confidence` only where the event\'s own Discovery record lists the artist\'s verified attraction and the same canonical storefront link (owner-approved 2026-11-06).\n\n## Explicit non-changes\n- Records a cancelled/postponed/rescheduled Ticketmaster status as `ticketmaster_status_code` (cancelled/postponed withhold every ticket link for that date). No new shows, deletions, row removals or `tour_name` edits — those stay human-gated.\n- No provider, price, redirect or affiliate logic.\n\n## Validation\n- `events:validate:prod`, `events:validate:partitions` and `npm run test:mvp` passed in-job on exactly this content, and Prelaunch Validation runs again on this branch before the merge.\n' \
+          PR_BODY=$'## What this PR does\n- Applies lossless date/time and venue/city corrections and named presale windows (name and times only, never a code) from the Ticketmaster Discovery API to events that are already tracked in `public/data/events.json`, then regenerates the partitions and the homepage fallback.\n- Only events with zero review blockers of their own are updated; blocked and review-only rows are surfaced in the rolling `automation:data-sync` issue and left untouched here.\n- Records in `public/data/event-tm-checks.json` the day Ticketmaster last confirmed each event\'s date and venue (shown on event pages).\n- Upgrades `verification_status` from `needs_recheck` to `machine_high_confidence` only where the event\'s own Discovery record lists the artist\'s verified attraction and the same canonical storefront link (owner-approved 2026-11-06).\n\n## Explicit non-changes\n- Records a cancelled/postponed/rescheduled Ticketmaster status as `ticketmaster_status_code` (cancelled/postponed withhold every ticket link for that date). No new shows, deletions, row removals or `tour_name` edits — those stay human-gated.\n- No provider, price, redirect or affiliate logic.\n\n## Validation\n- `npm run validate:pre-publish` (event, partition and provider checks) passed in-job, and the full suite must pass as the `test-mvp` check on this PR head before the merge.\n' \
           node scripts/open-automation-pr.mjs
 
       - name: Post review issue (review-only blockers)

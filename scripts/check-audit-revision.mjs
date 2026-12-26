@@ -402,7 +402,10 @@ async function selfTest() {
     const mainWrites = calls.filter((c) => c.method === "PATCH" && c.path.endsWith("/git/refs/heads/main"));
     assert.equal(mainWrites.length, 1);
     assert.equal(mainWrites[0].body.sha, "e".repeat(40), "main fast-forwards to the rebuilt head only");
-    assert.equal(calls.filter((c) => c.path.endsWith("/dispatches")).length, 2, "the required check is earned again on the rebuilt head");
+    for (const sha of ["c".repeat(40), "e".repeat(40)]) {
+      assert(calls.some((c) => c.path.includes(`/commits/${sha}/check-runs`)), "the required check is read on both the first and the rebuilt head");
+    }
+    assert(!calls.some((c) => c.path.endsWith("/dispatches")), "a head with its own passing run is not validated twice");
     assert(!calls.some((c) => c.method === "PATCH" && c.path.endsWith("/pulls/1")), "a rebuilt PR is not closed");
     ({ result, calls } = runOpener({}));
     assert.equal(result.status, 1, "rebuilds stay off unless the workflow opts in");

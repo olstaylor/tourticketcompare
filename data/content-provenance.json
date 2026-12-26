@@ -148,24 +148,24 @@
       "fingerprint_scheme": 2
     },
     "/": {
-      "content_hash": "94a86ea72a493d0f",
-      "content_updated_at": "2026-12-22"
+      "content_hash": "bfba442dba932004",
+      "content_updated_at": "2026-12-26"
     },
     "/compare-concert-ticket-prices": {
       "content_hash": "afba5845739e948e",
       "content_updated_at": "2026-12-22"
     },
     "/artists": {
-      "content_hash": "0561fcbecb2dcfb8",
-      "content_updated_at": "2026-12-22"
+      "content_hash": "37ceef45139e3df4",
+      "content_updated_at": "2026-12-26"
     },
     "/guides": {
       "content_hash": "63ef2f0ae4c0fc85",
       "content_updated_at": "2026-10-26"
     },
     "/how-it-works": {
-      "content_hash": "dccf34b38ac09576",
-      "content_updated_at": "2026-11-21"
+      "content_hash": "087afd077789aa1c",
+      "content_updated_at": "2026-12-26"
     },
     "/currency-converter": {
       "content_hash": "768d3240e70909ae",
@@ -188,8 +188,8 @@
       "content_updated_at": "2026-12-19"
     },
     "/editorial-policy": {
-      "content_hash": "b57419abb4e5b9ef",
-      "content_updated_at": "2026-09-24"
+      "content_hash": "a6f02df5f9ca9e11",
+      "content_updated_at": "2026-12-26"
     },
     "/affiliate-disclosure": {
       "content_hash": "45b9b9080de9936a",

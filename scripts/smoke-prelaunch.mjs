@@ -67,7 +67,7 @@ const expectedTitle = new Map([
   ["/terms", "Terms of Use | Tour Ticket Compare"]
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
-const APP_ASSET_VERSION = "20261222d";
+const APP_ASSET_VERSION = "20261226a";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261223k";
@@ -3919,8 +3919,8 @@ assert(!beyonceEmptyStatePage.text.includes("event records"), "empty-board artis
 // Artist-level provider buttons land on the artist's page, not on one date, so
 // neither the provenance block nor the shared help may claim otherwise.
 assert(
-  manyBoard.html.includes("each button links to the ticket site's page for that date"),
-  "the provenance block should scope the exact-event claim to date-card buttons"
+  manyBoard.html.includes("each button links to the ticket site's page for that date, matched by artist, venue and date, unless it says \"not this date\""),
+  "the provenance block should scope the exact-event claim to date-card buttons and exempt the general ones"
 );
 assert(
   !/every ticket button we publish resolves to that exact event/.test(manyBoard.html),

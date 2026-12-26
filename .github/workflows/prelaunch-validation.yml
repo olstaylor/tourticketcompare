@@ -28,6 +28,18 @@ jobs:
           # PR runs are unchanged.
           ref: ${{ inputs.ref }}
 
+      # First, so a bad commit fails in seconds. This blocks the merge; a public
+      # repository already shows the commit once it is pushed.
+      - name: Check no personal email address is being published
+        env:
+          BLOCKED_EMAILS: ${{ secrets.BLOCKED_EMAILS }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          # History only, without file contents, to keep this quick.
+          git fetch -q --no-tags --filter=blob:none --unshallow origin
+          git fetch -q --no-tags --filter=blob:none origin main
+          node scripts/check-commit-identity.mjs --base origin/main --head "${HEAD_SHA:-HEAD}"
+
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:

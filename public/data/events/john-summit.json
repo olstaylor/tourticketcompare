@@ -2018,7 +2018,7 @@
         "event_id": "8310401",
         "url": "https://www.ticketnetwork.com/en/p/8310401",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2055,7 +2055,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.be/event/john-summit--europe-ctrl-escape-arena-tour-tickets/206059935",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-24",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2091,7 +2091,7 @@
         "event_id": "8310402",
         "url": "https://www.ticketnetwork.com/en/p/8310402",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2108,7 +2108,7 @@
     "organizer_names": [
       "Live Nation"
     ],
-    "genre": "Rock",
+    "genre": "Dance/Electronic",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8310402",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8310402/John-Summit-tickets-Fri-Feb-12-2027-Vorst-Nationaal"
   },
@@ -2164,14 +2164,14 @@
         "event_id": "107671906",
         "url": "https://www.stubhub.ie/john-summit-tickets-amsterdam-ziggo-dome-13-2-2027/event/107671906",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8310259",
         "url": "https://www.ticketnetwork.com/en/p/8310259",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2231,7 +2231,7 @@
         "event_id": 7663834,
         "url": "https://www.vividseats.com/john-summit-tickets-london-the-o2---london-2-27-2027/production/7663834",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2245,14 +2245,14 @@
         "event_id": "107671913",
         "url": "https://www.stubhub.ie/john-summit-tickets-london-the-o2-arena-27-2-2027/event/107671913",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8310113",
         "url": "https://www.ticketnetwork.com/en/p/8310113",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2324,7 +2324,7 @@
         "event_id": "8310405",
         "url": "https://www.ticketnetwork.com/en/p/8310405",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2338,7 +2338,7 @@
         "event_id": "107672167",
         "url": "https://www.stubhub.ie/john-summit-tickets-zurich-halle-622-zurich-eventhalle-20-2-2027/event/107672167",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

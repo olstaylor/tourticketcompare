@@ -871,14 +871,14 @@
         "event_id": 18237649,
         "url": "https://seatgeek.com/cece-winans-tickets/nashville-tennessee-grand-ole-opry-house-2027-03-21-7-30-pm/concert/18237649",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6862286,
         "url": "https://www.vividseats.com/cece-winans-tickets-nashville-grand-ole-opry-house-3-21-2027/production/6862286",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -899,7 +899,7 @@
         "event_id": "7854204",
         "url": "https://www.ticketnetwork.com/en/p/7854204",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

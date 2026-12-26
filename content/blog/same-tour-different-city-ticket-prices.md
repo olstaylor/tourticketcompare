@@ -1,18 +1,18 @@
 ---
 title: "Same tour, different city: how listed ticket prices vary"
-seo_title: "Same tour, different city: ticket prices"
-description: "For 10 big tours, one resale site's lowest listed price for the next date in each city. On 8 of them the highest city was at least twice the lowest."
+seo_title: "Same tour, other city: ticket prices"
+description: "For 10 big tours, one resale site's lowest listed price in each city, up to 18 October 2026. On 8, the highest city was at least twice the lowest."
 summary: "Lowest listed resale prices for the same tour in different cities, one site per tour, each figure with the time it was captured. Snapshots up to 18 October 2026."
 date: 2026-10-18
 status: published
-updated: 2026-12-18
+updated: 2026-12-22
 tags:
   - tour-data
 related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-The same tour can cost very different amounts depending on which city you see it in. TourTicketCompare records the lowest listed price on each resale site for the dates it tracks. This page takes the 10 tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side.
+The same tour can cost very different amounts depending on which city you see it in. Tour Ticket Compare records the lowest listed price on each resale site for the dates it tracks. This page takes the 10 tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side. Prices are from 18 October 2026 or earlier, and many of these shows have since played, so this is a record and not a guide to today's prices.
 
 On 8 of the 10 tours, the next date in the highest-priced city was listed at two or more times the next date in the lowest.
 
@@ -185,6 +185,6 @@ The 16 cities in between are on the [Lizzy McAlpine page](/artists/lizzy-mcalpin
 
 - **These are listed prices.** Prices are each ticket site's listed price when it was last checked, at the time shown. They change often and aren't your final total. Some prices may already include fees. You'll see the full price, with taxes and delivery, on the ticket site before you pay.
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy.
-- **Only the tours TourTicketCompare tracks.** Cities outside the tour's main country, and cities whose next date had no recent listed price on that site, are left out.
+- **Only the tours Tour Ticket Compare tracks.** Cities outside the tour's main country, and cities whose next date had no recent listed price on that site, are left out.
 
 For every date and every site, with the current price, open the artist's page.

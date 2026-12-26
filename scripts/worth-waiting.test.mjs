@@ -55,8 +55,10 @@ assert(med.totals.shows === 1 && med.totals.same === 1, "multiple sites count on
 const sqlite = new DatabaseSync(":memory:");
 sqlite.exec(`CREATE TABLE provider_pricing_daily (
   event_id TEXT, provider TEXT, source TEXT, currency TEXT,
-  observed_date TEXT, low_price_last REAL
-);`);
+  observed_date TEXT, low_price_last REAL,
+  UNIQUE(event_id, provider, source, currency, observed_date)
+);
+CREATE INDEX idx_provider_pricing_daily_date ON provider_pricing_daily(observed_date);`);
 const insert = sqlite.prepare("INSERT INTO provider_pricing_daily VALUES (?, ?, ?, ?, ?, ?)");
 for (const [id, provider, source, currency, before, after] of [
   ["a0", "vivid-seats", "approved", "USD", 100, 80],
@@ -89,6 +91,13 @@ for (const [id, readings] of [
 const cleaned = await fetchWorthWaitingPairs(db, [{ dbKey: "vivid-seats", approvedSource: "approved" }], now);
 assert(cleaned.pairs.length === 2 && !cleaned.pairs.some((pair) => pair.eventId.endsWith("spike")), "a reverted spike on either comparison day is excluded using neighbours outside those two days");
 assert(cleaned.pairs.some((pair) => pair.eventId === "real-move" && pair.now === 100 && pair.then === 1000), "a large price move that persists remains eligible");
+// D1 serves one query at a time: a scan of this 7-million-row table held up every
+// page's price read for seconds (the this-week page's 503s, 22-25 Dec 2026).
+let readSql = "";
+await fetchWorthWaitingPairs({ prepare: (sql) => { readSql = sql; return { bind: () => ({ all: async () => ({ results: [] }) }) }; } }, [{ dbKey: "vivid-seats", approvedSource: "approved" }], now);
+const plan = sqlite.prepare(`EXPLAIN QUERY PLAN ${readSql}`).all().map((row) => String(row.detail));
+const tableReads = plan.filter((detail) => /^(SCAN|SEARCH) (a|b|n|provider_pricing_daily)\b/.test(detail));
+assert(tableReads.length === 6 && tableReads.every((detail) => detail.startsWith("SEARCH ")), "every read of the daily price table uses an index, never a scan");
 sqlite.close();
 
 const html = renderWorthWaitingBody({ path: WORTH_WAITING_PATH, worth: out, breadcrumb: [{ name: "Is it worth waiting?", path: WORTH_WAITING_PATH }] });

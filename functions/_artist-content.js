@@ -17,6 +17,8 @@
 // venues, prices, availability, demand, popularity, or ranking claims, and no
 // sentence here would read identically on every artist page.
 
+import { tourNameKey, tourNameSpellings } from "./_route-metadata.js";
+
 /**
  * @typedef {Object} ArtistContentShow
  * @property {string} [id]
@@ -281,9 +283,11 @@ export function artistSearchIntro(artist, status, options = {}) {
  */
 export function deriveTourSummaries(shows) {
   const groups = new Map();
-  for (const show of Array.isArray(shows) ? shows : []) {
+  const list = Array.isArray(shows) ? shows : [];
+  const spellings = tourNameSpellings(list.map((show) => show?.tour_name));
+  for (const show of list) {
     if (!show) continue;
-    const name = cleanString(show.tour_name);
+    const name = spellings.get(tourNameKey(show.tour_name)) || "";
     const iso = cleanString(show.dateTimeISO);
     if (!name || !iso || !Number.isFinite(Date.parse(iso))) continue;
     if (!groups.has(name)) groups.set(name, []);
@@ -326,7 +330,7 @@ export function deriveTourSummaries(shows) {
  */
 export function artistTicketHelp() {
   return {
-    intro: "TourTicketCompare doesn't sell tickets. Each button opens a ticket site, and you buy there.",
+    intro: "Tour Ticket Compare doesn't sell tickets. Each button opens a ticket site, and you buy there.",
     points: [
       "A button on a date card opens that exact date.",
       "Starting prices can cover different seats, quantities and fees. Match the ticket details and full order totals before choosing."
@@ -504,8 +508,8 @@ export function artistFaqEntries(artist, status, options = {}) {
 
   if (entries.length === 1) {
     entries.push([
-      "Does TourTicketCompare sell tickets?",
-      "No. TourTicketCompare links out to checked ticket sites, and the sale, price, fees, delivery and refunds are all handled by them."
+      "Does Tour Ticket Compare sell tickets?",
+      "No. Tour Ticket Compare links out to checked ticket sites, and the sale, price, fees, delivery and refunds are all handled by them."
     ]);
   }
   return entries;

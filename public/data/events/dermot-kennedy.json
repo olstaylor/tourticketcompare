@@ -488,7 +488,7 @@
         "event_id": "107673343",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-belfast-ormeau-park-26-6-2027/event/107673343",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -533,7 +533,7 @@
         "event_id": 18147758,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/tampa-florida-yuengling-center-2027-08-24-8-pm/concert/18147758",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -554,7 +554,7 @@
         "event_id": "7833437",
         "url": "https://www.ticketnetwork.com/en/p/7833437",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -608,7 +608,7 @@
         "event_id": 18147760,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/nashville-tennessee-ascend-amphitheater-2027-08-26-8-pm/concert/18147760",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -629,7 +629,7 @@
         "event_id": "7833439",
         "url": "https://www.ticketnetwork.com/en/p/7833439",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -681,7 +681,7 @@
         "event_id": 18147759,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/atlanta-georgia-synovus-bank-amphitheatre-at-chastain-park-2027-08-27-7-30-pm/concert/18147759",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -702,7 +702,7 @@
         "event_id": "7833438",
         "url": "https://www.ticketnetwork.com/en/p/7833438",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -756,7 +756,7 @@
         "event_id": 18147756,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/birmingham-alabama-avondale-brewing-company-2027-08-29-6-30-pm/concert/18147756",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -777,7 +777,7 @@
         "event_id": "7833430",
         "url": "https://www.ticketnetwork.com/en/p/7833430",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -823,7 +823,7 @@
         "event_id": 18147764,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/austin-texas-moody-amphitheater-2027-08-31-7-pm/concert/18147764",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -844,7 +844,7 @@
         "event_id": "7833440",
         "url": "https://www.ticketnetwork.com/en/p/7833440",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -898,7 +898,7 @@
         "event_id": 18147765,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-09-01-7-30-pm/concert/18147765",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -919,7 +919,7 @@
         "event_id": "7833441",
         "url": "https://www.ticketnetwork.com/en/p/7833441",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -973,7 +973,7 @@
         "event_id": 18147768,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/bellvue-colorado-mishawaka-amphitheatre-2027-09-03-8-pm/concert/18147768",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -989,6 +989,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "7833442",
+        "url": "https://www.ticketnetwork.com/en/p/7833442",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7-Mug",
@@ -997,7 +1004,8 @@
     "ticketmaster_status_code": "rescheduled",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7833442"
   },
   {
     "id": "tm-dermot-kennedy-2027-morrison-z7r9jz1a7-muu",
@@ -1030,7 +1038,7 @@
         "event_id": 18147770,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/morrison-colorado-red-rocks-amphitheatre-2027-09-04-8-pm/concert/18147770",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1051,7 +1059,7 @@
         "event_id": "7833443",
         "url": "https://www.ticketnetwork.com/en/p/7833443",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1103,7 +1111,7 @@
         "event_id": 18147771,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/los-angeles-california-the-greek-theatre-los-angeles-2027-09-07-7-30-pm/concert/18147771",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1124,7 +1132,7 @@
         "event_id": "7833444",
         "url": "https://www.ticketnetwork.com/en/p/7833444",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1178,7 +1186,7 @@
         "event_id": 18147772,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/phoenix-arizona-arizona-financial-theatre-2027-09-08-7-30-pm/concert/18147772",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1199,7 +1207,7 @@
         "event_id": "7833445",
         "url": "https://www.ticketnetwork.com/en/p/7833445",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1253,7 +1261,7 @@
         "event_id": 18147776,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/san-diego-california-cal-coast-credit-union-open-air-theatre-at-sdsu-2027-09-10-8-pm/concert/18147776",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1274,7 +1282,7 @@
         "event_id": "7833446",
         "url": "https://www.ticketnetwork.com/en/p/7833446",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1328,7 +1336,7 @@
         "event_id": 18147777,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/san-francisco-california-bill-graham-civic-auditorium-2027-09-12-7-30-pm/concert/18147777",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1349,7 +1357,7 @@
         "event_id": "7833447",
         "url": "https://www.ticketnetwork.com/en/p/7833447",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1404,7 +1412,7 @@
         "event_id": 18147781,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/portland-oregon-moda-center-2027-09-14-7-30-pm/concert/18147781",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1425,7 +1433,7 @@
         "event_id": "7833449",
         "url": "https://www.ticketnetwork.com/en/p/7833449",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1478,7 +1486,7 @@
         "event_id": 18147783,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/vancouver-canada-rogers-arena-2027-09-16-7-30-pm/concert/18147783",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1499,7 +1507,7 @@
         "event_id": "7836902",
         "url": "https://www.ticketnetwork.com/en/p/7836902",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1513,7 +1521,7 @@
         "event_id": "107154106",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-vancouver-rogers-arena-9-16-2027/event/107154106",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1562,7 +1570,7 @@
         "event_id": 18147780,
         "url": "https://seatgeek.com/dermot-kennedy-tickets/seattle-washington-paramount-theatre-wa-2027-09-17-7-30-pm/concert/18147780",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1583,7 +1591,7 @@
         "event_id": "7833448",
         "url": "https://www.ticketnetwork.com/en/p/7833448",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1644,7 +1652,7 @@
         "event_id": 7950793,
         "url": "https://www.vividseats.com/dermot-kennedy-tickets-halifax-piece-hall-6-28-2027/production/7950793",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1658,7 +1666,7 @@
         "event_id": "107690351",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-halifax-piece-hall-halifax-28-6-2027/event/107690351",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1710,7 +1718,7 @@
         "event_id": 7950835,
         "url": "https://www.vividseats.com/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-6-29-2027/production/7950835",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1724,7 +1732,7 @@
         "event_id": "107690354",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-scarborough-scarborough-open-air-theatre-29-6-2027/event/107690354",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1776,7 +1784,7 @@
         "event_id": 7950658,
         "url": "https://www.vividseats.com/dermot-kennedy-tickets-cardiff-cardiff-castle-7-1-2027/production/7950658",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1790,7 +1798,7 @@
         "event_id": "107690356",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-cardiff-cardiff-castle-1-7-2027/event/107690356",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1843,7 +1851,7 @@
         "event_id": 7950620,
         "url": "https://www.vividseats.com/dermot-kennedy-tickets-london-crystal-palace-park-7-2-2027/production/7950620",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1857,7 +1865,7 @@
         "event_id": "107690358",
         "url": "https://www.stubhub.ie/dermot-kennedy-tickets-london-crystal-palace-park-2-7-2027/event/107690358",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

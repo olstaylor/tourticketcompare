@@ -26,9 +26,9 @@ sources:
     last_checked: 2026-10-02
 ---
 
-Vivid Seats says the prices shown once you start shopping on its own site include service and delivery charges. Check the final order summary for taxes and your exact ticket quantity; a Vivid Seats listed price supplied to TourTicketCompare is a separate figure whose included fees are not confirmed.
+Vivid Seats says the prices shown once you start shopping on its own site include service and delivery charges. Check the final order summary for taxes and your exact ticket quantity; a Vivid Seats listed price supplied to Tour Ticket Compare is a separate figure whose included fees are not confirmed.
 
-Most Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. TourTicketCompare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time.
+Most Vivid Seats promo codes take a fixed amount off once the tickets in your order pass a minimum spend, and that minimum is counted before service and delivery charges. The discount comes off the ticket cost only, never the fees. Tour Ticket Compare does not publish codes; this guide explains how they behave so you can tell quickly whether one is worth your time.
 
 ## How Vivid Seats promo codes work
 
@@ -74,7 +74,7 @@ So a credit earned on ten cheap tickets is worth a cheap ticket, not an expensiv
 
 Coupon searches attract lookalike sites. Enter codes only on vividseats.com or the Vivid Seats app, and never on a page that asks you to sign in to "unlock" a discount. A code that arrives by direct message, or that asks for card details before you have chosen tickets, is not worth testing. [How to avoid ticket scams](/guides/how-to-avoid-ticket-scams) has the full checklist.
 
-On TourTicketCompare, the Vivid Seats button on a date opens the matched event on Vivid Seats. When Vivid Seats shares one, the button shows its lowest listed price and how long ago it was checked. That price isn't your checkout total.
+On Tour Ticket Compare, the Vivid Seats button on a date opens the matched event on Vivid Seats. When Vivid Seats shares one, the button shows its lowest listed price and how long ago it was checked. That price isn't your checkout total.
 
 ## FAQ
 

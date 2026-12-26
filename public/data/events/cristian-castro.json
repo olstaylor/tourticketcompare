@@ -388,7 +388,7 @@
     "tour_name": "Nada Solo Exitos Tour 2027",
     "ticketmaster_event_id": "1E006454DF81F75D",
     "ticketmaster_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-west-valley-city-utah-01-30-2027/event/1E006454DF81F75D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/cristian-castro-tickets/west-valley-city-utah-maverik-center-2027-04-16-8-pm/concert/19102703",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-west-valley-city-utah-01-30-2027/event/1E006454DF81F75D",
@@ -404,11 +404,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19102703,
+        "url": "https://seatgeek.com/cristian-castro-tickets/west-valley-city-utah-maverik-center-2027-04-16-8-pm/concert/19102703",
+        "verified": true,
+        "last_verified_at": "2026-12-22",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -432,11 +432,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_listed"
+        "event_id": "7757476",
+        "url": "https://www.ticketnetwork.com/en/p/7757476",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_AKLOLqq",
@@ -448,7 +448,7 @@
     "ticket_limit": 10,
     "genre": "Latin",
     "ticketliquidator_url": "",
-    "ticketnetwork_url": "",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7757476",
     "ticketmaster_status_code": "rescheduled",
     "previous_start_date": "2027-01-31T03:00:00Z",
     "previous_start_timezone": "America/Denver"
@@ -484,14 +484,14 @@
         "event_id": 18091093,
         "url": "https://seatgeek.com/cristian-castro-tickets/anaheim-california-honda-center-2027-02-12-8-pm/concert/18091093",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6707152,
         "url": "https://www.vividseats.com/cristian-castro-tickets-anaheim-honda-center-2-12-2027--concerts-latin-music/production/6707152",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -505,7 +505,7 @@
         "event_id": "7757473",
         "url": "https://www.ticketnetwork.com/en/p/7757473",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -519,7 +519,7 @@
         "event_id": "107417431",
         "url": "https://www.stubhub.ie/cristian-castro-anaheim-tickets-2-12-2027/event/107417431",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -594,7 +594,7 @@
         "event_id": "8035175",
         "url": "https://www.ticketnetwork.com/en/p/8035175",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -637,14 +637,14 @@
         "event_id": 18091132,
         "url": "https://seatgeek.com/cristian-castro-tickets/hidalgo-texas-payne-arena-2027-02-27-8-pm/concert/18091132",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6707155,
         "url": "https://www.vividseats.com/cristian-castro-tickets-hidalgo-payne-arena-2-27-2027--concerts-latin-music/production/6707155",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -658,7 +658,7 @@
         "event_id": "7756937",
         "url": "https://www.ticketnetwork.com/en/p/7756937",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -707,14 +707,14 @@
         "event_id": 18091442,
         "url": "https://seatgeek.com/cristian-castro-tickets/cedar-park-texas-h-e-b-center-at-cedar-park-2027-02-28-7-pm/concert/18091442",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6707157,
         "url": "https://www.vividseats.com/cristian-castro-tickets-cedar-park-heb-center-at-cedar-park-2-28-2027--concerts-latin-music/production/6707157",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -728,7 +728,7 @@
         "event_id": "7756939",
         "url": "https://www.ticketnetwork.com/en/p/7756939",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -777,14 +777,14 @@
         "event_id": 18091250,
         "url": "https://seatgeek.com/cristian-castro-tickets/orlando-florida-addition-financial-arena-2027-03-12-8-pm/concert/18091250",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6708112,
         "url": "https://www.vividseats.com/cristian-castro-tickets-orlando-addition-financial-arena-3-12-2027/production/6708112",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -798,7 +798,7 @@
         "event_id": "7756941",
         "url": "https://www.ticketnetwork.com/en/p/7756941",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -812,7 +812,7 @@
         "event_id": "107446233",
         "url": "https://www.stubhub.ie/cristian-castro-orlando-tickets-3-12-2027/event/107446233",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -855,14 +855,14 @@
         "event_id": 18091292,
         "url": "https://seatgeek.com/cristian-castro-tickets/miami-florida-james-l-knight-center-2027-03-13-8-pm/concert/18091292",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 6707164,
         "url": "https://www.vividseats.com/cristian-castro-tickets-miami-james-knight-center-3-13-2027--concerts-latin-music/production/6707164",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -876,7 +876,7 @@
         "event_id": "7756942",
         "url": "https://www.ticketnetwork.com/en/p/7756942",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -890,7 +890,7 @@
         "event_id": "107417433",
         "url": "https://www.stubhub.ie/cristian-castro-miami-tickets-3-13-2027/event/107417433",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

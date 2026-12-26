@@ -72,7 +72,7 @@ Many tickets are released by the venue or primary seller only days before the sh
 
 TicketNetwork is useful when the primary sale has nothing left in the section you want, or the show is a long way off and you want to see what resale looks like. It is less useful on the morning of an on-sale, when face-value tickets may still be released on the primary.
 
-On TourTicketCompare, a TicketNetwork button appears on a date only once its link has been matched to that exact event. When TicketNetwork's feed supplies one, the button also shows its lowest listed price with how long ago it was checked. Treat that as a reason to open the listing, not as the total.
+On Tour Ticket Compare, a TicketNetwork button appears on a date only once its link has been matched to that exact event. When TicketNetwork's feed supplies one, the button also shows its lowest listed price with how long ago it was checked. Treat that as a reason to open the listing, not as the total.
 
 ## FAQ
 

@@ -1,7 +1,7 @@
 // /is-it-worth-waiting: how often resale prices fell after a tour's first
 // recorded day, and what each US tour's listed prices have done lately.
 //
-// Two parts, both counts over TourTicketCompare's own price records:
+// Two parts, both counts over Tour Ticket Compare's own price records:
 //
 //   1. The published day-one finding (a constant mirroring
 //      reports/data-stories/do-resale-ticket-prices-drop-after-a-tour-goes-on-sale/figures.json,
@@ -84,26 +84,33 @@ export async function fetchWorthWaitingPairs(db, lanes, now = Date.now()) {
   const providers = [...sourceByProvider.keys()];
   if (!providers.length) return { pairs: [], ...days };
   const marks = providers.map((_, i) => `?${i + 4}`).join(",");
+  // One comparison day's rows with the same series' readings either side, so a
+  // reverted feed glitch is dropped. Each neighbour is a single step along the
+  // UNIQUE(event_id, provider, source, currency, observed_date) index. The first
+  // version ran a window over the whole table (7 million rows, 4-9 seconds); D1
+  // serves one query at a time, so every page's price read waited behind it and
+  // some failed (/concert-tickets-this-week answered 503 on 22-25 Dec 2026).
+  // A reading under the price floor is not a neighbour.
+  const neighbour = (row, op, direction) =>
+    `(SELECT n.low_price_last FROM provider_pricing_daily n
+      WHERE n.event_id = ${row}.event_id AND n.provider = ${row}.provider AND n.source = ${row}.source AND n.currency = ${row}.currency
+        AND n.observed_date ${op} ${row}.observed_date AND n.low_price_last >= ?3
+      ORDER BY n.observed_date ${direction} LIMIT 1)`;
   const result = await db
     .prepare(
-      // Find neighbours across each full series before selecting the two
-      // comparison days: the daily rollup retains reverted feed glitches.
-      `WITH series AS (
-         SELECT event_id, provider, source, currency, observed_date, low_price_last,
-                LAG(low_price_last) OVER s AS prev_price,
-                LEAD(low_price_last) OVER s AS next_price
-         FROM provider_pricing_daily
-         WHERE currency = 'USD' AND low_price_last >= ?3 AND provider IN (${marks})
-         WINDOW s AS (PARTITION BY event_id, provider, source, currency ORDER BY observed_date)
-       ), clean AS (
-         SELECT * FROM series
-         WHERE ${keepNonSpikeSql("low_price_last", "prev_price", "next_price")}
+      `WITH paired AS MATERIALIZED (
+         SELECT a.event_id, a.provider, a.source, a.low_price_last AS now_price, b.low_price_last AS then_price,
+                ${neighbour("a", "<", "DESC")} AS now_prev, ${neighbour("a", ">", "ASC")} AS now_next,
+                ${neighbour("b", "<", "DESC")} AS then_prev, ${neighbour("b", ">", "ASC")} AS then_next
+         FROM provider_pricing_daily a
+         CROSS JOIN provider_pricing_daily b
+           ON b.event_id = a.event_id AND b.provider = a.provider AND b.source = a.source AND b.currency = a.currency
+              AND b.observed_date = ?2 AND b.low_price_last >= ?3
+         WHERE a.observed_date = ?1 AND a.currency = 'USD' AND a.low_price_last >= ?3 AND a.provider IN (${marks})
        )
-       SELECT a.event_id, a.provider, a.source, a.low_price_last AS now_price, b.low_price_last AS then_price
-       FROM clean a
-       JOIN clean b
-         ON b.event_id = a.event_id AND b.provider = a.provider AND b.source = a.source AND b.currency = a.currency
-       WHERE a.observed_date = ?1 AND b.observed_date = ?2`
+       SELECT event_id, provider, source, now_price, then_price FROM paired
+       WHERE ${keepNonSpikeSql("now_price", "now_prev", "now_next")}
+         AND ${keepNonSpikeSql("then_price", "then_prev", "then_next")}`
     )
     .bind(days.latest, days.earlier, WORTH_WAITING_MIN_PRICE, ...providers)
     .all();
@@ -182,5 +189,5 @@ export function worthWaitingRowText(row) {
 }
 
 export function dayOneSummary(f = DAY_ONE_FINDING) {
-  return `For ${num(f.shows)} US shows on newly listed tours, the lowest listed resale price two weeks after TourTicketCompare first recorded it was lower at ${num(f.lower)} (${pct(f.lower, f.shows)}%), higher at ${num(f.higher)} (${pct(f.higher, f.shows)}%) and about the same at ${num(f.same)}.`;
+  return `For ${num(f.shows)} US shows on newly listed tours, the lowest listed resale price two weeks after Tour Ticket Compare first recorded it was lower at ${num(f.lower)} (${pct(f.lower, f.shows)}%), higher at ${num(f.higher)} (${pct(f.higher, f.shows)}%) and about the same at ${num(f.same)}.`;
 }

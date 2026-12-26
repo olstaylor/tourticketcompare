@@ -19,6 +19,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { UNSUPPORTED_CHEAPEST_CLAIM } from "../functions/_price-wording.js";
+import { EDITORIAL_KEYS, editorialProblems } from "./lib/editorial-standard.mjs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 // The generated file is the runtime's input, so the build and the runtime must
@@ -55,7 +56,7 @@ const SELF_TEST = process.argv.includes("--self-test");
 // time, rather than from the internal-link audit at the end of a CI run.
 const TITLE_LENGTH_LIMIT = 60;
 const META_DESCRIPTION_LENGTH_LIMIT = 160;
-const TITLE_SUFFIX = " | TourTicketCompare";
+const TITLE_SUFFIX = " | Tour Ticket Compare";
 
 // A post below this many body words is thin for a "read this article" query and
 // is published noindex,follow rather than entering the sitemap. The gate lives
@@ -76,7 +77,9 @@ const ALLOWED_KEYS = new Set([
   "review",
   "related_guides",
   "related_artists",
-  "sources"
+  "sources",
+  // Why the article exists and who scored it. Checked here, never shown.
+  ...EDITORIAL_KEYS
 ]);
 const REQUIRED_KEYS = ["title", "description", "summary", "date"];
 const ALLOWED_STATUS = new Set(["published", "draft"]);
@@ -86,7 +89,7 @@ const ALLOWED_STATUS = new Set(["published", "draft"]);
 const ALLOWED_REVIEW = new Set(["automated"]);
 // Posts are credited to the site. The `author` front-matter key is still
 // parsed, but validatePost() rejects any value other than this one.
-const DEFAULT_AUTHOR = "TourTicketCompare";
+const DEFAULT_AUTHOR = "Tour Ticket Compare";
 
 // Route shapes a post body may link to, as complete patterns rather than
 // prefixes. A prefix test accepts /artists/harry-styles/bogus and
@@ -336,6 +339,7 @@ function normalizePost(file, source) {
       .filter((entry) => entry && typeof entry === "object")
       .map((entry) => ({ label: String(entry.label ?? "").trim(), url: String(entry.url ?? "").trim() })),
     sections,
+    body,
     wordCount: countWords(body)
   };
 }
@@ -437,6 +441,11 @@ async function run() {
   };
 
   for (const post of posts) problems.push(...validatePost(post, context));
+  // A new article meets the editorial standard, whoever or whatever wrote it.
+  for (const post of publishedPosts) {
+    const others = publishedPosts.filter((other) => other.slug !== post.slug);
+    problems.push(...editorialProblems(post, others).map((problem) => `${post.file}: ${problem} (docs/CONTENT_RULES.md, "Is this article worth publishing?")`));
+  }
 
   if (problems.length) {
     console.error(`blog content validation failed (${problems.length} problem${problems.length === 1 ? "" : "s"}):`);

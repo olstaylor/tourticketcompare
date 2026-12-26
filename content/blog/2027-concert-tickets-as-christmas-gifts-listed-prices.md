@@ -18,7 +18,7 @@ related_artists:
   - gracie-abrams
 ---
 
-A concert ticket can be a Christmas present, and the price depends far more on the tour than on the day. TourTicketCompare records the lowest listed resale price for each upcoming show on Vivid Seats and TicketNetwork. For 15 well-known tours, the tables below count how many of their 2027 US shows were listed in each price band when last checked, between 5 and 7 December 2026.
+A concert ticket can be a Christmas present, and the price depends far more on the tour than on the day. Tour Ticket Compare records the lowest listed resale price for each upcoming show on Vivid Seats and TicketNetwork. For 15 well-known tours, the tables below count how many of their 2027 US shows were listed in each price band when last checked, between 5 and 7 December 2026.
 
 Each site is shown on its own and the two are never added together or ranked against each other. The count for a tour is not the same on both sites because the sites do not list every show.
 

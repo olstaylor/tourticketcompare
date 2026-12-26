@@ -30,14 +30,14 @@
         "event_id": 18688857,
         "url": "https://seatgeek.com/fonseca-tickets/duluth-georgia-atlanta-coliseum-2027-03-19-9-pm/concert/18688857",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7709493,
         "url": "https://www.vividseats.com/fonseca-tickets-duluth-atlanta-coliseum-3-19-2027/production/7709493",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,7 +51,7 @@
         "event_id": "8324778",
         "url": "https://www.ticketnetwork.com/en/p/8324778",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -110,7 +110,7 @@
         "event_id": 18688855,
         "url": "https://seatgeek.com/fonseca-tickets/durham-north-carolina-dpac-durham-performing-arts-center-2027-03-20-8-pm/concert/18688855",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -131,7 +131,7 @@
         "event_id": "8324779",
         "url": "https://www.ticketnetwork.com/en/p/8324779",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -181,14 +181,14 @@
         "event_id": 18688856,
         "url": "https://seatgeek.com/fonseca-tickets/washington-district-of-columbia-the-anthem-dc-2027-03-21-7-pm/concert/18688856",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7710131,
         "url": "https://www.vividseats.com/fonseca-tickets-washington-dc-the-anthem-3-21-2027/production/7710131",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -202,7 +202,7 @@
         "event_id": "8324780",
         "url": "https://www.ticketnetwork.com/en/p/8324780",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -216,7 +216,7 @@
         "event_id": "107674953",
         "url": "https://www.stubhub.ie/fonseca-washington-tickets-3-21-2027/event/107674953",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -260,14 +260,14 @@
         "event_id": 18688860,
         "url": "https://seatgeek.com/fonseca-tickets/reading-pennsylvania-santander-performing-arts-center-1-2027-03-24-8-pm/concert/18688860",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7710158,
         "url": "https://www.vividseats.com/fonseca-tickets-reading-santander-performing-arts-center-3-24-2027/production/7710158",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -281,7 +281,7 @@
         "event_id": "8324781",
         "url": "https://www.ticketnetwork.com/en/p/8324781",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -341,14 +341,14 @@
         "event_id": 18688859,
         "url": "https://seatgeek.com/fonseca-tickets/new-york-new-york-radio-city-music-hall-2027-03-25-8-pm/concert/18688859",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7710154,
         "url": "https://www.vividseats.com/fonseca-tickets-new-york-radio-city-music-hall-3-25-2027/production/7710154",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -362,7 +362,7 @@
         "event_id": "8324782",
         "url": "https://www.ticketnetwork.com/en/p/8324782",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -376,7 +376,7 @@
         "event_id": "107674952",
         "url": "https://www.stubhub.ie/fonseca-new-york-tickets-3-25-2027/event/107674952",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -441,7 +441,7 @@
         "event_id": 7710168,
         "url": "https://www.vividseats.com/fonseca-tickets-san-antonio-aztec-theatre---san-antonio-3-31-2027/production/7710168",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -455,7 +455,7 @@
         "event_id": "8324783",
         "url": "https://www.ticketnetwork.com/en/p/8324783",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -469,7 +469,7 @@
         "event_id": "107674951",
         "url": "https://www.stubhub.ie/fonseca-san-antonio-tickets-3-31-2027/event/107674951",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -523,7 +523,7 @@
         "event_id": 7711796,
         "url": "https://www.vividseats.com/fonseca-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-4-2-2027--concerts-latin-music/production/7711796",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -537,7 +537,7 @@
         "event_id": "8326385",
         "url": "https://www.ticketnetwork.com/en/p/8326385",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -606,7 +606,7 @@
         "event_id": "8326388",
         "url": "https://www.ticketnetwork.com/en/p/8326388",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -675,7 +675,7 @@
         "event_id": "8324784",
         "url": "https://www.ticketnetwork.com/en/p/8324784",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -734,7 +734,7 @@
         "event_id": 7710192,
         "url": "https://www.vividseats.com/fonseca-tickets-miami-kaseya-center-4-10-2027/production/7710192",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -748,7 +748,7 @@
         "event_id": "8324785",
         "url": "https://www.ticketnetwork.com/en/p/8324785",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -762,7 +762,7 @@
         "event_id": "107674168",
         "url": "https://www.stubhub.ie/fonseca-miami-tickets-4-10-2027/event/107674168",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -822,7 +822,7 @@
         "event_id": 7710196,
         "url": "https://www.vividseats.com/fonseca-tickets-orlando-kia-center-4-11-2027/production/7710196",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -836,7 +836,7 @@
         "event_id": "8324786",
         "url": "https://www.ticketnetwork.com/en/p/8324786",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -850,7 +850,7 @@
         "event_id": "107674852",
         "url": "https://www.stubhub.ie/fonseca-orlando-tickets-4-11-2027/event/107674852",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -911,7 +911,7 @@
         "event_id": 7710202,
         "url": "https://www.vividseats.com/fonseca-tickets-inglewood-youtube-theater-4-16-2027/production/7710202",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -925,7 +925,7 @@
         "event_id": "8324787",
         "url": "https://www.ticketnetwork.com/en/p/8324787",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -939,7 +939,7 @@
         "event_id": "107674857",
         "url": "https://www.stubhub.ie/fonseca-inglewood-tickets-4-16-2027/event/107674857",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1041,14 +1041,14 @@
         "event_id": 18692038,
         "url": "https://seatgeek.com/fonseca-tickets/highland-california-yaamava-theater-at-yaamava-resort-and-casino-2027-04-18-8-pm/concert/18692038",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7709588,
         "url": "https://www.vividseats.com/fonseca-tickets-highland-yaamava-resort-and-casino-at-san-manuel---yaamava-theater-4-18-2027/production/7709588",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1062,7 +1062,7 @@
         "event_id": "8326606",
         "url": "https://www.ticketnetwork.com/en/p/8326606",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1117,7 +1117,7 @@
         "event_id": 7710224,
         "url": "https://www.vividseats.com/fonseca-tickets-el-cajon-the-magnolia-4-20-2027/production/7710224",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1131,7 +1131,7 @@
         "event_id": "8324789",
         "url": "https://www.ticketnetwork.com/en/p/8324789",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1191,14 +1191,14 @@
         "event_id": 18688876,
         "url": "https://seatgeek.com/fonseca-tickets/san-jose-california-san-jose-civic-2027-04-21-8-pm/concert/18688876",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7710333,
         "url": "https://www.vividseats.com/fonseca-tickets-san-jose-san-jose-civic-4-21-2027/production/7710333",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1212,7 +1212,7 @@
         "event_id": "8325296",
         "url": "https://www.ticketnetwork.com/en/p/8325296",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1226,7 +1226,7 @@
         "event_id": "107674950",
         "url": "https://www.stubhub.ie/fonseca-san-jose-tickets-4-21-2027/event/107674950",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -1279,14 +1279,14 @@
         "event_id": 18692032,
         "url": "https://seatgeek.com/fonseca-tickets/central-east-austin-texas-united-heritage-hall-2027-04-01-8-pm/concert/18692032",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7727648,
         "url": "https://www.vividseats.com/fonseca-tickets-central-east-austin-united-heritage-hall-4-1-2027--concerts-latin-music/production/7727648",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1300,7 +1300,7 @@
         "event_id": "8332619",
         "url": "https://www.ticketnetwork.com/en/p/8332619",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

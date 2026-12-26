@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-26",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3307,6 +3307,28 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-12-19 (sanctioned path D): SeatGeek performer 1162 and Ticketmaster attraction K8vZ9171ajV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "forrest-frank",
+      "ticketmaster_attraction_id": "K8vZ917jRvf",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/forrest-frank-tickets/artist/3153717",
+      "seatgeek_performer_id": 1955726,
+      "seatgeek_artist_url": "https://seatgeek.com/forrest-frank-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-25 (sanctioned path D): SeatGeek performer 1955726 and Ticketmaster attraction K8vZ917jRvf captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "widespread-panic",
+      "ticketmaster_attraction_id": "K8vZ91713Gf",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/widespread-panic-tickets/artist/736451",
+      "seatgeek_performer_id": 2011,
+      "seatgeek_artist_url": "https://seatgeek.com/widespread-panic-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-26 (sanctioned path D): SeatGeek performer 2011 and Ticketmaster attraction K8vZ91713Gf captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

@@ -1,9 +1,10 @@
 ---
-title: "How resale ticket prices moved in the last 30 days"
-seo_title: "Resale ticket prices: 30-day moves"
+title: "How resale ticket prices moved, mid-September to mid-October 2026"
+seo_title: "Resale ticket prices, Sept to Oct 2026"
 description: "For 827 upcoming concert dates, how often each resale site's lowest listed price went down, up or stayed about the same between 16 September and 17 October."
 summary: "A count, site by site, of upcoming dates whose lowest listed resale price was lower, higher or about the same as 30 days earlier. Readings between 16 September and 17 October 2026."
 date: 2026-10-17
+updated: 2026-12-22
 status: published
 tags:
   - tour-data
@@ -11,7 +12,7 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-TourTicketCompare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
+Tour Ticket Compare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between 16 September and 17 October 2026.
 
 | Site | Dates | Lower | Higher | About the same |
 |---|---|---|---|---|
@@ -74,7 +75,7 @@ Artists with fewer than 5 dates on StubHub International are counted above but n
 
 ## What this does and doesn't say
 
-- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and TourTicketCompare doesn't have enough history yet to answer it reliably.
+- **It is a record of those 30 days, not a forecast.** A date that went down in that period could go up in the next. Whether prices tend to fall as a show gets closer is a different question, answered in [do concert ticket prices drop in the last week?](/blog/do-concert-ticket-prices-drop-in-the-last-week)
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 - **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.
 

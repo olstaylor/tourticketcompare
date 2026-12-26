@@ -1916,14 +1916,14 @@
         "event_id": 18757753,
         "url": "https://seatgeek.com/journey-tickets/stateline-nevada-tahoe-blue-event-center-2027-04-21-8-pm/concert/18757753",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7850919,
         "url": "https://www.vividseats.com/journey---rock-band-tickets-stateline-tahoe-blue-event-center-4-21-2027--concerts-rock/production/7850919",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1937,7 +1937,7 @@
         "event_id": "8365092",
         "url": "https://www.ticketnetwork.com/en/p/8365092",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1998,14 +1998,14 @@
         "event_id": 18757750,
         "url": "https://seatgeek.com/journey-tickets/stateline-nevada-tahoe-blue-event-center-2027-04-23-8-pm/concert/18757750",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7850921,
         "url": "https://www.vividseats.com/journey---rock-band-tickets-stateline-tahoe-blue-event-center-4-23-2027--concerts-rock/production/7850921",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2019,7 +2019,7 @@
         "event_id": "8365093",
         "url": "https://www.ticketnetwork.com/en/p/8365093",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2080,14 +2080,14 @@
         "event_id": 18996397,
         "url": "https://seatgeek.com/journey-tickets/las-vegas-nevada-the-cosmopolitan-of-las-vegas-2026-12-31-9-45-pm/concert/18996397",
         "verified": true,
-        "last_verified_at": "2026-12-19",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7953722,
         "url": "https://www.vividseats.com/journey---rock-band-tickets-las-vegas-cosmopolitan-of-las-vegas-12-31-2026--concerts-rock/production/7953722",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2101,7 +2101,7 @@
         "event_id": "8396179",
         "url": "https://www.ticketnetwork.com/en/p/8396179",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2117,6 +2117,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693517",
+        "url": "https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517",
+        "verified": true,
+        "last_verified_at": "2026-12-25",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4yGkeYhGMz",
@@ -2126,6 +2133,7 @@
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396179",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396179/Journey-tickets-Thu-Dec-31-2026-The-Chelsea-The-Cosmopolitan-of-Las-Vegas",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/journey-2612312145"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/journey-2612312145",
+    "stubhub_international_url": "https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517"
   }
 ]

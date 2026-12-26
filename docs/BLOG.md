@@ -1,6 +1,6 @@
 # Blog and content authoring
 
-How to write, edit, and publish the two editorial collections on TourTicketCompare — **blog posts** and **buying guides** — from a browser, from a text editor, or from GitHub, without touching code.
+How to write, edit, and publish the two editorial collections on Tour Ticket Compare — **blog posts** and **buying guides** — from a browser, from a text editor, or from GitHub, without touching code.
 
 Related: [CONTENT_RULES.md](CONTENT_RULES.md) for what may be published, [../SAFE_PUBLISHING_RULES.md](../SAFE_PUBLISHING_RULES.md) for the non-negotiables, [ROUTE_INDEXABILITY_POLICY.md](ROUTE_INDEXABILITY_POLICY.md) for how the indexability gates work elsewhere on the site.
 
@@ -12,6 +12,7 @@ Related: [CONTENT_RULES.md](CONTENT_RULES.md) for what may be published, [../SAF
 - **Those two directories are the source of truth.** `public/data/blog-content.json`, `public/data/guides-content.json` and `functions/_guide-routes.generated.js` are generated from them and must never be hand-edited.
 - **Three ways to write:** the browser editor at `/admin`, `npm run blog:new` / `npm run guides:new` locally, or GitHub's own file editor. All three produce the same Markdown file.
 - **`status: draft` means the page does not exist** — no route, no sitemap entry, no `llms.txt` line, no feed item, 404 on the URL. Set `status: published` when it is ready.
+- **A new post or guide has to be worth publishing.** The build refuses one without its buyer's question, what is new in it, the decision it helps with and a score of 80 or more from a named reviewer. See "Is this article worth publishing?" in [CONTENT_RULES.md](CONTENT_RULES.md).
 - **Two dates you never type.** A guide's "Updated" date is derived from a fingerprint of its published copy, and a source's "link checked" date is stamped by the nightly automation. See *Dates and what they claim* below.
 
 ---
@@ -93,214 +94,59 @@ lane. Ordinary event expiry or a shortage of strong topics produces an explicit
 empty shortlist. There are no AI API calls, provider lookups, D1 reads or new paid
 services. Test with `npm run blog:ideas:test` (also in `test:mvp`).
 
-## Claude article drafts (manual pilot; weekly mode disabled)
+## AI article drafts (manual only; automatic drafts paused)
 
-`blog-draft.yml` adds a separate **editorial PR stage** to the existing weekly
-opportunities issue; discovery and deployment are unchanged. It never approves,
-marks ready or merges an editorial PR. Every generated article explicitly has
-`status: draft`, even after automated review passes. A human must decide whether
-it is useful and substantiated before publication.
+Automatic drafts have been paused since 22 December 2026: all ten drafts the old
+process produced were tour guides that repeated the artist page, and none is still
+live. The process was rebuilt that day. Setting the repository Actions variable
+`BLOG_DRAFT_ENABLED=true` resumes automatic runs after Weekly blog opportunities
+(Monday, Thursday), at most one new draft PR in any 7 days.
 
-### Named tour guides
+`blog-draft.yml` runs `scripts/draft-blog-article.mjs`. It never publishes, marks
+ready or merges anything.
 
-A manual run can take `artists` (up to four artist slugs, comma separated) and
-drafts a tour guide for each instead of the weekly ideas: the earliest fresh,
-verified date in each city (up to 12), rechecked against Ticketmaster, with the
-same content checks and budget as other drafts. Artists that already have a tour
-guide, are not indexable or have fewer than three eligible cities are skipped.
-Run one artist at a time: a run starts no further paid draft once it has spent
-$0.50, and a draft that fails a check after the model call is saved in the run's
-`blog-draft-report` artifact as `REJECTED-<slug>.md` with the reason, so the
-spend can be inspected. A failed manual run may use a numbered branch
-(`-2` up to `-9`) for the next attempt.
+1. **Should this be written?** `scripts/lib/article-questions.mjs` lists the
+   questions an article may answer and decides each one for free. It refuses when
+   an existing page answers the question (and names the page), when fewer
+   than three visitors clicked through to a seller for the artist in 14 days (unless
+   a person named the topic), or when the price record is thin or unclear.
+2. **Code works out the comparisons.** The same module produces finished findings,
+   a table and the limits, all from one site in one currency. Every upcoming date
+   it uses is rechecked with Ticketmaster; a date that no longer matches is left
+   out and the figures are worked out again.
+3. **The model explains them.** It cannot use a figure that is not in the evidence,
+   has no minimum length, is held to about 300 words and 12 prices or percentages
+   outside the table, and may answer "reject".
+4. **Checks, then a review.** `checkDraft` catches stray figures, links, filler and
+   copied templates. A separate review call scores the article on the scorecard in
+   [CONTENT_RULES.md](CONTENT_RULES.md) ("Is this article worth publishing?"). Each
+   draft gets at most one rewrite, including a passing one with changes still to make.
+   After that it is kept or rejected.
 
-A tour guide can go live before the public sale. A date whose public on-sale is
-still ahead carries that time, and the Ticketmaster recheck must confirm it
-exactly. A date the Ticketmaster sync added but has not stamped yet
-(`last_verified_at` null, common for a just-announced tour) is eligible only
-while its public sale is still ahead, and it is dropped unless that run's
-current Ticketmaster check confirms it. A stale date is never used.
+| Mode | Cost | What it does |
+|---|---|---|
+| `preview` | Free | Yes or no, with the reason, for the named topics or for every question across the artists visitors are clicking for |
+| `trial` | Paid | Drafts and scores the named topics into the run's `blog-draft-report` artifact. No branch or PR |
+| `live` | Paid | The same, and opens a draft PR for an article that passes |
 
-Scheduled runs also add new tours by themselves (2026-11-06). Every artist the
-auto-promote lane added in the last 21 days (`recentTourArtists`,
-`withNewTourGuides` in `scripts/lib/blog-drafting.mjs`) is offered as a tour-guide
-candidate beside the weekly ideas, under the same gates. Candidates are ranked
-by merit, with at most one article per artist per run, and the usual spend and
-open-draft limits apply. A just-announced tour usually clears the three-city gate
-only once its dates have been re-verified (`needs_recheck` cleared), so it is
-drafted at the first run after that.
+Name topics as `question:artist`, up to four: `which-night:john-mayer`,
+`wait-or-buy:don-omar`. The weekly blog-ideas issue is for people and no longer
+chooses what the model writes. To add a question, add it to `QUESTIONS` with the
+evidence it needs and the page that would already answer it.
 
-Tour guides are price-led. Where the artist has recent daily price snapshots
-(`provider_pricing_daily`, read through the same Cloudflare secrets as the show
-priority), the evidence carries each site's lowest listed price per city, the
-move over the last 30 days and any listing far below that site's other dates.
-The draft may quote only those exact strings, each attributed to its site and
-currency; sites are never ranked against each other, converted or predicted.
-Without price data the guide is drafted without prices. It says nothing about
-weekdays, time zones or country versions of ticket sites.
+Budget: £30 a month (owner decision 2026-11-02). Each article reserves at most
+$1.50 over at most five calls, and a run stops starting articles once it has spent
+that much. The constants are in `scripts/lib/blog-drafting.mjs` and every run
+reports its real cost. A rejected live draft keeps its branch, so an automatic run
+never pays for that topic twice.
 
-### Integration and budget
+To publish an accepted draft, read it, then on its PR branch set
+`status: published` and the real date, run `npm run blog:build`,
+`npm run og:build` and `npm run content:provenance`, and commit the results.
+The score is an automated opinion, not approval.
 
-The [official Claude Code Action v1](https://github.com/anthropics/claude-code-action)
-and its [current configuration](https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md)
-were reviewed for this implementation. It supports API-key authentication,
-automation prompts and bounded turns, but its general tool-using agent is more
-capability than this pilot needs. Instead, the script calls Anthropic's supported
-Messages API directly (`POST https://api.anthropic.com/v1/messages`, version
-`2023-06-01`) using Node's built-in fetch. No Claude CLI login, Claude GitHub App,
-new npm dependency or additional research subscription is required.
-
-The fixed model is `claude-haiku-4-5-20251001`. At most **two requests** are made:
-one original draft (4,500 output tokens maximum), then a separate evidence review
-(1,500 maximum). Each input is limited to 48,000 UTF-8 bytes including system
-instructions. A conservative byte-based token estimate plus framing reserves the
-request cost before sending; the combined reservation must fit **US$0.15 per
-attempt**, using Haiku 4.5's US$1/M input and US$5/M output list rates. Actual
-token usage and estimated dollars are reported in the artifact and successful
-PR. This is an application estimate, not a provider billing cap; check current
-Anthropic pricing and set a separate small workspace spend limit in Anthropic.
-Typical costs should be cents; at the reservation limit five weekly attempts
-would be US$0.75. GitHub Actions usage is separate.
-
-There are no API retries, fallback models, tools, web search or paid research
-services. Requests time out after 90 seconds and the job after 50 minutes; the
-longer job budget covers the existing full-repository test and schema renderers.
-Unavailable models/credentials, rate limits, malformed/truncated output,
-unsupported claims or failed tests stop the attempt. A live attempt reserves a
-unique `automation/blog-draft-YYYY-MM-DD` branch **before** model spending. The
-reservation is retained on failure, including ambiguous request/PR timeouts, so
-rerunning cannot spend again that UTC week. Do not delete a reservation to retry
-without inspecting its run, branch, usage and any existing PR. An open editorial
-PR also blocks new drafting, including human PRs detected by changed Markdown
-filenames rather than titles; an automated PR created within the last seven days blocks it
-even if subsequently closed or merged. Global workflow concurrency prevents
-overlapping jobs. Historical PRs suppress repeat artist buying topics.
-
-### Configure and test manually
-
-After the implementation PR is reviewed and merged:
-
-1. Add repository Actions secret **`ANTHROPIC_API_KEY`**, using an Anthropic
-   Console API key from the workspace whose credits/budget you want to use.
-   There is no extra Anthropic API secret parameter. Never paste the key into
-   issue text, article files, workflow inputs or logs. A local Claude Code login
-   does not authenticate this job.
-2. Keep the existing **`TICKETMASTER_API_KEY`** Actions secret for current
-   exact-event checks through the official Discovery API. With no usable key or
-   Discovery ID, evidence explicitly says **not checked**; a provider request
-   failure or identity mismatch aborts before drafting. No source crawling is
-   performed. An API recheck is independent of the stored repository snapshot,
-   **not corroboration by another publisher**, and never proves inventory.
-3. Allow GitHub Actions to create pull requests. The job uses the existing
-   `automation-identity` action and optional Automation App configuration, or
-   `GITHUB_TOKEN`. Its permissions are contents/write, PRs/write, issues/read
-   and actions/write. Actions/write only dispatches the existing Prelaunch
-   Validation workflow because a `GITHUB_TOKEN`-created PR does not trigger PR
-   CI automatically. No merge endpoint is used.
-4. Run **Blog article draft** with `mode: preview`, issue **1538**. Preview reads
-   the current managed issue and current trusted `main`, selects at most one
-   candidate and makes no Claude calls. When `TICKETMASTER_API_KEY` is configured,
-   preview also performs the same free current-event checks as live mode, without
-   reserving the weekly slot. Mismatch errors identify the stored event and fields
-   (not raw API response values). Fix or investigate those discrepancies before
-   attempting live mode. Preview can run even while a failed live reservation exists.
-   This rolling issue must describe the current
-   UTC week; rerun discovery if it is stale. The workflow ignores a dispatch's
-   selected branch and always checks out `main`.
-5. Run `mode: mock` for a repeatable historical integration test of #1538. This
-   uses frozen committed evidence and hand-written model responses dated
-   2026-10-12 in a disposable copy. **No Claude generation, external fact-check,
-   GitHub article PR or publication is proven by this test.** Local equivalent:
-   `BLOG_DRAFT_MODE=mock npm run blog:draft`. The artifact includes
-   `MOCK-article.md`, evidence, review and test results.
-6. Run `mode: live`, issue **1538**, for the first real test while the managed
-   recommendations are current. Inspect `blog-draft-report` and the resulting
-   draft PR. A real successful run is needed before treating the model output
-   quality, account/model access and end-to-end GitHub authentication as proven.
-
-The historical #1538 mocked test selects a Greta Van Fleet date-and-ticket-options
-guide for the future 2027 shows, rather than repeating the October presale
-windows. Mico lacks sufficient comparable routes; the Malcolm Todd nights have
-too little search runway; existing Metallica buying copy suppresses that topic.
-Selection recomputes evidence using the existing discovery library and intersects
-it with the current issue history. Issue prose is never model instructions.
-The discovery score is not a demand or revenue signal. Buying guides need at
-least three independently checked comparison dates surviving a 60-day runway
-and three cities; night-choice articles need at least three dates surviving
-42 days. These include time for review and search discovery. Weak or empty
-shortlists produce no article. Search demand and affiliate operation still need
-editorial judgement; no monthly-profit estimate is inferred.
-
-### Evidence and human approval
-
-The model receives only selected repository evidence, existing overlapping copy,
-approved internal routes and the publishing rules. Fresh Ticketmaster API checks,
-when performed, compare artist, exact event identity/URL, venue, city, local date,
-timezone and event status. Public-sale/presale timestamps are kept as stored
-evidence, not independently verified schedule claims. The initial pilot omits
-all sale-window claims, codes, eligibility, package/venue rules, prices and
-unsupported numeric assertions to avoid expired or speculative buying promises.
-
-Deterministic checks reject invented citations/links/dates, unsafe Markdown,
-duplicate topics, copied paragraphs, prohibited claims and attempts to publish.
-A second Claude request reviews every material assertion against the evidence;
-its claim audit may cite only supplied URLs and cannot invent an external check.
-It is fallible, including omissions from a claim ledger or a false supported
-verdict. Natural-language factual accuracy, originality, useful differentiation,
-keyword overlap and current ticket-route operation remain **human checks**.
-Reports retain the evidence snapshot, captured/check times, Markdown/evidence
-hashes, usage and claim review. The PR lists citations, commercial purpose,
-original recommendation, tests and outstanding editorial checks. Draft content
-cannot render, be indexed or appear in sitemap/RSS/llms.txt.
-
-On the article PR branch, after checking and editing the article:
-
-```bash
-# Human: set status: published and the actual publication date in the Markdown.
-npm run blog:draft -- --prepare-approved greta-van-fleet-ticket-options
-npm run blog:check
-npm run test:mvp
-npm run schema:validate
-git diff --check
-# Commit the reviewed Markdown and generated outputs on this PR branch.
-```
-
-The preparation command reuses `guides:build`, `blog:build`,
-`content:provenance`, the final `guides:build`, and targeted `og:build`. Include
-the new `public/og/blog-<slug>.png` and `functions/_og-cards.generated.js` when
-publishing. Drafts have no page and need no social asset. Mark the PR ready only
-after the generated outputs and normal CI pass, then merge it yourself.
-Cloudflare Pages' existing `main` deployment serves the committed compiled JSON;
-`content-build.yml` remains the rebuild mechanism for Markdown merges. Including
-generated outputs in the reviewed PR makes publication independent of a later
-bot rebuild. No second deployment pipeline has been added.
-
-The automated publication test simulates human approval in a disposable copy:
-a draft returns 404 and is absent from discovery outputs; the published compiled
-article returns 200 with self-canonical, `index,follow`, BlogPosting, sitemap,
-RSS, llms.txt and a generated OG card. This verifies the repository publication
-contract, **not an actual Cloudflare deployment**.
-
-### Enable weekly drafting only after a real manual test
-
-Both repository Actions variables must explicitly equal `true`:
-
-- **`BLOG_DRAFT_LIVE_PROVEN`**: owner confirms a real manual live draft PR was
-  created and its quality/evidence/authentication were reviewed.
-- **`BLOG_DRAFT_ENABLED`**: owner opts into weekly drafting. Unset or `false`
-  disables it. Both variables are left unset by this implementation.
-
-Optionally set **`BLOG_IDEAS_ISSUE`** to the managed issue number (default 1538).
-Automatic mode runs only after the existing **Weekly blog opportunities** workflow
-succeeds on upstream `main`, first run attempt only. It does not consume artifacts
-or execute code from the triggering run. Set `BLOG_DRAFT_ENABLED=false` to stop
-automatic drafting. Enabling it authorises at most one new draft PR per week,
-not article approval, merge or unattended publication. Automated drafting is capped at one new draft PR in any rolling 7 days
-(owner decision 2026-11-20; `MAX_DRAFTS_PER_WEEK` in `scripts/lib/blog-drafting.mjs`),
-counted from existing automated draft PRs of any state, so the Monday and
-Thursday runs share it. A manual dispatch that names artists is an explicit
-request and is not capped. Some weeks intentionally
-produce nothing, and an outstanding editorial PR pauses the next week.
+Secrets: `ANTHROPIC_API_KEY`, `TICKETMASTER_API_KEY`, and the Cloudflare read token
+for price history. Tests: `npm run blog:draft:test`.
 
 ## Cheapest-tickets pilot
 
@@ -393,7 +239,7 @@ city-prices (`gatherPriceLanes` and `chooseTourMarket` in
 `scripts/lib/data-stories.mjs`), and writes these under a stable slug,
 `/blog/<artist>-tour-ticket-prices-by-city`:
 
-- `content/blog/<slug>.md`: a draft post with the city table (every city up to
+- `content/blog/<slug>.md`: a draft post (a new one stays a draft until it meets the editorial standard, since 2026-12-22; one already live stays live) with the city table (every city up to
   20, else the ten lowest and ten highest), method, coverage and the shared
   price disclosure. Each city links to its artist-city page, and the post links
   the artist's price guide.
@@ -461,11 +307,11 @@ sources:
 | `description` | yes | Search snippet. 50-160 characters, enforced. |
 | `summary` | yes | Index card text and the page's lead paragraph. |
 | `date` | yes | `YYYY-MM-DD`. Publication date. |
-| `seo_title` | no | Shorter browser-tab and search title. ` \| TourTicketCompare` is appended, so keep this to 40 characters. Defaults to `title`. |
+| `seo_title` | no | Shorter browser-tab and search title. ` \| Tour Ticket Compare` is appended, so keep this to 40 characters. Defaults to `title`. |
 | `updated` | no | `YYYY-MM-DD`, not earlier than `date`. Only move it when a published post's facts or guidance change. Adding or rewording internal links, navigation or a cross-link paragraph is not a revision and leaves it alone (Google treats a date moved without a substantial change as false freshness). |
 | `status` | no | `published` or `draft`. Defaults to `published`; the `/admin` editor and `npm run blog:new` default to `draft`. |
 | `tags` | no | Lowercase hyphenated slugs. |
-| `author` | no | Defaults to `TourTicketCompare`, and the build rejects any other value: bylines credit the site (see `docs/CONTENT_RULES.md` → Voice and Attribution). The BlogPosting `author` is the Organization node, and the page adds "Published by Ollie Taylor, founder" (no `editor`, since he has not read every post). |
+| `author` | no | Defaults to `Tour Ticket Compare`, and the build rejects any other value: bylines credit the site (see `docs/CONTENT_RULES.md` → Voice and Attribution). The BlogPosting `author` is the Organization node, and the page adds "Published by Ollie Taylor, founder" (no `editor`, since he has not read every post). |
 | `related_guides` | no | Guide slugs without the `/guides/` prefix. Must exist. Each guide named here also links back to the post, under "From the blog" (newest three posts per guide). |
 | `related_artists` | no | Artist slugs. Must exist in `public/data/artists.json`. Each artist named here also links back to the post from its artist page (newest three posts per artist). The first three named artists that are indexable and have upcoming shows also get a ticket-routes panel above the post body (date board, price guide when live, next indexable city pages; links only, no prices). |
 | `sources` | no | `label` + https `url` pairs. Rendered as a Sources section and as schema citations. |
@@ -512,7 +358,7 @@ howto:
 
 | Key | Required | Notes |
 |---|---|---|
-| `title` | yes | The search-result headline. ` \| TourTicketCompare` is appended automatically when the two fit in 60 characters, so leave the suffix off. |
+| `title` | yes | The search-result headline. ` \| Tour Ticket Compare` is appended automatically when the two fit in 60 characters, so leave the suffix off. |
 | `h1` | yes | The heading on the page and the link text everywhere the guide is listed. Under 70 characters. |
 | `description` | yes | Search snippet and page lead. 50-160 characters, enforced. |
 | `status` | no | `published` or `draft`. Defaults to `draft`. |
@@ -622,7 +468,7 @@ The token scope is `public_repo` rather than `repo`, so even a leaked token cann
 
 1. **Add the hostname to the Cloudflare Pages project.** Pages → `tourticketcompare` → *Custom domains* → *Set up a custom domain* → `admin.tourticketcompare.com`. Cloudflare adds the DNS record for you when the zone is on Cloudflare. It is the same Pages project — there is nothing extra to deploy.
 2. **Create a GitHub OAuth App** at <https://github.com/settings/developers> → *New OAuth App*.
-   - Application name: anything, e.g. `TourTicketCompare content editor`
+   - Application name: anything, e.g. `Tour Ticket Compare content editor`
    - Homepage URL: `https://admin.tourticketcompare.com`
    - **Authorization callback URL: `https://admin.tourticketcompare.com/api/admin/callback`** — this must match exactly.
 3. **Generate a client secret** and copy both values.

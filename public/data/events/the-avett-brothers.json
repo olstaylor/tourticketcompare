@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/the-avett-brothers-tickets-asheville-harrahs-cherokee-center-asheville-12-31-2026/production/7540521",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-avett-brothers-asheville-north-carolina-12-31-2026/event/2D00652425E3F382",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-26",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -30,14 +30,14 @@
         "event_id": 18580244,
         "url": "https://seatgeek.com/the-avett-brothers-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2026-12-31-8-pm/concert/18580244",
         "verified": true,
-        "last_verified_at": "2026-12-18",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7540521,
         "url": "https://www.vividseats.com/the-avett-brothers-tickets-asheville-harrahs-cherokee-center-asheville-12-31-2026/production/7540521",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-23",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -51,7 +51,7 @@
         "event_id": "8270729",
         "url": "https://www.ticketnetwork.com/en/p/8270729",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -67,13 +67,6 @@
     "status": "on-sale",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-09-18T14:00:00Z",
-        "end": "2026-12-26T05:00:00Z"
-      }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8270729",
     "genre": "Folk",
@@ -110,14 +103,14 @@
         "event_id": 18754598,
         "url": "https://seatgeek.com/the-avett-brothers-tickets/orlando-florida-house-of-blues-orlando-2027-03-19-6-30-pm/concert/18754598",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833565,
         "url": "https://www.vividseats.com/the-avett-brothers-tickets-lake-buena-vista-house-of-blues-orlando-3-19-2027/production/7833565",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -138,14 +131,14 @@
         "event_id": "8394877",
         "url": "https://www.ticketnetwork.com/en/p/8394877",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107691104",
         "url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-19-2027/event/107691104",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },
@@ -193,14 +186,14 @@
         "event_id": 18754597,
         "url": "https://seatgeek.com/the-avett-brothers-tickets/orlando-florida-house-of-blues-orlando-2027-03-20-6-30-pm/concert/18754597",
         "verified": true,
-        "last_verified_at": "2026-12-20",
+        "last_verified_at": "2026-12-24",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7833523,
         "url": "https://www.vividseats.com/the-avett-brothers-tickets-lake-buena-vista-house-of-blues-orlando-3-20-2027/production/7833523",
         "verified": true,
-        "last_verified_at": "2026-12-22",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -214,7 +207,7 @@
         "event_id": "8367246",
         "url": "https://www.ticketnetwork.com/en/p/8367246",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -228,7 +221,7 @@
         "event_id": "107691107",
         "url": "https://www.stubhub.ie/the-avett-brothers-orlando-tickets-3-20-2027/event/107691107",
         "verified": true,
-        "last_verified_at": "2026-12-21",
+        "last_verified_at": "2026-12-25",
         "availability_status": "listed"
       }
     },

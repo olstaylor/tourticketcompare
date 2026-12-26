@@ -1,6 +1,6 @@
 # Vivid Seats CTA sync log
 
-Generated: 2026-12-22T01:37:14.795Z
+Generated: 2026-12-25T23:37:32.867Z
 
 Written by `scripts/sync-vividseats-events.mjs`. Identity anchor: an
 exact-name Impact Marketplace Products query for a registry-verified
@@ -10,16 +10,16 @@ timezone) against the Vivid Seats production slug date.
 ## Run summary
 
 - Mode: apply
-- Events selected: 1961
-- Events skipped before API checks: 2186
+- Events selected: 1970
+- Events skipped before API checks: 2199
 - API calls made: 236
-- Verified provenance written: 455
-- URLs added: 14
-- URLs corrected: 1
+- Verified provenance written: 462
+- URLs added: 30
+- URLs corrected: 0
 - URLs cleared: 0
-- Provenance un-verified: 5
-- Conflicts (ambiguous, untouched): 5
-- No qualifying listing: 1481
+- Provenance un-verified: 3
+- Conflicts (ambiguous, untouched): 4
+- No qualifying listing: 1471
 - Transient API errors (untouched, retried next run): 0
 - Stopped early: no
 
@@ -45,6 +45,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-niall-horan-2027-new-orleans-g5viz_1xkcnon | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-niall-horan-2027-houston-z7r9jz1a709uy | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-niall-horan-2027-fort-worth-vvg1yz_1r1jeer | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-niall-horan-2027-denver-g5vzz_1lspoiu | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-niall-horan-2027-west-valley-city-g5vzz_1xafaiw | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-niall-horan-2027-phoenix-17k8v0g61ruofyr | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-niall-horan-2027-vancouver-1778v0g61qodyye | niall-horan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -65,7 +66,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-teddy-swims-2027-hamburg-z698xzc2z16vpvz6g3 | teddy-swims | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-teddy-swims-2027-fornebu-z698xzb_z1aakf8y | teddy-swims | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-teddy-swims-2027-praha-9-z698xzu0z1kq9x78k | teddy-swims | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-teddy-swims-2027-glasgow-17uov0g62nloztk | teddy-swims | add (applied) | 7940700 | https://www.vividseats.com/teddy-swims-tickets-glasgow-ovo-hydro-4-14-2027/production/7940700 | - |
+| tm-teddy-swims-2027-glasgow-17uov0g62nloztk | teddy-swims | verify (applied) | 7940700 | https://www.vividseats.com/teddy-swims-tickets-glasgow-ovo-hydro-4-14-2027/production/7940700 | - |
 | tm-teddy-swims-2027-fornebu-z698xzb_z1ko4pa1v | teddy-swims | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-teddy-swims-2027-rho-zg9rmiynyz1dv1 | teddy-swims | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-five-finger-death-punch-2027-odz-z698xzqpz1k-o8yj_ | five-finger-death-punch | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -89,11 +90,9 @@ timezone) against the Vivid Seats production slug date.
 | tm-luke-combs-2027-edmonton-1av7z_8gkw3oea5 | luke-combs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-luke-combs-2027-minneapolis-z7r9jz1aazgx6 | luke-combs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-blue-october-2027-amarillo-z7r9jz1a7pxau | blue-october | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-blue-october-2027-vancouver-1778v0g61pgtl-u | blue-october | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-blue-october-2027-portland-z7r9jz1a70_-u | blue-october | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-blue-october-2027-portland-z7r9jz1a70of9 | blue-october | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-blue-october-2027-saint-louis-1ae7z_3gkiei5ox | blue-october | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb | pentatonix | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-nothing-but-thieves-2027-amsterdam-z698xzbpz1k4d_v4s | nothing-but-thieves | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-nothing-but-thieves-2027-amsterdam-z698xzbpz1k86ab8e | nothing-but-thieves | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-nothing-but-thieves-2027-assago-zg9rmiynyzefv7 | nothing-but-thieves | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -153,7 +152,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-stella-lefty-2027-london-g5dzz_9lbgmxm | stella-lefty | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-stella-lefty-2027-london-g5dzz_b5su6yg | stella-lefty | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-vancouver-1aozkfbgkd_gms9 | saint-levant | verify (applied) | 7505908 | https://www.vividseats.com/saint-levant-tickets-vancouver-malkin-bowl---stanley-park-5-12-2027--concerts-pop/production/7505908 | - |
-| tm-saint-levant-2027-vancouver-1aozkfbgkdqarvt | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-toronto-177zv0g6cemiqt_ | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-toronto-177zv0g6cemcutq | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-boston-vvg17z_cxqdi4_ | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -174,7 +172,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-saint-levant-2027-los-angeles-vvg10z_cjir6zj | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-los-angeles-vvg10z_cjil6zv | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-san-francisco-g5vyz_cj596wt | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-saint-levant-2027-glasgow-1adbz_fgkb_vncq | saint-levant | verify (applied) | 7744441 | https://www.vividseats.com/saint-levant-tickets-glasgow-swg3-galvanizers-yard-1-18-2027/production/7744441 | - |
+| tm-saint-levant-2027-glasgow-1adbz_fgkb_vncq | saint-levant | unverify (applied) | - | - | stored URL failed: stored production id 7744441 not found in the fully-paginated Vivid Seats catalog for 'Saint Levant' (confirmed gone); previously verified record no longer matches |
 | tm-saint-levant-2027-manchester-g5dzz_fbnzksb | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-saint-levant-2027-ciudad-de-mexico-g5dvz_o3qzslc | saint-levant | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-airborne-toxic-event-2026-glenside-z7r9jz1a70_pw | the-airborne-toxic-event | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -199,7 +197,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-the-airborne-toxic-event-2027-menlo-park-z7r9jz1a70ijm | the-airborne-toxic-event | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-airborne-toxic-event-2027-menlo-park-z7r9jz1a7pj3f | the-airborne-toxic-event | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-morat-2027-rosemont-vvg18z_1rgckw0 | morat | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-morat-2027-london-1adjz_bgkmmh4y6 | morat | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-morat-2027-amsterdam-z698xzbpz16vb4zp-a | morat | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-missio-2027-cudahy-z7r9jz1aaziv_ | missio | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-missio-2027-cleveland-vv17fz_8gkl63cwa | missio | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -230,7 +227,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-michelle-branch-2027-saint-louis-vv17bz_8gknw__z8 | michelle-branch | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-michelle-branch-2027-tulsa-z7r9jz1aazuoa | michelle-branch | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-michelle-branch-2027-tulsa-z7r9jz1aa7vv3 | michelle-branch | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-fkj-2027-vancouver-1778v0g65j57kh7 | fkj | add (applied) | 7092911 | https://www.vividseats.com/fkj-tickets-vancouver-commodore-ballroom-4-25-2027/production/7092911 | - |
+| tm-fkj-2027-vancouver-1778v0g65j57kh7 | fkj | verify (applied) | 7092911 | https://www.vividseats.com/fkj-tickets-vancouver-commodore-ballroom-4-25-2027/production/7092911 | - |
 | tm-fkj-2027-vancouver-1778v0g6g4hh0bi | fkj | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-fkj-2027-atlanta-vvg1zz_59up5bx | fkj | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-fkj-2027-brisbane-177yv0g6ckieecd | fkj | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -297,16 +294,13 @@ timezone) against the Vivid Seats production slug date.
 | tm-tobymac-2027-norfolk-z7r9jz1aav8r3 | tobymac | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-tobymac-2027-saint-louis-vv1akzkf_gkdu8agp | tobymac | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-tobymac-2027-sioux-falls-vv1akzkg_gkd7w414 | tobymac | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-tobymac-2027-goshen-z7r9jz1aak3_- | tobymac | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yuridia-2027-palm-desert-vvg1iz_35qkx8b | yuridia | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yuridia-2027-highland-z7r9jz1aav-j_ | yuridia | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yuridia-2027-san-diego-vvg1iz_3fqrwdv | yuridia | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-charli-xcx-2027-dublin-16voz_3jvg7sk3f | charli-xcx | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-charli-xcx-2027-amsterdam-z698xzbpz1kqn76of | charli-xcx | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-charli-xcx-2027-glasgow-1kuovp1bgacpxio | charli-xcx | verify (applied) | 7552865 | https://www.vividseats.com/charli-xcx-tickets-glasgow-ovo-hydro-2-15-2027--concerts-pop/production/7552865 | - |
-| tm-trans-siberian-orchestra-2026-cleveland-z7r9jz1aavx-d | trans-siberian-orchestra | verify (applied) | 7536515 | https://www.vividseats.com/trans-siberian-orchestra-tickets-cleveland-rocket-arena-12-22-2026/production/7536515 | - |
-| tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1 | trans-siberian-orchestra | verify (applied) | 7536509 | https://www.vividseats.com/trans-siberian-orchestra-tickets-indianapolis-gainbridge-fieldhouse-12-22-2026/production/7536509 | - |
-| tm-trans-siberian-orchestra-2026-detroit-vv17oz_8gkyvghou | trans-siberian-orchestra | verify (applied) | 7536458 | https://www.vividseats.com/trans-siberian-orchestra-tickets-detroit-little-caesars-arena-12-23-2026/production/7536458 | - |
-| tm-trans-siberian-orchestra-2026-rosemont-vv1a7zkffgkdsxaxx | trans-siberian-orchestra | verify (applied) | 7536573 | https://www.vividseats.com/trans-siberian-orchestra-tickets-rosemont-allstate-arena-12-23-2026--concerts-world-music/production/7536573 | - |
 | tm-trans-siberian-orchestra-2026-newark-vv1aezkf_gkdmwuvf | trans-siberian-orchestra | verify (applied) | 7536431 | https://www.vividseats.com/trans-siberian-orchestra-tickets-newark-prudential-center-12-26-2026/production/7536431 | - |
 | tm-trans-siberian-orchestra-2026-milwaukee-vv1a6zkfogkdqpudv | trans-siberian-orchestra | verify (applied) | 7536381 | https://www.vividseats.com/trans-siberian-orchestra-tickets-milwaukee-fiserv-forum-12-26-2026/production/7536381 | - |
 | tm-trans-siberian-orchestra-2026-washington-17a8v0g62bwqi08 | trans-siberian-orchestra | verify (applied) | 7536405 | https://www.vividseats.com/trans-siberian-orchestra-tickets-washington-capital-one-arena-12-27-2026/production/7536405 | - |
@@ -325,7 +319,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-the-psychedelic-furs-2027-saint-petersburg-z7r9jz1aavsof | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-bethlehem-vv17fz_3gkmknapk | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-ridgefield-z7r9jz1aavuq6 | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-the-psychedelic-furs-2027-birmingham-g5dzz_kk-v07y | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-london-1amzkfwgkeiysgf | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-san-antonio-g5diz_a6js1qk | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-houston-g5diz_a5ghu6h | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -333,10 +326,8 @@ timezone) against the Vivid Seats production slug date.
 | tm-the-psychedelic-furs-2027-new-orleans-g5viz_ad68eh6 | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-orlando-1aefz_agku_10hc | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-psychedelic-furs-2027-charlotte-g5evz_ausriiu | the-psychedelic-furs | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-the-warning-2027-madrid-z698xz2qz1k_074bf | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-warning-2027-barcelona-z698xz2qz16vgvavjf | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-warning-2027-birmingham-g5dzz_3jthdkp | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-the-warning-2027-manchester-g5dzz_3jr_df6 | the-warning | unverify (applied) | - | - | stored URL failed: stored production id 7557168 not found in the fully-paginated Vivid Seats catalog for 'The Warning' (confirmed gone); previously verified record no longer matches |
 | tm-the-warning-2027-vancouver-z7r9jz1aavjo7 | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-warning-2027-oklahoma-city-z7r9jz1aavtgp | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-warning-2027-montreal-1ad7z_3gknfhkqk | the-warning | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -359,7 +350,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-death-cab-for-cutie-2027-austin-z7r9jz1aa7sc6 | death-cab-for-cutie | verify (applied) | 7768721 | https://www.vividseats.com/death-cab-for-cutie-tickets-central-east-austin-united-heritage-hall-3-23-2027/production/7768721 | - |
 | tm-atmosphere-2027-boise-g5vzz_kkmetdo | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-atmosphere-2027-vancouver-1av7z_3gkx859iu | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-atmosphere-2027-eugene-z7r9jz1aaez3b | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-atmosphere-2027-joliet-vv17jz_3gknvxst7 | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-atmosphere-2027-green-bay-z7r9jz1aavz-e | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-atmosphere-2027-omaha-z7r9jz1aaez39 | atmosphere | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -460,7 +450,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-the-interrupters-2027-london-g5vhz_4d3nbns | the-interrupters | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-interrupters-2027-k-benhavn-v-z698xzc4z1k8bb3pe | the-interrupters | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-interrupters-2027-glasgow-1adbz_4gkd6f167 | the-interrupters | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dinosaur-jr-2027-brooklyn-z7r9jz1aavk1a | dinosaur-jr | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dinosaur-jr-2027-orlando-z7r9jz1aav8-u | dinosaur-jr | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dinosaur-jr-2027-athens-z7r9jz1aavk1o | dinosaur-jr | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dinosaur-jr-2027-nashville-g5viz_o987bgu | dinosaur-jr | verify (applied) | 7491786 | https://www.vividseats.com/dinosaur-jr-tickets-nashville-brooklyn-bowl---nashville-2-26-2027/production/7491786 | - |
@@ -508,12 +497,12 @@ timezone) against the Vivid Seats production slug date.
 | tm-haiden-henderson-2027-salt-lake-city-z7r9jz1aaeefa | haiden-henderson | verify (applied) | 7593326 | https://www.vividseats.com/haiden-henderson-tickets-salt-lake-city-the-complex---the-grand-5-6-2027--concerts-pop/production/7593326 | - |
 | tm-haiden-henderson-2027-praha-5-z698xzu0z16v1ec67a | haiden-henderson | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-haiden-henderson-2027-west-hollywood-z7r9jz1aaeexf | haiden-henderson | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-haiden-henderson-2027-minneapolis-z7r9jz1aaeerb | haiden-henderson | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-haiden-henderson-2027-minneapolis-z7r9jz1aaeerb | haiden-henderson | add (applied) | 7597366 | https://www.vividseats.com/haiden-henderson-tickets-minneapolis-7th-street-entry-5-2-2027/production/7597366 | - |
 | tm-dylan-scott-2026-milwaukee-z7r9jz1aavse9 | dylan-scott | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dylan-scott-2027-omaha-1aezz_3gknwydtt | dylan-scott | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dylan-scott-2027-albuquerque-g5vzz_3mo5e82 | dylan-scott | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dylan-scott-2027-chandler-1av0z_3gkshqv4x | dylan-scott | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dylan-scott-2027-orlando-16efz__zvg7stfi | dylan-scott | add (applied) | 8070403 | https://www.vividseats.com/dylan-scott-tickets-orlando-hard-rock-live---orlando-4-2-2027/production/8070403 | - |
+| tm-dylan-scott-2027-orlando-16efz__zvg7stfi | dylan-scott | verify (applied) | 8070403 | https://www.vividseats.com/dylan-scott-tickets-orlando-hard-rock-live---orlando-4-2-2027/production/8070403 | - |
 | tm-valley-2027-quebec-z7r9jz1aavzfi | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-ottawa-1ad7z_3gkv11nuz | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-waterloo-z7r9jz1aavzft | valley | none | - | - | discovery not run or catalog incomplete |
@@ -527,9 +516,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-valley-2027-washington-16vfz_333g7mktl | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-amsterdam-z698xzbpz1kuzjpzo | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-bristol-g5vhz_3zkbafq | valley | none | - | - | discovery not run or catalog incomplete |
-| tm-valley-2027-birmingham-g5dzz_36osp2q | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-manchester-g5vhz_ohdx77o | valley | none | - | - | discovery not run or catalog incomplete |
-| tm-valley-2027-london-g5dzz_3vpsj3z | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-valley-2027-leeds-1adfz_3gkihrzjf | valley | none | - | - | discovery not run or catalog incomplete |
 | tm-yacht-rock-revue-2027-ft-lauderdale-vvg1vz_3t9jx1c | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yacht-rock-revue-2027-clearwater-z7r9jz1aaevfz | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -539,13 +526,12 @@ timezone) against the Vivid Seats production slug date.
 | tm-yacht-rock-revue-2027-alpharetta-vvg1zz_9bevaot | yacht-rock-revue | verify (applied) | 8000968 | https://www.vividseats.com/the-yacht-rock-revue-tickets-alpharetta-ameris-bank-amphitheatre-5-8-2027--concerts-rock/production/8000968 | - |
 | tm-yacht-rock-revue-2027-san-antonio-g5diz_b5slnaw | yacht-rock-revue | verify (applied) | 8000974 | https://www.vividseats.com/the-yacht-rock-revue-tickets-san-antonio-aztec-theatre---san-antonio-5-14-2027--concerts-rock/production/8000974 | - |
 | tm-yacht-rock-revue-2027-houston-g5diz_bfrgwhh | yacht-rock-revue | verify (applied) | 8000976 | https://www.vividseats.com/the-yacht-rock-revue-tickets-houston-house-of-blues-houston-5-16-2027--concerts-rock/production/8000976 | - |
-| tm-yacht-rock-revue-2027-uncasville-g5vvz_b2xhuhx | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yacht-rock-revue-2027-chicago-vv1k8z_b8zg7sqpb | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yacht-rock-revue-2027-boston-vv177z_9gkd1lh6b | yacht-rock-revue | verify (applied) | 8001003 | https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-23-2027--concerts-rock/production/8001003 | - |
 | tm-yacht-rock-revue-2027-boston-vv177z_9gkd3zg1h | yacht-rock-revue | verify (applied) | 8000999 | https://www.vividseats.com/the-yacht-rock-revue-tickets-boston-leader-bank-pavilion-7-24-2027--concerts-rock/production/8000999 | - |
 | tm-yacht-rock-revue-2027-lewiston-g5vvz_bcw_75j | yacht-rock-revue | verify (applied) | 8001011 | https://www.vividseats.com/the-yacht-rock-revue-tickets-lewiston-artpark-outdoor-amphitheater-7-25-2027--concerts-rock/production/8001011 | - |
 | tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcoiykj | yacht-rock-revue | verify (applied) | 8001025 | https://www.vividseats.com/the-yacht-rock-revue-tickets-asbury-park-summer-stage-at-stone-pony-7-31-2027--concerts-rock/production/8001025 | - |
-| tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcotykv | yacht-rock-revue | verify (applied) | 8001031 | https://www.vividseats.com/the-yacht-rock-revue-tickets-asbury-park-summer-stage-at-stone-pony-8-1-2027--concerts-rock/production/8001031 | - |
+| tm-yacht-rock-revue-2027-asbury-park-k7vgf_bcotykv | yacht-rock-revue | unverify (applied) | - | - | stored URL failed: stored production id 8001031 not found in the fully-paginated Vivid Seats catalog for 'Yacht Rock Revue' (confirmed gone); previously verified record no longer matches |
 | tm-yacht-rock-revue-2027-hampton-beach-vv16vzkpaj4za2d628 | yacht-rock-revue | verify (applied) | 8001034 | https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-3-2027--concerts-rock/production/8001034 | - |
 | tm-yacht-rock-revue-2027-hampton-beach-vv1a8vp-9gv18vc | yacht-rock-revue | verify (applied) | 8001037 | https://www.vividseats.com/the-yacht-rock-revue-tickets-hampton-hampton-beach-casino-ballroom-8-4-2027--concerts-rock/production/8001037 | - |
 | tm-yacht-rock-revue-2027-wantagh-g5vvz_b3l8kks | yacht-rock-revue | verify (applied) | 8001039 | https://www.vividseats.com/the-yacht-rock-revue-tickets-wantagh-northwell-health-at-jones-beach-theater-8-7-2027--concerts-rock/production/8001039 | - |
@@ -555,6 +541,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-yacht-rock-revue-2027-birmingham-1kfzvp-ega2aakz | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yacht-rock-revue-2027-plano-z7r9jz1aaay4x | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-yacht-rock-revue-2027-las-vegas-z7r9jz1aakdob | yacht-rock-revue | verify (applied) | 8001217 | https://www.vividseats.com/the-yacht-rock-revue-tickets-las-vegas-bel-aire-backyard---durango-casino-and-resort-8-21-2027--concerts-rock/production/8001217 | - |
+| tm-yacht-rock-revue-2027-rehoboth-beach-z7r9jz1aak4go | yacht-rock-revue | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-too-many-zooz-2027-wroclaw-z698xzqpz1kcapprk | too-many-zooz | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-too-many-zooz-2027-vancouver-rz7hnez1afgyg0 | too-many-zooz | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-madrid-z698xz2qz1kozfaa3 | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -564,10 +551,9 @@ timezone) against the Vivid Seats production slug date.
 | tm-amble-2027-amsterdam-z698xzbpz1kqkuae7 | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-belfast-17czv0g62qetzl- | amble | verify (applied) | 7453484 | https://www.vividseats.com/belsonic-tickets-belfast-ormeau-park-6-23-2027/production/7453484 | - |
 | tm-amble-2027-co-dublin-17kzv0g62mxw25r | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-amble-2027-glasgow-17uov0g62brrf6b | amble | unverify (applied) | - | - | stored URL failed: stored production id 7453488 not found in the fully-paginated Vivid Seats catalog for 'Amble' (confirmed gone); previously verified record no longer matches |
+| tm-amble-2027-glasgow-17uov0g62brrf6b | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-limerick-city-17kzv0g62sp3q8m | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-london-g5vhz_8sflgki | amble | verify (applied) | 7453490 | https://www.vividseats.com/amble-tickets-london-alexandra-park-7-9-2027/production/7453490 | - |
-| tm-amble-2026-co-mayo-1abzkfugkd8wl5u | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-vienna-z698xz5rz1kburk7p | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-amble-2027-praha-5-z698xzu0z1kje4u8k | amble | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-fantasia-2027-fort-worth-vvg1yz_kbtlwh3 | fantasia | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -677,8 +663,8 @@ timezone) against the Vivid Seats production slug date.
 | tm-dylan-gossett-2027-fort-worth-z7r9jz1aae4bs | dylan-gossett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dylan-gossett-2027-oklahoma-city-z7r9jz1aae4ba | dylan-gossett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dylan-gossett-2027-tulsa-z7r9jz1aae4bw | dylan-gossett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dylan-gossett-2027-nottingham-g5vhz_ph339p8 | dylan-gossett | add (applied) | 7839522 | https://www.vividseats.com/dylan-gossett-tickets-nottingham-rock-city-7-6-2027/production/7839522 | - |
-| tm-dylan-gossett-2027-bournemouth-g5dzz_pjb4swt | dylan-gossett | add (applied) | 7839388 | https://www.vividseats.com/dylan-gossett-tickets-bournemouth-o2-academy-bournemouth-7-5-2027/production/7839388 | - |
+| tm-dylan-gossett-2027-nottingham-g5vhz_ph339p8 | dylan-gossett | verify (applied) | 7839522 | https://www.vividseats.com/dylan-gossett-tickets-nottingham-rock-city-7-6-2027/production/7839522 | - |
+| tm-dylan-gossett-2027-bournemouth-g5dzz_pjb4swt | dylan-gossett | verify (applied) | 7839388 | https://www.vividseats.com/dylan-gossett-tickets-bournemouth-o2-academy-bournemouth-7-5-2027/production/7839388 | - |
 | tm-warren-zeiders-2027-chicago-vv1k8z_f1pg7v9f6 | warren-zeiders | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-warren-zeiders-2027-philadelphia-vv17fz_kgkmdo0cj | warren-zeiders | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-warren-zeiders-2027-fort-worth-z7r9jz1aaeb7s | warren-zeiders | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -754,7 +740,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-hazlett-2027-san-diego-rz7hnez1afufr7 | hazlett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-hazlett-2027-phoenix-17k8v0g6gijmd6s | hazlett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-hazlett-2027-dallas-z7r9jz1a7pge_ | hazlett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-hazlett-2027-glasgow-1auzkfggkeyhp7l | hazlett | verify (applied) | 7692640 | https://www.vividseats.com/hazlett-tickets-glasgow-qmu---queen-margaret-union-3-16-2027/production/7692640 | - |
+| tm-hazlett-2027-glasgow-1auzkfggkeyhp7l | hazlett | unverify (applied) | - | - | stored URL failed: stored production id 7692640 not found in the fully-paginated Vivid Seats catalog for 'Hazlett' (confirmed gone); previously verified record no longer matches |
 | tm-hazlett-2027-manchester-g5vhz_klkyfqd | hazlett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-hazlett-2027-dublin-1abzkfmgkdlb_c6 | hazlett | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-hazlett-2027-london-g5dzz_3nl_fgq | hazlett | verify (applied) | 7692644 | https://www.vividseats.com/hazlett-tickets-london-o2-shepherds-bush-empire-3-20-2027/production/7692644 | - |
@@ -776,6 +762,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-mei-semones-2027-washington-16vfz_kjpg7wgxq | mei-semones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mei-semones-2027-carrboro-z7r9jz1aaefgv | mei-semones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mei-semones-2027-denver-z7r9jz1aae37y | mei-semones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-mei-semones-2027-columbus-z7r9jz1aaef7k | mei-semones | add (applied) | 7635737 | https://www.vividseats.com/mei-semones-tickets-columbus-ace-of-cups-5-7-2027/production/7635737 | - |
 | tm-slipknot-2027-queens-g5vvz_kci8xei | slipknot | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-noah-kahan-2027-glasgow-1adbz_8gkufqoce | noah-kahan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-noah-kahan-2027-dublin-1abzkffgkeyrrov | noah-kahan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -819,7 +806,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-leon-bridges-2027-glasgow-1adbz_pgkmjk5az | leon-bridges | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-leon-bridges-2027-saint-louis-1a-zk4zgkdqcvr2 | leon-bridges | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-leon-bridges-2027-pittsburgh-16pzk4sapza286a2 | leon-bridges | verify (applied) | 7991442 | https://www.vividseats.com/leon-bridges-tickets-pittsburgh-citizens-live-at-the-wylie-4-29-2027/production/7991442 | - |
-| tm-leon-bridges-2027-portland-z7r9jz1aaazje | leon-bridges | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-lionel-richie-2027-las-vegas-17ayv0g62k5uqjk | lionel-richie | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-lionel-richie-2027-las-vegas-17ayv0g62k5muj2 | lionel-richie | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-earth-wind-fire-2027-west-palm-beach-z7r9jz1aaea-g | earth-wind-fire | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -879,7 +865,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-hayley-williams-2027-zapopan-17azv0g65ulwtlf | hayley-williams | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-hayley-williams-2027-forest-brussels-z698xzg2z1kopjxf_ | hayley-williams | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-weezer-2027-dublin-17kzv0g62rlynaf | weezer | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-weezer-2027-london-g5vhz_83wtacz | weezer | add (applied) | 7387551 | https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551 | - |
+| tm-weezer-2027-london-g5vhz_83wtacz | weezer | verify (applied) | 7387551 | https://www.vividseats.com/weezer-tickets-london-alexandra-palace-5-22-2027--concerts-alternative/production/7387551 | - |
 | tm-weezer-2027-oslo-z698xzb_z16vpd8jgb | weezer | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-weezer-2027-helsinki-z698xz8kz1ku3e4ea | weezer | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-weezer-2027-auckland-1fazvp4sz3z7g15d | weezer | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1103,7 +1089,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-bryan-adams-2027-deggendorf-z698xzc2z1kaap_ay | bryan-adams | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-bryan-adams-2027-wellington-central-1ae8z_fgktxpjky | bryan-adams | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-bryan-adams-2027-niagara-falls-16vzz_p36g7nu6g | bryan-adams | verify (applied) | 7836262 | https://www.vividseats.com/bryan-adams-tickets-niagara-falls-olg-stage-at-fallsview-casino-5-22-2027/production/7836262 | - |
-| tm-megadeth-2027-cardiff-17uov0g62hgl_w2 | megadeth | add (applied) | 7375145 | https://www.vividseats.com/megadeth-tickets-cardiff-utilita-arena-cardiff-3-15-2027--concerts-hard-rock/production/7375145 | - |
+| tm-megadeth-2027-cardiff-17uov0g62hgl_w2 | megadeth | verify (applied) | 7375145 | https://www.vividseats.com/megadeth-tickets-cardiff-utilita-arena-cardiff-3-15-2027--concerts-hard-rock/production/7375145 | - |
 | tm-megadeth-2027-forest-brussels-z698xzg2z1k1kjboj | megadeth | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-megadeth-2027-oslo-z698xzb_z16vo9vpvy | megadeth | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-megadeth-2027-west-valley-city-g5vzz_pjgpffk | megadeth | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1116,10 +1102,10 @@ timezone) against the Vivid Seats production slug date.
 | tm-simply-red-2027-amsterdam-z698xzbpz16vceov_9 | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-simply-red-2027-merksem-antwerpen-z698xzg2z1kbk_apn | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-simply-red-2027-nurnberg-z698xzc2z16v0aozkf | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-simply-red-2027-fulda-z698xzc2z16vq7paf0 | simply-red | add (applied) | 7590767 | https://www.vividseats.com/simply-red-tickets-fulda-domplatz-fulda-6-30-2027/production/7590767 | - |
+| tm-simply-red-2027-fulda-z698xzc2z16vq7paf0 | simply-red | verify (applied) | 7590767 | https://www.vividseats.com/simply-red-tickets-fulda-domplatz-fulda-6-30-2027/production/7590767 | - |
 | tm-simply-red-2027-bonn-z698xzc2z1kpoq9-n | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-simply-red-2027-halle-westfalen-z698xzc2z1kj7akbg | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-simply-red-2027-halifax-1agzkfigkey3exj | simply-red | add (applied) | 7608278 | https://www.vividseats.com/simply-red-tickets-halifax-piece-hall-8-11-2027/production/7608278 | - |
+| tm-simply-red-2027-halifax-1agzkfigkey3exj | simply-red | verify (applied) | 7608278 | https://www.vividseats.com/simply-red-tickets-halifax-piece-hall-8-11-2027/production/7608278 | - |
 | tm-simply-red-2027-newmarket-1amzkfygkdj2ef1 | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-simply-red-2027-dublin-1avoz_pgkcw_dua | simply-red | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-neighbourhood-2027-saint-louis-vv1kvovppfga13fre | the-neighbourhood | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1128,12 +1114,12 @@ timezone) against the Vivid Seats production slug date.
 | tm-dropkick-murphys-2027-vancouver-z7r9jz1aaeopk | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dropkick-murphys-2027-penticton-z7r9jz1aae8_9 | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dropkick-murphys-2027-calgary-1k78vpuzga1a49u | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dropkick-murphys-2027-edmonton-1aozkfygkesdhkn | dropkick-murphys | add (applied) | 7624222 | https://www.vividseats.com/dropkick-murphys-tickets-edmonton-edmonton-convention-centre-2-16-2027/production/7624222 | - |
+| tm-dropkick-murphys-2027-edmonton-1aozkfygkesdhkn | dropkick-murphys | verify (applied) | 7624222 | https://www.vividseats.com/dropkick-murphys-tickets-edmonton-edmonton-convention-centre-2-16-2027/production/7624222 | - |
 | tm-dropkick-murphys-2027-london-1a8zkfugkeybnv7 | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dropkick-murphys-2027-toronto-1a8zkfygkdujro2 | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-dropkick-murphys-2027-ottawa-16d7z_kj6g7s2ev | dropkick-murphys | verify (applied) | 7624316 | https://www.vividseats.com/dropkick-murphys-tickets-ottawa-history-ottawa-3-2-2027/production/7624316 | - |
 | tm-dropkick-murphys-2027-montreal-1aszkfugkdv84mc | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dropkick-murphys-2027-boston-vv1avzkfsgkdtcsmb | dropkick-murphys | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-21T07:41:46-08:00]; candidates: https://www.vividseats.com/dropkick-murphys-tickets-boston-mgm-music-hall-at-fenway-3-13-2027--concerts-alternative/production/7696179 ("Dropkick Murphys"), https://www.vividseats.com/dropkick-murphys-tickets-boston-mgm-music-hall-at-fenway-3-13-2027--concerts-alternative/production/7696177 ("Dropkick Murphys") |
+| tm-dropkick-murphys-2027-boston-vv1avzkfsgkdtcsmb | dropkick-murphys | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-25T07:41:44-08:00]; candidates: https://www.vividseats.com/dropkick-murphys-tickets-boston-mgm-music-hall-at-fenway-3-13-2027--concerts-alternative/production/7696177 ("Dropkick Murphys"), https://www.vividseats.com/dropkick-murphys-tickets-boston-mgm-music-hall-at-fenway-3-13-2027--concerts-alternative/production/7696179 ("Dropkick Murphys") |
 | tm-dropkick-murphys-2027-lexington-1apzk48gkdukuzi | dropkick-murphys | verify (applied) | 7836216 | https://www.vividseats.com/dropkick-murphys-tickets-lexington-the-rail-2-23-2027/production/7836216 | - |
 | tm-dropkick-murphys-2027-sesto-san-giovanni-zg9rmiynyz1761 | dropkick-murphys | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-kaleo-2027-fremantle-1akzkffgkdlimm3 | kaleo | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1150,7 +1136,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-kaleo-2027-praha-8-z698xzu0z1kauc3vb | kaleo | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-kaleo-2027-zurich-z698xzu3z16vqkfsq4 | kaleo | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-kaleo-2027-vienna-z698xz5rz16vr81eow | kaleo | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-kaleo-2027-berlin-z698xzc2z1ku0c686 | kaleo | add (applied) | 7256340 | https://www.vividseats.com/kaleo-tickets-berlin-uber-eats-music-hall-3-29-2027/production/7256340 | - |
+| tm-kaleo-2027-berlin-z698xzc2z1ku0c686 | kaleo | verify (applied) | 7256340 | https://www.vividseats.com/kaleo-tickets-berlin-uber-eats-music-hall-3-29-2027/production/7256340 | - |
 | tm-kaleo-2027-amsterdam-z698xzbpz16v8--tpb | kaleo | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-alex-warren-2027-co-dublin-1abzkf-gkebtuoa | alex-warren | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-alex-warren-2027-oklahoma-city-vvg1yz_pm_4u36 | alex-warren | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1201,7 +1187,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-jake-bugg-2027-glasgow-1auzkf-gkeivv0q | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jake-bugg-2027-gateshead-11uyvpf_qopzvc | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jake-bugg-2027-liverpool-g5vhz_owwx56n | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-jake-bugg-2027-bristol-1adjz_ogkvkgljy | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jake-bugg-2027-nottingham-g5vhz_ohmndtt | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jake-bugg-2027-london-g5vhz_olkluto | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jake-bugg-2027-london-g5vhz_olvuind | jake-bugg | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1234,10 +1219,8 @@ timezone) against the Vivid Seats production slug date.
 | tm-air-supply-2027-immokalee-vvg1vz_2x6gs2d | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-air-supply-2027-dawson-creek-z7r9jz1aavmfk | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-air-supply-2027-calgary-1aozkf0gkev7qvg | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-air-supply-2027-rama-1avzz_3gkn3a6sv | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-air-supply-2027-toronto-1avzz_3gkws1scj | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-air-supply-2027-saint-louis-vv1akzkftgkdvwrkv | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-air-supply-2027-penticton-z7r9jz1aa7o-a | air-supply | unverify (applied) | - | - | stored URL failed: stored production id 7559511 not found in the fully-paginated Vivid Seats catalog for 'Air Supply' (confirmed gone); previously verified record no longer matches |
 | tm-air-supply-2027-prince-george-z7r9jz1aaek-z | air-supply | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-air-supply-2027-wallingford-g5vvz_4snzvtx | air-supply | verify (applied) | 7833895 | https://www.vividseats.com/air-supply-tickets-wallingford-toyota-oakdale-theatre-1-31-2027/production/7833895 | - |
 | tm-air-supply-2027-valley-center-vvg1iz_p3nhurb | air-supply | verify (applied) | 7835522 | https://www.vividseats.com/air-supply-tickets-valley-center-events-center-at-harrahs-resort-socal-2-12-2027/production/7835522 | - |
@@ -1274,7 +1257,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-tash-sultana-2027-thirroul-1akzkfggkdlsqdl | tash-sultana | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-erasure-2027-cardiff-1auzkfzgkecfur5 | erasure | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-erasure-2027-dublin-15voz_kqav4z0 | erasure | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-erasure-2027-leeds-g5vhz_kldd9ue | erasure | unverify (applied) | - | - | stored URL failed: stored production id 7632443 not found in the fully-paginated Vivid Seats catalog for 'Erasure' (confirmed gone); previously verified record no longer matches |
 | tm-erasure-2027-brighton-g5dzz_kwfhs5r | erasure | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-theory-of-a-deadman-2027-nottingham-g5vhz_1u0tvak | theory-of-a-deadman | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-theory-of-a-deadman-2027-glasgow-17uov0g61uju3tk | theory-of-a-deadman | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1285,10 +1267,10 @@ timezone) against the Vivid Seats production slug date.
 | tm-theory-of-a-deadman-2027-toronto-1a8zkfngked-56c | theory-of-a-deadman | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-theory-of-a-deadman-2027-thunder-bay-1avzz_ogkrpopru | theory-of-a-deadman | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-theory-of-a-deadman-2027-regina-z7r9jz1aavxpg | theory-of-a-deadman | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-black-stone-cherry-2027-bournemouth-g5dzz_g9ioeuq | black-stone-cherry | add (applied) | 7139413 | https://www.vividseats.com/black-stone-cherry-tickets-bournemouth-o2-academy-bournemouth-1-14-2027--concerts-rock/production/7139413 | - |
+| tm-black-stone-cherry-2027-bournemouth-g5dzz_g9ioeuq | black-stone-cherry | verify (applied) | 7139413 | https://www.vividseats.com/black-stone-cherry-tickets-bournemouth-o2-academy-bournemouth-1-14-2027--concerts-rock/production/7139413 | - |
 | tm-black-stone-cherry-2027-london-g5dzzbzpu7g4_ | black-stone-cherry | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-black-stone-cherry-2027-london-g5dzzbz9kujcl | black-stone-cherry | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-black-stone-cherry-2027-margate-16dfzbzp7g7r7jo | black-stone-cherry | add (applied) | 7225287 | https://www.vividseats.com/black-stone-cherry-tickets-margate-hall-by-the-sea-at-dreamland-margate-1-25-2027/production/7225287 | - |
+| tm-black-stone-cherry-2027-margate-16dfzbzp7g7r7jo | black-stone-cherry | verify (applied) | 7225287 | https://www.vividseats.com/black-stone-cherry-tickets-margate-hall-by-the-sea-at-dreamland-margate-1-25-2027/production/7225287 | - |
 | tm-black-stone-cherry-2027-nottingham-g5vhzbzpq5krb | black-stone-cherry | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-black-stone-cherry-2027-manchester-g5vhzbzkgpts1 | black-stone-cherry | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-black-stone-cherry-2027-norwich-g5vhzbzpkx4ut | black-stone-cherry | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1304,7 +1286,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-kings-of-leon-2027-scarborough-1agzk4fgke0iell | kings-of-leon | verify (applied) | 7755406 | https://www.vividseats.com/kings-of-leon-tickets-scarborough-scarborough-open-air-theatre-6-27-2027/production/7755406 | - |
 | tm-kings-of-leon-2027-toronto-16vzz_poyg7venm | kings-of-leon | verify (applied) | 7824372 | https://www.vividseats.com/kings-of-leon-tickets-toronto-rbc-amphitheatre-6-2-2027/production/7824372 | - |
 | tm-kings-of-leon-2027-west-valley-city-g5vzz_p2iqpnf | kings-of-leon | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-lady-a-2026-nashville-z7r9jz1a7p0p9 | lady-a | correct (applied) | 7144529 | https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7144529 | stored URL failed: stored production id 7136374 not found in the fully-paginated Vivid Seats catalog for 'Lady A' (confirmed gone); replaced https://www.vividseats.com/lady-a-tickets-nashville-ryman-auditorium-12-21-2026/production/7136374 |
 | tm-sting-2027-gliwice-z698xzqpz1kckp0pa | sting | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-sting-2027-gdansk-sopot-z698xzqpz16vv6c7f6 | sting | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-sting-2027-krakow-z698xzqpz16evtf6jd | sting | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1329,7 +1310,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-gary-allan-2027-peoria-vvg1jz_ub8qzyr | gary-allan | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-gary-allan-2027-reading-vv1aezkpdgkezt5mg | gary-allan | verify (applied) | 8005579 | https://www.vividseats.com/gary-allan-tickets-reading-santander-performing-arts-center-3-6-2027/production/8005579 | - |
 | tm-gary-allan-2027-dubuque-vv1kvovp-oga2fcu4 | gary-allan | verify (applied) | 8005757 | https://www.vividseats.com/gary-allan-tickets-dubuque-five-flags-center-3-11-2027/production/8005757 | - |
-| tm-mon-laferte-2027-madrid-z698xz2qz16vquuz7t | mon-laferte | unverify (applied) | - | - | stored URL failed: stored production id 7250274 not found in the fully-paginated Vivid Seats catalog for 'Mon Laferte' (confirmed gone); previously verified record no longer matches |
+| tm-mon-laferte-2027-madrid-z698xz2qz16vquuz7t | mon-laferte | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mon-laferte-2027-brussels-z698xzg2z1kbx0fgb | mon-laferte | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mon-laferte-2027-ciudad-de-mexico-1afzk4sgkdyerbz | mon-laferte | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mon-laferte-2027-zapopan-g5dvz_pud06_8 | mon-laferte | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1341,7 +1322,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-meshuggah-2027-oklahoma-city-z7r9jz1aa7izs | meshuggah | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-meshuggah-2027-warsaw-z698xzqpz1kgpab4t | meshuggah | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-meshuggah-2027-dublin-1avoz_4gkwrafdq | meshuggah | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-meshuggah-2027-manchester-1adfz_4gkvdqmcy | meshuggah | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-meshuggah-2027-manchester-1adfz_4gkvdqmcy | meshuggah | add (applied) | 7801521 | https://www.vividseats.com/meshuggah-tickets-manchester-the-warehouse-aviva-studios-10-29-2027/production/7801521 | - |
 | tm-meshuggah-2027-oslo-z698xzb_z1kg6gvpb | meshuggah | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-raye-2027-dublin-1abzk4agkdp88vj | raye | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-raye-2027-bergen-z698xzb_z16vgzpeao | raye | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1358,7 +1339,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-garth-brooks-2027-limerick-city-1kkzvp_dgauzdjl | garth-brooks | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-garth-brooks-2027-cork-16voz_pozg7t0-b | garth-brooks | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-garth-brooks-2027-cork-16voz_pozg7nfxm | garth-brooks | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-garth-brooks-2027-belfast-1adoz_pgkmhjvms | garth-brooks | add (applied) | 7860402 | https://www.vividseats.com/garth-brooks-tickets-belfast-boucher-road-playing-fields-5-23-2027/production/7860402 | - |
+| tm-garth-brooks-2027-belfast-1adoz_pgkmhjvms | garth-brooks | verify (applied) | 7860402 | https://www.vividseats.com/garth-brooks-tickets-belfast-boucher-road-playing-fields-5-23-2027/production/7860402 | - |
 | tm-garth-brooks-2027-birmingham-1aozk4mgkenweqi | garth-brooks | verify (applied) | 7926372 | https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-19-2027--concerts-country-and-folk/production/7926372 | - |
 | tm-garth-brooks-2027-birmingham-1aozk4mgke0axh7 | garth-brooks | verify (applied) | 7926374 | https://www.vividseats.com/garth-brooks-tickets-birmingham-legacy-arena-at-the-bjcc-2-20-2027--concerts-country-and-folk/production/7926374 | - |
 | tm-garth-brooks-2027-raleigh-g5evz_blo1vgd | garth-brooks | verify (applied) | 7998435 | https://www.vividseats.com/garth-brooks-tickets-raleigh-lenovo-center-3-19-2027/production/7998435 | - |
@@ -1371,7 +1352,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-lenny-pearce-2027-auckland-17azv0g6uncrehf | lenny-pearce | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-lenny-pearce-2027-townsville-city-1avgz_ogkn2n3_q | lenny-pearce | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-lenny-pearce-2027-hobart-1k7yvp7_gactwpw | lenny-pearce | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-lenny-pearce-2027-morrison-z7r9jz1aaagq6 | lenny-pearce | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-21T14:41:18-08:00]; candidates: https://www.vividseats.com/lenny-pearce-tickets-morrison-red-rocks-amphitheatre-8-15-2027--concerts-dance-electronica/production/7982372 ("Lenny Pearce"), https://www.vividseats.com/lenny-pearce-tickets-morrison-red-rocks-amphitheatre-8-15-2027--concerts-dance-electronica/production/7982368 ("Lenny Pearce") |
+| tm-lenny-pearce-2027-morrison-z7r9jz1aaagq6 | lenny-pearce | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-25T07:41:51-08:00]; candidates: https://www.vividseats.com/lenny-pearce-tickets-morrison-red-rocks-amphitheatre-8-15-2027--concerts-dance-electronica/production/7982372 ("Lenny Pearce"), https://www.vividseats.com/lenny-pearce-tickets-morrison-red-rocks-amphitheatre-8-15-2027--concerts-dance-electronica/production/7982368 ("Lenny Pearce") |
 | tm-mat-kearney-2027-kalispell-z7r9jz1aazpfi | mat-kearney | verify (applied) | 7374940 | https://www.vividseats.com/mat-kearney-tickets-kalispell-wachholz-college-center-2-5-2027/production/7374940 | - |
 | tm-mat-kearney-2027-durham-z7r9jz1aa7tga | mat-kearney | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mat-kearney-2027-mckees-rocks-1avbz_fgkh6lcsf | mat-kearney | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1384,7 +1365,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-mat-kearney-2027-charlottesville-z7r9jz1aaa-pv | mat-kearney | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-mat-kearney-2027-ventura-z7r9jz1aaakg7 | mat-kearney | verify (applied) | 7765957 | https://www.vividseats.com/mat-kearney-tickets-ventura-ventura-music-hall-8-23-2027/production/7765957 | - |
 | tm-mat-kearney-2027-greenville-z7r9jz1aaap0o | mat-kearney | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-dom-dolla-2027-miami-z7r9jz1aaavbz | dom-dolla | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,Category,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-21T16:41:22-08:00]; candidates: https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7811009 ("Dom Dolla"), https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078 ("Dom Dolla") |
+| tm-dom-dolla-2027-miami-z7r9jz1aaavbz | dom-dolla | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,Category,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-25T13:41:28-08:00]; candidates: https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078 ("Dom Dolla"), https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7811009 ("Dom Dolla") |
 | tm-feid-2027-san-jose-g5vyz_p5keuz1 | feid | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-feid-2027-tlajomulco-de-zuniga-g5dvz_p310vkr | feid | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-feid-2027-ciudad-de-mexico-1av8z_4gkti0z0z | feid | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1456,7 +1437,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-marc-anthony-2027-anaheim-vv170z_fgkmcohlk | marc-anthony | verify (applied) | 7833255 | https://www.vividseats.com/marc-anthony-tickets-anaheim-honda-center-5-9-2027/production/7833255 | - |
 | tm-marc-anthony-2027-denver-g5vzz_fdioiid | marc-anthony | verify (applied) | 7833291 | https://www.vividseats.com/marc-anthony-tickets-denver-ball-arena-5-13-2027/production/7833291 | - |
 | tm-marc-anthony-2027-san-francisco-g5vyz_4uwqlns | marc-anthony | verify (applied) | 7833293 | https://www.vividseats.com/marc-anthony-tickets-san-francisco-chase-center-5-16-2027/production/7833293 | - |
-| tm-marc-anthony-2027-madrid-z698xz2qz1ka44t0t | marc-anthony | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-avett-brothers-2027-orlando-1axzk4egkex8si1 | the-avett-brothers | verify (applied) | 7833565 | https://www.vividseats.com/the-avett-brothers-tickets-lake-buena-vista-house-of-blues-orlando-3-19-2027/production/7833565 | - |
 | tm-the-avett-brothers-2027-orlando-1axzk4egkexosiu | the-avett-brothers | verify (applied) | 7833523 | https://www.vividseats.com/the-avett-brothers-tickets-lake-buena-vista-house-of-blues-orlando-3-20-2027/production/7833523 | - |
 | tm-chris-stassy-2027-west-footscray-1apzk4fgket404h | chris-stassy | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1466,7 +1446,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-phoebe-bridgers-2027-kanata-1kg8vp_fga54way | phoebe-bridgers | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-phoebe-bridgers-2027-ciudad-de-mexico-1afzk4egkey1bcx | phoebe-bridgers | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp | kpop-demon-hunters | verify (applied) | 7870477 | https://www.vividseats.com/kpop-demon-hunters-tickets-baltimore-cfg-bank-arena-6-5-2027--theater-family/production/7870477 | - |
-| tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | kpop-demon-hunters | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-21T08:41:30-08:00]; candidates: https://www.vividseats.com/kpop-demon-hunters-tickets-newark-prudential-center-6-12-2027/production/7870447 ("KPop Demon Hunters"), https://www.vividseats.com/kpop-demon-hunters-tickets-newark-prudential-center-6-12-2027/production/7870473 ("KPop Demon Hunters") |
+| tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | kpop-demon-hunters | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-25T08:41:30-08:00]; candidates: https://www.vividseats.com/kpop-demon-hunters-tickets-newark-prudential-center-6-12-2027/production/7870473 ("KPop Demon Hunters"), https://www.vividseats.com/kpop-demon-hunters-tickets-newark-prudential-center-6-12-2027/production/7870447 ("KPop Demon Hunters") |
 | tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbhbjx | kpop-demon-hunters | verify (applied) | 7870459 | https://www.vividseats.com/kpop-demon-hunters-tickets-columbus-value-city-arena-at-schottenstein-center-6-16-2027/production/7870459 | - |
 | tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy | kpop-demon-hunters | verify (applied) | 7870475 | https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-19-2027/production/7870475 | - |
 | tm-kpop-demon-hunters-2027-indianapolis-vv1aazk40gkes_m63 | kpop-demon-hunters | verify (applied) | 7870485 | https://www.vividseats.com/kpop-demon-hunters-tickets-indianapolis-gainbridge-fieldhouse-6-23-2027--theater-family/production/7870485 | - |
@@ -1496,7 +1476,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-the-rankin-family-2027-calgary-1k78vpbmgac53nm | the-rankin-family | verify (applied) | 7834199 | https://www.vividseats.com/the-rankin-family-tickets-calgary-southern-alberta-jubilee-auditorium-3-13-2027/production/7834199 | - |
 | tm-the-rankin-family-2027-winnipeg-1aozk4ngkerkp1s | the-rankin-family | verify (applied) | 7833467 | https://www.vividseats.com/the-rankin-family-tickets-winnipeg-burton-cummings-theatre-3-15-2027/production/7833467 | - |
 | tm-the-rankin-family-2027-thunder-bay-1a8zk40gkd5kq6z | the-rankin-family | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-the-rankin-family-2027-ottawa-1aszk4ngkdjouzs | the-rankin-family | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-the-rankin-family-2027-niagara-falls-1a8zk40gkdzuhrm | the-rankin-family | verify (applied) | 7834161 | https://www.vividseats.com/the-rankin-family-tickets-niagara-falls-olg-stage-at-fallsview-casino-3-27-2027/production/7834161 | - |
 | tm-the-rankin-family-2027-montreal-1aszk40gkdkmkar | the-rankin-family | verify (applied) | 7848838 | https://www.vividseats.com/the-rankin-family-tickets-montreal-beanfield-theatre-3-29-2027/production/7848838 | - |
 | tm-the-rankin-family-2027-moncton-1aszk4pgkeuypli | the-rankin-family | verify (applied) | 7833229 | https://www.vividseats.com/the-rankin-family-tickets-moncton-molson-canadian-centre-at-casino-new-brunswick-3-30-2027/production/7833229 | - |
@@ -1536,7 +1515,6 @@ timezone) against the Vivid Seats production slug date.
 | tm-intocable-2027-san-jose-g5vyz_pi39fpd | intocable | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-intocable-2027-miami-vvg1vz_pmzxge8 | intocable | verify (applied) | 7880708 | https://www.vividseats.com/intocable-tickets-miami-james-knight-center-6-11-2027--concerts-latin-music/production/7880708 | - |
 | tm-intocable-2027-sacramento-g5vyz_pulkwxh | intocable | verify (applied) | 7881269 | https://www.vividseats.com/intocable-tickets-sacramento-golden-1-center-8-28-2027/production/7881269 | - |
-| tm-intocable-2027-indio-z7r9jz1aaak07 | intocable | conflict | - | - | ambiguous: 2 qualifying Vivid Seats listings match this event; catalog fields (diagnostic): item[BestEarningsPerClick,ContainsOfferInStock,ContainsOfferOnPromotion,ContainsOfferOnSale,ContainsOfferPreQualified,Id,ImageUrl,Name,Offers,Score,TotalCommission,TotalSales,TotalSalesVolume,Uri] offer[AcceptContractUri,AdditionalImageUrls,AdvertiserCategory,AdvertiserSubCategory,CatalogId,CatalogItemId,CatalogName,ContractApplyUri,Currency,CurrentPrice,DollarPrice,GenerateShortUrlUri,ImageUrl,LastUpdated,MaxCommissionPercentage,MinCommissionPercentage,Money1,Money2,Money3,Name,Numeric1,Numeric2,OriginalUrl,Program,ProgramConversionRatePercentage,ProgramEarningsPerClick,RelationshipIndicator,RelationshipStatusUri,Sku,StockAvailability,Text1,Text2,Text3,TotalCommission,TotalSales,TotalSalesVolume,Url] time-like[2026-12-21T11:41:27-08:00]; candidates: https://www.vividseats.com/intocable-tickets-indio-fantasy-springs-resort-casino-3-20-2027/production/7886905 ("Intocable"), https://www.vividseats.com/intocable-tickets-indio-special-events-center-at-fantasy-springs-resort-casino-3-20-2027/production/7903649 ("Intocable") |
 | tm-jhene-aiko-2027-saint-louis-vv17bz_pgkmdcqlf | jhene-aiko | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jhene-aiko-2027-west-valley-city-g5vzz_ps36muq | jhene-aiko | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-jhene-aiko-2027-los-angeles-g5eyz_pusyoov | jhene-aiko | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1555,12 +1533,10 @@ timezone) against the Vivid Seats production slug date.
 | tm-tom-jones-2027-london-g5vhz_9c-qabn | tom-jones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-tom-jones-2027-abu-dhabi-z698xz52z16vzso4qd | tom-jones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-tom-jones-2027-pardubice-z698xzu0z16vj6ojpt | tom-jones | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-travis-tritt-2027-oxford-z7r9jz1a7jao6 | travis-tritt | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-travis-tritt-2027-macon-vvg1zz_k1bu6z9 | travis-tritt | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-travis-tritt-2027-durham-g5evz_p2pdn7v | travis-tritt | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-travis-tritt-2027-saint-louis-1a-zk4igkdyooqa | travis-tritt | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-travis-tritt-2027-fort-worth-z7r9jz1aaaoud | travis-tritt | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
-| tm-grace-potter-2027-rutland-z7r9jz1aaak__ | grace-potter | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-grace-potter-2027-portland-vv1avzk4jgkebfxbx | grace-potter | verify (applied) | 7846640 | https://www.vividseats.com/grace-potter-tickets-portland-state-theatre-portland-1-15-2027/production/7846640 | - |
 | tm-grace-potter-2027-boston-vv1avzk4pgkd0q4bh | grace-potter | verify (applied) | 7845690 | https://www.vividseats.com/grace-potter-tickets-boston-citizens-house-of-blues-boston-1-16-2027/production/7845690 | - |
 | tm-grace-potter-2027-new-haven-z7r9jz1aaak_o | grace-potter | verify (applied) | 7848893 | https://www.vividseats.com/grace-potter-tickets-new-haven-college-street-music-hall-1-17-2027/production/7848893 | - |
@@ -1912,6 +1888,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-pancho-barraza-2027-san-jose-g5vyz_pockncf | pancho-barraza | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-pancho-barraza-2027-fresno-g5vyz_p1rt_th | pancho-barraza | verify (applied) | 7810650 | https://www.vividseats.com/pancho-barraza-tickets-fresno-save-mart-center-3-27-2027--concerts-latin-music/production/7810650 | - |
 | tm-pancho-barraza-2027-sacramento-g5vyz_ph4izh9 | pancho-barraza | verify (applied) | 7835336 | https://www.vividseats.com/pancho-barraza-tickets-sacramento-golden-1-center-6-26-2027/production/7835336 | - |
+| tm-pancho-barraza-2027-maplewood-z7r9jz1aak4gn | pancho-barraza | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-beartooth-2027-amsterdam-z698xzbpz16v44q3fy | beartooth | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-ella-langley-2027-vancouver-1aozkpegkddcfsm | ella-langley | verify (applied) | 7973592 | https://www.vividseats.com/ella-langley-tickets-vancouver-rogers-arena-3-18-2027--concerts-country-and-folk/production/7973592 | - |
 | tm-ella-langley-2027-dublin-1kkzvpotga27tzg | ella-langley | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
@@ -1988,6 +1965,38 @@ timezone) against the Vivid Seats production slug date.
 | tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexrt94 | luis-miguel | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-luis-miguel-2027-ciudad-de-mexico-1afzk4egkexya9q | luis-miguel | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
 | tm-luis-miguel-2027-ciudad-de-mexico-1av8z_bgkxk23xr | luis-miguel | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-raleigh-z7r9jz1aaazjf | forrest-frank | add (applied) | 7979513 | https://www.vividseats.com/forrest-frank-tickets-raleigh-carter-finley-stadium-6-9-2027--concerts-pop/production/7979513 | - |
+| tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax | forrest-frank | add (applied) | 7979519 | https://www.vividseats.com/forrest-frank-tickets-philadelphia-citizens-bank-park-6-11-2027--concerts-pop/production/7979519 | - |
+| tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube | forrest-frank | add (applied) | 7979523 | https://www.vividseats.com/forrest-frank-tickets-pittsburgh-pnc-park-6-15-2027--concerts-pop/production/7979523 | - |
+| tm-forrest-frank-2027-washington-z7r9jz1aaavqi | forrest-frank | add (applied) | 7979525 | https://www.vividseats.com/forrest-frank-tickets-washington-dc-nationals-park-6-18-2027--concerts-pop/production/7979525 | - |
+| tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn | forrest-frank | add (applied) | 7979527 | https://www.vividseats.com/forrest-frank-tickets-louisville-ln-federal-credit-union-stadium-6-21-2027--concerts-pop/production/7979527 | - |
+| tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2 | forrest-frank | add (applied) | 7979403 | https://www.vividseats.com/forrest-frank-tickets-detroit-fifth-third-park---mi-6-23-2027/production/7979403 | - |
+| tm-forrest-frank-2027-nashville-z7r9jz1aaavqt | forrest-frank | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj | forrest-frank | add (applied) | 7979469 | https://www.vividseats.com/forrest-frank-tickets-birmingham-protective-stadium-7-7-2027--concerts-pop/production/7979469 | - |
+| tm-forrest-frank-2027-tampa-vvg1vz_9dxoway | forrest-frank | add (applied) | 7979437 | https://www.vividseats.com/forrest-frank-tickets-tampa-raymond-james-stadium-7-9-2027/production/7979437 | - |
+| tm-forrest-frank-2027-miami-vvg1vz_bgl7bw- | forrest-frank | add (applied) | 7979471 | https://www.vividseats.com/forrest-frank-tickets-miami-loandepot-park-7-11-2027--concerts-pop/production/7979471 | - |
+| tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y | forrest-frank | add (applied) | 7979533 | https://www.vividseats.com/forrest-frank-tickets-atlanta-truist-park-7-14-2027--concerts-pop/production/7979533 | - |
+| tm-forrest-frank-2027-norman-z7r9jz1aaavqy | forrest-frank | add (applied) | 7979535 | https://www.vividseats.com/forrest-frank-tickets-norman-oklahoma-memorial-stadium-7-16-2027--concerts-pop/production/7979535 | - |
+| tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug | forrest-frank | add (applied) | 7979461 | https://www.vividseats.com/forrest-frank-tickets-ames-midamerican-energy-field-at-jack-trice-stadium-7-18-2027/production/7979461 | - |
+| tm-forrest-frank-2027-fayetteville-g5viz_b8hn51i | forrest-frank | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg | forrest-frank | add (applied) | 7979473 | https://www.vividseats.com/forrest-frank-tickets-columbus-ohio-stadium-7-25-2027--concerts-pop/production/7979473 | - |
+| tm-forrest-frank-2027-chicago-z7r9jz1aaavqs | forrest-frank | add (applied) | 7979539 | https://www.vividseats.com/forrest-frank-tickets-chicago-wrigley-field-7-27-2027--concerts-pop/production/7979539 | - |
+| tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr | forrest-frank | add (applied) | 7979543 | https://www.vividseats.com/forrest-frank-tickets-milwaukee-american-family-field-7-29-2027--concerts-pop/production/7979543 | - |
+| tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc | forrest-frank | add (applied) | 7979547 | https://www.vividseats.com/forrest-frank-tickets-minneapolis-target-field-7-31-2027--concerts-pop/production/7979547 | - |
+| tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq | forrest-frank | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-arlington-z7r9jz1aaavqw | forrest-frank | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw | forrest-frank | add (applied) | 7979475 | https://www.vividseats.com/forrest-frank-tickets-san-antonio-alamodome-8-8-2027--concerts-pop/production/7979475 | - |
+| tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1 | forrest-frank | add (applied) | 7979477 | https://www.vividseats.com/forrest-frank-tickets-indianapolis-lucas-oil-stadium-8-22-2027--concerts-pop/production/7979477 | - |
+| tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i | forrest-frank | add (applied) | 7979553 | https://www.vividseats.com/forrest-frank-tickets-kansas-city-kauffman-stadium-8-26-2027--concerts-pop/production/7979553 | - |
+| tm-forrest-frank-2027-denver-g5vzz_bcnsadv | forrest-frank | add (applied) | 7979479 | https://www.vividseats.com/forrest-frank-tickets-denver-coors-field-8-28-2027--concerts-pop/production/7979479 | - |
+| tm-forrest-frank-2027-portland-z7r9jz1aaavqs | forrest-frank | add (applied) | 7979573 | https://www.vividseats.com/forrest-frank-tickets-portland-providence-park-9-1-2027--concerts-pop/production/7979573 | - |
+| tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc | forrest-frank | add (applied) | 7979575 | https://www.vividseats.com/forrest-frank-tickets-salt-lake-city-rice-eccles-stadium-9-3-2027--concerts-pop/production/7979575 | - |
+| tm-forrest-frank-2027-boise-g5vzz_bg36ztc | forrest-frank | add (applied) | 7979481 | https://www.vividseats.com/forrest-frank-tickets-boise-albertsons-stadium-9-5-2027--concerts-pop/production/7979481 | - |
+| tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3 | forrest-frank | add (applied) | 7979491 | https://www.vividseats.com/forrest-frank-tickets-seattle-t-mobile-park-9-8-2027/production/7979491 | - |
+| tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei | forrest-frank | add (applied) | 7979579 | https://www.vividseats.com/forrest-frank-tickets-san-diego-petco-park-9-12-2027--concerts-pop/production/7979579 | - |
+| tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk | forrest-frank | none | - | - | no qualifying Vivid Seats listing (may not be listed) |
+| tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5 | forrest-frank | add (applied) | 7979503 | https://www.vividseats.com/forrest-frank-tickets-phoenix-chase-field-9-18-2027--concerts-pop/production/7979503 | - |
+| tm-forrest-frank-2027-houston-g5diz_blwobwd | forrest-frank | add (applied) | 7979585 | https://www.vividseats.com/forrest-frank-tickets-houston-daikin-park-9-24-2027--concerts-pop/production/7979585 | - |
 
 ## Skipped before API checks
 
@@ -2161,6 +2170,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-olivia-rodrigo-2026-sacramento-g5vyz_awltsfi | olivia-rodrigo | event is in the past — nothing to maintain |
 | tm-olivia-rodrigo-2026-sacramento-g5vyz_awlnnfy | olivia-rodrigo | event is in the past — nothing to maintain |
 | tm-olivia-rodrigo-2026-las-vegas-z7r9jz1a706kk | olivia-rodrigo | event is in the past — nothing to maintain |
+| tm-olivia-rodrigo-2026-las-vegas-z7r9jz1a706kf | olivia-rodrigo | event is in the past — nothing to maintain |
 | tm-bruno-mars-2026-columbus-vv1aazkcfgkdl2qzg | bruno-mars | event is in the past — nothing to maintain |
 | tm-bruno-mars-2026-toronto-1a8zkc8gkev_6oa | bruno-mars | event is in the past — nothing to maintain |
 | tm-bruno-mars-2026-toronto-1a8zkc8gkevq6og | bruno-mars | event is in the past — nothing to maintain |
@@ -2380,6 +2390,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-gracie-abrams-2026-inglewood-vvg10z_53kkqpx | gracie-abrams | event is in the past — nothing to maintain |
 | tm-gracie-abrams-2026-inglewood-vvg10z_5r0-czu | gracie-abrams | event is in the past — nothing to maintain |
 | tm-gracie-abrams-2026-inglewood-vvg10z_5r0nxzp | gracie-abrams | event is in the past — nothing to maintain |
+| tm-gracie-abrams-2026-inglewood-vvg10z_5r0eryu | gracie-abrams | event is in the past — nothing to maintain |
 | tm-niall-horan-2026-birmingham-1anzkoygkdrzveg | niall-horan | event is in the past — nothing to maintain |
 | tm-niall-horan-2026-newcastle-upon-tyne-g5vhz_6jezgkf | niall-horan | event is in the past — nothing to maintain |
 | tm-niall-horan-2026-manchester-1amzkozgkdqek4f | niall-horan | event is in the past — nothing to maintain |
@@ -2631,6 +2642,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-blue-october-2026-corpus-christi-g5diz_65ljyy0 | blue-october | event is in the past — nothing to maintain |
 | tm-blue-october-2026-houston-g5diz_65lrohi | blue-october | event is in the past — nothing to maintain |
 | tm-blue-october-2026-houston-g5diz_65lyohs | blue-october | event is in the past — nothing to maintain |
+| tm-blue-october-2026-houston-g5diz_1sa9wed | blue-october | event is in the past — nothing to maintain |
 | tm-pentatonix-2026-tacoma-vvg1hz_2zdlw0j | pentatonix | event is in the past — nothing to maintain |
 | tm-pentatonix-2026-vancouver-1k78vpvbga1v43o | pentatonix | event is in the past — nothing to maintain |
 | tm-pentatonix-2026-bozeman-z7r9jz1aaz-xz | pentatonix | event is in the past — nothing to maintain |
@@ -2657,6 +2669,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-pentatonix-2026-fort-worth-vvg1yz_cn4la0m | pentatonix | event is in the past — nothing to maintain |
 | tm-pentatonix-2026-lubbock-z7r9jz1aaz-j6 | pentatonix | event is in the past — nothing to maintain |
 | tm-pentatonix-2026-glendale-16_zkfdauzauuafa | pentatonix | event is in the past — nothing to maintain |
+| tm-pentatonix-2026-san-diego-vvg1iz_2i-g3fb | pentatonix | event is in the past — nothing to maintain |
 | tm-tyla-2026-london-g5dzz_29jk-dk | tyla | event is in the past — nothing to maintain |
 | tm-tyla-2026-london-g5dzz_29jsxep | tyla | event is in the past — nothing to maintain |
 | tm-tyla-2026-glasgow-g5dzz_2ebyvny | tyla | event is in the past — nothing to maintain |
@@ -2794,6 +2807,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-andrea-bocelli-2026-new-york-g5diz_drrs_4p | andrea-bocelli | event is in the past — nothing to maintain |
 | tm-andrea-bocelli-2026-new-york-g5diz_drrgy4q | andrea-bocelli | event is in the past — nothing to maintain |
 | tm-andrea-bocelli-2026-hamilton-1a8zk8vgkel0c3m | andrea-bocelli | event is in the past — nothing to maintain |
+| tm-andrea-bocelli-2026-pittsburgh-1apzk8vgkdk8zer | andrea-bocelli | event is in the past — nothing to maintain |
 | tm-missio-2026-phoenix-z7r9jz1aaziv4 | missio | event is in the past — nothing to maintain |
 | tm-missio-2026-san-diego-vvg1iz_8m2p9ef | missio | event is in the past — nothing to maintain |
 | tm-missio-2026-los-angeles-vv170z_8gkie-eov | missio | event is in the past — nothing to maintain |
@@ -2905,6 +2919,10 @@ timezone) against the Vivid Seats production slug date.
 | tm-trans-siberian-orchestra-2026-pittsburgh-1apzkfdgkej_ji6 | trans-siberian-orchestra | event is in the past — nothing to maintain |
 | tm-trans-siberian-orchestra-2026-philadelphia-1adzz_8gkbpbarl | trans-siberian-orchestra | event is in the past — nothing to maintain |
 | tm-trans-siberian-orchestra-2026-tampa-vvg1vz_oku2sug | trans-siberian-orchestra | event is in the past — nothing to maintain |
+| tm-trans-siberian-orchestra-2026-cleveland-z7r9jz1aavx-d | trans-siberian-orchestra | event is in the past — nothing to maintain |
+| tm-trans-siberian-orchestra-2026-indianapolis-vv17fz_8gkiwqjq1 | trans-siberian-orchestra | event is in the past — nothing to maintain |
+| tm-trans-siberian-orchestra-2026-detroit-vv17oz_8gkyvghou | trans-siberian-orchestra | event is in the past — nothing to maintain |
+| tm-trans-siberian-orchestra-2026-rosemont-vv1a7zkffgkdsxaxx | trans-siberian-orchestra | event is in the past — nothing to maintain |
 | tm-death-cab-for-cutie-2026-london-g5dzz_au0cejp | death-cab-for-cutie | event is in the past — nothing to maintain |
 | tm-death-cab-for-cutie-2026-london-g5dzz_1kfbxk8 | death-cab-for-cutie | event is in the past — nothing to maintain |
 | tm-death-cab-for-cutie-2026-brussels-z698xzg2z1ayvwax | death-cab-for-cutie | event is in the past — nothing to maintain |
@@ -3106,6 +3124,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-foy-vance-2026-san-francisco-z7r9jz1aae4_v | foy-vance | event is in the past — nothing to maintain |
 | tm-too-many-zooz-2026-buffalo-z7r9jz1aav60y | too-many-zooz | event is in the past — nothing to maintain |
 | tm-amble-2026-co-mayo-1abzkfugkd8w25a | amble | event is in the past — nothing to maintain |
+| tm-amble-2026-co-mayo-1abzkfugkd8wl5u | amble | event is in the past — nothing to maintain |
 | tm-fontaines-d-c-2026-madrid-z698xz2qz1k__7ko4 | fontaines-d-c | event is in the past — nothing to maintain |
 | tm-fontaines-d-c-2026-barcelona-z698xz2qz16vvp4sps | fontaines-d-c | event is in the past — nothing to maintain |
 | tm-fontaines-d-c-2026-casalecchio-di-reno-bologna-zg9rmiynyzdk1k | fontaines-d-c | event is in the past — nothing to maintain |
@@ -3486,6 +3505,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-jonas-brothers-2026-sioux-falls-vv17bz_8gkdvaovc | jonas-brothers | event is in the past — nothing to maintain |
 | tm-jonas-brothers-2026-grand-rapids-vv17oz_8gkbyzdvo | jonas-brothers | event is in the past — nothing to maintain |
 | tm-jonas-brothers-2026-belmont-park-1adzz_8gku_lwnk | jonas-brothers | event is in the past — nothing to maintain |
+| tm-jonas-brothers-2026-newark-vv17fz_8gkzo23wg | jonas-brothers | event is in the past — nothing to maintain |
 | tm-brent-faiyaz-2026-chicago-vv1a7zkfwgkda-klv | brent-faiyaz | event is in the past — nothing to maintain |
 | tm-brent-faiyaz-2026-brooklyn-1adzz_3gkxkyvwj | brent-faiyaz | event is in the past — nothing to maintain |
 | tm-brent-faiyaz-2026-los-angeles-z7r9jz1aae7ub | brent-faiyaz | event is in the past — nothing to maintain |
@@ -3955,6 +3975,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-lady-a-2026-new-york-g5diz_g2zkgbb | lady-a | event is in the past — nothing to maintain |
 | tm-lady-a-2026-bensalem-z7r9jz1a7p380 | lady-a | event is in the past — nothing to maintain |
 | tm-lady-a-2026-greensboro-g5evz_g5lge4i | lady-a | event is in the past — nothing to maintain |
+| tm-lady-a-2026-nashville-z7r9jz1a7p0p9 | lady-a | event is in the past — nothing to maintain |
 | tm-mariah-carey-2026-birmingham-1anzkfsgkdvieos | mariah-carey | event is in the past — nothing to maintain |
 | tm-mariah-carey-2026-london-1agzkfsgkdzymm6 | mariah-carey | event is in the past — nothing to maintain |
 | tm-mariah-carey-2026-manchester-1amzkfsgkejdwkf | mariah-carey | event is in the past — nothing to maintain |
@@ -4051,6 +4072,7 @@ timezone) against the Vivid Seats production slug date.
 | tm-jodeci-2026-jacksonville-z7r9jz1aaz3fu | jodeci | event is in the past — nothing to maintain |
 | tm-jodeci-2026-miami-beach-vvg1vz_29bl5j9 | jodeci | event is in the past — nothing to maintain |
 | tm-jodeci-2026-charlotte-g5evz_2qspt5m | jodeci | event is in the past — nothing to maintain |
+| tm-jodeci-2026-charlotte-g5evz_ok-zl2c | jodeci | event is in the past — nothing to maintain |
 | tm-mercyme-2026-colorado-springs-z7r9jz1a70nz_ | mercyme | event is in the past — nothing to maintain |
 | tm-mercyme-2026-park-city-vvg1bz_135gz80 | mercyme | event is in the past — nothing to maintain |
 | tm-mercyme-2026-springfield-z7r9jz1a70n7d | mercyme | event is in the past — nothing to maintain |

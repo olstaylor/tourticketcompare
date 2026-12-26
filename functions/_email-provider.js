@@ -9,7 +9,7 @@
 // Pure fetch, no node imports, so it runs in Pages Functions and in scripts.
 
 // Works once tourticketcompare.com is verified in Resend; same default as the workflows.
-const DEFAULT_FROM = "TourTicketCompare <alerts@tourticketcompare.com>";
+const DEFAULT_FROM = "Tour Ticket Compare <alerts@tourticketcompare.com>";
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 
 export const STUB_PROVIDER = Object.freeze({

@@ -53,4 +53,4 @@ Standing and seated tickets at the same stadium are different products too, even
 
 ## What the Oasis page shows
 
-The [Oasis page](/artists/oasis) lists the dates that have a checked ticket link for that exact show, so a date appears there once its link has been verified rather than when it is announced. Where a price appears, it is one provider's listed price at the time shown next to it. It is not the tour's face value, it is not a code-holder's price, and it is not a final checkout total. TourTicketCompare does not issue codes, run the registration or sell tickets.
+The [Oasis page](/artists/oasis) lists the dates that have a checked ticket link for that exact show, so a date appears there once its link has been verified rather than when it is announced. Where a price appears, it is one provider's listed price at the time shown next to it. It is not the tour's face value, it is not a code-holder's price, and it is not a final checkout total. Tour Ticket Compare does not issue codes, run the registration or sell tickets.

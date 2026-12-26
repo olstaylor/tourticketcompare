@@ -18,7 +18,7 @@ related_artists:
   - blue-october
 ---
 
-Most days, the cheapest resale ticket for a concert costs the same as it did the day before. But when it moves, it can move a lot. TourTicketCompare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International for the shows it tracks. For US shows with at least 30 days of prices between 1 September and 2 November 2026, the lowest listing was unchanged from one day to the next about two times in three. Yet at about half of shows it jumped or fell by 20% or more overnight at least once.
+Most days, the cheapest resale ticket for a concert costs the same as it did the day before. But when it moves, it can move a lot. Tour Ticket Compare keeps a daily record of the lowest listed price on Vivid Seats, TicketNetwork and StubHub International for the shows it tracks. For US shows with at least 30 days of prices between 1 September and 2 November 2026, the lowest listing was unchanged from one day to the next about two times in three. Yet at about half of shows it jumped or fell by 20% or more overnight at least once.
 
 ## Site by site
 
@@ -43,7 +43,7 @@ Those two fell, but big moves went both ways. A price that drops overnight can c
 
 ## The second night of a run is not cheaper
 
-Some fans assume the extra date added to a sold-out run is the cheap one. TourTicketCompare compared back-to-back nights by the same artist at the same venue, using each night's typical lowest listing in October 2026. On Vivid Seats, the second night was cheaper in 85 of 223 pairs and dearer in 102. On TicketNetwork it was cheaper in 96 of 210 and dearer in 80, and on StubHub International cheaper in 77 of 193 and dearer in 94. There was no consistent pattern either way.
+Some fans assume the extra date added to a sold-out run is the cheap one. Tour Ticket Compare compared back-to-back nights by the same artist at the same venue, using each night's typical lowest listing in October 2026. On Vivid Seats, the second night was cheaper in 85 of 223 pairs and dearer in 102. On TicketNetwork it was cheaper in 96 of 210 and dearer in 80, and on StubHub International cheaper in 77 of 193 and dearer in 94. There was no consistent pattern either way.
 
 ## What this does and doesn't say
 

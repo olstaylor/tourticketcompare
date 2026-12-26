@@ -90,6 +90,23 @@ function zoneFormatter(shape, timeZone, options) {
   return formatter;
 }
 
+// Intl date maths is the costliest step of a render, and the same stored
+// (datetime, zone) pairs are resolved many times over. Both answers depend on
+// nothing else, so each is worked out once per isolate.
+const INSTANTS = new Map();
+const LOCAL_DATES = new Map();
+const MEMO_LIMIT = 50000;
+function memoised(memo, event, compute) {
+  const key = `${event?.datetime_iso || event?.dateTimeISO || ""}|${event?.timezone || ""}`;
+  let value = memo.get(key);
+  if (value === undefined) {
+    value = compute(event);
+    if (memo.size >= MEMO_LIMIT) memo.clear();
+    memo.set(key, value);
+  }
+  return value;
+}
+
 /** UTC offset of an IANA zone at a given instant, in ms. */
 function tzOffsetMs(timeZone, date) {
   const parts = zoneFormatter("offset", timeZone, {
@@ -118,6 +135,10 @@ function tzOffsetMs(timeZone, date) {
  * @returns {number|null}
  */
 export function eventInstantMs(event) {
+  return memoised(INSTANTS, event, computeInstantMs);
+}
+
+function computeInstantMs(event) {
   const raw = clean(event?.datetime_iso || event?.dateTimeISO, 100);
   if (!raw) return null;
   if (!HAS_TIME_RE.test(raw)) return null;
@@ -146,6 +167,10 @@ export function eventInstantMs(event) {
  * @returns {{parts: {year:number,month:number,day:number}|null, iso: string, source: string, reason: string}}
  */
 export function resolveEventLocalDate(event) {
+  return memoised(LOCAL_DATES, event, computeLocalDate);
+}
+
+function computeLocalDate(event) {
   const unresolved = (reason) => ({ parts: null, iso: "", source: "", reason });
   const raw = clean(event?.datetime_iso || event?.dateTimeISO, 100);
   if (!raw) return unresolved(LOCAL_DATE_REASONS.MISSING_DATETIME);

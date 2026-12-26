@@ -242,8 +242,6 @@ const HISTORY_ROWS = [
 ];
 
 function fakeDb(rows, historyRows = []) {
-  const knownIds = new Set(historyRows.map((row) => String(row.event_id)));
-  const knownProviders = new Set(historyRows.map((row) => String(row.provider)));
   return {
     prepare(sql) {
       return {
@@ -269,13 +267,11 @@ function fakeDb(rows, historyRows = []) {
               // with exactly one min()/max() aggregate, bare columns come from
               // the row that produced the extreme.
               const windowStart = String(bindings.at(-1));
-              const ids = new Set(bindings.filter((b) => knownIds.has(String(b))).map(String));
-              const providers = new Set(bindings.filter((b) => knownProviders.has(String(b))).map(String));
+              const wantedSeries = new Set(JSON.parse(bindings[0]).map(([id, provider]) => `${id}|${provider}`));
               const inWindow = /MIN\(low_price\)/.test(sql);
               const scoped = historyRows.filter(
                 (row) =>
-                  ids.has(String(row.event_id)) &&
-                  providers.has(String(row.provider)) &&
+                  wantedSeries.has(`${row.event_id}|${row.provider}`) &&
                   (inWindow
                     ? String(row.observed_at) >= windowStart
                     : String(row.observed_at) < windowStart)
@@ -302,6 +298,13 @@ function fakeDb(rows, historyRows = []) {
   };
 }
 
+// A D1 that rejects every read (overload, timeout): the price cache cannot be read at all.
+function failingDb() {
+  const boom = async () => { throw new Error("D1 overloaded"); };
+  const stmt = { bind: () => stmt, all: boom, first: boom, run: boom, raw: boom };
+  return { prepare: () => stmt, batch: boom };
+}
+
 const ASSET_FILES = [
   "index.html",
   "data/catalog.json",
@@ -314,7 +317,7 @@ const baseAssets = new Map();
 for (const file of ASSET_FILES) baseAssets.set(`/${file}`, await read(`public/${file}`));
 baseAssets.set("/", baseAssets.get("/index.html"));
 
-function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
+function env({ withDb, failDb = false, db = null, priceRows = PRICE_ROWS, artists = null, runtime = {}, events = EVENTS }) {
   const assets = new Map(baseAssets);
   assets.set("/data/events.json", JSON.stringify(events));
   if (artists) assets.set("/data/artists.json", JSON.stringify(artists));
@@ -338,7 +341,7 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
     STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true",
     STUBHUB_INTERNATIONAL_PRICE_DISPLAY_ENABLED: "true",
     ...runtime,
-    ...(withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
+    ...(db ? { DEMAND_DB: db } : failDb ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(priceRows, HISTORY_ROWS) } : {}),
     ASSETS: {
       async fetch(request) {
         const body = assets.get(new URL(request.url).pathname);
@@ -348,15 +351,17 @@ function env({ withDb, priceRows = PRICE_ROWS, artists = null, runtime = {}, eve
   };
 }
 
-async function render(pathname, { withDb = true, priceRows, artists, runtime, events } = {}) {
+async function render(pathname, { withDb = true, failDb = false, db, priceRows, artists, runtime, events } = {}) {
   const response = await middlewareModule.onRequest({
     request: new Request(`${ORIGIN}${pathname}`),
-    env: env({ withDb, priceRows, artists, runtime, events }),
+    env: env({ withDb, failDb, db, priceRows, artists, runtime, events }),
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
   return {
     status: response.status,
+    retryAfter: response.headers.get("retry-after") || "",
+    cacheControl: response.headers.get("cache-control") || "",
     location: response.headers.get("location") || "",
     html,
     main: (html.match(/<main id="mainContent">([\s\S]*?)<\/main>/) || [])[1] || "",
@@ -1038,6 +1043,31 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(!/Starting from/.test(noDb.description) && noDb.description.length > 0, "a cache outage keeps the price-free artist description");
 }
 
+// ── artist snippet test: a listed page leads with its cheapest listed date ──
+{
+  const { ARTIST_CHEAPEST_SNIPPET_PATHS } = await load("functions/_page-seo-focus.js");
+  const ARTIST_PATH = `/artists/${ARTIST.slug}`;
+  assert(ARTIST_CHEAPEST_SNIPPET_PATHS.has("/artists/u2") && ARTIST_CHEAPEST_SNIPPET_PATHS.size === 1, "only /artists/u2 is in the cheapest-date snippet test");
+  const plain = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === SOLO.id ? { ...row, low_price: 50 } : row) });
+  assert(!plain.description.includes("US$50.00"), "a page outside the test keeps the next-date snippet");
+  ARTIST_CHEAPEST_SNIPPET_PATHS.add(ARTIST_PATH);
+  try {
+    const page = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === SOLO.id ? { ...row, low_price: 50 } : row) });
+    assert(/cheapest/.test(page.description) && page.description.includes("US$50.00"), `a listed page leads with its cheapest listed price (got ${page.description})`);
+    assert(/checked 2026-08-09 09:00 UTC/.test(page.description) && /Check fees\.$|before fees\);/.test(page.description), "the cheapest-date snippet carries its capture time and fee caveat");
+    assert(!/Starting from|from US\$/.test(page.description), "the cheapest-date snippet is never a bare 'from' price");
+    assert(page.description.length <= 160, `the cheapest-date description stays within budget (was ${page.description.length})`);
+    const one = await render(ARTIST_PATH, { priceRows: PRICE_ROWS.filter((row) => row.event_id === RUN_A.id) });
+    assert(!/cheapest/.test(one.description), "one priced date has no cheapest, so the next-date snippet stays");
+    const none = await render(ARTIST_PATH, { priceRows: [] });
+    assert(!/US\$/.test(none.description) && none.description.length > 0, "no prices keeps the price-free description");
+    const schemaBlock = [...page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]).join("");
+    assert(!/US\$50/.test(schemaBlock), "the cheapest-date price never reaches structured data");
+  } finally {
+    ARTIST_CHEAPEST_SNIPPET_PATHS.delete(ARTIST_PATH);
+  }
+}
+
 // ─── /concert-tickets-this-week: priced dates in the next 7 days, noindex ───
 {
   const inDays = (n) => new Date(NOW_MS + n * 86400000).toISOString();
@@ -1110,6 +1140,27 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   const none = await render("/concert-tickets-this-week", { events: [] });
   assert(none.status === 200 && none.main.includes("No dates with a listed price"), "no events, honest empty state");
   assert(/noindex/.test(none.robots) && /noindex/.test(unpriced.robots), "a day with no priced date serves noindex");
+  // A price read that FAILS is not "no priced date": 503 with Retry-After, never cached, indexable signal kept,
+  // and no price or ticket link printed.
+  const failed = await render("/concert-tickets-this-week", { events: weekEvents, failDb: true });
+  assert(failed.status === 503 && failed.retryAfter === "120" && /no-store/.test(failed.cacheControl), "a failed price read serves a temporary 503, not cached");
+  assert(!/noindex/.test(failed.robots), "a failed price read does not turn on noindex");
+  assert(!failed.main.includes("/api/out") && !/USD \d/.test(failed.main) && failed.main.includes("could not be loaded"), "a failed price read prints no price and no ticket link, and says it is temporary");
+  // A read that fails once and then works is retried, so the visitor still gets the prices.
+  let refusals = 0;
+  const flakyDb = () => {
+    const db = fakeDb(weekRows, HISTORY_ROWS);
+    return { ...db, prepare: (sql) => {
+      if (/FROM provider_pricing_cache/.test(sql) && refusals === 0) {
+        refusals += 1;
+        throw new Error("D1_ERROR: simulated overload");
+      }
+      return db.prepare(sql);
+    } };
+  };
+  const recovered = await render("/concert-tickets-this-week", { events: weekEvents, db: flakyDb() });
+  assert(refusals === 1 && recovered.status === 200 && recovered.main === page.main, "a price read that fails once is retried and the page renders as normal");
+  assert(page.status === 200 && /index/.test(page.robots) && !/noindex/.test(page.robots), "a normal priced day is still 200 and indexable");
 }
 
 // StubHub before-fees test (2026-12-21): a date whose lowest cannot be named safely is not
@@ -1125,6 +1176,23 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(byId.c.claim === null, "row c: Ticket Liquidator fee basis unknown, nobody named");
   const pick = cheapestAcrossDates(rows)[0];
   assert(pick.row.showId === "b" && pick.lane.provider === "vivid-seats" && pick.pricedDates === 2, "cheapest date skips the unnameable row and compares StubHub with fees allowed for");
+}
+
+// Cross-date fee guard (Codex on #3090): date A names StubHub (before fees) and
+// date B names Ticket Liquidator (fees unknown). 110 < 100 x1.27 = 127 would put
+// B first, but B's fees could reverse that, so no cheapest date is named.
+{
+  const { cheapestAcrossDates, deriveCityDatePrices } = await import(pathToFileURL(path.join(root, "functions/_artist-city-prices.js")).href);
+  const spec = (provider, price) => ({ provider, name: provider, href: `/api/out?p=${provider}`, priceAmount: `$${price}`, priceAsOf: "x", lane: { price, currency: "USD", fetchedAt: "2026-12-21T10:00:00Z" } });
+  const run = (lanes) => {
+    const shows = Object.keys(lanes).map((id, i) => ({ id, dateTimeISO: `2027-03-0${i + 1}T20:00:00Z`, venue: "V" }));
+    return cheapestAcrossDates(deriveCityDatePrices(shows, { ctaSpecsFor: (s) => lanes[s.id], wasChecked: () => true }).rows);
+  };
+  assert(run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("ticket-liquidator", 110), spec("vivid-seats", 200)] }).length === 0, "StubHub date vs unknown-fee date: no cheapest date named");
+  const safe = run({ a: [spec("stubhub-international", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 110), spec("ticket-liquidator", 150)] })[0];
+  assert(safe.row.showId === "b" && safe.lane.provider === "vivid-seats", "fees-included seller beating StubHub x1.27 is still named");
+  const noStubhub = run({ a: [spec("ticket-liquidator", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 150), spec("ticket-liquidator", 170)] })[0];
+  assert(noStubhub.row.showId === "a" && noStubhub.lane.provider === "ticket-liquidator", "no StubHub in play: plain minimum, unchanged");
 }
 
 console.log(`artist-city-prices: ${passed} checks passed`);

@@ -2,7 +2,7 @@
 // from the site's own reviewed event records, with no human writing step.
 //
 // Three story types. The yearly touring map: where the major tours
-// TourTicketCompare tracks are playing in a calendar year, counted by city,
+// Tour Ticket Compare tracks are playing in a calendar year, counted by city,
 // venue, country and month, over the same records the /tours/<year> hub, city
 // pages and venue pages already render. The price-moves story: per site, how
 // many dates are listed lower or higher than 30 days earlier (see below). The
@@ -225,7 +225,7 @@ export function renderTourMapPost(figures, existing = null) {
   const artistList = figures.topArtists.map((row) => `[${row.label}](${row.path}) (${row.showCount})`).join(", ");
 
   const title = `Where the big concert tours are playing in ${year}`;
-  const description = `${city1.label}, ${city2.label} and ${city3.label} have the most ${year} dates among ${number(figures.artistCount)} major tours tracked by TourTicketCompare. Counts by city, venue and month.`;
+  const description = `${city1.label}, ${city2.label} and ${city3.label} have the most ${year} dates among ${number(figures.artistCount)} major tours tracked by Tour Ticket Compare. Counts by city, venue and month.`;
   const summary = `${number(figures.showCount)} upcoming ${year} dates from ${number(figures.artistCount)} major touring artists, counted by city, venue, country and month. ${city1.label} leads with ${city1.showCount} dates. Figures as of ${longDate(figures.asOf)}.`;
 
   const front = [
@@ -244,7 +244,7 @@ export function renderTourMapPost(figures, existing = null) {
     "---"
   ].join("\n");
 
-  const body = `TourTicketCompare tracks the upcoming dates of ${number(figures.artistCount)} major touring artists, and as of ${longDate(figures.asOf)} ${number(figures.showCount)} of those dates fall in ${year}. They are spread over ${number(figures.cityCount)} cities and ${number(figures.venueCount)} venues in ${figures.countryCount} countries. ${city1.label} has the most, with ${city1.showCount} dates from ${city1.artistCount} artists, followed by ${city2.label} (${city2.showCount}) and ${city3.label} (${city3.showCount}).
+  const body = `Tour Ticket Compare tracks the upcoming dates of ${number(figures.artistCount)} major touring artists, and as of ${longDate(figures.asOf)} ${number(figures.showCount)} of those dates fall in ${year}. They are spread over ${number(figures.cityCount)} cities and ${number(figures.venueCount)} venues in ${figures.countryCount} countries. ${city1.label} has the most, with ${city1.showCount} dates from ${city1.artistCount} artists, followed by ${city2.label} (${city2.showCount}) and ${city3.label} (${city3.showCount}).
 
 These are counts of announced shows on the tours the site follows, not of every concert in ${year}. Each one is a date with a checked Ticketmaster event behind it, and each is still listed on its artist's page on this site.
 
@@ -286,7 +286,7 @@ ${artistList}.${year === TOURS_HUB_YEAR ? ` The full list of artists touring in 
 
 ## How these numbers are counted
 
-- **What counts:** an announced ${year} show by an artist whose page is live on TourTicketCompare, matched to an exact Ticketmaster event and not cancelled or postponed. The date is the venue's local date.
+- **What counts:** an announced ${year} show by an artist whose page is live on Tour Ticket Compare, matched to an exact Ticketmaster event and not cancelled or postponed. The date is the venue's local date.
 - **What doesn't:** shows by artists the site doesn't track, and dates that have already happened.
 - **Freshness:** event records are rechecked automatically. The newest recheck in this data set is ${longDate(figures.latestVerified)}.
 - **Prices:** this page has no prices. Ticket prices change constantly and are shown, with the time they were captured, on each artist's page.
@@ -313,7 +313,7 @@ export function renderTourMapPressRelease(figures) {
 
 ## ${city1.label} leads ${year} dates on ${number(figures.artistCount)} tracked major tours, ahead of ${city2.label} and ${city3.label}
 
-${city1.label} has more ${year} dates than any other city across ${number(figures.artistCount)} major tours tracked by TourTicketCompare, an independent concert ticket research site. ${city1.label} has ${city1.showCount} dates from ${city1.artistCount} artists, ${city2.label} ${city2.showCount} and ${city3.label} ${city3.showCount}.
+${city1.label} has more ${year} dates than any other city across ${number(figures.artistCount)} major tours tracked by Tour Ticket Compare, an independent concert ticket research site. ${city1.label} has ${city1.showCount} dates from ${city1.artistCount} artists, ${city2.label} ${city2.showCount} and ${city3.label} ${city3.showCount}.
 
 Key figures (as of ${longDate(figures.asOf)}):
 
@@ -324,9 +324,9 @@ Key figures (as of ${longDate(figures.asOf)}):
 
 Full tables by city, venue, country and month: ${url}
 
-**Method.** Counts cover announced ${year} shows by the artists TourTicketCompare tracks, each matched to an exact Ticketmaster event and not cancelled or postponed, by the venue's local date. They are not a count of every concert in ${year}. Data is rechecked automatically; the newest recheck in this set is ${longDate(figures.latestVerified)}.
+**Method.** Counts cover announced ${year} shows by the artists Tour Ticket Compare tracks, each matched to an exact Ticketmaster event and not cancelled or postponed, by the venue's local date. They are not a count of every concert in ${year}. Data is rechecked automatically; the newest recheck in this set is ${longDate(figures.latestVerified)}.
 
-**About TourTicketCompare.** TourTicketCompare (tourticketcompare.com) is a free, independent site that shows, for each date on a major tour, which ticket sites list it, with links checked against the exact show. Some links earn a commission. Press resources: ${SITE}/press
+**About Tour Ticket Compare.** Tour Ticket Compare (tourticketcompare.com) is a free, independent site that shows, for each date on a major tour, which ticket sites list it, with links checked against the exact show. Some links earn a commission. Press resources: ${SITE}/press
 
 **Contact:** see ${SITE}/contact
 `;
@@ -517,7 +517,7 @@ export function renderPriceMovesPost(figures, existing = null) {
     "---"
   ].join("\n");
 
-  const body = `TourTicketCompare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between ${window} ${figures.windowEnd.slice(0, 4)}.
+  const body = `Tour Ticket Compare records each resale site's lowest listed price for the upcoming dates it tracks, and keeps a daily record. This page compares, for each date and each site, the price at the start of the period with the price at the end, and counts which way it went. The period runs between ${window} ${figures.windowEnd.slice(0, 4)}.
 
 | Site | Dates | Lower | Higher | About the same |
 |---|---|---|---|---|
@@ -529,7 +529,7 @@ ${siteSections}
 
 ## What this does and doesn't say
 
-- **It is a record of the last 30 days, not a forecast.** A date that went down this month can go up next month. Whether prices tend to fall as a show gets closer is a different question, and TourTicketCompare doesn't have enough history yet to answer it reliably.
+- **It is a record of those 30 days, not a forecast.** A date that went down in that period could go up in the next. Whether prices tend to fall as a show gets closer is a different question, answered in [do concert ticket prices drop in the last week?](/blog/do-concert-ticket-prices-drop-in-the-last-week)
 - **A listed price is not a checkout total.** Fees, delivery and seat location differ between listings and between sites.
 - **No price figures here.** For the current price of any date, with the time it was captured, open the artist's page.
 
@@ -770,7 +770,7 @@ ${ends.map((row) => cityRow(row, tour.siteLabel)).join("\n")}${gap}`;
     "---"
   ].join("\n");
 
-  const body = `The same tour can cost very different amounts depending on which city you see it in. TourTicketCompare records the lowest listed price on each resale site for the dates it tracks. This page takes the ${tours.length} tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side.
+  const body = `The same tour can cost very different amounts depending on which city you see it in. Tour Ticket Compare records the lowest listed price on each resale site for the dates it tracks. This page takes the ${tours.length} tours with the most cities priced on a single site, one tour per artist, and puts those cities side by side.
 
 On ${doubledCount} of the ${tours.length} tours, the next date in the highest-priced city was listed at two or more times the next date in the lowest.
 
@@ -786,7 +786,7 @@ ${sections}
 
 - **These are listed prices.** ${PRICE_DISCLOSURE}
 - **A city gap is not a forecast.** A city that's high today can drop, and a low one can rise. Nothing here says when to buy.
-- **Only the tours TourTicketCompare tracks.** Cities outside the tour's main country, and cities whose next date had no recent listed price on that site, are left out.
+- **Only the tours Tour Ticket Compare tracks.** Cities outside the tour's main country, and cities whose next date had no recent listed price on that site, are left out.
 
 For every date and every site, with the current price, open the artist's page.
 `;

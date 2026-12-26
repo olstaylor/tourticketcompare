@@ -82,7 +82,7 @@ Options:
   --apply                 Write snapshots to remote D1
   --self-test             Run offline tests only
   --limit <number>        Max eligible events (default: all event URLs)
-  --event-id <id>         Process one local TourTicketCompare event ID
+  --event-id <id>         Process one local Tour Ticket Compare event ID
   --within-hours <n>      Only upcoming events within n hours (targeted extra ticks)
   --priority              Visit the daily show-priority list first (added to
                           the --within-hours tick); fail-open

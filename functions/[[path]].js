@@ -35,7 +35,7 @@ import { deriveArtistCities, deriveIndexableArtistCities, findArtistCity, artist
 import { cheapestAcrossDates, deriveCityDatePrices } from "./_artist-city-prices.js";
 import { beforeFeesSuffix } from "./_price-wording.js";
 import { faceValueLineHtml } from "./_face-values.js";
-import { ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS, PRICE_GUIDE_FOCUS_PATHS } from "./_page-seo-focus.js";
+import { ARTIST_CHEAPEST_SNIPPET_PATHS, ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS, PRICE_GUIDE_FOCUS_PATHS } from "./_page-seo-focus.js";
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
 import { artistPageIndexable, artistHasUpcomingShow, splitArtistsByUpcoming } from "./_artist-indexability.js";
 import { relatedArtistsBySharedCity } from "./_related-artists.js";
@@ -8527,6 +8527,29 @@ function startingPriceMetaDescription(route, events, env) {
   // "(before fees)" already carries the fee caveat, and the budget is tight.
   const feeSuffix = beforeFeesSuffix(lane.provider);
   const tail = `${startingPrice} listed at ${lane.name}${feeSuffix}; checked ${checked}.${feeSuffix ? "" : " Check fees."}`;
+  // Owner-approved test (2026-12-22, /artists/u2 only): the description leads
+  // with the date the page's own "Cheapest" panel names, with its city, site,
+  // currency, capture time and fee caveat. Any gap (one priced date, an
+  // unnameable lowest, a stale or missing capture) keeps the next-date snippet.
+  const cheapestLead = [];
+  const cheapestPick = route.type === "artist" && ARTIST_CHEAPEST_SNIPPET_PATHS.has(route.path) ? cheapestAcrossDates(rows)[0] : null;
+  if (cheapestPick) {
+    const pickCaptured = new Date(cheapestPick.lane.fetchedAt);
+    const pickCity = String(shows.find((show) => String(show.id) === cheapestPick.row.showId)?.city || "").trim();
+    const pickDate = formatShortDateServer(cheapestPick.row.datetimeISO, cheapestPick.row.timezone);
+    if (Number.isFinite(pickCaptured.getTime()) && pickCity && pickDate) {
+      const pickAmount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(cheapestPick.lane.price);
+      const pickMoney = `${cheapestPick.currency === "USD" ? "US$" : `${cheapestPick.currency} `}${pickAmount}`;
+      const pickSuffix = beforeFeesSuffix(cheapestPick.lane.provider);
+      const pickTail = `${pickMoney} at ${cheapestPick.lane.name}${pickSuffix}; checked ${pickCaptured.toISOString().slice(0, 16).replace("T", " ")} UTC.${pickSuffix ? "" : " Check fees."}`;
+      cheapestLead.push(
+        `${route.artist.name} tickets: cheapest listed date ${pickDate} in ${pickCity}, ${pickTail}`,
+        `${route.artist.name} tickets \u00b7 cheapest ${pickCity}, ${pickDate}: ${pickTail}`
+      );
+    }
+  }
+  const cheapestFit = cheapestLead.find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT);
+  if (cheapestFit) return cheapestFit;
   const candidates = route.type === "artist"
     ? ARTIST_FOCUS_PATHS.has(route.path) && artistComparisonLive(route, events, env)
       ? [

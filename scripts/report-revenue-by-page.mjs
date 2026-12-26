@@ -106,8 +106,8 @@ export function renderAi(row, since) {
 // a page_view. Known crawlers are dropped at ingest, but the report may not read
 // user_agent, so unflagged automation can remain in visitor counts. Clicks are
 // page-backed redirects (bot redirects with no page view never enter).
-const SOURCE_BUCKETS = "'ai_assistant','organic_search','social','referral'";
-const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", none: "Direct or unattributed" };
+const SOURCE_BUCKETS = "'ai_assistant','organic_search','social','referral','paid','email'";
+const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", social: "Social", referral: "Other referral", paid: "Paid", email: "Email", none: "Direct or unattributed" };
 
 // Days confirmed as bot traffic are left out of the visitor and click tables.
 // Add a day only after checking it (the report cannot read user_agent).
@@ -152,12 +152,14 @@ SELECT COALESCE(vd.src, 'none') src, COUNT(*) visitor_days, COUNT(clk.rk) clicke
 FROM vd LEFT JOIN clk ON clk.rk = vd.rk AND clk.d = vd.d GROUP BY 1`;
 }
 
-// Bucket an order the same way as the visit sources above.
+// Bucket an order the same way as the visit sources above, from sourceOf() so
+// the paid/email campaign channels and the exact-hostname matching are shared.
 export function bucketOf(row) {
-  if (SOURCE_BUCKETS.includes(`'${row.acquisition_source}'`)) return row.acquisition_source;
-  const ref = String(row.referrer || "").toLowerCase();
-  if (!ref) return "none";
-  for (const [re, name] of HOSTS) if (re.test(ref)) return ["ChatGPT", "Perplexity", "Gemini", "Copilot", "Claude"].includes(name) ? "ai_assistant" : "organic_search";
+  const label = sourceOf(row);
+  if (label === "paid" || label === "email" || label === "social" || label.startsWith("social ")) return label.split(" ")[0];
+  if (label === "unknown" || label === "direct or unattributed") return "none";
+  if (label.startsWith("AI assistant") || ["ChatGPT", "Perplexity", "Gemini", "Copilot", "Claude"].includes(label)) return "ai_assistant";
+  if (label.startsWith("search") || ["DuckDuckGo", "Bing", "Google", "Yahoo", "Ecosia"].includes(label)) return "organic_search";
   return "referral";
 }
 
@@ -408,6 +410,9 @@ function selfTest() {
   assert.deepEqual(CONFIRMED_BOT_DAYS, ["2026-12-22"]);
   assert.equal(bucketOf({ referrer: "https://chatgpt.com" }), "ai_assistant");
   assert.equal(bucketOf({ referrer: "https://www.bing.com/" }), "organic_search");
+  assert.equal(bucketOf({ referrer: "https://notchatgpt.com" }), "referral");
+  assert.equal(bucketOf({ acquisition_source: "paid", referrer: "https://www.google.com" }), "paid");
+  assert.equal(bucketOf({ acquisition_source: "email" }), "email");
   assert.equal(bucketOf({ acquisition_source: "social" }), "social");
   assert.equal(bucketOf({}), "none");
   const pv = renderPerformanceViews([{ page_type: "artist", visitor_days: 200 }], [{ page_type: "artist", clicks: 30, clickers: 20 }],

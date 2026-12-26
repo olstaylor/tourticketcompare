@@ -242,8 +242,6 @@ const HISTORY_ROWS = [
 ];
 
 function fakeDb(rows, historyRows = []) {
-  const knownIds = new Set(historyRows.map((row) => String(row.event_id)));
-  const knownProviders = new Set(historyRows.map((row) => String(row.provider)));
   return {
     prepare(sql) {
       return {
@@ -269,13 +267,11 @@ function fakeDb(rows, historyRows = []) {
               // with exactly one min()/max() aggregate, bare columns come from
               // the row that produced the extreme.
               const windowStart = String(bindings.at(-1));
-              const ids = new Set(bindings.filter((b) => knownIds.has(String(b))).map(String));
-              const providers = new Set(bindings.filter((b) => knownProviders.has(String(b))).map(String));
+              const wantedSeries = new Set(JSON.parse(bindings[0]).map(([id, provider]) => `${id}|${provider}`));
               const inWindow = /MIN\(low_price\)/.test(sql);
               const scoped = historyRows.filter(
                 (row) =>
-                  ids.has(String(row.event_id)) &&
-                  providers.has(String(row.provider)) &&
+                  wantedSeries.has(`${row.event_id}|${row.provider}`) &&
                   (inWindow
                     ? String(row.observed_at) >= windowStart
                     : String(row.observed_at) < windowStart)

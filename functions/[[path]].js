@@ -3762,12 +3762,14 @@ function artistCityFaqEntries(artist, artistCity) {
 // the live snapshot among its candidates, so the low can never be above the
 // current lowest listed price; the two branches are "we have recorded it
 // lower" and "this is the lowest we recorded".
-function priceLowLabel(low, currentLowestPrice) {
-  if (!low) return "";
+function priceLowLabel(low, current) {
+  if (!low || !current) return "";
   const lowAmount = formatServerPrice(low.price, low.currency);
   const lowDate = formatObservationDate(low.observedAt);
   if (!lowAmount || !lowDate) return "";
-  if (low.price < currentLowestPrice) return `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount} · ${low.name}, ${lowDate}`;
+  if (comparablePrice(low.provider, low.price) < comparablePrice(current.provider, current.price)) {
+    return `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount}${beforeFeesSuffix(low.provider)} · ${low.name}, ${lowDate}`;
+  }
   // Only sayable when we actually hold observations. With no history the live
   // price trivially "wins" its own comparison, and printing this for that case
   // would claim a month of watching that never happened.
@@ -3982,7 +3984,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
         // includes the live snapshot among its candidates, so this can never be
         // above the figure on the button directly above it; the two branches are
         // "we have recorded it lower" and "this is the lowest we recorded".
-        const lowText = priceLowLabel(priceLowByShowId.get(row.showId), row.lowest.price);
+        const lowText = priceLowLabel(priceLowByShowId.get(row.showId), row.claim);
         const lowLine = lowText ? `<span class="price-answer-low muted">${escapeHtml(lowText)}</span>` : "";
         // Close to show day only, and only for the lane on the button.
         const weekText = weeklyChangeSentence(weeklyChangeByShowId.get(row.showId));
@@ -4167,18 +4169,8 @@ function priceGuidePriceCell(artist, row, low) {
       showId: row.showId,
       ctaLocation: "price_guide"
     });
-    let lowLine = "";
-    if (low) {
-      const lowAmount = formatServerPrice(low.price, low.currency);
-      const lowDate = formatObservationDate(low.observedAt);
-      if (lowAmount && lowDate && low.price < row.lowest.price) {
-        lowLine = `<span class="price-answer-low muted">${escapeHtml(
-          `${PRICE_LOW_WINDOW_DAYS}-day low ${lowAmount} · ${low.name}, ${lowDate}`
-        )}</span>`;
-      } else if (lowAmount && lowDate && low.backedByHistory) {
-        lowLine = `<span class="price-answer-low muted">${escapeHtml(`Lowest listed in ${PRICE_LOW_WINDOW_DAYS} days`)}</span>`;
-      }
-    }
+    const lowText = priceLowLabel(low, row.claim);
+    const lowLine = lowText ? `<span class="price-answer-low muted">${escapeHtml(lowText)}</span>` : "";
     return `${button}<span class="price-answer-asof muted">${checkedTimeHtml(row.lowest.fetchedAt, asOf)}</span>${lowLine}`;
   }
   if (row.checked) {
@@ -8995,7 +8987,7 @@ function renderEventPageBody(route, events, env) {
     if (amount) {
       const lowText = priceLowLabel(
         priceLowSeries.size ? deriveEventPriceLow(row.lanes, (lane) => priceLowSeries.get(`${row.showId}|${lane.provider}`) || null) : null,
-        row.lowest.price
+        row.claim
       );
       // The same dated, history-backed line the price panel carries, repeated beside
       // the headline price so a buyer can judge it; empty while history is thin.

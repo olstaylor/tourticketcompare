@@ -21,7 +21,7 @@ sources:
 
 Ticketmaster and StubHub can turn up in the same ticket search, but they usually mean different buying paths. Ticketmaster handles a lot of official primary ticketing, along with some official resale. StubHub is a resale marketplace, where sellers list tickets under the marketplace's rules. Neither is cheaper or safer every time; the comparison only works for a specific event and seat.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
+**See listed prices:** [compare by artist, city or venue](/compare-concert-ticket-prices), or start with the price page for [Harry Styles](/artists/harry-styles/ticket-prices), [Zach Bryan](/artists/zach-bryan/ticket-prices) or [Morgan Wallen](/artists/morgan-wallen/ticket-prices), to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## Ticketmaster: the official seller, most of the time
 

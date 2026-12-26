@@ -1529,7 +1529,7 @@
         "event_id": "107673345",
         "url": "https://www.stubhub.ie/mico-tickets-amsterdam-melkweg-29-1-2027/event/107673345",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-26",
         "availability_status": "listed"
       }
     },
@@ -1588,17 +1588,17 @@
         "availability_status": "not_checked"
       },
       "stubhub-international": {
-        "event_id": "107672867",
-        "url": "https://www.stubhub.ie/mico-tickets-manchester-manchester-academy-1-2-2027/event/107672867",
-        "verified": true,
-        "last_verified_at": "2026-12-25",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_fLMNkJc",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/mico-tickets-manchester-manchester-academy-1-2-2027/event/107672867",
+    "stubhub_international_url": "",
     "ticket_limit": 6,
     "genre": "Rock"
   },
@@ -1654,7 +1654,7 @@
         "event_id": "107672270",
         "url": "https://www.stubhub.ie/mico-tickets-london-the-roundhouse-4-2-2027/event/107672270",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-26",
         "availability_status": "listed"
       }
     },
@@ -2101,7 +2101,7 @@
         "event_id": "107691065",
         "url": "https://www.stubhub.ie/mico-orlando-tickets-2-27-2027/event/107691065",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-26",
         "availability_status": "listed"
       }
     },

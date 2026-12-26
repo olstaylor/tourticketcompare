@@ -56,6 +56,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createSnapshotSweep, loadSnapshot, quotaHeaders, safeFetchError, reportSnapshotStats, snapshotFields } from './lib/tm-event-snapshot.mjs';
+import { mergeCheckRecord, readCheckRecord } from './lib/tm-check-record.mjs';
 import { includePastFromEnv, skipInSweep, PAST_RECHECK_DAYS } from './lib/tm-sweep-window.mjs';
 import { normalizePresaleWindows } from '../functions/_presales.js';
 import { PROVIDER_LANES } from './lib/event-link-coverage.mjs';
@@ -108,6 +109,7 @@ const snapshotPath = arg('--snapshot');
 const eventsPath = arg('--events')
   ? new URL(`file://${path.resolve(arg('--events'))}`)
   : DEFAULT_EVENTS_PATH;
+const checksPath = new URL('event-tm-checks.json', eventsPath);
 const artistsPath = arg('--artists')
   ? new URL(`file://${path.resolve(arg('--artists'))}`)
   : DEFAULT_ARTISTS_PATH;
@@ -983,6 +985,21 @@ function stampVerified(event) {
   }
 }
 
+// Whether this Discovery record confirms the date and venue the row now holds.
+// Pass the row AFTER any applied changes: a difference that was withheld is
+// still there and fails. Review items about sale status (offsale) say nothing
+// about date or venue, so they do not fail it. Missing facts never pass.
+export function dateAndVenueConfirmed(event, remote) {
+  const data = remote?.data;
+  const venues = data?._embedded?.venues;
+  const start = data?.dates?.start;
+  if (!data || !Array.isArray(venues) || venues.length !== 1) return false;
+  if (!clean(venues[0]?.name) || !clean(venues[0]?.city?.name) || !clean(event.venue) || !clean(event.city)) return false;
+  if (!clean(event.datetime_iso) || !clean(start?.dateTime) || start.dateTBA === true || start.dateTBD === true) return false;
+  if (computeReviewBlockers(event, remote).some((item) => item.kind === 'identity_mismatch' || item.kind === 'unknown_status')) return false;
+  return !computeIntendedUpdates(event, remote).some((change) => ['datetime_iso', 'venue', 'city', 'country'].includes(change.field));
+}
+
 // Offline regression test for the representation-aware comparison logic, so a
 // future edit cannot silently reintroduce cosmetic diff churn or query the
 // Discovery API with storefront-only event identifiers.
@@ -1541,19 +1558,28 @@ async function main() {
     if (result.source === 'direct' && requestDelayMs > 0) await sleep(requestDelayMs);
   }
 
+  const confirmed = new Map();
   for (const { event, remote, discoveryId, plan } of withholdDuplicateSyncPlans(events, planned)) {
     reviewItems.push(...plan.reviewItems);
     if (plan.blocked) blockedUpdateIds.push(event.id);
-    if (!plan.applied.length) continue;
-    applyChanges(event, plan.applied);
-    if (plan.stampVerified) stampVerified(event);
-    updates.push({ ...summarizeEvent(event, discoveryId, remote.data), changes: plan.applied });
+    if (plan.applied.length) {
+      applyChanges(event, plan.applied);
+      if (plan.stampVerified) stampVerified(event);
+      updates.push({ ...summarizeEvent(event, discoveryId, remote.data), changes: plan.applied });
+    }
+    if (dateAndVenueConfirmed(event, remote)) confirmed.set(event.id, clean(remote.fetched_at).slice(0, 10) || today());
   }
+
+  const previousChecks = await readCheckRecord(checksPath);
+  const checksOutput = mergeCheckRecord(previousChecks, confirmed, new Set(events.map((event) => event.id)));
+  const checksChanged = checksOutput !== await fs.readFile(checksPath, 'utf8').catch(() => '');
 
   const summary = {
     checked,
     skippedPast,
     updated: updates.length,
+    confirmed: confirmed.size,
+    checksChanged,
     reviewItems: reviewItems.length,
     errors: errors.length,
     transientErrors: errors.filter((e) => e.transient).length,
@@ -1564,7 +1590,7 @@ async function main() {
     // unsafe. A non-transient error still vetoes the commit. A throttled (429),
     // 5xx or network-failed fetch only leaves that one event untouched, so it
     // does not stop other events' lossless updates (see tmCommitSafe).
-    autoCommitSafe: tmCommitSafe(updates.length, errors)
+    autoCommitSafe: tmCommitSafe(updates.length + (checksChanged ? 1 : 0), errors)
   };
 
   await reportSnapshotStats(sweep.stats);
@@ -1589,6 +1615,9 @@ async function main() {
   for (const r of reviewItems) {
     console.log(`  review  ${r.id} [${r.kind}]: ${r.detail}`);
   }
+
+  if (checksChanged && !dryRun) await fs.writeFile(checksPath, checksOutput);
+  console.log(`${confirmed.size} event(s) had date and venue confirmed.`);
 
   if (updates.length && !dryRun) {
     // Write literal UTF-8 to match the canonical events.json encoding produced

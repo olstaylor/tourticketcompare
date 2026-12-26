@@ -441,7 +441,7 @@ export const TRUST_ROUTES = {
       "How Tour Ticket Compare handles analytics, watchlist signups, and information when you browse or follow a ticket link.",
     indexable: true,
     breadcrumb: [{ name: "Privacy policy", path: "/privacy" }],
-    lastmod: "2026-12-21"
+    lastmod: "2026-12-26"
   },
   "/terms": {
     title: "Terms of Use | Tour Ticket Compare",

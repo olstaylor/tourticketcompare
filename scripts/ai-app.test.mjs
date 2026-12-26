@@ -148,4 +148,28 @@ for (const slug of AI_APP_ARTISTS) {
   assert.ok(meta && !meta.demoted && meta.indexing_status === "indexable_with_substantial_content", `${slug} must be a live artist page`);
 }
 
+// Rate limit: database-backed lookups stop first, then all requests; both reopen a minute later.
+const { LOOKUPS_PER_MINUTE, REQUESTS_PER_MINUTE } = await import("../functions/api/mcp.js");
+Date.now = () => NOW_MS + 120000;
+queries.length = 0;
+for (let i = 0; i < LOOKUPS_PER_MINUTE; i += 1) assert.ok(!(await call({ artist: SLUG, city: "Boston" })).body.result.isError);
+const reads = queries.length;
+assert.equal((await call({ artist: SLUG, city: "Boston" })).body.result.isError, true);
+assert.equal(queries.length, reads, "a refused lookup reads nothing");
+for (let i = LOOKUPS_PER_MINUTE + 1; i < REQUESTS_PER_MINUTE; i += 1) await send({ jsonrpc: "2.0", id: 1, method: "ping" });
+assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" })).status, 429);
+Date.now = () => NOW_MS + 180000;
+assert.equal((await send({ jsonrpc: "2.0", id: 1, method: "ping" })).status, 200);
+
+// The privacy page mentions the lookup only when it is on.
+const { onRequest: page } = await import("../functions/_middleware.js");
+assets.set("/index.html", await read("index.html"));
+assets.set("/", assets.get("/index.html"));
+for (const file of ["data/guides-content.json", "data/blog-content.json"]) assets.set(`/${file}`, await read(file));
+const privacy = async (flag) => (await page({ request: new Request("https://tourticketcompare.com/privacy"), env: env({ AI_APP_ENABLED: flag }), next: () => new Response("asset") })).text();
+assert.match(await privacy("true"), /AI assistant lookup/);
+const offPage = await privacy("false");
+assert.match(offPage, /Privacy policy/);
+assert.ok(!/AI assistant lookup/.test(offPage));
+
 console.log("ai app tests passed");

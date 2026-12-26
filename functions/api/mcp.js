@@ -7,7 +7,13 @@
 // sellers' permission must cover AI apps.
 //
 // No sign-in, cookies or logging: it returns only what the public artist pages
-// show. Prices come through loadEmbedPrices, i.e. the artist page's own gate:
+// show.
+//
+// Rate limit: counted in memory by each running copy of the function, so it
+// caps what one copy does, not the whole site (Pages Functions have no rate
+// limit binding; a site-wide limit would be a Cloudflare WAF rule). It is not
+// per visitor: an assistant's calls arrive from its own few addresses.
+// Database-backed lookups are capped lower than requests. Prices come through loadEmbedPrices, i.e. the artist page's own gate:
 // one cached-price read and one price-check read per uncached lookup, limited
 // to the dates returned. A good answer is kept for 15 minutes per tour and city.
 
@@ -16,9 +22,25 @@ import { AI_APP_MAX_DATES, handleMessage, showInCity } from "../_ai-app.js";
 
 const MAX_BODY_CHARS = 8192;
 const CACHE_SECONDS = 900;
+export const REQUESTS_PER_MINUTE = 120;
+export const LOOKUPS_PER_MINUTE = 30;
 const HEADERS = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff" };
 
 const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: HEADERS });
+/** A fixed one-minute window. */
+function limiter(max) {
+  let start = 0;
+  let used = 0;
+  return () => {
+    const now = Date.now();
+    if (now - start >= 60000) { start = now; used = 0; }
+    used += 1;
+    return used <= max;
+  };
+}
+const allowRequest = limiter(REQUESTS_PER_MINUTE);
+const allowLookup = limiter(LOOKUPS_PER_MINUTE);
+
 const off = (env) => String(env?.AI_APP_ENABLED || "").trim().toLowerCase() !== "true";
 
 async function loadTour(context, artist, city) {
@@ -26,6 +48,8 @@ async function loadTour(context, artist, city) {
   const key = new Request(`${new URL(context.request.url).origin}/api/mcp/cache/${artist}/${encodeURIComponent(city.toLowerCase())}`);
   const hit = cache ? await cache.match(key) : null;
   if (hit) return hit.json();
+  // Only answers that are not already cached reach the database.
+  if (!allowLookup()) throw new Error("lookup rate limit");
 
   let matchedDates = 0;
   let cities = [];
@@ -52,6 +76,7 @@ export async function onRequest(context) {
   if (off(env)) return reply({ error: "Not found." }, 404);
   // No server-initiated stream or session, so only POST is offered.
   if (request.method !== "POST") return new Response(null, { status: 405, headers: { ...HEADERS, Allow: "POST" } });
+  if (!allowRequest()) return new Response(JSON.stringify({ jsonrpc: "2.0", id: null, error: { code: -32000, message: "Too many requests. Try again in a minute." } }), { status: 429, headers: { ...HEADERS, "Retry-After": "60" } });
   const body = await request.text();
   if (body.length > MAX_BODY_CHARS) return reply({ jsonrpc: "2.0", id: null, error: { code: -32600, message: "Request too large." } }, 413);
   let message;

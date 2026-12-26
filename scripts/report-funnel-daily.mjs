@@ -51,6 +51,7 @@ import {
   matchSubIdAttribution,
   resolveCampaignProviderMap
 } from "./report-affiliate-performance.mjs";
+import { isPublicRun, WITHHELD } from "./lib/public-run.mjs";
 
 const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -468,6 +469,23 @@ async function gh(method, apiPath, body) {
   return res.json();
 }
 
+// The only form of this report that may be published: flag names, no figures.
+export function renderPublicFunnel(funnel, flags) {
+  const red = flags.filter((f) => f.level === "red");
+  return [
+    "# Nightly funnel check",
+    "",
+    `<!-- flags:${flags.map((f) => f.id).sort().join(",")} -->`,
+    `Updated ${funnel.generatedAt}.`,
+    "",
+    red.length ? `**${red.length} red flag${red.length > 1 ? "s" : ""}.**` : flags.length ? "**No red flags.**" : "**All checks passed.**",
+    "",
+    ...flags.map((f) => `- ${f.level === "red" ? "🔴" : "🟠"} \`${f.id}\``),
+    "",
+    WITHHELD,
+  ].join("\n");
+}
+
 // Red flags in this run that the previous body did not carry.
 export function newRedFlags(previousBody, flags) {
   const before = new Set((/<!-- flags:([^>]*) -->/.exec(previousBody || "")?.[1] || "").split(",").filter(Boolean));
@@ -522,17 +540,18 @@ async function main(argv) {
   // Keep the rest of the scheduled report available if this lookup fails.
   funnel.aiReferrals = await d1(referralStatements, local).catch(() => null);
   const flags = evaluateFlags(funnel);
-  const body = renderFunnel(funnel, flags);
+  const publicBody = renderPublicFunnel(funnel, flags);
+  const body = isPublicRun() ? publicBody : renderFunnel(funnel, flags);
   const markdownPath = arg("--markdown", "");
   if (markdownPath) writeFileSync(markdownPath, `${body}\n`);
   console.log(body);
   if (!argv.includes("--issue")) return 0;
   const open = await gh("GET", `/issues?state=open&labels=${encodeURIComponent(LABEL)}`);
-  const issue = open[0] || (await gh("POST", "/issues", { title: "Nightly funnel check", body, labels: [LABEL] }));
-  if (open[0]) await gh("PATCH", `/issues/${issue.number}`, { body });
+  const issue = open[0] || (await gh("POST", "/issues", { title: "Nightly funnel check", body: publicBody, labels: [LABEL] }));
+  if (open[0]) await gh("PATCH", `/issues/${issue.number}`, { body: publicBody });
   const fresh = newRedFlags(open[0]?.body, flags);
   if (open[0] && fresh.length) {
-    await gh("POST", `/issues/${issue.number}/comments`, { body: `New red flag${fresh.length > 1 ? "s" : ""}:\n\n${fresh.map((f) => `- \`${f.id}\` ${f.text}`).join("\n")}` });
+    await gh("POST", `/issues/${issue.number}/comments`, { body: `New red flag${fresh.length > 1 ? "s" : ""}:\n\n${fresh.map((f) => `- \`${f.id}\``).join("\n")}` });
   }
   console.log(`Funnel issue #${issue.number} ${open[0] ? "updated" : "created"}${fresh.length && open[0] ? `, ${fresh.length} new red flag(s) commented` : ""}.`);
   return 0;
@@ -684,6 +703,8 @@ function selfTest() {
   // Notify once per new red flag, not nightly.
   assert.deepEqual(newRedFlags(md, flags).map((f) => f.id), []);
   assert.deepEqual(newRedFlags("<!-- flags:redirect_leak -->", flags).map((f) => f.id).sort(), ["provider_redirect_missing", "sub_id_gap"]);
+  const published = renderPublicFunnel({ generatedAt: "2026-10-23T06:40:00Z" }, [{ id: "redirect_leak", level: "red", text: "315 of 324 redirects, £12.34" }]);
+  assert.ok(published.includes("<!-- flags:redirect_leak -->") && !/315|324|£/.test(published), "the public report names flags and prints no figures");
   console.log("[funnel-daily] self-test: all assertions passed");
   return 0;
 }

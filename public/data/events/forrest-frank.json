@@ -976,7 +976,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "1B0065843C8CB2AC",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-fayetteville-arkansas-07-23-2027/event/1B0065843C8CB2AC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/fayetteville-arkansas-razorback-stadium-2027-07-23-7-pm/concert/19022723",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-fayetteville-arkansas-07-23-2027/event/1B0065843C8CB2AC",
@@ -992,11 +992,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022723,
+        "url": "https://seatgeek.com/forrest-frank-tickets/fayetteville-arkansas-razorback-stadium-2027-07-23-7-pm/concert/19022723",
+        "verified": true,
+        "last_verified_at": "2026-12-26",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

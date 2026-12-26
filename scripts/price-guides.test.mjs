@@ -496,6 +496,24 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(/href="\/api\/out\?[^"]*showId=pg-man-1[^"]*"/.test(cheapest.replace(/&amp;/g, "&")) && !/GBP\s?395/.test(cheapest), "the cheapest is that date's own tracked button, not a range");
   assert(/not every site/.test(cheapest) && !UNSUPPORTED_CHEAPEST_CLAIM.test(text(page.main)), "the panel says which sites it covers and makes no blanket promise");
   assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('id="priceGuideDatesTitle"'), "the cheapest panel sits straight after the lead");
+  // The artist page's US and Canada line (2026-11-07) is on the guide too: when
+  // the overall cheapest date is abroad, a second line names the cheapest US or
+  // Canada date, with its own tracked button; it never replaces the overall line.
+  {
+    const toUs = (event) => ({ ...event, country: "United States", timezone: "America/New_York" });
+    const rowsFor = [snapshot("pg-man-1", "vivid-seats", 182), snapshot("pg-lon-1", "vivid-seats", 420), snapshot("pg-lon-2", "vivid-seats", 380)];
+    const mixedEvents = EVENTS.map((event) => (event.id === "pg-lon-1" || event.id === "pg-lon-2" ? toUs(event) : event));
+    const regional = await render(GUIDE_PATH, { withDb: true, events: mixedEvents, dbOptions: { priceRows: rowsFor } });
+    const panel = regional.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+    assert(text(panel).includes("Cheapest listed price of 3 priced dates: GBP 182 on Vivid Seats for Fri, Sep 11, 2026 in Manchester"), "the overall cheapest line stays first");
+    assert(/Cheapest in the US and Canada, 2 priced dates: GBP\s380 on Vivid Seats for [A-Za-z]{3}, Sep 19, 2026 in London/.test(text(panel)), `a guide whose cheapest date is abroad gains a US and Canada line (got ${text(panel).slice(0, 500)})`);
+    assert(panel.replace(/&amp;/g, "&").split("ctaLocation=price_guide").length === 3 && panel.includes("showId=pg-man-1") && panel.includes("showId=pg-lon-2"), "each line is its own date's tracked button");
+    const allUs = await render(GUIDE_PATH, { withDb: true, events: EVENTS.map(toUs), dbOptions: { priceRows: rowsFor } });
+    const usPanel = allUs.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+    assert(!/US and Canada/.test(text(usPanel)), "when the overall cheapest is already a US date there is no second line");
+    const oneUs = await render(GUIDE_PATH, { withDb: true, events: EVENTS.map((event) => (event.id === "pg-lon-1" ? toUs(event) : event)), dbOptions: { priceRows: rowsFor } });
+    assert(!/US and Canada/.test(text(oneUs.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "")), "a single priced US date gives no regional line");
+  }
   // 2026-11-06: the artist page opens with the same cheapest pick (owner request
   // to make the cheapest ticket findable on the first phone screen).
   const artistPage = await render("/artists/oasis");

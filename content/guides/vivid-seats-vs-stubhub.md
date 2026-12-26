@@ -41,7 +41,7 @@ sources:
 
 **Short answer:** Vivid Seats and StubHub do the same basic job. Both are resale marketplaces where independent sellers set the price, and neither is the official seller for a concert. Both publish a buyer guarantee covering tickets that arrive late or do not get you in, and both refund in some form when a show is cancelled and not rescheduled. Which one is lower for your show depends on the individual listings, so compare the same seats at the full order total on both.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
+**See listed prices:** [compare by artist, city or venue](/compare-concert-ticket-prices), or start with the price page for [Harry Styles](/artists/harry-styles/ticket-prices), [Zach Bryan](/artists/zach-bryan/ticket-prices) or [Morgan Wallen](/artists/morgan-wallen/ticket-prices), to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## Vivid Seats vs StubHub at a glance
 

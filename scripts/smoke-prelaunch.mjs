@@ -1224,11 +1224,11 @@ for (const evidence of routeRawEvidence) {
 // renders an accepted internal link as HTML rather than leaking literal Markdown.
 const guideLinkSmoke = await routeResponse("/guides/primary-vs-resale-concert-tickets");
 assert(
-  /<a class="text-link" href="\/artists">artist page<\/a>/.test(guideLinkSmoke.text),
+  /<a class="text-link" href="\/artists\/harry-styles\/ticket-prices">Harry Styles<\/a>/.test(guideLinkSmoke.text),
   "guide internal links should render as HTML anchors"
 );
 assert(
-  !guideLinkSmoke.text.includes("[artist page](/artists)"),
+  !guideLinkSmoke.text.includes("[Harry Styles](/artists/harry-styles/ticket-prices)"),
   "guide internal links must not leak literal Markdown"
 );
 // Targets the removed block's own markers, not artist links in general:

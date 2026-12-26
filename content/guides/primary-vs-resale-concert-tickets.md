@@ -21,7 +21,7 @@ sources:
 
 Neither primary nor resale is better across the board. The question is whether a particular ticket's total, delivery timing and terms fit your plans. Primary, official resale and marketplace resale can all appear side by side for the same concert, so it pays to know which one you're looking at.
 
-Start by finding the right date on an [artist page](/artists). Then identify the ticket type before comparing its price. That tells you who set the listing price, how the ticket should reach you and whose terms apply if the event changes.
+Start by finding the right date, for example on the price page for [Harry Styles](/artists/harry-styles/ticket-prices), [Zach Bryan](/artists/zach-bryan/ticket-prices) or [Morgan Wallen](/artists/morgan-wallen/ticket-prices). Then identify the ticket type before comparing its price. That tells you who set the listing price, how the ticket should reach you and whose terms apply if the event changes.
 
 ## Primary tickets: straight from the source
 

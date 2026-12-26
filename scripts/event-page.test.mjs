@@ -166,7 +166,8 @@ function fakeDb() {
     prepare(sql) {
       return {
         bind(...bindings) {
-          const wanted = new Set(bindings.map(String));
+          // The recorded-low read names its dates and price lanes in one JSON list.
+          const wanted = new Set(bindings.flatMap((b) => (String(b).startsWith("[") ? JSON.parse(b).flat() : [b])).map(String));
           return {
             async all() {
               if (/provider_pricing_cache/.test(sql)) {

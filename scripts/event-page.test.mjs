@@ -274,9 +274,9 @@ const outLinks = (html, id) => (html.match(new RegExp(`/api/out\\?showId=${id}&`
 // named, only when it is at least as new as the row's own verification date.
 {
   const own = mainOf((await render(pathOf(PRICED))).html);
-  assert(/Details last checked/.test(own) && !/Date and venue checked/.test(own), "with no recorded check the row's own date and label stand");
+  assert(/Details last checked/.test(own) && !/with Ticketmaster\)/.test(own), "with no recorded check the row's own date and label stand");
   const newer = mainOf((await render(pathOf(PRICED), EVENTS, { dates: { "2099-01-02": [PRICED.id] } })).html);
-  assert(/Date and venue checked<\/dt><dd>[^<]*2099 with Ticketmaster</.test(newer) && !/Details last checked/.test(newer), "a newer nightly check is shown under its own label");
+  assert(/Last checked<\/dt><dd>[^<]*2099 \(date and venue, with Ticketmaster\)</.test(newer) && !/Details last checked/.test(newer), "a newer nightly check is shown under its own label");
   const older = mainOf((await render(pathOf(PRICED), EVENTS, { dates: { "2001-01-02": [PRICED.id] } })).html);
   assert(older === own, "an older nightly check never replaces a newer verification date");
 }

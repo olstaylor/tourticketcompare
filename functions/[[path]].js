@@ -9094,7 +9094,7 @@ function renderEventPageBody(route, events, env) {
     show.ticket_limit ? ["Ticket limit", escapeHtml(`${show.ticket_limit} per buyer on Ticketmaster`)] : null,
     show.legal_age_enforced ? ["Age rule", "Age-restricted: Ticketmaster lists a legal-age rule for this date. Check the venue's ID policy."] : null,
     previousDate ? ["Previously scheduled", `<time datetime="${escapeAttr(previousDate)}">${escapeHtml(formatShowDateServer(previousDate, show.previous_start_timezone))}</time>`] : null,
-    verified ? [tmChecked ? "Date and venue checked" : "Details last checked", escapeHtml(tmChecked ? `${verified} with Ticketmaster` : verified)] : null
+    verified ? [tmChecked ? "Last checked" : "Details last checked", escapeHtml(tmChecked ? `${verified} (date and venue, with Ticketmaster)` : verified)] : null
   ].filter(Boolean);
   const factsHtml = `<section class="nested-panel" aria-labelledby="eventFactsTitle"><h2 id="eventFactsTitle">Event details</h2><dl class="event-facts">${facts
     .map(([term, value]) => `<dt>${escapeHtml(term)}</dt><dd>${value}</dd>`)

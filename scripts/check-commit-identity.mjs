@@ -31,6 +31,10 @@ export function commitProblems(commits, blocked = []) {
   return problems;
 }
 
+// File names can carry an address in any letter case.
+const redact = (text, blocked) => blocked.reduce(
+  (s, b) => s.replace(new RegExp(b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), "<blocked>"), text);
+
 export function diffProblems(diff, blocked = []) {
   const files = new Set();
   let file = "(unknown file)";
@@ -38,7 +42,7 @@ export function diffProblems(diff, blocked = []) {
     if (line.startsWith("+++ ")) file = line.slice(4).replace(/^b\//, "");
     else if (line.startsWith("+") && blocked.some((b) => line.toLowerCase().includes(b))) files.add(file);
   }
-  return [...files].map((f) => `${blocked.reduce((s, b) => s.split(b).join("<blocked>"), f)}: an added line contains a blocked address`);
+  return [...files].map((f) => `${redact(f, blocked)}: an added line contains a blocked address`);
 }
 
 const git = (args) => execFileSync("git", args, { encoding: "utf8", maxBuffer: 1024 * 1024 * 512 });
@@ -52,7 +56,14 @@ function main(argv) {
     .map((r) => r.replace(/^\n/, "")).filter(Boolean)
     .map((r) => { const [sha, author, committer, message] = r.split("\x00"); return { sha, author, committer, message }; });
   const problems = commitProblems(commits, blocked);
-  if (blocked.length) problems.push(...diffProblems(git(["diff", "--no-color", "--no-ext-diff", `${base}...${head}`]), blocked));
+  // Each commit's own additions, so a later deletion cannot hide an address
+  // that would still be published in history.
+  if (blocked.length) {
+    for (const { sha } of commits) {
+      const patch = git(["show", "--format=", "--no-color", "--no-ext-diff", "--diff-merges=first-parent", sha]);
+      problems.push(...diffProblems(patch, blocked).map((p) => `${sha.slice(0, 9)} ${p}`));
+    }
+  }
   else console.log("BLOCKED_EMAILS is not set: file contents and commit messages were not searched.");
   if (problems.length) {
     console.error(`Personal email check failed:\n${problems.map((p) => `  ${p}`).join("\n")}\nSee CONTRIBUTING.md, "Commit email".`);
@@ -71,6 +82,7 @@ function selfTest() {
   const found = diffProblems("+++ b/a.md\n+mail person@example.com\n", parseBlocked("Person@Example.com"));
   assert.deepEqual(found, ["a.md: an added line contains a blocked address"]);
   assert.deepEqual(diffProblems("+++ b/a.md\n-person@example.com\n", ["person@example.com"]), []);
+  assert.ok(!diffProblems("+++ b/Person@Example.com.txt\n+person@example.com\n", ["person@example.com"]).join().includes("Person@"), "file names are redacted");
   console.log("commit-identity self-test passed");
   return 0;
 }

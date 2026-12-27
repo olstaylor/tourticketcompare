@@ -58,6 +58,17 @@ function fixtureShow(id, iso) {
   return { id, dateTimeISO: iso, venue: "Fixture Arena", timezone: "America/Chicago", prices: [{}] };
 }
 
+// The show page's rule is opt-in: every other surface keeps the plain lowest.
+{
+  const show = { ...fixtureShow("de", "2026-09-11T01:00:00Z"), country: "Germany" };
+  const ctaSpecsFor = () => [spec("vivid-seats", "Vivid Seats", 90), spec("ticketnetwork", "TicketNetwork", 150)];
+  const plain = deriveCityDatePrices([show], { ctaSpecsFor }).rows[0];
+  assert(plain.lowest.provider === "vivid-seats" && plain.comparable.length === 2, "without the option Vivid Seats is still the lowest");
+  const ruled = deriveCityDatePrices([show], { ctaSpecsFor, leaveOutVividNonUs: true }).rows[0];
+  assert(ruled.lowest.provider === "ticketnetwork" && ruled.claim === ruled.lowest, "with it, a non-US date names another seller");
+  assert(ruled.lanes.length === 2 && ruled.comparedCount === 2, "and keeps the Vivid Seats price in the row");
+}
+
 {
   const answer = deriveCityDatePrices(
     [fixtureShow("e2", "2026-09-13T01:00:00Z"), fixtureShow("e1", "2026-09-11T01:00:00Z")],

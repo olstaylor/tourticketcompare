@@ -761,7 +761,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "0E006584AA4A8430",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-atlanta-georgia-07-14-2027/event/0E006584AA4A8430",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/atlanta-georgia-truist-park-2027-07-14-7-pm/concert/19022711",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-atlanta-truist-park-7-14-2027--concerts-pop/production/7979533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-atlanta-georgia-07-14-2027/event/0E006584AA4A8430",
@@ -777,11 +777,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022711,
+        "url": "https://seatgeek.com/forrest-frank-tickets/atlanta-georgia-truist-park-2027-07-14-7-pm/concert/19022711",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979533,
@@ -904,7 +904,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "0600658397637CCB",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-ames-iowa-07-18-2027/event/0600658397637CCB",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/ames-iowa-midamerican-energy-field-at-jack-trice-stadium-2027-07-18-7-pm/concert/19022705",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-ames-midamerican-energy-field-at-jack-trice-stadium-7-18-2027/production/7979461",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-ames-iowa-07-18-2027/event/0600658397637CCB",
@@ -920,11 +920,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022705,
+        "url": "https://seatgeek.com/forrest-frank-tickets/ames-iowa-midamerican-energy-field-at-jack-trice-stadium-2027-07-18-7-pm/concert/19022705",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979461,
@@ -1048,7 +1048,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "05006583DF50BACC",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-columbus-ohio-07-25-2027/event/05006583DF50BACC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/columbus-ohio-ohio-stadium-2027-07-25-7-pm/concert/19022725",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-columbus-ohio-stadium-7-25-2027--concerts-pop/production/7979473",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-columbus-ohio-07-25-2027/event/05006583DF50BACC",
@@ -1064,11 +1064,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022725,
+        "url": "https://seatgeek.com/forrest-frank-tickets/columbus-ohio-ohio-stadium-2027-07-25-7-pm/concert/19022725",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979473,
@@ -1198,7 +1198,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "07006586F80068DE",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-milwaukee-wisconsin-07-29-2027/event/07006586F80068DE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/milwaukee-wisconsin-american-family-field-2027-07-29-7-pm/concert/19022729",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-milwaukee-american-family-field-7-29-2027--concerts-pop/production/7979543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-milwaukee-wisconsin-07-29-2027/event/07006586F80068DE",
@@ -1214,11 +1214,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022729,
+        "url": "https://seatgeek.com/forrest-frank-tickets/milwaukee-wisconsin-american-family-field-2027-07-29-7-pm/concert/19022729",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979543,
@@ -1271,7 +1271,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "060065843E2C1A8E",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-minneapolis-minnesota-07-31-2027/event/060065843E2C1A8E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/minneapolis-minnesota-target-field-2027-07-31-7-pm/concert/19022730",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-minneapolis-target-field-7-31-2027--concerts-pop/production/7979547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-minneapolis-minnesota-07-31-2027/event/060065843E2C1A8E",
@@ -1287,11 +1287,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022730,
+        "url": "https://seatgeek.com/forrest-frank-tickets/minneapolis-minnesota-target-field-2027-07-31-7-pm/concert/19022730",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979547,
@@ -1486,7 +1486,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "3A006582DC00897D",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-antonio-texas-08-08-2027/event/3A006582DC00897D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/san-antonio-texas-alamodome-2027-08-08-7-pm/concert/19022736",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-san-antonio-alamodome-8-8-2027--concerts-pop/production/7979475",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-antonio-texas-08-08-2027/event/3A006582DC00897D",
@@ -1502,11 +1502,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022736,
+        "url": "https://seatgeek.com/forrest-frank-tickets/san-antonio-texas-alamodome-2027-08-08-7-pm/concert/19022736",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979475,
@@ -1564,7 +1564,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "0500658349495E79",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-indianapolis-indiana-08-22-2027/event/0500658349495E79",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/indianapolis-indiana-lucas-oil-stadium-2027-08-22-7-pm/concert/19022737",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-indianapolis-lucas-oil-stadium-8-22-2027--concerts-pop/production/7979477",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-indianapolis-indiana-08-22-2027/event/0500658349495E79",
@@ -1580,11 +1580,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022737,
+        "url": "https://seatgeek.com/forrest-frank-tickets/indianapolis-indiana-lucas-oil-stadium-2027-08-22-7-pm/concert/19022737",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979477,
@@ -1642,7 +1642,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "06006588BB749568",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-kansas-city-missouri-08-26-2027/event/06006588BB749568",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/kansas-city-missouri-kauffman-stadium-2027-08-26-7-pm/concert/19022739",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-kansas-city-kauffman-stadium-8-26-2027--concerts-pop/production/7979553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-kansas-city-missouri-08-26-2027/event/06006588BB749568",
@@ -1658,11 +1658,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022739,
+        "url": "https://seatgeek.com/forrest-frank-tickets/kansas-city-missouri-kauffman-stadium-2027-08-26-7-pm/concert/19022739",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979553,
@@ -1714,7 +1714,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "1E006583A3CC5EC1",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-denver-colorado-08-28-2027/event/1E006583A3CC5EC1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/denver-colorado-coors-field-2027-08-28-7-pm/concert/19022742",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-denver-coors-field-8-28-2027--concerts-pop/production/7979479",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-denver-colorado-08-28-2027/event/1E006583A3CC5EC1",
@@ -1730,11 +1730,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022742,
+        "url": "https://seatgeek.com/forrest-frank-tickets/denver-colorado-coors-field-2027-08-28-7-pm/concert/19022742",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979479,
@@ -1854,7 +1854,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "1E006582EDC2B1AD",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-salt-lake-city-utah-09-03-2027/event/1E006582EDC2B1AD",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/salt-lake-city-utah-rice-eccles-stadium-2027-09-03-7-pm/concert/19022743",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-salt-lake-city-rice-eccles-stadium-9-3-2027--concerts-pop/production/7979575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-salt-lake-city-utah-09-03-2027/event/1E006582EDC2B1AD",
@@ -1870,11 +1870,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022743,
+        "url": "https://seatgeek.com/forrest-frank-tickets/salt-lake-city-utah-rice-eccles-stadium-2027-09-03-7-pm/concert/19022743",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979575,
@@ -1935,7 +1935,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "1E006583121C0FED",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-boise-idaho-09-05-2027/event/1E006583121C0FED",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/boise-idaho-albertsons-stadium-2027-09-05-7-pm/concert/19022745",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-boise-albertsons-stadium-9-5-2027--concerts-pop/production/7979481",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-boise-idaho-09-05-2027/event/1E006583121C0FED",
@@ -1951,11 +1951,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022745,
+        "url": "https://seatgeek.com/forrest-frank-tickets/boise-idaho-albertsons-stadium-2027-09-05-7-pm/concert/19022745",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979481,
@@ -2007,7 +2007,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "0F00657EB3485612",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-seattle-washington-09-08-2027/event/0F00657EB3485612",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/seattle-washington-t-mobile-park-2027-09-08-7-pm/concert/19022746",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-seattle-t-mobile-park-9-8-2027/production/7979491",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-seattle-washington-09-08-2027/event/0F00657EB3485612",
@@ -2023,11 +2023,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022746,
+        "url": "https://seatgeek.com/forrest-frank-tickets/seattle-washington-t-mobile-park-2027-09-08-7-pm/concert/19022746",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979491,
@@ -2076,7 +2076,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "0A006587C03089E8",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-diego-california-09-12-2027/event/0A006587C03089E8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/san-diego-california-petco-park-2027-09-12-7-pm/concert/19022747",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-san-diego-petco-park-9-12-2027--concerts-pop/production/7979579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-san-diego-california-09-12-2027/event/0A006587C03089E8",
@@ -2092,11 +2092,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022747,
+        "url": "https://seatgeek.com/forrest-frank-tickets/san-diego-california-petco-park-2027-09-12-7-pm/concert/19022747",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979579,
@@ -2157,7 +2157,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "09006588B1A58793",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-anaheim-california-09-16-2027/event/09006588B1A58793",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/anaheim-california-angel-stadium-2027-09-16-7-pm/concert/19022749",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-anaheim-california-09-16-2027/event/09006588B1A58793",
@@ -2173,11 +2173,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022749,
+        "url": "https://seatgeek.com/forrest-frank-tickets/anaheim-california-angel-stadium-2027-09-16-7-pm/concert/19022749",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2238,7 +2238,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "190065828B79280B",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-phoenix-arizona-09-18-2027/event/190065828B79280B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/phoenix-arizona-chase-field-2027-09-18-7-pm/concert/19022750",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-phoenix-chase-field-9-18-2027--concerts-pop/production/7979503",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-phoenix-arizona-09-18-2027/event/190065828B79280B",
@@ -2254,11 +2254,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022750,
+        "url": "https://seatgeek.com/forrest-frank-tickets/phoenix-arizona-chase-field-2027-09-18-7-pm/concert/19022750",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979503,
@@ -2318,7 +2318,7 @@
     "tour_name": "The Jesus Generation World Tour",
     "ticketmaster_event_id": "3A006587FD458F7B",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-houston-texas-09-24-2027/event/3A006587FD458F7B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/forrest-frank-tickets/houston-texas-daikin-park-2027-09-24-7-pm/concert/19022755",
     "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-houston-daikin-park-9-24-2027--concerts-pop/production/7979585",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-houston-texas-09-24-2027/event/3A006587FD458F7B",
@@ -2334,11 +2334,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022755,
+        "url": "https://seatgeek.com/forrest-frank-tickets/houston-texas-daikin-park-2027-09-24-7-pm/concert/19022755",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979585,

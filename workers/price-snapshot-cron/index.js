@@ -23,6 +23,62 @@ export const LANES = [
   },
 ];
 
+// Beyoncé watch. GitHub delivers beyonce-watch.yml's half-hourly schedule only
+// every 4 to 7 hours, so the same question is asked here, where the cron fires
+// on time. It dispatches existing lanes, which keep all their own gates:
+//   no dates on the site, Ticketmaster lists some  -> new-shows lane for her
+//   dates on the site, no SeatGeek / Vivid links   -> that link sync for her
+// (the link syncs otherwise run once a day, in the evening).
+export const SITE_EVENTS_URL = "https://tourticketcompare.com/data/events/beyonce.json";
+// Must match data/provider-identities.json (the test checks it).
+export const BEYONCE_ATTRACTION_ID = "K8vZ9175rX7";
+export const LINK_LANES = [
+  { workflow: "seatgeek-cta-sync.yml", field: "seatgeek_url" },
+  { workflow: "vividseats-cta-sync.yml", field: "vividseats_url" },
+];
+
+async function dispatchOnce(workflow, inputs, quietMinutes, { token, fetchImpl, now }) {
+  const base = `https://api.github.com/repos/${REPO}/actions/workflows/${workflow}`;
+  const res = await fetchImpl(`${base}/runs?per_page=1&event=workflow_dispatch`, { headers: headers(token) });
+  if (!res.ok) return { workflow, action: "error", detail: `list runs ${res.status}` };
+  const last = (await res.json()).workflow_runs?.[0]?.created_at || null;
+  if (!isStale(last, now, quietMinutes)) return { workflow, action: "stand-down", last };
+  const r = await fetchImpl(`${base}/dispatches`, {
+    method: "POST",
+    headers: { ...headers(token), "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: REF, inputs }),
+  });
+  return { workflow, action: r.status === 204 ? "dispatched" : "error", status: r.status };
+}
+
+export async function watchBeyonce({ token, tmKey, fetchImpl = fetch, now = Date.now() }) {
+  const site = await fetchImpl(SITE_EVENTS_URL, { headers: { "User-Agent": "ttc-price-snapshot-cron" } });
+  if (!site.ok) return [{ watch: "beyonce", action: "error", detail: `site events ${site.status}` }];
+  const upcoming = (await site.json()).filter((e) => Date.parse(e?.datetime_iso) > now);
+  const opts = { token, fetchImpl, now };
+
+  if (upcoming.length === 0) {
+    if (!tmKey) return [{ watch: "beyonce", action: "skip", detail: "no TICKETMASTER_API_KEY" }];
+    const url = new URL("https://app.ticketmaster.com/discovery/v2/events.json");
+    url.search = new URLSearchParams({ apikey: tmKey, attractionId: BEYONCE_ATTRACTION_ID, size: "1" }).toString();
+    const tm = await fetchImpl(url.toString());
+    // Never log the URL: it carries the key.
+    if (!tm.ok) return [{ watch: "beyonce", action: "error", detail: `ticketmaster ${tm.status}` }];
+    const listed = (await tm.json()).page?.totalElements || 0;
+    if (!listed) return [{ watch: "beyonce", action: "skip", listed }];
+    const inputs = { artist: "beyonce", mode: "write-pr", auto_merge: "true" };
+    return [await dispatchOnce("tm-new-shows-pr.yml", inputs, 6 * 60, opts)];
+  }
+
+  const results = [];
+  for (const lane of LINK_LANES) {
+    if (upcoming.some((e) => e?.[lane.field])) continue;
+    const inputs = { artist: "beyonce", mode: "apply", auto_merge: "true" };
+    results.push(await dispatchOnce(lane.workflow, inputs, 12 * 60, opts));
+  }
+  return results;
+}
+
 export function isStale(lastRunIso, nowMs, staleAfterMinutes = STALE_AFTER_MINUTES) {
   if (!lastRunIso) return true;
   const t = Date.parse(lastRunIso);
@@ -63,6 +119,11 @@ export async function run(env, opts = {}) {
   if (!env.GITHUB_TOKEN) throw new Error("GITHUB_TOKEN secret is not set");
   const out = [];
   for (const lane of LANES) out.push(await checkLane(lane, { token: env.GITHUB_TOKEN, ...opts }));
+  try {
+    out.push(...(await watchBeyonce({ token: env.GITHUB_TOKEN, tmKey: env.TICKETMASTER_API_KEY, ...opts })));
+  } catch (error) {
+    out.push({ watch: "beyonce", action: "error", detail: error?.name || "Error" });
+  }
   console.log(JSON.stringify({ at: new Date().toISOString(), lanes: out }));
   if (out.some((l) => l.action === "error")) throw new Error(`dispatch failed: ${JSON.stringify(out)}`);
   return out;

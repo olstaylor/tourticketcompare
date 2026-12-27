@@ -797,6 +797,21 @@ function envWithEventsJson(eventsJson, overrides = {}) {
   };
 }
 
+// The never-dated checks below use Beyoncé's page. They must keep passing on the
+// day her dates land (the publishing run cannot merge otherwise), so they render
+// it from the live data with her dates taken out.
+function envWithoutBeyonceDates() {
+  const without = envWithEventsJson(JSON.stringify(events.filter((event) => event?.artist_slug !== "beyonce")));
+  const assets = without.ASSETS;
+  const hidden = new Set(["/data/events/beyonce.json", "/data/events/_shards/manifest.json"]);
+  without.ASSETS = {
+    async fetch(request) {
+      return hidden.has(new URL(request.url).pathname) ? new Response("not found", { status: 404 }) : assets.fetch(request);
+    }
+  };
+  return without;
+}
+
 async function routeResponse(pathname, envOverride = env, origin = "https://tourticketcompare.com") {
   let nextCalled = false;
   // Each call renders against its own fixture env and data, so it starts with an
@@ -1266,7 +1281,7 @@ const jsonLdRoutes = [
   { pathname: "/blog/what-a-price-snapshot-actually-is", expectTypes: ["Organization", "WebSite", "BreadcrumbList", "BlogPosting"], noTypes: ["Article", "Event", "Product", "Offer", "AggregateRating"] }
 ];
 for (const { pathname, expectTypes, noTypes } of jsonLdRoutes) {
-  const { text } = await routeResponse(pathname);
+  const { text } = await routeResponse(pathname, pathname === "/artists/beyonce" ? envWithoutBeyonceDates() : env);
   const ld = extractJsonLd(text);
   assert(ld !== null, `${pathname} must include a parseable application/ld+json script tag`);
   assert(ld["@context"] === "https://schema.org", `${pathname} JSON-LD must use @context https://schema.org`);
@@ -1359,9 +1374,13 @@ for (const [guideSlug, postSlugs] of postSlugsByGuide) {
 }
 for (const [artistSlug, postSlugs] of postSlugsByArtist) {
   const artistPage = await routeResponse(`/artists/${artistSlug}`);
-  const linked = postSlugs.filter((slug) => artistPage.text.includes(`href="/blog/${slug}"`)).length;
+  // The "no tour announced" article stops being linked once her dates are listed.
+  const expected = artistSlug === "beyonce" && events.some((event) => event?.artist_slug === "beyonce" && Date.parse(event.datetime_iso) > Date.now())
+    ? postSlugs.filter((slug) => slug !== "beyonce-2027-tour-what-we-know")
+    : postSlugs;
+  const linked = expected.filter((slug) => artistPage.text.includes(`href="/blog/${slug}"`)).length;
   assert(
-    linked >= Math.min(3, postSlugs.length),
+    linked >= Math.min(3, expected.length),
     `/artists/${artistSlug} links ${linked} of the ${postSlugs.length} published post(s) that name it`
   );
 }
@@ -3455,7 +3474,7 @@ console.log("indexable artist verification passed for bruno-mars");
 // until its first date lands (owner-approved 2026-09-24: a page that only says
 // "no dates" reads as a soft 404). An artist whose tour has ended stays
 // indexed and shows that tour's recent dates instead.
-const beyonceEmptyStatePage = await routeResponse("/artists/beyonce");
+const beyonceEmptyStatePage = await routeResponse("/artists/beyonce", envWithoutBeyonceDates());
 assert(beyonceEmptyStatePage.response.status === 200, "/artists/beyonce must return 200");
 assert(/<meta name="robots" content="noindex,follow/.test(beyonceEmptyStatePage.text), "/artists/beyonce (never a tracked date) must be noindex,follow");
 {

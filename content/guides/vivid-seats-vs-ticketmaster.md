@@ -48,7 +48,7 @@ sources:
 
 **Short answer:** Vivid Seats isn't owned by Ticketmaster, and neither is better for every event. Ticketmaster is often the official primary seller and also lists labelled resale tickets. Vivid Seats is a resale marketplace. For an official on-sale, start with the seller named by the artist, venue or promoter. For resale, compare the exact event, ticket type, quantity, seats, full total, delivery and buyer protection.
 
-**See live listed prices:** [choose your artist](/artists) or [compare by artist, city or venue](/compare-concert-ticket-prices) to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
+**See listed prices:** [compare by artist, city or venue](/compare-concert-ticket-prices), or start with the price page for [Harry Styles](/artists/harry-styles/ticket-prices), [Zach Bryan](/artists/zach-bryan/ticket-prices) or [Morgan Wallen](/artists/morgan-wallen/ticket-prices), to open each date with the sellers and listed prices Tour Ticket Compare has checked, shown with the time they were checked.
 
 ## What is the difference between Ticketmaster and Vivid Seats?
 

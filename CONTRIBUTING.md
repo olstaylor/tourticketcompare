@@ -64,6 +64,21 @@ See [GitHub's prebuild setup reference](https://docs.github.com/en/codespaces/pr
 
 ---
 
+## Commit email
+
+This repository is public, so never commit with a personal or work email
+address. Commit with your GitHub no-reply address (GitHub, Settings, Emails
+shows it):
+
+```bash
+git config --global user.email "<id>+<login>@users.noreply.github.com"
+git config --global user.useConfigOnly true
+```
+
+`scripts/check-commit-identity.mjs` runs first in `Prelaunch Validation` and
+blocks the merge of any new commit whose author, committer or co-author is not
+a bot or no-reply address. It runs after a push, so it does not stop the push.
+
 ## Validation (run the relevant subset before every commit)
 
 ### Syntax checks

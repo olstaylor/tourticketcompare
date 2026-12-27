@@ -25,6 +25,7 @@ export const OG_CARDS = {
   "/artists/alan-walker/ticket-prices": {"url":"/og/artists-alan-walker-ticket-prices.png","alt":"Ticket prices: Alan Walker"},
   "/artists/alan-walker/tickets/new-york-united-states": {"url":"/og/artists-alan-walker-tickets-new-york-united-states.png","alt":"Tickets: Alan Walker in New York"},
   "/artists/alan-walker/tickets/toronto-canada": {"url":"/og/artists-alan-walker-tickets-toronto-canada.png","alt":"Tickets: Alan Walker in Toronto"},
+  "/artists/alanis-morissette": {"url":"/og/artists-alanis-morissette.png","alt":"Tickets & tour dates: Alanis Morissette"},
   "/artists/alex-warren": {"url":"/og/artists-alex-warren.png","alt":"Tickets & tour dates: Alex Warren"},
   "/artists/alex-warren/ticket-prices": {"url":"/og/artists-alex-warren-ticket-prices.png","alt":"Ticket prices: Alex Warren"},
   "/artists/alex-warren/tickets/las-vegas-united-states": {"url":"/og/artists-alex-warren-tickets-las-vegas-united-states.png","alt":"Tickets: Alex Warren in Las Vegas"},

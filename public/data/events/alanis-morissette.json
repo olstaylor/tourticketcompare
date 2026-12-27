@@ -1,0 +1,108 @@
+[
+  {
+    "id": "tm-alanis-morissette-2027-las-vegas-1a9zk4ogkdokyif",
+    "artist_slug": "alanis-morissette",
+    "artist_name": "Alanis Morissette",
+    "event_name": "Alanis Morissette",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-01-02T05:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006551D11B0B08",
+    "ticketmaster_url": "https://www.ticketmaster.com/alanis-morissette-las-vegas-nevada-01-01-2027/event/17006551D11B0B08",
+    "seatgeek_url": "https://seatgeek.com/alanis-morissette-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-01-01-9-pm/concert/18705662",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/alanis-morissette-las-vegas-nevada-01-01-2027/event/17006551D11B0B08",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006551D11B0B08",
+        "discovery_event_id": "1A9Zk4oGkdokYiF",
+        "url": "https://www.ticketmaster.com/alanis-morissette-las-vegas-nevada-01-01-2027/event/17006551D11B0B08",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
+    "artist_slug": "alanis-morissette",
+    "artist_name": "Alanis Morissette",
+    "event_name": "Alanis Morissette",
+    "city": "Atlantic City",
+    "country": "United States Of America",
+    "venue": "Hard Rock Live at Etess Arena",
+    "datetime_iso": "2027-01-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "02006558C6389347",
+    "ticketmaster_url": "https://www.ticketmaster.com/alanis-morissette-atlantic-city-new-jersey-01-02-2027/event/02006558C6389347",
+    "seatgeek_url": "https://seatgeek.com/alanis-morissette-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-01-02-8-pm/concert/18725793",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/alanis-morissette-atlantic-city-new-jersey-01-02-2027/event/02006558C6389347",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006558C6389347",
+        "discovery_event_id": "vv1AeZk4bGkdkCau6",
+        "url": "https://www.ticketmaster.com/alanis-morissette-atlantic-city-new-jersey-01-02-2027/event/02006558C6389347",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZk4bGkdkCau6",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  }
+]

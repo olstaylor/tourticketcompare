@@ -80934,5 +80934,29 @@
     "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-alanis-morissette-2027-las-vegas-1a9zk4ogkdokyif",
+    "artist_slug": "alanis-morissette",
+    "artist_name": "Alanis Morissette",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-01-02T05:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
+    "artist_slug": "alanis-morissette",
+    "artist_name": "Alanis Morissette",
+    "country": "United States Of America",
+    "city": "Atlantic City",
+    "venue": "Hard Rock Live at Etess Arena",
+    "datetime_iso": "2027-01-03T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

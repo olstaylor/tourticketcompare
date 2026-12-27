@@ -4366,6 +4366,20 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-widespread-panic",
     redirectUrl: "https://seatgeek.com/widespread-panic-tickets",
     verified: true
+  },
+  "alanis-morissette:ticketmaster": {
+    artistSlug: "alanis-morissette",
+    provider: "ticketmaster",
+    linkId: "tm-artist-alanis-morissette",
+    redirectUrl: "https://www.ticketmaster.com/alanis-morissette-tickets/artist/775998",
+    verified: true
+  },
+  "alanis-morissette:seatgeek": {
+    artistSlug: "alanis-morissette",
+    provider: "seatgeek",
+    linkId: "sg-artist-alanis-morissette",
+    redirectUrl: "https://seatgeek.com/alanis-morissette-tickets",
+    verified: true
   }
 };
 

@@ -43,10 +43,10 @@ export const isPaused = (today) => AUTO_PROMOTE_PAUSED || today < RESUME_FROM;
 export const SLOW_FROM = "2026-12-20";
 export const SLOW_PER_DAY = 1;
 export const SLOW_PER_WEEK = 3;
-// One-off (coordinator, 2026-12-26): the single slot on 27 Dec goes to the request pool so the
-// requested Alanis Morissette page is live before her 1 Jan show. Same caps and screens; the
-// alternation applies unchanged on every other day, and this date check expires by itself.
-export const ONE_OFF_REQUEST_TURN = "2026-12-27";
+// A big new tour: just-announced headline dates (public on-sale recent or still to come) worth at
+// least this much, counting an arena date as 1 and a stadium date as 2 (just_announced_demand in
+// the roster forecast). So ten arenas, or five stadiums. Theatre and club dates count nothing.
+export const BIG_TOUR_MIN_DEMAND = 10;
 const caps = (today) => (today >= SLOW_FROM ? [SLOW_PER_DAY, SLOW_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
@@ -181,30 +181,32 @@ export async function attachTourNews(rows, fetchImpl) {
 
 const isRequested = (row) => Boolean(row?.screen?.requested || row?.requested);
 
+/** Marks rows the roster forecast lists as a big new tour. Matched on the Ticketmaster id, so a namesake never counts. */
+export function markBigTours(rows, forecast) {
+  const big = new Set((forecast?.candidates?.rows || [])
+    .filter((r) => r.ticketmaster_attraction_id && Number(r.just_announced_demand) >= BIG_TOUR_MIN_DEMAND)
+    .map((r) => r.ticketmaster_attraction_id));
+  for (const row of rows) if (big.has(row.ticketmaster?.attraction_id)) row.big_tour = true;
+}
+
 /**
- * Eligible rows in the order the daily cap is spent; every other row keeps its place after.
- * Split cap (2026-12-18, review 1 Jan): turns alternate between the best commercial score
- * among non-requested artists (ties by slug) and the next owner request in queue order
- * (data/artist-requests.json order), commercial first. When one pool runs out, the other
- * takes the remaining turns, so the cap itself and every screen are unchanged.
+ * Eligible rows in the order the cap is spent; every other row keeps its place after.
+ * Since 2026-12-27 (review 14 Jan): big new tours first, then owner requests in queue order
+ * (data/artist-requests.json), then everyone else. Big tours and the rest go by commercial
+ * score, ties by slug. The cap and every screen are the same for all three.
  */
-function pools(rows) {
+function eligibleInOrder(rows) {
   const eligible = rows.filter((r) => !r.exclusion && r.screen?.eligible);
-  const requests = eligible.filter(isRequested);
-  const commercial = eligible.filter((r) => !isRequested(r))
-    .sort((a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug)));
-  return { commercial, requests };
+  const byScore = (a, b) => commercialScore(b) - commercialScore(a) || String(a.slug).localeCompare(String(b.slug));
+  return [
+    ...eligible.filter((r) => r.big_tour).sort(byScore),
+    ...eligible.filter((r) => !r.big_tour && isRequested(r)),
+    ...eligible.filter((r) => !r.big_tour && !isRequested(r)).sort(byScore),
+  ];
 }
 
 export function rankRows(rows = []) {
-  const rest = rows.filter((r) => !(!r.exclusion && r.screen?.eligible));
-  const { commercial, requests } = pools(rows);
-  const ordered = [];
-  for (let i = 0; i < Math.max(requests.length, commercial.length); i += 1) {
-    if (i < commercial.length) ordered.push(commercial[i]);
-    if (i < requests.length) ordered.push(requests[i]);
-  }
-  return [...ordered, ...rest];
+  return [...eligibleInOrder(rows), ...rows.filter((r) => r.exclusion || !r.screen?.eligible)];
 }
 
 export function planRun(manifest, data, today, recaptured = new Map(), { paused = false } = {}) {
@@ -242,17 +244,9 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
     promoted.push({ slug: row.slug, name: row.name, score: commercialScore(row), seo_title: row.screen.seo_title, providers: evaluation.plan.providers });
     return true;
   };
-  // Split cap: a pool keeps its turn until one of its candidates is promoted, then the
-  // turn passes to the other pool; an empty pool hands its turn over.
-  const { commercial, requests } = pools(rows);
-  // With one slot a day the pools alternate across runs: an even count of past auto
-  // promotions starts with the commercial pool, an odd count with the request pool.
-  let turn = today === ONE_OFF_REQUEST_TURN ? 1 : data.artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at).length % 2;
-  while (quota > 0 && (commercial.length || requests.length)) {
-    const queue = [commercial, requests][turn].length ? [commercial, requests][turn] : [commercial, requests][1 - turn];
-    if (tryPromote(queue.shift())) { quota -= 1; turn = 1 - turn; }
-  }
-  for (const row of rankRows([...commercial, ...requests])) {
+  const queue = eligibleInOrder(rows);
+  while (quota > 0 && queue.length) if (tryPromote(queue.shift())) quota -= 1;
+  for (const row of queue) {
     held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] });
   }
   return { promoted, held };
@@ -293,6 +287,11 @@ async function main(argv) {
   };
   const today = new Date().toISOString().slice(0, 10);
   const data = { artists, catalog, registry, outSource, allowedHosts };
+  if (arg("--forecast")) {
+    // A failed forecast only loses the big-tour marks; requests are still screened.
+    markBigTours(manifest.artists || [], await fs.readFile(arg("--forecast"), "utf8").then(JSON.parse).catch(() => null));
+    console.log(`big new tours: ${(manifest.artists || []).filter((r) => r.big_tour).map((r) => r.slug).join(", ") || "none"}`);
+  }
   const newsHits = await attachTourNews(manifest.artists || []);
   const newsRows = (manifest.artists || []).filter((r) => r.tour_news_sources);
   console.log(`tour news: ${newsHits} candidate(s) with a fresh tour announcement (ranking tiebreak only)${newsRows.length ? `: ${newsRows.map((r) => `${r.slug} (${r.tour_news_sources} feed${r.tour_news_sources > 1 ? "s" : ""})`).join(", ")}` : ""}`);
@@ -376,28 +375,29 @@ async function selfTest() {
   const small = scored("small", { priced_listings: 2, median_price: 60, qualifying: 4, us_uk: 4 });
   const asked = scored("asked", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 0 }, { requested: true });
   check(commercialScore(big) === 3000 && commercialScore(euro) === 750 && commercialScore(small) === 120, "score = priced events (cap 20) x median price x US/UK share (floor 0.25)");
-  check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "big,asked,euro,small,held", "best score and oldest request alternate; held rows keep their place after");
+  check(rankRows([small, euro, heldRow, big, asked]).map((r) => r.slug).join() === "asked,big,euro,small,held", "requests go before other candidates by score; held rows keep their place after");
   const asked2 = scored("asked-two", { priced_listings: 20, median_price: 400, qualifying: 1, us_uk: 1 }, { requested: true });
-  check(rankRows([asked2, asked, small]).map((r) => r.slug).join() === "small,asked-two,asked", "requests keep queue order, not score");
-  check(rankRows([asked, asked2]).map((r) => r.slug).join() === "asked,asked-two", "with no commercial candidate, requests take every turn");
+  check(rankRows([asked2, asked, small]).map((r) => r.slug).join() === "asked-two,asked,small", "requests keep queue order, not score");
+  check(rankRows([asked, asked2]).map((r) => r.slug).join() === "asked,asked-two", "requests go in queue order");
   const split = planRun({ artists: [asked, small, euro, big] }, data(), "2026-12-17", recap(asked, small, euro, big));
-  check(split.promoted.map((p) => p.slug).join() === "big,asked" && split.held.map((h) => h.slug).join() === "euro,small", "the 2 daily slots split: best commercial score, then oldest request");
+  check(split.promoted.map((p) => p.slug).join() === "asked,big" && split.held.map((h) => h.slug).join() === "euro,small", "requests take a slot before other candidates");
   const asked3 = scored("asked-three", { priced_listings: 1, median_price: 40, qualifying: 1, us_uk: 1 }, { requested: true });
   const retry = planRun({ artists: [asked, asked3, small, big] }, data(), "2026-12-17", recap(asked3, small, big));
-  check(retry.promoted.map((p) => p.slug).join() === "big,asked-three" && retry.held.some((h) => h.slug === "asked" && !/cap reached/.test(h.reasons[0])) && retry.held.some((h) => h.slug === "small" && /cap reached/.test(h.reasons[0])), "a request that fails recapture passes its slot to the next request, not to a commercial candidate");
+  check(retry.promoted.map((p) => p.slug).join() === "asked-three,big" && retry.held.some((h) => h.slug === "asked" && !/cap reached/.test(h.reasons[0])) && retry.held.some((h) => h.slug === "small" && /cap reached/.test(h.reasons[0])), "a request that fails recapture passes its slot to the next request");
   const slow = planRun({ artists: [asked, small, big] }, data(), "2026-12-20", recap(asked, small, big));
-  check(slow.promoted.map((p) => p.slug).join() === "big" && remainingQuota([], "2026-12-20") === 1, "from 20 Dec: 1 a day");
+  check(slow.promoted.map((p) => p.slug).join() === "asked" && remainingQuota([], "2026-12-20") === 1, "from 20 Dec: 1 a day");
   const slowWeek = [{ slug: "a", promotion_source: "auto", auto_promoted_at: "2026-12-20" }, { slug: "b", promotion_source: "auto", auto_promoted_at: "2026-12-21" }, { slug: "c", promotion_source: "auto", auto_promoted_at: "2026-12-22" }];
   check(remainingQuota(slowWeek, "2026-12-23") === 0 && remainingQuota(slowWeek, "2026-12-27") === 1, "from 20 Dec: 3 a rolling week");
-  const oddData = data();
-  oddData.artists.push({ slug: "earlier", promotion_source: "auto", auto_promoted_at: "2026-12-20" });
-  const nextDay = planRun({ artists: [asked, small, big] }, oddData, "2026-12-21", recap(asked, small, big));
-  check(nextDay.promoted.map((p) => p.slug).join() === "asked", "after a commercial pick, the next run's slot goes to the oldest request");
-  const evenData = data();
-  evenData.artists.push({ slug: "e1", promotion_source: "auto", auto_promoted_at: "2026-12-25" }, { slug: "e2", promotion_source: "auto", auto_promoted_at: "2026-12-26" });
-  const oneOff = planRun({ artists: [asked, small, big] }, evenData, "2026-12-27", recap(asked, small, big));
-  const noOneOff = planRun({ artists: [asked, small, big] }, evenData, "2026-12-28", recap(asked, small, big));
-  check(oneOff.promoted.map((p) => p.slug).join() === "asked" && noOneOff.promoted.map((p) => p.slug).join() !== "asked", "27 Dec only: the slot goes to the oldest request; other days keep the alternation");
+  const arena = scored("arena", { priced_listings: 5, median_price: 90, qualifying: 12, us_uk: 12 }, { ticketmaster: { ...row("arena").ticketmaster, attraction_id: "K1" } });
+  const namesake = scored("namesake", { priced_listings: 5, median_price: 90, qualifying: 12, us_uk: 12 }, { ticketmaster: { ...row("namesake").ticketmaster, attraction_id: "K2" } });
+  const forecastOf = (id, demand) => ({ candidates: { rows: [{ name: "Arena", ticketmaster_attraction_id: id, just_announced_demand: demand }] } });
+  markBigTours([arena, namesake], forecastOf("K1", BIG_TOUR_MIN_DEMAND - 1));
+  check(!arena.big_tour, "a run under the bar is not a big tour");
+  markBigTours([arena, namesake], null);
+  markBigTours([arena, namesake], forecastOf("K1", BIG_TOUR_MIN_DEMAND));
+  check(arena.big_tour === true && !namesake.big_tour, "a run at the bar is a big tour, matched on the Ticketmaster id");
+  const bigFirst = planRun({ artists: [asked, big, arena] }, data(), "2026-12-28", recap(asked, big, arena));
+  check(bigFirst.promoted.map((p) => p.slug).join() === "arena" && bigFirst.held.map((h) => h.slug).join() === "asked,big", "a big new tour takes the day's slot, then requests, then the rest");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");

@@ -351,8 +351,8 @@ async function selfTest() {
     assert.equal(Number(match[2]), fallback);
     return JSON.parse(match[1]);
   };
-  const impactWaits = scheduledMap(impact.env.WRITER_WAIT_MINUTES, 60);
-  const impactLimits = scheduledMap(impact["timeout-minutes"], 160);
+  const impactWaits = scheduledMap(impact.env.WRITER_WAIT_MINUTES, 90);
+  const impactLimits = scheduledMap(impact["timeout-minutes"], 180);
   assert.equal(impact.steps.find((s) => /wait-for-writer-lanes\.mjs/.test(s.run || ""))?.run,
     'node scripts/wait-for-writer-lanes.mjs --max-wait-minutes "$WRITER_WAIT_MINUTES"', "Impact must pass the selected schedule budget to the helper");
   const budgetFor = (file, job, schedule = "0 12 * * *") => file === "impact-marketplace-provider-sync.yml"

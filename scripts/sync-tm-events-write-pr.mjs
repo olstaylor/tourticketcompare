@@ -110,6 +110,7 @@ const CSV_COLUMNS = [
   "vividseats_event_id",
   "vividseats_url",
   "public_onsale_at",
+  "presales",
 ];
 
 // ─── Pure helpers (covered by --self-test) ──────────────────────────────────
@@ -126,8 +127,8 @@ function statusFromCode(code) {
   return ["onsale", "rescheduled"].includes(clean(code).toLowerCase()) ? "on-sale" : "announced";
 }
 
-function csvCell(value) {
-  const text = clean(value).slice(0, 1024);
+function csvCell(value, max = 1024) {
+  const text = clean(value).slice(0, max);
   if (/[",\r\n]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
   return text;
 }
@@ -135,7 +136,9 @@ function csvCell(value) {
 function toCsv(rows) {
   const lines = [CSV_COLUMNS.join(",")];
   for (const row of rows) {
-    lines.push(CSV_COLUMNS.map((col) => csvCell(row[col])).join(","));
+    lines.push(CSV_COLUMNS.map((col) =>
+      // JSON cut short is unreadable, so the presales cell is never capped here.
+      csvCell(row[col], col === "presales" ? Infinity : undefined)).join(","));
   }
   return lines.join("\n") + "\n";
 }
@@ -216,6 +219,8 @@ function buildCsvRow(reportRow, slug, artistName) {
     // Verbatim Discovery public on-sale time, only on an offsale date whose
     // public sale is still ahead (the page shows it without a ticket button).
     public_onsale_at: clean(reportRow.public_onsale_at),
+    // JSON list of {name, start, end}; apply-artists.mjs decides what is kept.
+    presales: reportRow.presales?.length ? JSON.stringify(reportRow.presales) : "",
   });
 }
 
@@ -538,13 +543,17 @@ function selfTest() {
   const checks = [];
   const assert = (label, pass) => checks.push({ label, pass: !!pass });
 
-  assert("CSV_COLUMNS matches the propose-artists schema length", CSV_COLUMNS.length === 19);
+  assert("CSV_COLUMNS matches the propose-artists schema length", CSV_COLUMNS.length === 20);
   assert("CSV_COLUMNS carries the event_name column", CSV_COLUMNS.includes("event_name"));
   assert("slugify normalises accents and spaces", slugify("São Paulo") === "sao-paulo");
   assert("statusFromCode maps onsale", statusFromCode("onsale") === "on-sale");
   assert("statusFromCode keeps a rescheduled date on sale", statusFromCode("rescheduled") === "on-sale");
   assert("statusFromCode is conservative for unknown", statusFromCode("") === "announced");
   assert("csvCell quotes embedded commas", csvCell("O2, London") === '"O2, London"');
+  const longPresales = JSON.stringify(Array.from({ length: 25 }, (_, i) => (
+    { name: `Presale ${i} ${"x".repeat(80)}`, start: "2027-01-05T10:00:00Z", end: "2027-01-06T10:00:00Z" })));
+  assert("toCsv keeps a long presales list whole",
+    toCsv([{ presales: longPresales }]).includes(longPresales.replace(/"/g, '""')));
   assert(
     "buildEventId mirrors the tm-<slug>-<year>-<city>-<discoveryLower> convention",
     buildEventId("shakira", "2026-06-14T02:30:00Z", "Inglewood", "vv1AaZkoVGkdF4iwr") ===

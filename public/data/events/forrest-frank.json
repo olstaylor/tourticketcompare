@@ -53,13 +53,21 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404378",
+        "url": "https://www.ticketliquidator.com/tickets/8404378/Forrest-Frank-tickets-Wed-Jun-9-2027-Carter-Finley-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzjf",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404378",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404378/Forrest-Frank-tickets-Wed-Jun-9-2027-Carter-Finley-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-philadelphia-vv1aezkpkgkdap_ax",
@@ -122,6 +130,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404379",
+        "url": "https://www.ticketliquidator.com/tickets/8404379/Forrest-Frank-tickets-Fri-Jun-11-2027-Citizens-Bank-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpkGkdaP_aX",
@@ -140,7 +155,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-04T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404379/Forrest-Frank-tickets-Fri-Jun-11-2027-Citizens-Bank-Park"
   },
   {
     "id": "tm-forrest-frank-2027-pittsburgh-1kaovpxagag9ube",
@@ -196,6 +212,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404380",
+        "url": "https://www.ticketliquidator.com/tickets/8404380/Forrest-Frank-tickets-Tue-Jun-15-2027-PNC-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAOvPxaGAG9Ube",
@@ -212,7 +235,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-08T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404380/Forrest-Frank-tickets-Tue-Jun-15-2027-PNC-Park"
   },
   {
     "id": "tm-forrest-frank-2027-washington-z7r9jz1aaavqi",
@@ -275,6 +299,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404381",
+        "url": "https://www.ticketliquidator.com/tickets/8404381/Forrest-Frank-tickets-Fri-Jun-18-2027-Nationals-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqI",
@@ -282,7 +313,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404381",
     "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-washington-tickets-6-18-2027/event/107689952",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404381/Forrest-Frank-tickets-Fri-Jun-18-2027-Nationals-Park"
   },
   {
     "id": "tm-forrest-frank-2027-louisville-1apzkp7gkdcl3nn",
@@ -338,6 +370,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404382",
+        "url": "https://www.ticketliquidator.com/tickets/8404382/Forrest-Frank-tickets-Mon-Jun-21-2027-LN-Federal-Credit-Union-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdcL3Nn",
@@ -354,7 +393,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-14T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404382/Forrest-Frank-tickets-Mon-Jun-21-2027-LN-Federal-Credit-Union-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-detroit-vv1afzkpdgkd0kz_2",
@@ -410,6 +450,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404384",
+        "url": "https://www.ticketliquidator.com/tickets/8404384/Forrest-Frank-tickets-Wed-Jun-23-2027-Fifth-Third-Park-MI",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpdGkd0Kz_2",
@@ -427,7 +474,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-16T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404384/Forrest-Frank-tickets-Wed-Jun-23-2027-Fifth-Third-Park-MI"
   },
   {
     "id": "tm-forrest-frank-2027-nashville-z7r9jz1aaavqt",
@@ -483,13 +531,21 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404385",
+        "url": "https://www.ticketliquidator.com/tickets/8404385/Forrest-Frank-tickets-Sat-Jun-26-2027-New-Nissan-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqt",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404385",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404385/Forrest-Frank-tickets-Sat-Jun-26-2027-New-Nissan-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-birmingham-1aozkpdgkdmppoj",
@@ -545,6 +601,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404386",
+        "url": "https://www.ticketliquidator.com/tickets/8404386/Forrest-Frank-tickets-Wed-Jul-7-2027-Protective-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdmPpoj",
@@ -582,7 +645,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-06-30T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404386/Forrest-Frank-tickets-Wed-Jul-7-2027-Protective-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-tampa-vvg1vz_9dxoway",
@@ -645,6 +709,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404387",
+        "url": "https://www.ticketliquidator.com/tickets/8404387/Forrest-Frank-tickets-Fri-Jul-9-2027-Raymond-James-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9DxOWaY",
@@ -662,7 +733,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-02T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404387/Forrest-Frank-tickets-Fri-Jul-9-2027-Raymond-James-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-miami-vvg1vz_bgl7bw-",
@@ -725,6 +797,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404388",
+        "url": "https://www.ticketliquidator.com/tickets/8404388/Forrest-Frank-tickets-Sun-Jul-11-2027-loanDepot-park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bGl7BW-",
@@ -747,7 +826,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-12T01:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404388/Forrest-Frank-tickets-Sun-Jul-11-2027-loanDepot-park"
   },
   {
     "id": "tm-forrest-frank-2027-atlanta-vvg1zz_b3n3i8y",
@@ -810,6 +890,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404389",
+        "url": "https://www.ticketliquidator.com/tickets/8404389/Forrest-Frank-tickets-Wed-Jul-14-2027-Truist-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_b3n3I8Y",
@@ -828,7 +915,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-07T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404389/Forrest-Frank-tickets-Wed-Jul-14-2027-Truist-Park"
   },
   {
     "id": "tm-forrest-frank-2027-norman-z7r9jz1aaavqy",
@@ -884,13 +972,21 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404390",
+        "url": "https://www.ticketliquidator.com/tickets/8404390/Forrest-Frank-tickets-Fri-Jul-16-2027-Memorial-Stadium-Oklahoma",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqY",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404390",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404390/Forrest-Frank-tickets-Fri-Jul-16-2027-Memorial-Stadium-Oklahoma"
   },
   {
     "id": "tm-forrest-frank-2027-ames-vv1fbz_bc9bmzduug",
@@ -1018,6 +1114,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404392",
+        "url": "https://www.ticketliquidator.com/tickets/8404392/Forrest-Frank-tickets-Fri-Jul-23-2027-Donald-W-Reynolds-Razorback-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b8HN51i",
@@ -1034,7 +1137,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-15T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404392/Forrest-Frank-tickets-Fri-Jul-23-2027-Donald-W-Reynolds-Razorback-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-columbus-vv1aazkpdgkdlf5lg",
@@ -1097,6 +1201,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404393",
+        "url": "https://www.ticketliquidator.com/tickets/8404393/Forrest-Frank-tickets-Sun-Jul-25-2027-Ohio-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdLf5lG",
@@ -1114,7 +1225,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-18T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404393/Forrest-Frank-tickets-Sun-Jul-25-2027-Ohio-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-chicago-z7r9jz1aaavqs",
@@ -1177,6 +1289,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404394",
+        "url": "https://www.ticketliquidator.com/tickets/8404394/Forrest-Frank-tickets-Tue-Jul-27-2027-Wrigley-Field",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqs",
@@ -1184,7 +1303,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404394",
     "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-chicago-tickets-7-27-2027/event/107689931",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404394/Forrest-Frank-tickets-Tue-Jul-27-2027-Wrigley-Field"
   },
   {
     "id": "tm-forrest-frank-2027-milwaukee-vv1a6zkpkgkdzzknr",
@@ -1240,6 +1360,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404395",
+        "url": "https://www.ticketliquidator.com/tickets/8404395/Forrest-Frank-tickets-Thu-Jul-29-2027-American-Family-Field",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6ZkpkGkdzZkNr",
@@ -1257,7 +1384,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-22T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404395/Forrest-Frank-tickets-Thu-Jul-29-2027-American-Family-Field"
   },
   {
     "id": "tm-forrest-frank-2027-minneapolis-vv1kvovp-dgac5vnc",
@@ -1313,6 +1441,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404396",
+        "url": "https://www.ticketliquidator.com/tickets/8404396/Forrest-Frank-tickets-Sat-Jul-31-2027-Target-Field",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvP-dGAC5vnC",
@@ -1329,7 +1464,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-24T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404396/Forrest-Frank-tickets-Sat-Jul-31-2027-Target-Field"
   },
   {
     "id": "tm-forrest-frank-2027-saint-louis-vv1akzkpkgkdhqgsq",
@@ -1385,6 +1521,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404397",
+        "url": "https://www.ticketliquidator.com/tickets/8404397/Forrest-Frank-tickets-Mon-Aug-2-2027-Busch-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpkGkdhQGSq",
@@ -1402,7 +1545,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-26T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404397/Forrest-Frank-tickets-Mon-Aug-2-2027-Busch-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-arlington-z7r9jz1aaavqw",
@@ -1465,6 +1609,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404398",
+        "url": "https://www.ticketliquidator.com/tickets/8404398/Forrest-Frank-tickets-Fri-Aug-6-2027-ATT-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqw",
@@ -1472,7 +1623,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404398",
     "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-arlington-tickets-8-6-2027/event/107689937",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404398/Forrest-Frank-tickets-Fri-Aug-6-2027-ATT-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-san-antonio-g5diz_b5jzfpw",
@@ -1535,6 +1687,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404399",
+        "url": "https://www.ticketliquidator.com/tickets/8404399/Forrest-Frank-tickets-Sun-Aug-8-2027-Alamodome",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b5jZFPW",
@@ -1550,7 +1709,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-02T03:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404399/Forrest-Frank-tickets-Sun-Aug-8-2027-Alamodome"
   },
   {
     "id": "tm-forrest-frank-2027-indianapolis-vv1ffz_bua34zd2f1",
@@ -1613,6 +1773,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404400",
+        "url": "https://www.ticketliquidator.com/tickets/8404400/Forrest-Frank-tickets-Sun-Aug-22-2027-Lucas-Oil-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1FfZ_bua34Zd2F1",
@@ -1628,7 +1795,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-15T21:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404400/Forrest-Frank-tickets-Sun-Aug-22-2027-Lucas-Oil-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-kansas-city-vv1akzkpfgkedqa4i",
@@ -1684,6 +1852,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404401",
+        "url": "https://www.ticketliquidator.com/tickets/8404401/Forrest-Frank-tickets-Thu-Aug-26-2027-Kauffman-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpFGkeDqa4I",
@@ -1700,7 +1875,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-19T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404401/Forrest-Frank-tickets-Thu-Aug-26-2027-Kauffman-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-denver-g5vzz_bcnsadv",
@@ -1756,6 +1932,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404402",
+        "url": "https://www.ticketliquidator.com/tickets/8404402/Forrest-Frank-tickets-Sat-Aug-28-2027-Coors-Field",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bCNSADv",
@@ -1770,7 +1953,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-08-21T23:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404402/Forrest-Frank-tickets-Sat-Aug-28-2027-Coors-Field"
   },
   {
     "id": "tm-forrest-frank-2027-portland-z7r9jz1aaavqs",
@@ -1833,6 +2017,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404403",
+        "url": "https://www.ticketliquidator.com/tickets/8404403/Forrest-Frank-tickets-Wed-Sep-1-2027-Providence-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVqS",
@@ -1840,7 +2031,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404403",
     "stubhub_international_url": "https://www.stubhub.ie/forrest-frank-portland-tickets-9-1-2027/event/107689958",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404403/Forrest-Frank-tickets-Wed-Sep-1-2027-Providence-Park"
   },
   {
     "id": "tm-forrest-frank-2027-salt-lake-city-g5vzz_b5cylkc",
@@ -1903,6 +2095,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404404",
+        "url": "https://www.ticketliquidator.com/tickets/8404404/Forrest-Frank-tickets-Fri-Sep-3-2027-Rice-Eccles-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b5cYlkc",
@@ -1921,7 +2120,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-08-27T23:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404404/Forrest-Frank-tickets-Fri-Sep-3-2027-Rice-Eccles-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-boise-g5vzz_bg36ztc",
@@ -1977,6 +2177,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404405",
+        "url": "https://www.ticketliquidator.com/tickets/8404405/Forrest-Frank-tickets-Sun-Sep-5-2027-Albertsons-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bG36ZTc",
@@ -1993,7 +2200,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-08-29T23:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404405/Forrest-Frank-tickets-Sun-Sep-5-2027-Albertsons-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-seattle-vvg1hz_9bs3ab3",
@@ -2049,6 +2257,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404406",
+        "url": "https://www.ticketliquidator.com/tickets/8404406/Forrest-Frank-tickets-Wed-Sep-8-2027-T-Mobile-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_9BS3Ab3",
@@ -2062,7 +2277,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-02T00:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404406/Forrest-Frank-tickets-Wed-Sep-8-2027-T-Mobile-Park"
   },
   {
     "id": "tm-forrest-frank-2027-san-diego-vvg1iz_blzgfei",
@@ -2125,6 +2341,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404407",
+        "url": "https://www.ticketliquidator.com/tickets/8404407/Forrest-Frank-tickets-Sun-Sep-12-2027-Petco-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bLZGFEI",
@@ -2143,7 +2366,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-06T00:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404407/Forrest-Frank-tickets-Sun-Sep-12-2027-Petco-Park"
   },
   {
     "id": "tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk",
@@ -2206,6 +2430,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404408",
+        "url": "https://www.ticketliquidator.com/tickets/8404408/Forrest-Frank-tickets-Thu-Sep-16-2027-Angel-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpFGkestbrK",
@@ -2224,7 +2455,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-06-16T00:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404408/Forrest-Frank-tickets-Thu-Sep-16-2027-Angel-Stadium"
   },
   {
     "id": "tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5",
@@ -2287,6 +2519,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404411",
+        "url": "https://www.ticketliquidator.com/tickets/8404411/Forrest-Frank-tickets-Sat-Sep-18-2027-Chase-Field",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vPOIGA5r3O5",
@@ -2304,7 +2543,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-09-12T00:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404411/Forrest-Frank-tickets-Sat-Sep-18-2027-Chase-Field"
   },
   {
     "id": "tm-forrest-frank-2027-houston-g5diz_blwobwd",
@@ -2367,6 +2607,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404412",
+        "url": "https://www.ticketliquidator.com/tickets/8404412/Forrest-Frank-tickets-Fri-Sep-24-2027-Daikin-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bLWobWD",
@@ -2384,6 +2631,7 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-17T22:00:00Z"
       }
-    ]
+    ],
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404412/Forrest-Frank-tickets-Fri-Sep-24-2027-Daikin-Park"
   }
 ]

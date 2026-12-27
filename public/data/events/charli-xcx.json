@@ -965,7 +965,7 @@
         "event_id": "8259353",
         "url": "https://www.ticketliquidator.com/tickets/8259353/Brandi-Carlile-tickets-Wed-Feb-17-2027-Co-Op-Live",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1054,7 +1054,7 @@
         "event_id": "8267813",
         "url": "https://www.ticketliquidator.com/tickets/8267813/Brandi-Carlile-tickets-Fri-Feb-19-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -1132,7 +1132,7 @@
         "event_id": "8272391",
         "url": "https://www.ticketliquidator.com/tickets/8272391/Brandi-Carlile-tickets-Sat-Feb-20-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -1203,7 +1203,7 @@
         "event_id": "8267859",
         "url": "https://www.ticketliquidator.com/tickets/8267859/Brandi-Carlile-tickets-Mon-Feb-22-2027-Ziggo-Dome",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1366,6 +1366,13 @@
         "verified": true,
         "last_verified_at": "2026-12-26",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8267812",
+        "url": "https://www.ticketliquidator.com/tickets/8267812/Brandi-Carlile-tickets-Mon-Feb-15-2027-OVO-Hydro",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kuOvP1bGACPxIo",
@@ -1377,6 +1384,7 @@
     ],
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8267812",
-    "stubhub_international_url": "https://www.stubhub.ie/charli-xcx-tickets-glasgow-ovo-hydro-arena-glasgow-15-2-2027/event/107668440"
+    "stubhub_international_url": "https://www.stubhub.ie/charli-xcx-tickets-glasgow-ovo-hydro-arena-glasgow-15-2-2027/event/107668440",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267812/Brandi-Carlile-tickets-Mon-Feb-15-2027-OVO-Hydro"
   }
 ]

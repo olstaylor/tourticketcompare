@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8332980",
+        "url": "https://www.ticketliquidator.com/tickets/8332980/Alanis-Morissette-tickets-Fri-Jan-1-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332980/Alanis-Morissette-tickets-Fri-Jan-1-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas"
   },
   {
     "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
@@ -114,11 +122,19 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8344176",
+        "url": "https://www.ticketliquidator.com/tickets/8344176/Alanis-Morissette-tickets-Sat-Jan-2-2027-Hard-Rock-Live-At-Etess-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4bGkdkCau6",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8344176/Alanis-Morissette-tickets-Sat-Jan-2-2027-Hard-Rock-Live-At-Etess-Arena"
   }
 ]

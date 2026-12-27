@@ -478,10 +478,15 @@ async function loadDemotedArtistSlugs(env) {
 // at them from /guides, the comparison hub and other guides. Same derivation
 // as the sitemap (deriveIndexablePriceGuides over the indexable artist pages),
 // so a link appears exactly when the URL is advertised. Links only: no figure.
-async function loadPriceGuideDirectory(env) {
+async function loadPriceGuideDirectory(env, onlySlugs = null) {
   const [events, artistsMeta] = await Promise.all([loadEvents(env), loadArtistsMeta(env)]);
   const list = Array.isArray(events) ? events : [];
-  const indexableArtists = artistsMeta.filter((artist) => artist && !artist.demoted && artistPageIndexable(artist, list));
+  // A venue page needs only the guides of the artists playing there, so it
+  // narrows the work to those artists before the indexability checks.
+  const only = onlySlugs ? new Set(onlySlugs.map((slug) => slugify(slug))) : null;
+  const indexableArtists = artistsMeta.filter(
+    (artist) => artist && !artist.demoted && (!only || only.has(slugify(artist.slug))) && artistPageIndexable(artist, list)
+  );
   const names = new Map(indexableArtists.map((artist) => [slugify(artist.slug), String(artist.name || "").trim()]));
   return deriveIndexablePriceGuides(list, [...names.keys()])
     .map((guide) => ({
@@ -1126,6 +1131,7 @@ async function resolveRoute(pathname, env) {
       venue,
       events: venueEvents,
       artistsMeta,
+      priceGuides: await loadPriceGuideDirectory(env, venue.artistSlugs || []),
       indexableArtistSlugs: artistsMeta
         .filter((artist) => artist?.indexing_status === "indexable_with_substantial_content")
         .map((artist) => slugify(artist?.slug)),
@@ -4725,7 +4731,7 @@ function renderArtistCityRelatedLinks(artist, artistCity, otherCities, cityIndex
   return parts.join("");
 }
 
-function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Set(), seatGeekAvailable = false, vividSeatsAvailable = false, marketplaceAvailability = {}, linkableArtistSlugs = null, cachedEvents = null, eventPageLinkFor = null) {
+function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Set(), seatGeekAvailable = false, vividSeatsAvailable = false, marketplaceAvailability = {}, linkableArtistSlugs = null, cachedEvents = null, eventPageLinkFor = null, priceGuidePaths = new Map()) {
   const venueRuns = venueRunIndex(venue.shows);
   const artistCityPaths = venue.city
     ? indexableArtistCityPaths(cachedEvents || events, citySlug(venue.city, venue.country), linkableArtistSlugs || indexableArtistSlugs, venue.artistSlugs)
@@ -4773,6 +4779,8 @@ function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Se
         artistCityPaths.has(group.slug)
           ? ` · ${anchor(`${group.name} in ${venue.city}`, artistCityPaths.get(group.slug), "text-link")}`
           : ""
+      }${
+        priceGuidePaths.has(group.slug) ? ` · ${anchor(`${group.name} ticket prices`, priceGuidePaths.get(group.slug), "text-link")}` : ""
       }</p></article>`;
     })
     .join("");
@@ -4943,7 +4951,8 @@ export function renderVenuePageBody(route, events = [], options = {}) {
       options.marketplaceAvailability || {},
       null,
       route.events || events,
-      route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null
+      route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null,
+      new Map((route.priceGuides || []).map((entry) => [entry.slug, entry.path]))
     )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event at ${venue.venue}.`
     )}${collapsedGroupHtml(

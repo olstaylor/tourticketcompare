@@ -8924,6 +8924,32 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "alanis-morissette",
+      "name": "Alanis Morissette",
+      "short_description": "Rock act listed on Ticketmaster.",
+      "image_alt": "Alanis Morissette artist ticket information",
+      "factual_summary": "Alanis Morissette is listed by Ticketmaster under Rock. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Alanis Morissette page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Alanis Morissette Tickets & Tour Dates | Tour Ticket Compare",
+      "meta_description": "Alanis Morissette tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Alanis Morissette tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -17801,6 +17827,34 @@
       "last_checked_at": "2026-12-26",
       "disclosure_required": true,
       "url": "https://seatgeek.com/widespread-panic-tickets"
+    },
+    {
+      "link_id": "tm-artist-alanis-morissette",
+      "artist_slug": "alanis-morissette",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-27",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/alanis-morissette-tickets/artist/775998"
+    },
+    {
+      "link_id": "sg-artist-alanis-morissette",
+      "artist_slug": "alanis-morissette",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-27",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/alanis-morissette-tickets"
     }
   ],
   "safety_rules": [

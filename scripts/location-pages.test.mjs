@@ -526,6 +526,34 @@ assert(
   "a venue name used once is not flagged"
 );
 
+// ─── venue page links an artist's price page only where a live one exists ───
+// Same wording as the city page's price links ("<Artist> ticket prices"),
+// placed in the artist's own link line, so no new block is added.
+
+const priceLinkVenue = deriveVenues(UPCOMING_EVENTS).find((venue) => venue.venue === MAIN_VENUE);
+const priceLinkArtist = priceLinkVenue.shows[0].artist_slug;
+const priceLinkArtistName = priceLinkVenue.shows[0].artist_name;
+const noPriceLinks = renderVenuePageBody({ type: "venue", path: `/venues/${priceLinkVenue.slug}`, venue: priceLinkVenue, breadcrumb: [] }, UPCOMING_EVENTS);
+assert(!noPriceLinks.includes("/ticket-prices"), "a venue page links no price page when none is live");
+const withPriceLinks = renderVenuePageBody(
+  {
+    type: "venue",
+    path: `/venues/${priceLinkVenue.slug}`,
+    venue: priceLinkVenue,
+    priceGuides: [{ slug: priceLinkArtist, name: priceLinkArtistName, path: `/artists/${priceLinkArtist}/ticket-prices` }],
+    breadcrumb: []
+  },
+  UPCOMING_EVENTS
+);
+assert(
+  withPriceLinks.includes(`<a class="text-link" href="/artists/${priceLinkArtist}/ticket-prices">${priceLinkArtistName} ticket prices</a>`),
+  "a venue page links the artist's live price page with the shared wording"
+);
+assert(
+  (withPriceLinks.match(/\/ticket-prices"/g) || []).length === 1,
+  "only the artist with a live price page gets the link"
+);
+
 // ─── announced date whose public on-sale is still ahead ─────────────────────
 // Ticketmaster lists it, but nothing is buyable yet: the card keeps its date,
 // drops every ticket button, and states the on-sale time with its source.

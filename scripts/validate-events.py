@@ -70,6 +70,7 @@ PROVIDER_URL_HOSTS = {
         "ticketmaster.it",
         "ticketmaster.com.au",
         "ticketmaster.ie",
+        "ticketmaster.fr",
         "ticketmaster.com.mx",
         "ticketmaster.co.nz",
         "ticketmaster.cz",
@@ -313,6 +314,14 @@ def extract_ticketmaster_event_path_id(url: str) -> str | None:
     if parsed is None:
         return None
     segments = [segment for segment in (parsed.path or "").split("/") if segment]
+    host = (parsed.hostname or "").lower()
+    if (host == "ticketmaster.fr" or host.endswith(".ticketmaster.fr")) and segments[:2] == ["fr", "manifestation"]:
+        for marker in ("idseance", "idmanif"):
+            if marker in segments[:-1]:
+                value = segments[segments.index(marker) + 1]
+                if value.isdigit():
+                    return value
+        return None
     for idx, segment in enumerate(segments[:-1]):
         if segment.lower() != "event":
             continue
@@ -499,6 +508,16 @@ def run_self_test() -> int:
         },
     ]
     positive_cases = [
+        {
+            "name": "French storefront date link",
+            "mutate": lambda event: (
+                event.update(
+                    ticketmaster_event_id="4451258",
+                    ticketmaster_url="https://www.ticketmaster.fr/fr/manifestation/test-billet/idmanif/677347/idseance/4451258",
+                    source_url="https://www.ticketmaster.fr/fr/manifestation/test-billet/idmanif/677347/idseance/4451258",
+                )
+            ),
+        },
         {"name": "official organizer and event end", "mutate": lambda event: event.update(organizer_names=["Official Promoter"], end_datetime_iso="2026-06-01T23:00:00Z")},
         {"name": "ticketmaster buying facts", "mutate": lambda event: event.update(ticket_limit=4, legal_age_enforced=True, genre="R&B")},
         {"name": "event end with venue local start", "mutate": lambda event: event.update(datetime_iso="2026-06-01T20:00:00", timezone="America/New_York", end_datetime_iso="2026-06-02T03:00:00Z")},

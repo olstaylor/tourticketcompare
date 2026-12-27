@@ -552,6 +552,20 @@ await test("bot filtering still drops self-identifying crawlers on both paths", 
   assert.equal(outDb.rows.length, 0, "a crawler click must not be recorded");
 });
 
+await test("a French Ticketmaster show link redirects to the stored French page", async () => {
+  const french = {
+    ...SAMPLE_EVENT,
+    ticketmaster_event_id: "4451258",
+    ticketmaster_url: "https://www.ticketmaster.fr/fr/manifestation/test-artist-billet/idmanif/677347/idseance/4451258"
+  };
+  const response = await outGet({
+    request: outRequest(`showId=${french.id}&provider=ticketmaster&sourcePath=/artists/test-artist`),
+    env: { DEMAND_DB: fakeDb(), ASSETS: fakeAssets([french]) }
+  });
+  assert.equal(response.status, 302);
+  assert.equal(response.headers.get("Location"), french.ticketmaster_url);
+});
+
 await test("outbound analytics requires a browser user-navigation signal without changing redirects", async () => {
   const db = fakeDb();
   const response = await outGet({

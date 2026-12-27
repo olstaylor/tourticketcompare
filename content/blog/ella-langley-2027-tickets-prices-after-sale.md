@@ -35,17 +35,17 @@ Ticketmaster lists most of the North American dates, and SeatGeek hosted the Cle
 
 ## Resale prices dropped within three days
 
-| Date | 9 December | 13 December | 27 December |
-|---|---|---|---|
-| Inglewood, 27 March | $649 | $171 | $176 |
-| Birmingham, 20 May | $611 | $209 | $192 |
-| Dallas, 5 March | $587 | $241 | $225 |
-| Nashville, 6 May | $474 | $199 | $190 |
-| Philadelphia, 9 April | $519 | $295 | $285 |
-| Boston, 10 April | $527 | $263 | $333 |
-| Sacramento, 25 March | $636 | $490 | $452 |
+| Date | 9 Dec | 27 Dec |
+|---|---|---|
+| Inglewood 27 Mar | $649 | $176 |
+| Birmingham 20 May | $611 | $192 |
+| Dallas 5 Mar | $587 | $225 |
+| Nashville 6 May | $474 | $190 |
+| Philadelphia 9 Apr | $519 | $285 |
+| Boston 10 Apr | $527 | $333 |
+| Sacramento 25 Mar | $636 | $452 |
 
-These are the lowest listings on Vivid Seats, last checked on 27 December 2026. Inglewood fell the most and Sacramento the least of the 19 dates. Most of the drop came by 13 December. Since then most dates have drifted down slightly, but Boston has gone back up by $70.
+These are the lowest listings on Vivid Seats, last checked on 27 December 2026. Inglewood fell the most and Sacramento the least of the 19 dates. Most of the drop came by 13 December, when the typical cheapest listing was $235. Since then most dates have drifted down slightly, but Boston has gone back up by $70.
 
 Those early listings went up before the tour's own sale had opened. On a typical date, the cheapest one cost $259 more on 9 December than on 27 December.
 

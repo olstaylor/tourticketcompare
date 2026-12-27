@@ -650,14 +650,22 @@ Date.now = realNow;
   assert(`integrity: no verified provider URL names a different night than its event (${conflicting.join(", ") || "none"})`, conflicting.length === 0);
   const shared = groups.filter((group) => group.classification === D.SHARED_PROVIDER_LISTING).map((group) => group.key);
   assert(`integrity: no provider listing is held by two performances (${shared.join(", ") || "none"})`, shared.length === 0);
+  // The following night's listing was once attached to each of these rows
+  // (8264032 is Fri 5 March, 8264033 is Tue 9 March). Each row may carry only
+  // its own night's listing, confirmed on the seller's page (27 Dec 2026:
+  // Accor Stadium, Sydney, 4 and 8 March). TicketNetwork URLs name no date,
+  // so the listing id is pinned: any other id fails.
   const WRONG_NIGHT = {
-    "tm-bruno-mars-2027-sydney-olympic-park-1aefz_o3ezszduv6": "2027-03-04T06:00:00Z",
-    "tm-bruno-mars-2027-sydney-olympic-park-1aefz_ogknaxvi7": "2027-03-08T06:00:00Z"
+    "tm-bruno-mars-2027-sydney-olympic-park-1aefz_o3ezszduv6": { iso: "2027-03-04T06:00:00Z", ownListing: "8414381" },
+    "tm-bruno-mars-2027-sydney-olympic-park-1aefz_ogknaxvi7": { iso: "2027-03-08T06:00:00Z", ownListing: "8414382" }
   };
   assert(
     "integrity: the Sydney 4 and 8 March rows carry no TicketNetwork/Ticket Liquidator link for the following night",
-    Object.entries(WRONG_NIGHT).every(([id, iso]) => keptOrPast(id, iso) && (!byId.has(id) ||
-      ["ticketnetwork", "ticket-liquidator"].every((lane) => byId.get(id).provider_links?.[lane]?.verified !== true)))
+    Object.entries(WRONG_NIGHT).every(([id, { iso, ownListing }]) => keptOrPast(id, iso) && (!byId.has(id) ||
+      ["ticketnetwork", "ticket-liquidator"].every((lane) => {
+        const link = byId.get(id).provider_links?.[lane];
+        return link?.verified !== true || (String(link.event_id) === ownListing && !urlDateConflicts(link.url, eventLocalDate(byId.get(id))));
+      })))
   );
 
   // Duplicates (Shakira, Madrid; Missio, Cleveland) and the add-on (Hilary Duff, Brussels).

@@ -235,6 +235,7 @@ const TICKETMASTER_PUBLISHABLE_HOSTS = [
   "ticketmaster.it",
   "ticketmaster.com.au",
   "ticketmaster.ie",
+  "ticketmaster.fr",
   "ticketmaster.com.mx",
   "ticketmaster.co.nz",
   "ticketmaster.cz",

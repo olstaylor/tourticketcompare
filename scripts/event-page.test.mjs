@@ -270,6 +270,20 @@ const outLinks = (html, id) => (html.match(new RegExp(`/api/out\\?showId=${id}&`
 
 // ─── a live, priced date ────────────────────────────────────────────────────
 
+// A page listing several shows states one "last checked" day that is true of
+// all of them: the oldest, or nothing when a show has never been checked.
+{
+  const ids = EVENTS.map((event) => event.id);
+  const line = async (path, events, checks) => text(mainOf((await render(path, events, checks)).html)).match(/(?:Event dates|Dates) last checked ([A-Z][a-z]+ \d+, \d{4})/)?.[1] || "";
+  for (const path of [`/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`, `/artists/${ARTIST.slug}/ticket-prices`]) {
+    assert(/2099/.test(await line(path, EVENTS, { dates: { "2099-01-02": ids } })), `${path}: every show checked shows that day`);
+    const mixed = await line(path, EVENTS, { dates: { "2099-01-02": ids.filter((id) => id !== PRICED.id), "2098-01-02": [PRICED.id] } });
+    assert(/2098/.test(mixed), `${path}: the oldest show's day is stated (got ${mixed})`);
+    const unchecked = EVENTS.map((event) => (event.id === PRICED.id ? { ...event, last_verified_at: "" } : event));
+    assert((await line(path, unchecked, { dates: { "2099-01-02": ids.filter((id) => id !== PRICED.id) } })) === "", `${path}: no line when a show has no check at all`);
+  }
+}
+
 // The check line: the nightly Ticketmaster date-and-venue check is shown, and
 // named, only when it is at least as new as the row's own verification date.
 {

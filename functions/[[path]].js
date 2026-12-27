@@ -6604,7 +6604,7 @@ export function renderArtistNextDatesPriceAnswer(artist, shows, availability, su
     if (!specsByShowId.has(id)) specsByShowId.set(id, serverShowCtaSpecs(show, availability));
     return specsByShowId.get(id);
   };
-  const derive = (list) => deriveCityDatePrices(list, { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked });
+  const derive = (list) => deriveCityDatePrices(list, { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked, leaveOutVividNonUs: surface.leaveOutVividNonUs });
   let priceAnswer = derive(nextShows);
   let pricedOnly = false;
   if (surface.preferPriced && !priceAnswer.pricedRowCount && allShows.length > nextShows.length) {
@@ -9072,7 +9072,9 @@ function renderEventPageBody(route, events, env) {
   // Recorded prices: the same row the artist-city price answer builds for this
   // date (deriveCityDatePrices over the card's own CTA specs), so the figures
   // cannot disagree with the buttons. A held date has no row.
-  const row = deriveCityDatePrices([show], { ctaSpecsFor: () => ctaSpecs, wasChecked: pricesWereChecked }).rows[0];
+  // Its lowest follows the card's rule too, so the top of the page and the card
+  // never name two different lowest sellers.
+  const row = deriveCityDatePrices([show], { ctaSpecsFor: () => ctaSpecs, wasChecked: pricesWereChecked, leaveOutVividNonUs: true }).rows[0];
   const priceItems = [];
   let dealText = "";
   if (row?.lowest) {
@@ -9081,7 +9083,7 @@ function renderEventPageBody(route, events, env) {
     const amount = formatServerPrice(row.lowest.price, row.lowest.currency);
     if (amount) {
       const lowText = priceLowLabel(
-        priceLowSeries.size ? deriveEventPriceLow(row.lanes, (lane) => priceLowSeries.get(`${row.showId}|${lane.provider}`) || null) : null,
+        priceLowSeries.size ? deriveEventPriceLow(row.comparable, (lane) => priceLowSeries.get(`${row.showId}|${lane.provider}`) || null) : null,
         row.claim
       );
       // The same dated, history-backed line the price panel carries, repeated beside
@@ -9122,7 +9124,8 @@ function renderEventPageBody(route, events, env) {
         heading: "Lowest listed price",
         caption: `Lowest listed price for ${artist.name} at ${show.venue}`,
         titleId: "eventAnswerTitle",
-        ctaLocation: "event_answer"
+        ctaLocation: "event_answer",
+        leaveOutVividNonUs: true
       })
     : "";
   // One-line verdict, built only from live data for this date plus the published
@@ -9139,7 +9142,7 @@ function renderEventPageBody(route, events, env) {
   // starting price, never a cross-site claim or a total.
   const answerSentenceHtml = verdictAmount && verdictChecked && row?.lowest
     ? `<p class="lead event-price-sentence" data-event-price-sentence>${escapeHtml(
-        `${artist.name} at ${show.venue}, ${show.city} on ${formatShowDateServer(show.dateTimeISO, show.timezone)}: the lowest listed starting price we have is ${verdictAmount} on ${row.lowest.name}${beforeFeesSuffix(row.lowest.provider)}, checked ${verdictChecked}. Other ticket sites list different prices, and seats and fees vary, so confirm the full total at checkout.`
+        `${artist.name} at ${show.venue}, ${show.city} on ${formatShowDateServer(show.dateTimeISO, show.timezone)}: the lowest listed starting price we have is ${verdictAmount} on ${row.lowest.name}${beforeFeesSuffix(row.lowest.provider)}, checked ${verdictChecked}.${row.comparable.length < row.lanes.length ? " Vivid Seats is not included, because its price for this event can't be compared with other sellers'." : ""} Other ticket sites list different prices, and seats and fees vary, so confirm the full total at checkout.`
       )}</p>`
     : "";
   const pricesHtml = priceItems.length

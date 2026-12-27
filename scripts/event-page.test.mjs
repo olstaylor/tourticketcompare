@@ -166,6 +166,17 @@ const DAILY_RANGE_ROWS = [
 const CHART_US = fixtureEvent("fixture-chart-us", "2026-11-23T01:00:00Z");
 const CHART_STUBHUB = fixtureEvent("fixture-chart-stubhub", "2026-11-24T01:00:00Z");
 const CHART_DE = fixtureEvent("fixture-chart-de", "2026-11-25T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+// Vivid Seats is the plain cheapest here. The Berlin ones must still name the
+// seller the card names, or the only other priced seller when the card names none.
+const VIVID_LOW_US = fixtureEvent("fixture-vivid-low-us", "2026-11-26T01:00:00Z");
+const VIVID_LOW_DE = fixtureEvent("fixture-vivid-low-de", "2026-11-27T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+const VIVID_PAIR_DE = fixtureEvent("fixture-vivid-pair-de", "2026-11-28T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+const VIVID_ONLY_DE = fixtureEvent("fixture-vivid-only-de", "2026-11-29T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+for (const [event, sellers] of [[VIVID_LOW_US, 3], [VIVID_LOW_DE, 3], [VIVID_PAIR_DE, 2], [VIVID_ONLY_DE, 1]]) {
+  for (const [provider, price, source] of [["vivid-seats", 90, "vividseats_impact_marketplace_api"], ["ticketnetwork", 150, "ticketnetwork_impact_marketplace_api"], ["stubhub-international", 110, "stubhub_international_impact_marketplace_api"]].slice(0, sellers)) {
+    PRICE_ROWS.push(cacheRow(event, provider, price, source));
+  }
+}
 for (const [event, stubhub] of [[CHART_US, 96.87], [CHART_STUBHUB, 60], [CHART_DE, 96.87]]) {
   for (const [provider, price, source] of [["vivid-seats", 118, "vividseats_impact_marketplace_api"], ["ticketnetwork", 102.35, "ticketnetwork_impact_marketplace_api"], ["stubhub-international", stubhub, "stubhub_international_impact_marketplace_api"]]) {
     PRICE_ROWS.push(cacheRow(event, provider, price, source));
@@ -759,6 +770,42 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const de = await render(pathOf(CHART_DE), list);
   assert(de.status === 200 && chartOf(de.html) === "", "outside the US and Canada, Vivid Seats prices are not merged into one line");
   assert(text(mainOf(de.html)).includes("Vivid Seats: USD 118 to USD 118"), "each site's own history still shows there");
+}
+
+// ─── the top of the page and the card name the same lowest seller ───────────
+
+{
+  const list = [...EVENTS, VIVID_LOW_US, VIVID_LOW_DE, VIVID_PAIR_DE, VIVID_ONLY_DE];
+  const read = async (event) => {
+    const page = await render(pathOf(event), list);
+    const main = mainOf(page.html);
+    const answer = main.match(/<section[^>]*aria-labelledby="eventAnswerTitle"[^]*?<\/section>/)?.[0] || "";
+    return {
+      body: text(main),
+      top: text(main).match(/lowest listed starting price we have is (.+?), checked/)?.[1],
+      button: answer.match(/provider=([a-z-]+)/)?.[1],
+      answer: text(answer),
+      card: text(main.match(/<p class="provider-cta-lowest">[^]*?<\/p>/)?.[0] || "")
+    };
+  };
+  const LEFT_OUT = "Vivid Seats is not included";
+
+  const us = await read(VIVID_LOW_US);
+  assert(us.top === "USD 90 on Vivid Seats" && us.button === "vivid-seats" && us.card.includes("USD 90 on Vivid Seats"), `in the US Vivid Seats is still named lowest (got ${us.top}, ${us.card})`);
+  assert(!us.body.includes(LEFT_OUT), "and nothing is said to be left out");
+
+  const de = await read(VIVID_LOW_DE);
+  assert(de.card.includes("USD 110 on StubHub International"), `outside the US and Canada the card leaves Vivid Seats out (got ${de.card})`);
+  assert(de.top === "USD 110 on StubHub International (before fees)", `and so does the top of the page (got ${de.top})`);
+  assert(de.button === "stubhub-international" && de.answer.includes("USD 110") && !de.answer.includes("USD 90"), `and its button (got ${de.button})`);
+  assert(de.body.includes(LEFT_OUT) && de.body.includes("From USD 90 on Vivid Seats"), "the page says so, and still lists the Vivid Seats price");
+
+  const pair = await read(VIVID_PAIR_DE);
+  assert(pair.card === "" && pair.top === "USD 150 on TicketNetwork" && pair.button === "ticketnetwork", `with one other priced seller, that seller is named (got ${pair.top}, ${pair.button})`);
+  assert(pair.body.includes(LEFT_OUT), "and the page says Vivid Seats is left out");
+
+  const only = await read(VIVID_ONLY_DE);
+  assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");
 }
 
 // ─── richer-page pilot ──────────────────────────────────────────────────────

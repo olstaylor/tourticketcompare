@@ -51,7 +51,7 @@ Those early listings went up before the tour's own sale had opened. On a typical
 
 ## Which nights to look at now
 
-If you can travel, the city you pick matters more than another week of waiting. Oklahoma City on 16 April had the lowest Vivid Seats listing of any date on 27 December, at $163, with Cleveland on 10 June next at $171. Sacramento was more than twice either.
+If you can travel, compare cities, because prices differ widely between them. Oklahoma City on 16 April had the lowest Vivid Seats listing of any date on 27 December, at $163, with Cleveland on 10 June next at $171. Sacramento was more than twice either.
 
 TicketNews reported that ticket transfers are restricted for the North American shows. Before you pay a resale seller, check how and when your ticket will reach you.
 

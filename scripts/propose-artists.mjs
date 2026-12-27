@@ -380,8 +380,8 @@ function normalizeCountry(value) {
   return { country: raw, normalized: false };
 }
 
-function csvCell(value) {
-  const text = clean(value, 1024);
+function csvCell(value, max = 1024) {
+  const text = clean(value, max);
   if (/[",\r\n]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
   return text;
 }
@@ -389,7 +389,9 @@ function csvCell(value) {
 function toCsv(rows) {
   const lines = [CSV_COLUMNS.join(",")];
   for (const row of rows) {
-    lines.push(CSV_COLUMNS.map((col) => csvCell(row[col])).join(","));
+    lines.push(CSV_COLUMNS.map((col) =>
+      // JSON cut short is unreadable, so the presales cell is never capped here.
+      csvCell(row[col], col === "presales" ? Infinity : undefined)).join(","));
   }
   return `${lines.join("\n")}\n`;
 }
@@ -434,6 +436,16 @@ function discoveryStatusToStatus(code) {
   // Ticketmaster Discovery status codes -> events.json status enum.
   // Only factual mapping; never invents a more optimistic state.
   return clean(code).toLowerCase() === "onsale" ? "on-sale" : "announced";
+}
+
+// Discovery's presale list as a JSON cell of name, start and end only: the rest
+// of a window can carry an access code. apply-artists.mjs decides what is kept.
+function presalesCell(tmEvent) {
+  const windows = tmEvent?.sales?.presales;
+  if (!Array.isArray(windows) || !windows.length) return "";
+  return JSON.stringify(windows.map((window) => ({
+    name: clean(window?.name), start: clean(window?.startDateTime), end: clean(window?.endDateTime)
+  })));
 }
 
 function mapEvent(artistSlug, artistName, tmEvent) {
@@ -490,7 +502,8 @@ function mapEvent(artistSlug, artistName, tmEvent) {
       seatgeek_event_id: "",
       seatgeek_url: "",
       vividseats_event_id: "",
-      vividseats_url: ""
+      vividseats_url: "",
+      presales: presalesCell(tmEvent)
     },
     warnings,
     // Set when the event link resolves off Ticketmaster; the partition
@@ -883,6 +896,15 @@ function runSelfTest() {
     ticketmasterEventIdFromUrl("https://www.ticketmaster.nl/event/bruno-mars-tickets/1307970954?language=en-us") ===
       "1307970954"
   );
+  const manyPresales = Array.from({ length: 12 }, (_, i) => ({
+    name: `Artist Presale ${i} ${"x".repeat(60)}`, description: "code LOVE24",
+    startDateTime: "2027-01-05T10:00:00Z", endDateTime: "2027-01-06T10:00:00Z"
+  }));
+  const presaleCell = mapEvent("shakira", "Shakira", { id: "vv1", sales: { presales: manyPresales } }).row.presales;
+  assert("candidate carries presale name, start and end only",
+    JSON.parse(presaleCell).length === 12 && Object.keys(JSON.parse(presaleCell)[0]).join() === "name,start,end");
+  assert("csv keeps a long presales list whole",
+    toCsv([{ presales: presaleCell }]).includes(presaleCell.replace(/"/g, '""')));
   const mappedIdentity = mapEvent("shakira", "Shakira", {
     id: "vv1AAZkOVGkdF4IwR",
     url: "https://www.ticketmaster.com/shakira/event/09006474C856CC9E",

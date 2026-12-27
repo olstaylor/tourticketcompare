@@ -294,7 +294,7 @@ function classifyCandidateLink(row, confidenceBySlug) {
 // publish. An unreadable cell yields none; the nightly sync then fills them in.
 function rowPresales(row, now) {
   try {
-    return normalizePresaleWindows(JSON.parse(clean(row.presales) || "[]"), now);
+    return normalizePresaleWindows(JSON.parse(String(row.presales || "[]")), now);
   } catch {
     return [];
   }

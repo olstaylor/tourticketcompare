@@ -20,6 +20,7 @@
 
 import { MIN_PLAUSIBLE_LISTED_PRICE } from "./api/shows.js";
 import { keepNonSpikeSql } from "./_price-outliers.js";
+import { pickLowestListed } from "./_price-wording.js";
 
 // A range over fewer tracked days is a couple of readings, not a span.
 export const PRICE_RANGE_MIN_DAYS = 7;
@@ -259,10 +260,21 @@ export function deriveEventPriceRange(lanes, series) {
  * line never moves just because a site appeared or dropped out. Needs two or
  * more sites in the currency and at least PRICE_RANGE_MIN_DAYS such days.
  * Nothing is converted; each point names the site that set it.
+ *
+ * Which site is lowest on a day is decided by pickLowestListed, the same rule
+ * as the price at the top of the page, so StubHub's before-fee price is not
+ * named under a seller whose price includes fees. A day with no seller that can
+ * be named safely has no point.
+ *
+ * `live` is the lane the page itself names as lowest right now. It is the last
+ * point of the line, so the chart's "Now" is always the page's own figure. With
+ * no such lane, or one that is not among the charted sites, there is no line.
  * @param {PriceRangeSite[]} sites
- * @returns {null|{name: string, currency: string, points: Array<{day: string, price: number, by: string}>, sites: string[], days: number, low: number, high: number, firstDay: string, lastDay: string}}
+ * @param {{provider: string, price: number, currency: string, fetchedAt: string}|null} [live]
+ *   omit for the recorded days alone
+ * @returns {null|{name: string, currency: string, points: Array<{day: string, price: number, by: string, provider: string}>, sites: string[], days: number, low: number, high: number, firstDay: string, lastDay: string}}
  */
-export function deriveLowestAcrossSites(sites) {
+export function deriveLowestAcrossSites(sites, live) {
   const list = Array.isArray(sites) ? sites.filter((site) => site && Array.isArray(site.points) && site.points.length) : [];
   const byCurrency = new Map();
   for (const site of list) {
@@ -277,15 +289,23 @@ export function deriveLowestAcrossSites(sites) {
   for (const site of group) {
     for (const point of site.points) {
       if (!perDay.has(point.day)) perDay.set(point.day, []);
-      perDay.get(point.day).push({ by: site.name, price: point.price });
+      perDay.get(point.day).push({ by: site.name, provider: site.provider, price: point.price });
     }
   }
   const points = [];
   for (const day of [...perDay.keys()].sort()) {
     const entries = perDay.get(day);
     if (entries.length !== group.length) continue;
-    const best = entries.reduce((a, b) => (b.price < a.price ? b : a));
-    points.push({ day, price: best.price, by: best.by });
+    const best = pickLowestListed(entries);
+    if (best) points.push({ day, price: best.price, by: best.by, provider: best.provider });
+  }
+  if (live !== undefined) {
+    const site = group.find((candidate) => candidate.provider === live?.provider);
+    const price = Number(live?.price);
+    const day = String(live?.fetchedAt || "").slice(0, 10);
+    if (!site || !Number.isFinite(price) || String(live?.currency || "").toUpperCase() !== currency || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return null;
+    while (points.length && points[points.length - 1].day >= day) points.pop();
+    points.push({ day, price, by: site.name, provider: site.provider });
   }
   if (points.length < PRICE_RANGE_MIN_DAYS) return null;
   const prices = points.map((point) => point.price);

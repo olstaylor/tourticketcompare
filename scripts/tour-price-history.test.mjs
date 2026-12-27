@@ -129,5 +129,29 @@ console.log("tour-price-history tests passed");
   assert.equal(deriveLowestAcrossSites([a, mk("Site D", "USD", [1, 1, 1], 6)]), null);
   assert.equal(deriveLowestAcrossSites([a, mk("Site E", "GBP", [1, 1, 1, 1, 1, 1, 1, 1])]), null);
   assert.equal(deriveLowestAcrossSites([a]), null);
+
+  // The page's own lowest rule decides each day (Harry Styles, Pasadena, 27 Dec
+  // 2026: the page named TicketNetwork at 102.35 while the chart said 96.87,
+  // StubHub's price before fees).
+  const lane = (provider, name, prices) => ({ ...mk(name, "USD", prices), provider });
+  const flat = (price) => Array(8).fill(price);
+  const stubhub = lane("stubhub-international", "StubHub International", flat(96.87));
+  const ticketnetwork = lane("ticketnetwork", "TicketNetwork", flat(102.35));
+  const pasadena = deriveLowestAcrossSites([stubhub, ticketnetwork]);
+  assert.deepEqual([pasadena.points.at(-1).price, pasadena.points.at(-1).by], [102.35, "TicketNetwork"], "a before-fee price is not named under one that includes fees");
+  assert(pasadena.points.every((point) => point.price === 102.35), "the uplifted StubHub figure never becomes a charted price");
+  const cheapStubhub = deriveLowestAcrossSites([lane("stubhub-international", "StubHub International", flat(60)), ticketnetwork]);
+  assert.deepEqual([cheapStubhub.points[0].price, cheapStubhub.points[0].provider], [60, "stubhub-international"], "StubHub is still named when it is lowest with fees allowed for");
+  // A seller whose fees are unknown cannot be named against StubHub: no points.
+  assert.equal(deriveLowestAcrossSites([stubhub, lane("ticket-liquidator", "Ticket Liquidator", flat(97))]), null);
+
+  // The page's current lowest is the last point, replacing that day's record.
+  const live = { provider: "ticketnetwork", price: 99, currency: "USD", fetchedAt: "2026-08-08T20:00:00Z" };
+  const anchored = deriveLowestAcrossSites([stubhub, ticketnetwork], live);
+  assert.deepEqual([anchored.points.length, anchored.points.at(-1).price, anchored.lastDay], [8, 99, "2026-08-08"]);
+  assert.equal(deriveLowestAcrossSites([stubhub, ticketnetwork], { ...live, fetchedAt: "2026-08-09T01:00:00Z" }).points.length, 9);
+  assert.equal(deriveLowestAcrossSites([stubhub, ticketnetwork], null), null, "no seller named on the page, no line");
+  assert.equal(deriveLowestAcrossSites([stubhub, ticketnetwork], { ...live, provider: "vivid-seats" }), null, "the page's lowest site is not charted, no line");
+  assert.equal(deriveLowestAcrossSites([stubhub, ticketnetwork], { ...live, currency: "GBP" }), null);
   console.log("lowest-across-sites tests passed");
 }

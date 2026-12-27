@@ -293,7 +293,9 @@
       if (points.length < 2) return;
       var block = document.createElement("div");
       block.className = "price-history-provider";
-      appendText(block, "h5", String(series.provider || "Provider"), "price-history-provider-name");
+      // StubHub's listed price is before fees (functions/_price-wording.js).
+      var seller = String(series.provider || "Provider");
+      appendText(block, "h5", /stubhub/i.test(seller) ? seller + " (before fees)" : seller, "price-history-provider-name");
       var first = points[0];
       var last = points[points.length - 1];
       var latest = formatPrice(last.price, series.currency);

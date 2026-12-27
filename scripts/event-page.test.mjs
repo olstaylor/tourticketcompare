@@ -160,6 +160,19 @@ const DAILY_RANGE_ROWS = [
   { event_id: PILOT.id, provider: "ticketnetwork", currency: "USD", low: 190, high: 260, days: 3, first_day: "2026-08-07", last_day: "2026-08-09" }
 ];
 
+// Across-sites chart: StubHub's before-fee price is the smallest number, but it
+// is not the lowest the page may name. One US date, one where StubHub wins with
+// fees allowed for, and one outside the US and Canada.
+const CHART_US = fixtureEvent("fixture-chart-us", "2026-11-23T01:00:00Z");
+const CHART_STUBHUB = fixtureEvent("fixture-chart-stubhub", "2026-11-24T01:00:00Z");
+const CHART_DE = fixtureEvent("fixture-chart-de", "2026-11-25T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+for (const [event, stubhub] of [[CHART_US, 96.87], [CHART_STUBHUB, 60], [CHART_DE, 96.87]]) {
+  for (const [provider, price, source] of [["vivid-seats", 118, "vividseats_impact_marketplace_api"], ["ticketnetwork", 102.35, "ticketnetwork_impact_marketplace_api"], ["stubhub-international", stubhub, "stubhub_international_impact_marketplace_api"]]) {
+    PRICE_ROWS.push(cacheRow(event, provider, price, source));
+    DAILY_RANGE_ROWS.push({ event_id: event.id, provider, currency: "USD", low: price, high: price, days: 40, first_day: "2026-06-01", last_day: "2026-07-16" });
+  }
+}
+
 const queriedIds = [];
 function fakeDb() {
   return {
@@ -717,6 +730,35 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 
   const untoured = deriveEventContext(list, { ...WITH_SALES, tour_name: "" }, { now: NOW_MS, artists: artistsMeta, nonPerformanceMarkers: eventPages.nonPerformanceMarkers });
   assert(untoured.schedule.tourName === "", "a date with no tour name is never given one");
+}
+
+// ─── the across-sites chart agrees with the page's lowest price ─────────────
+
+{
+  const list = [...EVENTS, CHART_US, CHART_STUBHUB, CHART_DE];
+  const lowestOf = (body) => body.match(/lowest listed starting price we have is (.+?), checked/)?.[1];
+  const chartOf = (html) => html.match(/<strong>Lowest across sites<\/strong>[^]*?<\/figure>/)?.[0] || "";
+  const nowOf = (chart) => text(chart.match(/<div><dt>(?:Now|Last check)<\/dt>[^]*?<\/div>/)?.[0] || "");
+
+  const us = await render(pathOf(CHART_US), list);
+  const usBody = text(mainOf(us.html));
+  const usChart = chartOf(us.html);
+  assert(lowestOf(usBody) === "USD 102.35 on TicketNetwork", `the page names TicketNetwork (got ${lowestOf(usBody)})`);
+  assert(/USD 102\.35/.test(nowOf(usChart)) && /TicketNetwork/.test(nowOf(usChart)), `the chart's Now is the same price and site (got ${nowOf(usChart)})`);
+  assert(!usChart.includes("96.87"), "the before-fee price is not charted as the lowest");
+  assert(!/123\.0|76\.2/.test(usBody), "the fee allowance is never shown as a price");
+  assert(usBody.includes("StubHub's price is before fees"), "the chart says StubHub's price is before fees");
+  assert(usBody.includes("StubHub International (before fees): USD 96.87"), "StubHub's own history is labelled before fees");
+  assert(usBody.includes("From USD 96.87 on StubHub International (before fees)"), "so is its line in the price list");
+
+  const stubhub = await render(pathOf(CHART_STUBHUB), list);
+  assert(lowestOf(text(mainOf(stubhub.html))) === "USD 60 on StubHub International (before fees)", "a StubHub win is named, before fees");
+  const stubhubNow = nowOf(chartOf(stubhub.html));
+  assert(/USD 60/.test(stubhubNow) && /StubHub International \(before fees\)/.test(stubhubNow), `and the chart says the same (got ${stubhubNow})`);
+
+  const de = await render(pathOf(CHART_DE), list);
+  assert(de.status === 200 && chartOf(de.html) === "", "outside the US and Canada, Vivid Seats prices are not merged into one line");
+  assert(text(mainOf(de.html)).includes("Vivid Seats: USD 118 to USD 118"), "each site's own history still shows there");
 }
 
 // ─── richer-page pilot ──────────────────────────────────────────────────────

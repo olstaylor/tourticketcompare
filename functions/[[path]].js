@@ -7573,7 +7573,7 @@ function renderServerPriceNotes(ctaSpecs, pricesChecked = false, show = null) {
   // sellers' ages differ from it.
   const lowSpec = lowestListedSpec(ctaSpecs, show);
   const checkedOnce = lowSpec && checkAgeRange(fetchedAts) === relativeCheckAge(lowSpec.lane.fetchedAt);
-  const checkedHtml = checkedOnce ? "" : `<p class="disclosure-note">Checked ${checkedText}</p>`;
+  const checkedHtml = checkedOnce ? "" : `<p class="disclosure-note">Checked ${checkedText}.</p>`;
   const notesHtml = `${checkedHtml}${currencyNote}${vividNote}${stubhubNote}`;
   return notesHtml ? `<div class="provider-cta-notes">${notesHtml}</div>` : "";
 }
@@ -10291,7 +10291,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261226a" defer></script>',
+    '<script src="/app.js?v=20261227a" defer></script>',
     '<script src="/shell.js?v=20261222c" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed
@@ -10349,8 +10349,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261223b" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261223b" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261227a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261227a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

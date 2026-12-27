@@ -411,6 +411,13 @@ export const TRUST_ROUTES = {
     breadcrumb: [{ name: "Contact", path: "/contact" }],
     lastmod: "2026-10-23"
   },
+  "/ai-assistants": {
+    title: "Tour Ticket Compare in AI assistants",
+    description: "How to set up the Tour Ticket Compare ticket price lookup in Claude or ChatGPT, what it returns and where to get help.",
+    indexable: false,
+    breadcrumb: [{ name: "AI assistants", path: "/ai-assistants" }],
+    lastmod: "2026-12-27"
+  },
   "/press": {
     title: "Press | Tour Ticket Compare",
     description:

@@ -1,6 +1,6 @@
 // Presentation for long-form pages. Ticket boards retain their own layout.
 const READING_PATHS = new Set([
-  "/about", "/about/ollie-taylor", "/how-it-works", "/contact", "/press",
+  "/about", "/about/ollie-taylor", "/how-it-works", "/contact", "/press", "/ai-assistants",
   "/editorial-policy", "/affiliate-disclosure", "/privacy", "/terms"
 ]);
 

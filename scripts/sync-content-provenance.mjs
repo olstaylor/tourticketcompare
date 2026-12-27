@@ -164,7 +164,8 @@ const RENDER_SPECS = {
   // to AUTHOR_BIO still advances this page's date.
   '/about/ollie-taylor': { block: 'if (route.path === AUTHOR_PATH) {' },
   '/editorial-policy': { block: 'if (route.path === "/editorial-policy") {' },
-  '/press': { block: 'if (route.path === "/press") {' }
+  '/press': { block: 'if (route.path === "/press") {' },
+  '/ai-assistants': { block: 'if (route.path === "/ai-assistants") {' }
 };
 
 // Provenance fields are *about* the copy, never part of it. See the header note.

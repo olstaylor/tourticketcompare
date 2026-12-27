@@ -40,7 +40,7 @@
 // figures from the answer table would be inconsistent as well as unhelpful.
 
 import { eventLifecycleHeld } from "./_route-indexability.js";
-import { pickLowestListed } from "./_price-wording.js";
+import { pickLowestListed, vividNonUsBasis } from "./_price-wording.js";
 
 /**
  * @typedef {Object} CityPriceLane
@@ -65,6 +65,8 @@ import { pickLowestListed } from "./_price-wording.js";
  * @property {CityPriceLane|null} claim   The lane that may be called the lowest once
  *   StubHub's before-fee price is allowed for (pickLowestListed); null when no seller
  *   can be named safely. Equals `lowest` when StubHub is not priced on the row.
+ * @property {CityPriceLane[]} comparable The lanes `lowest` and `claim` were picked from:
+ *   `lanes`, less Vivid Seats where `leaveOutVividNonUs` applied.
  * @property {number} comparedCount       lanes.length.
  * @property {boolean} checked            Did the server query this show's lanes?
  */
@@ -83,11 +85,16 @@ import { pickLowestListed } from "./_price-wording.js";
  * rather than report an absence it never established — the same distinction
  * `pricesWereChecked` draws for the CTA notes on a show card.
  *
+ * `leaveOutVividNonUs` applies the show card's rule to `lowest` and `claim`:
+ * outside the US and Canada a Vivid Seats price is not named lowest against
+ * other sellers (VIVID_NON_US_NOTE, owner-approved 2026-12-01). It stays in
+ * `lanes`, and is still named when it is the only priced seller.
+ *
  * @param {any[]} shows Enriched shows for one artist in one city, any order.
- * @param {{ ctaSpecsFor: (show: any) => any[], wasChecked?: (show: any) => boolean }} options
+ * @param {{ ctaSpecsFor: (show: any) => any[], wasChecked?: (show: any) => boolean, leaveOutVividNonUs?: boolean }} options
  * @returns {{ rows: CityPriceRow[], pricedRowCount: number, currency: string }}
  */
-export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked } = /** @type {any} */ ({})) {
+export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked, leaveOutVividNonUs = false } = /** @type {any} */ ({})) {
   if (typeof ctaSpecsFor !== "function") return { rows: [], pricedRowCount: 0, currency: "" };
   const checkedFor = typeof wasChecked === "function" ? wasChecked : () => false;
 
@@ -108,6 +115,9 @@ export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked } = /** @t
     // prices rather than presenting an incomparable pair.
     const currencies = [...new Set(lanes.map((lane) => lane.currency))];
     const usable = currencies.length === 1 ? lanes : [];
+    const others = leaveOutVividNonUs && vividNonUsBasis(show.country) ? usable.filter((lane) => lane.provider !== "vivid-seats") : usable;
+    const comparable = others.length ? others : usable;
+    const claim = pickLowestListed(comparable);
 
     rows.push({
       showId,
@@ -118,13 +128,14 @@ export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked } = /** @t
       currency: usable.length ? usable[0].currency : "",
       lanes: usable,
       // The same-event lowest, which is the comparison the provider grants
-      // cover. `usable` is in ascending price order, so this is its head.
+      // cover. `comparable` is in ascending price order, so this is its head.
       // StubHub's price is before fees (14-day test from 2026-12-21), so the
       // lane named lowest is the one pickLowestListed allows. It is always one
       // of `usable` (so "other sites" still excludes exactly this lane); when
-      // no seller can be named safely, it falls back to the head of `usable`.
-      lowest: usable.length ? (pickLowestListed(usable) || usable[0]) : null,
-      claim: usable.length ? pickLowestListed(usable) : null,
+      // no seller can be named safely, it falls back to the head of `comparable`.
+      lowest: claim || comparable[0] || null,
+      claim,
+      comparable,
       comparedCount: usable.length,
       checked: Boolean(checkedFor(show))
     });

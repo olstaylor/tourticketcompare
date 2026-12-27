@@ -153696,7 +153696,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-waukee-vibrant-music-hall-1-23-2027/production/7564243",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-waukee-iowa-01-23-2027/event/2100652ACF9E5751",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -153749,11 +153749,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268807",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268807/Dylan-Scott-tickets-Sat-Jan-23-2027-Vibrant-Music-Hall",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T15:00:00Z",
-        "end": "2026-12-27T04:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-09-25T15:00:00Z",
@@ -196752,7 +196747,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-tucson-linda-ronstadt-music-hall-2-13-2027--concerts-world-music/production/7593512",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-tucson-arizona-02-13-2027/event/1900652E81BD370C",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -196807,14 +196802,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T17:00:00Z",
-        "end": "2026-12-27T05:00:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-atlanta-vvg1zz_k5zjmuk",
@@ -196832,7 +196820,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-atlanta-cobb-energy-performing-arts-centre-2-25-2027--concerts-world-music/production/7593526",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-atlanta-georgia-02-25-2027/event/0E006532C09AE346",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -196884,14 +196872,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8289131",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8289131/Flans-tickets-Thu-Feb-25-2027-Cobb-Energy-Performing-Arts-Centre",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Holiday Special Offer",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2026-12-27T03:00:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-charlotte-g5evz_3xf-_ej",
@@ -197405,7 +197386,7 @@
     "vividseats_url": "https://www.vividseats.com/flans-tickets-mcallen-mcallen-performing-arts-center-5-30-2027--concerts-world-music/production/7593630",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/flans-40-sin-control-tour-mcallen-texas-05-30-2027/event/3A00652F75893EB2",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -197460,14 +197441,7 @@
     "organizer_names": [
       "CMN - CARDENAS MARKETING NETWORK"
     ],
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "HOLIDAY",
-        "start": "2026-12-24T16:00:00Z",
-        "end": "2026-12-27T04:00:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-flans-2027-san-jose-g5vyz_k6lhlxq",
@@ -208121,7 +208095,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-pittsburgh-ppg-paints-arena-2-6-2027/production/7678917",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-pittsburgh-pennsylvania-02-06-2027/event/16006545A37251D0",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -208181,11 +208155,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8314930",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8314930/Nickelback-tickets-Sat-Feb-6-2027-PPG-Paints-Arena",
     "presales": [
-      {
-        "name": "Verizon Shine Select Seats",
-        "start": "2026-10-16T14:00:00Z",
-        "end": "2026-12-27T03:00:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-10-16T14:00:00Z",
@@ -252643,7 +252612,7 @@
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-1-2-2027/production/7411804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-01-02-2027/event/170064FFDB4A8CF3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -252707,13 +252676,6 @@
     "ticketmaster_discovery_event_id": "17AYv0G62Th3ISS",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Vibee VIP Concert Experience Onsale",
-        "start": "2026-08-21T17:00:00Z",
-        "end": "2026-12-27T06:00:00Z"
-      }
-    ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8194447/Backstreet-Boys-tickets-Sat-Jan-2-2027-Sphere",
     "stubhub_international_url": "https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-2-2027/event/107484117",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8194447",
@@ -465582,7 +465544,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -465640,11 +465602,6 @@
         "name": "Platinum Onsale",
         "start": "2026-11-05T18:00:00Z",
         "end": "2027-04-03T05:00:00Z"
-      },
-      {
-        "name": "Christmas Sale",
-        "start": "2026-12-24T18:00:00Z",
-        "end": "2026-12-27T06:00:00Z"
       }
     ]
   },
@@ -466815,7 +466772,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-y-joy-el-amor-de-rosemont-illinois-05-07-2027/event/0400655CC003A66D",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -466867,14 +466824,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8357186",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8357186/Jesse-Joy-tickets-Fri-May-7-2027-Rosemont-Theatre",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "CHRISTMAS SALE PAIRS OF 2",
-        "start": "2026-12-24T16:00:00Z",
-        "end": "2026-12-27T05:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-jesse-joy-2027-charlotte-g5evz_4mvou5r",
@@ -467033,7 +466983,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467085,14 +467035,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356170",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8356170/Jesse-Joy-tickets-Sun-May-30-2027-United-Palace-Theatre",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Christmas Sale",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2026-12-27T04:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-jesse-joy-2027-elizabeth-k7vgf_p2orw7r",
@@ -467110,7 +467053,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467146,14 +467089,7 @@
     "ticketmaster_discovery_event_id": "k7vGF_p2ORW7R",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Christmas Sale",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2026-12-27T04:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-jesse-joy-2027-albuquerque-g5vzz_p3wvszt",
@@ -467171,7 +467107,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-albuquerque-new-mexico-09-09-2027/event/1E006564B2073E29",
-    "last_verified_at": "2026-12-22",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -467207,14 +467143,7 @@
     "ticketmaster_discovery_event_id": "G5vzZ_p3wvSzt",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Ballads/Romantic",
-    "presales": [
-      {
-        "name": "Christmas Sale",
-        "start": "2026-12-24T17:00:00Z",
-        "end": "2026-12-27T06:59:00Z"
-      }
-    ]
+    "genre": "Ballads/Romantic"
   },
   {
     "id": "tm-jesse-joy-2027-ciudad-de-mexico-g5dvz_p9gcy-m",
@@ -483893,7 +483822,7 @@
     "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-bangor-maine-savings-amphitheater-8-14-2027/production/7962762",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-bangor-maine-08-14-2027/event/01006581D7BCE32C",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -483959,6 +483888,11 @@
         "name": "VIP Packages Onsale",
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-04T21:00:00Z"
+      },
+      {
+        "name": "Premium Seat Club Access",
+        "start": "2026-12-28T08:00:00Z",
+        "end": "2027-08-13T02:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399993",
@@ -507754,7 +507688,7 @@
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-30-2026--concerts-rock/production/7588305",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-30-2026/event/2D006531FC93A231",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507797,7 +507731,12 @@
     "ticketmaster_discovery_event_id": "G5eVZ_K6H0BFs",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277126"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277126",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa",
@@ -507815,7 +507754,7 @@
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-charlotte-bojangles-coliseum-12-31-2026--concerts-rock/production/7588307",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-charlotte-north-carolina-12-31-2026/event/2D006531FC96A249",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507858,7 +507797,12 @@
     "ticketmaster_discovery_event_id": "G5eVZ_K6HPnaa",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277127"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8277127",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_plljegq",
@@ -507876,7 +507820,7 @@
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-11-2027--concerts-rock/production/7835659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507919,7 +507863,12 @@
     "ticketmaster_discovery_event_id": "G5viZ_pLLJeGQ",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362661"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362661",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Rock"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_pllexuf",
@@ -507937,7 +507886,7 @@
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-12-2027--concerts-rock/production/7835661",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-12-2027/event/1B006567DF9E2348",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -507980,7 +507929,12 @@
     "ticketmaster_discovery_event_id": "G5viZ_pLLExuF",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362663"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362663",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Rock"
   },
   {
     "id": "tm-widespread-panic-2027-nashville-g5viz_pllixui",
@@ -507998,7 +507952,7 @@
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-13-2027--concerts-rock/production/7835663",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-13-2027/event/1B006567DFA2236C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -508041,7 +507995,12 @@
     "ticketmaster_discovery_event_id": "G5viZ_pLLIxui",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362665"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8362665",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 4,
+    "genre": "Rock"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae",
@@ -508059,7 +508018,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -508102,7 +508061,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ae",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407682"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407682",
+    "genre": "Blues"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj",
@@ -508120,7 +508080,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -508163,7 +508123,8 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUPJ",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407683"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407683",
+    "genre": "Blues"
   },
   {
     "id": "tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak",
@@ -508181,7 +508142,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-27",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -508224,6 +508185,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Ak",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407684"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407684",
+    "genre": "Blues"
   }
 ]

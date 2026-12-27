@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8332980",
+        "url": "https://www.ticketnetwork.com/en/p/8332980",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980"
   },
   {
     "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
@@ -99,10 +107,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8344176",
+        "url": "https://www.ticketnetwork.com/en/p/8344176",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4bGkdkCau6",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176"
   }
 ]

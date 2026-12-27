@@ -612,6 +612,25 @@ def pending_public_onsale(tm_event, status_code, now_iso):
     return raw if start > now else ""
 
 
+def presale_windows(tm_event):
+    """Discovery's own presale list reduced to name, start and end. The rest of
+    a window (description, URL) can carry an access code, so it never leaves
+    here; which windows are fit to store is decided once, by
+    normalizePresaleWindows in functions/_presales.js, at the event writer."""
+    windows = (tm_event.get("sales") or {}).get("presales")
+    if not isinstance(windows, list):
+        return []
+    return [
+        {
+            "name": str(window.get("name") or "").strip(),
+            "start": str(window.get("startDateTime") or "").strip(),
+            "end": str(window.get("endDateTime") or "").strip(),
+        }
+        for window in windows
+        if isinstance(window, dict)
+    ]
+
+
 def classify_event(tm_event, *, attraction_id, allowed_hosts, existing_event_ids,
                    existing_venue_keys, batch_venue_keys, now_iso,
                    tombstoned_event_ids=frozenset(), tombstoned_venue_keys=frozenset(),
@@ -828,6 +847,7 @@ def classify_event(tm_event, *, attraction_id, allowed_hosts, existing_event_ids
         # Set only for an offsale date with a future public on-sale; the page
         # shows it without a ticket button until then.
         "public_onsale_at": public_onsale_at,
+        "presales": presale_windows(tm_event),
         "disposition": "withheld" if reasons else "proposed",
         "withheld_reasons": reasons,
         # Same order as withheld_reasons; stable across wording changes.
@@ -1545,6 +1565,12 @@ def self_test():
         make_event(dates={**offsale, "status": {"code": "postponed"}}, sales={"public": {"startDateTime": "2026-07-01T09:00:00Z"}})))
     check("pending public on-sale is carried verbatim", pending_public_onsale(
         {"sales": {"public": {"startDateTime": "2026-07-01T09:00:00Z"}}}, "offsale", "2026-06-10T00:00:00Z") == "2026-07-01T09:00:00Z")
+    presale_row = classify(make_event(sales={"presales": [
+        {"name": "Artist Presale", "startDateTime": "2026-06-20T14:00:00Z", "endDateTime": "2026-06-21T03:00:00Z",
+         "description": "Use code SECRET", "url": "https://example.com/p"}, "junk"]}))
+    check("presale windows carry name, start and end only", presale_row["presales"] == [
+        {"name": "Artist Presale", "start": "2026-06-20T14:00:00Z", "end": "2026-06-21T03:00:00Z"}])
+    check("a listing without presales carries none", classify(make_event())["presales"] == [])
     check("date-only listing emits date_only_datetime", "date_only_datetime" in codes_for(
         make_event(dates={"start": {"localDate": "2027-06-01"}, "status": {"code": "onsale"}})))
     check("missing venue emits missing_venue", "missing_venue" in codes_for(no_venue))

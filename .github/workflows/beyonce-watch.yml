@@ -1,7 +1,7 @@
 name: Beyoncé dates watch
 
 # Launch backstop (coordinator request 2026-12-01). The only scheduled Ticketmaster
-# new-shows pass is 02:40 UTC, so a first Beyoncé announcement could wait about a
+# new-shows pass is 11:20 UTC, so a first Beyoncé announcement could wait about a
 # day. This asks Ticketmaster Discovery ONE question every 30 minutes (does her
 # verified attraction ID list any upcoming event?) and, only while her event file
 # is still empty, dispatches `Ticketmaster new shows PR` for her alone in
@@ -11,7 +11,7 @@ name: Beyoncé dates watch
 # It costs one Discovery call per run and none once her dates are in the repo.
 # It stands down when a new-shows run was dispatched in the last 6 hours or is
 # in flight, so a withheld row cannot cause a dispatch loop. Delete this file
-# once her tour is on the site, or when the 02:40 pass is enough.
+# once her tour is on the site, or when the daily pass is enough.
 
 on:
   schedule:

@@ -576,12 +576,31 @@ async function loadBlogContent(env) {
   return loadJsonAsset(env, "/data/blog-content.json", (data) => data && typeof data === "object", { posts: [], tags: [] });
 }
 
-// The day the nightly sync last confirmed this event's date and venue against
-// Ticketmaster (scripts/lib/tm-check-record.mjs), or "" when there is none.
-async function loadTmCheckedOn(env, eventId) {
+// Event id -> the day the nightly sync last confirmed that date and venue
+// against Ticketmaster (scripts/lib/tm-check-record.mjs).
+async function loadTmChecks(env) {
   const record = await loadJsonAsset(env, "/data/event-tm-checks.json", (data) => Boolean(data?.dates), null);
-  const found = Object.entries(record?.dates || {}).find(([, ids]) => Array.isArray(ids) && ids.includes(eventId));
-  return found ? found[0] : "";
+  const checks = new Map();
+  for (const [day, ids] of Object.entries(record?.dates || {})) {
+    for (const id of Array.isArray(ids) ? ids : []) checks.set(id, day);
+  }
+  return checks;
+}
+
+// The "dates last checked" day for a page listing several shows: each show
+// counts from the later of its nightly check and its own verification date,
+// and the page takes the oldest, so the line is true of every show on it. ""
+// (no line) when any show has neither.
+function oldestCheckDay(shows, events, checks) {
+  const verified = new Map((events || []).map((event) => [String(event?.id || ""), String(event?.last_verified_at || "").slice(0, 10)]));
+  const days = (shows || []).map((show) => {
+    const id = String(show?.id || "");
+    const own = verified.get(id) || "";
+    const nightly = checks.get(id) || "";
+    return nightly > own ? nightly : own;
+  });
+  if (!days.length || days.some((day) => !/^\d{4}-\d{2}-\d{2}$/.test(day))) return "";
+  return days.sort()[0];
 }
 
 async function loadJsonAsset(env, path, isValid, fallback) {
@@ -3757,8 +3776,8 @@ function artistCityFaqEntries(artist, artistCity) {
       : []),
     [
       `How current is this ${artist.name} ${artistCity.city} page?`,
-      artistCity.lastmod
-        ? `The show dates on this page were last confirmed on ${formatVerificationDate(artistCity.lastmod)}. That is separate from prices, which show when each one was checked. Past dates come off the page automatically.`
+      artistCity.datesCheckedOn
+        ? `The show dates on this page were last confirmed on ${formatVerificationDate(artistCity.datesCheckedOn)}. That is separate from prices, which show when each one was checked. Past dates come off the page automatically.`
         : "Past dates come off the page automatically."
     ]
   ];
@@ -4513,9 +4532,9 @@ function renderPriceGuideBody(route, events, env) {
       range ? ` (${range})` : ""
     }. These are resale listings, not face value.`
   )}</p>${
-    // Visible counterpart of the WebPage dateModified (guide.lastmod): same date, same meaning.
-    guide.lastmod && formatVerificationDate(guide.lastmod)
-      ? `<p class="muted">Event dates last checked ${escapeHtml(formatVerificationDate(guide.lastmod))}. Each price shows when it was captured.</p>`
+    // Not the WebPage dateModified (guide.lastmod): a check does not change the page.
+    formatVerificationDate(route.datesCheckedOn)
+      ? `<p class="muted">Event dates last checked ${escapeHtml(formatVerificationDate(route.datesCheckedOn))}. Each price shows when it was captured.</p>`
       : ""
   }<div class="action-row">${anchor(`Compare ${artist.name} tickets`, artistHref, "button button-primary")}${anchor(
     "See prices by date",
@@ -4640,7 +4659,7 @@ function artistCityShowIdSet(artistCity) {
 // render the unabridged variant; the compressed one is covered by
 // scripts/artist-city-prices.test.mjs.
 function renderArtistCityAnswerSummary(artist, artistCity, { datesTabled = false } = {}) {
-  const checked = formatVerificationDate(artistCity.lastmod);
+  const checked = formatVerificationDate(artistCity.datesCheckedOn);
   const runNote = artistCity.multiNightSameVenue
     ? ` This is a multi-night run at the same venue.`
     : "";
@@ -11062,8 +11081,16 @@ async function renderRequest(context) {
   if (priceWeekSeries.size) renderRoute = { ...renderRoute, priceWeekSeries };
   if (eventPriceRange.size) renderRoute = { ...renderRoute, eventPriceRange };
   if (route.type === "event") {
-    const tmCheckedOn = await loadTmCheckedOn(env, String(route.event?.id || ""));
+    const tmCheckedOn = (await loadTmChecks(env)).get(String(route.event?.id || ""));
     if (tmCheckedOn) renderRoute = { ...renderRoute, tmCheckedOn };
+  }
+  if (route.type === "price-guide" && route.guide) {
+    const datesCheckedOn = oldestCheckDay(route.guide.shows, events, await loadTmChecks(env));
+    renderRoute = { ...renderRoute, datesCheckedOn };
+  }
+  if (route.type === "artist-city" && route.artistCity) {
+    const datesCheckedOn = oldestCheckDay(route.artistCity.shows, events, await loadTmChecks(env));
+    renderRoute = { ...renderRoute, artistCity: { ...route.artistCity, datesCheckedOn } };
   }
   if (tourPriceHistory.size) renderRoute = { ...renderRoute, tourPriceHistory };
   if (finalListedPrices.size) renderRoute = { ...renderRoute, finalListedPrices };

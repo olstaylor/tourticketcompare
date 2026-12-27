@@ -876,11 +876,16 @@ async function discoverCandidates({ markets, apiKey, pagesPerCity, delayMs, scan
 
 /**
  * Move just-announced forecast rows to the front of an auto-promote names
- * file, ahead of the SeatGeek demand names merged before them. Requests and
- * watchlist acts are merged after this and still go first.
+ * file, ahead of every name merged before them. A name already in the file keeps
+ * its own line, so an owner request keeps its "requested" mark.
  */
 export function freshFirst(rows, existingText) {
   const key = (name) => String(name || "").toLowerCase().replace(/\s+/g, " ").trim();
+  const listed = new Map();
+  for (const line of String(existingText || "").split("\n")) {
+    const k = key(line.split("\t")[0]);
+    if (k && !listed.has(k)) listed.set(k, line.trim());
+  }
   const lines = (rows || [])
     .filter(
       (row) =>
@@ -888,7 +893,7 @@ export function freshFirst(rows, existingText) {
         (row.just_announced_demand || 0) >= FRESH_FIRST_MIN_SCORE
     )
     .slice(0, FRESH_FIRST_MAX)
-    .map((row) => `${row.name}\t${row.ticketmaster_attraction_id || ""}`);
+    .map((row) => listed.get(key(row.name)) || `${row.name}\t${row.ticketmaster_attraction_id || ""}`);
   const seen = new Set(lines.map((line) => key(line.split("\t")[0])));
   for (const line of String(existingText || "").split("\n")) {
     const trimmed = line.trim();
@@ -1644,6 +1649,11 @@ async function runSelfTest() {
       ],
       "Demand Act\t\nNew Tour\tK1\nTheatre Tour\tK3\nOld Coverage\tK2\n"
     ) === "New Tour\tK1\nDemand Act\nTheatre Tour\tK3\nOld Coverage\tK2\n"
+  );
+  assert(
+    "fresh-first keeps an owner request's mark",
+    freshFirst([{ name: "New Tour", ticketmaster_attraction_id: "K1", just_announced_shows: 5, just_announced_demand: 6 }],
+      "Other\t\trequested\nNew Tour\t\trequested\n") === "New Tour\t\trequested\nOther\t\trequested\n"
   );
   assert(
     "venue tiers read room size off the name",

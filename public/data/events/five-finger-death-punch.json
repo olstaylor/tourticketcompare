@@ -1647,7 +1647,7 @@
         "event_id": "7987816",
         "url": "https://www.ticketliquidator.com/tickets/7987816/Five-Finger-Death-Punch-tickets-Sat-Jan-16-2027-AO-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -1730,7 +1730,7 @@
         "event_id": "8090419",
         "url": "https://www.ticketliquidator.com/tickets/8090419/Five-Finger-Death-Punch-tickets-Fri-Jan-22-2027-bp-pulse-LIVE",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -1873,6 +1873,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8428252",
+        "url": "https://www.ticketliquidator.com/tickets/8428252/Five-Finger-Death-Punch-tickets-Fri-Jan-29-2027-Atlas-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZQpZ1k-o8Yj_",
@@ -1883,7 +1890,8 @@
       "Live Nation sp. z o.o."
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8428252"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8428252",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8428252/Five-Finger-Death-Punch-tickets-Fri-Jan-29-2027-Atlas-Arena"
   },
   {
     "id": "tm-five-finger-death-punch-2027-forest-brussels-z698xzg2z1asr3q7",
@@ -2001,7 +2009,7 @@
         "event_id": "8353347",
         "url": "https://www.ticketliquidator.com/tickets/8353347/Five-Finger-Death-Punch-tickets-Tue-Jan-19-2027-3Arena-Dublin",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -2153,7 +2161,7 @@
         "event_id": "8090424",
         "url": "https://www.ticketliquidator.com/tickets/8090424/Five-Finger-Death-Punch-tickets-Sun-Jan-17-2027-OVO-Hydro",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -2294,7 +2302,7 @@
         "event_id": "8090423",
         "url": "https://www.ticketliquidator.com/tickets/8090423/Five-Finger-Death-Punch-tickets-Fri-Feb-19-2027-Unity-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -2367,7 +2375,7 @@
         "event_id": "8090422",
         "url": "https://www.ticketliquidator.com/tickets/8090422/Five-Finger-Death-Punch-tickets-Mon-Feb-22-2027-Veikkaus-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {

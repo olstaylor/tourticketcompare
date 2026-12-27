@@ -421,7 +421,7 @@
         "event_id": "8337023",
         "url": "https://www.ticketliquidator.com/tickets/8337023/Interpol-tickets-Fri-Mar-19-2027-Payne-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -509,7 +509,7 @@
         "event_id": "8337024",
         "url": "https://www.ticketliquidator.com/tickets/8337024/Interpol-tickets-Mon-Mar-22-2027-Satellite-Music-Hall",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -583,7 +583,7 @@
         "event_id": "8337025",
         "url": "https://www.ticketliquidator.com/tickets/8337025/Interpol-tickets-Tue-Mar-23-2027-Thomas-Wolfe-Auditorium-at-Harrahs-Cherokee-Center",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -663,7 +663,7 @@
         "event_id": "8337026",
         "url": "https://www.ticketliquidator.com/tickets/8337026/Interpol-tickets-Wed-Mar-24-2027-The-Anthem-DC",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -742,7 +742,7 @@
         "event_id": "8337027",
         "url": "https://www.ticketliquidator.com/tickets/8337027/Interpol-tickets-Fri-Mar-26-2027-The-Met-Presented-by-Highmark",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -823,7 +823,7 @@
         "event_id": "8338176",
         "url": "https://www.ticketliquidator.com/tickets/8338176/Interpol-tickets-Sat-Mar-20-2027-The-Bomb-Factory",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -893,7 +893,7 @@
         "event_id": "8338175",
         "url": "https://www.ticketliquidator.com/tickets/8338175/Interpol-tickets-Thu-Mar-18-2027-The-Espee-St-Paul-Square",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -963,7 +963,7 @@
         "event_id": "8338177",
         "url": "https://www.ticketliquidator.com/tickets/8338177/Interpol-tickets-Sat-Mar-27-2027-Starland-Ballroom",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       }
     },
@@ -1099,7 +1099,7 @@
         "event_id": "8374089",
         "url": "https://www.ticketliquidator.com/tickets/8374089/Interpol-tickets-Fri-May-14-2027-BMO-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-10",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1230,6 +1230,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8424876",
+        "url": "https://www.ticketliquidator.com/tickets/8424876/Interpol-tickets-Sat-May-8-2027-5th-Avenue-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwuEIF",
@@ -1237,7 +1244,8 @@
     "status": "on-sale",
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8424876",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8424876/Interpol-tickets-Sat-May-8-2027-5th-Avenue-Theatre"
   },
   {
     "id": "tm-interpol-2027-vancouver-1aozkpaxe4azeg5",
@@ -1293,6 +1301,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8425707",
+        "url": "https://www.ticketliquidator.com/tickets/8425707/Interpol-tickets-Mon-May-10-2027-Orpheum-Theatre-Vancouver",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1aoZkpaxe4AZeG5",
@@ -1306,7 +1321,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425707"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425707",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8425707/Interpol-tickets-Mon-May-10-2027-Orpheum-Theatre-Vancouver"
   },
   {
     "id": "tm-interpol-2027-reno-1fayvpx_obz7gdvc",
@@ -1362,6 +1378,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8425810",
+        "url": "https://www.ticketliquidator.com/tickets/8425810/Interpol-tickets-Wed-May-12-2027-Grand-Sierra-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1FAYvPx_obZ7GdvC",
@@ -1372,7 +1395,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8425810",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8425810/Interpol-tickets-Wed-May-12-2027-Grand-Sierra-Theatre"
   },
   {
     "id": "tm-interpol-2027-seattle-vvg1hz_biwg9iv",
@@ -1428,6 +1452,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8436718",
+        "url": "https://www.ticketliquidator.com/tickets/8436718/Interpol-tickets-Fri-May-7-2027-5th-Avenue-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_bIwG9Iv",
@@ -1435,6 +1466,7 @@
     "status": "on-sale",
     "ticket_limit": 6,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8436718"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8436718",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8436718/Interpol-tickets-Fri-May-7-2027-5th-Avenue-Theatre"
   }
 ]

@@ -20,7 +20,9 @@ try {
   }
   if (!options['snapshot-at']) throw new Error('--snapshot-at is required; never silently date an old corpus as current');
   const revision = git(['rev-parse', '--verify', '--end-of-options', `${options.revision}^{commit}`]).trim();
-  const committedAt = Date.parse(git(['show', '-s', '--format=%cI', revision]).trim());
+  // log, not show: show diffs a merge commit even with -s, and pairing a removed
+  // file with an added one reads old contents that CI's partial clone lacks.
+  const committedAt = Date.parse(git(['log', '-1', '--format=%cI', revision]).trim());
   if (committedAt > Date.parse(options['snapshot-at'])) throw new Error('Input revision was committed after the requested snapshot');
   const files = ['public/data/events.json', 'public/data/artists.json'].map((file) => {
     const content = git(['show', `${revision}:${file}`]);

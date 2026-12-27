@@ -4,7 +4,7 @@
 // moment a tour appears is seen and the work that follows is listed, not
 // remembered. Report-only: it writes no repository file, publishes nothing and
 // spends no paid run. The issue says what already runs on its own and what
-// still needs a human (the paid blog draft, date-alert send, social post).
+// still needs a human (the paid blog draft, social post).
 //
 // Every detection goes on one rolling digest issue (edited in place, so it
 // does not notify). Artists the owner is watching also get an issue of their
@@ -140,7 +140,7 @@ export function renderIssue(tour, { watch } = {}) {
     "",
     "### Needs a human",
     `- [ ] Article: not yet. The dates are on the artist page, and a new tour has no price history to analyse. After a few weeks, [run Blog article draft](${REPO_URL}/actions/workflows/blog-draft.yml) in \`preview\` (free) with \`which-night:${tour.slug},wait-or-buy:${tour.slug}\` to see whether there is anything worth writing.`,
-    `- [ ] Date alerts: [Run Artist date alerts](${REPO_URL}/actions/workflows/date-alerts.yml), preview first, then send. Needs Resend set up.`,
+    `- [ ] Date alerts send on their own; check the [Artist date alerts run](${REPO_URL}/actions/workflows/date-alerts.yml) is green.`,
     `- [ ] One factual announcement post for socials. Draft below; nothing posts without the owner's approval of the exact text. Post only once the artist page loads with dates and sellers. Filled drafts for every approved account: \`node scripts/launch-drafts.mjs ${tour.slug}\`.`,
     "",
     "  ```text",

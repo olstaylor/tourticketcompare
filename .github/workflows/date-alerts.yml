@@ -1,9 +1,10 @@
 name: Artist date alerts
 
 # Sends the one-off "dates are now listed" email to watchlist signups whose
-# artist now has upcoming dates (scripts/send-date-alerts.mjs). Manual only:
-# there is deliberately no schedule until the owner has reviewed a test send
-# and decided to run it automatically.
+# artist now has upcoming dates (scripts/send-date-alerts.mjs). Sends on its own
+# (owner approved "every artist, from now on", 27 Dec 2026): after a lane that
+# adds new shows, and once a day as a backstop. Each address gets one email per
+# artist, ever (recorded in D1).
 #
 # preview  counts due alerts per artist; sends and writes nothing
 # test     sends one sample to test_to; records nothing
@@ -11,6 +12,11 @@ name: Artist date alerts
 #          one is emailed twice; the log says when more are left, so run it again
 
 on:
+  schedule:
+    - cron: "23 17 * * *"
+  workflow_run:
+    workflows: ["Ticketmaster new shows PR", "Auto-promote artists"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       mode:
@@ -41,10 +47,15 @@ concurrency:
 
 jobs:
   alerts:
+    # A new-shows run can end red after publishing, so only a cancelled one is skipped.
+    if: github.repository == 'olstaylor/tourticketcompare' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          # After a lane run, read what it just merged, not the commit it started on.
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
@@ -63,7 +74,7 @@ jobs:
           ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM || 'Tour Ticket Compare <alerts@tourticketcompare.com>' }}
           ALERT_POSTAL_ADDRESS: ${{ secrets.ALERT_POSTAL_ADDRESS }}
           ALERT_REPLY_TO: ${{ secrets.ALERT_REPLY_TO }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || 'send' }}
           TEST_TO: ${{ inputs.test_to }}
           ARTIST: ${{ inputs.artist }}
           LIMIT: ${{ inputs.limit }}

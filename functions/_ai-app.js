@@ -113,7 +113,7 @@ export function buildAnswer(data, { city, app }) {
     upcomingDates: data.totalDates,
     ...(!data.totalDates ? { message: `No upcoming ${data.artist.name} date is listed.` } : {}),
     ...(city && data.totalDates && !data.matchedDates ? { message: `No upcoming ${data.artist.name} date is listed in ${city}.`, citiesWithDates: data.cities } : {}),
-    ...(data.matchedDates > AI_APP_MAX_DATES ? { message: `Showing ${dates.length} of ${data.matchedDates} dates. Ask with a city to narrow.`, citiesWithDates: data.cities } : {}),
+    ...(data.matchedDates > AI_APP_MAX_DATES ? { message: `Showing ${dates.length} of ${data.matchedDates} dates${city ? ` in ${city}. The rest are on the artist page.` : ". Ask with a city to narrow."}`, citiesWithDates: data.cities } : {}),
     dates,
     allDates: page,
     about: "Recorded starting prices from each ticket site, cached and subject to change. Seats, quantities and fees differ, so they are not like-for-like totals. Tour Ticket Compare is independent and may earn commission if you buy through links on its pages."

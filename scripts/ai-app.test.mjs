@@ -117,6 +117,11 @@ assert.ok(!UNSUPPORTED_CHEAPEST_CLAIM.test(text) && !/cheapest|lowest|best price
 assert.ok(answer.dates.every((d) => d.link.startsWith(`https://tourticketcompare.com/artists/${SLUG}?utm_source=chatgpt&utm_medium=ai_app#show-fixture-ai-`)));
 assert.match((await call({ artist: SLUG }, { query: "?app=evil\"" })).body.result.structuredContent.allDates, /utm_source=ai_app&/);
 
+// With a city already given, a cut-off list does not ask for one again.
+assert.match(answer.message, /Ask with a city to narrow\.$/);
+const many = (await call({ artist: SLUG, city: "Chicago" })).body.result.structuredContent;
+assert.match(many.message, /dates in Chicago\. The rest are on the artist page\.$/);
+
 // A city narrows the read to that city's dates.
 queries.length = 0;
 const boston = (await call({ artist: SLUG, city: "boston" })).body.result.structuredContent;

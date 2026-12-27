@@ -14,6 +14,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
+import { normalizePresaleWindows } from "../functions/_presales.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -288,7 +289,18 @@ function classifyCandidateLink(row, confidenceBySlug) {
   return "machine_high_confidence";
 }
 
-function buildEvent(row, verificationStatus = "needs_recheck") {
+// Presale windows from the candidate row's JSON cell, through the same filter as
+// the nightly field-sync, so a new show states its presale times from its first
+// publish. An unreadable cell yields none; the nightly sync then fills them in.
+function rowPresales(row, now) {
+  try {
+    return normalizePresaleWindows(JSON.parse(clean(row.presales) || "[]"), now);
+  } catch {
+    return [];
+  }
+}
+
+function buildEvent(row, verificationStatus = "needs_recheck", now = Date.now()) {
   const tmUrl = clean(row.ticketmaster_url);
   const tmEventId = clean(row.ticketmaster_event_id);
   const tmDiscoveryEventId = clean(row.ticketmaster_discovery_event_id);
@@ -346,6 +358,8 @@ function buildEvent(row, verificationStatus = "needs_recheck") {
   if (status) event.status = status;
   const publicOnsaleAt = clean(row.public_onsale_at);
   if (publicOnsaleAt) event.public_onsale_at = publicOnsaleAt;
+  const presales = rowPresales(row, now);
+  if (presales.length) event.presales = presales;
   // Post-condition: a provider-supplied IANA venue timezone must survive into
   // the written record. Without it, the stored instant cannot be resolved back
   // to the venue-local calendar date every provider event matcher keys on, and
@@ -571,6 +585,18 @@ function runSelfTest() {
     "built event keeps a row tour_name taken from the listing title",
     buildEvent({ ...goodRow, event_name: "RAYE: Some Tour", tour_name: "Some Tour" }).tour_name === "Some Tour"
   );
+  const presaleNow = Date.parse("2026-12-01T00:00:00Z");
+  const withPresales = (presales) => buildEvent({ ...goodRow, presales }, "needs_recheck", presaleNow).presales;
+  const window = { name: "Artist Presale", start: "2026-12-09T16:00:00Z", end: "2026-12-10T04:00:00Z" };
+  assert(
+    "built event carries live presale windows and drops ended or code-bearing ones",
+    JSON.stringify(
+      withPresales(
+        JSON.stringify([{ ...window, name: "Use code LOVE24" }, { ...window, start: "2026-11-01T16:00:00Z", end: "2026-11-02T16:00:00Z" }, window])
+      )
+    ) === JSON.stringify([window])
+  );
+  assert("built event omits presales when there are none or the cell is unreadable", !withPresales("") && !withPresales("{oops"));
   assert("built event keeps last_verified_at null", event.last_verified_at === null);
   assert(
     "built event preserves the row's IANA venue timezone",

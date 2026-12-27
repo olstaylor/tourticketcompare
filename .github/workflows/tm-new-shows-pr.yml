@@ -32,13 +32,16 @@ name: Ticketmaster new shows PR
 
 on:
   schedule:
-    # 02:40 UTC — deliberately BEFORE the 03:00 daily audit and 03:30 nightly
-    # sync. All three share one daily Discovery quota; the two per-event sweeps
-    # spend ~2,000 calls each, this lane ~one per artist, and it is the one that
-    # finds new tours. Run last, it got HTTP 429 for every artist on 2026-09-27,
-    # 2026-10-01 and 2026-10-02. Off the top of the hour because GitHub delivers
-    # :00 crons here hours late.
-    - cron: '40 2 * * *'
+    # 11:20 UTC, which GitHub delivers around 17:00-17:30 UTC: after the US
+    # morning, when most tours are announced (14:00-17:30 UTC), and before the
+    # Impact seller syncs, so a new tour has its page and first seller links the
+    # same evening. At 02:40 (delivered ~09:00) it ran before the day's news and a
+    # covered artist's tour waited 13-22 hours. Requested after auto-promote
+    # (10:45) and before TicketNetwork (12:00).
+    # Running last starved it of the shared Discovery quota on 2026-09-27,
+    # 2026-10-01 and 2026-10-02; the per-event sweeps are batched now (~100 calls
+    # a day), and a normal day uses about a quarter of the 5,000.
+    - cron: '20 11 * * *'
     # The 16:20 UTC second pass (2026-10-02) was dropped 2026-11-23: GitHub delivers
     # it 5-8 hours late, behind the Impact seller syncs, and its 30-minute writer
     # wait expired on 5 of 7 evenings, publishing nothing. Re-add only with owner OK.
@@ -78,10 +81,10 @@ concurrency:
 jobs:
   new-shows:
     runs-on: ubuntu-latest
-    # Queueing (up to 30 minutes) sits outside the two publishing steps below,
+    # Queueing (up to 110 minutes, behind an auto-promote run that publishes) sits outside the two publishing steps below,
     # each of which holds its own App token minted just before it (a token lasts
     # one hour).
-    timeout-minutes: 150
+    timeout-minutes: 230
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -92,7 +95,7 @@ jobs:
         # their merges. See scripts/wait-for-writer-lanes.mjs.
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/wait-for-writer-lanes.mjs --max-wait-minutes 30
+        run: node scripts/wait-for-writer-lanes.mjs --max-wait-minutes 110
 
       - name: Setup Node.js
         uses: actions/setup-node@v5

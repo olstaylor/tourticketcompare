@@ -90,9 +90,8 @@
 //   --enrich-limit <n>    Max attractions to scale-check via the attraction
 //                         endpoint, one request each (default 60)
 //   --announce-days <n>   Also scan for tours whose public on-sale started in
-//                         the last n days or is still to come (default 7;
+//                         the last n days or is still to come (default 21;
 //                         0 turns the pass off). See "Just announced" below.
-//   --announce-pages <n>  Discovery pages per country for that pass (default 10)
 //   --json <path>         Also write the full report as JSON
 //   --markdown <path>     Also write the report as Markdown
 //   --self-test           Offline assertions only; no API calls
@@ -108,7 +107,8 @@
 // on-sale starts on or after (now - --announce-days). An act with
 // >= FRESH_MIN_SHOWS such dates billed first is "just announced" and ranks
 // ahead of the coverage order, biggest rooms first (venueTier). Same screens,
-// same caps.
+// same caps. A country with more matching events than Discovery will page
+// through is read one on-sale day at a time (discoverAnnouncements).
 //
 // Environment:
 //   TICKETMASTER_API_KEY  Required only for --candidates
@@ -128,6 +128,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DAY_MS = 86_400_000;
 const DISCOVERY_BASE = "https://app.ticketmaster.com/discovery/v2";
 const DISCOVERY_PAGE_SIZE = 200;
+// Discovery refuses (HTTP 400) any page past the sixth at this size, so no
+// single query can return more than 1,200 events.
+export const DISCOVERY_MAX_PAGES = 6;
 const DEFAULT_HORIZONS = [0, 14, 30, 60, 90, 120, 180, 365];
 // Artist onboarding batches up to 20 promotions per PR (see the onboarding
 // skill), so that is the unit a cadence decision is actually made in.
@@ -700,6 +703,7 @@ export function isExcludedCandidate(name, attractionId, exclusions) {
   if (exclusions.slugs.has(slug)) return "already on the roster";
   if (attractionId && exclusions.attractionIds.has(attractionId)) return "attraction id already registered";
   if (COLLISION_PATTERN.test(name)) return "same-name collision trap";
+  if (NOT_A_TOURING_ACT.test(name)) return "not a touring act";
   return null;
 }
 
@@ -764,6 +768,14 @@ export function readAttractionRecord(raw) {
 // from taking shortlist slots, which the just-announced pass otherwise fills
 // with them.
 export const NON_ARTIST_SUBTYPE = /tribute|party|gala/i;
+
+// Listings Ticketmaster files under an attraction that is a seating product, a
+// promoter's series, a resident show or a house orchestra, not a touring act.
+// They book many dates in big rooms, so they otherwise lead the just-announced
+// list and take the places real tours need. Exact shapes seen in the December
+// 2026 forecasts; a real act must never match.
+export const NOT_A_TOURING_ACT =
+  /^live nation\b|\bpresents\b|\b(?:premium|club) seating\b|\blawn pass\b|^abba voyage$|\brock and roll playhouse\b|\bsymphony orchestra\b|\bphilharmonic\b/i;
 
 /** Flatten a Discovery event into the fields the projection and report need. */
 export function readDiscoveryEvent(raw) {
@@ -942,32 +954,63 @@ export function addAnnouncedEvents(byAttraction, rawEvents, { sinceMs, now }) {
   return added;
 }
 
-async function discoverAnnouncements({ byAttraction, countries, apiKey, pages, delayMs, sinceMs, now }) {
+/**
+ * Every music event per country whose public on-sale starts on or after
+ * `sinceMs`. One query per country is enough in a quiet week. In a busy one the
+ * US alone holds several times what Discovery will page through, sorted oldest
+ * on-sale first, so the read stopped before the newest tours (December 2026:
+ * 5,621 US events since 6 December, 1,200 read, and Creed's arena tour was
+ * invisible until a week after it went on sale). Past that limit the window is
+ * read one on-sale day at a time, then everything later in one tail query. A
+ * day still over the limit is read from both ends of the show calendar.
+ */
+export async function discoverAnnouncements({ byAttraction, countries, apiKey, delayMs, sinceMs, now, tailDays = 21, get = discoveryGet }) {
   const failures = [];
   let requests = 0;
-  for (const countryCode of countries) {
-    for (let page = 0; page < pages; page += 1) {
-      const res = await discoveryGet(
-        {
-          countryCode,
-          segmentName: "Music",
-          size: DISCOVERY_PAGE_SIZE,
-          page,
-          sort: "onSaleStartDate,asc",
-          // Date-only filter; the exact instant is re-checked per event.
-          onsaleOnAfterStartDate: isoDate(sinceMs)
-        },
-        apiKey
-      );
-      requests += 1;
+
+  const read = async (countryCode, filter, sort, firstPage = null) => {
+    let totalPages = firstPage?.page?.totalPages || 1;
+    for (let page = 0; page < Math.min(totalPages, DISCOVERY_MAX_PAGES); page += 1) {
+      let res = page === 0 ? firstPage : null;
+      if (!res) {
+        if (requests) await sleep(delayMs);
+        res = await get({ countryCode, segmentName: "Music", size: DISCOVERY_PAGE_SIZE, page, sort, ...filter }, apiKey);
+        requests += 1;
+      }
       if (!res.ok) {
-        failures.push({ market: `announced-${countryCode}`, page, status: res.status, reason: res.error || `HTTP ${res.status}` });
-        break;
+        failures.push({ market: `announced-${countryCode}`, ...filter, page, status: res.status, reason: res.error || `HTTP ${res.status}` });
+        return null;
       }
       addAnnouncedEvents(byAttraction, res.events, { sinceMs, now });
-      if (!res.page || page + 1 >= (res.page.totalPages || 0)) break;
-      await sleep(delayMs);
+      totalPages = res.page?.totalPages || 0;
     }
+    return totalPages;
+  };
+  const truncated = (countryCode, filter, totalPages) =>
+    failures.push({ market: `announced-${countryCode}`, ...filter, reason: `${totalPages} pages of results, over what Discovery serves` });
+
+  for (const countryCode of countries) {
+    const whole = { onsaleOnAfterStartDate: isoDate(sinceMs) };
+    if (requests) await sleep(delayMs);
+    const probe = await get(
+      { countryCode, segmentName: "Music", size: DISCOVERY_PAGE_SIZE, page: 0, sort: "onSaleStartDate,asc", ...whole },
+      apiKey
+    );
+    requests += 1;
+    if (!probe.ok || (probe.page?.totalPages || 0) <= DISCOVERY_MAX_PAGES) {
+      await read(countryCode, whole, "onSaleStartDate,asc", probe);
+      continue;
+    }
+    const tailMs = now + tailDays * DAY_MS;
+    for (let day = sinceMs; isoDate(day) < isoDate(tailMs); day += DAY_MS) {
+      const oneDay = { onsaleOnStartDate: isoDate(day) };
+      const pages = await read(countryCode, oneDay, "date,asc");
+      if (pages > DISCOVERY_MAX_PAGES) await read(countryCode, oneDay, "date,desc");
+      if (pages > 2 * DISCOVERY_MAX_PAGES) truncated(countryCode, oneDay, pages);
+    }
+    const tail = { onsaleOnAfterStartDate: isoDate(tailMs) };
+    const tailPages = await read(countryCode, tail, "onSaleStartDate,asc");
+    if (tailPages > DISCOVERY_MAX_PAGES) truncated(countryCode, tail, tailPages);
   }
   return { failures, requests };
 }
@@ -1156,7 +1199,7 @@ function assert(label, condition) {
   }
 }
 
-function runSelfTest() {
+async function runSelfTest() {
   const base = Date.parse("2026-01-01T00:00:00Z");
   const artists = [
     { slug: "alpha", name: "Alpha", indexing_status: INDEXABLE_ARTIST_STATUS },
@@ -1536,6 +1579,55 @@ function runSelfTest() {
   assert("on-sales before the window are ignored", !announced.has("old"));
   assert("the 1900 'no on-sale' placeholder is ignored", !announced.has("tba"));
   assert("past dates are ignored", !announced.has("past"));
+  // A country over Discovery's paging limit is read day by day, not cut short.
+  const fakeDiscovery = (events) => async (params) => {
+    if (params.page >= DISCOVERY_MAX_PAGES) return { ok: false, status: 400, events: [] };
+    const match = events
+      .filter((e) => {
+        const day = e.sales.public.startDateTime.slice(0, 10);
+        return e.country === params.countryCode && (params.onsaleOnStartDate ? day === params.onsaleOnStartDate : day >= params.onsaleOnAfterStartDate);
+      })
+      .sort((a, b) => {
+        const key = (e) => (params.sort.startsWith("date") ? e.dates.start.dateTime : e.sales.public.startDateTime);
+        return (key(a) < key(b) ? -1 : 1) * (params.sort.endsWith("desc") ? -1 : 1);
+      });
+    const at = params.page * params.size;
+    return { ok: true, status: 200, events: match.slice(at, at + params.size), page: { totalPages: Math.ceil(match.length / params.size) } };
+  };
+  const filler = (count, onsale) =>
+    Array.from({ length: count }, (_, i) => ({
+      ...rawEvent(`f${onsale}${i}`, `Filler ${onsale} ${i}`, isoDate(annNow + (30 + (i % 200)) * DAY_MS), onsale),
+      country: "US"
+    }));
+  const crowded = [
+    ...filler(1300, "2026-11-01T10:00:00Z"),
+    // One day busier than a single query can return; the act sits in the overflow.
+    ...filler(1500, "2026-11-06T10:00:00Z"),
+    ...["2027-08-01", "2027-08-02", "2027-08-03"].map((d) => ({ ...rawEvent("late", "Late Act", d, "2026-11-06T15:00:00Z"), country: "US" })),
+    ...["2027-08-01", "2027-08-02", "2027-08-03"].map((d) => ({ ...rawEvent("tail", "Far On-sale", d, "2027-02-01T15:00:00Z"), country: "US" })),
+    ...["2027-08-01", "2027-08-02", "2027-08-03"].map((d) => ({ ...rawEvent("quiet", "Quiet Country", d, "2026-11-06T15:00:00Z"), country: "IE" }))
+  ];
+  const wide = new Map();
+  const wideRun = await discoverAnnouncements({
+    byAttraction: wide,
+    countries: ["US", "IE"],
+    apiKey: "x",
+    delayMs: 0,
+    sinceMs: annNow - 7 * DAY_MS,
+    now: annNow,
+    get: fakeDiscovery(crowded)
+  });
+  assert("a crowded on-sale window is read past Discovery's paging limit", wide.get("late")?.freshKeys?.size === 3);
+  assert("on-sales beyond the daily window are read in the tail query", wide.get("tail")?.freshKeys?.size === 3);
+  assert("a quiet country costs one request", wide.get("quiet")?.freshKeys?.size === 3 && wideRun.requests < 60);
+  assert("a complete announcement read reports no failure", wideRun.failures.length === 0);
+  assert(
+    "seating products, promoter series and house orchestras are not candidates",
+    ["Live Nation Premium Seating", "American Express Presents BST Hyde Park", "ABBA Voyage", "Club Seating: Paramount Theatre", "The Rock and Roll Playhouse", "Chicago Symphony Orchestra"].every(
+      (name) => isExcludedCandidate(name, "K9", { slugs: new Set(), attractionIds: new Set() }) === "not a touring act"
+    ) &&
+      ["Creed", "Live", "ABBA", "Trans-Siberian Orchestra", "Electric Light Orchestra", "Chicago", "PRESIDENT"].every((name) => !NOT_A_TOURING_ACT.test(name))
+  );
   assert(
     "tribute and party-night attractions are recognised",
     NON_ARTIST_SUBTYPE.test(readAttractionRecord({ classifications: [{ primary: true, subType: { name: "Tribute Band" } }] }).subType) &&
@@ -1597,7 +1689,7 @@ async function readJson(relPath) {
 
 async function main() {
   if (argv.includes("--self-test")) {
-    runSelfTest();
+    await runSelfTest();
     return;
   }
   // --fresh-first <forecast.json> <names.txt>: reorder the names file in place.
@@ -1631,8 +1723,7 @@ async function main() {
   const minUpcomingTotal = intArg("--min-upcoming-total", 8);
   const minPrimaryRate = floatArg("--min-primary-rate", DEFAULT_MIN_PRIMARY_RATE);
   const enrichLimit = intArg("--enrich-limit", 60);
-  const announceDays = intArg("--announce-days", 7);
-  const announcePages = intArg("--announce-pages", 10);
+  const announceDays = intArg("--announce-days", 21);
 
   const events = await readJson("public/data/events.json");
   const artists = await readJson("public/data/artists.json");
@@ -1677,7 +1768,6 @@ async function main() {
           byAttraction,
           countries: ANNOUNCE_COUNTRIES,
           apiKey,
-          pages: announcePages,
           delayMs,
           sinceMs: baseNow - announceDays * DAY_MS,
           now: baseNow

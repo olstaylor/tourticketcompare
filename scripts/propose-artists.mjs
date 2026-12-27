@@ -44,7 +44,8 @@ const CSV_COLUMNS = [
   "seatgeek_url",
   "vividseats_event_id",
   "vividseats_url",
-  "public_onsale_at"
+  "public_onsale_at",
+  "presales"
 ];
 
 const ALLOWED_STATUSES = new Set(["draft", "announced", "on-sale", "past"]);

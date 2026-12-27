@@ -110,6 +110,7 @@ const CSV_COLUMNS = [
   "vividseats_event_id",
   "vividseats_url",
   "public_onsale_at",
+  "presales",
 ];
 
 // ─── Pure helpers (covered by --self-test) ──────────────────────────────────
@@ -216,6 +217,8 @@ function buildCsvRow(reportRow, slug, artistName) {
     // Verbatim Discovery public on-sale time, only on an offsale date whose
     // public sale is still ahead (the page shows it without a ticket button).
     public_onsale_at: clean(reportRow.public_onsale_at),
+    // JSON list of {name, start, end}; apply-artists.mjs decides what is kept.
+    presales: reportRow.presales?.length ? JSON.stringify(reportRow.presales) : "",
   });
 }
 
@@ -538,7 +541,7 @@ function selfTest() {
   const checks = [];
   const assert = (label, pass) => checks.push({ label, pass: !!pass });
 
-  assert("CSV_COLUMNS matches the propose-artists schema length", CSV_COLUMNS.length === 19);
+  assert("CSV_COLUMNS matches the propose-artists schema length", CSV_COLUMNS.length === 20);
   assert("CSV_COLUMNS carries the event_name column", CSV_COLUMNS.includes("event_name"));
   assert("slugify normalises accents and spaces", slugify("São Paulo") === "sao-paulo");
   assert("statusFromCode maps onsale", statusFromCode("onsale") === "on-sale");

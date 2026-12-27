@@ -628,7 +628,6 @@ export const OG_CARDS = {
   "/artists/tori-kelly": {"url":"/og/artists-tori-kelly.png","alt":"Tickets & tour dates: Tori Kelly"},
   "/artists/tori-kelly/ticket-prices": {"url":"/og/artists-tori-kelly-ticket-prices.png","alt":"Ticket prices: Tori Kelly"},
   "/artists/trans-siberian-orchestra": {"url":"/og/artists-trans-siberian-orchestra.png","alt":"Tickets & tour dates: Trans-Siberian Orchestra"},
-  "/artists/trans-siberian-orchestra/ticket-prices": {"url":"/og/artists-trans-siberian-orchestra-ticket-prices.png","alt":"Ticket prices: Trans-Siberian Orchestra"},
   "/artists/travis-tritt": {"url":"/og/artists-travis-tritt.png","alt":"Tickets & tour dates: Travis Tritt"},
   "/artists/travis-tritt/ticket-prices": {"url":"/og/artists-travis-tritt-ticket-prices.png","alt":"Ticket prices: Travis Tritt"},
   "/artists/travis-tritt/tickets/nashville-united-states": {"url":"/og/artists-travis-tritt-tickets-nashville-united-states.png","alt":"Tickets: Travis Tritt in Nashville"},

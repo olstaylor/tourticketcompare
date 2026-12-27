@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18705662,
+        "url": "https://seatgeek.com/alanis-morissette-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-01-01-9-pm/concert/18705662",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -88,11 +88,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18725793,
+        "url": "https://seatgeek.com/alanis-morissette-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-01-02-8-pm/concert/18725793",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

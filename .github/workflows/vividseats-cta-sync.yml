@@ -13,9 +13,9 @@ name: Vivid Seats CTA sync
 #   on positive confirmed-gone evidence from a fully-paginated catalog).
 #   Zero/ambiguous matches are reported, never guessed.
 #
-# The full validation suite runs in-job on exactly the proposed content
+# Data checks (validate:pre-publish) run in-job on exactly the proposed content
 # before the PR opens; scheduled runs then auto-merge (squash) via
-# PR_AUTO_MERGE. A failed merge leaves the PR open for a human — never
+# PR_AUTO_MERGE once the full suite passes as test-mvp on the PR head. A failed merge leaves the PR open for a human — never
 # forced. Manual dispatch defaults to a safe preview (no writes, no PR).
 #
 # SeatGeek links, Ticketmaster links, verification_status, tour_name,
@@ -47,7 +47,7 @@ on:
           - apply
         default: preview
       auto_merge:
-        description: 'With apply: squash-merge the PR once the in-run validation suite has passed (scheduled runs always do this).'
+        description: 'With apply: squash-merge the PR once the required test-mvp check has passed (scheduled runs always do this).'
         type: boolean
         default: false
       artist:
@@ -136,10 +136,7 @@ jobs:
 
       - name: Validate
         run: |
-          npm run events:validate:prod
-          npm run events:validate:partitions
-          npm run test:mvp
-          git diff --check
+          npm run validate:pre-publish
 
       - name: Detect data changes
         id: diff
@@ -185,5 +182,5 @@ jobs:
           PR_TITLE="Vivid Seats CTA sync (${TODAY})" \
           PR_LABEL="automation:vividseats-cta" \
           PR_AUTO_MERGE="$AUTO_MERGE" \
-          PR_BODY=$'## What this PR does\n- Fetches each registry-verified artist\'s Impact Marketplace Products catalog (exact-name query) and uses it as both the discovery set and the verification oracle for event-level `vividseats_url` values (`scripts/sync-vividseats-events.mjs`, audit log `reports/provider-sync/vividseats-cta-sync.md`).\n- Writes `provider_links.vivid-seats` verified provenance on a positive match. Self-heals in the safe direction: wrong-night or no-longer-confirmed URLs are corrected or cleared only on positive confirmed-gone evidence from a fully-paginated catalog — never guessed, never cleared on an incomplete catalog fetch.\n- Ambiguous matches are reported and left untouched.\n\n## Explicit non-changes\n- No `verification_status`, `ticketmaster_*`, `seatgeek_*`, or `tour_name` changes.\n- No changes to `functions/api/out.js`, `VERIFIED_TICKET_LINKS`, or affiliate logic. No prices.\n\n## Validation run before this PR\n- `events:validate:prod`, `events:validate:partitions`, `test:mvp` (includes the CTA ↔ provider-state guard), `git diff --check`.\n\n## Review checklist (post-merge spot check on auto-merged runs)\n- [ ] Spot-check a verified event: the Vivid Seats page matches artist, venue, and local date.\n- [ ] Check the audit log for corrected/cleared/conflict rows.\n' \
+          PR_BODY=$'## What this PR does\n- Fetches each registry-verified artist\'s Impact Marketplace Products catalog (exact-name query) and uses it as both the discovery set and the verification oracle for event-level `vividseats_url` values (`scripts/sync-vividseats-events.mjs`, audit log `reports/provider-sync/vividseats-cta-sync.md`).\n- Writes `provider_links.vivid-seats` verified provenance on a positive match. Self-heals in the safe direction: wrong-night or no-longer-confirmed URLs are corrected or cleared only on positive confirmed-gone evidence from a fully-paginated catalog — never guessed, never cleared on an incomplete catalog fetch.\n- Ambiguous matches are reported and left untouched.\n\n## Explicit non-changes\n- No `verification_status`, `ticketmaster_*`, `seatgeek_*`, or `tour_name` changes.\n- No changes to `functions/api/out.js`, `VERIFIED_TICKET_LINKS`, or affiliate logic. No prices.\n\n## Validation run before this PR\n- `validate:pre-publish` (event, partition and provider checks) passed in-job, and the full suite must pass as the `test-mvp` check on this PR head before the merge.\n\n## Review checklist (post-merge spot check on auto-merged runs)\n- [ ] Spot-check a verified event: the Vivid Seats page matches artist, venue, and local date.\n- [ ] Check the audit log for corrected/cleared/conflict rows.\n' \
           node scripts/open-automation-pr.mjs

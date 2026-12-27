@@ -17,6 +17,12 @@ on:
 permissions:
   contents: read
 
+# A new push to a PR cancels the run testing its old commit. Dispatched runs each
+# get their own group, so they are never cancelled.
+concurrency:
+  group: prelaunch-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   test-mvp:
     runs-on: ubuntu-latest

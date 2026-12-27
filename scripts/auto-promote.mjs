@@ -5,7 +5,7 @@
 // provider-API facts, owner decision 2026-09-23) and promoted in the same pass
 // through promote-artists-batch.mjs's own writer, marked `promotion_source:
 // "auto"`. Criterion 5 (title, description, uniqueness, placeholder) is checked
-// on the rendered shell fields here; test:mvp then runs on the whole result.
+// on the rendered shell fields here; test-mvp then runs on the whole result.
 //
 //   node scripts/auto-promote.mjs --manifest <manifest.json> [--write] [--json <out.json>]
 //   node scripts/auto-promote.mjs --check-out-against <old out.js>   (amendment 4 gate)
@@ -350,7 +350,7 @@ async function selfTest() {
   check(outChangeIsAdditionsOnly(out, d.outSource), "the promote writer's out.js change passes the additions-only gate");
   // Regression (2026-11-25): a block already ending in a comma (valid JS, left by
   // the hand edit in #2563) got a second one, `},,`, which is a SyntaxError; the
-  // in-job suite failed and the run went red.
+  // in-job checks failed and the run went red.
   const commaOut = out.replace('verified: true\n  }\n};', 'verified: true\n  },\n};');
   const dc = data();
   dc.outSource = commaOut;

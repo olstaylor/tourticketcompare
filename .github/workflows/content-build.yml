@@ -22,7 +22,7 @@ name: Content Build
 # It never touches event, artist, catalog, provider, pricing, redirect or
 # affiliate data, and it never writes content/**: the Markdown is human-authored
 # and a bot commit there would race an editor's save. The commit happens only
-# after the full validation suite has passed in this same job, on exactly the
+# after the content checks have passed in this same job, on exactly the
 # content it is about to publish, and only after the diff has been proved to
 # contain nothing outside the four paths above. A failure leaves main unchanged
 # and fails loudly.
@@ -63,7 +63,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # The retry path below re-runs the whole validation suite against the new
+    # The retry path below re-runs the content checks against the new
     # base rather than pushing an unvalidated rebuild, so the budget has to
     # cover more than one pass.
     timeout-minutes: 69
@@ -119,9 +119,9 @@ jobs:
       # The generated files are inputs to the router, the sitemap, llms.txt and
       # both site audits, so they go through the same gate as any other change
       # to published content — before the commit, not after.
-      - name: Run canonical validation suite
+      - name: Run content checks
         if: steps.changed.outputs.changed == 'true'
-        run: npm run test:mvp
+        run: npm run test:content
 
       - name: Validate rendered head + JSON-LD schema contract
         if: steps.changed.outputs.changed == 'true'
@@ -148,7 +148,7 @@ jobs:
           data/content-provenance.json
 
       # --- publish (no writer runs after this point) --------------------
-      # The validation suite above takes minutes, and the scheduled sync lanes
+      # The checks above take time, and the scheduled sync lanes
       # (daily-audit, nightly-data-sync, the provider syncs) publish to main
       # independently, so the tree this job validated is rarely still the tip.
       #
@@ -206,7 +206,7 @@ jobs:
                PR_TITLE="content: rebuild blog and guide content from content/" \
                PR_LABEL="automation:content-build" \
                PR_AUTO_MERGE=true \
-               PR_BODY=$'## What this PR does\n- Recompiles `content/blog/*.md` and `content/guides/*.md` into the four generated files the live site reads: `public/data/blog-content.json`, `public/data/guides-content.json`, `functions/_guide-routes.generated.js` and `data/content-provenance.json`.\n- This is what makes a post or a guide actually appear: Cloudflare Pages serves `public/` with no build step.\n\n## Explicit non-changes\n- Never writes `content/**` — the Markdown is human-authored.\n- No event, artist, catalog, provider, pricing, redirect or affiliate data.\n\n## Validation\n- `npm run test:mvp`, `npm run schema:validate`, `npm run audit:indexable-surface:check`, `git diff --check` and the diff allowlist all passed in-job on exactly this content, and Prelaunch Validation runs again on this branch before the merge.\n' \
+               PR_BODY=$'## What this PR does\n- Recompiles `content/blog/*.md` and `content/guides/*.md` into the four generated files the live site reads: `public/data/blog-content.json`, `public/data/guides-content.json`, `functions/_guide-routes.generated.js` and `data/content-provenance.json`.\n- This is what makes a post or a guide actually appear: Cloudflare Pages serves `public/` with no build step.\n\n## Explicit non-changes\n- Never writes `content/**` — the Markdown is human-authored.\n- No event, artist, catalog, provider, pricing, redirect or affiliate data.\n\n## Validation\n- `npm run test:content`, `npm run schema:validate`, `npm run audit:indexable-surface:check`, `git diff --check` and the diff allowlist all passed in-job on exactly this content, and the full suite must pass as the `test-mvp` check on this PR head before the merge.\n' \
                node scripts/open-automation-pr.mjs; then
               echo "Published the rebuilt content (attempt ${attempt})."
               exit 0
@@ -231,7 +231,7 @@ jobs:
               exit 0
             fi
 
-            npm run test:mvp
+            npm run test:content
             npm run schema:validate
             npm run audit:indexable-surface:check
             git diff --check

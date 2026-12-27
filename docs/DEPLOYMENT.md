@@ -147,7 +147,7 @@ Missing credentials must cause a safe no-op or explicit failure, never guessed d
 ### Repository write capability
 
 Every write-capable lane commits to a branch, opens a PR and earns `test-mvp`
-on that exact head after in-job validation. They squash-merge except the
+on that exact head after in-job data checks. They squash-merge except the
 verification-date writer: it integrates that validated PR head with a protected
 non-forced fast-forward, whose sole parent is the audited commit. A main change
 rejects the integration atomically; GitHub must confirm the PR as merged.
@@ -171,16 +171,16 @@ anyway.** With `AUTOMATION_APP_ENABLED=true` the lanes publish as
 normally — jobs, billable time, a real check run on the head. Four App-authored
 PRs on 2026-09-21 (#1056, #1057, #1059, #1064) each carried **two** green
 `test-mvp` check runs of roughly two minutes each: the natural run and the
-dispatched one. The dispatch is kept regardless, because it is what binds a
-verdict to the exact SHA the merge is bound to; the natural run is corroboration,
-never a substitute for it or for the in-job suite.
+dispatched one. Since 2026-12 the natural run is used when it exists, because its check is
+bound to the same exact SHA, and the dispatch is the fallback when no usable run
+appears within 90 seconds.
 
 **Branch enforcement is active.** A connected GitHub read on 2026-10-14
 confirmed ruleset `20115269` is active for `main`, with deletion and non-fast-forward
 protections and required `test-mvp` bound to GitHub Actions (`integration_id:
 15368`). Its required-check policy is not strict, it has no `pull_request` rule,
 and it has no bypass actors. This supersedes the disabled/restoration snapshot
-from 2026-09-12. The in-job suite and exact-head check remain mandatory.
+from 2026-09-12. The in-job data checks and exact-head check remain mandatory.
 
 The verification-date transport relies on that current configuration: GitHub
 must accept a protected fast-forward of the already validated PR head. Adding
@@ -198,8 +198,8 @@ Write-capable lanes and what each may put on `main`:
 | `nightly-data-sync.yml` | Lossless factual event fields only (see [PROVIDER_SYNC.md](PROVIDER_SYNC.md)) | In-job validation, then the required check on the PR head |
 | `daily-audit.yml` (`verification-dates` job) | `last_verified_at` bumps on clean artists, the guide-source link record and the `guides-content.json` rebuilt from it | In-job validation (owner-approved 2026-07-28, replacing the former human-review PR flow), then the required check |
 | `daily-audit.yml` (`status-figures` job) | `PROJECT_STATUS.md` alone — per-artist table, route surface, empty-board list | Same in-job validation. Touches no data record, and runs whatever the audit job's outcome, because those figures move with the calendar rather than with a commit |
-| `content-build.yml` | Four compiled content files: `public/data/blog-content.json`, `public/data/guides-content.json`, `functions/_guide-routes.generated.js`, `data/content-provenance.json` | `test:mvp`, `schema:validate`, the indexable-surface check and `git diff --check` all pass in-job, then `assert-diff-allowlist.sh` proves the working tree changed nothing outside those four paths. A validation failure leaves `main` unchanged |
-| `tm-new-shows-pr.yml`, `seatgeek-cta-sync.yml`, `vividseats-cta-sync.yml`, `impact-marketplace-provider-sync.yml` (scheduled runs only) | Their own documented event and provider-link scopes | Each lane's in-run suite, then the required check |
+| `content-build.yml` | Four compiled content files: `public/data/blog-content.json`, `public/data/guides-content.json`, `functions/_guide-routes.generated.js`, `data/content-provenance.json` | `test:content`, `schema:validate`, the indexable-surface check and `git diff --check` all pass in-job, then `assert-diff-allowlist.sh` proves the working tree changed nothing outside those four paths. A validation failure leaves `main` unchanged |
+| `tm-new-shows-pr.yml`, `seatgeek-cta-sync.yml`, `vividseats-cta-sync.yml`, `impact-marketplace-provider-sync.yml` (scheduled runs only) | Their own documented event and provider-link scopes | Each lane's in-run data checks, then the full suite as the required check |
 
 A withheld merge — a red or missing check, a conflict, a rejected merge —
 leaves the PR open for a human, comments the reason on it, and fails the run.

@@ -167,7 +167,7 @@ No inventory/scarcity claim, final-price claim, scraping, cross-provider event g
 - StubHub International, TicketNetwork and Vivid Seats said yes to their listed prices being shown inside AI assistant apps. This covers this lookup; it does not change the off-site conditions below (no ranking of sites as cheapest), which the lookup also follows.
 - The owner confirmed Ticketmaster's show dates and venues can be used there. Ticketmaster prices and links stay out. For reference, its published [general API terms](https://developer.ticketmaster.com/support/terms-of-use/) (last updated 2023-06-27, read 2026-12-26) do not mention AI, but do bar deriving revenue from use of the API. That line concerns every commercial use of the data, not only this lookup.
 
-The privacy page wording shows only while the flag is on. The trial approval does not cover submitting it to any directory, which needs the owner's approval.
+The privacy page wording shows only while the flag is on. The trial approval does not cover submitting it to any directory, which needs the owner's approval each time. Approved so far: the Claude connector directory (owner submits) and the official MCP Registry (2026-12-27, name `com.tourticketcompare/prices`; `public/.well-known/mcp-registry-auth` is its public domain proof). Registry versions cannot be edited or deleted, only superseded.
 
 The lookup limits itself to 30 uncached lookups and 120 requests a minute in each running copy of the function. A site-wide limit would be a Cloudflare WAF rule.
 
